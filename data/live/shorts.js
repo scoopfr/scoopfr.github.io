@@ -1,13 +1,213 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-11-28T13:52:52.729Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-11-28T21:31:46.281Z' }, /*DATA*/{
  "date": "2026-11-28",
  "videos": [
   {
-   "id": "wNH-Pm9ZU8c",
+   "id": "SzCqXWNg4cI",
+   "source": "HugoDécrypte",
+   "title": "On connaît la date de l’hommage national aux victimes de l’attentat raciste de Trappes",
+   "published": "2026-11-28T17:30:00+00:00",
+   "story": 7,
+   "curated": false
+  },
+  {
+   "id": "nGFMaG6DVPU",
+   "source": "TF1 INFO",
+   "title": "Violences faites aux femmes : action coup de poing des Femen ce samedi devant le Sénat",
+   "published": "2026-11-28T18:02:43+00:00",
+   "story": 10,
+   "curated": false
+  },
+  {
+   "id": "6DV5BTUkWS8",
    "source": "franceinfo",
-   "title": "David Lisnard, c'est Zemmour 2022 ou Macron 2017 ? \"On/Off\", épisode 11",
-   "published": "2026-11-27T19:00:39+00:00",
-   "story": 6,
+   "title": "Banquet du Canon français à Biarritz: des blessés lors d'affrontements",
+   "published": "2026-11-28T17:59:39+00:00",
+   "story": 12,
+   "curated": false
+  },
+  {
+   "id": "OwFg0bI6FB8",
+   "source": "TF1 INFO",
+   "title": "Tempête aux États-Unis : de nombreux Américains privés d'électricité pour Thanksgiving",
+   "published": "2026-11-28T21:08:17+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "wokGj7RVQaM",
+   "source": "franceinfo",
+   "title": "Des tags \"stop maison moche\" en Bretagne",
+   "published": "2026-11-28T21:01:20+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "xQt2dFpbb1s",
+   "source": "France Inter",
+   "title": "Fabrice Luchini sur son travail pour reprendre Baudelaire",
+   "published": "2026-11-28T21:00:32+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "zB-NDhXIiq8",
+   "source": "France Inter",
+   "title": "Présidentielle : un candidat unique pour le bloc central, mauvaise idée ?",
+   "published": "2026-11-28T20:00:31+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "FW7VPmtUBcs",
+   "source": "Brut",
+   "title": "Voici comment fonctionne la VAR.",
+   "published": "2026-11-28T19:31:49+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "9z-E83uHzHY",
+   "source": "France Inter",
+   "title": "Montres déconseillées pour diagnostiquer l'hypertension artérielles",
+   "published": "2026-11-28T19:30:03+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Zhd2bVvB81g",
+   "source": "franceinfo",
+   "title": "Enriqué, invité du Monde d'Élodie",
+   "published": "2026-11-28T19:01:19+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "0UG7yJpuBfY",
+   "source": "AFP",
+   "title": "Dans les coulisses de \"Rush\", un \"Urgences\" à la française",
+   "published": "2026-11-28T18:31:04+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "7nr58Wz0GgU",
+   "source": "France Inter",
+   "title": "Rachida Brakni : \"Ma mère me disait : 'maudit soit celui qui ne sait pas lire'\"",
+   "published": "2026-11-28T18:15:20+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "189ZuNPLBGg",
+   "source": "TV5MONDE Info",
+   "title": "Sénégal: migrants disparus, l'attente à Yoff",
+   "published": "2026-11-28T18:00:48+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "1fjndsixIvY",
+   "source": "Le Parisien",
+   "title": "Paris : ils sauvent un cygne perdu rue Dauphine",
+   "published": "2026-11-28T17:20:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "zcEa6-RCaxA",
+   "source": "France Inter",
+   "title": "Face au \"monde trumpisé\", Patrick Boucheron relit le droit : \"Je n'ai pas peur\"",
+   "published": "2026-11-28T17:00:09+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ZPI37pNDaEs",
+   "source": "franceinfo",
+   "title": "Violences lors du match OM-Levski Sofia : des manifestants rassemblés devant l'ambassade de France",
+   "published": "2026-11-28T16:58:15+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "lQ4cZ4E30eA",
+   "source": "HugoDécrypte",
+   "title": "Elle court 160km en robe de bal",
+   "published": "2026-11-28T16:30:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "dbPVO4plETQ",
+   "source": "Brut",
+   "title": "Combien Trump empoche-t-il grâce à la présidence ?",
+   "published": "2026-11-28T16:05:30+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "c4QAbdeHGxI",
+   "source": "euronews",
+   "title": "L'Ukraine dit avoir \"pour la première fois\" utilisé un laser pour abattre un drone",
+   "published": "2026-11-28T16:03:39+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "pEdapfHmy2g",
+   "source": "franceinfo",
+   "title": "Comment convaincre les maires ?",
+   "published": "2026-11-28T16:01:00+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "fEHPvYZ9fY8",
+   "source": "TF1 INFO",
+   "title": "Passoires thermiques : 17°C dans son logement, cette habitante témoigne de son calvaire",
+   "published": "2026-11-28T16:00:39+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "GSGdetnZphc",
+   "source": "TV5MONDE Info",
+   "title": "Ghana: les héros du handifoot célébrés",
+   "published": "2026-11-28T15:28:02+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "WmGUw59ize8",
+   "source": "euronews",
+   "title": "Albanie : manifestations à Tirana pour la démission de Rama, heurts avec la police",
+   "published": "2026-11-28T15:18:59+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "TOmRAn7N3rk",
+   "source": "franceinfo",
+   "title": "Et si les arbres avaient un sens caché ?",
+   "published": "2026-11-28T15:01:01+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "gwAkDosWT78",
+   "source": "HugoDécrypte",
+   "title": "Le catcheur Bronson Reed est décédé à l’âge de 38 ans",
+   "published": "2026-11-28T14:19:26+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "9gh6nZdWd5s",
+   "source": "franceinfo",
+   "title": "États-unis : de l'écume a envahi le rivage d'Ocean City",
+   "published": "2026-11-28T14:11:45+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -109,7 +309,7 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-11-28T13:52:52.729Z' }, /*DAT
   {
    "id": "-2ywbtxwoe4",
    "source": "Le Parisien",
-   "title": "Des photos de lycéennes volées et diffusées sur un Discord porno",
+   "title": "Noisy-le-Grand : des photos de lycéennes volées et diffusées sur un Discord porno",
    "published": "2026-11-28T11:10:05+00:00",
    "story": null,
    "curated": false
@@ -117,208 +317,8 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-11-28T13:52:52.729Z' }, /*DAT
   {
    "id": "555A-x48EWw",
    "source": "franceinfo",
-   "title": "A. Nikolic redoute \"un levier pour empêcher d'échanger\" avec le RN",
+   "title": "Aleksandar Nikolic redoute \"un levier pour empêcher d'échanger\" avec le RN",
    "published": "2026-11-28T11:01:35+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "CHTcOOCnD6w",
-   "source": "TF1 INFO",
-   "title": "Ces fautes d'orthographe qui s'invitent sur les panneaux de signalisation et coûtent cher à corriger",
-   "published": "2026-11-28T11:00:34+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "EC37w0bQC2Q",
-   "source": "France Inter",
-   "title": "Pedro Pascal : pourquoi sa propre célébrité n'existe pas dans son quotidien",
-   "published": "2026-11-28T11:00:16+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "BwMckZULnZ8",
-   "source": "Le Parisien",
-   "title": "Il s’incruste avec sa trottinette électrique en plein match de foot",
-   "published": "2026-11-28T10:33:35+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "bJJr2kKVMdA",
-   "source": "franceinfo",
-   "title": "Soupçons de fuites vers le RN : un proche de M. Le Pen perquisitionné",
-   "published": "2026-11-28T10:03:33+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "RrAQLiJBtZs",
-   "source": "TF1 INFO",
-   "title": "États-Unis : un poids lourd dérape et manque de tomber dans le vide",
-   "published": "2026-11-28T10:00:32+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "tzl_64h8dGg",
-   "source": "AFP",
-   "title": "Témoignages : des manifestants blessés racontent",
-   "published": "2026-11-28T09:45:41+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "3VD1FAdmgn0",
-   "source": "France Inter",
-   "title": "Guerre en Ukraine : quel est l’état de la menace en France ?",
-   "published": "2026-11-28T09:30:12+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Qxkm1EZjJFo",
-   "source": "TV5MONDE Info",
-   "title": "Afrique du Sud: fortes chaleurs, grossesses en danger",
-   "published": "2026-11-28T09:20:42+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "DmLatajE7J0",
-   "source": "franceinfo",
-   "title": "Est-ce qu’on peut vraiment \"attraper froid\" ?",
-   "published": "2026-11-28T09:01:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "VWbN7pxO1ZE",
-   "source": "franceinfo",
-   "title": "Sécheresse, le geste désespéré d'un agriculteur",
-   "published": "2026-11-28T09:00:31+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "88QWmyyY5O0",
-   "source": "France Inter",
-   "title": "PFAS : comment les lobbies industriels pèsent sur la loi - Camille Étienne dans La Terre au carré",
-   "published": "2026-11-28T09:00:25+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "eQPQsU3KDYI",
-   "source": "TF1 INFO",
-   "title": "Ce château du XIXᵉ siècle ravagé par les flammes après des intrusions à répétition",
-   "published": "2026-11-28T08:35:11+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "PBA75-_2d4M",
-   "source": "euronews",
-   "title": "La reprise post-Brexit des relations commerciales entre l'UE et Londres \"aurait pu aller plus loin\"",
-   "published": "2026-11-28T07:36:49+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "dSk7glse_-M",
-   "source": "TF1 INFO",
-   "title": "Pourquoi vous ne verrez plus ces pastilles en pharmacie",
-   "published": "2026-11-28T06:00:32+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "d1an8nZclcQ",
-   "source": "TV5MONDE Info",
-   "title": "Parlons Éco : les \"Kidultes\" sauvent le marché du jouet",
-   "published": "2026-11-28T06:00:16+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "xbyh8mbcUwQ",
-   "source": "France Culture",
-   "title": "Les Métamorphoses\" d'Ovide, une critique du patriarcat ?",
-   "published": "2026-11-28T06:00:13+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "WtJxn93fxv8",
-   "source": "Brut",
-   "title": "On a posé notre chaise à Bordeaux",
-   "published": "2026-11-28T05:30:51+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ZAEv78hcUP4",
-   "source": "franceinfo",
-   "title": "Les sapins de Noël arrivent !",
-   "published": "2026-11-28T05:01:44+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "7EiLPvflIAc",
-   "source": "franceinfo",
-   "title": "Jodie Foster : \"J'ai toujours voulu jouer une méchante\"",
-   "published": "2026-11-27T22:00:45+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ckfahHpyt98",
-   "source": "France Inter",
-   "title": "Guillaume Canet sur le métier de clown",
-   "published": "2026-11-27T21:00:20+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "DlkaB7jnMxs",
-   "source": "TF1 INFO",
-   "title": "Elon Musk promet d'offrir des actions de SpaceX à tous les enfants des États-Unis",
-   "published": "2026-11-27T20:45:45+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "NvSNkQOTdsc",
-   "source": "franceinfo",
-   "title": "Baisser le salaire d'un joueur malade ?",
-   "published": "2026-11-27T20:01:36+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "gYVpRrI8QZI",
-   "source": "France Inter",
-   "title": "Cybersécurité : quels risques pour la présidentielle ?",
-   "published": "2026-11-27T20:00:24+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "EueNha2egFI",
-   "source": "TF1 INFO",
-   "title": "UKRAINE : la bataille des gazoducs",
-   "published": "2026-11-27T19:52:42+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "n4_jGgW0ZUs",
-   "source": "France Inter",
-   "title": "L'histoire de \"Flower In A Hurricane\" de Justice pour GTA VI",
-   "published": "2026-11-27T19:30:20+00:00",
    "story": null,
    "curated": false
   }
