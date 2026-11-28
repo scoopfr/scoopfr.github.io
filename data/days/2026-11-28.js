@@ -537,6 +537,99 @@ window.SCOOP_DAYS['2026-11-28'] = {
           "name": "Mediapart",
           "url": "https://www.mediapart.fr/journal/france/281126/l-affaire-des-fuites-de-beauvau-atteint-le-premier-cercle-de-marine-le-pen", titre: 'L’affaire des fuites de Beauvau atteint le premier cercle de Marine Le Pen', extrait: 'La perquisition menée début novembre au siège du RN visait le bureau d’Ambroise de Rancourt, proche collaborateur de la candidate à la présidentielle. Selon «Le Monde», cet ancien directeur de cabinet de Marine Le Pen à l’Assemblée est soup...' }
       ]
+    },
+    {
+      "tag": "International",
+      "title": "Malouines : le tribunal du droit de la mer rejette la demande de l'Argentine contre un projet pétrolier",
+      "sujet": "Buenos Aires contestait le droit de Londres d'autoriser l'exploitation du pétrole au large de l'archipel",
+      "text": "Samedi 28 novembre, le **Tribunal international du droit de la mer** (TIDM) a **rejeté** une demande de l'**Argentine** visant à bloquer en urgence l'avancée d'un **projet pétrolier** au large des **îles Malouines**, archipel administré par le **Royaume-Uni**. Selon Le Figaro (dépêche AFP), l'Argentine affirmait que ses demandes de mesures d'urgence pouvaient être examinées sans trancher la question de la souveraineté sur les îles.",
+      "why": "Le tribunal statue ici sur une demande de **mesures d'urgence**, pas sur la souveraineté de l'archipel : les deux questions sont distinctes.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/11/28/projet-petrolier-au-large-des-iles-malouines-le-tribunal-international-du-droit-de-la-mer-rejette-la-demande-de-blocage-de-l-argentine_6816110_3210.html",
+          "titre": "Projet pétrolier au large des îles Malouines : le tribunal international du droit de la mer rejette la demande de blocage de l’Argentine",
+          "extrait": "Buenos Aires, qui conteste le droit du Royaume-Uni d’autoriser l’exploitation du pétrole au large de l’archipel, avait demandé au tribunal d’ordonner à Londres de prendre « toutes les mesures nécessaires"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261128-projet-p%C3%A9trolier-aux-malouines-le-tribunal-du-droit-de-la-mer-rejette-la-demande-de-l-argentine",
+          "titre": "Projet pétrolier aux Malouines: le tribunal du droit de la mer rejette la demande de l'Argentine",
+          "extrait": "Le Tribunal international du droit de la mer (TIDM) a rejeté samedi une demande de l'Argentine visant à bloquer en urgence l'avancée d'un projet pétrolier au large des îles Malouines, archipel administré par le Royaume-Uni"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/petrole-aux-malouines-le-tribunal-du-droit-de-la-mer-rejette-la-demande-de-l-argentine-20261128",
+          "titre": "Pétrole aux Malouines : le tribunal du droit de la mer rejette la demande de l'Argentine",
+          "extrait": "L’Argentine affirmait que ses demandes de mesures d’urgence pouvaient être examinées sans trancher au sujet de la souveraineté sur les îles."
+        }
+      ]
+    },
+    {
+      "tag": "International",
+      "title": "Allemagne : le BSW assume une collaboration ponctuelle avec l'AfD",
+      "sujet": "Le parti de gauche radicale a validé cette stratégie lors de son congrès national, en lien avec la Saxe-Anhalt",
+      "text": "Samedi 28 novembre, lors d'un **congrès national**, le parti de gauche radicale **BSW** a adopté une proposition de **collaboration ponctuelle** avec le parti d'extrême droite **AfD**, ce qui valide sa stratégie en **Saxe-Anhalt**. Selon Le Figaro (dépêche AFP), le BSW exclut toutefois des accords de coalition avec l'AfD ou « la tolérance d'un gouvernement (minoritaire) de l'AfD ».",
+      "why": "Le BSW distingue la **collaboration ponctuelle** (vote par vote) de la **coalition** ou de la **tolérance** d'un gouvernement : trois niveaux d'engagement différents.",
+      "sources": [
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/europe/allemagne-le-parti-de-gauche-radicale-bsw-assume-une-collaboration-ponctuelle-avec-lextreme-droite-20261128_I7CPNJHDLBENLP2OAHDQNDFUBM/",
+          "titre": "Allemagne : le parti de gauche radicale BSW assume une collaboration ponctuelle avec l’extrême droite",
+          "extrait": "La proposition de la direction de la formation, adoptée lors d’un congrès national ce samedi 28 novembre, valide sa stratégie dans le Land de Saxe-Anhalt, où le parti d’extrême-droite AfD espère parvenir au pouvoir grâce au BSW."
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/en-allemagne-un-parti-de-gauche-radicale-assume-une-collaboration-ponctuelle-avec-l-afd-20261128",
+          "titre": "En Allemagne, un parti de gauche radicale assume une collaboration ponctuelle avec l'AfD",
+          "extrait": "Le BSW exclut toutefois des accords de coalition avec l’AfD ou «la tolérance d’un gouvernement (minoritaire) de l’AfD»."
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261128-allemagne-gauche-radicale-bsw-accepte-collaboration-alternative-fur-deutchland-afd-saxe-anhalt-extreme-droite",
+          "titre": "En Allemagne, la gauche radicale du BSW se propose de collaborer avec l'AfD",
+          "extrait": "En Allemagne, le parti de gauche radicale BSW a accepté samedi une proposition de collaboration ponctuelle avec le parti d'extrême droite AfD."
+        },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/11/28/en-allemagne-un-parti-de-gauche-radicale-assume-une-collaboration-ponctuelle-avec-l-afd_6816119_3210.html",
+          "titre": "En Allemagne, un parti de gauche radicale assume une collaboration ponctuelle avec l’AfD",
+          "extrait": "Le parti d’extrême droite Alternative pour l’Allemagne (AfD) est arrivée largement en tête des élections régionales au début de septembre en Saxe-Anhalt"
+        }
+      ]
+    },
+    {
+      "tag": "International",
+      "title": "Taïwan : le Kuomintang conserve la mairie de Taipei",
+      "sujet": "Le maire sortant l'emporte face à un candidat critique de Pékin, lors des élections locales",
+      "text": "Samedi 28 novembre, le **Kuomintang** (KMT) a **conservé la mairie de Taipei**, capitale de **Taïwan**, lors des élections locales. Le maire sortant **Chiang Wan-an** a été réélu face à **Puma Shen**, candidat du Parti démocrate progressiste (DPP), qui figure sur la liste noire chinoise des indépendantistes. Selon le New York Times, ce résultat sera probablement accueilli avec soulagement en Chine.",
+      "why": "Ce scrutin local est regardé comme un **test politique** avant la présidentielle taïwanaise, prévue dans 14 mois selon RFI.",
+      "sources": [
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261128-%C3%A9lections-locales-%C3%A0-ta%C3%AFwan-le-kuomintang-conserve-la-mairie-de-taipei",
+          "titre": "Élections locales à Taïwan: le Kuomintang conserve la mairie de Taipei",
+          "extrait": "Le Kuomintang (KMT), le parti le plus ancien de Taïwan, favorable à des liens plus étroits avec la Chine, a conservé la mairie de la capitale Taipei"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/asie-pacifique/a-taiwan-les-pro-pekin-conservent-la-mairie-de-taipei-20261128_7SGF3HAFINDA3NQNJRS64L64BM/",
+          "titre": "A Taiwan, les pro-Pékin conservent la mairie de Taipei",
+          "extrait": "Dans la capitale de l’île, Taipei, le Kuomintang a conservé le contrôle de la mairie face à un jeune novice en politique qui figure sur la liste noire chinoise des indépendantistes."
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+          "titre": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
+          "extrait": "The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory."
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261128-%C3%A9lection-%C3%A0-la-mairie-de-taipei-puma-shen-d%C3%A9%C3%A7u-apr%C3%A8s-sa-d%C3%A9faite",
+          "titre": "Élection à la mairie de Taipei : Puma Shen déçu après sa défaite",
+          "extrait": "Chiang Wan-an a été réélu à la tête de la mairie de Taipei, capitale de Taïwan, ce samedi 28 novembre."
+        }
+      ]
     }
   ],
   "shorts": [],
@@ -1264,6 +1357,80 @@ window.SCOOP_DAYS['2026-11-28'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Monde : « Projet pétrolier au large des îles Malouines : le tribunal international du droit de la mer rejette la demande de blocage de l’_____ »",
+          "a": [
+            "Argentine"
+          ],
+          "x": "Titre exact : « Projet pétrolier au large des îles Malouines : le tribunal international du droit de la mer rejette la demande de blocage de l’Argentine »"
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Libération : « Allemagne : le parti de gauche radicale BSW assume une collaboration _____ avec l’extrême droite »",
+          "a": [
+            "ponctuelle"
+          ],
+          "x": "Titre exact : « Allemagne : le parti de gauche radicale BSW assume une collaboration ponctuelle avec l’extrême droite »"
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Libération : « A Taiwan, les pro-Pékin conservent la mairie de _____ »",
+          "a": [
+            "Taipei"
+          ],
+          "x": "Titre exact : « A Taiwan, les pro-Pékin conservent la mairie de Taipei »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Projet pétrolier au large des îles Malouines : le tribunal international du droit de la mer rejette la demande de blocage de l’Argentine » ?",
+          "c": [
+            "Le Monde",
+            "Euronews",
+            "Mediapart",
+            "Al Jazeera"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Monde."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Allemagne : le parti de gauche radicale BSW assume une collaboration ponctuelle avec l’extrême droite » ?",
+          "c": [
+            "Libération",
+            "Le Monde",
+            "The New York Times",
+            "Euronews"
+          ],
+          "a": 0,
+          "x": "Titre publié par Libération."
+        },
+        {
+          "t": "vf",
+          "q": "Libération a publié ce titre : « A Taiwan, les indépendantistes conservent la mairie de Taipei »",
+          "a": false,
+          "x": "Le titre exact est : « A Taiwan, les pro-Pékin conservent la mairie de Taipei »"
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : A Taiwan, les pro-Pékin conservent la mairie de Taipei\n\nLibération : « Dans la capitale de l’île, Taipei, le Kuomintang a conservé le contrôle de la mairie face à un jeune novice en politique qui figure sur la liste noire chinoise des indépendantistes. » The New York Times : « The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory. » RFI : « Le Kuomintang (KMT), le parti le plus ancien de Taïwan, favorable à des liens plus étroits avec la Chine, a conservé la mairie de la capitale Taipei »",
+          "model": "**Chapô publié par Libération :** « Dans la capitale de l’île, Taipei, le Kuomintang a conservé le contrôle de la mairie face à un jeune novice en politique qui figure sur la liste noire chinoise des indépendantistes. »",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1287,6 +1454,14 @@ window.SCOOP_DAYS['2026-11-28'] = {
         14,
         15,
         16
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        17,
+        18,
+        19
       ]
     }
   ]
