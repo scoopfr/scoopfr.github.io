@@ -296,6 +296,45 @@ window.SCOOP_DAYS['2026-11-28'] = {
           "name": "20 Minutes",
           "url": "https://www.20minutes.fr/politique/4266444-20261128-direct-presidentielle-2027-plan-pen-outre-mer-melenchon-veut-nouvelle-relation-franco-allemande", titre: 'EN DIRECT Présidentielle 2027 : Le plan de Le Pen pour l’outre-mer, Mélenchon veut une nouvelle relation franco-allemande…', extrait: 'Suivez avec nous les informations de ce samedi 28 novembre concernant la campagne présidentielle 2027' }
       ]
+    },
+    {
+      "tag": "Société",
+      "title": "Biarritz : heurts autour d'un banquet du « Canon français » cofinancé par Pierre-Édouard Stérin",
+      "sujet": "Des opposants ont tenté d'empêcher la tenue de l'événement, accusé de véhiculer des idées d'extrême droite",
+      "text": "Samedi 28 novembre, des manifestants ont tenté de bloquer l'accès à un **banquet du « Canon français »** à **Biarritz**, cofinancé par le milliardaire ultraconservateur **Pierre-Édouard Stérin**. Ils avaient annoncé un « **rempart humain** » face aux **1 500 participants** attendus et accusent l'événement de véhiculer des idées d'extrême droite. Selon Ouest-France, les forces de l'ordre ont utilisé des **gaz lacrymogènes** après des échauffourées.",
+      "why": "Le même événement est décrit différemment selon les rédactions : « manifestants » ou « antifas », « rassemblement » ou « heurts ». Le choix des mots est ici un exercice de neutralité.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/11/28/a-un-banquet-du-canon-francais-a-biarritz-des-manifestants-bloquent-les-participants-qu-ils-accusent-de-vehiculer-des-idees-d-extreme-droite_6816103_3224.html", titre: 'A un banquet du Canon français à Biarritz, des manifestants bloquent les participants, qu’ils accusent de véhiculer des idées d’extrême droite', extrait: 'Des convives de cet événement cofinancé par le milliardaire Pierre-Edouard Stérin ont été pris à partie par les manifestants, qui avaient annoncé un « rempart humain ».' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/racisme/des-centaines-de-personnes-rassemblees-a-biarritz-contre-la-tenue-d-un-banquet-du-tres-controverse-canon-francais_8304570.html", titre: 'Des centaines de personnes rassemblées à Biarritz contre la tenue d\'un banquet du très controversé "Canon français"', extrait: "Cofinancé par le milliardaire ultraconservateur Pierre-Édouard Stérin, le Canon français est accusé de véhiculer des idées d'extrême droite." },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/heurts-entre-opposants-et-participants-a-un-banquet-du-canon-francais-a-biarritz-20261128_ESH6BA55X5HO7KCP3AEJNJWEAU/", titre: 'Heurts entre opposants et participants à un banquet du «Canon français» à Biarritz', extrait: 'Des syndicats, collectifs, partis politiques ou associations ont appelé à la mobilisation pour empêcher la tenue de la manifestation.' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/societe/faits-divers/banquet-du-canon-francais-a-biarritz-les-forces-de-lordre-interviennent-apres-des-heurts-entre-opposants-et-participants-295bcbdc-eb1c-11f1-8e4e-f44a9b15a834", titre: 'Banquet du « Canon français » : à Biarritz, les forces de l’ordre interviennent après des heurts entre opposants et participants', extrait: 'Les forces de l’ordre ont fait usage de gaz lacrymogènes, samedi 28 novembre, en raison d’échauffourées entre opposants et participants.' }
+      ]
+    },
+    {
+      "tag": "International",
+      "title": "Canaries : au moins 14 migrants retrouvés morts au large d'El Hierro",
+      "sujet": "Le naufrage survient à la veille des élections générales espagnoles, où l'immigration est un thème majeur",
+      "text": "Au moins **14 migrants** ont été retrouvés morts au large des **Canaries** après le naufrage d'une embarcation, vendredi 27 novembre, près de l'île d'**El Hierro**. Cette île d'environ 12 000 habitants fait face depuis plusieurs semaines à un **afflux** de migrants venus d'Afrique, qui a poussé les autorités à décréter l'**état d'urgence**, selon Libération. Le drame intervient avant les **élections générales de dimanche** en Espagne.",
+      "why": "Un fait divers tragique prend une portée politique quand il croise un scrutin : les journalistes doivent relier les faits sans en tirer de conclusion hâtive.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/11/28/en-espagne-14-migrants-retrouves-morts-au-large-des-canaries_6816100_3210.html", titre: 'En Espagne, 14 migrants retrouvés morts au large des Canaries', extrait: 'Ce naufrage illustre les dangers de l’une des routes migratoires les plus meurtrières du monde, avant les élections générales de dimanche en Espagne.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/europe/au-large-des-iles-canaries-14-migrants-retrouves-morts-dans-le-naufrage-dune-embarcation-20261128_VPOPSO6ZTJDVHFEXOYOKM7RR6E/", titre: 'Au large des îles Canaries, 14 migrants retrouvés morts dans le naufrage d’une embarcation', extrait: 'Le drame est survenu vendredi 27 novembre sur l’île d’El Hierro, où un important afflux de migrants a poussé les autorités à décréter l’état d’urgence.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/espagne-au-moins-14-migrants-retrouves-morts-au-large-des-canaries-20261128", titre: 'Espagne : au moins 14 migrants retrouvés morts au large des Canaries', extrait: 'L’île d’El Hierro, peuplée d’environ 12000 habitants, est confrontée depuis plusieurs semaines à un important afflux de migrants en provenance d’Afrique.' }
+      ]
     }
   ],
   "shorts": [],
@@ -816,7 +855,8 @@ window.SCOOP_DAYS['2026-11-28'] = {
         {"t":"input","q":"Quel modèle économique allemand Jean-Luc Mélenchon critique-t-il, en plus du réarmement ? (un mot : o…)","a":["ordolibéral","ordolibéralisme"],"x":"Le Monde : il reprend ses accusations contre le réarmement et le modèle ordolibéral de l'Allemagne."},
         {"t":"write","max":80,"q":"🏷️ Titre","src":"Dépêche :\n\nDes manifestations sont prévues samedi dans plus d'une trentaine de villes en France, dont Paris, Lille, Lyon et Marseille, notamment contre les violences faites aux femmes. À Paris, les associations féministes défileront dans deux cortèges distincts.\n\nÉcris un **titre** de 80 signes maximum.","model":"Violences faites aux femmes : manifestations dans une trentaine de villes samedi","crit":["80 signes maximum","Le sujet (violences faites aux femmes) et le moment (samedi) sont clairs","Un verbe ou un fait précis, sans opinion","Pas d'information absente de la dépêche"]}
       ]
-    }
+    },
+    {"title": "⚡ Flash de 14 h", "icon": "⚡", "desc": "Mise à jour", "exercises": [{"t": "qcm", "q": "Dans quelle ville s'est tenu le banquet du « Canon français » visé par des manifestants ?", "c": ["Biarritz", "Bordeaux", "Nice", "Lille"], "a": 0, "x": "Le Monde, franceinfo, Libération et Ouest-France situent les heurts à Biarritz."}, {"t": "vf", "q": "Le banquet du « Canon français » est cofinancé par le milliardaire Pierre-Édouard Stérin.", "a": true, "x": "Le Monde et franceinfo le précisent."}, {"t": "input", "q": "Quel mot désigne le dispositif humain annoncé par les manifestants pour bloquer les convives ? (rempart h…)", "a": ["humain", "rempart humain"], "x": "Le Monde : les manifestants avaient annoncé un « rempart humain »."}, {"t": "qcm", "q": "Combien de migrants ont été retrouvés morts au large des Canaries, selon Le Monde et Libération ?", "c": ["14", "4", "40", "140"], "a": 0, "x": "Le Figaro précise « au moins 14 »."}, {"t": "vf", "q": "Les autorités ont décrété l'état d'urgence à El Hierro face à l'afflux de migrants.", "a": true, "x": "Libération le rapporte."}, {"t": "write", "max": 80, "q": "🏷️ Titre", "src": "Dépêche :\n\nAu moins 14 migrants ont été retrouvés morts au large des Canaries après le naufrage d'une embarcation, vendredi 27 novembre, près de l'île d'El Hierro, en Espagne, à la veille des élections générales.\n\nÉcris un **titre** de 80 signes maximum.", "model": "Canaries : au moins 14 migrants retrouvés morts au large d'El Hierro", "crit": ["80 signes maximum", "Le nombre et le lieu sont clairs", "Un fait précis, sans opinion", "Pas d'information absente de la dépêche"]}]}
   ],
-  "updates": [{ "at": "11:00", "stories": [10, 11] }]
+  "updates": [{ "at": "11:00", "stories": [10, 11] }, { "at": "14:00", "stories": [12, 13] }]
 };
