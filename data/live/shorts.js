@@ -1,12 +1,12 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-11-29T13:57:13.996Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-11-29T21:37:19.574Z' }, /*DATA*/{
  "date": "2026-11-29",
  "videos": [
   {
-   "id": "mTaeu2obcm4",
-   "source": "France Inter",
-   "title": "Espagne : l'extrême droite au pouvoir pour la première fois depuis Franco ?",
-   "published": "2026-11-29T12:30:16+00:00",
+   "id": "KVmps9cgzSA",
+   "source": "Libération",
+   "title": "Élections législatives en Espagne : pourquoi le pays vit un moment charnière",
+   "published": "2026-11-29T18:42:09+00:00",
    "story": 0,
    "curated": false
   },
@@ -14,7 +14,7 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-11-29T13:57:13.996Z' }, /*DAT
    "id": "6DV5BTUkWS8",
    "source": "franceinfo",
    "title": "Banquet du Canon français à Biarritz: des blessés lors d'affrontements",
-   "published": "2026-11-28T17:59:39+00:00",
+   "published": null,
    "story": 4,
    "curated": true
   },
@@ -43,14 +43,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-11-29T13:57:13.996Z' }, /*DAT
    "curated": true
   },
   {
-   "id": "zB-NDhXIiq8",
-   "source": "France Inter",
-   "title": "Présidentielle : un candidat unique pour le bloc central, mauvaise idée ?",
-   "published": "2026-11-28T20:00:31+00:00",
-   "story": 9,
-   "curated": false
-  },
-  {
    "id": "WmGUw59ize8",
    "source": "euronews",
    "title": "Albanie : manifestations à Tirana pour la démission de Rama, heurts avec la police",
@@ -67,18 +59,242 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-11-29T13:57:13.996Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "5Q0VypQzQs0",
+   "id": "qxwY95nVM-M",
    "source": "franceinfo",
-   "title": "Une péniche heurte un pont sur la Seine, à Paris",
-   "published": "2026-11-29T13:35:20+00:00",
+   "title": "47 ans après sa mort, le corps de Robert Boulin a été exhumé",
+   "published": "2026-11-29T16:00:58+00:00",
+   "story": 13,
+   "curated": false
+  },
+  {
+   "id": "uEH6ivIOZe0",
+   "source": "euronews",
+   "title": "Rodrigo Duterte devant la CPI pour crimes contre l'humanité",
+   "published": "2026-11-29T17:16:14+00:00",
+   "story": 15,
+   "curated": false
+  },
+  {
+   "id": "C2kngsQFn9E",
+   "source": "franceinfo",
+   "title": "La plateforme Tidal va supprimer plus de 27 millions de morceaux générés par IA",
+   "published": "2026-11-29T21:00:51+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "bLzzPWOI_Qc",
-   "source": "HugoDécrypte",
-   "title": "Un séisme, avec plusieurs répliques, a frappé la région de Los Angeles ce samedi.",
-   "published": "2026-11-29T13:30:21+00:00",
+   "id": "b4ItDCRBESI",
+   "source": "TF1 INFO",
+   "title": "⚖️ 36 victimes, 15 ans d'abus se*uels : un instituteur devant la justice à Bordeaux",
+   "published": "2026-11-29T21:00:19+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "8UtFomC7YF8",
+   "source": "France Inter",
+   "title": "Apprendre le consentement aux enfants : le message d’Agathe Sorlet",
+   "published": "2026-11-29T21:00:14+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "gUDAFa00pg8",
+   "source": "TF1 INFO",
+   "title": "😨 Un tremblement de terre de magnitude 5 sème la terreur dans la région de Los Angeles",
+   "published": "2026-11-29T20:44:54+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "psfXTajW3gM",
+   "source": "Brut",
+   "title": "On a testé la VAR.",
+   "published": "2026-11-29T20:31:51+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "HrkkLnysbgQ",
+   "source": "franceinfo",
+   "title": "Chamonix : deux cambrioleurs trahis par leurs traces dans la neige",
+   "published": "2026-11-29T20:18:42+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "xG1rb1LcMD8",
+   "source": "Brut",
+   "title": "Une danoise de 112 ans rattrapée par son passé nazi, alors qu’elle allait lancer une télé-réalité.",
+   "published": "2026-11-29T19:00:45+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "uW0sSWPKEuc",
+   "source": "TV5MONDE Info",
+   "title": "Soudan du Sud : 15 ans après l'indépendance, le défi des urnes",
+   "published": "2026-11-29T19:00:39+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "BTNeJOG7WpI",
+   "source": "France Inter",
+   "title": "Une nouvelle forme de nostalgie pour Moha MMZ",
+   "published": "2026-11-29T19:00:15+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "rTNwDaWs0fY",
+   "source": "TF1 INFO",
+   "title": "Notre reporter à la frontière russo-estonienne, à quelques heures de sa fermeture",
+   "published": "2026-11-29T18:50:59+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "0TDD4LVUgkQ",
+   "source": "franceinfo",
+   "title": "Chili: 14 sportifs français arrêtés pour intrusion sur un site protégé",
+   "published": "2026-11-29T18:45:14+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "w7ga2ZUJ4Es",
+   "source": "France Inter",
+   "title": "Bonheur : et si l'illusion était nécessaire pour affronter le monde ?",
+   "published": "2026-11-29T17:30:24+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "RrEM6ZX4-B8",
+   "source": "France Culture",
+   "title": "Contraception : pourquoi l'usage de la pilule baisse ?",
+   "published": "2026-11-29T17:30:09+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Cy1zUPZtU10",
+   "source": "Le Parisien",
+   "title": "Le geste devenu viral a changé la vie de ce Pakistanais",
+   "published": "2026-11-29T17:03:44+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Qpbuf_YZzW0",
+   "source": "Le Monde",
+   "title": "Airbnb : on a compté les annonces illégales à Paris",
+   "published": "2026-11-29T17:00:56+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "2CC83I-MY9s",
+   "source": "France Inter",
+   "title": "Marina Abramović livrée au public pendant six heures : le récit de la bascule",
+   "published": "2026-11-29T17:00:33+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "tOug-99etvo",
+   "source": "franceinfo",
+   "title": "Comment reconnaître un sondage fiable ?",
+   "published": "2026-11-29T17:00:32+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "eHhusaf5De0",
+   "source": "euronews",
+   "title": "Les Suisses approuvent par referendum la facilitation des exportations d'armes",
+   "published": "2026-11-29T16:50:25+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "q1PcGAc_c7Y",
+   "source": "France Inter",
+   "title": "Récession : “La France a le bonnet d’âne de l’Europe” pour Thierry Breton",
+   "published": "2026-11-29T16:30:24+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "X_uU5QXlOZw",
+   "source": "TF1 INFO",
+   "title": "🛒 INFO/INFOX : les balances des supermarchés trompent-elles les consommateurs ?",
+   "published": "2026-11-29T16:17:16+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "oExzS1ittsY",
+   "source": "Brut",
+   "title": "Il fume, boit, parie... et gagne des tournois de golf",
+   "published": "2026-11-29T16:01:41+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "GPXTPzZ7frY",
+   "source": "TV5MONDE Info",
+   "title": "Intelligence artificielle: un nouvel outil pour tout pirater?",
+   "published": "2026-11-29T16:00:12+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "AQK-1rErkg4",
+   "source": "Le Parisien",
+   "title": "James, l'enfant de 2 ans qui vit dans le Cirque du Soleil",
+   "published": "2026-11-29T15:33:45+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "FwIVl_mbVi4",
+   "source": "TF1 INFO",
+   "title": "Une péniche percute un pont en plein Paris et manque de couler",
+   "published": "2026-11-29T15:15:12+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "oFVcyE6p7DU",
+   "source": "franceinfo",
+   "title": "🌎 L’humanité face à 17 menaces existentielles",
+   "published": "2026-11-29T15:00:13+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "pikAxPXrI5M",
+   "source": "euronews",
+   "title": "Espagne : législatives dominées par les questions du logement, les conservateurs favoris des...",
+   "published": "2026-11-29T14:41:44+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "kezUgyitbKU",
+   "source": "Brut",
+   "title": "Jean-Marc Jancovici : pourquoi il est critique vis-à-vis du monde personnel politique",
+   "published": "2026-11-29T14:00:53+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "L79dJ0FU4vc",
+   "source": "France Inter",
+   "title": "Pourquoi une dépense inutile à 5 euros par mois ne sera jamais supprimée",
+   "published": "2026-11-29T14:00:19+00:00",
    "story": null,
    "curated": false
   },
@@ -103,222 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-11-29T13:57:13.996Z' }, /*DAT
    "source": "franceinfo",
    "title": "Au Pakistan, il rattrape une balle de cricket d'une seule main à moto",
    "published": "2026-11-29T12:11:49+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "PzBt6UcBgEo",
-   "source": "TV5MONDE Info",
-   "title": "Guerre en Ukraine : L'Estonie va fermer sa frontière avec la Russie",
-   "published": "2026-11-29T12:00:38+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "BUtODK-sNz0",
-   "source": "franceinfo",
-   "title": "Espagne, des salariés contraint à vivre en caravane",
-   "published": "2026-11-29T12:00:28+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "TlTJJa4kP8Q",
-   "source": "France Inter",
-   "title": "Pour Thomas Pesquet, le retour sur Terre est \"un peu comme le retour de colonie de vacances\"",
-   "published": "2026-11-29T12:00:28+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "cTIpwMn0p6w",
-   "source": "euronews",
-   "title": "Des dizaines de milliers de Géorgiens à Tbilissi pour réclamer le retour sur la voie de l’UE",
-   "published": "2026-11-29T11:34:29+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "gZUYTRRxK0k",
-   "source": "France Inter",
-   "title": "Affaires sensibles - Le combat du siècle de Mohamed Ali",
-   "published": "2026-11-29T11:30:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "9Dk60EUyK28",
-   "source": "franceinfo",
-   "title": "Alexis Corbière : \"Trêve générale jusqu’à la victoire totale\"",
-   "published": "2026-11-29T11:01:32+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ZkGlofuM2U4",
-   "source": "TF1 INFO",
-   "title": "Saisie record : 900 000 € de protoxyde d’azote découverts dans un box en Seine-Saint-Denis",
-   "published": "2026-11-29T11:00:32+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "CSaNJBi4iqE",
-   "source": "France Inter",
-   "title": "Lilia Hassaine : \"Partir, c'est aussi courir un risque\"",
-   "published": "2026-11-29T11:00:06+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "cp445WKIGeI",
-   "source": "RFI",
-   "title": "Comment un féminicide a contribué à réformer la justice belge ?",
-   "published": "2026-11-29T11:00:00+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "04Zwd48AHtw",
-   "source": "Brut",
-   "title": "Nadal : les \"si\" une manière de se trouver des excuses ?",
-   "published": "2026-11-29T09:31:28+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "j4DRdAMC7II",
-   "source": "France Inter",
-   "title": "Amélie Nothomb se réveille à 4h du matin pour écrire",
-   "published": "2026-11-29T09:30:14+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "FnS_Zp0mXqM",
-   "source": "franceinfo",
-   "title": "The Body sur Netflix : du blasphème ?",
-   "published": "2026-11-29T09:01:01+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "q-MRcgMWn6w",
-   "source": "France Inter",
-   "title": "Camille Lorente explique aux enfants comment être de droite",
-   "published": "2026-11-29T09:00:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "974rJ_XYLWQ",
-   "source": "TF1 INFO",
-   "title": "Black Friday : attention à ces faux sites qui cherchent à vous arnaquer",
-   "published": "2026-11-29T09:00:30+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Btxfi5dHCVg",
-   "source": "HugoDécrypte",
-   "title": "Ce cratère géant pourrait un jour aider à sauver la Terre d’un astéroïde",
-   "published": "2026-11-29T09:00:27+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "SA39ksWnS6g",
-   "source": "franceinfo",
-   "title": "Mutilé par un tir de mortier",
-   "published": "2026-11-29T09:00:20+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "AvAZVWY3B-c",
-   "source": "AFP",
-   "title": "Le documentaire \"Inside Gaza\" dans la course aux oscars",
-   "published": "2026-11-29T08:01:45+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "7gKqINFRxD0",
-   "source": "France 24",
-   "title": "Madi, l'art de raconter son vécu",
-   "published": "2026-11-29T08:00:20+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "9NDFH9Rzi9k",
-   "source": "France Culture",
-   "title": "Qu'est-ce que \"le racisme systémique\" ?",
-   "published": "2026-11-29T06:00:27+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "EBxuRrfIvho",
-   "source": "TV5MONDE Info",
-   "title": "Haïti: Dessalines, le héros de l'indépendance",
-   "published": "2026-11-29T06:00:00+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "pv2VqSw7kSU",
-   "source": "franceinfo",
-   "title": "Dans la jungle, tous les tigres sont verts",
-   "published": "2026-11-29T05:00:52+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "OwFg0bI6FB8",
-   "source": "TF1 INFO",
-   "title": "Tempête aux États-Unis : de nombreux Américains privés d'électricité pour Thanksgiving",
-   "published": "2026-11-28T21:08:17+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "wokGj7RVQaM",
-   "source": "franceinfo",
-   "title": "Des tags \"stop maison moche\" en Bretagne",
-   "published": "2026-11-28T21:01:20+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "xQt2dFpbb1s",
-   "source": "France Inter",
-   "title": "Fabrice Luchini sur son travail pour reprendre Baudelaire",
-   "published": "2026-11-28T21:00:32+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "FW7VPmtUBcs",
-   "source": "Brut",
-   "title": "Voici comment fonctionne la VAR.",
-   "published": "2026-11-28T19:31:49+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "9z-E83uHzHY",
-   "source": "France Inter",
-   "title": "Montres déconseillées pour diagnostiquer l'hypertension artérielles",
-   "published": "2026-11-28T19:30:03+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Zhd2bVvB81g",
-   "source": "franceinfo",
-   "title": "Enriqué, invité du Monde d'Élodie",
-   "published": "2026-11-28T19:01:19+00:00",
    "story": null,
    "curated": false
   }
