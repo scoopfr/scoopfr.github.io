@@ -1,4 +1,4 @@
-/* Scoop — édition du 2026-11-29 (édition du matin) */
+/* Scoop — édition du 2026-11-29 (mise à jour de secours sans IA) */
 window.SCOOP_DAYS = window.SCOOP_DAYS || {};
 window.SCOOP_DAYS['2026-11-29'] = {
   "date": "2026-11-29",
@@ -65,22 +65,40 @@ window.SCOOP_DAYS['2026-11-29'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/11/29/elections-parlementaires-en-espagne-le-risque-d-une-entree-de-l-extreme-droite-au-gouvernement_6816223_3210.html", titre: 'Elections parlementaires en Espagne : le risque d’une entrée de l’extrême droite au gouvernement', extrait: 'Les Espagnols sont appelés à voter dimanche 29 novembre pour renouveler les deux chambres du Parlement, au terme d’une campagne particulièrement tendue. Un scrutin aux allures de référendum sur l’avenir du socialiste Pedro Sanchez comme pre...' },
+          "url": "https://www.lemonde.fr/international/article/2026/11/29/elections-parlementaires-en-espagne-le-risque-d-une-entree-de-l-extreme-droite-au-gouvernement_6816223_3210.html",
+          "titre": "Elections parlementaires en Espagne : le risque d’une entrée de l’extrême droite au gouvernement",
+          "extrait": "Les Espagnols sont appelés à voter dimanche 29 novembre pour renouveler les deux chambres du Parlement, au terme d’une campagne particulièrement tendue. Un scrutin aux allures de référendum sur l’avenir du socialiste Pedro Sanchez comme pre..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261128-%C3%A9lections-l%C3%A9gislatives-en-espagne-nous-pouvons-les-qualifier-d-historiques", titre: 'Élections législatives en Espagne: «Nous pouvons les qualifier d\'historiques»', extrait: 'À moins de 24 heures des élections législatives, l’Espagne se trouve à un tournant politique. Après huit années au pouvoir, Pedro Sanchez joue son avenir dans un scrutin marqué par la crise du logement, la hausse du coût de la vie et la pro...' },
+          "url": "https://www.rfi.fr/fr/europe/20261128-%C3%A9lections-l%C3%A9gislatives-en-espagne-nous-pouvons-les-qualifier-d-historiques",
+          "titre": "Élections législatives en Espagne: «Nous pouvons les qualifier d'historiques»",
+          "extrait": "À moins de 24 heures des élections législatives, l’Espagne se trouve à un tournant politique. Après huit années au pouvoir, Pedro Sanchez joue son avenir dans un scrutin marqué par la crise du logement, la hausse du coût de la vie et la pro..."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/11/28/lespagne-a-la-veille-delections-decisives-feijoo-a-ceuta-sanchez-en-famille", titre: 'L\'Espagne à la veille d’élections décisives : Feijóo à Ceuta, Sánchez en famille', extrait: 'Plus de 38,6 millions d\'Espagnols sont appelés aux urnes ce dimanche lors d\'élections qui pourraient ouvrir la voie à un changement de gouvernement ou prolonger l\'exécutif de Pedro Sánchez. Les candidats profitent de la journée de réflexion...' },
+          "url": "https://fr.euronews.com/2026/11/28/lespagne-a-la-veille-delections-decisives-feijoo-a-ceuta-sanchez-en-famille",
+          "titre": "L'Espagne à la veille d’élections décisives : Feijóo à Ceuta, Sánchez en famille",
+          "extrait": "Plus de 38,6 millions d'Espagnols sont appelés aux urnes ce dimanche lors d'élections qui pourraient ouvrir la voie à un changement de gouvernement ou prolonger l'exécutif de Pedro Sánchez. Les candidats profitent de la journée de réflexion..."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2303821/espagne-sanchez-elections-vox-extreme-droite", titre: 'Espagne : Sanchez dos au mur, droite et extrême droite aux portes du pouvoir', extrait: 'L\'extrême droite est aux portes de l’exécutif pour la première fois depuis la mort de Franco en 1975.' },
+          "url": "https://ici.radio-canada.ca/article/info/2303821/espagne-sanchez-elections-vox-extreme-droite",
+          "titre": "Espagne : Sanchez dos au mur, droite et extrême droite aux portes du pouvoir",
+          "extrait": "L'extrême droite est aux portes de l’exécutif pour la première fois depuis la mort de Franco en 1975."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss", titre: 'Spain votes as far right eyes first government role in half a century', extrait: 'Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern.' },
+          "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
+          "titre": "Spain votes as far right eyes first government role in half a century",
+          "extrait": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html", titre: 'Spain’s Far Right Could Break Through in Elections on Sunday: What to Know', extrait: 'After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.' }
+          "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+          "titre": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+          "extrait": "After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc."
+        }
       ]
     },
     {
@@ -92,22 +110,40 @@ window.SCOOP_DAYS['2026-11-29'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/11/28/israel-benyamin-netanyahou-propose-a-son-rival-gadi-eisenkot-d-etre-le-premier-a-exercer-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-a-direction-alternee_6816132_3210.html", titre: 'Israël : Le parti de Benyamin Nétanyahou annonce qu’il rencontrera Gadi Eisenkot dimanche matin pour des négociations', extrait: 'M. Eisenkot est chargé de former un gouvernement à la suite des législatives de la fin d’octobre, qui n’ont dégagé aucune majorité absolue, ni pour son camp ni pour celui du premier ministre sortant.' },
+          "url": "https://www.lemonde.fr/international/article/2026/11/28/israel-benyamin-netanyahou-propose-a-son-rival-gadi-eisenkot-d-etre-le-premier-a-exercer-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-a-direction-alternee_6816132_3210.html",
+          "titre": "Israël : Le parti de Benyamin Nétanyahou annonce qu’il rencontrera Gadi Eisenkot dimanche matin pour des négociations",
+          "extrait": "M. Eisenkot est chargé de former un gouvernement à la suite des législatives de la fin d’octobre, qui n’ont dégagé aucune majorité absolue, ni pour son camp ni pour celui du premier ministre sortant."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html#xtor=RSS-3-[lestitres]", titre: 'Benyamin Nétanyahou propose à Gadi Eisenkot d’être le premier à occuper le poste de Premier ministre en cas d’accord sur un cabinet dirigé par alternance', extrait: 'Gadi Eisenkot, qui n\'a pas réagi dans l\'immédiat à la proposition de Benyamin Nétanyahou, avait récemment affirmé qu\'il refusait de partager le pouvoir avec son rival.' },
+          "url": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html#xtor=RSS-3-[lestitres]",
+          "titre": "Benyamin Nétanyahou propose à Gadi Eisenkot d’être le premier à occuper le poste de Premier ministre en cas d’accord sur un cabinet dirigé par alternance",
+          "extrait": "Gadi Eisenkot, qui n'a pas réagi dans l'immédiat à la proposition de Benyamin Nétanyahou, avait récemment affirmé qu'il refusait de partager le pouvoir avec son rival."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/moyen-orient/20261128-isra%C3%ABl-benjamin-netanyahu-propose-rival-gadi-eisenkot-occupe-poste-premier-ministre-alternance", titre: 'Israël : Netanyahu propose que son rival Eisenkot occupe le poste de Premier ministre en alternance', extrait: 'Le chef du gouvernement israélien sortant, Benjamin Netanyahu, s\'est dit prêt samedi à exercer le poste de Premier ministre en alternance avec Gadi Eisenkot, souhaitant être le premier des deux à cette fonction en cas d\'accord. Le centriste...' },
+          "url": "https://www.france24.com/fr/moyen-orient/20261128-isra%C3%ABl-benjamin-netanyahu-propose-rival-gadi-eisenkot-occupe-poste-premier-ministre-alternance",
+          "titre": "Israël : Netanyahu propose que son rival Eisenkot occupe le poste de Premier ministre en alternance",
+          "extrait": "Le chef du gouvernement israélien sortant, Benjamin Netanyahu, s'est dit prêt samedi à exercer le poste de Premier ministre en alternance avec Gadi Eisenkot, souhaitant être le premier des deux à cette fonction en cas d'accord. Le centriste..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261128-isra%C3%ABl-eisenkot-invite-netanyahu-%C3%A0-entamer-de-nouvelles-n%C3%A9gociations-une-rencontre-attendue-dimanche", titre: 'Israël: Eisenkot invite Netanyahu à entamer de nouvelles négociations, une rencontre attendue dimanche', extrait: 'Le centriste chargé de former le prochain gouvernement israélien, Gadi Eisenkot, a invité samedi 28 novembre le Premier ministre sortant à entamer des négociations immédiates, après que Benyamin Netanyahu lui a proposé d\'être le premier à e...' },
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261128-isra%C3%ABl-eisenkot-invite-netanyahu-%C3%A0-entamer-de-nouvelles-n%C3%A9gociations-une-rencontre-attendue-dimanche",
+          "titre": "Israël: Eisenkot invite Netanyahu à entamer de nouvelles négociations, une rencontre attendue dimanche",
+          "extrait": "Le centriste chargé de former le prochain gouvernement israélien, Gadi Eisenkot, a invité samedi 28 novembre le Premier ministre sortant à entamer des négociations immédiates, après que Benyamin Netanyahu lui a proposé d'être le premier à e..."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2303767/israel-rotation-netanyahou-premier-ministre-eisenkot", titre: 'Israël : Eisenkot doit rencontrer Nétanyahou dimanche matin pour des négociations', extrait: 'Gadi Eisenkot a été chargé de former le prochain gouvernement à l’issue des législatives du 27 octobre.' },
+          "url": "https://ici.radio-canada.ca/article/info/2303767/israel-rotation-netanyahou-premier-ministre-eisenkot",
+          "titre": "Israël : Eisenkot doit rencontrer Nétanyahou dimanche matin pour des négociations",
+          "extrait": "Gadi Eisenkot a été chargé de former le prochain gouvernement à l’issue des législatives du 27 octobre."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html", titre: 'Netanyahu, Under Pressure, Offers Rival Lead in Unity Government', extrait: 'Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.' }
+          "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+          "titre": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+          "extrait": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together."
+        }
       ]
     },
     {
@@ -119,19 +155,34 @@ window.SCOOP_DAYS['2026-11-29'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/11/28/palestine-huit-pays-dont-la-france-et-le-royaume-uni-appellent-a-l-organisation-d-elections-presidentielle-et-legislatives-au-premier-trimestre-2027_6816138_3210.html", titre: 'Palestine : huit pays, dont la France et le Royaume-Uni, appellent à l’organisation d’élections présidentielle et législatives « au premier trimestre 2027 »', extrait: '« La tenue d’élections libres et transparentes est indispensable pour préserver les principes démocratiques », écrivent ces pays dans une déclaration conjointe. Les dernières législatives en Palestine remontent à 2006, lors desquelles le Ha...' },
+          "url": "https://www.lemonde.fr/international/article/2026/11/28/palestine-huit-pays-dont-la-france-et-le-royaume-uni-appellent-a-l-organisation-d-elections-presidentielle-et-legislatives-au-premier-trimestre-2027_6816138_3210.html",
+          "titre": "Palestine : huit pays, dont la France et le Royaume-Uni, appellent à l’organisation d’élections présidentielle et législatives « au premier trimestre 2027 »",
+          "extrait": "« La tenue d’élections libres et transparentes est indispensable pour préserver les principes démocratiques », écrivent ces pays dans une déclaration conjointe. Les dernières législatives en Palestine remontent à 2006, lors desquelles le Ha..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/palestine/huit-pays-dont-la-france-appellent-a-des-elections-en-palestine-au-premier-trimestre-2027_8305002.html#xtor=RSS-3-[lestitres]", titre: 'Huit pays, dont la France, appellent à des élections en Palestine "au premier trimestre 2027"', extrait: 'Le président palestinien Mahmoud Abbas a décidé en octobre de reporter les élections législatives en raison des "obstacles" dressés, selon lui, par Israël ainsi que de la "nécessité de créer des conditions politiques, sécuritaires et concrè...' },
+          "url": "https://www.franceinfo.fr/monde/palestine/huit-pays-dont-la-france-appellent-a-des-elections-en-palestine-au-premier-trimestre-2027_8305002.html#xtor=RSS-3-[lestitres]",
+          "titre": "Huit pays, dont la France, appellent à des élections en Palestine \"au premier trimestre 2027\"",
+          "extrait": "Le président palestinien Mahmoud Abbas a décidé en octobre de reporter les élections législatives en raison des \"obstacles\" dressés, selon lui, par Israël ainsi que de la \"nécessité de créer des conditions politiques, sécuritaires et concrè..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/moyen-orient/20261128-france-huit-pays-appellent-%C3%A9lections-l%C3%A9gislatives-pr%C3%A9sidentielle-palestine-d%C3%A9but-2027-mahmoud-abbas", titre: 'La France et sept autres pays appellent à des élections en Palestine début 2027', extrait: 'Huit pays, dont la France, ont demandé samedi à l\'Autorité palestinienne d\'organiser des élections législatives et présidentielle "au premier trimestre 2027". Ces élections devaient se tenir ce samedi, mais elles ont été reportées d\'un an p...' },
+          "url": "https://www.france24.com/fr/moyen-orient/20261128-france-huit-pays-appellent-%C3%A9lections-l%C3%A9gislatives-pr%C3%A9sidentielle-palestine-d%C3%A9but-2027-mahmoud-abbas",
+          "titre": "La France et sept autres pays appellent à des élections en Palestine début 2027",
+          "extrait": "Huit pays, dont la France, ont demandé samedi à l'Autorité palestinienne d'organiser des élections législatives et présidentielle \"au premier trimestre 2027\". Ces élections devaient se tenir ce samedi, mais elles ont été reportées d'un an p..."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2303810/election-palestine-mahmoud-abbas", titre: 'Huit pays, dont le Canada, appellent à des élections en Palestine d’ici le printemps', extrait: 'Le président palestinien, Mahmoud Abbas, a reporté les élections prévues en novembre 2026 à l\'automne 2027.' },
+          "url": "https://ici.radio-canada.ca/article/info/2303810/election-palestine-mahmoud-abbas",
+          "titre": "Huit pays, dont le Canada, appellent à des élections en Palestine d’ici le printemps",
+          "extrait": "Le président palestinien, Mahmoud Abbas, a reporté les élections prévues en novembre 2026 à l'automne 2027."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss", titre: 'Eight European countries call on Palestinian Authority to hold elections', extrait: 'The joint statement urges a vote in the first quarter of 2027, earlier than the September date set by Mahmoud Abbas.' }
+          "url": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss",
+          "titre": "Eight European countries call on Palestinian Authority to hold elections",
+          "extrait": "The joint statement urges a vote in the first quarter of 2027, earlier than the September date set by Mahmoud Abbas."
+        }
       ]
     },
     {
@@ -143,19 +194,34 @@ window.SCOOP_DAYS['2026-11-29'] = {
       "sources": [
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/asie-pacifique/20261128-%C3%A9lections-locales-%C3%A0-ta%C3%AFwan-le-kuomintang-conserve-la-mairie-de-taipei", titre: 'Élections locales à Taïwan: le Kuomintang conserve la mairie de Taipei', extrait: 'Le Kuomintang (KMT), le parti le plus ancien de Taïwan, favorable à des liens plus étroits avec la Chine, a conservé la mairie de la capitale Taipei, une victoire symbolique au soir des élections locales qui se sont déroulées dans l\'île rev...' },
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261128-%C3%A9lections-locales-%C3%A0-ta%C3%AFwan-le-kuomintang-conserve-la-mairie-de-taipei",
+          "titre": "Élections locales à Taïwan: le Kuomintang conserve la mairie de Taipei",
+          "extrait": "Le Kuomintang (KMT), le parti le plus ancien de Taïwan, favorable à des liens plus étroits avec la Chine, a conservé la mairie de la capitale Taipei, une victoire symbolique au soir des élections locales qui se sont déroulées dans l'île rev..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/asie-pacifique/a-taiwan-les-pro-pekin-conservent-la-mairie-de-taipei-20261128_7SGF3HAFINDA3NQNJRS64L64BM/", titre: 'A Taiwan, les pro-Pékin conservent la mairie de Taipei', extrait: 'Dans la capitale de l’île, Taipei, le Kuomintang a conservé le contrôle de la mairie face à un jeune novice en politique qui figure sur la liste noire chinoise des indépendantistes.' },
+          "url": "https://www.liberation.fr/international/asie-pacifique/a-taiwan-les-pro-pekin-conservent-la-mairie-de-taipei-20261128_7SGF3HAFINDA3NQNJRS64L64BM/",
+          "titre": "A Taiwan, les pro-Pékin conservent la mairie de Taipei",
+          "extrait": "Dans la capitale de l’île, Taipei, le Kuomintang a conservé le contrôle de la mairie face à un jeune novice en politique qui figure sur la liste noire chinoise des indépendantistes."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss", titre: 'Taiwan\'s opposition fends off Beijing critic to hold Taipei mayoralty', extrait: 'But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.' },
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+          "titre": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+          "extrait": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition."
+        },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china", titre: '‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade', extrait: 'DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections , doubling the number of constituencies it controls, in ...' },
+          "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+          "titre": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+          "extrait": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing Taiwan’s ruling party secured its best result in a decade in Saturday’s local elections , doubling the number of constituencies it controls, in ..."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html", titre: 'A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election', extrait: 'The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory.' }
+          "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+          "titre": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
+          "extrait": "The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory."
+        }
       ]
     },
     {
@@ -167,13 +233,22 @@ window.SCOOP_DAYS['2026-11-29'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/11/28/a-un-banquet-du-canon-francais-a-biarritz-des-manifestants-bloquent-les-participants-des-policiers-blesses_6816103_3225.html", titre: 'A un banquet du Canon français, à Biarritz, des manifestants bloquent les participants ; des policiers blessés', extrait: 'Un rassemblement contre cet événement cofinancé par le milliardaire Pierre-Edouard Stérin a tourné à l’affrontement entre les manifestants qui avaient annoncé un « rempart humain » pour empêcher les participants de rejoindre le site et les ...' },
+          "url": "https://www.lemonde.fr/societe/article/2026/11/28/a-un-banquet-du-canon-francais-a-biarritz-des-manifestants-bloquent-les-participants-des-policiers-blesses_6816103_3225.html",
+          "titre": "A un banquet du Canon français, à Biarritz, des manifestants bloquent les participants ; des policiers blessés",
+          "extrait": "Un rassemblement contre cet événement cofinancé par le milliardaire Pierre-Edouard Stérin a tourné à l’affrontement entre les manifestants qui avaient annoncé un « rempart humain » pour empêcher les participants de rejoindre le site et les ..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/faits-divers/banquet-du-canon-francais-a-biarritz-au-moins-8-policiers-blesses-dont-un-par-arme-blanche-20261128", titre: 'Manifestations contre le «Canon français» à Biarritz : des policiers blessés, Laurent Nuñez condamne la «violence extrême» de certains protestataires', extrait: 'Les forces de l’ordre ont fait usage de lacrymogènes ce samedi à l’encontre des opposants au banquet, dont certains, masqués et cagoulés, ont riposté avec des tirs tendus de mortiers d’artifice.' },
+          "url": "https://www.lefigaro.fr/faits-divers/banquet-du-canon-francais-a-biarritz-au-moins-8-policiers-blesses-dont-un-par-arme-blanche-20261128",
+          "titre": "Manifestations contre le «Canon français» à Biarritz : des policiers blessés, Laurent Nuñez condamne la «violence extrême» de certains protestataires",
+          "extrait": "Les forces de l’ordre ont fait usage de lacrymogènes ce samedi à l’encontre des opposants au banquet, dont certains, masqués et cagoulés, ont riposté avec des tirs tendus de mortiers d’artifice."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/societe/heurts-entre-opposants-et-participants-a-un-banquet-du-canon-francais-a-biarritz-20261128_ESH6BA55X5HO7KCP3AEJNJWEAU/", titre: 'Heurts entre opposants et participants à un banquet du «Canon français» à Biarritz, plusieurs blessés dont un policier', extrait: 'Des syndicats, collectifs, partis politiques ou associations avaient appelé à la mobilisation pour empêcher la tenue de la manifestation, cofinancée par le milliardaire ultraconservateur Pierre-Édouard Stérin.' }
+          "url": "https://www.liberation.fr/societe/heurts-entre-opposants-et-participants-a-un-banquet-du-canon-francais-a-biarritz-20261128_ESH6BA55X5HO7KCP3AEJNJWEAU/",
+          "titre": "Heurts entre opposants et participants à un banquet du «Canon français» à Biarritz, plusieurs blessés dont un policier",
+          "extrait": "Des syndicats, collectifs, partis politiques ou associations avaient appelé à la mobilisation pour empêcher la tenue de la manifestation, cofinancée par le milliardaire ultraconservateur Pierre-Édouard Stérin."
+        }
       ]
     },
     {
@@ -185,14 +260,20 @@ window.SCOOP_DAYS['2026-11-29'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html#xtor=RSS-3-[lestitres]", titre: 'Manifestations : quelque 44 500 personnes ont défilé contre les violences faites aux femmes et la vie chère, selon le ministère de l\'Intérieur', extrait: 'Les deux manifestations organisées à Paris, à l\'appel des associations féministes auxquelles se sont joints des syndicats, des organisations de jeunesse et des gilets jaunes, ont réuni 12 500 personnes, a annoncé la préfecture de police.' },
+          "url": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html#xtor=RSS-3-[lestitres]",
+          "titre": "Manifestations : quelque 44 500 personnes ont défilé contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur",
+          "extrait": "Les deux manifestations organisées à Paris, à l'appel des associations féministes auxquelles se sont joints des syndicats, des organisations de jeunesse et des gilets jaunes, ont réuni 12 500 personnes, a annoncé la préfecture de police."
+        },
         {
           "name": "Le Temps (Suisse)",
           "url": "https://www.letemps.ch/monde/france/quelque-44-500-personnes-ont-manifeste-contre-les-violences-faites-aux-femmes-en-france"
         },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2303781/france-manifestations-violences-femmes", titre: 'Manifestations en France contre les violences faites aux femmes', extrait: 'Des manifestations étaient prévues dans plus d\'une trentaine de villes du pays.' }
+          "url": "https://ici.radio-canada.ca/article/info/2303781/france-manifestations-violences-femmes",
+          "titre": "Manifestations en France contre les violences faites aux femmes",
+          "extrait": "Des manifestations étaient prévues dans plus d'une trentaine de villes du pays."
+        }
       ]
     },
     {
@@ -204,10 +285,16 @@ window.SCOOP_DAYS['2026-11-29'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/11/27/journalistes-et-secret-de-l-instruction-comprendre-ce-que-dit-le-droit-apres-les-declarations-de-marine-le-pen_6815927_3224.html", titre: 'Journalistes et secret de l’instruction : comprendre ce que dit le droit après les déclarations de Marine Le Pen', extrait: 'La candidate du Rassemblement national à l’élection présidentielle veut « aggraver les peines qui existent » lorsqu’un journaliste est condamné pour recel de violation du secret de l’instruction.' },
+          "url": "https://www.lemonde.fr/societe/article/2026/11/27/journalistes-et-secret-de-l-instruction-comprendre-ce-que-dit-le-droit-apres-les-declarations-de-marine-le-pen_6815927_3224.html",
+          "titre": "Journalistes et secret de l’instruction : comprendre ce que dit le droit après les déclarations de Marine Le Pen",
+          "extrait": "La candidate du Rassemblement national à l’élection présidentielle veut « aggraver les peines qui existent » lorsqu’un journaliste est condamné pour recel de violation du secret de l’instruction."
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/politique/281126/ciblage-des-associations-et-attaque-des-journalistes-marine-le-pen-tombe-le-masque", titre: 'Ciblage des associations et attaque des journalistes: Marine Le Pen tombe le masque', extrait: 'Cerné par les révélations de la presse et les procédures judiciaires mais persuadé que sa victoire en 2027 est inéluctable, le parti d’extrême droite attaque de plus en plus ouvertement les contre-pouvoirs qui pourraient entraver l’applicat...' }
+          "url": "https://www.mediapart.fr/journal/politique/281126/ciblage-des-associations-et-attaque-des-journalistes-marine-le-pen-tombe-le-masque",
+          "titre": "Ciblage des associations et attaque des journalistes: Marine Le Pen tombe le masque",
+          "extrait": "Cerné par les révélations de la presse et les procédures judiciaires mais persuadé que sa victoire en 2027 est inéluctable, le parti d’extrême droite attaque de plus en plus ouvertement les contre-pouvoirs qui pourraient entraver l’applicat..."
+        }
       ]
     },
     {
@@ -219,20 +306,32 @@ window.SCOOP_DAYS['2026-11-29'] = {
       "sources": [
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/moyen-orient/deux-employes-de-medecins-sans-frontieres-tues-par-larmee-israelienne-a-gaza-20261128_N7BPZZ3ARREATDRI3EFK6JR6LA/", titre: 'Deux employés de Médecins sans frontières tués par l’armée israélienne à Gaza', extrait: 'L’organisme humanitaire s’est dit ce samedi 28 novembre «bouleversé par le meurtre» de deux gardiens d’une clinique dans la ville de Gaza. Tsahal a confirmé la frappe mais a affirmé qu’il s’agissait de «terroristes» du Hamas.' },
+          "url": "https://www.liberation.fr/international/moyen-orient/deux-employes-de-medecins-sans-frontieres-tues-par-larmee-israelienne-a-gaza-20261128_N7BPZZ3ARREATDRI3EFK6JR6LA/",
+          "titre": "Deux employés de Médecins sans frontières tués par l’armée israélienne à Gaza",
+          "extrait": "L’organisme humanitaire s’est dit ce samedi 28 novembre «bouleversé par le meurtre» de deux gardiens d’une clinique dans la ville de Gaza. Tsahal a confirmé la frappe mais a affirmé qu’il s’agissait de «terroristes» du Hamas."
+        },
         {
           "name": "AFP (via Le Figaro)",
           "url": "https://www.lefigaro.fr/international/gaza-deux-employes-de-msf-tues-par-une-frappe-israelienne-20261129"
         },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss", titre: 'Two staff killed in Israeli strike on Gaza medical clinic, MSF says', extrait: 'The Israeli military says it targeted "Hamas terrorists" in the strike which has been condemned by the World Health Organization.' },
+          "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+          "titre": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+          "extrait": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html", titre: 'Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says', extrait: 'The aid group condemned the attack on a medical facility, which Israel said was a targeted strike that killed security guards it called Hamas operatives.' },
+          "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+          "titre": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+          "extrait": "The aid group condemned the attack on a medical facility, which Israel said was a targeted strike that killed security guards it called Hamas operatives."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261128-mort-de-deux-employ%C3%A9s-de-msf-%C3%A0-gaza-la-pr%C3%A9sidente-de-msf-france-r%C3%A9agit-sur-france-24", titre: 'Mort de deux employés de MSF à Gaza : la présidente de MSF France réagit sur France 24', extrait: 'A Gaza deux employés de l\'ONG Médecins sans frontières ont été tués vendredi dans un bombardement. Israël les présente comme des "terroristes". La présidente de MSF France, Isabelle Defourny, réagit sur France 24.' }
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261128-mort-de-deux-employ%C3%A9s-de-msf-%C3%A0-gaza-la-pr%C3%A9sidente-de-msf-france-r%C3%A9agit-sur-france-24",
+          "titre": "Mort de deux employés de MSF à Gaza : la présidente de MSF France réagit sur France 24",
+          "extrait": "A Gaza deux employés de l'ONG Médecins sans frontières ont été tués vendredi dans un bombardement. Israël les présente comme des \"terroristes\". La présidente de MSF France, Isabelle Defourny, réagit sur France 24."
+        }
       ]
     },
     {
@@ -244,13 +343,22 @@ window.SCOOP_DAYS['2026-11-29'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/11/28/le-costa-rica-s-aligne-sur-les-etats-unis-en-refoulant-la-rapporteuse-sur-la-palestine-francesca-albanese_6816149_3210.html", titre: 'Le Costa Rica s’aligne sur les Etats-Unis en refoulant la rapporteuse sur la Palestine Francesca Albanese', extrait: 'Attendue au Mexique samedi 28 novembre, la rapporteuse spéciale de l’ONU s’est vue interdire jeudi l’entrée dans ce pays d’Amérique centrale. Les Autorités mentionnent une « alerte » pour des liens avec « des actes terroristes ». Le pays es...' },
+          "url": "https://www.lemonde.fr/international/article/2026/11/28/le-costa-rica-s-aligne-sur-les-etats-unis-en-refoulant-la-rapporteuse-sur-la-palestine-francesca-albanese_6816149_3210.html",
+          "titre": "Le Costa Rica s’aligne sur les Etats-Unis en refoulant la rapporteuse sur la Palestine Francesca Albanese",
+          "extrait": "Attendue au Mexique samedi 28 novembre, la rapporteuse spéciale de l’ONU s’est vue interdire jeudi l’entrée dans ce pays d’Amérique centrale. Les Autorités mentionnent une « alerte » pour des liens avec « des actes terroristes ». Le pays es..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss", titre: 'Costa Rica bars UN Special Rapporteur from entering country for award', extrait: 'Francesca Albanese, an outspoken critic of Israel\'s conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.' },
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+          "titre": "Costa Rica bars UN Special Rapporteur from entering country for award",
+          "extrait": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport."
+        },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories", titre: 'Costa Rica bars UN rapporteur on Palestinian territories from entering the country', extrait: 'Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, e...' }
+          "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+          "titre": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+          "extrait": "Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’ Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, e..."
+        }
       ]
     },
     {
@@ -262,10 +370,16 @@ window.SCOOP_DAYS['2026-11-29'] = {
       "sources": [
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-jean-luc-melenchon-promet-de-ne-pas-aider-les-americains-a-faire-la-guerre-aux-chinois-20261128", titre: 'Présidentielle 2027 : Gabriel Attal affirme ne «pas du tout» envisager de retirer sa candidature', extrait: 'Lors de son déplacement à Verdun pour le grand débat des Gracques ce samedi, Gabriel Attal a de nouveau appelé à l’organisation d’une primaire afin de départager les candidats de la droite et du centre.' },
+          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-jean-luc-melenchon-promet-de-ne-pas-aider-les-americains-a-faire-la-guerre-aux-chinois-20261128",
+          "titre": "Présidentielle 2027 : Gabriel Attal affirme ne «pas du tout» envisager de retirer sa candidature",
+          "extrait": "Lors de son déplacement à Verdun pour le grand débat des Gracques ce samedi, Gabriel Attal a de nouveau appelé à l’organisation d’une primaire afin de départager les candidats de la droite et du centre."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/politique/4266540-20261129-presidentielle-2027-gabriel-attal-accuse-edouard-philippe-torpiller-primaire?at_medium=display&at_campaign=149", titre: 'Présidentielle 2027 : Gabriel Attal accuse Édouard Philippe de « torpiller » la primaire', extrait: 'Alors qu’Édouard Philippe s’oppose à une primaire de la droite et du centre, Gabriel Attal lui demande de proposer « une alternative » de départage' }
+          "url": "https://www.20minutes.fr/politique/4266540-20261129-presidentielle-2027-gabriel-attal-accuse-edouard-philippe-torpiller-primaire?at_medium=display&at_campaign=149",
+          "titre": "Présidentielle 2027 : Gabriel Attal accuse Édouard Philippe de « torpiller » la primaire",
+          "extrait": "Alors qu’Édouard Philippe s’oppose à une primaire de la droite et du centre, Gabriel Attal lui demande de proposer « une alternative » de départage"
+        }
       ]
     },
     {
@@ -277,16 +391,28 @@ window.SCOOP_DAYS['2026-11-29'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/politique/en-albanie-des-milliers-de-personnes-manifestent-contre-le-pouvoir-de-nouveaux-heurts-avec-la-police_8305065.html#xtor=RSS-3-[lestitres]", titre: 'En Albanie, des milliers de personnes manifestent contre le pouvoir, de nouveaux heurts avec la police', extrait: 'Des milliers de personnes se sont réunies, samedi, dans le centre de la capitale albanaise, répondant aux appels séparés d\'étudiants et des partis d\'opposition à une manifestation nationale.' },
+          "url": "https://www.franceinfo.fr/politique/en-albanie-des-milliers-de-personnes-manifestent-contre-le-pouvoir-de-nouveaux-heurts-avec-la-police_8305065.html#xtor=RSS-3-[lestitres]",
+          "titre": "En Albanie, des milliers de personnes manifestent contre le pouvoir, de nouveaux heurts avec la police",
+          "extrait": "Des milliers de personnes se sont réunies, samedi, dans le centre de la capitale albanaise, répondant aux appels séparés d'étudiants et des partis d'opposition à une manifestation nationale."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/11/28/albanie-manifestations-a-tirana-pour-la-demission-de-rama-heurts-avec-la-police", titre: 'Albanie : manifestations à Tirana pour la démission de Rama, heurts avec la police', extrait: 'Des manifestants ont affronté la police samedi à Tirana, où des milliers de personnes antigouvernementales ont réclamé la démission du Premier ministre Edi Rama.' },
+          "url": "https://fr.euronews.com/2026/11/28/albanie-manifestations-a-tirana-pour-la-demission-de-rama-heurts-avec-la-police",
+          "titre": "Albanie : manifestations à Tirana pour la démission de Rama, heurts avec la police",
+          "extrait": "Des manifestants ont affronté la police samedi à Tirana, où des milliers de personnes antigouvernementales ont réclamé la démission du Premier ministre Edi Rama."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss", titre: 'Police officer set on fire during Albania protests', extrait: 'Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police.' },
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+          "titre": "Police officer set on fire during Albania protests",
+          "extrait": "Student-led anti-government protests in Albania escalated into violence, with demonstrators clashing with police."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/10/17/world/europe/albania-protests-what-to-know.html", titre: 'Violent Protests in Albania: What to Know', extrait: 'Thousands have marched in student demonstrations over education, the cost of living, and a project linked to Jared Kushner, President Trump’s son-in-law.' }
+          "url": "https://www.nytimes.com/2026/10/17/world/europe/albania-protests-what-to-know.html",
+          "titre": "Violent Protests in Albania: What to Know",
+          "extrait": "Thousands have marched in student demonstrations over education, the cost of living, and a project linked to Jared Kushner, President Trump’s son-in-law."
+        }
       ]
     },
     {
@@ -298,16 +424,28 @@ window.SCOOP_DAYS['2026-11-29'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/11/29/mike-love-cofondateur-des-beach-boys-est-mort-a-l-age-de-85-ans_6816253_3246.html", titre: 'Mike Love, cofondateur des Beach Boys, est mort à l’âge de 85 ans', extrait: 'Visage emblématique du groupe de pop-rock américain pendant des décennies, ce natif de Los Angeles avait coécrit et interprété, comme chanteur principal, des classiques tels que « Surfin’ U.S.A. » et « California Girls ».' },
+          "url": "https://www.lemonde.fr/culture/article/2026/11/29/mike-love-cofondateur-des-beach-boys-est-mort-a-l-age-de-85-ans_6816253_3246.html",
+          "titre": "Mike Love, cofondateur des Beach Boys, est mort à l’âge de 85 ans",
+          "extrait": "Visage emblématique du groupe de pop-rock américain pendant des décennies, ce natif de Los Angeles avait coécrit et interprété, comme chanteur principal, des classiques tels que « Surfin’ U.S.A. » et « California Girls »."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/culture/musique/mike-love-chanteur-et-cofondateur-des-beach-boys-le-mythique-groupe-americain-est-mort-a-l-age-de-85-ans_8305428.html#xtor=RSS-3-[lestitres]", titre: 'Mike Love, chanteur et cofondateur des Beach Boys, le mythique groupe américain, est mort à l\'âge de 85 ans', extrait: 'Né le 15 mars 1941 à Los Angeles, il avait cofondé les Beach Boys en 1961 avec ses cousins Brian, Carl et Dennis Wilson, ainsi que leur ami Al Jardine.' },
+          "url": "https://www.franceinfo.fr/culture/musique/mike-love-chanteur-et-cofondateur-des-beach-boys-le-mythique-groupe-americain-est-mort-a-l-age-de-85-ans_8305428.html#xtor=RSS-3-[lestitres]",
+          "titre": "Mike Love, chanteur et cofondateur des Beach Boys, le mythique groupe américain, est mort à l'âge de 85 ans",
+          "extrait": "Né le 15 mars 1941 à Los Angeles, il avait cofondé les Beach Boys en 1961 avec ses cousins Brian, Carl et Dennis Wilson, ainsi que leur ami Al Jardine."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/culture/20261129-mike-love-cofondateur-des-beach-boys-est-mort-%C3%A0-85-ans", titre: 'Mike Love, cofondateur des Beach Boys, est mort à 85 ans', extrait: 'Il a popularisé la musique surf : le chanteur et cofondateur des Beach Boys, Mike Love, est mort à l\'âge de 85 ans, a annoncé son attachée de presse samedi.' },
+          "url": "https://www.france24.com/fr/culture/20261129-mike-love-cofondateur-des-beach-boys-est-mort-%C3%A0-85-ans",
+          "titre": "Mike Love, cofondateur des Beach Boys, est mort à 85 ans",
+          "extrait": "Il a popularisé la musique surf : le chanteur et cofondateur des Beach Boys, Mike Love, est mort à l'âge de 85 ans, a annoncé son attachée de presse samedi."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/culture/musique/mort-de-mike-love-cofondateur-des-beach-boys-a-85-ans-20261129_HMXYXWILDBDG3M2R2IDY4ZH4ZI/", titre: 'Mort de Mike Love, cofondateur des Beach Boys, à 85 ans', extrait: 'Il avait créé en 1961 avec avec ses cousins Brian, Carl et Dennis Wilson, ainsi que leur ami Al Jardine le groupe californien qui allait devenir culte au cours de la décennie.' }
+          "url": "https://www.liberation.fr/culture/musique/mort-de-mike-love-cofondateur-des-beach-boys-a-85-ans-20261129_HMXYXWILDBDG3M2R2IDY4ZH4ZI/",
+          "titre": "Mort de Mike Love, cofondateur des Beach Boys, à 85 ans",
+          "extrait": "Il avait créé en 1961 avec avec ses cousins Brian, Carl et Dennis Wilson, ainsi que leur ami Al Jardine le groupe californien qui allait devenir culte au cours de la décennie."
+        }
       ]
     },
     {
@@ -319,16 +457,28 @@ window.SCOOP_DAYS['2026-11-29'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/11/29/au-proces-d-emilie-konig-la-prison-m-a-beaucoup-aidee-je-me-sens-enfin-libre-interieurement_6816222_3224.html", titre: 'Au procès d’Emilie König : « La prison m’a beaucoup aidée, je me sens enfin libre intérieurement »', extrait: 'Au troisième jour de son procès, la plus médiatique des djihadistes françaises a été interrogée, samedi 28 novembre, sur les ressorts de sa haine et de sa violence. La question de ses nombreux traumatismes sexuels a traversé cette audience ...' },
+          "url": "https://www.lemonde.fr/societe/article/2026/11/29/au-proces-d-emilie-konig-la-prison-m-a-beaucoup-aidee-je-me-sens-enfin-libre-interieurement_6816222_3224.html",
+          "titre": "Au procès d’Emilie König : « La prison m’a beaucoup aidée, je me sens enfin libre intérieurement »",
+          "extrait": "Au troisième jour de son procès, la plus médiatique des djihadistes françaises a été interrogée, samedi 28 novembre, sur les ressorts de sa haine et de sa violence. La question de ses nombreux traumatismes sexuels a traversé cette audience ..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/la-honte-me-reste-dans-la-gorge-a-son-proces-la-revenante-emilie-konig-confrontee-a-ses-annees-de-radicalisation-islamiste-jusqu-au-jihad-en-syrie_8305146.html#xtor=RSS-3-[lestitres]", titre: '"La honte me reste dans la gorge" : à son procès, la "revenante" Emilie König confrontée à ses années de radicalisation et son passé de jihadiste en Syrie', extrait: 'Interrogée samedi pendant plus de cinq heures par le président de la cour d\'assises spéciale de Paris, l\'accusée de 41 ans, très émue, a dû remonter des années les plus sombres de sa vie. L\'ancienne propagandiste de l\'Etat islamique est jug...' },
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/la-honte-me-reste-dans-la-gorge-a-son-proces-la-revenante-emilie-konig-confrontee-a-ses-annees-de-radicalisation-islamiste-jusqu-au-jihad-en-syrie_8305146.html#xtor=RSS-3-[lestitres]",
+          "titre": "\"La honte me reste dans la gorge\" : à son procès, la \"revenante\" Emilie König confrontée à ses années de radicalisation et son passé de jihadiste en Syrie",
+          "extrait": "Interrogée samedi pendant plus de cinq heures par le président de la cour d'assises spéciale de Paris, l'accusée de 41 ans, très émue, a dû remonter des années les plus sombres de sa vie. L'ancienne propagandiste de l'Etat islamique est jug..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/france/20261129-a-son-proc%C3%A8s-le-r%C3%A9cit-chaotique-d-emilie-k%C3%B6nig-sur-son-parcours-jusqu-en-syrie", titre: 'À son procès, le récit chaotique d\'Emilie König sur son parcours jusqu\'en Syrie', extrait: 'Interrogée samedi pendant plus de cinq heures par le président de la cour d\'assises spéciale de Paris, la plus médiatique des jihadistes françaises, Emilie König, a dû raconter son parcours de ses années de radicalisation islamiste jusqu\'au...' },
+          "url": "https://www.france24.com/fr/france/20261129-a-son-proc%C3%A8s-le-r%C3%A9cit-chaotique-d-emilie-k%C3%B6nig-sur-son-parcours-jusqu-en-syrie",
+          "titre": "À son procès, le récit chaotique d'Emilie König sur son parcours jusqu'en Syrie",
+          "extrait": "Interrogée samedi pendant plus de cinq heures par le président de la cour d'assises spéciale de Paris, la plus médiatique des jihadistes françaises, Emilie König, a dû raconter son parcours de ses années de radicalisation islamiste jusqu'au..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/societe/police-justice/jai-ete-une-terroriste-au-proces-demilie-konig-la-violence-et-les-remords-de-laccusee-20261129_H5CSSEQHWNEZ7P7NTGS347MP3M/", titre: '«J’ai été une terroriste» : au procès d’Emilie König, la violence et les remords de l’accusée', extrait: 'La plus médiatique des revenantes de Syrie a été longuement interrogée par la cour d’assises spéciale de Paris, samedi 28 novembre, sur son parcours de radicalisation.' }
+          "url": "https://www.liberation.fr/societe/police-justice/jai-ete-une-terroriste-au-proces-demilie-konig-la-violence-et-les-remords-de-laccusee-20261129_H5CSSEQHWNEZ7P7NTGS347MP3M/",
+          "titre": "«J’ai été une terroriste» : au procès d’Emilie König, la violence et les remords de l’accusée",
+          "extrait": "La plus médiatique des revenantes de Syrie a été longuement interrogée par la cour d’assises spéciale de Paris, samedi 28 novembre, sur son parcours de radicalisation."
+        }
       ]
     },
     {
@@ -423,9 +573,93 @@ window.SCOOP_DAYS['2026-11-29'] = {
           "extrait": "Ex-president due in court for first day of trial for crimes against humanity in relation to deadly crackdown on drugs."
         }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Israël : la justice va demander la peine de mort contre un Palestinien accusé d’avoir tué un colon, une première",
+      "text": "Le Monde : « Il s’agit du premier acte d’accusation déposé en Israël depuis l’entrée en vigueur d’une loi, décriée, en mai, sous l’impulsion du ministre sortant de la sécurité intérieure, Itamar Ben Gvir, figure de l’extrême droite. » franceinfo : « Le Parquet militaire va déposer un acte d'inculpation en vertu d'une loi prévoyant la peine capitale obligatoire, adoptée en mars dernier sous l'impulsion du ministre d'extrême droite Itamar Ben Gvir. » Information également rapportée par RFI, AFP (via Le Figaro).",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/11/29/israel-la-justice-va-demander-la-peine-de-mort-contre-le-meurtrier-palestinien-presume-d-un-colon-une-premiere_6816356_3210.html", titre: 'Israël : la justice va demander la peine de mort contre un Palestinien accusé d’avoir tué un colon, une première', extrait: 'Il s’agit du premier acte d’accusation déposé en Israël depuis l’entrée en vigueur d’une loi, décriée, en mai, sous l’impulsion du ministre sortant de la sécurité intérieure, Itamar Ben Gvir, figure de l’extrême droite.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/israel/la-justice-israelienne-va-demander-la-peine-de-mort-contre-le-meurtrier-palestinien-presume-d-un-colon-une-premiere_8305911.html#xtor=RSS-3-[lestitres]", titre: 'La justice israélienne va demander la peine de mort contre le meurtrier palestinien présumé d\'un colon, une première', extrait: 'Le Parquet militaire va déposer un acte d\'inculpation en vertu d\'une loi prévoyant la peine capitale obligatoire, adoptée en mars dernier sous l\'impulsion du ministre d\'extrême droite Itamar Ben Gvir.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261129-isra%C3%ABl-la-justice-va-demander-la-peine-de-mort-contre-un-palestinien-accus%C3%A9-d-avoir-tu%C3%A9-un-colon-en-cisjordanie", titre: 'Israël: la justice va demander la peine de mort contre un Palestinien accusé d\'avoir tué un colon en Cisjordanie', extrait: 'Les autorités israéliennes ont annoncé dimanche 29 novembre qu\'elles allaient demander la peine de mort pour un Palestinien accusé d\'avoir tué un colon franco-israélien en Cisjordanie occupée. C\'est une première depuis l\'entrée en vigueur d...' },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/flash-actu/israel-pour-la-premiere-fois-la-peine-de-mort-sera-requise-contre-le-meurtrier-palestinien-presume-d-un-colon-20261129"
+        }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Mobilisation du 1ᵉʳ décembre : « pas d’impact » sur le trafic SNCF et RATP, assurent les deux transporteurs",
+      "text": "Le Monde : « Mardi, les 5,8 millions d’agents publics sont appelés à se mobiliser et à faire grève pour de meilleurs salaires ; Deux des principaux syndicats ont appelé le privé à les rejoindre. » franceinfo : « Une journée de manifestations de fonctionnaires et de salariés est prévue pour réclamer de meilleurs salaires. » Information également rapportée par AFP (via Le Figaro), 20 Minutes.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/11/29/mobilisation-du-1-decembre-pas-d-impact-sur-le-trafic-sncf-et-ratp-assurent-les-deux-transporteurs_6816351_823448.html", titre: 'Mobilisation du 1ᵉʳ décembre : « pas d’impact » sur le trafic SNCF et RATP, assurent les deux transporteurs', extrait: 'Mardi, les 5,8 millions d’agents publics sont appelés à se mobiliser et à faire grève pour de meilleurs salaires ; Deux des principaux syndicats ont appelé le privé à les rejoindre.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/greve/la-mobilisation-sociale-du-1er-decembre-n-aura-pas-d-impact-sur-les-transports-selon-la-sncf-et-la-ratp_8305848.html#xtor=RSS-3-[lestitres]", titre: 'La mobilisation sociale du 1er décembre n\'aura "pas d\'impact" sur les transports, selon la SNCF et la RATP', extrait: 'Une journée de manifestations de fonctionnaires et de salariés est prévue pour réclamer de meilleurs salaires.' },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/social/greve-du-1er-decembre-sncf-ratp-les-previsions-de-trafic-dans-les-transports-20261129"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/societe/greve/4266590-20261129-mobilisation-1er-decembre-impact-transports-assurent-sncf-ratp?at_medium=display&at_campaign=149", titre: 'Mobilisation du 1er décembre : « Pas d’impact » sur les transports, assurent la SNCF et la RATP', extrait: 'Le trafic TGV et Intercités côté SNCF, et celui des métros et RER côté RATP, ne devrait pas être perturbé par la nouvelle journée de mobilisation annoncée mardi 1er décembre' }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Facile vainqueur à Auxerre, l'OM réalise la bonne affaire du week-end et grimpe provisoirement sur le podium de Ligue 1",
+      "text": "franceinfo : « En supériorité numérique dès la pause, les Phocéens se sont imposés (2-0) grâce à des buts d'Amine Gouiri et d'Igor Paixao, dimanche. » AFP (via Le Figaro) : « Les Marseillais ont surclassé l’AJA (0-2) en Bourgogne et retrouvent le podium de Ligue 1 avant le choc Lyon-Monaco ce dimanche soir. » Information également rapportée par 20 Minutes.",
+      "why": "",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sports/foot/ligue-1/facile-vainqueur-a-auxerre-l-om-realise-la-bonne-affaire-du-week-end-et-grimpe-provisoirement-sur-le-podium-de-ligue-1_8305866.html#xtor=RSS-3-[lestitres]", titre: 'Facile vainqueur à Auxerre, l\'OM réalise la bonne affaire du week-end et grimpe provisoirement sur le podium de Ligue 1', extrait: 'En supériorité numérique dès la pause, les Phocéens se sont imposés (2-0) grâce à des buts d\'Amine Gouiri et d\'Igor Paixao, dimanche.' },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/sports/football/ligue-1/l-om-corrige-auxerre-et-remonte-provisoirement-sur-le-podium-20261129"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/sport/football/ligue-1/4266383-20261129-direct-auxerre-om-olympiens-retrouvent-ligue-1-encore-marques-affrontements-velodrome-suivez-match-15h?at_medium=display&at_campaign=149", titre: 'Auxerre - OM : L\'OM remonte sur le podium après sa victoire en supériorité numérique... Revivez le match avec nous', extrait: 'L’Olympique de Marseille s\'est imposé sur la pelouse de l\'AJA grâce à des buts signés Amine Gouiri et Igor Paixao sur pénalty' }
+      ]
     }
   ],
-  "updates": [{ "at": "11:00", "stories": [11, 12] }, { "at": "14:00", "stories": [13, 14, 15] }],
+  "updates": [
+    {
+      "at": "11:00",
+      "stories": [
+        11,
+        12
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "at": "17:00",
+      "stories": [
+        16,
+        17,
+        18
+      ]
+    }
+  ],
   "memo": [
     "Législatives en Espagne le **29 novembre** : plus de **38,6 millions** d'électeurs ; l'extrême droite pourrait entrer au gouvernement pour la première fois depuis **1975**.",
     "Nétanyahou propose à Eisenkot d'être le **premier** Premier ministre d'un cabinet en alternance ; rencontre attendue **dimanche matin**.",
@@ -1100,6 +1334,90 @@ window.SCOOP_DAYS['2026-11-29'] = {
             "L'information principale (l'exhumation) est claire",
             "La personne est identifiée",
             "Un titre direct, sans opinion"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "⚡ Flash de 17 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Monde : « Israël : la justice va demander la peine de mort contre un _____ accusé d’avoir tué un colon, une première »",
+          "a": [
+            "Palestinien"
+          ],
+          "x": "Titre exact : « Israël : la justice va demander la peine de mort contre un Palestinien accusé d’avoir tué un colon, une première »"
+        },
+        {
+          "t": "vf",
+          "q": "Le Monde a publié ce titre : « Israël : la justice va demander la peine de mort contre un Palestinien accusé d’avoir tué un colon, une première »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Israël : la justice va demander la peine de mort contre un Palestinien accusé d’avoir tué un colon, une première » ?",
+          "c": [
+            "Le Monde",
+            "France 24",
+            "Euronews",
+            "The Guardian"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Monde."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Mobilisation du 1ᵉʳ décembre : « pas d’impact » sur le trafic SNCF et RATP, assurent les deux transporteurs » ?",
+          "c": [
+            "Le Monde",
+            "RFI",
+            "The Guardian",
+            "Al Jazeera"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Monde."
+        },
+        {
+          "t": "vf",
+          "q": "franceinfo a publié ce titre : « Facile vainqueur à Auxerre, l'OM réalise la bonne affaire du week-end et grimpe provisoirement sur le podium de Ligue 1 »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par franceinfo : « Facile vainqueur à Auxerre, l'OM réalise la bonne affaire du week-end et grimpe provisoirement sur le podium de _____ 1 »",
+          "a": [
+            "Ligue"
+          ],
+          "x": "Titre exact : « Facile vainqueur à Auxerre, l'OM réalise la bonne affaire du week-end et grimpe provisoirement sur le podium de Ligue 1 »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Facile vainqueur à Auxerre, l'OM réalise la bonne affaire du week-end et grimpe provisoirement sur le podium de Ligue 1 » ?",
+          "c": [
+            "franceinfo",
+            "BBC News",
+            "Libération",
+            "RFI"
+          ],
+          "a": 0,
+          "x": "Titre publié par franceinfo."
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Israël : la justice va demander la peine de mort contre un Palestinien accusé d’avoir tué un colon, une première\n\nLe Monde : « Il s’agit du premier acte d’accusation déposé en Israël depuis l’entrée en vigueur d’une loi, décriée, en mai, sous l’impulsion du ministre sortant de la sécurité intérieure, Itamar Ben Gvir, figure de l’extrême droite. » franceinfo : « Le Parquet militaire va déposer un acte d'inculpation en vertu d'une loi prévoyant la peine capitale obligatoire, adoptée en mars dernier sous l'impulsion du ministre d'extrême droite Itamar Ben Gvir. » Information également rapportée par RFI, AFP (via Le Figaro).",
+          "model": "**Chapô publié par Le Monde :** Il s’agit du premier acte d’accusation déposé en Israël depuis l’entrée en vigueur d’une loi, décriée, en mai, sous l’impulsion du ministre sortant de la sécurité intérieure, Itamar Ben Gvir, figure de l’extrême droite.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
           ]
         }
       ]
