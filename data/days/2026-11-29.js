@@ -330,9 +330,102 @@ window.SCOOP_DAYS['2026-11-29'] = {
           "name": "Libération",
           "url": "https://www.liberation.fr/societe/police-justice/jai-ete-une-terroriste-au-proces-demilie-konig-la-violence-et-les-remords-de-laccusee-20261129_H5CSSEQHWNEZ7P7NTGS347MP3M/", titre: '«J’ai été une terroriste» : au procès d’Emilie König, la violence et les remords de l’accusée', extrait: 'La plus médiatique des revenantes de Syrie a été longuement interrogée par la cour d’assises spéciale de Paris, samedi 28 novembre, sur son parcours de radicalisation.' }
       ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Affaire Boulin : le corps de l'ancien ministre exhumé pour une nouvelle autopsie, 47 ans après sa mort",
+      "sujet": "Une mort jamais élucidée relancée par le pôle des « cold cases »",
+      "text": "Le corps de l'ancien ministre du Travail **Robert Boulin**, mort en 1979, a été exhumé pour être autopsié, a annoncé dimanche le pôle « cold cases » du parquet de **Nanterre**. Selon franceinfo, l'autopsie a été menée vendredi et le parquet attend les résultats des expertises toxicologiques. Retrouvé le 30 octobre 1979 dans un étang de la forêt de Rambouillet, l'ancien ministre est officiellement mort par suicide, version que sa famille conteste depuis des années (Libération).",
+      "why": "Un « cold case » est une affaire ancienne non élucidée, rouverte avec de nouveaux moyens. Le journaliste distingue la version officielle (suicide) de celle de la famille, et attribue chaque affirmation à sa source.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/affaire-robert-boulin-le-corps-de-l-ancien-ministre-dont-la-mort-n-a-jamais-ete-elucidee-a-ete-exhume-pour-une-nouvelle-autopsie-45-ans-apres-son-deces_8305695.html#xtor=RSS-3-[lestitres]",
+          "titre": "Affaire Robert Boulin : le corps de l'ancien ministre, dont la mort n'a jamais été élucidée, a été exhumé pour une nouvelle autopsie, plus de 45 ans après son décès",
+          "extrait": "Une autopsie a été menée vendredi, a annoncé le parquet de Nanterre, qui attend les résultats des expertises toxicologiques."
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/france/20261129-corps-ancien-ministre-robert-boulin-exhum%C3%A9-pour-%C3%AAtre-autopsi%C3%A9-47-ans-apr%C3%A8s-sa-mort",
+          "titre": "Le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié, 47 ans après sa mort",
+          "extrait": "Quelque 47 ans après la mort non élucidée de Robert Boulin, le corps de l'ancien ministre du Travail a été exhumé, a annoncé dimanche le pôle \"cold cases\" du parquet de Nanterre. Son corps avait déjà été exhumé en 1983."
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/flash-actu/affaire-robert-boulin-le-corps-de-l-ancien-ministre-a-ete-exhume-pour-etre-autopsie-20261129",
+          "titre": "Affaire Robert Boulin : le corps de l’ancien ministre exhumé pour être autopsié, 47 ans après sa mort",
+          "extrait": "Le 30 octobre 1979, le corps de ce gaulliste historique avait été retrouvé dans un étang de la forêt de Rambouillet dans les Yvelines."
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/police-justice/mort-de-robert-boulin-le-corps-de-lancien-ministre-exhume-pour-de-nouvelles-analyses-47-ans-apres-son-deces-20261129_L5MHQRIHABDADGNCRL4WS24CBE/",
+          "titre": "Mort de Robert Boulin : le corps de l’ancien ministre exhumé pour de nouvelles analyses, 47 ans après son décès",
+          "extrait": "Officiellement, l’ancien ministre s’est suicidé en 1979. Mais sa famille conteste cette version, et trois juges du pôle cold case de Nanterre ont été saisis en juin dernier pour reprendre l’enquête."
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Le Pakistan déploie des troupes en Arabie saoudite, les Houthis menacent les ports du royaume",
+      "sujet": "Une escalade régionale entre Riyad et les rebelles houthis du Yémen",
+      "text": "Le **Pakistan** a envoyé des troupes en **Arabie saoudite** samedi, a annoncé dimanche l'armée pakistanaise dans un communiqué. En parallèle, les **Houthis** du Yémen menacent de frapper les ports saoudiens de la mer Rouge, dont celui de Jeddah, en réponse à ce qu'ils présentent comme une attaque de Riyad contre un port sous leur contrôle (France 24). Selon RFI, les frappes sur le territoire saoudien se sont multipliées ces dernières semaines.",
+      "why": "Quand un pays envoie des troupes défendre un allié, l'équilibre sécuritaire d'une région change. Le journaliste attribue les accusations de chaque camp (« ce qu'ils présentent comme ») sans les endosser.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/moyen-orient/20261129-en-direct-pakistan-d%C3%A9ploie-troupes-en-arabie-saoudite-houthis-menacent-ports-du-royaume-mer-rouge",
+          "titre": "Le Pakistan déploie des troupes en Arabie saoudite, les Houthis menacent les ports du royaume",
+          "extrait": "Le Pakistan a envoyé des troupes en Arabie saoudite samedi, a annoncé dimanche l'armée pakistanaise dans un communiqué. En parallèle, les Houthis du Yémen menacent de frapper les ports saoudiens sur la mer Rouge, dont celui de Jeddah"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261129-y%C3%A9men-les-houthis-et-les-saoudiens-se-menacent-mutuellement-de-frapper-des-infrastructures-portuaires",
+          "titre": "Yémen: les Houthis et les Saoudiens se menacent mutuellement de frapper des infrastructures portuaires",
+          "extrait": "La tension monte à nouveau d'un cran ce 29 novembre entre l'Arabie saoudite et les rebelles houtis pro-iraniens du Yémen."
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/11/29/le-pakistan-deploie-des-troupes-pour-renforcer-la-defense-saoudienne-face-aux-attaques-hou",
+          "titre": "Le Pakistan déploie des troupes pour renforcer la défense saoudienne face aux attaques houthis",
+          "extrait": "Le Pakistan décide d'envoyer ses troupes défendre l'Arabie saoudite, modifiant profondément l'architecture sécuritaire régionale, alors que les Houthis accentuent la pression sur Riyad."
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+          "titre": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+          "extrait": "Announcement comes as Houthi media report Saudi attack on Yemen's Ras Isa port."
+        }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Rodrigo Duterte : l'ancien président philippin jugé à partir de lundi par la Cour pénale internationale",
+      "sujet": "Le premier dirigeant asiatique jugé par la CPI",
+      "text": "L'ancien président philippin **Rodrigo Duterte**, 81 ans, est jugé à partir du lundi 30 novembre par la **Cour pénale internationale** (CPI), à La Haye, pour crimes contre l'humanité. Selon The Guardian, il sera le premier dirigeant asiatique à comparaître devant la CPI. Les poursuites portent sur sa « guerre contre la drogue », qui a fait des milliers de morts ; des familles de victimes philippines espèrent que la vérité éclatera (Courrier international, Al Jazeera).",
+      "why": "La CPI juge les crimes les plus graves (crimes contre l'humanité, crimes de guerre, génocide). Le journaliste judiciaire parle de « poursuivi » ou d'« accusé » : tant qu'il n'y a pas de condamnation, la présomption d'innocence s'applique.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+          "titre": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+          "extrait": "The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands Rodrigo Duterte will on Monday become the first Asian leader to go on trial at the international crimi..."
+        },
+        {
+          "name": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/reportage-loin-du-proces-de-rodrigo-duterte-devant-la-cpi-des-philippins-veulent-faire-eclater-la-verite_290470",
+          "titre": "Loin du procès de Rodrigo Duterte devant la CPI, des Philippins veulent faire éclater la vérité",
+          "extrait": "Poursuivi pour crimes contre l’humanité, l’ancien président philippin Rodrigo Duterte est jugé, à partir du lundi 30 novembre, par la Cour pénale internationale, à La Haye."
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss",
+          "titre": "Philippine families seek justice as Duterte’s ICC trial set to open",
+          "extrait": "Ex-president due in court for first day of trial for crimes against humanity in relation to deadly crackdown on drugs."
+        }
+      ]
     }
   ],
-  "updates": [{ "at": "11:00", "stories": [11, 12] }],
+  "updates": [{ "at": "11:00", "stories": [11, 12] }, { "at": "14:00", "stories": [13, 14, 15] }],
   "memo": [
     "Législatives en Espagne le **29 novembre** : plus de **38,6 millions** d'électeurs ; l'extrême droite pourrait entrer au gouvernement pour la première fois depuis **1975**.",
     "Nétanyahou propose à Eisenkot d'être le **premier** Premier ministre d'un cabinet en alternance ; rencontre attendue **dimanche matin**.",
@@ -941,6 +1034,71 @@ window.SCOOP_DAYS['2026-11-29'] = {
             "80 signes maximum",
             "L'information principale (la mort) est claire",
             "La personne est identifiée avec son rôle",
+            "Un titre direct, sans opinion"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle institution a annoncé l'exhumation du corps de Robert Boulin ?",
+          "c": [
+            "Le pôle « cold cases » du parquet de Nanterre",
+            "La Cour de cassation",
+            "Le ministère de l'Intérieur",
+            "La préfecture de police de Paris"
+          ],
+          "a": 0,
+          "x": "France 24 et 20 Minutes : l'annonce vient du pôle « cold cases » du parquet de Nanterre."
+        },
+        {
+          "t": "vf",
+          "q": "Robert Boulin, ancien ministre du Travail, est mort en 1979.",
+          "a": true,
+          "x": "France 24, Le Figaro : le 30 octobre 1979, son corps a été retrouvé dans un étang de la forêt de Rambouillet."
+        },
+        {
+          "t": "qcm",
+          "q": "Quel pays a envoyé des troupes en Arabie saoudite, selon son armée ?",
+          "c": [
+            "L'Iran",
+            "Le Pakistan",
+            "L'Égypte",
+            "La Turquie"
+          ],
+          "a": 1,
+          "x": "France 24, Euronews, Al Jazeera : le Pakistan a déployé des troupes en Arabie saoudite."
+        },
+        {
+          "t": "input",
+          "q": "Quel port saoudien de la mer Rouge les Houthis menacent-ils notamment ? (un nom)",
+          "a": [
+            "Jeddah",
+            "Djeddah"
+          ],
+          "x": "France 24 : les Houthis menacent de frapper les ports saoudiens de la mer Rouge, dont celui de Jeddah."
+        },
+        {
+          "t": "vf",
+          "q": "Rodrigo Duterte est jugé à La Haye par la Cour pénale internationale pour crimes contre l'humanité.",
+          "a": true,
+          "x": "The Guardian et Courrier international : son procès s'ouvre le lundi 30 novembre."
+        },
+        {
+          "t": "write",
+          "q": "🎯 Titre",
+          "src": "Dépêche :\n\nLe corps de l'ancien ministre du Travail Robert Boulin, mort en 1979, a été exhumé pour être autopsié, a annoncé dimanche le pôle « cold cases » du parquet de Nanterre. Une autopsie a été menée vendredi et le parquet attend les résultats des expertises toxicologiques.\n\nÉcris un **titre** de 80 signes maximum.",
+          "max": 80,
+          "model": "Affaire Boulin : le corps de l'ancien ministre exhumé pour autopsie",
+          "crit": [
+            "80 signes maximum",
+            "L'information principale (l'exhumation) est claire",
+            "La personne est identifiée",
             "Un titre direct, sans opinion"
           ]
         }
