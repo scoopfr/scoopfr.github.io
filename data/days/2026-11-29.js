@@ -288,8 +288,51 @@ window.SCOOP_DAYS['2026-11-29'] = {
           "name": "The New York Times",
           "url": "https://www.nytimes.com/2026/10/17/world/europe/albania-protests-what-to-know.html", titre: 'Violent Protests in Albania: What to Know', extrait: 'Thousands have marched in student demonstrations over education, the cost of living, and a project linked to Jared Kushner, President Trump’s son-in-law.' }
       ]
+    },
+    {
+      "tag": "Culture",
+      "title": "Mort de Mike Love, cofondateur et chanteur des Beach Boys, à 85 ans",
+      "sujet": "La disparition d'une voix emblématique de la musique surf américaine",
+      "text": "Le chanteur **Mike Love**, cofondateur des **Beach Boys**, est mort à l'âge de **85 ans**, a annoncé samedi son attachée de presse. Né le 15 mars 1941 à Los Angeles, il avait créé le groupe californien en **1961** avec ses cousins Brian, Carl et Dennis Wilson, ainsi que leur ami Al Jardine. Chanteur principal, il avait coécrit et interprété des classiques comme « Surfin' U.S.A. » et « California Girls ». Aucune cause du décès n'a été donnée à ce stade, selon France 24.",
+      "why": "Une disparition de cette ampleur donne lieu à une nécrologie : le journaliste rappelle les faits (âge, date, origine de l'annonce) et la place de la personne dans l'histoire de la musique. Il attribue l'annonce à sa source, ici l'attachée de presse.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/culture/article/2026/11/29/mike-love-cofondateur-des-beach-boys-est-mort-a-l-age-de-85-ans_6816253_3246.html", titre: 'Mike Love, cofondateur des Beach Boys, est mort à l’âge de 85 ans', extrait: 'Visage emblématique du groupe de pop-rock américain pendant des décennies, ce natif de Los Angeles avait coécrit et interprété, comme chanteur principal, des classiques tels que « Surfin’ U.S.A. » et « California Girls ».' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/culture/musique/mike-love-chanteur-et-cofondateur-des-beach-boys-le-mythique-groupe-americain-est-mort-a-l-age-de-85-ans_8305428.html#xtor=RSS-3-[lestitres]", titre: 'Mike Love, chanteur et cofondateur des Beach Boys, le mythique groupe américain, est mort à l\'âge de 85 ans', extrait: 'Né le 15 mars 1941 à Los Angeles, il avait cofondé les Beach Boys en 1961 avec ses cousins Brian, Carl et Dennis Wilson, ainsi que leur ami Al Jardine.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/culture/20261129-mike-love-cofondateur-des-beach-boys-est-mort-%C3%A0-85-ans", titre: 'Mike Love, cofondateur des Beach Boys, est mort à 85 ans', extrait: 'Il a popularisé la musique surf : le chanteur et cofondateur des Beach Boys, Mike Love, est mort à l\'âge de 85 ans, a annoncé son attachée de presse samedi.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/culture/musique/mort-de-mike-love-cofondateur-des-beach-boys-a-85-ans-20261129_HMXYXWILDBDG3M2R2IDY4ZH4ZI/", titre: 'Mort de Mike Love, cofondateur des Beach Boys, à 85 ans', extrait: 'Il avait créé en 1961 avec avec ses cousins Brian, Carl et Dennis Wilson, ainsi que leur ami Al Jardine le groupe californien qui allait devenir culte au cours de la décennie.' }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Procès d'Emilie König : l'accusée interrogée pendant des heures sur sa radicalisation",
+      "sujet": "Un procès emblématique des « revenantes » de Syrie",
+      "text": "Au troisième jour de son procès, **Emilie König**, 41 ans, a été interrogée samedi 28 novembre par le président de la **cour d'assises spéciale de Paris** sur les années de sa radicalisation islamiste et son passé de jihadiste en Syrie. Ancienne propagandiste de l'**Etat islamique**, considérée comme la plus médiatique des jihadistes françaises, elle a dit à l'audience : « La honte me reste dans la gorge » (franceinfo). Selon Le Monde, la question de ses nombreux traumatismes sexuels a traversé l'audience.",
+      "why": "Une cour d'assises spéciale juge les affaires de terrorisme, sans jury populaire. Le journaliste d'audience rapporte les propos de l'accusée entre guillemets et les attribue, sans les endosser.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/11/29/au-proces-d-emilie-konig-la-prison-m-a-beaucoup-aidee-je-me-sens-enfin-libre-interieurement_6816222_3224.html", titre: 'Au procès d’Emilie König : « La prison m’a beaucoup aidée, je me sens enfin libre intérieurement »', extrait: 'Au troisième jour de son procès, la plus médiatique des djihadistes françaises a été interrogée, samedi 28 novembre, sur les ressorts de sa haine et de sa violence. La question de ses nombreux traumatismes sexuels a traversé cette audience ...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/la-honte-me-reste-dans-la-gorge-a-son-proces-la-revenante-emilie-konig-confrontee-a-ses-annees-de-radicalisation-islamiste-jusqu-au-jihad-en-syrie_8305146.html#xtor=RSS-3-[lestitres]", titre: '"La honte me reste dans la gorge" : à son procès, la "revenante" Emilie König confrontée à ses années de radicalisation et son passé de jihadiste en Syrie', extrait: 'Interrogée samedi pendant plus de cinq heures par le président de la cour d\'assises spéciale de Paris, l\'accusée de 41 ans, très émue, a dû remonter des années les plus sombres de sa vie. L\'ancienne propagandiste de l\'Etat islamique est jug...' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/france/20261129-a-son-proc%C3%A8s-le-r%C3%A9cit-chaotique-d-emilie-k%C3%B6nig-sur-son-parcours-jusqu-en-syrie", titre: 'À son procès, le récit chaotique d\'Emilie König sur son parcours jusqu\'en Syrie', extrait: 'Interrogée samedi pendant plus de cinq heures par le président de la cour d\'assises spéciale de Paris, la plus médiatique des jihadistes françaises, Emilie König, a dû raconter son parcours de ses années de radicalisation islamiste jusqu\'au...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/police-justice/jai-ete-une-terroriste-au-proces-demilie-konig-la-violence-et-les-remords-de-laccusee-20261129_H5CSSEQHWNEZ7P7NTGS347MP3M/", titre: '«J’ai été une terroriste» : au procès d’Emilie König, la violence et les remords de l’accusée', extrait: 'La plus médiatique des revenantes de Syrie a été longuement interrogée par la cour d’assises spéciale de Paris, samedi 28 novembre, sur son parcours de radicalisation.' }
+      ]
     }
   ],
+  "updates": [{ "at": "11:00", "stories": [11, 12] }],
   "memo": [
     "Législatives en Espagne le **29 novembre** : plus de **38,6 millions** d'électeurs ; l'extrême droite pourrait entrer au gouvernement pour la première fois depuis **1975**.",
     "Nétanyahou propose à Eisenkot d'être le **premier** Premier ministre d'un cabinet en alternance ; rencontre attendue **dimanche matin**.",
@@ -835,6 +878,70 @@ window.SCOOP_DAYS['2026-11-29'] = {
             "Les deux versions sont attribuées",
             "Le qui, quoi, où est dans la première phrase",
             "Aucun jugement personnel"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel âge avait Mike Love à sa mort ?",
+          "c": [
+            "75 ans",
+            "80 ans",
+            "85 ans",
+            "90 ans"
+          ],
+          "a": 2,
+          "x": "Le Monde : Mike Love est mort à l'âge de 85 ans."
+        },
+        {
+          "t": "vf",
+          "q": "Mike Love avait cofondé les Beach Boys en 1961 avec ses cousins Brian, Carl et Dennis Wilson et leur ami Al Jardine.",
+          "a": true,
+          "x": "franceinfo et Libération le précisent."
+        },
+        {
+          "t": "input",
+          "q": "En quelle année Mike Love a-t-il cofondé les Beach Boys ? (un nombre)",
+          "a": [
+            "1961"
+          ],
+          "x": "franceinfo : il avait cofondé le groupe en 1961."
+        },
+        {
+          "t": "qcm",
+          "q": "Devant quelle juridiction Emilie König est-elle jugée ?",
+          "c": [
+            "Un tribunal correctionnel",
+            "La cour d'assises spéciale de Paris",
+            "Un conseil de prud'hommes",
+            "La Cour de cassation"
+          ],
+          "a": 1,
+          "x": "franceinfo et France 24 : elle est interrogée par le président de la cour d'assises spéciale de Paris."
+        },
+        {
+          "t": "vf",
+          "q": "Emilie König a été interrogée samedi 28 novembre, au troisième jour de son procès.",
+          "a": true,
+          "x": "Le Monde : au troisième jour de son procès, samedi 28 novembre."
+        },
+        {
+          "t": "write",
+          "q": "🎯 Titre",
+          "src": "Dépêche :\n\nLe chanteur Mike Love, cofondateur des Beach Boys, est mort à 85 ans, a annoncé samedi son attachée de presse. Né à Los Angeles, il avait créé le groupe en 1961 avec ses cousins Brian, Carl et Dennis Wilson et leur ami Al Jardine.\n\nÉcris un **titre** de 80 signes maximum.",
+          "max": 80,
+          "model": "Mort de Mike Love, cofondateur des Beach Boys, à 85 ans",
+          "crit": [
+            "80 signes maximum",
+            "L'information principale (la mort) est claire",
+            "La personne est identifiée avec son rôle",
+            "Un titre direct, sans opinion"
           ]
         }
       ]
