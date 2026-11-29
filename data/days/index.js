@@ -1,6 +1,6 @@
 /* Scoop — index des éditions (le plus récent en premier). Mis à jour automatiquement. */
 window.SCOOP_DAYS_INDEX = [
-  {"date": "2026-11-29", "title": "Espagne aux urnes, Nétanyahou offre la rotation, Biarritz sous tension", "lessons": 6},
+  {"date": "2026-11-29", "title": "Espagne aux urnes, Nétanyahou offre la rotation, Biarritz sous tension", "lessons": 7},
   {"date": "2026-11-28", "title": "Récession en France, Espagne aux urnes, Québec : la laïcité validée", "lessons": 7},
   {"date": "2026-11-27", "title": "Budget de l’UE sans accord, Bardella visé, Depardieu renvoyé en procès", "lessons": 6},
   {"date": "2026-11-26", "title": "Bardella face à de nouvelles révélations, la Sécu sans accord, König jugée", "lessons": 7},

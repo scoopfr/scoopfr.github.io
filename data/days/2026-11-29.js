@@ -633,6 +633,26 @@ window.SCOOP_DAYS['2026-11-29'] = {
           "name": "20 Minutes",
           "url": "https://www.20minutes.fr/sport/football/ligue-1/4266383-20261129-direct-auxerre-om-olympiens-retrouvent-ligue-1-encore-marques-affrontements-velodrome-suivez-match-15h?at_medium=display&at_campaign=149", titre: 'Auxerre - OM : L\'OM remonte sur le podium après sa victoire en supériorité numérique... Revivez le match avec nous', extrait: 'L’Olympique de Marseille s\'est imposé sur la pelouse de l\'AJA grâce à des buts signés Amine Gouiri et Igor Paixao sur pénalty' }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Israël : fin des discussions entre Netanyahu et Eisenkot sans accord sur un gouvernement d'union",
+      "text": "RFI : « Des tractations ce dimanche 29 novembre entre Benyamin Netanyahu et son rival centriste Gadi Eisenkot se sont achevées sans annonce d'accord gouvernemental surmontant leurs « profondes divergences » ». Euronews : « Gadi Eisenkot, chargé de former un gouvernement, a rencontré le Premier ministre par intérim Benjamin Netanyahu pour tenter de trouver un accord sur une possible coalition, sans succès apparent, selon les médias. »",
+      "why": "",
+      "sources": [
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261129-isra%C3%ABl-fin-des-discussions-entre-netanyahu-et-eisenkot-sans-accord-sur-un-gouvernement-d-union", titre: 'Israël: fin des discussions entre Netanyahu et Eisenkot sans accord sur un gouvernement d\'union', extrait: 'Des tractations ce dimanche 29 novembre entre Benyamin Netanyahu et son rival centriste Gadi Eisenkot se sont achevées sans annonce d\'accord gouvernemental surmontant leurs « profondes divergences », malgré une concession de dernière minute...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/moyen-orient/en-israel-lultime-tentative-de-netanyahou-pour-rester-au-pouvoir-fait-long-feu-aupres-deisenkot-20261129_ZGEQKGGDVZADBOXQ5YA73CTW54/", titre: 'En Israël, l’ultime tentative de Nétanyahou pour rester au pouvoir fait long feu auprès d’Eisenkot', extrait: 'Tout en se disant prêt à céder, temporairement, les rênes du gouvernement à son rival, le Premier ministre sortant n’a renoncé à aucune de ses exigences. De son côté, Gadi Eisenkot entend accélérer la formation d’une coalition. Sans le Liko...' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/11/29/israel-la-rencontre-netanyahu-eisenkot-echoue-a-former-un-gouvernement", titre: 'Israël : la rencontre Netanyahu-Eisenkot échoue à former un gouvernement', extrait: 'Gadi Eisenkot, chargé de former un gouvernement, a rencontré le Premier ministre par intérim Benjamin Netanyahu pour tenter de trouver un accord sur une possible coalition, sans succès apparent, selon les médias.' },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2303831/israel-eisenkot-netanyahu-pourparlers-divergences", titre: 'Israël : « profondes divergences » lors des négociations entre Nétanyahou et Eisenkot', extrait: 'Des tractations entre les deux hommes se sont achevées dimanche sans annonce d\'accord gouvernemental.' }
+      ]
     }
   ],
   "updates": [
@@ -657,6 +677,12 @@ window.SCOOP_DAYS['2026-11-29'] = {
         16,
         17,
         18
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        19
       ]
     }
   ],
@@ -1413,6 +1439,70 @@ window.SCOOP_DAYS['2026-11-29'] = {
           "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
           "src": "Titre : Israël : la justice va demander la peine de mort contre un Palestinien accusé d’avoir tué un colon, une première\n\nLe Monde : « Il s’agit du premier acte d’accusation déposé en Israël depuis l’entrée en vigueur d’une loi, décriée, en mai, sous l’impulsion du ministre sortant de la sécurité intérieure, Itamar Ben Gvir, figure de l’extrême droite. » franceinfo : « Le Parquet militaire va déposer un acte d'inculpation en vertu d'une loi prévoyant la peine capitale obligatoire, adoptée en mars dernier sous l'impulsion du ministre d'extrême droite Itamar Ben Gvir. » Information également rapportée par RFI, AFP (via Le Figaro).",
           "model": "**Chapô publié par Le Monde :** Il s’agit du premier acte d’accusation déposé en Israël depuis l’entrée en vigueur d’une loi, décriée, en mai, sous l’impulsion du ministre sortant de la sécurité intérieure, Itamar Ben Gvir, figure de l’extrême droite.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "input",
+          "q": "Complète le titre publié par RFI : « Israël : fin des discussions entre Netanyahu et Eisenkot sans accord sur un gouvernement d'_____ »",
+          "a": [
+            "union"
+          ],
+          "x": "Titre exact : « Israël : fin des discussions entre Netanyahu et Eisenkot sans accord sur un gouvernement d'union »"
+        },
+        {
+          "t": "vf",
+          "q": "RFI a publié ce titre : « Israël : fin des discussions entre Netanyahu et Eisenkot sans accord sur un gouvernement d'union »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Israël : fin des discussions entre Netanyahu et Eisenkot sans accord sur un gouvernement d'union » ?",
+          "c": [
+            "RFI",
+            "Le Figaro",
+            "Al Jazeera",
+            "The Guardian"
+          ],
+          "a": 0,
+          "x": "Titre publié par RFI."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Israël : la rencontre Netanyahu-Eisenkot échoue à former un gouvernement » ?",
+          "c": [
+            "Euronews",
+            "Le Monde",
+            "BBC News",
+            "franceinfo"
+          ],
+          "a": 0,
+          "x": "Titre publié par Euronews."
+        },
+        {
+          "t": "vf",
+          "q": "Selon Euronews, Gadi Eisenkot est « chargé de former un gouvernement »",
+          "a": true,
+          "x": "Euronews écrit : « Gadi Eisenkot, chargé de former un gouvernement… »."
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Israël : fin des discussions entre Netanyahu et Eisenkot sans accord sur un gouvernement d'union\n\nRFI : « Des tractations ce dimanche 29 novembre entre Benyamin Netanyahu et son rival centriste Gadi Eisenkot se sont achevées sans annonce d'accord gouvernemental surmontant leurs « profondes divergences » ». Euronews : « Gadi Eisenkot, chargé de former un gouvernement, a rencontré le Premier ministre par intérim Benjamin Netanyahu pour tenter de trouver un accord sur une possible coalition, sans succès apparent, selon les médias. » Information également rapportée par Libération et Radio-Canada.",
+          "model": "**Chapô publié par RFI :** Des tractations ce dimanche 29 novembre entre Benyamin Netanyahu et son rival centriste Gadi Eisenkot se sont achevées sans annonce d'accord gouvernemental surmontant leurs « profondes divergences ».",
           "crit": [
             "Il donne l'essentiel (qui, quoi, où, quand)",
             "Il fait moins de 300 signes",
