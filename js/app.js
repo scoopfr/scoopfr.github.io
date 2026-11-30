@@ -176,7 +176,7 @@
       if (!pick.length) return null;
       // au moins un exercice rédigé dans le lot (si le catalogue en contient)
       if (!pick.some(p => p.ex.t === 'write')) { const w = shuffle(pool.filter(p => p.ex.t === 'write'))[0]; if (w) pick[pick.length - 1] = w; }
-      return { key, mode: 'review', title: 'Quiz rapide', color: '#9D4EDD', exercises: pick.map(p => p.ex), ids: pick.map(p => p.id), context: 'Culture G' };
+      return { key, mode: 'review', title: 'Quiz Culture G', color: '#9D4EDD', exercises: pick.map(p => p.ex), ids: pick.map(p => p.id), context: 'Culture G' };
     }
     if (EXT.lessons[kind]) return EXT.lessons[kind](key, a, b);   // leçons fournies par les modules (annales, entraînements)
     if (kind === 'review') {
@@ -490,7 +490,7 @@
     for (const f of EXT.actions) { try { const a = f(); if (a) return a; } catch (e) { /* module */ } }
     const nxt = nextLesson(UNITS);
     if (nxt) return { ico: nxt.lesson.icon || '🧭', title: nxt.lesson.title, sub: `Parcours concours · ${nxt.unit.title}`, start: nxt.key };
-    return { ico: '🧠', title: 'Quiz rapide', sub: '10 questions · 3 min', start: 'cgmix' };
+    return { ico: '🧠', title: 'Quiz Culture G', sub: '10 questions · 3 min', start: 'cgmix' };
   }
 
   // ---------- « En écho à l'actu » : film, série, docu ou podcast, ajouté à la mise à jour de 17 h (day.reco) ----------
@@ -578,7 +578,7 @@
       const li = day.lessons.findIndex((_, i) => !lessonState(`day:${CURRENT}:${i}`));
       if (li >= 0) out.push({ k: 'daily', o: 1, hot: true, ico: '📰', title: li === 0 ? 'Quiz du jour' : 'Continuer le quiz du jour', sub: `${day.lessons[li].exercises.length} questions sur l'actu · ~4 min`, start: `day:${CURRENT}:${li}` });
     }
-    out.push({ k: 'quick', o: 2, ico: '⚡', title: 'Quiz rapide', sub: '10 questions de culture générale · 3 min', start: 'cgmix' });
+    out.push({ k: 'quick', o: 2, ico: '⚡', title: 'Quiz Culture G', sub: '10 questions tous thèmes mélangés · 3 min', start: 'cgmix' });
     if (rv) out.push({ k: 'review', o: 5, ico: '🔁', title: 'Refaire mes erreurs', sub: `${rv} question${rv > 1 ? 's' : ''} ratée${rv > 1 ? 's' : ''}`, start: 'review' });
     EXT.train.forEach(f => { try { const it = f(); if (it) out.push(it); } catch (e) { /* module */ } });
     return out.sort((a, b) => a.o - b.o);
@@ -657,7 +657,7 @@
       <p class="muted">Histoire, géographie, arts, sciences, idées, institutions, médias, économie, Europe, culture et sport : le socle de l'épreuve de culture générale et du QCM d'actualité. ${CULTURE.length} thèmes, ${nq} questions, ${done}/${all.length} leçons terminées.</p>
       <button class="cg-quick" data-start="cgmix">
         <span class="cg-quick-ico">⚡</span>
-        <span><b>Quiz rapide</b><br><small>10 questions de culture générale tirées au hasard, tous thèmes mélangés</small></span>
+        <span><b>Quiz Culture G</b><br><small>10 questions de culture générale tirées au hasard, tous thèmes mélangés</small></span>
         <span class="cg-quick-go">▶</span>
       </button>
       ${unitsPath(CULTURE)}`;
