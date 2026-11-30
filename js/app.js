@@ -678,7 +678,7 @@
   }
 
   // ---------- Prépa concours ----------
-  const PREPA_MAIN = new Set(['plan', 'concours', 'ecoles', 'annales', 'ecriture', 'oral', 'plus']);   // les autres sont dans « Plus »
+  const PREPA_MAIN = new Set(['plan', 'concours', 'dossier', 'fond', 'ecoles', 'annales', 'ecriture', 'oral', 'plus']);   // les autres sont dans « Plus »
   const PREPA_TABS = [['plan', '🗺️', 'Plan'], ['ecoles', '🏫', 'Écoles'], ['methode', '🧭', 'Méthode'], ['oral', '🎤', 'Oral'], ['metier', '📡', 'Le métier'], ['conseils', '💬', 'Conseils'], ['quiz', '🧠', 'Quiz'], ['plus', '⋯', 'Plus']];
   const EXT = { tabs: {}, top: {}, lessons: {}, routes: {}, onAnswer: [], gloss: null, ready: [], home: [], storyBar: null, actions: [], train: [], dayWrite: null, profile: [] };   // onglets, blocs et leçons ajoutés par les modules
   const srcLinks = list => (list && list.length) ? `<div class="p-src">Sources : ${list.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)} ↗</a>`).join(' · ')}</div>` : '';
@@ -1203,7 +1203,8 @@
     $('.lesson-body').scrollTop = 0;
   }
 
-  function answered(ok, src, it) { EXT.onAnswer.forEach(f => { try { f(ok, src, it); } catch (e) { /* module */ } }); if (ok) quest('ok'); }
+  // ok, mode de la leçon, question, clé de la leçon (« day:… », « cgmix », « blanc:… »…) : les modules classent les résultats par compétence
+  function answered(ok, src, it, key) { EXT.onAnswer.forEach(f => { try { f(ok, src, it, key); } catch (e) { /* module */ } }); if (ok) quest('ok'); }
   const linkTerms = (h, skip) => (EXT.gloss ? EXT.gloss(h, skip) : h);
   // « Signaler une erreur » : ouvre un ticket GitHub pré-rempli (page, édition, texte concerné ; aucune donnée personnelle)
   const reportLink = (sujet, detail) => {
@@ -1225,7 +1226,7 @@
   }
   const answerRefs = it => { const s = itStory(it); return s ? primaryAfter(s, it.ctx.date, it.ctx.n) + answerSources(s) : ''; };
   function grade(it, ok, sol, free) {
-    S.stats.answered++; answered(ok, L.cfg.mode, it);
+    S.stats.answered++; answered(ok, L.cfg.mode, it, L.cfg.key);
     if (!it.retry || it.again) bumpSeen(it.ex);
     const shown = (it.v && it.v.t === 'vf') ? it.v : it.ex;   // un vrai/faux reformulé a sa propre réponse et sa propre explication
     const expl = shown.x ? linkTerms(rich(shown.x)) : '';
@@ -1312,6 +1313,7 @@
       S.stats.answered++;
       if (!L.queue[L.pos].retry || L.queue[L.pos].again) bumpSeen(L.queue[L.pos].ex);
       if (n >= Math.ceil(tot / 2)) { S.stats.correct++; L.firstOk++; }
+      answered(n >= Math.ceil(tot / 2), L.cfg.mode, L.queue[L.pos], L.cfg.key);   // l'écriture compte aussi dans les résultats (tableau de bord)
       L.xp += 5 + n * 3;
       L.resolved++;
       sfx.ok();
@@ -1748,6 +1750,11 @@
           if (m) { ta.value = lastOk = m[0]; ta.setSelectionRange(m[0].length, m[0].length); ta.dispatchEvent(new Event('input')); }
         }
       });
+      // brouillon conservé (pièces du dossier de candidature) : rien n'est perdu en quittant la page
+      if (ex.draftKey) {
+        try { const d = localStorage.getItem('scoop.draft.' + ex.draftKey); if (d) { ta.value = ex.max ? d.slice(0, ex.max) : d; ready(ta.value.trim().length >= 3); } } catch (e) { /* ignore */ }
+        ta.addEventListener('input', () => { try { localStorage.setItem('scoop.draft.' + ex.draftKey, ta.value); } catch (e) { /* ignore */ } });
+      }
       const upCount = () => {
         if (!counter) return;
         // limite en mots : au-delà du dernier mot autorisé, la saisie est coupée (frappe ou collage)
@@ -2255,7 +2262,7 @@
     const good = ex.t === 'vf' ? (ex.a ? 0 : 1) : ex.a, pick = +btn.dataset.c, ok = pick === good;
     card.classList.add('answered');
     $$('.f-choice', card).forEach(b => { const c = +b.dataset.c; if (c === good) b.classList.add('right'); else if (c === pick) b.classList.add('wrong'); });
-    S.stats.answered++; F.answered++; answered(ok, 'feed', it);
+    S.stats.answered++; F.answered++; answered(ok, 'feed', it, 'feed');
     seenStore().q[it.id] = Date.now();
     bumpSeen(it.orig || ex);   // cette formulation a servi : la prochaine fois, une autre
     if (ok) { S.stats.correct++; F.right++; F.xp += 5; addXp(5); sfx.ok(); }

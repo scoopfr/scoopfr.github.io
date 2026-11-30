@@ -75,6 +75,14 @@
     // 2. Leçons
     const lessons = Array.isArray(day.lessons) ? day.lessons : [];
 
+    // Préparer l'oral : au moins un tiers de questions sur le « pourquoi », au plus la moitié sur un chiffre ou une date
+    {
+      const qs = lessons.flatMap(l => (Array.isArray(l.exercises) ? l.exercises : [])).filter(ex => ex && ['qcm', 'vf', 'input'].includes(ex.t));
+      const why = qs.filter(ex => /\b(pourquoi|qu['’]est-ce qui|à quoi|quel(le)?s? (enjeu|objectif|motif|raison|risque|argument|conséquence|position|critique|reproche|intérêt)|que (veut|reproche|dénonce|demande|propose|risque|change|craint|espère|défend))/i.test(String(ex.q || ''))).length;
+      const num = qs.filter(ex => { const a = ex.t === 'qcm' && Array.isArray(ex.c) ? ex.c[ex.a] : ex.t === 'input' && Array.isArray(ex.a) ? ex.a[0] : ''; return /^\s*(\d|vers\s+\d|près de \d|environ \d)/i.test(String(a || '')) || /\b(19|20)\d{2}\b/.test(String(a || '')); }).length;
+      if (qs.length >= 6 && why / qs.length < 1 / 3) W(`Seulement ${why} question(s) sur ${qs.length} portent sur le pourquoi (cause, enjeu, position) : vise un tiers au moins`);
+      if (qs.length >= 6 && num / qs.length > 0.5) W(`${num} question(s) sur ${qs.length} attendent un chiffre ou une date : pas plus de la moitié`);
+    }
     // « sujet » de chaque info : affiché au-dessus des questions pour situer l'info, il ne doit donner AUCUNE réponse.
     // Refusé s'il contient une bonne réponse (qcm, input) entière, un de ses chiffres, ou un de ses noms propres
     // absent de la question elle-même (et de ses reformulations).
