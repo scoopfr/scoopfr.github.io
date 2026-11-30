@@ -148,7 +148,7 @@
   const storyKeyOf = id => {
     id = String(id || '');
     let m = id.match(/^mem:(\d{4}-\d{2}-\d{2}):(\d+):/); if (m) return `${m[1]}:${m[2]}`;
-    m = id.match(/^auto:(\d{4}-\d{2}-\d{2}):(\d+)$/); if (m) return `${m[1]}:${m[2]}`;
+    m = id.match(/^auto:(\d{4}-\d{2}-\d{2}):(\d+)(?::\w+)?$/); if (m) return `${m[1]}:${m[2]}`;
     m = id.match(/^day:(\d{4}-\d{2}-\d{2}):(\d+):(\d+)$/); if (m) { const i = exMap(m[1]).get(id); return i == null ? null : `${m[1]}:${i}`; }
     return null;
   };
@@ -181,15 +181,30 @@
     // estimation « Je pense avoir retenu » à 100 % : le test de cette info ne pose que des questions à réponse tapée
     // (les quiz globaux, eux, gardent le choix de l'élève : bouton « Choix » / réponse libre)
     const typedOnly = ((S().retain || {})[`${date}:${i}`]) === 100;
-    day.lessons.forEach((l, li) => l.exercises.forEach((ex, ei) => { const id = `day:${date}:${li}:${ei}`; if (map.get(id) === i && ((ex.t === 'qcm' && ex.c.length <= 4) || ex.t === 'vf' || (typedOnly && ex.t === 'input'))) items.push({ ex, id }); }));
-    Object.values(mem().cards).filter(c => c.d === date && c.sid === i).forEach(c => { const ex = exOfCard(c); if (ex) items.push({ ex, id: 'mem:' + c.id }); });
-    if (!items.length && !typedOnly) {   // secours : reconnaître l'info à partir de son résumé (QCM de titres : pas en mode « réponses à taper »)
+    day.lessons.forEach((l, li) => l.exercises.forEach((ex, ei) => { const id = `day:${date}:${li}:${ei}`; if (map.get(id) === i && ((ex.t === 'qcm' && ex.c.length <= 4) || ex.t === 'vf' || ex.t === 'input')) items.push({ ex, id }); }));
+    // fiches nom / date / chiffre de cette info : celles déjà en mémoire, et celles qu'on peut tirer de son texte
+    const cards = Object.values(mem().cards).filter(c => c.d === date && c.sid === i);
+    cardsOf(day).filter(c => c.sid === i && !cards.some(x => x.id === c.id)).forEach(c => cards.push(c));
+    cards.forEach(c => { const ex = exOfCard(c); if (ex) items.push({ ex, id: 'mem:' + c.id }); });
+    // au moins 3 questions différentes : on complète par des questions justes par construction
+    const first = (plain(s.text).match(/^.*?[.!?](?=\s|$)/) || [plain(s.text)])[0].slice(0, 230);
+    if (items.length < 3) {   // quelles rédactions ont couvert l'info (une seule bonne réponse : les autres viennent d'autres infos du jour)
+      const mine = (s.sources || []).map(x => x && x.name).filter(Boolean), mineN = new Set(mine.map(n => n.toLowerCase()));
+      const others = shuffle([...new Set(day.stories.flatMap((x, j) => j === i ? [] : (x.sources || []).map(y => y && y.name)).filter(n => n && !mineN.has(n.toLowerCase()) && !first.includes(n)))]).slice(0, 3);
+      const good = shuffle(mine.filter(n => !first.includes(n)))[0];
+      if (good && others.length === 3) {
+        const ch = shuffle([good, ...others]);
+        items.push({ ex: { t: 'qcm', q: `Quelle rédaction a publié cette info ? « ${first} »`, c: ch, a: ch.indexOf(good), x: `Cette info est recoupée par ${mine.join(', ')}.` }, id: `auto:${date}:${i}:src` });
+      }
+    }
+    if (items.length < 3 && !typedOnly) {   // secours : reconnaître l'info à partir de son résumé (QCM de titres : pas en mode « réponses à taper »)
       const first = (plain(s.text).match(/^.*?[.!?](?=\s|$)/) || [plain(s.text)])[0].slice(0, 230);
       const others = shuffle(day.stories.filter((_, j) => j !== i)).slice(0, 3).map(x => x.title);
       if (others.length < 2) return null;
       const ch = shuffle([s.title, ...others]);
       items.push({ ex: { t: 'qcm', q: `Quelle info correspond à ce résumé ? « ${first} »`, c: ch, a: ch.indexOf(s.title), x: `C'était : ${s.title}.` }, id: `auto:${date}:${i}` });
     }
+    { const seen = new Set(); for (let k = items.length - 1; k >= 0; k--) { const q = String(items[k].ex.q || ''); if (seen.has(q)) items.splice(k, 1); else seen.add(q); } }   // jamais deux fois la même question
     const used = p => (ctx.usedUp && ctx.usedUp(p.ex, p.id) ? 1 : 0);   // formulations encore jamais vues d'abord
     const pick = shuffle(items).sort((a, b) => used(a) - used(b)).slice(0, 6);
     // contexte : le sujet de l'info pour ses questions ; rien de plus pour les fiches (la phrase à trous situe déjà l'info)

@@ -1013,3 +1013,24 @@ body.in-welcome { overflow: hidden; }
 .f-quiz .ex-prim small { color: rgba(255,255,255,.7); }
 /* vidéo refusée par le lecteur YouTube (limite d'âge…) : message, puis passage automatique au résumé */
 .f-unav { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; background: rgba(0,0,0,.82); color: #fff; font-weight: 700; font-size: 16px; line-height: 1.45; z-index: 5; }
+/* sommaire par rubrique (replié par défaut) */
+.toc { margin: 4px 0 14px; scroll-margin-top: 70px; }
+.toc-box { border: 2px solid var(--line); border-radius: 16px; background: var(--card); }
+.toc-box > summary { list-style: none; cursor: pointer; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 10px 12px; }
+.toc-box > summary::-webkit-details-marker { display: none; }
+.toc-box > summary::after { content: "▾"; margin-left: auto; opacity: .6; transition: transform .2s; }
+.toc-box[open] > summary::after { transform: rotate(180deg); }
+.toc-h { font-weight: 800; font-size: 14px; margin-right: 4px; }
+.toc-tag { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 600; padding: 3px 9px; border-radius: 999px; background: color-mix(in srgb, var(--tag) 14%, transparent); }
+.toc-tag b { color: var(--tag); }
+.toc-group { padding: 4px 12px 10px; border-top: 1px solid var(--line); }
+.toc-gh { font: 800 12px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--tag); margin: 8px 0; }
+.toc-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.toc-list .toc-chip { max-width: 100%; white-space: normal; text-align: left; }
+/* carte d'info allégée : estimation et résultat aux quiz seulement quand la carte est dépliée */
+.s-actions { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.s-quick { border: 0; background: none; color: var(--blue); font: 700 14px var(--sans); cursor: pointer; padding: 6px 0; }
+.s-card:not(.open) .s-self { display: none; }
+.s-card.open .s-quick { display: none; }
+/* fluidité : le navigateur ne dessine que les cartes visibles (longue page Actu) */
+.s-card { content-visibility: auto; contain-intrinsic-size: auto 300px; }

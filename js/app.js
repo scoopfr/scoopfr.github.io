@@ -836,15 +836,26 @@
       <h3>${esc(s.title)}</h3>
       <div class="s-body"><p class="s-text">${linkTerms(rich(s.text))}</p>
         <div class="s-more">${s.why ? `<div class="why"><b>💡 Bon à savoir :</b> ${linkTerms(rich(s.why))}</div>` : ''}${sourcesBlock(s, date, i)}<p class="report-row">${reportLink(s.title, `Édition du ${date}, info n° ${i + 1} : « ${s.title} »`)}</p></div></div>
-      <button class="s-toggle" data-story-toggle>Lire la suite ↓</button>
-      ${retainBlock(date, i)}
-      ${EXT.storyBar ? EXT.storyBar(date, i) : ''}
+      <div class="s-actions"><button class="s-toggle" data-story-toggle>Lire la suite ↓</button><button class="s-quick" data-start="story:${esc(date)}:${i}">🧠 Me tester</button></div>
+      <div class="s-self">${retainBlock(date, i)}
+      ${EXT.storyBar ? EXT.storyBar(date, i) : ''}</div>
     </article>`;
   }
-  const tocChips = items => `<nav class="toc-chips" id="toc" aria-label="Aller à une info">${items.map(({ day, s, i }) => {
+  // Sommaire rangé par rubrique (Politique, Monde, Économie…) : replié par défaut pour ne pas encombrer l'écran,
+  // la ligne de résumé montre déjà les rubriques et leur nombre d'infos
+  const tocChip = ({ day, s, i }) => {
     const v = (S.retain || {})[sKey(day.date, i)];
-    return `<button class="toc-chip ${isRead(day.date, i) ? 'read' : ''}" data-scroll="s-${day.date}-${i}" data-sk="${sKey(day.date, i)}" style="--tag:${esc(s.color || (day.tagColors || {})[s.tag] || '#E63946')}"><i></i><span>${esc(s.title.length > 34 ? s.title.slice(0, 32) + '…' : s.title)}</span><b class="toc-pct">${v == null ? '' : v + ' %'}</b>${EXT.storyBar ? EXT.storyBar(day.date, i, true) : ''}</button>`;
-  }).join('')}</nav>`;
+    return `<button class="toc-chip ${isRead(day.date, i) ? 'read' : ''}" data-scroll="s-${day.date}-${i}" data-sk="${sKey(day.date, i)}" style="--tag:${esc(s.color || (day.tagColors || {})[s.tag] || '#E63946')}"><i></i><span>${esc(s.title.length > 46 ? s.title.slice(0, 44) + '…' : s.title)}</span><b class="toc-pct">${v == null ? '' : v + ' %'}</b>${EXT.storyBar ? EXT.storyBar(day.date, i, true) : ''}</button>`;
+  };
+  const tocChips = items => {
+    const groups = new Map();
+    items.forEach(it => { const t = it.s.tag || 'Autres'; if (!groups.has(t)) groups.set(t, []); groups.get(t).push(it); });
+    const color = it => it.s.color || (it.day.tagColors || {})[it.s.tag] || '#E63946';
+    return `<nav class="toc" id="toc" aria-label="Sommaire par rubrique"><details class="toc-box">
+      <summary><span class="toc-h">📑 Sommaire</span>${[...groups].map(([t, l]) => `<span class="toc-tag" style="--tag:${esc(color(l[0]))}">${TAG_ICON[t] || '📌'} ${esc(t)} <b>${l.length}</b></span>`).join('')}</summary>
+      ${[...groups].map(([t, l]) => `<div class="toc-group" style="--tag:${esc(color(l[0]))}"><div class="toc-gh">${TAG_ICON[t] || '📌'} ${esc(t)}</div><div class="toc-list">${l.map(tocChip).join('')}</div></div>`).join('')}
+    </details></nav>`;
+  };
 
   async function viewDay(date) {
     // sans date : le fil des 24 dernières heures ; avec une date : l'édition complète de ce jour (archives)
@@ -992,6 +1003,16 @@
     else if (view === 'review') { view = 'learn'; arg = 'revoir'; }
     if (view === 'learn' && !arg) arg = 'entrainement';   // « S'entraîner » ouvre toujours le hub des entraînements
     if (view !== 'feed' && F) closeFeed();
+    // leçon ouverte (#/lesson/<clé>) : après une actualisation, on remet la page d'origine dessous et on rouvre la leçon
+    if (view === 'lesson') {
+      if (L) return;
+      let back = '#/home'; try { back = sessionStorage.getItem('scoop.lessonBack') || back; } catch (e) { /* ignore */ }
+      const key = decodeURIComponent(arg || '');
+      try { history.replaceState(null, '', /^#\/lesson\//.test(back) ? '#/home' : back); } catch (e) { /* ignore */ }
+      await route();
+      if (key && lessonFromKey(key)) startLesson(key);
+      return;
+    }
     const navKey = view === 'archive' ? 'day' : view;
     $$('.nav-link').forEach(a => a.classList.toggle('active', a.dataset.nav === navKey));
     if (view === 'feed') {
@@ -1072,6 +1093,11 @@
     // un test se rouvre toujours ; hors leçon du jour (rangée info par info), les questions aux formulations encore jamais vues passent en premier
     if (cfg.mode !== 'day') items = [...items.filter(x => !usedUp(x.ex, x.id)), ...items.filter(x => usedUp(x.ex, x.id))];
     L = { cfg, queue: items, pos: 0, total: items.length, resolved: 0, firstOk: 0, xp: 0, combo: 0, maxCombo: 0, t0: Date.now(), state: 'answer', check: null };
+    // l'adresse dit quelle leçon est ouverte : une actualisation (ou le « tirer pour rafraîchir » du téléphone)
+    // rouvre cette leçon au lieu de renvoyer à l'accueil ; la page d'où l'on vient est gardée pour la fermeture
+    const here = location.hash || '#/home';
+    if (!/^#\/lesson\//.test(here)) { try { sessionStorage.setItem('scoop.lessonBack', here); } catch (e) { /* ignore */ } }
+    try { history.replaceState(null, '', '#/lesson/' + encodeURIComponent(key)); } catch (e) { /* ignore */ }
     document.body.classList.add('in-lesson');
     $('#lesson').hidden = false;
     refreshModeToggle();
@@ -1089,6 +1115,10 @@
     L = null;
     $('#lesson').hidden = true;
     document.body.classList.remove('in-lesson');
+    if (/^#\/lesson\//.test(location.hash)) {
+      let back = '#/home'; try { back = sessionStorage.getItem('scoop.lessonBack') || back; } catch (e) { /* ignore */ }
+      try { history.replaceState(null, '', back); } catch (e) { /* ignore */ }
+    }
     route();
   }
 
@@ -1455,8 +1485,30 @@
   }
   const simil = (a, b) => 1 - lev(a, b) / Math.max(a.length, b.length, 1);
   const FREE_STOP = new Set('le la les un une des du de au aux et ou en dans sur pour par avec sans sous son sa ses leur leurs qui que dont est sont plus pas'.split(' '));
+  // Nombres écrits en lettres → chiffres, des deux côtés : « huit » = « 8 », « soixante et une » = « 61 »,
+  // « quatre-vingt-dix » = « 90 », « deux mille » = « 2000 ». « un/une » seuls restent des articles.
+  const NUMW = { zero: 0, un: 1, une: 1, deux: 2, trois: 3, quatre: 4, cinq: 5, six: 6, sept: 7, huit: 8, neuf: 9, dix: 10, onze: 11, douze: 12, treize: 13, quatorze: 14, quinze: 15, seize: 16, vingt: 20, vingts: 20, trente: 30, quarante: 40, cinquante: 50, soixante: 60, cent: 100, cents: 100, mille: 1000 };
+  function numify(t) {
+    const w = String(t).split(' '), out = [];
+    for (let i = 0; i < w.length; i++) {
+      if (!(w[i] in NUMW) || ((w[i] === 'un' || w[i] === 'une') && !(w[i + 1] in NUMW && !['un', 'une'].includes(w[i + 1])))) { out.push(w[i]); continue; }
+      let total = 0, cur = 0, j = i;
+      for (; j < w.length; j++) {
+        const x = w[j];
+        if (x === 'et' && j > i && w[j + 1] in NUMW) continue;
+        if (!(x in NUMW)) break;
+        const v = NUMW[x];
+        if (v === 100) cur = (cur || 1) * 100;
+        else if (v === 1000) { total += (cur || 1) * 1000; cur = 0; }
+        else if (v === 20 && cur % 100 === 4) cur += 76;   // quatre-vingt(s)
+        else cur += v;
+      }
+      out.push(String(total + cur)); i = j - 1;
+    }
+    return out.join(' ');
+  }
   function answerOk(user, expected) {
-    const u = norm(user), x = norm(expected);
+    const u = numify(norm(user)).replace(/(\d) (\d{3})\b/g, '$1$2'), x = numify(norm(expected)).replace(/(\d) (\d{3})\b/g, '$1$2');
     if (!u) return false;
     if (u === x) return true;
     // les nombres (dates, chiffres) doivent être exacts
