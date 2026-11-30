@@ -295,6 +295,19 @@ window.SCOOP_DAYS['2026-11-30'] = {
         {"name": "Libération", "url": "https://www.liberation.fr/international/moyen-orient/irak-sept-nouveaux-jihadistes-francais-condamnes-a-la-perpetuite-dont-adrien-guihal-20261130_ZZLSV7HNTNEN5MCHJW7G2PAFZQ/", titre: 'Irak : sept nouveaux jihadistes français condamnés à la perpétuité, dont Adrien Guihal', extrait: 'Ces nouveaux jugements portent à 45 le nombre de Français condamnés par la justice irakienne depuis le mois de septembre. Trois ont notamment été condamnés à quinze ans d’emprisonnement.' },
         {"name": "Euronews", "url": "https://fr.euronews.com/2026/11/30/irak-sept-nouveaux-djihadistes-francais-condamnes-a-la-perpetuite-pour-leur-appartenance-a", titre: 'Irak : sept nouveaux djihadistes Français condamnés à la perpétuité pour leur appartenance à l\'EI', extrait: 'Ces condamnations s\'inscrivent dans une série de procès visant 47 jihadistes français, transférés en Irak l\'an dernier après plusieurs années de détention dans des prisons administrées par les forces kurdes en Syrie.' }
       ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Financement libyen : pas de retour en prison pour Sarkozy, reconnu coupable d'association de malfaiteurs",
+      "sujet": "L'affaire du financement libyen jugée en appel",
+      "text": "La cour d'appel de Paris a rendu lundi 30 novembre son arrêt dans l'affaire du financement libyen. Son président, **Olivier Géron**, a annoncé d'emblée qu'il ne délivrerait **aucun mandat de dépôt**, ni immédiat ni différé : **Nicolas Sarkozy** ne retournera donc pas en prison dans l'immédiat. Selon Le Figaro et Mediapart, l'ancien président a été reconnu coupable d'**association de malfaiteurs**. Le parquet général avait requis sept ans de prison contre lui.",
+      "why": "Un mandat de dépôt est l'ordre d'incarcérer une personne tout de suite. En refusant d'en prononcer, la cour laisse Nicolas Sarkozy libre, même si la condamnation peut encore être contestée : un journaliste distingue la décision sur la culpabilité de celle sur l'incarcération.",
+      "sources": [
+        {"name": "franceinfo", "url": "https://www.franceinfo.fr/politique/nicolas-sarkozy/direct-nicolas-sarkozy-va-t-il-retourner-en-prison-la-cour-d-appel-de-paris-rend-sa-decision-tres-attendue-dans-l-affaire-des-soupcons-de-financement-libyen_8301552.html", titre: 'Procès en appel de Nicolas Sarkozy : le président de la cour annonce qu\'aucun mandat de dépôt ne sera prononcé', extrait: 'Dans cette affaire, l\'ex-chef de l\'Etat avait passé vingt jours en détention, après sa condamnation en première instance à cinq ans de prison ferme.' },
+        {"name": "Le Figaro", "url": "https://www.lefigaro.fr/actualite-france/en-direct-proces-en-appel-du-financement-libyen-l-ex-president-nicolas-sarkozy-fixe-sur-son-sort-ce-lundi-20261130", titre: 'Procès en appel de Nicolas Sarkozy : l\'ex-président reconnu coupable d\'association de malfaiteurs, annonce la cour', extrait: 'Une vingtaine d\'années après les faits qui lui sont reprochés, Nicolas Sarkozy joue lundi tant sa liberté que sa postérité de chef de l\'État français.' },
+        {"name": "Mediapart", "url": "https://www.mediapart.fr/journal/france/301126/en-direct-nicolas-sarkozy-condamne-en-appel-pour-association-de-malfaiteurs", titre: 'En direct: Nicolas Sarkozy condamné en appel pour association de malfaiteurs', extrait: 'La cour d\'appel de Paris rend lundi, à partir de 13 h 30, son arrêt dans l\'affaire des financements libyens de la campagne de 2007.' },
+        {"name": "RFI", "url": "https://www.rfi.fr/fr/france/20261130-direct-proc%C3%A8s-du-financement-libyen-nicolas-sarkozy-suspendu-%C3%A0-la-d%C3%A9cision-de-la-cour-d-appel", titre: 'Procès du financement libyen: pas de mandat de dépôt demandé, Nicolas Sarkozy ne retournera pas en prison dans l\'immédiat', extrait: 'Alors que la Cour a commencé la lecture du délibéré, son président a d\'ores et déjà annoncé qu\'il ne délivrerait aucun mandat de dépôt.' }
+      ]
     }
   ],
   "shorts": [
@@ -952,9 +965,23 @@ window.SCOOP_DAYS['2026-11-30'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {"t": "qcm", "q": "Qu'a annoncé le président de la cour d'appel, Olivier Géron, au début de la lecture de l'arrêt ?", "c": ["Qu'il ne délivrerait aucun mandat de dépôt", "Que Nicolas Sarkozy était relaxé", "Que le procès était renvoyé", "Que la peine était alourdie à sept ans"], "a": 0, "x": "Il a prévenu qu'il n'y aurait aucun mandat de dépôt, ni immédiat ni différé."},
+        {"t": "vf", "q": "Nicolas Sarkozy retourne en prison dès lundi soir après l'arrêt de la cour d'appel.", "a": false, "x": "Sans mandat de dépôt, il ne retourne pas en prison dans l'immédiat."},
+        {"t": "qcm", "q": "Pour quel délit Nicolas Sarkozy a-t-il été reconnu coupable, selon Le Figaro et Mediapart ?", "c": ["Association de malfaiteurs", "Corruption passive", "Trafic d'influence", "Recel de détournement"], "a": 0, "x": "Le Figaro et Mediapart annoncent une culpabilité d'association de malfaiteurs."},
+        {"t": "input", "q": "Combien d'années de prison le parquet général a-t-il requises contre Nicolas Sarkozy en appel ?", "a": ["7", "sept"], "x": "Le parquet général avait requis sept ans de prison.", "hint": "Un nombre"},
+        {"t": "vf", "q": "Un mandat de dépôt est l'ordre d'incarcérer immédiatement une personne.", "a": true, "x": "C'est un ordre d'incarcération immédiate décidé par la juridiction."},
+        {"t": "write", "q": "🏷️ Titre", "src": "Dépêche :\n\nLa cour d'appel de Paris a rendu lundi son arrêt dans l'affaire du financement libyen. Son président a annoncé qu'il ne délivrerait aucun mandat de dépôt : Nicolas Sarkozy, reconnu coupable d'association de malfaiteurs selon plusieurs médias, ne retournera pas en prison dans l'immédiat.\n\nÉcris un **titre** de 70 signes maximum.", "max": 70, "model": "Financement libyen : Sarkozy ne retournera pas en prison pour l'instant", "crit": ["70 signes maximum", "Nicolas Sarkozy et l'absence de retour en prison sont identifiés", "Un titre factuel, sans adjectif ni opinion"]}
+      ]
     }
   ],
   "updates": [
-    { "at": "11:00", "stories": [10, 11, 12] }
+    { "at": "11:00", "stories": [10, 11, 12] },
+    { "at": "14:00", "stories": [13] }
   ]
 };
