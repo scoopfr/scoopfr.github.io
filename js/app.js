@@ -139,8 +139,22 @@
     if (DAYS[date]) return DAYS[date];
     try { await loadScript(`data/days/${date}.js?t=${Date.now()}`); } catch (e) { return null; }
     const d = (window.SCOOP_DAYS || {})[date];
-    if (d) DAYS[date] = d;
+    if (d) { (d.stories || []).forEach(s => { s.tag = rubrique(s); }); d.tagColors = Object.assign({}, TAG_COLOR, d.tagColors || {}); DAYS[date] = d; }
     return d || null;
+  }
+  // Rubriques : une liste fixe, dans cet ordre (sommaire), et un rangement sûr. Les synonymes sont ramenés à la
+  // rubrique (« International » → Monde, « France » → Société) et une info de sport va en Sport, quelle que soit
+  // l'étiquette de l'édition (« OM-Auxerre » était rangé dans Société).
+  const RUBRIQUES = ['Politique', 'Europe', 'Monde', 'Économie', 'Justice', 'Société', 'Médias', 'Culture', 'Sport', 'Climat', 'Sciences'];
+  const TAG_ALIAS = { international: 'Monde', monde: 'Monde', france: 'Société', societe: 'Société', 'société': 'Société', sports: 'Sport', sport: 'Sport', environnement: 'Climat', ecologie: 'Climat', science: 'Sciences', sciences: 'Sciences', espace: 'Sciences', sante: 'Société', 'santé': 'Société', economie: 'Économie', 'économie': 'Économie', media: 'Médias', medias: 'Médias', 'médias': 'Médias' };
+  const TAG_COLOR = { 'Politique': '#3A86FF', 'Europe': '#4361EE', 'Monde': '#2A9D8F', 'Économie': '#D9A20F', 'Justice': '#9D4EDD', 'Société': '#E76F51', 'Médias': '#E63946', 'Culture': '#F15BB5', 'Sport': '#2BA84A', 'Climat': '#52B788', 'Sciences': '#00B4D8' };
+  const SPORT_RX = /\b(football|rugby|tennis|basket|handball|cyclisme|athlétisme|natation|ski|boxe|judo|formule 1|F1|Ligue 1|Ligue des champions|Coupe du monde|CAN \d{4}|Euro \d{4}|JO\b|Jeux olympiques|XV de France|OM|PSG|OL|Vélodrome|Parc des Princes|Roland-Garros|Tour de France|match|championnat|sélectionneur|entraîneur|buteur)\b/;
+  function rubrique(s) {
+    const raw = String(s.tag || '').trim(), k = raw.toLowerCase();
+    let t = RUBRIQUES.includes(raw) ? raw : (TAG_ALIAS[k] || TAG_ALIAS[k.normalize('NFD').replace(/[\u0300-\u036f]/g, '')] || raw || 'Société');
+    // le sport l'emporte quand le titre parle d'un club, d'un championnat ou d'une compétition (sauf rubrique Justice / Politique explicite)
+    if (t !== 'Sport' && !['Justice', 'Politique'].includes(t) && SPORT_RX.test(String(s.title || ''))) t = 'Sport';
+    return t;
   }
 
   // ---------- Clés de leçons ----------
@@ -475,7 +489,7 @@
     });
     save(); renderChrome();
   }
-  const TAG_ICON = { 'Politique': '🏛️', 'Monde': '🌍', 'Justice': '⚖️', 'Économie': '💶', 'Climat': '🌡️', 'Europe': '🇪🇺', 'Médias': '📰', 'Société': '👥', 'Culture': '🎭' };
+  const TAG_ICON = { 'Politique': '🏛️', 'Monde': '🌍', 'Justice': '⚖️', 'Économie': '💶', 'Climat': '🌡️', 'Europe': '🇪🇺', 'Médias': '📰', 'Société': '👥', 'Culture': '🎭', 'Sport': '⚽', 'Sciences': '🔬' };
   const ringSvg = (v, goal, ico) => { const R = 22, C = 2 * Math.PI * R, p = Math.min(1, v / Math.max(1, goal)); return `<svg class="hm-ring" viewBox="0 0 56 56" aria-hidden="true"><circle class="bg" cx="28" cy="28" r="${R}"/><circle class="fg" cx="28" cy="28" r="${R}" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - p)}" transform="rotate(-90 28 28)"/><text x="28" y="34" text-anchor="middle" font-size="18">${ico}</text></svg>`; };
 
   // LA prochaine chose à faire : une seule grosse action, choisie pour toi
@@ -849,7 +863,8 @@
   };
   const tocChips = items => {
     const groups = new Map();
-    items.forEach(it => { const t = it.s.tag || 'Autres'; if (!groups.has(t)) groups.set(t, []); groups.get(t).push(it); });
+    // rubriques dans un ordre fixe (Politique, Europe, Monde, Économie…), pas dans l'ordre d'arrivée des infos
+    [...items].sort((a, b) => (RUBRIQUES.indexOf(a.s.tag) + 1 || 99) - (RUBRIQUES.indexOf(b.s.tag) + 1 || 99)).forEach(it => { const t = it.s.tag || 'Autres'; if (!groups.has(t)) groups.set(t, []); groups.get(t).push(it); });
     const color = it => it.s.color || (it.day.tagColors || {})[it.s.tag] || '#E63946';
     return `<nav class="toc" id="toc" aria-label="Sommaire par rubrique"><details class="toc-box">
       <summary><span class="toc-h">📑 Sommaire</span>${[...groups].map(([t, l]) => `<span class="toc-tag" style="--tag:${esc(color(l[0]))}">${TAG_ICON[t] || '📌'} ${esc(t)} <b>${l.length}</b></span>`).join('')}</summary>

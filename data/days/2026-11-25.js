@@ -25,7 +25,7 @@ window.SCOOP_DAYS['2026-11-25'] = {
       ]
     },
     {
-      tag: 'Société',
+      tag: 'Politique',
       title: 'Logement : l’Assemblée adopte la loi avec les voix du RN',
       sujet: "L’Assemblée adopte un projet de loi grâce aux voix du RN",
       text: 'L’Assemblée nationale a largement adopté le projet de loi « de relance et de décentralisation » du logement, grâce aux voix de la droite et de l’extrême droite. Le Rassemblement national a obtenu un amendement qui met fin à l’**interdiction de louer les passoires thermiques**. Le ministre du logement, **Vincent Jeanbrun**, mise sur la suppression de cet amendement lors de la **commission mixte paritaire de décembre**.',
@@ -120,7 +120,7 @@ window.SCOOP_DAYS['2026-11-25'] = {
       ]
     },
     {
-      tag: 'Société',
+      tag: 'Sport',
       title: 'CAN 2025 : le Tribunal arbitral du sport rend le titre au Sénégal',
       sujet: "Football : rebondissement pour le titre de la CAN 2025",
       text: 'Le **Tribunal arbitral du sport** (TAS) a tranché mardi 24 novembre : il a contredit le jury d’appel de la Confédération africaine de football qui, le 17 mars, avait déchu le Sénégal du titre de la CAN 2025. Le Sénégal est donc réinstallé champion d’Afrique, dix mois après une finale houleuse à Rabat. Le Sénégal célèbre, tandis que le Maroc se montre fataliste.',
@@ -182,7 +182,7 @@ window.SCOOP_DAYS['2026-11-25'] = {
       ]
     },
     {
-      tag: 'France',
+      tag: 'Économie',
       title: 'Apprentissage : la Cour des comptes alerte sur des fraudes et des abus',
       sujet: "Apprentissage : un rapport alerte sur des fraudes et des abus",
       text: 'Dans un rapport publié mercredi 25 novembre, la **Cour des comptes** pointe de nombreuses défaillances dans les aides à l’apprentissage, dont le budget a fortement augmenté. Selon franceinfo, **10 à 20 %** de l’argent public dépensé seraient concernés par des risques de fraude et d’abus (contrats fictifs, nombre excessif d’apprentis par maître d’apprentissage). Libération évoque entre **1,5 et 3 milliards d’euros** détournés chaque année et une « faille systémique dans le contrôle ».',
@@ -221,7 +221,7 @@ window.SCOOP_DAYS['2026-11-25'] = {
       ]
     },
     {
-      tag: 'Europe',
+      tag: 'Sciences',
       title: 'Espace : la mission européenne Hera dévoile le chaos de l’astéroïde Dimorphos',
       sujet: "Espace : la mission Hera observe l’astéroïde Dimorphos",
       text: 'L’**Agence spatiale européenne** (ESA) a publié, mercredi 25 novembre, les premières images de **Dimorphos**, l’astéroïde percuté volontairement il y a quatre ans par la sonde américaine **DART** de la NASA, dans une première expérience de défense spatiale. Dans le cadre de sa mission **Hera**, elle montre une vaste zone d’impact et des centaines de roches à la dérive près de la surface. Selon Le Temps, ce nuage de rochers « de la taille d’une machine à laver » est un imprévu qui complique la mission.',

@@ -362,7 +362,7 @@ window.SCOOP_DAYS['2026-11-27'] = {
       ]
     },
     {
-      "tag": "Société",
+      "tag": "Sport",
       "title": "OM-Levski Sofia : deux enquêtes ouvertes après les violences au Vélodrome",
       "sujet": "Des affrontements entre supporters ont fait des blessés avant le match de Ligue Europa",
       "text": "Jeudi 26 novembre, des affrontements ont éclaté entre supporters marseillais et bulgares au **stade Vélodrome**, avant le match de Ligue Europa entre l’OM et le **Levski Sofia** (victoire marseillaise 1-0). Au moins 11 blessés sont recensés côté bulgare selon France 24. Le **parquet de Marseille** a ouvert deux enquêtes : l’une pour « violences volontaires aggravées », l’autre pour « incitation à la haine » après des saluts nazis. L’OM est menacé de fortes sanctions de l’**UEFA**.",

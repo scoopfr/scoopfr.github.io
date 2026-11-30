@@ -617,7 +617,7 @@ window.SCOOP_DAYS['2026-11-29'] = {
       ]
     },
     {
-      "tag": "Société",
+      "tag": "Sport",
       "title": "Facile vainqueur à Auxerre, l'OM réalise la bonne affaire du week-end et grimpe provisoirement sur le podium de Ligue 1",
       "text": "franceinfo : « En supériorité numérique dès la pause, les Phocéens se sont imposés (2-0) grâce à des buts d'Amine Gouiri et d'Igor Paixao, dimanche. » AFP (via Le Figaro) : « Les Marseillais ont surclassé l’AJA (0-2) en Bourgogne et retrouvent le podium de Ligue 1 avant le choc Lyon-Monaco ce dimanche soir. » Information également rapportée par 20 Minutes.",
       "why": "",

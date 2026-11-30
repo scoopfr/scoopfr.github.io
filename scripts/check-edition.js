@@ -88,6 +88,9 @@
     }));
     stories.forEach((s, i) => {
       const where = `Info ${i} « ${String(s.title || '').slice(0, 50)} »`;
+      const RUBRIQUES = ['Politique', 'Europe', 'Monde', 'Économie', 'Justice', 'Société', 'Médias', 'Culture', 'Sport', 'Climat', 'Sciences'];
+      if (!RUBRIQUES.includes(s.tag)) E(`${where} : rubrique « ${s.tag} » inconnue (choisis parmi ${RUBRIQUES.join(', ')})`);
+      if (s.tag === 'Société' && /\b(football|rugby|tennis|OM|PSG|Ligue 1|match|championnat|Vélodrome)\b/.test(String(s.title))) E(`${where} : une info de sport va dans la rubrique Sport, pas Société`);
       if (!s.sujet) { W(`${where} : pas de « sujet » (l'app n'affichera que la rubrique au-dessus des questions)`); return; }
       const sj = ' ' + norm(s.sujet) + ' ';
       if (norm(s.sujet) === norm(s.title)) E(`${where} : le sujet ne doit pas recopier le titre`);

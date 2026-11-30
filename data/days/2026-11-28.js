@@ -454,7 +454,7 @@ window.SCOOP_DAYS['2026-11-28'] = {
       ]
     },
     {
-      "tag": "International",
+      "tag": "Europe",
       "title": "Canaries : au moins 14 migrants retrouvés morts au large d'El Hierro",
       "sujet": "Le naufrage survient à la veille des élections générales espagnoles, où l'immigration est un thème majeur",
       "text": "Au moins **14 migrants** ont été retrouvés morts au large des **Canaries** après le naufrage d'une embarcation, vendredi 27 novembre, près de l'île d'**El Hierro**. Cette île d'environ 12 000 habitants fait face depuis plusieurs semaines à un **afflux** de migrants venus d'Afrique, qui a poussé les autorités à décréter l'**état d'urgence**, selon Libération. Le drame intervient avant les **élections générales de dimanche** en Espagne.",
@@ -481,7 +481,7 @@ window.SCOOP_DAYS['2026-11-28'] = {
       ]
     },
     {
-      "tag": "Politique",
+      "tag": "Europe",
       "title": "Elections législatives en Espagne : l’ultime pari de Pedro Sanchez",
       "text": "Le Monde : « « Le modèle espagnol sous pression » (3/3). » France 24 : « L'Espagne retient son souffle ce samedi 28 novembre, à la veille d'élections décisives dans lesquelles le socialiste Pedro Sanchez joue son maintien à la tête du gouvernement face à une droite donnée favorite et qui pourrait accéder au pouv […] » Information également rapportée par RFI, Courrier international.",
       "why": "",
@@ -539,7 +539,7 @@ window.SCOOP_DAYS['2026-11-28'] = {
       ]
     },
     {
-      "tag": "International",
+      "tag": "Monde",
       "title": "Malouines : le tribunal du droit de la mer rejette la demande de l'Argentine contre un projet pétrolier",
       "sujet": "Buenos Aires contestait le droit de Londres d'autoriser l'exploitation du pétrole au large de l'archipel",
       "text": "Samedi 28 novembre, le **Tribunal international du droit de la mer** (TIDM) a **rejeté** une demande de l'**Argentine** visant à bloquer en urgence l'avancée d'un **projet pétrolier** au large des **îles Malouines**, archipel administré par le **Royaume-Uni**. Selon Le Figaro (dépêche AFP), l'Argentine affirmait que ses demandes de mesures d'urgence pouvaient être examinées sans trancher la question de la souveraineté sur les îles.",
@@ -566,7 +566,7 @@ window.SCOOP_DAYS['2026-11-28'] = {
       ]
     },
     {
-      "tag": "International",
+      "tag": "Europe",
       "title": "Allemagne : le BSW assume une collaboration ponctuelle avec l'AfD",
       "sujet": "Le parti de gauche radicale a validé cette stratégie lors de son congrès national, en lien avec la Saxe-Anhalt",
       "text": "Samedi 28 novembre, lors d'un **congrès national**, le parti de gauche radicale **BSW** a adopté une proposition de **collaboration ponctuelle** avec le parti d'extrême droite **AfD**, ce qui valide sa stratégie en **Saxe-Anhalt**. Selon Le Figaro (dépêche AFP), le BSW exclut toutefois des accords de coalition avec l'AfD ou « la tolérance d'un gouvernement (minoritaire) de l'AfD ».",
@@ -599,7 +599,7 @@ window.SCOOP_DAYS['2026-11-28'] = {
       ]
     },
     {
-      "tag": "International",
+      "tag": "Monde",
       "title": "Taïwan : le Kuomintang conserve la mairie de Taipei",
       "sujet": "Le maire sortant l'emporte face à un candidat critique de Pékin, lors des élections locales",
       "text": "Samedi 28 novembre, le **Kuomintang** (KMT) a **conservé la mairie de Taipei**, capitale de **Taïwan**, lors des élections locales. Le maire sortant **Chiang Wan-an** a été réélu face à **Puma Shen**, candidat du Parti démocrate progressiste (DPP), qui figure sur la liste noire chinoise des indépendantistes. Selon le New York Times, ce résultat sera probablement accueilli avec soulagement en Chine.",

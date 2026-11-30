@@ -122,6 +122,7 @@ def quote(desc, cap=320):
 
 
 TAG_SAFE = [
+    ("Sport", r"football|rugby|tennis|basket|handball|cyclisme|athlétisme|ligue 1|ligue des champions|coupe du monde|\bmatch\b|championnat|\bom\b|\bpsg\b|vélodrome|jeux olympiques|\bjo\b|xv de france|tour de france|roland-garros|sélectionneur"),   # le sport d'abord, avant Justice (violences au stade, décision du TAS)
     ("Justice", r"\btribunal|\bprocès|\bjuge[sr]?\b|condamné|\bparquet\b|mis en examen|cour d'assises|cour criminelle|perpétuité"),
     ("Médias", r"journalis|\barcom\b|\bcnews\b|\bbfm|france télévisions|radio france|audiovisuel|liberté de la presse|reporters sans frontières"),
     ("Politique", r"bardella|rassemblement national|\brn\b|président du r|présidentielle|\bdéputés?\b|\bsénat|assemblée nationale|\bcandidat|premier ministre|gouvernement français|\bélysée|\bprimaire"),

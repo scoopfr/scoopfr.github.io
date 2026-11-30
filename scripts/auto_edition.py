@@ -33,7 +33,7 @@ try:
 except Exception:
     pass
 
-TAGS = ["Politique", "Monde", "Europe", "Économie", "Climat", "Médias", "Justice", "Société", "Culture"]
+TAGS = ["Politique", "Monde", "Europe", "Économie", "Climat", "Médias", "Justice", "Société", "Culture", "Sport", "Sciences"]
 MAX_STORIES = 20
 try:
     PARIS = ZoneInfo("Europe/Paris")
@@ -491,8 +491,8 @@ def grounded(story, cluster):
 
 
 LESSON_TAGS = [{"Politique", "Société", "Économie", "Justice", "Culture", "Climat"},
-               {"Monde", "Europe", "Économie", "Climat"},
-               {"Médias", "Culture", "Société", "Justice", "Politique"}]
+               {"Monde", "Europe", "Économie", "Climat", "Sciences"},
+               {"Médias", "Culture", "Société", "Justice", "Politique", "Sport"}]
 
 
 def dedupe_stories(stories):
@@ -832,6 +832,7 @@ WORDS = [
     ("Éditorial", "Article d'opinion qui engage la rédaction d'un média, distinct de l'information."),
 ]
 TAG_RULES = [
+    ("Sport", r"football|rugby|tennis|basket|handball|cyclisme|athlétisme|ligue 1|ligue des champions|coupe du monde|\bmatch\b|championnat|\bom\b|\bpsg\b|vélodrome|jeux olympiques|\bjo\b|xv de france|tour de france|roland-garros|sélectionneur"),   # le sport d'abord : « OM-Auxerre » était rangé dans Société
     ("Monde", r"ukrain|russ|israël|israel|gaza|iran|chine|états-unis|etats-unis|libye|syrie|onu|otan|guerre|trump|netanyahu"),
     ("Justice", r"tribunal|procès|juge|condamn|justice|parquet|cour |mis en examen|prison"),
     ("Médias", r"média|journal|presse|télévision|réseaux sociaux|tiktok|journaliste"),
@@ -840,7 +841,7 @@ TAG_RULES = [
     ("Europe", r"union européenne|bruxelles|commission européenne|parlement européen|\bue\b|européen"),
     ("Politique", r"gouvernement|assemblée|sénat|ministre|présidentielle|élection|premier ministre|député|macron|parti"),
     ("Culture", r"cinéma|film|festival|musique|livre|prix |exposition|série|théâtre|concert"),
-    ("Société", r"école|santé|logement|retraite|immigration|police|manifest|grève|famille|incendie|football|ligue des champions|match|sport"),
+    ("Société", r"école|santé|logement|retraite|immigration|police|manifest|grève|famille|incendie"),
 ]
 
 
