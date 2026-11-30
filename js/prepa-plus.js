@@ -257,5 +257,6 @@
   }, 'concours');
 
   // ============================================================ PLAN : calendrier + tableau de bord + épreuve blanche en tête
-  ctx.prependPrepaTab('plan', () => calendar() + dashboard() + blancCard());
+  ctx.prependPrepaTab('plan', () => calendar() + dashboard());   // l'épreuve blanche est dans « Réviser »
+  ctx.blancCard = blancCard;
 });

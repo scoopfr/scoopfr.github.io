@@ -610,29 +610,51 @@
       groups.map(([t, ks]) => { const l = ks.map(by).filter(Boolean); return l.length ? `<div class="sec-head"><h2>${t}</h2></div><div class="train-grid">${l.map(trainCard).join('')}</div>` : ''; }).join('');
   }
 
-  // ---------- Onglet « S'entraîner » : Entraînement, Concours, Culture G, Prépa, À revoir ----------
+  // ---------- Onglet « S'entraîner » : 4 espaces, un objectif chacun ----------
+  //  ⚡ Réviser       : les quiz courts du quotidien (quiz du jour, épreuve blanche, culture G, noms et dates, rappel, erreurs)
+  //  📚 Apprendre     : le fond (sujets de fond, fondamentaux, culture G, glossaire, fiches méthode et métier)
+  //  ✍️ S'exercer     : les épreuves (écriture, synthèse, oral, annales, source primaire)
+  //  🎯 Mes concours  : l'organisation (plan et calendrier, choix des écoles, dossier, fiches des écoles, conseils)
+  // Les anciennes adresses (#/learn/entrainement, /concours, /revoir, /prepa/<onglet>) restent valides.
+  const LEARN_SECTIONS = [['reviser', '⚡', 'Réviser'], ['apprendre', '📚', 'Apprendre'], ['exercer', '✍️', 'S\'exercer'], ['objectif', '🎯', 'Mes concours']];
+  const PREPA_SECTION = { plan: 'objectif', concours: 'objectif', dossier: 'objectif', ecoles: 'objectif', conseils: 'objectif', plus: 'objectif',
+    fond: 'apprendre', methode: 'apprendre', metier: 'apprendre', quiz: 'apprendre', ecriture: 'exercer', annales: 'exercer', oral: 'exercer' };
+  const learnNav = on => `<nav class="l-tabs l-tabs4" aria-label="Espaces d'entraînement">${LEARN_SECTIONS.map(([id, ico, label]) => `<a class="l-tab ${id === on ? 'on' : ''}" href="#/learn/${id}">${ico} ${esc(label)}</a>`).join('')}</nav>`;
+  const hubCard = ([ico, title, sub, to]) => to.startsWith('start:')
+    ? `<button class="train-card" data-start="${esc(to.slice(6))}"><span class="tc-ico">${ico}</span><span class="tc-t"><b>${esc(title)}</b><small>${esc(sub)}</small></span><span class="tc-go">▶</span></button>`
+    : `<a class="train-card" href="${esc(to)}"><span class="tc-ico">${ico}</span><span class="tc-t"><b>${esc(title)}</b><small>${esc(sub)}</small></span><span class="tc-go">›</span></a>`;
+  const hub = (lead, groups) => `<p class="l-about">${lead}</p>` + groups.map(([t, cards]) => `<div class="sec-head"><h2>${t}</h2></div><div class="train-grid">${cards.filter(Boolean).map(hubCard).join('')}</div>`).join('');
   function viewLearn(sub, arg) {
-    const rv = S.review.length;
-    const tabs = [['entrainement', '⚡', 'Entraînement'], ['concours', '🧭', 'Concours'], ['culture', '🧠', 'Culture G'], ['prepa', '🎯', 'Prépa'], ['revoir', '🔁', `À revoir${rv ? ` · ${rv}` : ''}`]];
-    sub = tabs.some(t => t[0] === sub) ? sub : 'entrainement';
-    try { localStorage.setItem('scoop.learnTab', sub); } catch (e) { /* ignore */ }
-    let body;
-    if (sub === 'entrainement') return `<nav class="l-tabs" aria-label="Rubriques d'apprentissage">${tabs.map(([id, ico, label]) => `<a class="l-tab ${id === sub ? 'on' : ''}" href="#/learn/${id}">${ico} ${esc(label)}</a>`).join('')}</nav>${viewTrain()}`;
-    if (sub === 'culture') body = viewCulture();
-    else if (sub === 'prepa') body = viewPrepa(arg);
-    else if (sub === 'revoir') body = viewReview();
-    else body = `<div class="kicker">Parcours concours</div>
-      <h1 style="font-size:34px;margin:8px 0 6px">Les fondamentaux</h1>
-      <p class="muted">Institutions, Europe et monde, médias, déontologie, écriture, langue, économie : ce que les concours attendent de toi. Les leçons se débloquent dans l'ordre.</p>
+    // anciennes adresses → nouvel espace
+    const OLD = { entrainement: 'reviser', revoir: 'reviser' };
+    if (OLD[sub] && sub !== 'revoir') sub = OLD[sub];
+    const section = sub === 'prepa' ? (PREPA_SECTION[arg] || 'objectif') : sub === 'revoir' ? 'reviser' : ['concours', 'fondamentaux', 'culture'].includes(sub) ? 'apprendre' : LEARN_SECTIONS.some(t => t[0] === sub) ? sub : 'reviser';
+    try { localStorage.setItem('scoop.learnTab', section); } catch (e) { /* ignore */ }
+    const nav = learnNav(section);
+    if (sub === 'prepa') return nav + viewPrepa(arg);
+    if (sub === 'revoir') return nav + `<p class="l-back"><a href="#/learn/reviser">← Réviser</a></p>` + viewReview();
+    if (sub === 'culture') return nav + `<p class="l-back"><a href="#/learn/apprendre">← Apprendre</a></p>` + viewCulture();
+    if (sub === 'concours' || sub === 'fondamentaux') return nav + `<p class="l-back"><a href="#/learn/apprendre">← Apprendre</a></p><div class="kicker">Les fondamentaux</div>
+      <h1 class="l-h1">Ce que les concours attendent</h1>
+      <p class="muted">Institutions, Europe et monde, médias, déontologie, écriture, langue, économie. Les leçons se débloquent dans l'ordre.</p>
       ${unitsPath(UNITS)}`;
-    const ABOUT = {
-      concours: ['🧭', 'Concours', 'Fais les 7 thèmes dans l\'ordre.'],
-      culture: ['🧠', 'Culture G', 'Quiz d\'histoire, géo, arts, sciences.'],
-      prepa: ['🎯', 'Prépa', 'Trouve tes écoles, écris, passe l\'entretien.'],
-      revoir: ['🔁', 'À revoir', 'Refais tes erreurs jusqu\'à les réussir.']
-    }[sub];
-    return `<nav class="l-tabs" aria-label="Rubriques d'apprentissage">${tabs.map(([id, ico, label]) => `<a class="l-tab ${id === sub ? 'on' : ''}" href="#/learn/${id}">${ico} ${esc(label)}</a>`).join('')}</nav>
-      <p class="l-about"><b>${ABOUT[0]} ${ABOUT[1]} :</b> ${ABOUT[2]}</p>${body}`;
+    const items = trainItems(), ti = k => { const x = items.find(i => i.k === k); return x ? [x.ico, x.title, x.sub, x.start ? 'start:' + x.start : x.href] : null; };
+    const rv = S.review.length;
+    if (section === 'reviser') return nav + hub('Les quiz courts, à faire chaque jour : quelques minutes suffisent.', [
+      ['Aujourd\'hui', [ti('daily'), ti('blanc'), rv ? ['🔁', 'Refaire mes erreurs', `${rv} question${rv > 1 ? 's' : ''} à revoir`, '#/learn/revoir'] : null]],
+      ['Pour retenir', [ti('quick'), ti('mem'), ti('rappel')]]
+    ]);
+    if (section === 'apprendre') return nav + hub('Le fond : comprendre les sujets qui durent et le socle de culture générale.', [
+      ['L\'actualité de fond', [['🗂️', 'Sujets de fond', 'Les infos de 14 jours regroupées par sujet, pour l\'oral', '#/learn/prepa/fond'], ['📖', 'Glossaire', 'Les mots de l\'actu, expliqués', '#/glossaire']]],
+      ['Le socle', [['🧭', 'Les fondamentaux', 'Institutions, Europe, médias, déontologie, écriture…', '#/learn/fondamentaux'], ['🧠', 'Culture G', 'Histoire, géo, arts, sciences, idées…', '#/learn/culture']]],
+      ['Le métier et la méthode', [['🧭', 'Méthode', 'Les fiches pour réussir les épreuves', '#/learn/prepa/methode'], ['📡', 'Le métier', 'Chiffres et réalités de la profession', '#/learn/prepa/metier'], ['🧠', 'Quiz prépa', 'Écoles, métier, méthode', '#/learn/prepa/quiz']]]
+    ]);
+    if (section === 'exercer') return nav + hub('Les épreuves des concours, sur l\'actu du jour : écrire, synthétiser, convaincre un jury.', [
+      ['Écrire', [['✍️', 'Ateliers d\'écriture', 'Titre, chapô, attaque, brève, angle', '#/learn/prepa/ecriture'], ['🧩', 'Synthèse de dépêches', 'Titre et chapô sur les infos du jour', 'start:train:synth']]],
+      ['L\'oral', [['🎤', 'Entretien avec le jury', 'Oral blanc : à l\'écrit ou à voix haute', '#/learn/prepa/oral'], ['📰', 'Oral d\'actualité', '5 infos du jour à restituer comme devant le jury', 'start:train:oral']]],
+      ['Les annales', [['📚', 'Annales et épreuves réelles', 'Sujets du CFJ, épreuves école par école, questions posées', '#/learn/prepa/annales']]]
+    ]);
+    return nav + viewPrepa('plan');   // « Mes concours » s'ouvre sur le plan
   }
 
   // Parcours d'unités en chemin (réutilisé par le parcours concours et la Culture G)
@@ -688,10 +710,13 @@
     tab = PREPA_TABS.some(t => t[0] === tab) ? tab : 'plan';
     const checks = (S.prepa && S.prepa.checks) || {};
     const nDone = PREPA.checklist.filter(c => checks[c.id]).length;
-    let html = `<div class="kicker">Prépa concours</div>
-      <h1 style="font-size:34px;margin:8px 0 6px">Objectif admission</h1>
-      <p class="muted">Les écoles, les épreuves, l'oral et le métier : tout ce qu'il faut pour maximiser tes chances. Infos vérifiées le ${esc(PREPA.updated)}, avec les sources à chaque bloc.</p>
-      <nav class="p-tabs" aria-label="Rubriques de la prépa">${PREPA_TABS.filter(t => PREPA_MAIN.has(t[0]) || t[0] === tab).map(([id, ico, label]) => `<a class="p-tab ${id === tab ? 'on' : ''}" href="#/learn/prepa/${id}">${ico} ${label}</a>`).join('')}</nav>`;
+    // sous-menu : seulement les onglets de l'espace en cours (Mes concours / Apprendre / S'exercer), pas les 9 à la fois
+    const sec = PREPA_SECTION[tab] || 'objectif';
+    const SEC_TABS = { objectif: ['plan', 'concours', 'dossier', 'ecoles', 'conseils'], apprendre: ['fond', 'methode', 'metier', 'quiz'], exercer: ['ecriture', 'oral', 'annales'] }[sec];
+    const SEC_LABEL = { objectif: 'Mes concours', apprendre: 'Apprendre', exercer: 'S\'exercer' }[sec];
+    let html = `${sec !== 'objectif' ? `<p class="l-back"><a href="#/learn/${sec}">← ${SEC_LABEL}</a></p>` : ''}
+      <nav class="p-tabs" aria-label="Rubriques : ${esc(SEC_LABEL)}">${SEC_TABS.map(id => PREPA_TABS.find(t => t[0] === id)).filter(Boolean).map(([id, ico, label]) => `<a class="p-tab ${id === tab ? 'on' : ''}" href="#/learn/prepa/${id}">${ico} ${label}</a>`).join('')}</nav>
+      ${tab === 'plan' ? `<p class="muted p-upd">Infos vérifiées le ${esc(PREPA.updated)}, sources à chaque bloc.</p>` : ''}`;
     if (tab === 'plus') html += `<div class="explore" style="margin-top:16px">${[['methode', '🧭', 'Méthode', 'Les fiches pour réussir'], ['metier', '📡', 'Le métier', 'Chiffres et réalités'], ['conseils', '💬', 'Conseils', 'Ce que disent les jurys'], ['quiz', '🧠', 'Quiz prépa', 'Teste tes connaissances']].map(([id, ico, t, d]) => `<a class="ex-tile" href="#/learn/prepa/${id}"><span>${ico}</span><b>${t}</b><small>${d}</small></a>`).join('')}</div>`;
 
     if (EXT.top[tab]) html += EXT.top[tab]();
@@ -706,16 +731,10 @@
           ${exam || `<p class="muted" style="font-size:14px">Ajoute la date de ton premier concours dans <a href="#/profile">Profil</a> pour afficher le compte à rebours.</p>`}
           <div class="p-progress"><div><b>${nDone}/${PREPA.checklist.length}</b> étapes de ton plan</div><div class="bar"><i style="width:${Math.round(nDone / PREPA.checklist.length * 100)}%"></i></div></div>
         </div>
-        <div class="p-quick">
-          <a class="p-qbtn" href="#/learn/prepa/concours"><span>🔎</span><b>Mes concours</b><small>trouvés selon ton profil</small></a>
-          <a class="p-qbtn" href="#/learn/prepa/oral"><span>🎤</span><b>Entretien avec le jury</b><small>simulation par une IA</small></a>
-          <a class="p-qbtn" href="#/learn/prepa/ecoles"><span>🏫</span><b>Les 16 écoles</b><small>dates, frais, épreuves</small></a>
-          <a class="p-qbtn" href="#/learn/prepa/quiz"><span>🧠</span><b>Quiz prépa</b><small>écoles, métier, méthode</small></a>
-        </div>
-        <h2 class="section-title" style="font-size:22px">Mon plan de prépa</h2>
-        <p class="section-sub">Coche au fur et à mesure : c'est enregistré sur ton appareil.</p>
-        <div class="p-checks">${PREPA.checklist.map(c => `<label class="crit p-check ${checks[c.id] ? 'done' : ''}"><input type="checkbox" data-pcheck="${esc(c.id)}" ${checks[c.id] ? 'checked' : ''}><span>${rich(c.text)}</span></label>`).join('')}</div>
-        ${guideCard(PREPA.guides.find(g => g.id === 'planning'), true)}`;
+        <details class="card p-fold"><summary><b>✅ Les étapes de ma prépa</b> <small>${nDone}/${PREPA.checklist.length} faites</small></summary>
+          <p class="section-sub">Coche au fur et à mesure : c'est enregistré sur ton appareil.</p>
+          <div class="p-checks">${PREPA.checklist.map(c => `<label class="crit p-check ${checks[c.id] ? 'done' : ''}"><input type="checkbox" data-pcheck="${esc(c.id)}" ${checks[c.id] ? 'checked' : ''}><span>${rich(c.text)}</span></label>`).join('')}</div></details>
+        <details class="card p-fold"><summary><b>🗓️ Le planning type d'une année de prépa</b></summary>${guideCard(PREPA.guides.find(g => g.id === 'planning'), true)}</details>`;
     }
     if (tab === 'ecoles') {
       html += `<div class="banner">ℹ️ <span>${rich(PREPA.schoolsNote)}</span></div>
