@@ -1100,3 +1100,25 @@ body.in-welcome { overflow: hidden; }
 .l-line { margin: 8px 2px 12px; font-size: 14px; color: var(--ink-2); line-height: 1.4; }
 .hub-tile small { display: block; font-size: 12px; line-height: 1.3; color: var(--muted); font-weight: 500; }
 .hub-tile { min-height: 110px; gap: 6px; }
+/* « Quel journaliste es-tu ? » */
+.jt-home { display: flex; align-items: center; gap: 12px; margin: 4px 0 12px; padding: 14px; border-radius: 18px; border: 2px solid var(--line); background: var(--card); color: inherit; text-decoration: none; }
+.jt-home:not(.on) { background: linear-gradient(120deg, #264653, #2A9D8F); color: #fff; border: 0; }
+.jt-home > span:nth-child(2) { display: flex; flex-direction: column; gap: 3px; flex: 1; min-width: 0; }
+.jt-home small { font: 800 11px/1.2 var(--sans); letter-spacing: .06em; text-transform: uppercase; opacity: .85; }
+.jt-home small a { color: var(--blue); text-decoration: none; }
+.jt-home b { font-size: 16px; line-height: 1.25; }
+.jt-home i { font-style: normal; font-size: 13px; opacity: .85; }
+.jt-hico { font-size: 32px; }
+.jt-go { flex: none; width: 44px; height: 44px; border-radius: 50%; border: 0; background: var(--red); color: #fff; font-size: 18px; cursor: pointer; }
+.jt-prog { height: 8px; border-radius: 999px; background: var(--line); overflow: hidden; margin: 8px 0 16px; }
+.jt-prog i { display: block; height: 100%; background: var(--green); }
+.jt-q { font-size: 24px; line-height: 1.25; margin: 0 0 16px; }
+.jt-opts { display: grid; gap: 10px; }
+.jt-opt { text-align: left; padding: 14px 16px; border-radius: 14px; border: 2px solid var(--line); background: var(--card); color: inherit; font: 600 15px/1.35 var(--sans); cursor: pointer; }
+.jt-opt:hover, .jt-opt:focus-visible { border-color: var(--blue); }
+.jt-back { margin-top: 14px; border: 0; background: none; color: var(--blue); font: 700 14px var(--sans); cursor: pointer; }
+.jt-res { text-align: center; }
+.jt-big { font-size: 56px; }
+.jt-name { font-size: 28px; margin: 6px 0; }
+.jt-line { font-size: 16px; color: var(--ink-2); }
+.jt-also { font-size: 14px; color: var(--muted); margin-top: 8px; }

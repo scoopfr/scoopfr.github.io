@@ -1,0 +1,161 @@
+/* =========================================================
+   Scoop — « Quel journaliste es-tu ? » + mission de la semaine
+   - Test : 12 mises en situation (pas d'adjectifs) → un profil principal et un secondaire, un support, un thème.
+     Outil d'orientation, pas un test psychologique validé : l'app le dit.
+   - Mission de la semaine (leçon « mission:<lundi> ») : une production selon le profil, sur une info vérifiée
+     de l'édition (dossier : dépêche + articles), avec brouillon gardé et vérifications automatiques.
+     Une semaine sur quatre, la mission sort de la zone de confort (les concours attendent de la polyvalence).
+   Données : S.jprof = { at, scores, main, second, support, theme } · S.jmissions = { <lundi>: date }
+   ========================================================= */
+(window.SCOOP_MODULES = window.SCOOP_MODULES || []).push(ctx => {
+  'use strict';
+  const { $, esc, rich, frDate, TODAY, parseYmd, ymd } = ctx;
+  const S = () => ctx.S;
+
+  // ------------------------------------------------------------ les 6 profils
+  const PROF = {
+    terrain: { ico: '🥾', name: 'Reporter de terrain', line: 'Tu vas voir, tu écoutes, tu racontes ce que tu as vu.', does: 'Reportages, témoignages, ambiances : tu pars là où ça se passe et tu fais parler les gens concernés.', formats: 'Reportage, témoignage, carnet de route, duplex.', work: 'Varier tes sources (une personne concernée, un responsable, un expert) et toujours vérifier ce qu\'on te dit.', oral: 'Pourquoi le terrain plutôt que le bureau ? Racontez une rencontre qui vous a marqué.' },
+    enquete: { ico: '🔎', name: 'Enquêteur·rice', line: 'Tu veux savoir ce qu\'on ne dit pas, preuves à l\'appui.', does: 'Enquêtes, révélations, investigations : tu remontes les pistes, tu cherches les documents et les sources primaires.', formats: 'Enquête, révélation, fact-checking, long format.', work: 'Distinguer ce qui est établi de ce qui reste à prouver, et protéger tes sources.', oral: 'Sur quel sujet aimeriez-vous enquêter, et par où commenceriez-vous ?' },
+    decrypt: { ico: '📊', name: 'Décrypteur·rice', line: 'Tu rends clair ce qui est compliqué.', does: 'Explications, chiffres, « ce qu\'il faut comprendre » : tu aides le public à saisir un mécanisme.', formats: 'Décryptage, questions-réponses, infographie, data.', work: 'Toujours sourcer un chiffre, et dire aussi ce qu\'on ne sait pas.', oral: 'Expliquez-nous en une minute un sujet compliqué de l\'actualité.' },
+    recit: { ico: '🖋️', name: 'Conteur·se', line: 'Tu racontes des histoires vraies à hauteur d\'humain.', does: 'Portraits, récits, longs formats : tu fais comprendre l\'actu à travers des personnes.', formats: 'Portrait, récit, grand format, podcast narratif.', work: 'Ne jamais romancer : chaque détail doit être vrai et vérifiable.', oral: 'Quel portrait aimeriez-vous écrire, et pourquoi cette personne ?' },
+    chaud: { ico: '⚡', name: 'Journaliste d\'actu chaude', line: 'Tu aimes l\'info qui tombe et la course contre la montre.', does: 'Desk, brèves, direct, alertes : tu vérifies vite et tu publies juste.', formats: 'Brève, direct, alerte, flash, revue de presse.', work: 'La vitesse sans l\'erreur : attribuer chaque information, corriger vite.', oral: 'Une info tombe sans confirmation : que faites-vous ?' },
+    special: { ico: '🎯', name: 'Spécialiste', line: 'Tu connais un domaine par cœur et tu veux le suivre de près.', does: 'Rubrique spécialisée (sport, culture, sciences, international…) : analyses, chroniques, suivi d\'un secteur.', formats: 'Chronique, analyse, critique, interview d\'expert.', work: 'Rester journaliste dans ta spécialité : vérifier, garder ta distance avec les acteurs du milieu.', oral: 'Pourquoi ce domaine, et comment éviter d\'en devenir le porte-parole ?' }
+  };
+  const SUPPORT = { ecrit: '📝 Écrit', son: '🎙️ Son (radio, podcast)', image: '📷 Image (photo)', video: '🎬 Vidéo' };
+  const THEMES = { politique: ['🏛️ Politique', ['Politique']], international: ['🌍 International', ['Monde', 'Europe']], societe: ['👥 Société', ['Société', 'Justice']], economie: ['💶 Économie', ['Économie']], culture: ['🎭 Culture et médias', ['Culture', 'Médias']], sport: ['⚽ Sport', ['Sport']], sciences: ['🔬 Sciences et environnement', ['Sciences', 'Climat']] };
+
+  // ------------------------------------------------------------ les 12 situations
+  // chaque réponse : [texte, profil ou { support | theme }]
+  const Q = [
+    ['Une usine ferme dans ta ville à 18 h. Que fais-tu en premier ?', [['Je vais devant l\'usine parler aux salariés.', 'terrain'], ['Je cherche les comptes de l\'entreprise et les aides publiques reçues.', 'enquete'], ['J\'explique en 5 points pourquoi les usines ferment dans la région.', 'decrypt'], ['Je raconte l\'histoire d\'une famille touchée.', 'recit']]],
+    ['Ta journée de travail idéale ?', [['Partir à l\'aube sur un événement.', 'terrain'], ['Fouiller des archives et des documents.', 'enquete'], ['Traiter en direct les infos qui tombent.', 'chaud'], ['Suivre de près un seul domaine que tu connais par cœur.', 'special']]],
+    ['L\'article que tu lis jusqu\'au bout ?', [['Un grand reportage au bout du monde.', 'terrain'], ['Une révélation qui fait tomber quelqu\'un.', 'enquete'], ['« Comprendre en 3 minutes » un sujet compliqué.', 'decrypt'], ['Le portrait d\'une personne inconnue.', 'recit']]],
+    ['On te donne une semaine entière pour un seul sujet. Tu…', [['… remontes la piste d\'un document.', 'enquete'], ['… rencontres dix personnes concernées.', 'terrain'], ['… écris le long récit d\'une vie.', 'recit'], ['… deviens incollable sur le sujet.', 'special']]],
+    ['Ce qui t\'agace le plus dans l\'actu ?', [['Qu\'on ne voie jamais les gens concernés.', 'terrain'], ['Qu\'on ne sache pas qui paie ou qui cache quoi.', 'enquete'], ['Que personne ne comprenne les chiffres.', 'decrypt'], ['Qu\'on arrive après tout le monde sur l\'info.', 'chaud']]],
+    ['Une info tombe, sans confirmation officielle. Tu…', [['… vérifies vite et publies dès que c\'est sûr.', 'chaud'], ['… creuses plusieurs jours avant d\'écrire.', 'enquete'], ['… expliques ce qu\'on sait et ce qu\'on ignore.', 'decrypt'], ['… pars chercher des témoins.', 'terrain']]],
+    ['Ton outil préféré ?', [['Un carnet et de bonnes chaussures.', 'terrain'], ['Un tableur et des données.', 'decrypt'], ['Un téléphone plein de contacts.', 'enquete'], ['Une plume, pour bien raconter.', 'recit']]],
+    ['Le format que tu aimerais signer ?', [['Une brève publiée la première.', 'chaud'], ['Un grand format de 30 000 signes.', 'recit'], ['Une explication avec graphiques.', 'decrypt'], ['Une chronique de spécialiste.', 'special']]],
+    ['Sujet imposé : « les jeunes et le logement ». Tu…', [['… suis une étudiante pendant sa recherche.', 'recit'], ['… compares loyers, aides et chiffres.', 'decrypt'], ['… enquêtes sur des marchands de sommeil.', 'enquete'], ['… passes une soirée dans une résidence étudiante.', 'terrain']]],
+    ['Face à la pression, tu préfères…', [['… l\'adrénaline du bouclage.', 'chaud'], ['… le temps de bien raconter.', 'recit'], ['… être celui à qui on demande d\'expliquer.', 'decrypt'], ['… être reconnu comme expert d\'un domaine.', 'special']]],
+    ['Ton support préféré ?', Object.keys(SUPPORT).map(k => [SUPPORT[k], { support: k }])],
+    ['Le thème qui te fait vibrer ?', Object.keys(THEMES).map(k => [THEMES[k][0], { theme: k }])]
+  ];
+
+  // ------------------------------------------------------------ calcul du profil
+  function compute(ans) {
+    const sc = {}; Object.keys(PROF).forEach(k => { sc[k] = 0; });
+    let support = 'ecrit', theme = 'societe';
+    ans.forEach((a, i) => { const v = Q[i] && Q[i][1][a] && Q[i][1][a][1]; if (!v) return; if (typeof v === 'string') sc[v]++; else if (v.support) support = v.support; else if (v.theme) theme = v.theme; });
+    // la spécialité compte double si le thème est choisi (elle n'apparaît que dans 4 situations)
+    const order = Object.keys(sc).sort((a, b) => sc[b] - sc[a]);
+    const total = Object.values(sc).reduce((x, y) => x + y, 0) || 1;
+    return { at: TODAY, scores: sc, pct: Object.fromEntries(order.map(k => [k, Math.round(sc[k] / total * 100)])), main: order[0], second: order[1], support, theme };
+  }
+
+  // ------------------------------------------------------------ page du test
+  let T = null;   // { i, ans }
+  const route = '#/quel-journaliste';
+  function viewResult(p) {
+    const m = PROF[p.main], s2 = PROF[p.second];
+    return `<div class="kicker">Ton profil de journaliste</div>
+      <div class="card jt-res"><div class="jt-big">${m.ico}</div><h1 class="jt-name">${esc(m.name)}</h1><p class="jt-line">${esc(m.line)}</p>
+        <p class="jt-also">Et aussi : <b>${s2.ico} ${esc(s2.name)}</b> · ${esc(SUPPORT[p.support])} · ${esc(THEMES[p.theme][0])}</p></div>
+      <div class="card"><h3 class="pp-h">Ce que tu ferais</h3><p class="pp-p">${esc(m.does)}</p>
+        <h3 class="pp-h">Les formats</h3><p class="pp-p">${esc(m.formats)}</p>
+        <h3 class="pp-h">À travailler</h3><p class="pp-p">${esc(m.work)}</p>
+        <h3 class="pp-h">🎤 Question de jury à préparer</h3><p class="pp-p">« ${esc(m.oral)} »</p></div>
+      <div class="card"><h3 class="pp-h">Ta répartition</h3>${Object.keys(p.pct).map(k => `<div class="pp-sk"><span class="pp-skl">${PROF[k].ico} ${esc(PROF[k].name)}</span><span class="pp-bar"><i style="width:${p.pct[k]}%"></i></span><b>${p.pct[k]} %</b><small></small></div>`).join('')}</div>
+      <div class="pp-plan"><button class="pp-do primary" data-start="mission:${esc(weekId())}">📝 Ma mission de la semaine</button><button class="pp-do" data-jt-redo>↺ Refaire le test</button></div>
+      <p class="pp-note">Un outil d'orientation, pas un test psychologique : il montre une tendance, qui peut changer. Refais-le dans quelques mois. Profil calculé le ${esc(frDate(p.at, { day: 'numeric', month: 'long' }))}.</p>`;
+  }
+  function viewQuestion() {
+    const [q, opts] = Q[T.i];
+    return `<div class="kicker">Quel journaliste es-tu ? · ${T.i + 1}/${Q.length}</div>
+      <div class="jt-prog"><i style="width:${Math.round(T.i / Q.length * 100)}%"></i></div>
+      <h1 class="jt-q">${esc(q)}</h1>
+      <div class="jt-opts">${opts.map(([t], k) => `<button class="jt-opt" data-jt="${k}">${esc(t)}</button>`).join('')}</div>
+      ${T.i ? '<button class="jt-back" data-jt-back>← Question précédente</button>' : ''}`;
+  }
+  function viewTest() {
+    const p = S().jprof;
+    if (!T && p) return viewResult(p);
+    if (!T) T = { i: 0, ans: [] };
+    return viewQuestion();
+  }
+  ctx.addRoute('quel-journaliste', () => `<div class="jt">${viewTest()}</div>`);
+  const redraw = html => { const el = $('.jt'); if (el) { el.innerHTML = html; window.scrollTo(0, 0); } };
+  document.addEventListener('click', e => {
+    const o = e.target.closest('[data-jt]');
+    if (o && T) {
+      T.ans[T.i] = +o.dataset.jt; T.i++;
+      if (T.i >= Q.length) { const p = compute(T.ans); S().jprof = p; ctx.save(); T = null; redraw(viewResult(p)); ctx.sfx && ctx.sfx.end && ctx.sfx.end(); }
+      else redraw(viewQuestion());
+      return;
+    }
+    if (e.target.closest('[data-jt-back]') && T && T.i > 0) { T.i--; redraw(viewQuestion()); return; }
+    if (e.target.closest('[data-jt-redo]')) { T = { i: 0, ans: [] }; if (location.hash !== route) location.hash = route; else redraw(viewQuestion()); }
+  });
+
+  // ------------------------------------------------------------ mission de la semaine
+  const weekId = () => { const d = parseYmd(TODAY), w = (d.getDay() + 6) % 7; return ymd(new Date(d.getFullYear(), d.getMonth(), d.getDate() - w)); };
+  const weekNo = w => Math.floor(parseYmd(w).getTime() / (7 * 864e5));
+  const OPP = { terrain: 'decrypt', enquete: 'chaud', decrypt: 'terrain', recit: 'chaud', chaud: 'recit', special: 'terrain' };
+  const CLICHES = ['une page se tourne', 'sans précédent', 'à l\'heure où', 'force est de constater', 'il va sans dire', 'plus que jamais', 'de nos jours'];
+  const noCliche = { l: 'Aucune formule toute faite', test: (u, raw) => !CLICHES.some(c => String(raw).toLowerCase().includes(c)) };
+  const sourced = n => ({ l: `Au moins ${n} information${n > 1 ? 's' : ''} attribuée${n > 1 ? 's' : ''} (« selon », « explique », guillemets…)`, test: (u, raw) => (String(raw).match(/\b(selon|explique|raconte|confie|précise|indique|affirme|d’après|d'après)\b|«/gi) || []).length >= n });
+  const hasNum = { l: 'Au moins un chiffre ou une date', test: (u, raw) => /\d/.test(raw) };
+  function pickStory(p, w) {
+    const d = ctx.currentDay(); if (!d) return null;
+    const tags = THEMES[p.theme] ? THEMES[p.theme][1] : [];
+    const l = d.stories.filter(s => tags.includes(s.tag));
+    const pool = l.length ? l : d.stories;
+    return pool[weekNo(w) % pool.length] || null;
+  }
+  // production selon le profil (texte écrit) ; le support la transforme ensuite (audio, vidéo, photo)
+  const MISSION = {
+    terrain: s => ({ name: 'Reportage', max: 3500, consigne: `Rédige un **reportage** sur **l'angle local** de cette info : qui, près de chez toi, est concerné ou peut en parler (une association, un professionnel, une communauté, un élu) ? Un titre sur la 1re ligne, ton angle en question sur la 2e, puis ton texte (3 500 signes maximum). Rencontre ou appelle **3 personnes** : une personne concernée, un responsable, un expert.`, facts: [{ l: 'Un angle formulé en question au début', test: (u, raw) => /\?/.test(String(raw).slice(0, 400)) }, sourced(3), hasNum, noCliche], crit: ['J\'ai rencontré ou joint mes sources moi-même', 'Chaque fait est attribué', 'Mon angle est une vraie question', 'Mes sources sont variées'] }),
+    enquete: s => ({ name: 'Note d\'enquête', max: 2500, consigne: `Rédige une **note d'enquête** (2 500 signes maximum) en trois parties : **Ce qui est établi** (avec les sources de l'info), **Ce qui reste à prouver**, **Mes pistes** (documents à demander, source primaire à consulter, personnes à interroger).`, facts: [{ l: 'Les trois parties : établi / à prouver / pistes', test: (u, raw) => /établi/i.test(raw) && /prouver/i.test(raw) && /piste/i.test(raw) }, sourced(2), { l: 'Un document ou une source primaire cité', test: (u, raw) => /\b(document|rapport|décision|arrêt|communiqué|source primaire|registre|compte)\b/i.test(raw) }, noCliche], crit: ['Je sépare clairement le prouvé du supposé', 'Mes pistes sont concrètes et réalisables', 'Je n\'accuse personne sans preuve', 'Je cite la source primaire à consulter'] }),
+    decrypt: s => ({ name: 'Décryptage', max: 2500, consigne: `Rédige un **« Ce qu'il faut comprendre »** en **5 questions-réponses** (2 500 signes maximum) : chaque question sur une ligne, suivie d'une réponse courte, avec au moins un chiffre-clé sourcé.`, facts: [{ l: 'Au moins 5 questions', test: (u, raw) => (String(raw).match(/\?/g) || []).length >= 5 }, hasNum, sourced(1), noCliche], crit: ['Un lecteur pressé comprend l\'essentiel', 'Chaque chiffre a sa source', 'Je dis aussi ce qu\'on ne sait pas', 'Pas de jargon sans explication'] }),
+    recit: s => ({ name: 'Portrait', max: 2500, consigne: `Écris le **portrait** d'un acteur de cette info (2 500 signes maximum), uniquement à partir de **faits vérifiés** (le dossier ci-contre, et ce que tu as recueilli toi-même) : une scène d'ouverture, un détail concret, ce que cette personne fait dans l'actu.`, facts: [{ l: 'Un nom propre (la personne du portrait)', test: (u, raw) => /\s[A-ZÉÈÀ][\p{L}]{2,}/u.test(String(raw).slice(1)) }, hasNum, sourced(1), noCliche], crit: ['Rien n\'est inventé ni romancé', 'Une scène ouvre le portrait', 'Un détail que personne d\'autre n\'a', 'Le lien avec l\'actu est clair'] }),
+    chaud: s => ({ name: 'Brève en 20 minutes', max: 600, consigne: `Rédige en **20 minutes chrono** une **brève** de 600 signes maximum : l'essentiel dans la première phrase (qui, quoi, où, quand), chaque information attribuée à sa source.`, facts: [sourced(1), hasNum, { l: 'Une première phrase courte (moins de 200 signes)', test: (u, raw) => (String(raw).split(/[.!?]/)[0] || '').length <= 200 }, noCliche], crit: ['L\'essentiel est dans la première phrase', 'Tout est attribué', 'Rien n\'est extrapolé', 'J\'ai tenu les 20 minutes'] }),
+    special: s => ({ name: 'Chronique', max: 2000, consigne: `Écris une **chronique de spécialiste** (2 000 signes maximum) : un titre, un fait vérifié de l'actu, puis ton analyse argumentée. Sépare bien les faits (sourcés) de ton avis.`, facts: [{ l: 'Un titre sur la première ligne', test: (u, raw) => { const f = String(raw).trim().split('\n')[0] || ''; return f.length >= 8 && f.length <= 100; } }, sourced(1), hasNum, noCliche], crit: ['Les faits sont séparés de l\'avis', 'Mon avis est argumenté', 'Je garde ma distance avec les acteurs', 'Un lecteur non spécialiste suit'] })
+  };
+  // le support transforme la production : script audio, script vidéo vertical, série photo
+  const noLen = c => c.replace(/\s*\((?:[\d\s\u00a0\u202f]+) signes maximum\)/g, '').replace(/ de [\d\s\u00a0\u202f]+ signes maximum/g, '');
+  const SUPPORT_FMT = {
+    son: m => ({ ...m, name: `${m.name} en audio`, max: 1300, consigne: `${noLen(m.consigne)}\n\n**Version audio** : Écris le texte à dire au micro, 1 min 30 maximum (environ 1 300 signes), en phrases courtes. Enregistre-toi ensuite.`, facts: [...m.facts.filter(f => f !== noCliche), { l: 'Des phrases courtes, faciles à dire (20 mots en moyenne au plus)', test: (u, raw) => { const p = String(raw).split(/[.!?]+/).filter(x => x.trim()); const w = String(raw).split(/\s+/).filter(Boolean).length; return p.length && w / p.length <= 20; } }, noCliche] }),
+    video: m => ({ ...m, name: `${m.name} en vidéo verticale`, max: 1200, consigne: `${noLen(m.consigne)}\n\n**Version vidéo verticale (60 secondes)** : Écris un découpage d'au moins 5 plans, une ligne par plan : « PLAN 1 : ce qu'on voit / ce qu'on entend ou lit à l'écran ».`, facts: [...m.facts.filter(f => f.l.indexOf('question') < 0), { l: 'Au moins 5 plans (« PLAN 1 », « PLAN 2 »…)', test: (u, raw) => (String(raw).match(/plan\s*\d/gi) || []).length >= 5 }] }),
+    image: m => ({ ...m, name: `${m.name} en photos`, max: 1500, consigne: `${noLen(m.consigne)}\n\n**Version photo** : Écris les légendes d'une série de **5 photos**, une par ligne (« Photo 1 : … »), chacune avec qui, quoi, où, quand.`, facts: [{ l: '5 légendes (« Photo 1 » à « Photo 5 »)', test: (u, raw) => (String(raw).match(/photo\s*\d/gi) || []).length >= 5 }, hasNum, noCliche] })
+  };
+  function mission(w) {
+    const p = S().jprof; if (!p) return null;
+    const out = weekNo(w) % 4 === 3, prof = out ? OPP[p.main] : p.main;
+    const s = pickStory(p, w); if (!s) return null;
+    let m = MISSION[prof](s);
+    if (SUPPORT_FMT[p.support]) m = SUPPORT_FMT[p.support](m);
+    return { prof, out, s, m };
+  }
+  ctx.addLesson('mission', (key, w) => {
+    w = w || weekId();
+    const x = mission(w); if (!x) return null;
+    const { m, s, prof, out } = x;
+    return { key: `mission:${w}`, mode: 'drill', title: `Mission : ${m.name}`, color: '#E76F51', context: `${PROF[prof].ico} ${PROF[prof].name}${out ? ' · hors de ta zone de confort' : ''} · semaine du ${frDate(w, { day: 'numeric', month: 'long' })}`,
+      exercises: [{ t: 'write', story: s, max: m.max, draftKey: `mission-${w}`, q: `📝 Mission de la semaine · ${m.name}`, src: `Dépêche :\n\n${String(s.text || '').replace(/\*\*/g, '')}\n\n${m.consigne}`,
+        model: `**Ce qu'on attend :** ${PROF[prof].does} ${PROF[prof].work}`, crit: m.crit, facts: m.facts }] };
+  });
+  ctx.onAnswer((ok, src, it, key) => {
+    if (!/^mission:/.test(String(key || ''))) return;
+    const s = S(); s.jmissions = s.jmissions || {}; s.jmissions[String(key).split(':')[1]] = TODAY; ctx.save();
+  });
+
+  // ------------------------------------------------------------ bloc de l'accueil
+  ctx.addHomeBlock(() => {
+    const p = S().jprof;
+    if (!p) return `<a class="jt-home" href="${route}"><span class="jt-hico">🧭</span><span><small>Nouveau · 3 minutes</small><b>Quel journaliste es-tu ?</b><i>12 situations pour découvrir ton type de journalisme, puis une mission chaque semaine.</i></span><span class="hub-go">›</span></a>`;
+    const w = weekId(), x = mission(w), done = (S().jmissions || {})[w], m = PROF[p.main];
+    return `<div class="jt-home on"><span class="jt-hico">${m.ico}</span><span><small><a href="${route}">Ton profil : ${esc(m.name)} ›</a></small>
+      <b>${x ? `Mission de la semaine : ${esc(x.m.name)}` : 'Ta mission arrive avec la prochaine édition'}</b>
+      <i>${x ? (done ? '✓ Faite cette semaine. La prochaine arrive lundi.' : `${x.out ? 'Hors de ta zone de confort · ' : ''}sur « ${esc(x.s.title.length > 70 ? x.s.title.slice(0, 68) + '…' : x.s.title)} »`) : ''}</i></span>
+      ${x ? `<button class="jt-go" data-start="mission:${esc(w)}">${done ? '↺' : '▶'}</button>` : ''}</div>`;
+  });
+});
