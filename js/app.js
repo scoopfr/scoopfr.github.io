@@ -592,7 +592,7 @@
       const li = day.lessons.findIndex((_, i) => !lessonState(`day:${CURRENT}:${i}`));
       if (li >= 0) out.push({ k: 'daily', o: 1, hot: true, ico: '📰', title: li === 0 ? 'Quiz du jour' : 'Continuer le quiz du jour', sub: `${day.lessons[li].exercises.length} questions sur l'actu · ~4 min`, start: `day:${CURRENT}:${li}` });
     }
-    out.push({ k: 'quick', o: 2, ico: '⚡', title: 'Quiz Culture G', sub: '10 questions tous thèmes mélangés · 3 min', start: 'cgmix' });
+    out.push({ k: 'quick', o: 2, ico: '⚡', title: 'Quiz Culture G', sub: '10 questions au hasard, tous thèmes · 3 min', start: 'cgmix' });
     if (rv) out.push({ k: 'review', o: 5, ico: '🔁', title: 'Refaire mes erreurs', sub: `${rv} question${rv > 1 ? 's' : ''} ratée${rv > 1 ? 's' : ''}`, start: 'review' });
     EXT.train.forEach(f => { try { const it = f(); if (it) out.push(it); } catch (e) { /* module */ } });
     return out.sort((a, b) => a.o - b.o);
@@ -616,7 +616,7 @@
   //  ✍️ S'exercer     : les épreuves (écriture, synthèse, oral, annales, source primaire)
   //  🎯 Mes concours  : l'organisation (plan et calendrier, choix des écoles, dossier, fiches des écoles, conseils)
   // Les anciennes adresses (#/learn/entrainement, /concours, /revoir, /prepa/<onglet>) restent valides.
-  const LEARN_SECTIONS = [['reviser', '⚡', 'Réviser'], ['apprendre', '📚', 'Apprendre'], ['exercer', '✍️', 'S\'exercer'], ['objectif', '🎯', 'Mes concours']];
+  const LEARN_SECTIONS = [['reviser', '⚡', 'Quiz rapides'], ['apprendre', '📚', 'Cours et fiches'], ['exercer', '✍️', 'Écrit et oral'], ['objectif', '🎯', 'Mes candidatures']];
   const PREPA_SECTION = { plan: 'objectif', concours: 'objectif', dossier: 'objectif', ecoles: 'objectif', conseils: 'objectif', plus: 'objectif',
     fond: 'apprendre', methode: 'apprendre', metier: 'apprendre', quiz: 'apprendre', ecriture: 'exercer', annales: 'exercer', oral: 'exercer' };
   const learnNav = on => `<nav class="l-tabs l-tabs4" aria-label="Espaces d'entraînement">${LEARN_SECTIONS.map(([id, ico, label]) => `<a class="l-tab ${id === on ? 'on' : ''}" href="#/learn/${id}">${ico} ${esc(label)}</a>`).join('')}</nav>`;
@@ -632,27 +632,27 @@
     try { localStorage.setItem('scoop.learnTab', section); } catch (e) { /* ignore */ }
     const nav = learnNav(section);
     if (sub === 'prepa') return nav + viewPrepa(arg);
-    if (sub === 'revoir') return nav + `<p class="l-back"><a href="#/learn/reviser">← Réviser</a></p>` + viewReview();
-    if (sub === 'culture') return nav + `<p class="l-back"><a href="#/learn/apprendre">← Apprendre</a></p>` + viewCulture();
-    if (sub === 'concours' || sub === 'fondamentaux') return nav + `<p class="l-back"><a href="#/learn/apprendre">← Apprendre</a></p><div class="kicker">Les fondamentaux</div>
+    if (sub === 'revoir') return nav + `<p class="l-back"><a href="#/learn/reviser">← Quiz rapides</a></p>` + viewReview();
+    if (sub === 'culture') return nav + `<p class="l-back"><a href="#/learn/apprendre">← Cours et fiches</a></p>` + viewCulture();
+    if (sub === 'concours' || sub === 'fondamentaux') return nav + `<p class="l-back"><a href="#/learn/apprendre">← Cours et fiches</a></p><div class="kicker">Les fondamentaux</div>
       <h1 class="l-h1">Ce que les concours attendent</h1>
       <p class="muted">Institutions, Europe et monde, médias, déontologie, écriture, langue, économie. Les leçons se débloquent dans l'ordre.</p>
       ${unitsPath(UNITS)}`;
     const items = trainItems(), ti = k => { const x = items.find(i => i.k === k); return x ? [x.ico, x.title, x.sub, x.start ? 'start:' + x.start : x.href] : null; };
     const rv = S.review.length;
-    if (section === 'reviser') return nav + hub('Les quiz courts, à faire chaque jour : quelques minutes suffisent.', [
-      ['Aujourd\'hui', [ti('daily'), ti('blanc'), rv ? ['🔁', 'Refaire mes erreurs', `${rv} question${rv > 1 ? 's' : ''} à revoir`, '#/learn/revoir'] : null]],
-      ['Pour retenir', [ti('quick'), ti('mem'), ti('rappel')]]
+    if (section === 'reviser') return nav + hub('Des quiz de quelques minutes, à faire chaque jour pour garder l\'actu en tête.', [
+      ['À faire aujourd\'hui', [ti('daily'), ti('blanc'), rv ? ['🔁', 'Refaire mes erreurs', `${rv} question${rv > 1 ? 's' : ''} à revoir`, '#/learn/revoir'] : null]],
+      ['Pour ne pas oublier', [ti('quick'), ti('mem'), ti('rappel')]]
     ]);
-    if (section === 'apprendre') return nav + hub('Le fond : comprendre les sujets qui durent et le socle de culture générale.', [
-      ['L\'actualité de fond', [['🗂️', 'Sujets de fond', 'Les infos de 14 jours regroupées par sujet, pour l\'oral', '#/learn/prepa/fond'], ['📖', 'Glossaire', 'Les mots de l\'actu, expliqués', '#/glossaire']]],
-      ['Le socle', [['🧭', 'Les fondamentaux', 'Institutions, Europe, médias, déontologie, écriture…', '#/learn/fondamentaux'], ['🧠', 'Culture G', 'Histoire, géo, arts, sciences, idées…', '#/learn/culture']]],
-      ['Le métier et la méthode', [['🧭', 'Méthode', 'Les fiches pour réussir les épreuves', '#/learn/prepa/methode'], ['📡', 'Le métier', 'Chiffres et réalités de la profession', '#/learn/prepa/metier'], ['🧠', 'Quiz prépa', 'Écoles, métier, méthode', '#/learn/prepa/quiz']]]
+    if (section === 'apprendre') return nav + hub('Pour comprendre : les grands sujets du moment, les cours de base et les fiches méthode.', [
+      ['Comprendre l\'actu qui dure', [['🗂️', 'Les grands sujets du moment', 'Chaque sujet résumé sur 14 jours : dates, acteurs, questions de jury', '#/learn/prepa/fond'], ['📖', 'Glossaire', 'Les mots compliqués de l\'actu, expliqués', '#/glossaire']]],
+      ['Les connaissances de base', [['🏛️', 'Cours de base', 'Institutions, Europe, médias, déontologie, écriture : leçon par leçon', '#/learn/fondamentaux'], ['🧠', 'Cours de culture G', 'Histoire, géo, arts, sciences, idées : leçon par leçon', '#/learn/culture']]],
+      ['Fiches pour les concours', [['🧭', 'Fiches méthode', 'Comment réussir chaque type d\'épreuve', '#/learn/prepa/methode'], ['📡', 'Le métier en chiffres', 'Salaires, emploi, réalités de la profession', '#/learn/prepa/metier'], ['❓', 'Quiz sur les écoles et le métier', 'Vérifie ce que tu sais des concours', '#/learn/prepa/quiz']]]
     ]);
-    if (section === 'exercer') return nav + hub('Les épreuves des concours, sur l\'actu du jour : écrire, synthétiser, convaincre un jury.', [
-      ['Écrire', [['✍️', 'Ateliers d\'écriture', 'Titre, chapô, attaque, brève, angle', '#/learn/prepa/ecriture'], ['🧩', 'Synthèse de dépêches', 'Titre et chapô sur les infos du jour', 'start:train:synth']]],
-      ['L\'oral', [['🎤', 'Entretien avec le jury', 'Oral blanc : à l\'écrit ou à voix haute', '#/learn/prepa/oral'], ['📰', 'Oral d\'actualité', '5 infos du jour à restituer comme devant le jury', 'start:train:oral']]],
-      ['Les annales', [['📚', 'Annales et épreuves réelles', 'Sujets du CFJ, épreuves école par école, questions posées', '#/learn/prepa/annales']]]
+    if (section === 'exercer') return nav + hub('Entraîne-toi aux vraies épreuves des concours, à partir de l\'actu du jour.', [
+      ['Épreuves écrites', [['✍️', 'Écrire un article', 'Titre, chapô, attaque, brève, angle : un exercice à la fois', '#/learn/prepa/ecriture'], ['🧩', 'Synthèse de dépêches', 'Résumer plusieurs dépêches en un titre et un chapô', 'start:train:synth']]],
+      ['Épreuves orales', [['🎤', 'Simulation d\'entretien', 'Les questions du jury, à l\'écrit ou à voix haute', '#/learn/prepa/oral'], ['📰', 'Raconter l\'actu à l\'oral', '5 infos du jour à présenter comme devant le jury', 'start:train:oral']]],
+      ['Sujets des années passées', [['📚', 'Sujets réels des concours', 'Annales du CFJ, épreuves école par école, questions posées', '#/learn/prepa/annales']]]
     ]);
     return nav + viewPrepa('plan');   // « Mes concours » s'ouvre sur le plan
   }
@@ -701,7 +701,7 @@
 
   // ---------- Prépa concours ----------
   const PREPA_MAIN = new Set(['plan', 'concours', 'dossier', 'fond', 'ecoles', 'annales', 'ecriture', 'oral', 'plus']);   // les autres sont dans « Plus »
-  const PREPA_TABS = [['plan', '🗺️', 'Plan'], ['ecoles', '🏫', 'Écoles'], ['methode', '🧭', 'Méthode'], ['oral', '🎤', 'Oral'], ['metier', '📡', 'Le métier'], ['conseils', '💬', 'Conseils'], ['quiz', '🧠', 'Quiz'], ['plus', '⋯', 'Plus']];
+  const PREPA_TABS = [['plan', '🗺️', 'Mon planning'], ['ecoles', '🏫', 'Fiches des écoles'], ['methode', '🧭', 'Fiches méthode'], ['oral', '🎤', 'Oral'], ['metier', '📡', 'Le métier'], ['conseils', '💬', 'Conseils des jurys'], ['quiz', '❓', 'Quiz'], ['plus', '⋯', 'Plus']];
   const EXT = { tabs: {}, top: {}, lessons: {}, routes: {}, onAnswer: [], gloss: null, ready: [], home: [], storyBar: null, actions: [], train: [], dayWrite: null, profile: [] };   // onglets, blocs et leçons ajoutés par les modules
   const srcLinks = list => (list && list.length) ? `<div class="p-src">Sources : ${list.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)} ↗</a>`).join(' · ')}</div>` : '';
 
@@ -713,7 +713,7 @@
     // sous-menu : seulement les onglets de l'espace en cours (Mes concours / Apprendre / S'exercer), pas les 9 à la fois
     const sec = PREPA_SECTION[tab] || 'objectif';
     const SEC_TABS = { objectif: ['plan', 'concours', 'dossier', 'ecoles', 'conseils'], apprendre: ['fond', 'methode', 'metier', 'quiz'], exercer: ['ecriture', 'oral', 'annales'] }[sec];
-    const SEC_LABEL = { objectif: 'Mes concours', apprendre: 'Apprendre', exercer: 'S\'exercer' }[sec];
+    const SEC_LABEL = { objectif: 'Mes candidatures', apprendre: 'Cours et fiches', exercer: 'Écrit et oral' }[sec];
     let html = `${sec !== 'objectif' ? `<p class="l-back"><a href="#/learn/${sec}">← ${SEC_LABEL}</a></p>` : ''}
       <nav class="p-tabs" aria-label="Rubriques : ${esc(SEC_LABEL)}">${SEC_TABS.map(id => PREPA_TABS.find(t => t[0] === id)).filter(Boolean).map(([id, ico, label]) => `<a class="p-tab ${id === tab ? 'on' : ''}" href="#/learn/prepa/${id}">${ico} ${label}</a>`).join('')}</nav>
       ${tab === 'plan' ? `<p class="muted p-upd">Infos vérifiées le ${esc(PREPA.updated)}, sources à chaque bloc.</p>` : ''}`;

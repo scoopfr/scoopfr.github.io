@@ -141,7 +141,7 @@
     </div>`;
   }
 
-  ctx.addPrepaTab('concours', '🔎', 'Mes concours', view, 'plan');
+  ctx.addPrepaTab('concours', '🔎', 'Choisir mes écoles', view, 'plan');
 
   const refresh = () => { ctx.save(); const el = $('#cc-results'); if (el) el.innerHTML = results(); };
 

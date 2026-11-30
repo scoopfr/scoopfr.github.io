@@ -40,7 +40,7 @@
     ctx.save();
   });
   const pct = a => (a.length ? Math.round(a.reduce((x, y) => x + y, 0) / a.length * 100) : null);
-  const NEXT = { actu: ['Faire le quiz du jour', '#/day'], culture: ['Quiz Culture G', 'start:cgmix'], ecriture: ['Un atelier d\'écriture', '#/learn/prepa/ecriture'], oral: ['Entretien avec le jury', '#/learn/prepa/oral'] };
+  const NEXT = { actu: ['Faire le quiz du jour', '#/day'], culture: ['Quiz Culture G', 'start:cgmix'], ecriture: ['Un atelier d\'écriture', '#/learn/prepa/ecriture'], oral: ['Simulation d\'entretien', '#/learn/prepa/oral'] };
   function dashboard() {
     const sk = skills();
     const rows = Object.keys(SK).map(k => ({ k, v: pct(sk[k]), n: sk[k].length }));
@@ -59,10 +59,10 @@
   // dossiers et écrits de janvier à mars, oraux d'avril à juin)
   function phase() {
     const m = parseYmd(TODAY).getMonth() + 1;
-    if (m >= 11 || m === 1) return { id: 'dossier', t: 'Inscriptions et dossiers', d: 'Les inscriptions ouvrent et les premiers dossiers sont à rendre (Sciences Po dès janvier). Priorité : ton dossier, et l\'actu de fond.', plan: [['📁 Avancer une pièce de mon dossier', '#/learn/prepa/dossier'], ['🗂️ Revoir un sujet de fond', '#/learn/prepa/fond'], ['📰 Quiz du jour', '#/day']] };
-    if (m <= 3) return { id: 'ecrits', t: 'Dossiers et écrits', d: 'Derniers dossiers et épreuves écrites (synthèse de dépêches au CELSA, écrits de l\'IJBA, de CY Cergy…). Priorité : l\'entraînement en temps limité.', plan: [['⏱️ Épreuve blanche de la semaine', 'start:blanc'], ['🧩 Synthèse de dépêches', 'start:train:synth'], ['📁 Finir mon dossier', '#/learn/prepa/dossier']] };
-    if (m <= 6) return { id: 'oraux', t: 'Oraux', d: 'Saison des oraux : actualité des derniers mois, motivation, culture. Priorité : les sujets de fond et la prise de parole.', plan: [['🎤 Entretien avec le jury', '#/learn/prepa/oral'], ['🗂️ Sujets de fond', '#/learn/prepa/fond'], ['⏱️ Épreuve blanche', 'start:blanc']] };
-    return { id: 'fond', t: 'Culture et actu de fond', d: 'Avant les inscriptions : installer l\'habitude de l\'actu et la culture générale, choisir tes écoles.', plan: [['🔎 Choisir mes concours', '#/learn/prepa/concours'], ['🧠 Quiz Culture G', 'start:cgmix'], ['📰 Quiz du jour', '#/day']] };
+    if (m >= 11 || m === 1) return { id: 'dossier', t: 'Inscriptions et dossiers', d: 'Les inscriptions ouvrent et les premiers dossiers sont à rendre (Sciences Po dès janvier). Priorité : ton dossier, et l\'actu de fond.', plan: [['📁 Avancer une pièce de mon dossier', '#/learn/prepa/dossier'], ['🗂️ Revoir un grand sujet du moment', '#/learn/prepa/fond'], ['📰 Quiz du jour', '#/day']] };
+    if (m <= 3) return { id: 'ecrits', t: 'Dossiers et écrits', d: 'Derniers dossiers et épreuves écrites (synthèse de dépêches au CELSA, écrits de l\'IJBA, de CY Cergy…). Priorité : l\'entraînement en temps limité.', plan: [['⏱️ Examen blanc de la semaine', 'start:blanc'], ['🧩 Synthèse de dépêches', 'start:train:synth'], ['📁 Finir mon dossier', '#/learn/prepa/dossier']] };
+    if (m <= 6) return { id: 'oraux', t: 'Oraux', d: 'Saison des oraux : actualité des derniers mois, motivation, culture. Priorité : les grands sujets du moment et la prise de parole.', plan: [['🎤 Simulation d\'entretien', '#/learn/prepa/oral'], ['🗂️ Grands sujets du moment', '#/learn/prepa/fond'], ['⏱️ Examen blanc', 'start:blanc']] };
+    return { id: 'fond', t: 'Culture et actu de fond', d: 'Avant les inscriptions : installer l\'habitude de l\'actu et la culture générale, choisir tes écoles.', plan: [['🔎 Choisir mes écoles', '#/learn/prepa/concours'], ['🧠 Quiz Culture G', 'start:cgmix'], ['📰 Quiz du jour', '#/day']] };
   }
   function deadlines() {
     if (!ctx.concours || !CC) return [];
@@ -82,7 +82,7 @@
       <h3 class="pp-h">Phase actuelle : ${esc(ph.t)}</h3><p class="pp-p">${esc(ph.d)}</p>
       <div class="pp-plan"><b>Cette semaine</b>${ph.plan.map(btn).join('')}</div>
       ${dl.length ? `<div class="pp-dl"><b>Mes prochaines échéances</b><ul>${dl.slice(0, 6).map(x => { const n = daysTo(x.date); return `<li class="${n <= 21 ? 'hot' : ''}"><span class="pp-d">${esc(fmtShort(x.date))}</span><span><b>${esc(x.school)}</b> · ${esc(x.what)} · <i>dans ${n} j</i>${x.conf ? '' : ' <small title="Date de la session précédente">(à confirmer)</small>'}${x.written ? `<br><small>Écrits / dossier : ${esc(x.written)}</small>` : ''}</span></li>`; }).join('')}</ul></div>`
-        : `<p class="pp-p">👉 <a href="#/learn/prepa/concours">Choisis tes concours</a> : tes échéances s'afficheront ici, avec un rappel trois semaines avant.</p>`}
+        : `<p class="pp-p">👉 <a href="#/learn/prepa/concours">Choisis tes écoles</a> : tes échéances s'afficheront ici, avec un rappel trois semaines avant.</p>`}
       <p class="pp-note">Dates « à confirmer » : celles de la session précédente, en attendant que l'école publie les nouvelles (vérification automatique chaque mois).</p></div>`;
   }
   // « Ta prochaine action » de l'accueil : une échéance dans les 21 jours
@@ -146,9 +146,9 @@
       <p class="pp-note"><b>Trame de réponse :</b> le dernier fait daté → l'origine (le ${esc(d1)}) → deux acteurs et leurs positions → l'enjeu et la suite. Tout se trouve dans les infos ci-dessus.</p>
       <div class="pp-plan"><button class="pp-do" data-start="fond:${esc(g.id)}">🧠 Me tester sur ce sujet</button></div></details>`;
   }
-  ctx.addPrepaTab('fond', '🗂️', 'Sujets de fond', () => {
+  ctx.addPrepaTab('fond', '🗂️', 'Grands sujets', () => {
     setTimeout(async () => { const el = $('#pp-fond'); if (!el) return; const list = FOND || await computeFond(); el.innerHTML = list.length ? list.slice(0, 15).map(fondCard).join('') : '<p class="muted">Pas encore assez d\'éditions pour suivre un sujet sur plusieurs jours.</p>'; }, 0);
-    return `<div class="card an-intro"><h3>🗂️ Les sujets de fond</h3><p>À l'oral, le jury ne demande pas un chiffre du jour : il te fait parler d'un <b>sujet qui dure</b>. Ici, les infos des 14 derniers jours sont regroupées par sujet, avec la chronologie, les acteurs et les questions qu'un jury pourrait poser. Tout vient des éditions vérifiées.</p></div><div id="pp-fond"><p class="muted">Je regroupe les infos…</p></div>`;
+    return `<div class="card an-intro"><h3>🗂️ Les grands sujets du moment</h3><p>À l'oral, le jury ne demande pas un chiffre du jour : il te fait parler d'un <b>sujet qui dure</b>. Ici, les infos des 14 derniers jours sont regroupées par sujet, avec la chronologie, les acteurs et les questions qu'un jury pourrait poser. Tout vient des éditions vérifiées.</p></div><div id="pp-fond"><p class="muted">Je regroupe les infos…</p></div>`;
   }, 'concours');
   ctx.addLesson('fond', (key, id) => {
     const g = (FOND || []).find(x => x.id === id); if (!g) return null;
@@ -163,7 +163,7 @@
     });
     if (!items.length) return null;
     const pick = shuffle(items).slice(0, 10);
-    return { key, mode: 'drill', title: subjName(g).slice(0, 46), color: '#7B61FF', context: 'Sujet de fond', exercises: pick.map(p => p.ex), ids: pick.map(p => p.id) };
+    return { key, mode: 'drill', title: subjName(g).slice(0, 46), color: '#7B61FF', context: 'Grand sujet du moment', exercises: pick.map(p => p.ex), ids: pick.map(p => p.id) };
   });
 
   // ============================================================ 4. ÉPREUVE BLANCHE DE LA SEMAINE
@@ -175,18 +175,18 @@
     })));
     if (pool.length < 8) return null;
     const pick = shuffle(pool).slice(0, 20);
-    return { key: `blanc:${w}`, mode: 'drill', title: 'Épreuve blanche de la semaine', color: '#1D3557', context: `Semaine du ${frDate(w, { day: 'numeric', month: 'long' })} · ${pick.length} questions, sans aide`, exercises: pick.map(p => p.ex), ids: pick.map(p => p.id) };
+    return { key: `blanc:${w}`, mode: 'drill', title: 'Examen blanc de la semaine', color: '#1D3557', context: `Semaine du ${frDate(w, { day: 'numeric', month: 'long' })} · ${pick.length} questions, sans aide`, exercises: pick.map(p => p.ex), ids: pick.map(p => p.id) };
   });
   function blancCard() {
     const s = S(), h = s.blanc || {}, w = weekId(), cur = h[w];
     const hist = Object.keys(h).sort().slice(-6);
-    return `<div class="card pp-blanc"><div class="kicker">Épreuve blanche de la semaine</div>
+    return `<div class="card pp-blanc"><div class="kicker">Examen blanc de la semaine</div>
       <p class="pp-p"><b>20 questions</b> sur l'actu des 7 derniers jours, d'une traite, comme le jour J. Ton score sur 20 est gardé semaine après semaine.</p>
       ${hist.length ? `<div class="pp-hist">${hist.map(k => `<span class="${k === w ? 'cur' : ''}"><b>${h[k].n >= 15 ? Math.round(h[k].ok / h[k].n * 20) + '/20' : h[k].ok + '/' + h[k].n}</b><small>${esc(frDate(k, { day: 'numeric', month: 'short' }))}</small></span>`).join('')}</div>` : ''}
       <div class="pp-plan"><button class="pp-do primary" data-start="blanc:${esc(w)}">⏱️ ${cur ? 'Refaire' : 'Passer'} l'épreuve de la semaine</button>
         <button class="pp-do" data-start="train:synth">🧩 + Synthèse de dépêches</button><a class="pp-do" href="#/learn/prepa/oral">🎤 + Question d'oral</a></div></div>`;
   }
-  ctx.addTrainItem(() => ({ k: 'blanc', o: 3, ico: '⏱️', title: 'Épreuve blanche', sub: '20 questions sur la semaine · score sur 20', start: `blanc:${weekId()}` }));
+  ctx.addTrainItem(() => ({ k: 'blanc', o: 3, ico: '⏱️', title: 'Examen blanc de la semaine', sub: '20 questions sur les 7 derniers jours · note sur 20', start: `blanc:${weekId()}` }));
 
   // ============================================================ 5. MON DOSSIER
   const CLICHES = ['une page se tourne', 'sans précédent', 'à l\'heure où', 'force est de constater', 'il va sans dire', 'plus que jamais', 'dans un monde où', 'de nos jours', 'depuis la nuit des temps'];

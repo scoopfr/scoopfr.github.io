@@ -249,7 +249,7 @@
       const when = `Le ${frDate(p.date, { day: 'numeric', month: 'long' })}`;
       return st ? { kind: 'story', pre: when, label: ctx.storyHint ? ctx.storyHint(day, k) : '', tag: st.tag, n: k, date: p.date } : { kind: 'recap', label: when, tag: '' };
     };
-    return { key, mode: 'review', title: 'Rappel des jours précédents', color: '#2BA84A', exercises: pool.map(p => p.ex), ids: pool.map(p => p.id), ctx: pool.map(ctxOf), context: 'Actu des éditions précédentes' };
+    return { key, mode: 'review', title: 'Questions des jours précédents', color: '#2BA84A', exercises: pool.map(p => p.ex), ids: pool.map(p => p.id), ctx: pool.map(ctxOf), context: 'Actu des éditions précédentes' };
   });
 
   // cartes d'entraînement (page « S'entraîner » et sous les quiz de l'actu)
@@ -258,7 +258,7 @@
     return n ? { k: 'mem', o: 3, hot: true, ico: '🧩', title: 'Noms, dates et chiffres', sub: `${Math.min(n, 10)} questions à réviser · 2 min`, start: 'mem' }
       : { k: 'mem', o: 3, ico: '🧩', title: 'Noms, dates et chiffres', sub: 'Tout est à jour · reviens demain', href: '#/memoire' };
   });
-  ctx.addTrainItem(() => prevQs.length ? { k: 'rappel', o: 4, ico: '🔁', title: 'Rappel des jours passés', sub: '8 questions des éditions précédentes', start: 'rappel' } : null);
+  ctx.addTrainItem(() => prevQs.length ? { k: 'rappel', o: 4, ico: '🔁', title: 'Questions des jours précédents', sub: '8 questions sur l\'actu des derniers jours', start: 'rappel' } : null);
 
   ctx.onReady(async () => {
     const days = await ctx.loadDays(60);

@@ -32,7 +32,7 @@
     const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
     return `<div class="card or-card">
       <div class="kicker" style="color:var(--red)">Nouveau</div>
-      <h3>🎙️ Entretien avec le jury</h3>
+      <h3>🎙️ Simulation d'entretien avec le jury</h3>
       <p class="muted" style="font-size:14px;margin:4px 0 12px">Un vrai oral blanc : trois jurés fictifs te posent leurs questions <b>à l'écrit et à voix haute</b>, relancent selon ta réponse, et te laissent répondre <b>au clavier ou au micro</b>. À la fin : note, retours constructifs, conseils et réponses attendues.</p>
       <div class="or-form" style="margin-bottom:10px"><label style="grid-column:1/-1">Quel jury ?${sel('engine', [['local', '🆓 Jury automatique : gratuit, hors ligne, sans compte'], ['ia', '🤖 Jury IA : plus fin (Puter gratuit, ou ta clé)']], o.engine)}</label></div>
       ${o.engine === 'ia' ? `<div class="or-status ${ok ? 'ok' : 'warn'}">${ok ? `✓ IA prête · ${esc(ai.PROVIDERS[c.provider].label.split(' (')[0])}${c.model ? ' · ' + esc(c.model) : ''}` : '⚠️ L\'IA n\'est pas encore connectée.'}
@@ -52,7 +52,7 @@
     <h3 class="cc-h" style="margin-top:26px">Et aussi : s'entraîner par écrit</h3>`;
   }
   ctx.prependPrepaTab('oral', setupCard);
-  ctx.addTrainItem(() => ({ k: 'oral', o: 6, ico: '🎤', title: 'Entretien avec le jury', sub: 'Oral blanc : à l\'écrit ou à voix haute', href: '#/learn/prepa/oral' }));
+  ctx.addTrainItem(() => ({ k: 'oral', o: 6, ico: '🎤', title: 'Simulation d\'entretien', sub: 'Les questions du jury, à l\'écrit ou à voix haute', href: '#/learn/prepa/oral' }));
 
   // ---------------------------------------------------------------- réglages de l'IA
   function cfgModal(provider) {
