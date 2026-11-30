@@ -81,11 +81,11 @@
       <label class="cc-pick"><input type="checkbox" data-cc-pick="${esc(s.short)}" ${r.on ? 'checked' : ''}><span class="sr-only">Je candidate à ${esc(s.short)}</span></label>
       <div class="cc-main">
         <div class="cc-top"><b class="cc-name">${esc(s.short)}</b><span class="cc-badge ${tc}">${tl}</span><span class="cc-city">${esc(s.city)}</span></div>
-        <div class="cc-full">${esc(s.diploma)}</div>
         <div class="cc-line"><span class="cc-st ${st.cls}">${esc(st.text)}</span><span class="cc-fee">${d.fee ? d.fee + ' €' : 'Gratuit'}</span></div>
-        ${r.why.length ? `<ul class="cc-why">${r.why.map(w => `<li>${esc(w)}</li>`).join('')}</ul>` : ''}
         ${r.tier === 'out' ? `<p class="cc-why-out">${esc(r.el.why)}</p>` : ''}
-        <details class="cc-more"><summary>Épreuves et dates détaillées</summary>
+        <details class="cc-more"><summary>Détails</summary>
+          <div class="cc-full">${esc(s.diploma)}</div>
+          ${r.why.length ? `<ul class="cc-why">${r.why.map(w => `<li>${esc(w)}</li>`).join('')}</ul>` : ''}
           <dl><dt>Inscriptions</dt><dd>${esc(s.reg)}</dd><dt>Écrits / dossier</dt><dd>${esc(s.written)}</dd><dt>Oraux</dt><dd>${esc(s.oral)}</dd></dl>
           ${s.note ? `<p class="p-snote">💡 ${rich(s.note)}</p>` : ''}
           ${d.note ? `<p class="p-snote">📌 ${esc(d.note)}</p>` : ''}
@@ -111,8 +111,11 @@
       ${next.length ? `<div class="card cc-next"><div class="kicker">À faire en premier</div><ol>${next.map(r => `<li><b>${esc(r.s.short)}</b> : ${esc(r.st.text)}</li>`).join('')}</ol></div>` : ''}
       <div class="cc-actions"><button class="btn small primary" data-cc-ics>📅 Mettre mes échéances dans mon agenda</button>
         <button class="btn small ghost" data-cc-reset>↺ Revenir à la sélection automatique</button></div>
-      ${groups.map(([t, list]) => `<h3 class="cc-h">${TIERS[t][0]} <small>${t === 'top' ? 'les mieux adaptés à ton profil' : t === 'try' ? 'de bonnes options' : 'à garder en filet de sécurité'}</small></h3>${list.map(card).join('')}`).join('')}
-      ${out.length ? `<details class="cc-out"><summary>${out.length} concours hors de ton niveau actuel</summary>${out.map(card).join('')}</details>` : ''}`;
+      <h3 class="cc-h">Mes écoles <small>${on.length} sélectionnée${on.length > 1 ? 's' : ''}</small></h3>${on.map(card).join('') || '<p class="muted">Aucune école cochée pour l\'instant.</p>'}
+      <details class="cc-out"><summary>Voir les ${rows.length - on.length} autres écoles (classées pour toi)</summary>
+        ${groups.map(([t, list]) => { const l = list.filter(r => !r.on); return l.length ? `<h3 class="cc-h">${TIERS[t][0]} <small>${t === 'top' ? 'les mieux adaptés à ton profil' : t === 'try' ? 'de bonnes options' : 'à garder en filet de sécurité'}</small></h3>${l.map(card).join('')}` : ''; }).join('')}
+        ${out.filter(r => !r.on).length ? `<h3 class="cc-h">Hors de ton niveau actuel</h3>${out.filter(r => !r.on).map(card).join('')}` : ''}
+      </details>`;
   }
 
   function chips(name, list, sel, multi) {
@@ -122,9 +125,8 @@
   function view() {
     const p = prof();
     return `<div class="cc">
-      <div class="card cc-intro"><h3>🔎 Je trouve tes concours</h3>
-        <p>Dis-moi qui tu es et ce que tu veux : je classe les ${P.schools.length} cursus reconnus par la profession, je garde les plus larges, et je suis les dates pour toi. Tout se recalcule à chaque visite.</p></div>
-      <div class="card cc-form">
+
+      <details class="card cc-form" ${p.level ? '' : 'open'}><summary class="cc-fsum"><b>⚙️ Mon profil</b> <small>${p.level ? esc((D.levels.find(l => l.id === p.level) || {}).label || '') + ' · ' + (p.budget === 'any' ? 'budget libre' : p.budget === 'free' ? 'gratuit seulement' : p.budget + ' € max') + (p.regions.length ? ' · ' + p.regions.length + ' région(s)' : ' · partout') : 'à remplir pour classer les écoles'}</small></summary>
         <div class="cc-q"><h4>Quel diplôme auras-tu à la rentrée 2027 ?</h4>${chips('level', D.levels.map(l => [l.id, l.label, l.sub]), p.level)}</div>
         <div class="cc-q"><h4>Où es-tu prêt·e à étudier ? <small>(rien de coché = partout en France)</small></h4>${chips('region', D.regions.map(r => [r.id, r.label]), p.regions, true)}</div>
         <div class="cc-q"><h4>Budget maximum par concours</h4>${chips('budget', [['any', 'Peu importe'], ['300', '300 € max'], ['100', '100 € max'], ['free', 'Gratuit seulement']], p.budget)}
@@ -133,10 +135,11 @@
         <div class="cc-q"><h4>Tes envies <small>(elles personnalisent ton plan et ton entretien avec le jury)</small></h4>${chips('wish', D.wishes.map(w => [w, w]), p.wishes, true)}</div>
         <div class="cc-q"><h4>Ta stratégie</h4>${chips('strategy', [['large', 'Large', 'tous les concours accessibles'], ['equilibre', 'Équilibrée', '6 concours'], ['cible', 'Ciblée', '4 concours']], p.strategy)}
           <p class="muted" style="font-size:13px;margin-top:8px">Aucune école ne garantit une admission, et les taux de réussite sont faibles. Tenter <b>large</b> est ce qui protège le mieux : on ne sait jamais où on passera.</p></div>
-      </div>
+      </details>
       <div id="cc-results">${results()}</div>
-      <h3 class="cc-h">🎓 Si tu es boursier·ère</h3>
-      <div class="list">${D.aides.map(a => `<div class="card p-voice"><div class="p-vwho">${esc(a.title)}</div><p style="margin:6px 0 4px;font-size:14px">${esc(a.text)}</p><div class="p-src"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.source)} ↗</a></div></div>`).join('')}</div>
+      <details class="cc-out"><summary>🎓 Les aides si tu es boursier·ère</summary>
+      <div class="list">${D.aides.map(a => `<div class="card p-voice"><div class="p-vwho">${esc(a.title)}</div><p style="margin:6px 0 4px;font-size:14px">${esc(a.text)}</p><div class="p-src"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.source)} ↗</a></div></div>`).join('')}</div></details>
+      <p style="margin-top:12px"><a href="#/learn/prepa/ecoles">🏫 Voir les fiches détaillées des 16 écoles ›</a></p>
       <p class="muted cc-foot">Dates : session 2026 reportées sur 2027 (L'Etudiant, mars 2026), sauf l'ESJ Lille dont l'école a publié les dates 2027. Elles changent chaque année : vérifie sur le site de l'école avant de t'inscrire.</p>
     </div>`;
   }
