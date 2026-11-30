@@ -995,6 +995,8 @@
 
   // ---------- Routeur ----------
   async function route() {
+    // ancre dans la page (#archives…) : ce n'est pas une page, on ne bouge pas (sauf au tout premier affichage)
+    if (location.hash && !location.hash.startsWith('#/') && $('#view') && $('#view').innerHTML.trim()) return;
     const parts = (location.hash || '#/home').slice(2).split('/');
     let view = parts[0] || 'home', arg = parts[1], arg2 = parts[2];
     // anciens liens (avant la navigation à 5 onglets) → onglet « Apprendre »
@@ -1064,7 +1066,8 @@
     const g = e.target.closest('[data-guide]');
     if (g) { openGuide(g.dataset.guide); return; }
     const sc = e.target.closest('[data-scroll]');
-    if (sc) { const t = document.getElementById(sc.dataset.scroll); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
+    // défilement dans la page : on bloque le lien « #archives », qui changeait l'adresse et renvoyait à l'accueil
+    if (sc) { e.preventDefault(); const t = document.getElementById(sc.dataset.scroll); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
     const pc = e.target.closest('[data-pcheck]');
     if (pc) {
       S.prepa = S.prepa || {}; S.prepa.checks = S.prepa.checks || {};
@@ -1100,6 +1103,7 @@
     try { history.replaceState(null, '', '#/lesson/' + encodeURIComponent(key)); } catch (e) { /* ignore */ }
     document.body.classList.add('in-lesson');
     $('#lesson').hidden = false;
+    track('/event/debut/' + String(key).split(':')[0], 'Leçon ouverte : ' + String(key).split(':')[0], true);   // quel type de leçon on ouvre (day, story, mem, rappel, review…)
     refreshModeToggle();
     // le bouton Texte/Choix n'a de sens que s'il y a des QCM dans la leçon
     $('#mode-toggle').hidden = !cfg.exercises.some(ex => ex.t === 'qcm');
@@ -1331,6 +1335,7 @@
     addXp(L.xp); markActive();
     S.stats.lessons++; quest('l');
     track('/event/lecon-terminee', 'Leçon terminée', true);
+    track('/event/fin/' + String(L.cfg.key || '').split(':')[0], 'Leçon terminée : ' + String(L.cfg.key || '').split(':')[0], true);
     if (cfg.mode !== 'review') S.lessons[cfg.key] = { stars: Math.max(stars, prev ? prev.stars : 0), at: TODAY };
     save();
     const lvUp = level().n > before, goalNow = !goalBefore && todayXp() >= S.settings.goal;
@@ -2418,8 +2423,20 @@
 
   // Statistiques anonymes (GoatCounter : sans cookie, sans donnée personnelle). Seulement des visites et des événements.
   let gcLoaded = false;
+  // page suivie : rubrique + sous-page (« /learn/prepa », « /learn/culture »…), sans les dates ni les numéros d'info
+  // (« /day/edition » pour une édition passée) ; une ancre dans la page (#archives) n'est pas une page
+  function pagePath() {
+    const h = location.hash || '#/home';
+    if (!h.startsWith('#/')) return null;
+    const [v, a] = h.slice(2).split('/');
+    if (!v) return '/home';
+    if (['day', 'feed'].includes(v)) return a ? `/${v}/edition` : `/${v}`;
+    if (['search', 'lesson'].includes(v)) return `/${v}`;
+    return a ? `/${v}/${decodeURIComponent(a).replace(/[^\w-]/g, '').slice(0, 30)}` : `/${v}`;
+  }
   function track(path, title, event) {
-    try { if (gcLoaded && window.goatcounter && window.goatcounter.count && S.settings.stats !== false) window.goatcounter.count({ path: path || ('/' + ((location.hash || '#/home').slice(2).split('/')[0] || 'home')), title: title || '', event: !!event }); } catch (e) { /* ignore */ }
+    if (!path && !pagePath()) return;
+    try { if (gcLoaded && window.goatcounter && window.goatcounter.count && S.settings.stats !== false) window.goatcounter.count({ path: path || pagePath(), title: title || '', event: !!event }); } catch (e) { /* ignore */ }
   }
   function initStats() {
     if (!GOATCOUNTER || gcLoaded || S.settings.stats === false || !hasAccess()) return;

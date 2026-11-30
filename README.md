@@ -4,7 +4,7 @@
 
 - **L'appli en ligne** : https://scoopfr.github.io/
 - **Le code** : https://github.com/scoopfr/scoopfr.github.io (ce dépôt)
-- **Dernière mise à jour de ce document** : 26 novembre 2026, version **v58** de l'appli.
+- **Dernière mise à jour de ce document** : 26 novembre 2026, version **v59** de l'appli.
 
 Ce document a deux parties :
 1. **Pour tout le monde** : à quoi sert l'appli, comment elle marche, sans jargon.
@@ -170,7 +170,7 @@ Le projet est préparé mais n'est pas publié : les comptes développeur sont p
 - Pas de `gh` sur le PC. Pour lancer un workflow à la main, passe par le navigateur (GitHub, Actions, Run workflow).
 - Après une modification, le navigateur de test peut garder l'ancien code en cache, même avec le même `?v=`. Avant de conclure qu'un correctif ne marche pas, désinscris le service worker et vide les caches.
 
-### Où on en est (30/11/2026, v58)
+### Où on en est (30/11/2026, v59)
 
 **Fait récemment :**
 - v44 : plus de reformulation « Explique en une ou deux phrases ».
@@ -198,6 +198,7 @@ Le projet est préparé mais n'est pas publié : les comptes développeur sont p
   - **limite physique** : `max` (signes) devient un `maxlength`. Une limite en mots écrite dans la consigne (« 12 mots maximum ») bloque la frappe au mot suivant et coupe un collage trop long. Les ateliers « questions », « angle » et la justification d'un vrai/faux ont maintenant une limite chiffrée.
 - v54 : quand l'élève place « Je pense avoir retenu » à **100 %** sous une info, le test de cette info (« Me tester ») ne pose plus que des questions **à réponse tapée** (QCM sans choix, champs à remplir, vrai/faux à justifier par écrit). Les quiz globaux ne changent pas : l'élève y garde le bouton « Choix ». Voir `typedOnly` dans `js/memoire.js` et `variantize` dans `js/app.js`.
 - v55 : **chaque question d'actu affiche sa source primaire**. Si l'info a un document d'origine vérifié (champ `primary` de l'édition, ou site officiel parmi les `sources`), un lien « Lire la source primaire » ; sinon un lien de recherche sur les sites officiels de la rubrique. Le libellé est neutre avant la réponse (le nom de l'institution peut être la réponse), puis le document est nommé avec la correction. Les rapprochements automatiques de `data/live/primary.js` ne sont pas utilisés dans les questions : sur le 25/11, ils reliaient par exemple un discours de von der Leyen au débat Philippe-Lisnard. Voir `questionPrimary`, `primaryAsk` et `primaryAfter` dans `js/app.js`. Documents vérifiés ajoutés : ONS (Royaume-Uni), ministère de l'Éducation (Goncourt des lycéens), ONU Info (CIJ et Rohingyas, féminicides du 24/11).
+- v59 : le lien « archives » de l'Actu (`href="#archives"`) changeait l'adresse et renvoyait à l'accueil (GoatCounter comptait une page « /rchives ») ; une ancre n'est plus traitée comme une page. Statistiques plus fines (`pagePath` : rubrique + sous-page, sans dates) et événements `/event/debut/<type>` et `/event/fin/<type>` pour savoir quels entraînements servent.
 - v58 : sommaire de l'Actu rangé par rubrique (replié) ; une leçon ouverte est dans l'adresse (`#/lesson/<clé>`), donc une actualisation la rouvre au lieu de renvoyer à l'accueil ; nombres acceptés en chiffres ou en lettres (`numify`) ; le test d'une info a au moins 3 questions différentes (fiches tirées du texte, question « quelle rédaction ») ; cartes de l'Actu allégées (estimation et résultat seulement carte dépliée, `content-visibility`).
 - v57 (8 erreurs signalées par captures d'écran, via le dossier Drive « Scoop · captures à corriger » et la tâche planifiée `scoop-captures-drive`) :
   - fil vidéo : « France », « deux », « première »… ne prouvent plus un même sujet (un Short sur Miss France suivait le résumé sur la récession) ; une vidéo refusée par le lecteur YouTube (limite d'âge…) est sautée ;
