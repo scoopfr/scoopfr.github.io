@@ -720,7 +720,7 @@
   // ---------- Prépa concours ----------
   const PREPA_MAIN = new Set(['plan', 'concours', 'dossier', 'fond', 'ecoles', 'annales', 'ecriture', 'oral', 'plus']);   // les autres sont dans « Plus »
   const PREPA_TABS = [['plan', '🗺️', 'Mon planning'], ['ecoles', '🏫', 'Fiches des écoles'], ['methode', '🧭', 'Fiches méthode'], ['oral', '🎤', 'Oral'], ['metier', '📡', 'Le métier'], ['conseils', '💬', 'Conseils des jurys'], ['quiz', '❓', 'Quiz'], ['plus', '⋯', 'Plus']];
-  const EXT = { tabs: {}, top: {}, lessons: {}, routes: {}, onAnswer: [], gloss: null, ready: [], home: [], storyBar: null, actions: [], train: [], dayWrite: null, profile: [] };   // onglets, blocs et leçons ajoutés par les modules
+  const EXT = { tabs: {}, top: {}, lessons: {}, routes: {}, onAnswer: [], gloss: null, ready: [], home: [], storyBar: null, actions: [], train: [], dayWrite: null, profile: [], actu: [] };   // onglets, blocs et leçons ajoutés par les modules
   const srcLinks = list => (list && list.length) ? `<div class="p-src">Sources : ${list.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)} ↗</a>`).join(' · ')}</div>` : '';
 
   function viewPrepa(tab) {
@@ -922,6 +922,7 @@
       return searchBar() + `<div class="kicker">Actu</div><h1 class="act-title">Les dernières 24 heures</h1>
         <p class="muted act-sub">${tl.length} info${tl.length > 1 ? 's' : ''}${unread ? ` · <b>${unread} à lire</b>` : ' · tout est lu'} · la plus récente en haut · <a href="#archives" data-scroll="archives">archives</a></p>
         ${tocChips(tl)}
+        ${EXT.actu.map(f => { try { return f() || ''; } catch (e) { return ''; } }).join('')}
         <div class="stories">${tl.map(({ day, s, i }) => storyCard(day, s, i)).join('')}</div>
         ${cur ? `<h2 class="section-title" id="teste-toi">Teste-toi</h2>${lessonCards(cur.date, cur)}${trainGrid(["mem", "rappel", "quick"])}` : ''}
         ${cur && cur.word ? wordCard(cur.word) : ''}
@@ -2457,6 +2458,7 @@
     addRoute(name, fn) { EXT.routes[name] = fn; },
     onReady(fn) { EXT.ready.push(fn); },            // une fois les éditions chargées
     addHomeBlock(fn) { EXT.home.push(fn); },        // bloc HTML ajouté sur l'accueil
+    addActuBlock(fn) { EXT.actu.push(fn); },        // bloc HTML ajouté en haut de l'Actu (sous le sommaire)
     onAnswer(fn) { EXT.onAnswer.push(fn); },
     setGlossLinker(fn) { EXT.gloss = fn; },
     setStoryBar(fn) { EXT.storyBar = fn; },         // ligne « me tester » affichée sous chaque info

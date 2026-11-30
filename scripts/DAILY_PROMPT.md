@@ -77,6 +77,13 @@ Trois règles passent avant tout le reste :
    - Tant qu'il affiche `ÉCHEC`, corrige le fichier : ajoute la 2e source, réécris le texte ou le `why`, ou remplace la question, puis relance-le.
    - **Ne publie jamais une édition en échec.** Si tu n'y arrives pas, n'écris pas d'édition et explique pourquoi dans ton résumé.
 
+9. **Agenda des villes (chaque matin, même s'il n'y a pas d'édition à écrire)** : mets à jour `data/agenda.js`, affiché dans l'Actu (« Cette semaine à… »).
+   - **Fenêtre glissante** : `from` = aujourd'hui, `to` = aujourd'hui + 7 jours. **Retire** les événements terminés (`fin` ou `date` < aujourd'hui), **revérifie** ceux qui restent (horaire, lieu, annulation), **ajoute** ceux des 7 prochains jours, en particulier le nouveau jour J+7.
+   - **Villes** : celles de `villes` (Paris, Bordeaux, Lille, Lyon, Marseille, Toulouse). Pour chacune, cherche sur le web : **manifestations et rassemblements** (appels des syndicats et collectifs, agendas de manifestations, préfecture), **grèves** qui touchent la ville, **institutions** (conseil municipal, conseil métropolitain, procès très suivis, visites officielles), **conférences et débats publics**, grands événements **culturels et sportifs**. Commence par les sources officielles (site de la ville, de la préfecture, de l'organisateur), puis la presse locale (Sud Ouest, La Voix du Nord, Le Progrès, La Provence, La Dépêche, Le Parisien…).
+   - **Chaque événement a au moins une source avec son URL**, vue dans un résultat ou une page réellement ouverte. **Jamais d'événement, d'horaire ou de lieu inventé ou deviné.** Si les sources divergent (horaire, lieu, parcours), garde l'événement et écris l'écart dans `note` ; si le lieu n'est pas encore connu, écris-le (« lieu pas encore confirmé »).
+   - Format : `{ id, date, fin?, heure?, titre, lieu, type, note?, sources: [{ name, url }] }`, `id` stable d'un jour à l'autre (ville-date-mot clé), `type` parmi manifestation, greve, institution, conference, culture, sport, solidarite, autre. 4 à 12 événements par ville et par semaine, les plus utiles à un futur journaliste (ce qu'on pourrait couvrir), pas les sorties de loisir sans enjeu.
+   - Mets `updated` à l'heure de ta mise à jour, puis lance `node scripts/check-agenda.js` : il doit afficher `OK`. Publie `data/agenda.js` avec l'édition (ou seul : `git commit -m "Agenda des villes du <date>"`).
+
 ## Mises à jour de la journée (11 h, 14 h, 18 h, 21 h)
 
 Quand l'édition du jour **existe déjà** (sans marqueur `SCOOP:REGENERER`), tu ne la réécris pas : tu la **complètes**. **Économise au maximum** : ne lis ni `news-today.txt` en entier, ni l'édition en entier, ni le reste de cette consigne s'il est inutile.

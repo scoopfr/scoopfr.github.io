@@ -1131,3 +1131,22 @@ body.in-welcome { overflow: hidden; }
 .jt-mt i { font-style: normal; font-size: 13px; color: var(--ink-2); }
 .jt-h4 { font-size: 13px; margin: 12px 0 6px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
 .jt-home i a { color: inherit; text-decoration: underline; }
+/* Agenda de la semaine (Actu) */
+.ag-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+.ag-head b { font-size: 16px; }
+.ag-head select { font: 700 15px var(--sans); padding: 6px 10px; border-radius: 10px; border: 2px solid var(--line); background: var(--card); color: inherit; }
+.ag-day { margin-top: 10px; }
+.ag-dh { font: 800 12px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 6px 0; }
+.ag-ev { display: flex; gap: 10px; align-items: flex-start; padding: 9px 0; border-top: 1px solid var(--line); cursor: pointer; }
+.ag-ev input { margin-top: 3px; width: 18px; height: 18px; flex: none; accent-color: var(--green); }
+.ag-ev.on b { color: var(--green); }
+.ag-ico { font-size: 18px; flex: none; }
+.ag-t { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.ag-t b { font-size: 14.5px; line-height: 1.3; }
+.ag-h { color: var(--red); }
+.ag-t small { font-size: 12.5px; color: var(--ink-2); }
+.ag-note { color: var(--muted) !important; }
+.ag-src a { color: var(--blue); text-decoration: none; font-weight: 600; }
+.ag-mine { font-size: 13.5px; background: color-mix(in srgb, var(--green) 12%, transparent); padding: 8px 10px; border-radius: 10px; }
+.ag-more > summary { cursor: pointer; color: var(--blue); font-weight: 700; font-size: 14px; margin-top: 10px; }
+.ag-foot { font-size: 12px; color: var(--muted); margin-top: 10px; }
