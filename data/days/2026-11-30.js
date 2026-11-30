@@ -344,6 +344,42 @@ window.SCOOP_DAYS['2026-11-30'] = {
         {"name": "BBC News", "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o", titre: 'Chile arrests 14 French athletes for allegedly desecrating archaeological site', extrait: 'The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.' },
         {"name": "Euronews", "url": "https://fr.euronews.com/video/2026/11/30/intrusion-au-chili-la-video-des-francais-sur-le-site-du-geant-datacama", titre: 'Intrusion au Chili : la vidéo des Français sur le site du Géant d\'Atacama', extrait: 'Des images filmées par un moniteur de sandboard local semblent montrer un groupe d\'athlètes français agitant un drapeau sur le Cerro Unita.' }
       ]
+    },
+    {
+      "tag": "Société",
+      "title": "Émilie König condamnée à seize ans de réclusion pour association de malfaiteurs terroriste",
+      "sujet": "Une ex-jihadiste française condamnée à Paris",
+      "text": "La cour d'assises spéciale de Paris a condamné lundi **Émilie König**, 41 ans, à **seize ans de réclusion criminelle** pour « association de malfaiteurs terroriste ». Selon franceinfo, l'ancienne jihadiste a reconnu à l'audience : « J'ai été une terroriste ». Le Figaro précise que les magistrats ont jugé qu'elle était « sortie de cette idéologie », au terme de quatre jours de procès.",
+      "why": "« Association de malfaiteurs terroriste » désigne le fait de s'entendre avec d'autres en vue de préparer des actes terroristes ; l'infraction peut être retenue sans attentat commis par la personne jugée.",
+      "sources": [
+        {"name": "franceinfo", "url": "https://www.franceinfo.fr/faits-divers/terrorisme/l-ancienne-jihadiste-emilie-konig-est-condamnee-a-seize-ans-de-reclusion-pour-association-de-malfaiteurs-terroriste_8307165.html", titre: 'L\'ancienne jihadiste Emilie König est condamnée à seize ans de réclusion pour "association de malfaiteurs terroriste"', extrait: '"J\'ai été une terroriste", a reconnu l\'accusée de 41 ans, jugée par la cour d\'assises spéciale de Paris.' },
+        {"name": "Le Figaro", "url": "https://www.lefigaro.fr/faits-divers/emilie-koenig-l-egerie-de-daesh-condamnee-a-16-ans-de-reclusion-criminelle-20261130", titre: 'Émilie König, l\'«égérie de Daech», condamnée à 16 ans de réclusion criminelle', extrait: 'À l\'issue de quatre jours intenses de procès, les magistrats ont estimé qu\'Émilie König s\'était rendue coupable d\'association de malfaiteurs terroriste.' },
+        {"name": "Libération", "url": "https://www.liberation.fr/societe/police-justice/proces-demilie-konig-dix-sept-ans-de-prison-requis-contre-legerie-de-letat-islamique-20261130_FRB4W7Z42JBFDIH67QLLQ6HNAE/", titre: 'Emilie König condamnée à 16 ans de réclusion criminelle', extrait: 'La cour d\'assises spéciale de Paris a condamné la médiatique jihadiste à seize ans de prison, ce 30 novembre.' }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Présidentielle 2027 : Marine Tondelier annonce un accord entre les Écologistes et LFI",
+      "sujet": "Les écolos et les insoumis s'accordent sur une coalition",
+      "text": "Invitée du « 20 heures » de France 2, **Marine Tondelier**, patronne des Écologistes, a annoncé lundi qu'un **accord** avait été trouvé avec **La France insoumise**, douze jours après avoir tendu la main à **Jean-Luc Mélenchon**. Selon Libération, la direction écologiste propose à ses militants l'option d'une « coalition » autour de Jean-Luc Mélenchon, qui sera soumise à un vote interne.",
+      "why": "Une coalition est une alliance de partis qui décident d'agir ensemble. Ici, c'est aux adhérents des Écologistes de trancher par un vote interne.",
+      "sources": [
+        {"name": "Le Figaro", "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-marine-tondelier-annonce-qu-un-accord-a-ete-trouve-avec-les-insoumis-20261130", titre: 'Présidentielle 2027 : Marine Tondelier annonce qu\'un «accord» a été trouvé avec les Insoumis', extrait: 'Invitée ce lundi soir du «20 heures» de France 2, la patronne des Écologistes a annoncé le succès des négociations entre sa formation et LFI.' },
+        {"name": "Libération", "url": "https://www.liberation.fr/politique/elections/presidentielle-ecolos-et-insoumis-tombent-daccord-sur-une-coalition-20261130_BBV6AHYNXFGQ7IB2HA7BBCTM2A/", titre: 'Présidentielle : écologistes et insoumis tombent d\'accord sur une coalition', extrait: 'Après plus d\'une semaine de tractations, la direction des écolos propose à ses militants l\'option d\'une «coalition» autour de Jean-Luc Mélenchon.' },
+        {"name": "Ouest-France", "url": "https://www.ouest-france.fr/politique/marine-tondelier/presidentielle-2027-lecologiste-marine-tondelier-annonce-un-accord-de-coalition-avec-jean-luc-melenchon-c80c6f9e-ece2-11f1-bb2d-c71dc7920c2a", titre: 'Présidentielle 2027 : l\'écologiste Marine Tondelier annonce un accord de coalition avec Jean-Luc Mélenchon', extrait: 'Invitée du JT de 20 h sur « France 2 », la cheffe des Écologiste a annoncé soutenir Jean-Luc Mélenchon dans la course à l\'Élysée.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Israël : les négociations d'union avec Nétanyahou sont dans l'impasse, selon Gadi Eisenkot",
+      "sujet": "Eisenkot peine à former un gouvernement en Israël",
+      "text": "Le centriste **Gadi Eisenkot**, chargé de former le futur gouvernement israélien, a déclaré lundi que les négociations avec **Benyamin Nétanyahou** étaient dans une **impasse**. Selon Le Monde, le dossier iranien est le principal point de discorde : Nétanyahou veut lancer sans délai une nouvelle opération contre Téhéran, ce que son rival juge injustifié. Al Jazeera indique qu'Eisenkot a jusqu'au 6 décembre pour former une coalition.",
+      "why": "En Israël, le chef de l'État charge une personnalité de former un gouvernement. Elle doit réunir une majorité de députés avant une date limite, sinon la mission peut échouer.",
+      "sources": [
+        {"name": "Le Monde", "url": "https://www.lemonde.fr/international/article/2026/11/30/en-israel-les-negociations-pour-un-gouvernement-d-union-avec-le-parti-de-benyamin-netanyahou-sont-dans-une-impasse-selon-gadi-eisenkot_6816647_3210.html", titre: 'En Israël, les négociations pour un gouvernement d\'union avec le parti de Benyamin Nétanyahou sont dans une « impasse », selon Gadi Eisenkot', extrait: 'Le dossier iranien est le principal point de discorde.' },
+        {"name": "RFI", "url": "https://www.rfi.fr/fr/moyen-orient/20261130-lsra%C3%ABl-les-n%C3%A9gociations-sur-une-union-avec-netanyahu-dans-une-impasse-dit-gadi-eisenkot", titre: 'lsraël: les négociations sur une union avec Netanyahu dans une impasse, dit Gadi Eisenkot', extrait: 'Gadi Eisenkot, chargé de former le futur gouvernement israélien, a déclaré lundi 30 novembre que les négociations avec Benyamin Netanyahu avaient échoué.' },
+        {"name": "Al Jazeera", "url": "https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock", titre: 'Can Eisenkot break Israel\'s political deadlock?', extrait: 'The prime minister-designate faces a December 6 deadline to form a coalition.' }
+      ]
     }
   ],
   "shorts": [
@@ -1027,11 +1063,25 @@ window.SCOOP_DAYS['2026-11-30'] = {
         {"t": "vf", "q": "Les 14 athlètes français arrêtés au Chili participaient à un ultra-trail dans le désert d'Atacama.", "a": true, "x": "Ils devaient prendre part à un ultra-trail dans le nord du pays, dans le désert d'Atacama."},
         {"t": "write", "q": "🏷️ Titre", "src": "Dépêche :\n\nLe Liban a annoncé l'arrestation de Bassam al-Hassan, ancien officier de liaison et chef de la sécurité sous Bachar al-Assad. Il a été arrêté à la demande de la France, a indiqué un responsable libanais à l'AFP.", "max": 70, "model": "Le Liban arrête un ancien général syrien à la demande de la France", "crit": ["70 signes maximum", "Le pays et la personne arrêtée sont identifiés", "Un titre factuel, sans adjectif ni opinion"]}
       ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {"t": "qcm", "q": "À combien d'années de réclusion criminelle Émilie König a-t-elle été condamnée ?", "c": ["Seize ans", "Dix ans", "Vingt ans", "Cinq ans"], "a": 0, "x": "La cour d'assises spéciale de Paris l'a condamnée à seize ans de réclusion criminelle."},
+        {"t": "vf", "q": "À l'audience, Émilie König a reconnu : « J'ai été une terroriste ».", "a": true, "x": "Selon franceinfo, l'accusée de 41 ans a fait cette déclaration devant la cour d'assises spéciale de Paris."},
+        {"t": "input", "q": "Quelle personnalité des Écologistes a annoncé un accord avec LFI au « 20 heures » de France 2 ?", "a": ["Marine Tondelier", "Tondelier"], "x": "Marine Tondelier, patronne des Écologistes, a annoncé l'accord lundi soir.", "hint": "Prénom et nom"},
+        {"t": "qcm", "q": "Selon Le Monde, quel dossier est le principal point de discorde entre Eisenkot et Nétanyahou ?", "c": ["Le dossier iranien", "Le budget", "La réforme de la justice", "Le Liban"], "a": 0, "x": "Nétanyahou veut une nouvelle opération contre Téhéran, ce qu'Eisenkot juge injustifié."},
+        {"t": "vf", "q": "Gadi Eisenkot a jusqu'au 6 décembre pour former une coalition, selon Al Jazeera.", "a": true, "x": "Al Jazeera évoque une date limite du 6 décembre."},
+        {"t": "write", "q": "🏷️ Titre", "src": "Dépêche :\n\nLa cour d'assises spéciale de Paris a condamné lundi Émilie König, 41 ans, à seize ans de réclusion criminelle pour association de malfaiteurs terroriste. L'ancienne jihadiste a reconnu à l'audience : « J'ai été une terroriste ».\n\nÉcris un **titre** de 70 signes maximum.", "max": 70, "model": "Émilie König condamnée à seize ans de réclusion criminelle", "crit": ["70 signes maximum", "La personne condamnée et la peine sont identifiées", "Un titre factuel, sans adjectif ni opinion"]}
+      ]
     }
   ],
   "updates": [
     { "at": "11:00", "stories": [10, 11, 12] },
     { "at": "14:00", "stories": [13] },
-    { "at": "18:00", "stories": [14, 15, 16] }
+    { "at": "18:00", "stories": [14, 15, 16] },
+    { "at": "21:00", "stories": [17, 18, 19] }
   ]
 };
