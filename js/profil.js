@@ -104,16 +104,34 @@
   const noCliche = { l: 'Aucune formule toute faite', test: (u, raw) => !CLICHES.some(c => String(raw).toLowerCase().includes(c)) };
   const sourced = n => ({ l: `Au moins ${n} information${n > 1 ? 's' : ''} attribuée${n > 1 ? 's' : ''} (« selon », « explique », guillemets…)`, test: (u, raw) => (String(raw).match(/\b(selon|explique|raconte|confie|précise|indique|affirme|d’après|d'après)\b|«/gi) || []).length >= n });
   const hasNum = { l: 'Au moins un chiffre ou une date', test: (u, raw) => /\d/.test(raw) };
-  function pickStory(p, w) {
+  // Un reportage de terrain doit pouvoir se faire près de chez soi : on ne prend que des infos qui ont des effets
+  // concrets en France (pas « Kim Jong-un en visite en Chine »). Le thème choisi passe en premier quand c'est possible.
+  const LOCAL_TAGS = ['Société', 'Économie', 'Climat', 'Culture', 'Sport', 'Justice', 'Politique', 'Sciences'];
+  const PISTES = {
+    'Société': 'une association, un service public, des habitants concernés', 'Économie': 'une entreprise, des salariés, des commerçants, un syndicat',
+    'Climat': 'un agriculteur, une collectivité, une association environnementale', 'Culture': 'un lieu culturel, des artistes, des spectateurs',
+    'Sport': 'un club amateur, des licenciés, des supporters, un éducateur sportif', 'Justice': 'un avocat, une association d\'aide aux victimes, des habitants concernés',
+    'Politique': 'des élus locaux, des militants, des électeurs', 'Sciences': 'un laboratoire, des chercheurs, des étudiants'
+  };
+  function pickStory(p, w, prof) {
     const d = ctx.currentDay(); if (!d) return null;
     const tags = THEMES[p.theme] ? THEMES[p.theme][1] : [];
-    const l = d.stories.filter(s => tags.includes(s.tag));
-    const pool = l.length ? l : d.stories;
-    return pool[weekNo(w) % pool.length] || null;
+    let pool = d.stories, why = '';
+    if (prof === 'terrain') {
+      const local = d.stories.filter(s => LOCAL_TAGS.includes(s.tag) && /France|français|française|Paris|Assemblée|Sénat|région|ville|commune|départ/i.test(`${s.title} ${s.text}`) || ['Société', 'Économie', 'Climat', 'Culture', 'Sport'].includes(s.tag));
+      const themed = local.filter(s => tags.includes(s.tag));
+      pool = themed.length ? themed : local.length ? local : d.stories;
+      if (!themed.length && local.length) why = `Ton thème (${THEMES[p.theme][0].replace(/^\S+\s/, '')}) se prête mal au terrain cette semaine : voici une info que tu peux aller couvrir près de chez toi.`;
+    } else {
+      const themed = d.stories.filter(s => tags.includes(s.tag));
+      pool = themed.length ? themed : d.stories;
+    }
+    const s = pool[weekNo(w) % pool.length] || null;
+    return s ? { s, why } : null;
   }
   // production selon le profil (texte écrit) ; le support la transforme ensuite (audio, vidéo, photo)
   const MISSION = {
-    terrain: s => ({ name: 'Reportage', max: 3500, consigne: `Rédige un **reportage** sur **l'angle local** de cette info : qui, près de chez toi, est concerné ou peut en parler (une association, un professionnel, une communauté, un élu) ? Un titre sur la 1re ligne, ton angle en question sur la 2e, puis ton texte (3 500 signes maximum). Rencontre ou appelle **3 personnes** : une personne concernée, un responsable, un expert.`, facts: [{ l: 'Un angle formulé en question au début', test: (u, raw) => /\?/.test(String(raw).slice(0, 400)) }, sourced(3), hasNum, noCliche], crit: ['J\'ai rencontré ou joint mes sources moi-même', 'Chaque fait est attribué', 'Mon angle est une vraie question', 'Mes sources sont variées'] }),
+    terrain: s => ({ name: 'Reportage', max: 3500, consigne: `Rédige un **reportage** sur **l'angle local** de cette info : qui, près de chez toi, la vit ou peut en parler ? Pistes : ${PISTES[s.tag] || 'une association, un professionnel, des habitants concernés'}. Un titre sur la 1re ligne, ton angle en question sur la 2e, puis ton texte (3 500 signes maximum). Rencontre ou appelle **3 personnes** : une personne concernée, un responsable, un expert.`, facts: [{ l: 'Un angle formulé en question au début', test: (u, raw) => /\?/.test(String(raw).slice(0, 400)) }, sourced(3), hasNum, noCliche], crit: ['J\'ai rencontré ou joint mes sources moi-même', 'Chaque fait est attribué', 'Mon angle est une vraie question', 'Mes sources sont variées'] }),
     enquete: s => ({ name: 'Note d\'enquête', max: 2500, consigne: `Rédige une **note d'enquête** (2 500 signes maximum) en trois parties : **Ce qui est établi** (avec les sources de l'info), **Ce qui reste à prouver**, **Mes pistes** (documents à demander, source primaire à consulter, personnes à interroger).`, facts: [{ l: 'Les trois parties : établi / à prouver / pistes', test: (u, raw) => /établi/i.test(raw) && /prouver/i.test(raw) && /piste/i.test(raw) }, sourced(2), { l: 'Un document ou une source primaire cité', test: (u, raw) => /\b(document|rapport|décision|arrêt|communiqué|source primaire|registre|compte)\b/i.test(raw) }, noCliche], crit: ['Je sépare clairement le prouvé du supposé', 'Mes pistes sont concrètes et réalisables', 'Je n\'accuse personne sans preuve', 'Je cite la source primaire à consulter'] }),
     decrypt: s => ({ name: 'Décryptage', max: 2500, consigne: `Rédige un **« Ce qu'il faut comprendre »** en **5 questions-réponses** (2 500 signes maximum) : chaque question sur une ligne, suivie d'une réponse courte, avec au moins un chiffre-clé sourcé.`, facts: [{ l: 'Au moins 5 questions', test: (u, raw) => (String(raw).match(/\?/g) || []).length >= 5 }, hasNum, sourced(1), noCliche], crit: ['Un lecteur pressé comprend l\'essentiel', 'Chaque chiffre a sa source', 'Je dis aussi ce qu\'on ne sait pas', 'Pas de jargon sans explication'] }),
     recit: s => ({ name: 'Portrait', max: 2500, consigne: `Écris le **portrait** d'un acteur de cette info (2 500 signes maximum), uniquement à partir de **faits vérifiés** (le dossier ci-contre, et ce que tu as recueilli toi-même) : une scène d'ouverture, un détail concret, ce que cette personne fait dans l'actu.`, facts: [{ l: 'Un nom propre (la personne du portrait)', test: (u, raw) => /\s[A-ZÉÈÀ][\p{L}]{2,}/u.test(String(raw).slice(1)) }, hasNum, sourced(1), noCliche], crit: ['Rien n\'est inventé ni romancé', 'Une scène ouvre le portrait', 'Un détail que personne d\'autre n\'a', 'Le lien avec l\'actu est clair'] }),
@@ -130,9 +148,11 @@
   function mission(w) {
     const p = S().jprof; if (!p) return null;
     const out = weekNo(w) % 4 === 3, prof = out ? OPP[p.main] : p.main;
-    const s = pickStory(p, w); if (!s) return null;
+    const pk = pickStory(p, w, prof); if (!pk) return null;
+    const s = pk.s;
     let m = MISSION[prof](s);
     if (SUPPORT_FMT[p.support]) m = SUPPORT_FMT[p.support](m);
+    if (pk.why) m = { ...m, consigne: `${pk.why} ${m.consigne}` };   // même paragraphe que la consigne (sinon il passerait dans la dépêche)
     return { prof, out, s, m };
   }
   ctx.addLesson('mission', (key, w) => {
