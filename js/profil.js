@@ -22,6 +22,9 @@
     special: { ico: '🎯', name: 'Spécialiste', line: 'Tu connais un domaine par cœur et tu veux le suivre de près.', does: 'Rubrique spécialisée (sport, culture, sciences, international…) : analyses, chroniques, suivi d\'un secteur.', formats: 'Chronique, analyse, critique, interview d\'expert.', work: 'Rester journaliste dans ta spécialité : vérifier, garder ta distance avec les acteurs du milieu.', oral: 'Pourquoi ce domaine, et comment éviter d\'en devenir le porte-parole ?' }
   };
   const SUPPORT = { ecrit: '📝 Écrit', son: '🎙️ Son (radio, podcast)', image: '📷 Image (photo)', video: '🎬 Vidéo' };
+  const FORMATS = { ecrit: '📝 Écrit', son: '🎙️ Podcast / audio', video: '🎬 Vidéo', image: '📷 Photo', revue: '📰 Revue de presse' };
+  // profil modifiable : plusieurs types et plusieurs formats (le test fait une première proposition, l'élève la change)
+  const norm = p => { if (!p) return p; if (!Array.isArray(p.types) || !p.types.length) p.types = [p.main, p.second].filter(Boolean); if (!Array.isArray(p.formats) || !p.formats.length) p.formats = [p.support || 'ecrit']; return p; };
   const THEMES = { politique: ['🏛️ Politique', ['Politique']], international: ['🌍 International', ['Monde', 'Europe']], societe: ['👥 Société', ['Société', 'Justice']], economie: ['💶 Économie', ['Économie']], culture: ['🎭 Culture et médias', ['Culture', 'Médias']], sport: ['⚽ Sport', ['Sport']], sciences: ['🔬 Sciences et environnement', ['Sciences', 'Climat']] };
 
   // ------------------------------------------------------------ les 12 situations
@@ -56,7 +59,8 @@
   let T = null;   // { i, ans }
   const route = '#/quel-journaliste';
   function viewResult(p) {
-    const m = PROF[p.main], s2 = PROF[p.second];
+    p = norm(p);
+    const m = PROF[p.types[0]] || PROF[p.main], s2 = PROF[p.second];
     return `<div class="kicker">Ton profil de journaliste</div>
       <div class="card jt-res"><div class="jt-big">${m.ico}</div><h1 class="jt-name">${esc(m.name)}</h1><p class="jt-line">${esc(m.line)}</p>
         <p class="jt-also">Et aussi : <b>${s2.ico} ${esc(s2.name)}</b> · ${esc(SUPPORT[p.support])} · ${esc(THEMES[p.theme][0])}</p></div>
@@ -65,7 +69,11 @@
         <h3 class="pp-h">À travailler</h3><p class="pp-p">${esc(m.work)}</p>
         <h3 class="pp-h">🎤 Question de jury à préparer</h3><p class="pp-p">« ${esc(m.oral)} »</p></div>
       <div class="card"><h3 class="pp-h">Ta répartition</h3>${Object.keys(p.pct).map(k => `<div class="pp-sk"><span class="pp-skl">${PROF[k].ico} ${esc(PROF[k].name)}</span><span class="pp-bar"><i style="width:${p.pct[k]}%"></i></span><b>${p.pct[k]} %</b><small></small></div>`).join('')}</div>
-      <div class="pp-plan"><button class="pp-do primary" data-start="mission:${esc(weekId())}">📝 Ma mission de la semaine</button><button class="pp-do" data-jt-redo>↺ Refaire le test</button></div>
+      <div class="card"><h3 class="pp-h">📝 Mes missions de la semaine <small class="muted">(3 au choix)</small></h3>${missionsBlock()}</div>
+      <div class="card"><h3 class="pp-h">✏️ Modifier mon profil</h3><p class="pp-p">Tu n'es pas enfermé dans un type : coche tous ceux que tu veux essayer, et tous les formats que tu veux pratiquer. Tes missions tournent entre eux.</p>
+        <h4 class="jt-h4">Mes types de journalisme</h4><div class="cc-chips">${Object.keys(PROF).map(k => `<button type="button" class="cc-chip ${p.types.includes(k) ? 'on' : ''}" data-jtype="${k}" aria-pressed="${p.types.includes(k)}">${PROF[k].ico} ${esc(PROF[k].name)}</button>`).join('')}</div>
+        <h4 class="jt-h4">Mes formats</h4><div class="cc-chips">${Object.keys(FORMATS).map(k => `<button type="button" class="cc-chip ${p.formats.includes(k) ? 'on' : ''}" data-jfmt="${k}" aria-pressed="${p.formats.includes(k)}">${esc(FORMATS[k])}</button>`).join('')}</div></div>
+      <div class="pp-plan"><button class="pp-do" data-jt-redo>↺ Refaire le test</button></div>
       <p class="pp-note">Un outil d'orientation, pas un test psychologique : il montre une tendance, qui peut changer. Refais-le dans quelques mois. Profil calculé le ${esc(frDate(p.at, { day: 'numeric', month: 'long' }))}.</p>`;
   }
   function viewQuestion() {
@@ -93,6 +101,15 @@
       return;
     }
     if (e.target.closest('[data-jt-back]') && T && T.i > 0) { T.i--; redraw(viewQuestion()); return; }
+    // modifier ses types et ses formats (au moins un de chaque reste coché)
+    const ty = e.target.closest('[data-jtype]'), fm = e.target.closest('[data-jfmt]');
+    if ((ty || fm) && S().jprof) {
+      const p = norm(S().jprof), key = ty ? 'types' : 'formats', v = ty ? ty.dataset.jtype : fm.dataset.jfmt;
+      const has = p[key].includes(v);
+      if (has && p[key].length === 1) return;
+      p[key] = has ? p[key].filter(x => x !== v) : [...p[key], v];
+      ctx.save(); const y = window.scrollY; redraw(viewResult(p)); window.scrollTo(0, y); return;
+    }
     if (e.target.closest('[data-jt-redo]')) { T = { i: 0, ans: [] }; if (location.hash !== route) location.hash = route; else redraw(viewQuestion()); }
   });
 
@@ -113,7 +130,7 @@
     'Sport': 'un club amateur, des licenciés, des supporters, un éducateur sportif', 'Justice': 'un avocat, une association d\'aide aux victimes, des habitants concernés',
     'Politique': 'des élus locaux, des militants, des électeurs', 'Sciences': 'un laboratoire, des chercheurs, des étudiants'
   };
-  function pickStory(p, w, prof) {
+  function pickStory(p, w, prof, off = 0) {
     const d = ctx.currentDay(); if (!d) return null;
     const tags = THEMES[p.theme] ? THEMES[p.theme][1] : [];
     let pool = d.stories, why = '';
@@ -122,11 +139,15 @@
       const themed = local.filter(s => tags.includes(s.tag));
       pool = themed.length ? themed : local.length ? local : d.stories;
       if (!themed.length && local.length) why = `Ton thème (${THEMES[p.theme][0].replace(/^\S+\s/, '')}) se prête mal au terrain cette semaine : voici une info que tu peux aller couvrir près de chez toi.`;
+    } else if (prof === 'revue') {
+      const rich3 = d.stories.filter(s => (s.sources || []).length >= 3);
+      const themed = rich3.filter(s => tags.includes(s.tag));
+      pool = themed.length ? themed : rich3.length ? rich3 : d.stories;
     } else {
       const themed = d.stories.filter(s => tags.includes(s.tag));
       pool = themed.length ? themed : d.stories;
     }
-    const s = pool[weekNo(w) % pool.length] || null;
+    const s = pool[(weekNo(w) + off) % pool.length] || null;
     return s ? { s, why } : null;
   }
   // production selon le profil (texte écrit) ; le support la transforme ensuite (audio, vidéo, photo)
@@ -145,37 +166,76 @@
     video: m => ({ ...m, name: `${m.name} en vidéo verticale`, max: 1200, consigne: `${noLen(m.consigne)}\n\n**Version vidéo verticale (60 secondes)** : Écris un découpage d'au moins 5 plans, une ligne par plan : « PLAN 1 : ce qu'on voit / ce qu'on entend ou lit à l'écran ».`, facts: [...m.facts.filter(f => f.l.indexOf('question') < 0), { l: 'Au moins 5 plans (« PLAN 1 », « PLAN 2 »…)', test: (u, raw) => (String(raw).match(/plan\s*\d/gi) || []).length >= 5 }] }),
     image: m => ({ ...m, name: `${m.name} en photos`, max: 1500, consigne: `${noLen(m.consigne)}\n\n**Version photo** : Écris les légendes d'une série de **5 photos**, une par ligne (« Photo 1 : … »), chacune avec qui, quoi, où, quand.`, facts: [{ l: '5 légendes (« Photo 1 » à « Photo 5 »)', test: (u, raw) => (String(raw).match(/photo\s*\d/gi) || []).length >= 5 }, hasNum, noCliche] })
   };
-  function mission(w) {
-    const p = S().jprof; if (!p) return null;
-    const out = weekNo(w) % 4 === 3, prof = out ? OPP[p.main] : p.main;
-    const pk = pickStory(p, w, prof); if (!pk) return null;
-    const s = pk.s;
-    let m = MISSION[prof](s);
-    if (SUPPORT_FMT[p.support]) m = SUPPORT_FMT[p.support](m);
-    if (pk.why) m = { ...m, consigne: `${pk.why} ${m.consigne}` };   // même paragraphe que la consigne (sinon il passerait dans la dépêche)
-    return { prof, out, s, m };
+  // revue de presse : comparer comment plusieurs rédactions traitent la même info (le dossier en donne les articles)
+  const REVUE = st => ({ name: 'Revue de presse', max: 2000, consigne: `Rédige une **revue de presse** (2 000 signes maximum) : compare comment **au moins 3 rédactions** du dossier traitent cette info (leur titre, leur angle, ce qu'elles mettent en avant ou laissent de côté), puis dis en une phrase ce que tu en retiens.`,
+    facts: [{ l: 'Au moins 3 rédactions citées', test: (u, raw) => (st.sources || []).filter(x => x && x.name && String(raw).toLowerCase().includes(String(x.name).toLowerCase().split(' (')[0])).length >= 3 }, { l: 'Une comparaison (titre, angle, « met en avant », « insiste »…)', test: (u, raw) => /\b(titre|angle|met en avant|mettent en avant|insiste|privilégie|choisit|alors que|tandis que)\b/i.test(raw) }, noCliche],
+    crit: ['Je compare, je ne résume pas trois fois', 'Chaque rédaction est nommée', 'Je reste factuel sur ce que fait chaque média', 'Ma conclusion est courte et argumentée'] });
+  // Les propositions de la semaine : 3 missions différentes, qui tournent entre les types et les formats choisis.
+  // Une semaine sur quatre, la 3e sort de la zone de confort (un type que tu n'as pas coché).
+  function proposals(w) {
+    const p = norm(S().jprof); if (!p) return [];
+    const n = weekNo(w), rot = (a, k) => a.map((_, j) => a[(j + k) % a.length]);
+    // 3 formats différents chaque semaine (ils tournent d'une semaine à l'autre), et les types tournent aussi
+    const fmts = rot(p.formats, n % p.formats.length), types = rot(p.types, n % p.types.length);
+    const PHOTO_OK = ['terrain', 'recit'];   // une série photo raconte un reportage ou un portrait, pas un décryptage
+    const out = [];
+    for (let k = 0; out.length < 3 && k < Math.max(3, fmts.length) * 2; k++) {
+      const f = fmts[k % fmts.length];
+      let t = f === 'revue' ? 'revue' : types[(k + out.length) % types.length];
+      if (f === 'image' && !PHOTO_OK.includes(t)) { t = types.find(x => PHOTO_OK.includes(x)); if (!t) continue; }
+      if (out.some(o => o.type === t && o.fmt === f)) continue;
+      if (k < fmts.length && out.some(o => o.fmt === f)) continue;   // d'abord un format différent par mission
+      out.push({ type: t, fmt: f });
+    }
+    if (!out.length) out.push({ type: p.types[0] || p.main, fmt: 'ecrit' });
+    // une semaine sur quatre, la 3e mission sort de la zone de confort (un type que tu n'as pas coché)
+    if (n % 4 === 3) {
+      const other = [OPP[p.types[0]], ...Object.keys(PROF)].find(t => t && !p.types.includes(t));
+      const f = p.formats.find(x => x !== 'revue' && x !== 'image') || 'ecrit';
+      if (other) out[Math.min(2, out.length)] = { type: other, fmt: f, out: true };
+    }
+    return out.slice(0, 3);
   }
-  ctx.addLesson('mission', (key, w) => {
-    w = w || weekId();
-    const x = mission(w); if (!x) return null;
+  function mission(w, i = 0) {
+    const p = norm(S().jprof); if (!p) return null;
+    const c = proposals(w)[i]; if (!c) return null;
+    const pk = pickStory(p, w, c.type, i); if (!pk) return null;
+    const s = pk.s;
+    let m = c.type === 'revue' ? REVUE(s) : MISSION[c.type](s);
+    if (c.type !== 'revue' && SUPPORT_FMT[c.fmt]) m = SUPPORT_FMT[c.fmt](m);
+    if (pk.why) m = { ...m, consigne: `${pk.why} ${m.consigne}` };   // même paragraphe que la consigne (sinon il passerait dans la dépêche)
+    return { prof: c.type, fmt: c.fmt, out: !!c.out, s, m, i };
+  }
+  const label = x => x.prof === 'revue' ? `${FORMATS.revue}` : `${PROF[x.prof].ico} ${PROF[x.prof].name} · ${FORMATS[x.fmt]}`;
+  ctx.addLesson('mission', (key, w, i) => {
+    w = w || weekId(); i = +i || 0;
+    const x = mission(w, i); if (!x) return null;
     const { m, s, prof, out } = x;
-    return { key: `mission:${w}`, mode: 'drill', title: `Mission : ${m.name}`, color: '#E76F51', context: `${PROF[prof].ico} ${PROF[prof].name}${out ? ' · hors de ta zone de confort' : ''} · semaine du ${frDate(w, { day: 'numeric', month: 'long' })}`,
-      exercises: [{ t: 'write', story: s, max: m.max, draftKey: `mission-${w}`, q: `📝 Mission de la semaine · ${m.name}`, src: `Dépêche :\n\n${String(s.text || '').replace(/\*\*/g, '')}\n\n${m.consigne}`,
-        model: `**Ce qu'on attend :** ${PROF[prof].does} ${PROF[prof].work}`, crit: m.crit, facts: m.facts }] };
+    const does = prof === 'revue' ? 'Montrer comment les médias traitent une même info : leurs choix, leurs angles, leurs silences.' : `${PROF[prof].does} ${PROF[prof].work}`;
+    return { key: `mission:${w}:${i}`, mode: 'drill', title: `Mission : ${m.name}`, color: '#E76F51', context: `${label(x)}${out ? ' · hors de ta zone de confort' : ''} · semaine du ${frDate(w, { day: 'numeric', month: 'long' })}`,
+      exercises: [{ t: 'write', story: s, max: m.max, draftKey: `mission-${w}-${i}`, q: `📝 Mission de la semaine · ${m.name}`, src: `Dépêche :\n\n${String(s.text || '').replace(/\*\*/g, '')}\n\n${m.consigne}`,
+        model: `**Ce qu'on attend :** ${does}`, crit: m.crit, facts: m.facts }] };
   });
   ctx.onAnswer((ok, src, it, key) => {
     if (!/^mission:/.test(String(key || ''))) return;
-    const s = S(); s.jmissions = s.jmissions || {}; s.jmissions[String(key).split(':')[1]] = TODAY; ctx.save();
+    const [, w, i] = String(key).split(':'), s = S(); s.jmissions = s.jmissions || {};
+    const d = s.jmissions[w]; s.jmissions[w] = Array.isArray(d) ? [...new Set([...d, +i || 0])] : [+i || 0]; ctx.save();
   });
+  const doneList = w => { const d = (S().jmissions || {})[w]; return Array.isArray(d) ? d : d ? [0] : []; };
+  function missionsBlock() {
+    const w = weekId(), list = proposals(w).map((_, i) => mission(w, i)).filter(Boolean), done = doneList(w);
+    if (!list.length) return '<p class="pp-p">Tes missions arrivent avec la prochaine édition.</p>';
+    return `<div class="jt-missions">${list.map(x => `<button class="jt-mis ${done.includes(x.i) ? 'done' : ''}" data-start="mission:${esc(w)}:${x.i}"><span class="jt-mt"><small>${esc(label(x))}${x.out ? ' · hors zone de confort' : ''}</small><b>${done.includes(x.i) ? '✓ ' : ''}${esc(x.m.name)}</b><i>sur « ${esc(x.s.title.length > 70 ? x.s.title.slice(0, 68) + '…' : x.s.title)} »</i></span><span class="hub-go">▶</span></button>`).join('')}</div>`;
+  }
 
   // ------------------------------------------------------------ bloc de l'accueil
   ctx.addHomeBlock(() => {
-    const p = S().jprof;
-    if (!p) return `<a class="jt-home" href="${route}"><span class="jt-hico">🧭</span><span><small>Nouveau · 3 minutes</small><b>Quel journaliste es-tu ?</b><i>12 situations pour découvrir ton type de journalisme, puis une mission chaque semaine.</i></span><span class="hub-go">›</span></a>`;
-    const w = weekId(), x = mission(w), done = (S().jmissions || {})[w], m = PROF[p.main];
-    return `<div class="jt-home on"><span class="jt-hico">${m.ico}</span><span><small><a href="${route}">Ton profil : ${esc(m.name)} ›</a></small>
-      <b>${x ? `Mission de la semaine : ${esc(x.m.name)}` : 'Ta mission arrive avec la prochaine édition'}</b>
-      <i>${x ? (done ? '✓ Faite cette semaine. La prochaine arrive lundi.' : `${x.out ? 'Hors de ta zone de confort · ' : ''}sur « ${esc(x.s.title.length > 70 ? x.s.title.slice(0, 68) + '…' : x.s.title)} »`) : ''}</i></span>
-      ${x ? `<button class="jt-go" data-start="mission:${esc(w)}">${done ? '↺' : '▶'}</button>` : ''}</div>`;
+    const p = norm(S().jprof);
+    if (!p) return `<a class="jt-home" href="${route}"><span class="jt-hico">🧭</span><span><small>Nouveau · 3 minutes</small><b>Quel journaliste es-tu ?</b><i>12 situations pour découvrir ton type de journalisme, puis des missions chaque semaine.</i></span><span class="hub-go">›</span></a>`;
+    const w = weekId(), list = proposals(w), x = mission(w, 0), done = doneList(w), m = PROF[p.types[0]] || PROF[p.main];
+    return `<div class="jt-home on"><span class="jt-hico">${m.ico}</span><span><small><a href="${route}">Mon profil : ${esc(p.types.map(t => PROF[t] ? PROF[t].name : '').filter(Boolean).join(', '))} ›</a></small>
+      <b>${x ? `Mission de la semaine : ${esc(x.m.name)}` : 'Tes missions arrivent avec la prochaine édition'}</b>
+      <i>${x ? `${done.length ? `✓ ${done.length} faite${done.length > 1 ? 's' : ''} · ` : ''}<a href="${route}">${list.length} missions au choix cette semaine ›</a>` : ''}</i></span>
+      ${x ? `<button class="jt-go" data-start="mission:${esc(w)}:0">${done.includes(0) ? '↺' : '▶'}</button>` : ''}</div>`;
   });
 });

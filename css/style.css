@@ -1122,3 +1122,12 @@ body.in-welcome { overflow: hidden; }
 .jt-name { font-size: 28px; margin: 6px 0; }
 .jt-line { font-size: 16px; color: var(--ink-2); }
 .jt-also { font-size: 14px; color: var(--muted); margin-top: 8px; }
+.jt-missions { display: grid; gap: 8px; }
+.jt-mis { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; padding: 12px 14px; border-radius: 14px; border: 2px solid var(--line); background: var(--card); color: inherit; font: inherit; cursor: pointer; }
+.jt-mis.done { opacity: .65; }
+.jt-mt { display: flex; flex-direction: column; gap: 3px; flex: 1; min-width: 0; }
+.jt-mt small { font-size: 12px; color: var(--muted); font-weight: 700; }
+.jt-mt b { font-size: 15.5px; }
+.jt-mt i { font-style: normal; font-size: 13px; color: var(--ink-2); }
+.jt-h4 { font-size: 13px; margin: 12px 0 6px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.jt-home i a { color: inherit; text-decoration: underline; }

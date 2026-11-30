@@ -4,7 +4,7 @@
 
 - **L'appli en ligne** : https://scoopfr.github.io/
 - **Le code** : https://github.com/scoopfr/scoopfr.github.io (ce dépôt)
-- **Dernière mise à jour de ce document** : 26 novembre 2026, version **v68** de l'appli.
+- **Dernière mise à jour de ce document** : 26 novembre 2026, version **v69** de l'appli.
 
 Ce document a deux parties :
 1. **Pour tout le monde** : à quoi sert l'appli, comment elle marche, sans jargon.
@@ -170,7 +170,7 @@ Le projet est préparé mais n'est pas publié : les comptes développeur sont p
 - Pas de `gh` sur le PC. Pour lancer un workflow à la main, passe par le navigateur (GitHub, Actions, Run workflow).
 - Après une modification, le navigateur de test peut garder l'ancien code en cache, même avec le même `?v=`. Avant de conclure qu'un correctif ne marche pas, désinscris le service worker et vide les caches.
 
-### Où on en est (30/11/2026, v68)
+### Où on en est (30/11/2026, v69)
 
 **Fait récemment :**
 - v44 : plus de reformulation « Explique en une ou deux phrases ».
@@ -198,6 +198,7 @@ Le projet est préparé mais n'est pas publié : les comptes développeur sont p
   - **limite physique** : `max` (signes) devient un `maxlength`. Une limite en mots écrite dans la consigne (« 12 mots maximum ») bloque la frappe au mot suivant et coupe un collage trop long. Les ateliers « questions », « angle » et la justification d'un vrai/faux ont maintenant une limite chiffrée.
 - v54 : quand l'élève place « Je pense avoir retenu » à **100 %** sous une info, le test de cette info (« Me tester ») ne pose plus que des questions **à réponse tapée** (QCM sans choix, champs à remplir, vrai/faux à justifier par écrit). Les quiz globaux ne changent pas : l'élève y garde le bouton « Choix ». Voir `typedOnly` dans `js/memoire.js` et `variantize` dans `js/app.js`.
 - v55 : **chaque question d'actu affiche sa source primaire**. Si l'info a un document d'origine vérifié (champ `primary` de l'édition, ou site officiel parmi les `sources`), un lien « Lire la source primaire » ; sinon un lien de recherche sur les sites officiels de la rubrique. Le libellé est neutre avant la réponse (le nom de l'institution peut être la réponse), puis le document est nommé avec la correction. Les rapprochements automatiques de `data/live/primary.js` ne sont pas utilisés dans les questions : sur le 25/11, ils reliaient par exemple un discours de von der Leyen au débat Philippe-Lisnard. Voir `questionPrimary`, `primaryAsk` et `primaryAfter` dans `js/app.js`. Documents vérifiés ajoutés : ONS (Royaume-Uni), ministère de l'Éducation (Goncourt des lycéens), ONU Info (CIJ et Rohingyas, féminicides du 24/11).
+- v69 : profil de journaliste **modifiable** (plusieurs types et plusieurs formats cochés : `S.jprof.types`, `S.jprof.formats`), nouveau format **revue de presse** (comparer au moins 3 rédactions du dossier), et **3 missions au choix** chaque semaine (`mission:<lundi>:<n>`), avec 3 formats différents qui tournent d'une semaine à l'autre ; la photo seulement pour un reportage ou un portrait.
 - v68 : mission de terrain faisable : un reportage ne porte que sur une info qui a des effets concrets en France (pas « Kim Jong-un en visite en Chine », signalé par capture), avec des pistes de sources selon la rubrique (`LOCAL_TAGS`, `PISTES` dans `js/profil.js`) et une phrase qui explique quand le thème choisi ne s'y prête pas.
 - v67 : **« Quel journaliste es-tu ? »** sur l'accueil (`js/profil.js`, page `#/quel-journaliste`) : 12 mises en situation → profil principal et secondaire parmi 6 (reporter de terrain, enquêteur·rice, décrypteur·rice, conteur·se, actu chaude, spécialiste), support et thème préférés (`S.jprof`). Puis une **mission de la semaine** (`mission:<lundi>`) selon le profil et le support (reportage à angle local, note d'enquête, décryptage en 5 questions, portrait, brève en 20 min, chronique ; version audio, vidéo verticale ou photo), sur une info vérifiée de l'édition, avec dossier, brouillon et vérifications ; une semaine sur quatre hors de la zone de confort. Présenté comme un outil d'orientation, pas un test psychologique.
 - v66 : une ligne d'explication par espace (`SECTION_LINE`), par tuile et par page de la prépa, une seule à la fois.
