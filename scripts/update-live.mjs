@@ -128,14 +128,17 @@ async function main() {
   // 3. Recoupement avec les infos du jour
   // titre (et sujet) de l'info seulement, pas son texte : sinon une vidéo sur les législatives espagnoles
   // était reliée à « Abrego Garcia quitte les États-Unis pour l'Espagne ». Les sigles (CAN, RSF, BYD…) comptent.
-  const keyTok = s => { const t = tokens(s); (String(s || '').match(/\b[A-Z]{3}\b/g) || []).forEach(a => t.add(a.toLowerCase())); return t; };
+  // mots trop courants pour prouver un même sujet (« Miss France » ≠ « la France entre en récession »), comme dans l'app
+  const VSTOP = new Set('deux trois quatre cinq sept huit neuf premier premiere premiers premieres dernier derniere derniers annee annees jour jours fois mois semaine heures personnes'.split(' '));
+  const GENERIC = new Set('france francais francaise francaises europe europeen europeenne europeens paris monde etats'.split(' '));
+  const keyTok = s => { const t = new Set([...tokens(s)].filter(w => !VSTOP.has(w))); (String(s || '').match(/\b[A-Z]{3}\b/g) || []).forEach(a => t.add(a.toLowerCase())); return t; };
   const storyTok = ed.stories.map(s => keyTok(`${s.title} ${s.sujet || ''}`));
   for (const v of usable) {
     v.tok = keyTok(v.title);
     const cur = ed.shorts.find(c => c && c.id === v.id);
     if (cur && Number.isInteger(cur.story)) { v.story = cur.story; continue; }
     // 3 mots-clés communs, ou 2 dont un nom propre / sigle du titre de la vidéo (même règle que l'app)
-    const proper = new Set(); v.title.split(/\s+/).slice(1).forEach(w => { if (/^[A-ZÉÈÀÂÎÔÛÇ]/.test(w)) keyTok(w).forEach(x => proper.add(x)); });
+    const proper = new Set(); v.title.split(/\s+/).slice(1).forEach(w => { if (/^[A-ZÉÈÀÂÎÔÛÇ]/.test(w)) keyTok(w).forEach(x => { if (!GENERIC.has(x)) proper.add(x); }); });
     (v.title.match(/\b[A-Z]{3}\b/g) || []).forEach(a => proper.add(a.toLowerCase()));
     let best = -1, score = 0;
     storyTok.forEach((st, i) => {

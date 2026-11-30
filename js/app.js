@@ -158,7 +158,7 @@
       let exs = l.exercises;
       // chaque leçon du jour finit par un exercice d'écriture bâti sur une info de l'édition (si la rédaction n'en a pas mis)
       if (EXT.dayWrite && !exs.some(e => e.t === 'write')) { try { exs = exs.concat(EXT.dayWrite(d, +b) || []); } catch (e) { /* module */ } }
-      const ord = orderByStory(d, exs);
+      const ord = orderByStory(d, exs, +b);
       return { key, mode: 'day', date: a, title: l.title, color: '#E63946', exercises: ord.map(o => o.ex), ids: ord.map(o => `${key}:${o.i}`), ctx: ord.map(o => o.ctx),
         context: `Édition du ${frDate(a)}`, bonus: a === TODAY ? 20 : 0 };
     }
@@ -186,8 +186,8 @@
       const items = shuffle(S.review).slice(0, 10).map(fresh);
       if (!items.length) return null;
       const ctxOf = i => {   // question d'actu : son sujet (sans réponse), comme dans la leçon du jour
-        const m = String(i.id).match(/^day:(\d{4}-\d{2}-\d{2}):/), d = m && DAYS[m[1]];
-        return d ? orderByStory(d, [i.ex])[0].ctx : null;
+        const m = String(i.id).match(/^day:(\d{4}-\d{2}-\d{2}):(\d+):/), d = m && DAYS[m[1]];
+        return d ? orderByStory(d, [i.ex], +m[2])[0].ctx : null;
       };
       return { key, mode: 'review', title: 'Révisions', color: '#3A86FF', exercises: items.map(i => i.ex), ids: items.map(i => i.id), ctx: items.map(ctxOf), context: 'À revoir' };
     }
@@ -195,15 +195,25 @@
   }
   // Rattache chaque question à l'info qu'elle concerne, puis range la leçon info par info :
   // d'abord les questions de la 1re info, puis de la 2e… ; les associations (plusieurs infos) ensuite ; l'écriture à la fin.
-  function orderByStory(day, exs) {
+  // Rattachement pondéré : un mot présent dans une seule info compte plein, un mot présent dans 4 infos compte 1/4
+  // (« La BCE fixe les taux… des 21 pays » avait été rattachée aux Rohingyas par deux mots banals, dont « pays »).
+  // Un « ⚡ Flash » ne porte que sur les infos qu'il a ajoutées (day.updates, dans l'ordre des Flash).
+  function orderByStory(day, exs, li) {
     const st = (day && day.stories) || [];
     const toks = t => new Set(norm(t).split(' ').filter(w => w.length >= 4 && !FREE_STOP.has(w)));
-    const stTok = st.map(x => toks(`${x.title} ${x.text}`));
+    const stTok = st.map(x => toks(`${x.title} ${x.sujet || ''} ${x.text}`));
+    const df = {}; stTok.forEach(t => t.forEach(w => { df[w] = (df[w] || 0) + 1; }));
+    let only = null;
+    const L_ = day && day.lessons && li != null ? day.lessons[li] : null;
+    if (L_ && /^⚡/.test(L_.title || '')) {
+      const nth = day.lessons.slice(0, li).filter(l => /^⚡/.test(l.title || '')).length, u = (day.updates || [])[nth];
+      if (u && Array.isArray(u.stories) && u.stories.length) only = new Set(u.stories);
+    }
     const which = ex => {
-      const txt = [ex.q, ...(ex.c || []), ...(Array.isArray(ex.a) ? ex.a : []), ...(ex.items || []), ...[].concat(...(ex.pairs || [])), ex.src || ''].join(' ');
-      const t = toks(txt); let best = -1, sc = 1;
-      stTok.forEach((set, i) => { let n = 0; t.forEach(w => { if (set.has(w)) n++; }); if (n > sc) { sc = n; best = i; } });
-      return best;
+      const txt = [ex.q, ...(ex.c || []), ...(Array.isArray(ex.a) ? ex.a : []), ...(ex.items || []), ...[].concat(...(ex.pairs || [])), ex.src || '', ex.x || ''].join(' ');
+      const t = toks(txt); let best = -1, bs = 0;
+      stTok.forEach((set, i) => { if (only && !only.has(i)) return; let sc = 0; t.forEach(w => { if (set.has(w)) sc += 1 / df[w]; }); if (sc > bs) { bs = sc; best = i; } });
+      return bs >= 1.5 ? best : -1;
     };
     const rows = exs.map((ex, i) => {
       // atelier : jamais le titre de l'info en tête (c'est souvent la réponse attendue) ; le dossier est affiché dans l'exercice
@@ -1381,10 +1391,11 @@
     const ex = it.ex, n = seenCount(ex);
     const w = wordings(ex);
     // 3e formulation, puis tout nouveau cycle : réponse à taper ; toujours dans le test d'une info que tu estimes retenue à 100 %
-    const typed = !!(L && L.cfg && L.cfg.typedOnly) || n >= TEXT_AFTER || (w !== Infinity && (n >= w || (n >= 2 && w >= 3)));
+    // en mode « Choix » (quiz globaux), l'élève garde toujours ses choix : la réponse à taper n'arrive qu'en mode « Texte »
+    const typed = !!(L && L.cfg && L.cfg.typedOnly) || (!!S.settings.freeText && (n >= TEXT_AFTER || (w !== Infinity && (n >= w || (n >= 2 && w >= 3)))));
     if (ex.t === 'qcm' && Array.isArray(ex.c) && ex.c[ex.a] != null) {
       const q = framed(turn([ex.q, ...(ex.qv || [])], n));
-      if (typed) return { ...ex, q, t: 'qcmfree', again: true };   // on tape la réponse
+      if (typed && typeable(ex)) return { ...ex, q, t: 'qcmfree', again: true };   // on tape la réponse (si elle est courte)
       return { ...ex, q };
     } else if (ex.t === 'vf') {
       const alt = turn([{ q: ex.q, a: ex.a, x: ex.x }, ...(ex.vv || [])], n);
@@ -1464,6 +1475,10 @@
     if (words.length >= 2 && words.length <= 3 && words.every(w => /^[A-ZÀ-Ý]/.test(w))) return hit(norm(words[words.length - 1]));
     return false;
   }
+  // On ne fait taper que des réponses courtes : un nom, un lieu, un nombre, une date (4 mots au plus).
+  // Une phrase entière (« Qu'Eisenkot soit le premier à occuper le poste de Premier ministre ») garde ses choix :
+  // la taper au mot près est impossible, et « Gadi Eisenkot » était compté faux.
+  const typeable = ex => { const a = String((ex.c || [])[ex.a] || '').trim(); return a.length > 0 && a.length <= 40 && a.split(/\s+/).length <= 4; };
   function qcmFree(ex, el, ready) {
     const expected = ex.c[ex.a];
     el.innerHTML = `<div class="ex-type">⌨️ Réponse libre${ex.again ? ' · tu connais cette question, plus de choix' : ''}</div><h2 class="ex-q">${linkTerms(rich(ex.q), ex.c.join(' '))}</h2>
@@ -1482,7 +1497,7 @@
   }
 
   const RENDER = {
-    qcm: (ex, el, ready) => S.settings.freeText ? qcmFree(ex, el, ready) : qcmCore(ex, el, ready),
+    qcm: (ex, el, ready) => S.settings.freeText && typeable(ex) ? qcmFree(ex, el, ready) : qcmCore(ex, el, ready),
 
     vf: (ex, el, ready) => qcmCore({ q: ex.q, c: ex.w || ['Vrai', 'Faux'], a: ex.a ? 0 : 1 }, el, ready, { noShuffle: true, statement: true, two: true, label: ex.label || 'Vrai ou faux', heading: ex.heading }),
 
@@ -1725,13 +1740,16 @@
   // en commun entre le titre de la vidéo et le titre (ou le sujet) de l'info. Le texte complet ne compte pas :
   // « Législatives en Espagne » était relié à tort à « Abrego Garcia quitte le pays pour l'Espagne ».
   const VID_ALIAS = { ukrainien: 'ukraine', ukrainienne: 'ukraine', ukrainiens: 'ukraine', ukrainiennes: 'ukraine', russe: 'russie', russes: 'russie', libyen: 'libye', libyens: 'libye', israelien: 'israel', israelienne: 'israel', americain: 'etats', americaine: 'etats', americains: 'etats', bateaux: 'navires', navire: 'navires', liberation: 'liberes', libere: 'liberes', liberee: 'liberes', liberees: 'liberes', espagnol: 'espagne', espagnole: 'espagne', espagnols: 'espagne' };
+  // mots trop courants pour prouver que deux titres parlent du même fait (« Miss France » n'est pas « la France entre en récession »)
+  const VID_STOP = new Set('deux trois quatre cinq sept huit neuf premier premiere premiers premieres dernier derniere derniers annee annees jour jours fois mois semaine heures personnes'.split(' '));
+  const VID_GENERIC = new Set('france francais francaise francaises europe europeen europeenne europeens paris monde etats'.split(' '));
   const vidTok = s => {
-    const t = new Set([...feedTok(s)].map(w => VID_ALIAS[w] || w));
+    const t = new Set([...feedTok(s)].map(w => VID_ALIAS[w] || w).filter(w => !VID_STOP.has(w)));
     (String(s || '').match(/\b[A-Z]{3}\b/g) || []).forEach(a => t.add(a.toLowerCase()));   // sigles : CAN, RSF, BYD, CIJ…
     return t;
   };
   // noms propres et sigles du titre de la vidéo (mot à majuscule qui n'ouvre pas le titre)
-  const vidProper = s => { const t = new Set(); String(s || '').split(/\s+/).slice(1).forEach(w => { if (/^[A-ZÉÈÀÂÎÔÛÇ]/.test(w)) vidTok(w).forEach(x => t.add(x)); }); (String(s || '').match(/\b[A-Z]{3}\b/g) || []).forEach(a => t.add(a.toLowerCase())); return t; };
+  const vidProper = s => { const t = new Set(); String(s || '').split(/\s+/).slice(1).forEach(w => { if (/^[A-ZÉÈÀÂÎÔÛÇ]/.test(w)) vidTok(w).forEach(x => { if (!VID_GENERIC.has(x)) t.add(x); }); }); (String(s || '').match(/\b[A-Z]{3}\b/g) || []).forEach(a => t.add(a.toLowerCase())); return t; };
   // score retenu : 3 mots-clés communs, ou 2 dont au moins un nom propre ; sinon 0
   // (« Espace : premier astronaute pakistanais… mission » n'a que « espace » et « mission » en commun avec la mission Hera)
   const vidScore = (v, s) => {
@@ -2005,6 +2023,16 @@
       if (+s === 2) card.classList.add('paused');                  // en pause
       const pp = $('[data-pp]', card); if (pp) pp.textContent = +s === 1 ? '⏸' : '▶';
     };
+    // vidéo refusée par le lecteur intégré (limite d'âge, intégration bloquée, vidéo retirée : codes 100, 101, 150…) :
+    // on ne la remontre plus et on passe au résumé qui suit, sans laisser l'élève devant un écran d'erreur
+    if (d.event === 'onError') {
+      const k = +card.dataset.k, it = F.seq[k];
+      if (it && it.v) { const st = seenStore(); st.v[it.v.id] = Date.now(); save(); }
+      stopVideo(card); card.classList.add('f-unavailable');
+      $('.f-player', card).insertAdjacentHTML('beforeend', '<div class="f-unav">Cette vidéo n’est pas lisible ici (restriction de YouTube).<br>On passe au résumé…</div>');
+      setTimeout(() => { if (F && F.active === k) { const nx = $(`.fcard[data-k="${k + 1}"]`, $('#f-track')); if (nx) $('#f-track').scrollTo({ top: nx.offsetTop, behavior: 'smooth' }); } }, 1400);
+      return;
+    }
     if (d.event === 'onStateChange') setState(info);
     if ((d.event === 'infoDelivery' || d.event === 'initialDelivery') && info && typeof info === 'object') {
       if ('playerState' in info) setState(info.playerState);

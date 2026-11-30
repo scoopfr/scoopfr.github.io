@@ -137,7 +137,12 @@
             break;
           case 'order':
             if (!Array.isArray(ex.items) || ex.items.length < 3) E(`${where} : au moins 3 éléments à ordonner`);
-            else answer = ex.items.join(' ');
+            else {
+              answer = ex.items.join(' ');
+              // « Classe du plus ancien au plus récent » avec « (1979) », « (automne 2025) »… : les dates donnent l'ordre
+              const dated = ex.items.filter(it => /\b(1[5-9]|20)\d{2}\b|\b\d{1,2}(?:er)? (?:janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)\b/i.test(String(it))).length;
+              if (dated >= 2 && /ancien|récent|recent|chronolog|dates?\b/i.test(String(ex.q || ''))) E(`${where} : ${dated} éléments à classer contiennent leur date, qui donne l'ordre (mets les dates dans l'explication x)`);
+            }
             break;
           case 'match':
             if (!Array.isArray(ex.pairs) || ex.pairs.length < 3 || ex.pairs.some(p => !Array.isArray(p) || p.length !== 2 || !p[0] || !p[1])) E(`${where} : au moins 3 paires [gauche, droite] attendues`);

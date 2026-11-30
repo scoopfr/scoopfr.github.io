@@ -1011,3 +1011,5 @@ body.in-welcome { overflow: hidden; }
 .f-quiz .ex-prim { margin: 0 0 14px; border-color: rgba(255,255,255,.3); }
 .f-quiz .ex-prim a { color: #8fc1ff; }
 .f-quiz .ex-prim small { color: rgba(255,255,255,.7); }
+/* vidéo refusée par le lecteur YouTube (limite d'âge…) : message, puis passage automatique au résumé */
+.f-unav { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; background: rgba(0,0,0,.82); color: #fff; font-weight: 700; font-size: 16px; line-height: 1.45; z-index: 5; }

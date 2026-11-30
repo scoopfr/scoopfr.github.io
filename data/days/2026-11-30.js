@@ -490,10 +490,10 @@ window.SCOOP_DAYS['2026-11-30'] = {
           "t": "order",
           "q": "Classe ces événements du plus ancien au plus récent.",
           "items": [
-            "Mort de Robert Boulin (1979)",
-            "Campagne présidentielle de 2007 de Nicolas Sarkozy",
-            "Détention de Nicolas Sarkozy (automne 2025)",
-            "Arrêt de la cour d'appel dans l'affaire libyenne (30 novembre 2026)"
+            "Mort de Robert Boulin",
+            "Campagne présidentielle de Nicolas Sarkozy au cœur de l'affaire libyenne",
+            "Détention de Nicolas Sarkozy",
+            "Arrêt de la cour d'appel dans l'affaire libyenne"
           ],
           "x": "1979, 2007, automne 2025, puis l'arrêt du 30 novembre 2026."
         },

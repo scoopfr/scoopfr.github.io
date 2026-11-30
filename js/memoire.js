@@ -48,11 +48,19 @@
     }
     return null;
   }
+  // Une phrase à trous doit se comprendre seule : pas de pronom ni de possessif en tête (« Sa famille et le groupe ont annoncé
+  // son décès …… » : de qui ?) et au moins un nom propre qui dit de qui ou de quoi l'on parle.
+  const LEAD_PRON = /^(?:il|elle|ils|elles|sa|son|ses|leur|leurs|ce|cet|cette|ces|celui|celle|ceux|celles|cela|ça|lui|eux|on|y)\b/i;
+  const selfContained = f => {
+    const t = String(f || '').trim();
+    if (LEAD_PRON.test(t)) return false;
+    return t.split(/\s+/).slice(1).some(w => /^[A-ZÉÈÀÂÎÔÛÇ][\p{L}’'-]{2,}/u.test(w) && !BAD.has(w.replace(/[^\p{L}’'-]/gu, '')));
+  };
   function cardsOf(day) {
     const out = [];
     day.stories.forEach((s, i) => {
       const done = { date: false, chiffre: false, nom: false };
-      const mk = (k, sen, ans) => out.push({ id: `${day.date}:${i}:${k}`, k, f: sen.replace(ans, BLANK), b: ans, t: s.title, d: day.date, sid: i });
+      const mk = (k, sen, ans) => selfContained(sen.replace(ans, BLANK)) && out.push({ id: `${day.date}:${i}:${k}`, k, f: sen.replace(ans, BLANK), b: ans, t: s.title, d: day.date, sid: i });
       for (const sen of sentencesOf(s.text)) {
         if (!done.date) { const m = sen.match(DATE_RX); if (m && sen.split(m[0]).length === 2) { mk('date', sen, m[0]); done.date = true; continue; } }
         if (!done.chiffre) { const m = sen.match(NUM_RX); if (m && m[0].replace(/\D/g, '').length >= 2 && !DATE_RX.test(m[0]) && sen.split(m[0].trim()).length === 2) { mk('chiffre', sen, m[0].trim()); done.chiffre = true; continue; } }
@@ -100,7 +108,8 @@
       }
       return out.size === 3 ? [...out] : null;
     }
-    const m = c.b.match(/^([\d\s  .,]+?)\s*(\D.*)?$/);
+    // le nombre entier, décimales comprises : « 5,8 millions » → 5,8 (et pas 5, qui donnait « 7,5 ,8 millions »)
+    const m = c.b.match(/^(\d(?:[\d\s  .,]*\d)?)\s*(\D.*)?$/);
     if (!m) return null;
     const v = parseFloat(m[1].replace(/[\s  ]/g, '').replace(',', '.'));
     if (!isFinite(v) || v <= 0) return null;
@@ -110,6 +119,7 @@
   }
   const KQ = { nom: '👤 Qui ?', date: '📅 Quand ?', chiffre: '🔢 Combien ?' };
   function exOfCard(c) {
+    if (!selfContained(c.f)) return null;   // anciennes fiches sans sujet : jamais posées
     const d = distractors(c); if (!d) return null;
     const choices = shuffle([c.b, ...d]);
     return { t: 'qcm', q: `${KQ[c.k]} « ${c.f} »`, c: choices, a: choices.indexOf(c.b), x: `Réponse : **${c.b}**. 📰 ${c.t} · ${frDate(c.d, { day: 'numeric', month: 'long' })}` };

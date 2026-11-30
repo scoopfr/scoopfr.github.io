@@ -975,9 +975,9 @@ window.SCOOP_DAYS['2026-11-29'] = {
           "x": "Le Monde, franceinfo et France 24 : Nétanyahou propose à Eisenkot d'être le premier à occuper le poste.",
           "qv": [
             "Quel ordre d'alternance Nétanyahou propose-t-il dans un cabinet de rotation avec son rival ?",
-            "Dans l'offre faite samedi par Nétanyahou, qui serait le premier Premier ministre ?",
+            "Dans l'offre faite samedi par Nétanyahou, quel ordre est prévu pour le poste de Premier ministre ?",
             "Quelle concession Nétanyahou a-t-il faite à Gadi Eisenkot en cas d'accord sur un cabinet d'union ?",
-            "Si un gouvernement à direction alternée est formé, qui dirigerait en premier selon Nétanyahou ?"
+            "Si un gouvernement à direction alternée est formé, que prévoit Nétanyahou pour le poste de Premier ministre ?"
           ]
         },
         {

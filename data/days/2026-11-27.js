@@ -659,7 +659,7 @@ window.SCOOP_DAYS['2026-11-27'] = {
             "12 %"
           ],
           "a": 0,
-          "x": "David Lisnard devient « troisième homme » dans ce sondage.",
+          "x": "Selon OpinionWay, Édouard Philippe s’effondre à **8 %**, tandis que David Lisnard devient « troisième homme ».",
           "qv": [
             "Quel score le sondage OpinionWay attribue-t-il à Édouard Philippe ?",
             "Édouard Philippe tombe à quel niveau dans le sondage OpinionWay publié à cinq mois de la présidentielle ?",
