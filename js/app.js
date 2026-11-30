@@ -720,7 +720,7 @@
   // ---------- Prépa concours ----------
   const PREPA_MAIN = new Set(['plan', 'concours', 'dossier', 'fond', 'ecoles', 'annales', 'ecriture', 'oral', 'plus']);   // les autres sont dans « Plus »
   const PREPA_TABS = [['plan', '🗺️', 'Mon planning'], ['ecoles', '🏫', 'Fiches des écoles'], ['methode', '🧭', 'Fiches méthode'], ['oral', '🎤', 'Oral'], ['metier', '📡', 'Le métier'], ['conseils', '💬', 'Conseils des jurys'], ['quiz', '❓', 'Quiz'], ['plus', '⋯', 'Plus']];
-  const EXT = { tabs: {}, top: {}, lessons: {}, routes: {}, onAnswer: [], gloss: null, ready: [], home: [], storyBar: null, actions: [], train: [], dayWrite: null, profile: [], actu: [] };   // onglets, blocs et leçons ajoutés par les modules
+  const EXT = { tabs: {}, top: {}, lessons: {}, routes: {}, onAnswer: [], gloss: null, ready: [], home: [], storyBar: null, actions: [], train: [], dayWrite: null, profile: [], actu: [], profileTop: [] };   // onglets, blocs et leçons ajoutés par les modules
   const srcLinks = list => (list && list.length) ? `<div class="p-src">Sources : ${list.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)} ↗</a>`).join(' · ')}</div>` : '';
 
   function viewPrepa(tab) {
@@ -994,9 +994,11 @@
         <div class="card"><div class="big-num">${S.stats.answered}</div><div class="muted" style="font-size:13px">questions répondues</div></div>
       </div>
 
-      <div class="card" style="margin-top:12px"><h4>Cette semaine</h4>
+      <div class="card" style="margin-top:12px"><h4>Mes XP de la semaine</h4>
         <div class="week">${week.map(d => { const v = S.daily[d] || 0; return `<div class="col"><div class="b ${v >= S.settings.goal ? 'hit' : ''}" style="height:${Math.round(v / max * 90)}%" title="${v} XP"></div><div class="d">${esc(frDate(d, { weekday: 'short' }).slice(0, 3))}</div></div>`; }).join('')}</div>
       </div>
+
+      ${EXT.profileTop.map(f => { try { return f() || ''; } catch (e) { return ''; } }).join('')}
 
       <h2 class="section-title" style="font-size:22px">Réglages</h2>
       <div class="card">
@@ -2459,6 +2461,7 @@
     onReady(fn) { EXT.ready.push(fn); },            // une fois les éditions chargées
     addHomeBlock(fn) { EXT.home.push(fn); },        // bloc HTML ajouté sur l'accueil
     addActuBlock(fn) { EXT.actu.push(fn); },        // bloc HTML ajouté en haut de l'Actu (sous le sommaire)
+    addProfileTop(fn) { EXT.profileTop.push(fn); }, // bloc HTML en haut du Profil (avant les réglages)
     onAnswer(fn) { EXT.onAnswer.push(fn); },
     setGlossLinker(fn) { EXT.gloss = fn; },
     setStoryBar(fn) { EXT.storyBar = fn; },         // ligne « me tester » affichée sous chaque info

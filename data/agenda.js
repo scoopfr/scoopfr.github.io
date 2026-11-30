@@ -1,5 +1,5 @@
 /* =========================================================
-   Scoop — Agenda de la semaine, ville par ville (onglet Actu)
+   Scoop — Agenda de la semaine, ville par ville (onglet Profil)
    Mis à jour CHAQUE MATIN par la routine (scripts/DAILY_PROMPT.md, « Agenda des villes ») :
    fenêtre glissante d'aujourd'hui à J+7, événements passés retirés, nouveaux ajoutés, horaires revérifiés.
    Règles : chaque événement a au moins une source avec son URL (organisateur, ville, préfecture, média local),
@@ -12,7 +12,7 @@ window.SCOOP_AGENDA = {
   updated: '2026-11-30T14:30:00+01:00',
   from: '2026-11-30',
   to: '2026-12-07',
-  // villes suivies par la routine (l'élève en choisit une dans Actu)
+  // villes suivies par la routine (l'élève en choisit une dans son Profil)
   villes: ['Paris', 'Bordeaux', 'Lille', 'Lyon', 'Marseille', 'Toulouse'],
   events: {
     'Bordeaux': [

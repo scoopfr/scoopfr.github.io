@@ -1,5 +1,5 @@
 /* =========================================================
-   Scoop — « Cette semaine à… » : l'agenda de la ville choisie, dans l'Actu
+   Scoop — « Cette semaine à… » : l'agenda de la ville choisie, dans le Profil
    Données : data/agenda.js (fenêtre glissante aujourd'hui → J+7, mise à jour chaque matin par la routine).
    L'élève choisit sa ville et coche les événements qui l'intéressent (à couvrir, à suivre) : S.agenda.
    ========================================================= */
@@ -55,7 +55,8 @@
       <p class="ag-foot">Coche ce que tu veux couvrir ou suivre. Mis à jour chaque matin pour les 7 jours à venir${A.updated ? ` (dernière mise à jour : ${esc(frDate(String(A.updated).slice(0, 10), { day: 'numeric', month: 'long' }))})` : ''}. Horaires et parcours peuvent changer : vérifie la veille auprès de la source.</p>`;
   }
   const fill = async () => { const el = $('#ag-slot'); if (!el) return; const A = await load(); const el2 = $('#ag-slot'); if (el2) el2.innerHTML = render(A); };
-  ctx.addActuBlock(() => { loading = null; setTimeout(fill, 0); return '<section class="card ag" id="ag-slot"><p class="muted">Chargement de l\'agenda…</p></section>'; });
+  // dans le Profil (déplacé depuis l'Actu à la demande de l'utilisateur, v71)
+  ctx.addProfileTop(() => { loading = null; setTimeout(fill, 0); return '<section class="card ag" id="ag-slot"><p class="muted">Chargement de l\'agenda…</p></section>'; });
 
   document.addEventListener('change', e => {
     const c = e.target.closest('[data-ag-check]');
