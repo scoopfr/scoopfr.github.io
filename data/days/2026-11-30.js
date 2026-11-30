@@ -258,6 +258,43 @@ window.SCOOP_DAYS['2026-11-30'] = {
           "name": "RFI",
           "url": "https://www.rfi.fr/fr/france/20261129-france-le-corps-de-l-ancien-ministre-robert-boulin-exhum%C3%A9-pour-%C3%AAtre-autopsi%C3%A9", titre: 'France: le corps de l\'ancien ministre Robert Boulin exhumé pour être autopsié', extrait: 'Le corps de l\'ancien ministre français du Travail Robert Boulin, mort en 1979 dans des circonstances jamais élucidées, a été exhumé pour être autopsié. C\'est ce qu\'a annoncé dimanche le pôle « cold cases » du parquet de Nanterre. L\'exhumati...' }
       ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Apologie du terrorisme : Rima Hassan condamnée à six mois de prison avec sursis",
+      "sujet": "Une eurodéputée condamnée pour un message publié sur X",
+      "text": "L'eurodéputée LFI **Rima Hassan** a été condamnée lundi 30 novembre à six mois de prison avec sursis pour **apologie du terrorisme**. Elle avait publié fin mars sur le réseau social X une citation attribuée à Kozo Okamoto, l'un des auteurs de l'attentat de 1972 à l'aéroport de Tel-Aviv, qui avait fait 26 morts. Le tribunal n'a pas prononcé de peine d'inéligibilité.",
+      "why": "L'apologie du terrorisme est un délit : il consiste à présenter publiquement un acte terroriste sous un jour favorable. Une peine avec sursis n'est pas exécutée tant que la personne n'est pas condamnée de nouveau pendant un délai fixé.",
+      "sources": [
+        {"name": "Le Monde", "url": "https://www.lemonde.fr/societe/article/2026/11/30/rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme_6816616_3224.html", titre: 'Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme', extrait: 'A la fin du mois de mars, sur le réseau social X, Mme Hassan avait publié une citation attribuée au Japonais Kozo Okamoto, seul rescapé du commando-suicide d’un attentat meurtrier qui avait tué 26 personnes en 1972 à l’aéroport de Tel-Aviv,...' },
+        {"name": "Libération", "url": "https://www.liberation.fr/societe/police-justice/apologie-du-terrorisme-leurodeputee-lfi-rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-20261130_LE5R2J6ZNBHRRJ3GD7OTGBJ6GI/", titre: 'Apologie du terrorisme : l’eurodéputée LFI Rima Hassan condamnée à six mois de prison avec sursis', extrait: 'L’eurodéputée insoumise a été condamnée ce lundi 30 novembre, par la 10e chambre correctionnelle du tribunal judiciaire pour avoir retweeté une citation du terroriste japonais Kozo Okamoto.' },
+        {"name": "Le Figaro", "url": "https://www.lefigaro.fr/actualite-france/rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme-20261130", titre: 'Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme', extrait: 'L’eurodéputée LFI était jugée pour un post, supprimé depuis, où elle citait l’un des auteurs de l’attentat de 1972 à l’aéroport de Tel-Aviv, qui avait fait 26 morts. L’inéligibilité a en revanche été écartée du jugement.' }
+      ]
+    },
+    {
+      "tag": "Sport",
+      "title": "Rugby : le XV de France remporte le premier Championnat des nations",
+      "sujet": "Un titre mondial inédit pour les Bleus",
+      "text": "Le **XV de France** a battu l'Afrique du Sud 40-34 dimanche 29 novembre en finale du premier **Championnat des nations**. Réduits à 13 contre 14, les Bleus ont inscrit l'essai de la victoire sur la dernière action du match, à la 84e minute. Le demi de mêlée Maxime Lucu a salué un « premier titre mondial pour la France ».",
+      "why": "Le Championnat des nations est une compétition inaugurale qui réunit des sélections nationales de rugby. Un essai marqué au bout du temps réglementaire permet ici de renverser un match dans les dernières secondes.",
+      "sources": [
+        {"name": "France 24", "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261130-rugby-le-xv-de-france-remporte-le-premier-championnat-des-nations-de-l-histoire", titre: 'Rugby : le XV de France remporte le premier Championnat des nations de l\'histoire', extrait: 'La France a battu l\'Afrique du Sud en finale du Championnat des nations (40-34) dans un scénario rocambolesque. À 13 contre 14, ils ont inscrit l’essai victorieux sur la dernière action du match, à la 84e minute de jeu.' },
+        {"name": "franceinfo", "url": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/fiers-de-pouvoir-remporter-ce-premier-titre-mondial-pour-la-france-se-rejouit-maxime-lucu-apres-l-incroyable-sacre-du-xv-de-france_8306664.html#xtor=RSS-3-[lestitres]", titre: '"Fiers de pouvoir remporter ce premier titre mondial pour la France", se réjouit Maxime Lucu après l\'incroyable sacre du XV de France', extrait: 'A l\'issue de la victoire de l\'équipe de France sur l\'Afrique du Sud (40-34) en finale du Championnat des nations, le demi de mêlée Maxime Lucu s\'est réjoui de ce premier titre planétaire. "En 2026, deux compétitions jouées, deux compétition...' },
+        {"name": "Le Figaro", "url": "https://www.lefigaro.fr/sports/rugby/xv-de-france/france-afrique-du-sud-pour-toujours-dans-la-legende-20261130", titre: 'Championnat des nations : le XV de France pour toujours dans la légende', extrait: 'HUMEUR - Bleus et Boks ont offert, dimanche en finale du Championnat des nations, un match de folie. Qui se range d’ores et déjà parmi les grands exploits de l’histoire du XV de France.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Irak : sept nouveaux djihadistes français condamnés à la perpétuité",
+      "sujet": "Des Français jugés en Irak après leur transfert de Syrie",
+      "text": "La justice irakienne a condamné lundi 30 novembre **sept djihadistes français**, dont **Adrien Guihal**, à la prison à perpétuité pour appartenance à l'organisation État islamique. Ces jugements portent à 45 le nombre de Français condamnés en Irak depuis septembre. Ils s'inscrivent dans le procès de 47 jihadistes français transférés de Syrie l'an dernier.",
+      "why": "Ces Français avaient été détenus en Syrie dans des prisons administrées par les forces kurdes, puis transférés en Irak. Ils y sont jugés par la justice irakienne et non par des tribunaux français.",
+      "sources": [
+        {"name": "Le Monde", "url": "https://www.lemonde.fr/international/article/2026/11/30/adrien-guihal-et-six-autres-djihadistes-francais-condamnes-a-la-perpetuite-en-irak-dans-le-cadre-du-proces-de-47-islamistes-radicaux_6816609_3210.html", titre: 'Adrien Guihal et six autres djihadistes français condamnés à la perpétuité en Irak', extrait: 'La justice irakienne a fait ces condamnation, lundi, dans le cadre du procès de 47 islamistes radicaux français transférés de Syrie, l’an dernier.' },
+        {"name": "franceinfo", "url": "https://www.franceinfo.fr/monde/proche-orient/offensive-jihadiste-en-irak/sept-nouveaux-jihadistes-francais-dont-adrien-guihal-condamnes-a-la-prison-a-perpetuite-en-irak_8306577.html#xtor=RSS-3-[lestitres]", titre: 'Sept nouveaux jihadistes français, dont Adrien Guihal, condamnés à la prison à perpétuité en Irak', extrait: 'Ces jugements portent à 45 le nombre de Français condamnés par la justice irakienne depuis septembre.' },
+        {"name": "Libération", "url": "https://www.liberation.fr/international/moyen-orient/irak-sept-nouveaux-jihadistes-francais-condamnes-a-la-perpetuite-dont-adrien-guihal-20261130_ZZLSV7HNTNEN5MCHJW7G2PAFZQ/", titre: 'Irak : sept nouveaux jihadistes français condamnés à la perpétuité, dont Adrien Guihal', extrait: 'Ces nouveaux jugements portent à 45 le nombre de Français condamnés par la justice irakienne depuis le mois de septembre. Trois ont notamment été condamnés à quinze ans d’emprisonnement.' },
+        {"name": "Euronews", "url": "https://fr.euronews.com/2026/11/30/irak-sept-nouveaux-djihadistes-francais-condamnes-a-la-perpetuite-pour-leur-appartenance-a", titre: 'Irak : sept nouveaux djihadistes Français condamnés à la perpétuité pour leur appartenance à l\'EI', extrait: 'Ces condamnations s\'inscrivent dans une série de procès visant 47 jihadistes français, transférés en Irak l\'an dernier après plusieurs années de détention dans des prisons administrées par les forces kurdes en Syrie.' }
+      ]
     }
   ],
   "shorts": [
@@ -836,6 +873,88 @@ window.SCOOP_DAYS['2026-11-30'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle peine Rima Hassan a-t-elle reçue pour apologie du terrorisme ?",
+          "c": [
+            "Six mois de prison avec sursis",
+            "Six mois de prison ferme",
+            "Une amende seule",
+            "Cinq ans d'inéligibilité"
+          ],
+          "a": 0,
+          "x": "Elle a été condamnée à six mois avec sursis, sans peine d'inéligibilité."
+        },
+        {
+          "t": "vf",
+          "q": "Le tribunal a prononcé une peine d'inéligibilité contre Rima Hassan.",
+          "a": false,
+          "x": "L'inéligibilité a été écartée du jugement."
+        },
+        {
+          "t": "qcm",
+          "q": "Quel score a donné la finale du Championnat des nations entre la France et l'Afrique du Sud ?",
+          "c": [
+            "40-34",
+            "34-40",
+            "28-27",
+            "30-24"
+          ],
+          "a": 0,
+          "x": "La France l'a emporté 40-34."
+        },
+        {
+          "t": "input",
+          "q": "À quelle minute le XV de France a-t-il marqué l'essai de la victoire ?",
+          "a": [
+            "84",
+            "84e",
+            "84e minute",
+            "84 minutes"
+          ],
+          "x": "L'essai est venu à la 84e minute, sur la dernière action du match.",
+          "hint": "Un nombre"
+        },
+        {
+          "t": "qcm",
+          "q": "Combien de Français ont été condamnés en Irak depuis septembre, après ces sept nouveaux jugements ?",
+          "c": [
+            "45",
+            "7",
+            "47",
+            "12"
+          ],
+          "a": 0,
+          "x": "Ces jugements portent à 45 le nombre de Français condamnés ; 47 sont concernés par la série de procès."
+        },
+        {
+          "t": "vf",
+          "q": "Adrien Guihal fait partie des sept djihadistes français condamnés à la perpétuité en Irak lundi.",
+          "a": true,
+          "x": "Il figure parmi les sept condamnés à la prison à perpétuité."
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe XV de France a battu l'Afrique du Sud 40-34 dimanche en finale du premier Championnat des nations. Réduits à 13 contre 14, les Bleus ont marqué l'essai de la victoire à la 84e minute, sur la dernière action du match.\n\nÉcris un **titre** de 70 signes maximum.",
+          "max": 70,
+          "model": "Rugby : le XV de France sacré au premier Championnat des nations",
+          "crit": [
+            "70 signes maximum",
+            "La France et le titre remporté sont identifiés",
+            "Un titre factuel, sans adjectif ni opinion"
+          ]
+        }
+      ]
     }
+  ],
+  "updates": [
+    { "at": "11:00", "stories": [10, 11, 12] }
   ]
 };
