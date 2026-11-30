@@ -308,6 +308,42 @@ window.SCOOP_DAYS['2026-11-30'] = {
         {"name": "Mediapart", "url": "https://www.mediapart.fr/journal/france/301126/en-direct-nicolas-sarkozy-condamne-en-appel-pour-association-de-malfaiteurs", titre: 'En direct: Nicolas Sarkozy condamné en appel pour association de malfaiteurs', extrait: 'La cour d\'appel de Paris rend lundi, à partir de 13 h 30, son arrêt dans l\'affaire des financements libyens de la campagne de 2007.' },
         {"name": "RFI", "url": "https://www.rfi.fr/fr/france/20261130-direct-proc%C3%A8s-du-financement-libyen-nicolas-sarkozy-suspendu-%C3%A0-la-d%C3%A9cision-de-la-cour-d-appel", titre: 'Procès du financement libyen: pas de mandat de dépôt demandé, Nicolas Sarkozy ne retournera pas en prison dans l\'immédiat', extrait: 'Alors que la Cour a commencé la lecture du délibéré, son président a d\'ores et déjà annoncé qu\'il ne délivrerait aucun mandat de dépôt.' }
       ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Sarkozy condamné à cinq ans de prison ferme en appel, il se pourvoit en cassation",
+      "sujet": "L'affaire du financement libyen jugée en appel",
+      "text": "La cour d'appel de Paris a condamné **Nicolas Sarkozy** à **cinq ans d'emprisonnement ferme** pour **association de malfaiteurs** dans l'affaire du financement présumé par la Libye de sa campagne de 2007, mais l'a relaxé du chef de corruption passive, selon France 24. Aucun mandat de dépôt n'a été délivré. Ses avocats ont annoncé qu'il se pourvoyait en cassation, un recours qui, selon Libération, suspend la condamnation. Selon franceinfo, il est aussi condamné à 100 000 euros d'amende et privé de ses droits civiques pour cinq ans, ce qui l'empêchera de voter à la présidentielle de 2027. Claude Guéant et Brice Hortefeux sont eux aussi reconnus coupables d'association de malfaiteurs.",
+      "why": "Un pourvoi en cassation ne rejuge pas les faits : la Cour de cassation vérifie seulement que le droit a été bien appliqué. Tant qu'elle n'a pas statué, la condamnation ne s'applique pas, d'où l'absence d'incarcération immédiate.",
+      "sources": [
+        {"name": "France 24", "url": "https://www.france24.com/fr/vid%C3%A9o/20261130-nicolas-sarkozy-condamn%C3%A9-%C3%A0-cinq-ans-de-prison-ferme-pour-association-de-malfaiteurs-en-appel", titre: 'Nicolas Sarkozy condamné à cinq ans de prison ferme pour association de malfaiteurs en appel', extrait: 'La cour d\'appel de Paris a reconnu lundi Nicolas Sarkozy coupable d\'"association de malfaiteurs" pour le financement présumé par la Libye de sa campagne présidentielle de 2007, et l\'a relaxé du chef de "corruption passive".' },
+        {"name": "Libération", "url": "https://www.liberation.fr/societe/police-justice/en-direct-soupcons-de-financement-libyen-nicolas-sarkozy-saura-ce-lundi-sil-retourne-en-prison-20261130_KDHONKVQVVAGVBWACZAJCXP32U/", titre: 'Soupçons de financement libyen : Nicolas Sarkozy écope d\'une peine de prison de 5 ans ferme sans incarcération immédiate', extrait: 'Celui-ci a décidé de se pourvoir en cassation. Ce recours suspend la condamnation, Nicolas Sarkozy n\'ira donc pas en prison aujourd\'hui.' },
+        {"name": "franceinfo", "url": "https://www.franceinfo.fr/politique/affaire/financement-de-la-campagne-de-sarkozy/prive-de-droit-de-vote-pour-cinq-ans-apres-sa-condamnation-nicolas-sarkozy-ne-pourra-pas-voter-a-l-election-presidentielle-de-2027_8307231.html", titre: 'Privé de droit de vote pour cinq ans après sa condamnation, Nicolas Sarkozy ne pourra pas voter à l\'élection présidentielle de 2027', extrait: 'L\'ancien président a également été condamné à une amende de 100 000 euros et à une interdiction d\'exercer toute fonction publique pendant cinq ans.' },
+        {"name": "Le Monde", "url": "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-nicolas-sarkozy-condamne-en-appel-a-cinq-ans-d-emprisonnement-ferme-dans-l-affaire-du-financement-libyen-il-n-y-a-pas-de-delai-contraint-mais-la-cour-de-cassation-pourrait-se-prononcer-dans-un-delai-d-un-an_6816615_3224.html", titre: 'Nicolas Sarkozy condamné en appel à cinq ans d\'emprisonnement ferme dans l\'affaire du financement libyen', extrait: 'Nicolas Sarkozy est, comme en première instance, reconnu coupable d\'« association de malfaiteurs ». Ses avocats ont annoncé qu\'il souhaitait se pourvoir en cassation.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Le Liban arrête à la demande de la France l'ancien général syrien Bassam al-Hassan",
+      "sujet": "Un ex-responsable du régime Assad arrêté",
+      "text": "Le **Liban** a annoncé l'arrestation de **Bassam al-Hassan**, ancien officier de liaison et chef de la sécurité sous le président déchu **Bachar al-Assad**. Selon un responsable libanais cité par l'AFP, il a été arrêté « à la demande de la France ». Al Jazeera précise qu'il fait l'objet d'un mandat d'arrêt français pour des accusations de crimes de guerre, en raison de son rôle présumé dans les attaques chimiques de 2013.",
+      "why": "Un mandat d'arrêt émis par la justice française peut viser un étranger pour des crimes commis hors de France. Il faut ensuite qu'un autre pays, ici le Liban, procède à l'arrestation.",
+      "sources": [
+        {"name": "Le Figaro", "url": "https://www.lefigaro.fr/international/le-liban-annonce-l-arrestation-de-bassam-al-hassan-un-ancien-general-syrien-poursuivi-en-france-20261130", titre: 'Le Liban annonce l\'arrestation de Bassam al-Hassan, un ancien général syrien poursuivi en France', extrait: 'L\'ancien officier de liaison et chef de la sécurité sous le président déchu Bachar al-Assad «a été arrêté à la demande de la France», a indiqué un responsable libanais à l\'AFP.' },
+        {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks", titre: 'Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks', extrait: 'Bassam al-Hassan faces a French arrest warrant for war crimes charges over his alleged role in 2013 attacks.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Chili : 14 ultra-trailers français arrêtés après une intrusion sur le site du Géant d'Atacama",
+      "sujet": "Des sportifs français interpellés dans le désert d'Atacama",
+      "text": "Le **Chili** a arrêté **14 athlètes français** venus participer à un ultra-trail dans le désert d'Atacama, dans le nord du pays. Selon Libération, ils sont entrés illégalement sur un site archéologique sacré quelques jours avant de se présenter aux autorités le 27 novembre. La BBC précise qu'ils sont soupçonnés d'avoir profané le **Géant d'Atacama**, un géoglyphe situé dans une zone protégée, qui aurait entre 600 et 1 000 ans. Euronews a diffusé des images, filmées par un moniteur de sandboard local, qui semblent montrer des athlètes français agitant un drapeau sur le Cerro Unita.",
+      "why": "Un géoglyphe est un grand dessin tracé à même le sol. Celui d'Atacama est protégé : y entrer sans autorisation peut être puni, même quand on ne l'abîme pas volontairement.",
+      "sources": [
+        {"name": "Libération", "url": "https://www.liberation.fr/sports/cinq-questions-sur-larrestation-de-14-ultra-trailers-francais-au-chili-20261130_OVVYFFA5FBDXPOQAGRQ26AM5JY/", titre: 'Cinq questions sur l\'arrestation de 14 ultra-trailers français au Chili', extrait: 'Les athlètes devaient prendre part à un ultra-trail à travers le désert d\'Atacama, dans le nord du pays.' },
+        {"name": "BBC News", "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o", titre: 'Chile arrests 14 French athletes for allegedly desecrating archaeological site', extrait: 'The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.' },
+        {"name": "Euronews", "url": "https://fr.euronews.com/video/2026/11/30/intrusion-au-chili-la-video-des-francais-sur-le-site-du-geant-datacama", titre: 'Intrusion au Chili : la vidéo des Français sur le site du Géant d\'Atacama', extrait: 'Des images filmées par un moniteur de sandboard local semblent montrer un groupe d\'athlètes français agitant un drapeau sur le Cerro Unita.' }
+      ]
     }
   ],
   "shorts": [
@@ -978,10 +1014,24 @@ window.SCOOP_DAYS['2026-11-30'] = {
         {"t": "vf", "q": "Un mandat de dépôt est l'ordre d'incarcérer immédiatement une personne.", "a": true, "x": "C'est un ordre d'incarcération immédiate décidé par la juridiction."},
         {"t": "write", "q": "🏷️ Titre", "src": "Dépêche :\n\nLa cour d'appel de Paris a rendu lundi son arrêt dans l'affaire du financement libyen. Son président a annoncé qu'il ne délivrerait aucun mandat de dépôt : Nicolas Sarkozy, reconnu coupable d'association de malfaiteurs selon plusieurs médias, ne retournera pas en prison dans l'immédiat.\n\nÉcris un **titre** de 70 signes maximum.", "max": 70, "model": "Financement libyen : Sarkozy ne retournera pas en prison pour l'instant", "crit": ["70 signes maximum", "Nicolas Sarkozy et l'absence de retour en prison sont identifiés", "Un titre factuel, sans adjectif ni opinion"]}
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {"t": "qcm", "q": "À quelle peine Nicolas Sarkozy a-t-il été condamné en appel dans l'affaire du financement libyen ?", "c": ["Cinq ans d'emprisonnement ferme", "Sept ans avec sursis", "Une amende seule", "Relaxe totale"], "a": 0, "x": "La cour d'appel a prononcé cinq ans d'emprisonnement ferme, sans mandat de dépôt."},
+        {"t": "vf", "q": "Nicolas Sarkozy a été reconnu coupable de corruption passive en appel.", "a": false, "x": "Il a été relaxé du chef de corruption passive, selon France 24, et reconnu coupable d'association de malfaiteurs."},
+        {"t": "input", "q": "Quelle juridiction Nicolas Sarkozy saisit-il après sa condamnation en appel ?", "a": ["cour de cassation", "la cour de cassation", "cassation"], "x": "Ses avocats ont annoncé un pourvoi en cassation.", "hint": "Deux mots"},
+        {"t": "qcm", "q": "Dans quel pays Bassam al-Hassan a-t-il été arrêté à la demande de la France ?", "c": ["Le Liban", "La Syrie", "La Turquie", "La Jordanie"], "a": 0, "x": "Le Liban a annoncé son arrestation à la demande de la France."},
+        {"t": "vf", "q": "Les 14 athlètes français arrêtés au Chili participaient à un ultra-trail dans le désert d'Atacama.", "a": true, "x": "Ils devaient prendre part à un ultra-trail dans le nord du pays, dans le désert d'Atacama."},
+        {"t": "write", "q": "🏷️ Titre", "src": "Dépêche :\n\nLe Liban a annoncé l'arrestation de Bassam al-Hassan, ancien officier de liaison et chef de la sécurité sous Bachar al-Assad. Il a été arrêté à la demande de la France, a indiqué un responsable libanais à l'AFP.", "max": 70, "model": "Le Liban arrête un ancien général syrien à la demande de la France", "crit": ["70 signes maximum", "Le pays et la personne arrêtée sont identifiés", "Un titre factuel, sans adjectif ni opinion"]}
+      ]
     }
   ],
   "updates": [
     { "at": "11:00", "stories": [10, 11, 12] },
-    { "at": "14:00", "stories": [13] }
+    { "at": "14:00", "stories": [13] },
+    { "at": "18:00", "stories": [14, 15, 16] }
   ]
 };
