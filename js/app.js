@@ -619,18 +619,27 @@
   const LEARN_SECTIONS = [['reviser', '⚡', 'Quiz rapides'], ['apprendre', '📚', 'Cours et fiches'], ['exercer', '✍️', 'Écrit et oral'], ['objectif', '🎯', 'Mes candidatures']];
   const PREPA_SECTION = { plan: 'objectif', concours: 'objectif', dossier: 'objectif', ecoles: 'objectif', conseils: 'apprendre', plus: 'objectif',
     fond: 'apprendre', methode: 'apprendre', metier: 'apprendre', quiz: 'apprendre', ecriture: 'exercer', annales: 'exercer', oral: 'exercer' };
-  const learnNav = on => `<nav class="l-tabs l-tabs4" aria-label="Espaces d'entraînement">${LEARN_SECTIONS.map(([id, ico, label]) => `<a class="l-tab ${id === on ? 'on' : ''}" href="#/learn/${id}">${ico} ${esc(label)}</a>`).join('')}</nav>`;
-  // Un espace = UNE action mise en avant (celle à faire maintenant) + des tuiles compactes, sans paragraphe ni rubriques
+  // une ligne qui dit à quoi sert chaque espace, sous les 4 onglets
+  const SECTION_LINE = {
+    reviser: 'Des quiz de 2 à 5 minutes pour garder l\'actu en tête, chaque jour.',
+    apprendre: 'Comprendre en profondeur : les sujets qui durent, les cours de base et les fiches.',
+    exercer: 'S\'entraîner aux vraies épreuves des concours : à l\'écrit et à l\'oral.',
+    objectif: 'Organiser ta candidature : ton planning, tes écoles, ton dossier.'
+  };
+  const learnNav = (on, line = true) => `<nav class="l-tabs l-tabs4" aria-label="Espaces d'entraînement">${LEARN_SECTIONS.map(([id, ico, label]) => `<a class="l-tab ${id === on ? 'on' : ''}" href="#/learn/${id}">${ico} ${esc(label)}</a>`).join('')}</nav>${line ? `<p class="l-line">${esc(SECTION_LINE[on] || '')}</p>` : ''}`;
+  // Un espace = UNE action mise en avant (celle à faire maintenant) + des tuiles compactes, chacune avec une ligne d'explication
   const act = (to, inner, cls) => to.startsWith('start:') ? `<button class="${cls}" data-start="${esc(to.slice(6))}">${inner}</button>` : `<a class="${cls}" href="${esc(to)}">${inner}</a>`;
   const hub = (hero, tiles) => (hero ? act(hero[3], `<span class="hub-ico">${hero[0]}</span><span class="hub-t"><small>Commence par</small><b>${esc(hero[1])}</b><i>${esc(hero[2])}</i></span><span class="hub-go">▶</span>`, 'hub-hero') : '')
-    + `<div class="hub-tiles">${tiles.filter(Boolean).map(([ico, title, badge, to]) => act(to, `<span class="hub-ico">${ico}</span><b>${esc(title)}</b>${badge ? `<em>${esc(badge)}</em>` : ''}`, 'hub-tile')).join('')}</div>`;
+    + `<div class="hub-tiles">${tiles.filter(Boolean).map(([ico, title, badge, to, line]) => act(to, `<span class="hub-ico">${ico}</span><b>${esc(title)}</b>${line ? `<small>${esc(line)}</small>` : ''}${badge ? `<em>${esc(badge)}</em>` : ''}`, 'hub-tile')).join('')}</div>`;
   function viewLearn(sub, arg) {
     // anciennes adresses → nouvel espace
     const OLD = { entrainement: 'reviser', revoir: 'reviser' };
     if (OLD[sub] && sub !== 'revoir') sub = OLD[sub];
     const section = sub === 'prepa' ? (PREPA_SECTION[arg] || 'objectif') : sub === 'revoir' ? 'reviser' : ['concours', 'fondamentaux', 'culture'].includes(sub) ? 'apprendre' : LEARN_SECTIONS.some(t => t[0] === sub) ? sub : 'reviser';
     try { localStorage.setItem('scoop.learnTab', section); } catch (e) { /* ignore */ }
-    const nav = learnNav(section);
+    // sur une page intérieure (prépa, cours, erreurs), seule la ligne de la page s'affiche, pas celle de l'espace
+    const inner = sub === 'prepa' || ['revoir', 'culture', 'concours', 'fondamentaux', 'objectif'].includes(sub);
+    const nav = learnNav(section, !inner);
     if (sub === 'prepa') return nav + viewPrepa(arg);
     if (sub === 'revoir') return nav + `<p class="l-back"><a href="#/learn/reviser">← Quiz rapides</a></p>` + viewReview();
     if (sub === 'culture') return nav + `<p class="l-back"><a href="#/learn/apprendre">← Cours et fiches</a></p>` + viewCulture();
@@ -644,24 +653,24 @@
       const d = get('daily'), b = get('blanc'), m = get('mem');
       const hero = d ? ['📰', d.title, d.sub, to(d)] : b ? ['⏱️', b.title, b.sub, to(b)] : null;
       return nav + hub(hero, [
-        d && b ? ['⏱️', 'Examen blanc', '', to(b)] : null,
-        rv ? ['🔁', 'Mes erreurs', String(rv), '#/learn/revoir'] : null,
-        ['🧠', 'Culture G', '', 'start:cgmix'],
-        m ? ['🧩', 'Noms et dates', m.hot ? 'à revoir' : '', to(m)] : null,
-        get('rappel') ? ['📅', 'Jours précédents', '', to(get('rappel'))] : null
+        d && b ? ['⏱️', 'Examen blanc', '', to(b), '20 questions sur la semaine, notées sur 20'] : null,
+        rv ? ['🔁', 'Mes erreurs', String(rv), '#/learn/revoir', 'Refaire les questions ratées'] : null,
+        ['🧠', 'Culture G', '', 'start:cgmix', '10 questions au hasard, tous thèmes'],
+        m ? ['🧩', 'Noms et dates', m.hot ? 'à revoir' : '', to(m), 'Mémoriser qui, quand, combien'] : null,
+        get('rappel') ? ['📅', 'Jours précédents', '', to(get('rappel')), 'L\'actu des jours passés, pour ne pas l\'oublier'] : null
       ]);
     }
     if (section === 'apprendre') return nav + hub(['🗂️', 'Les grands sujets du moment', 'Chaque sujet résumé : dates, acteurs, questions de jury', '#/learn/prepa/fond'], [
-      ['🏛️', 'Cours de base', '', '#/learn/fondamentaux'],
-      ['🧠', 'Cours de culture G', '', '#/learn/culture'],
-      ['🧭', 'Fiches méthode', '', '#/learn/prepa/methode'],
-      ['📡', 'Le métier', '', '#/learn/prepa/metier']
+      ['🏛️', 'Cours de base', '', '#/learn/fondamentaux', 'Institutions, médias, déontologie : leçon par leçon'],
+      ['🧠', 'Cours de culture G', '', '#/learn/culture', 'Histoire, géo, arts, sciences : leçon par leçon'],
+      ['🧭', 'Fiches méthode', '', '#/learn/prepa/methode', 'Comment réussir chaque épreuve'],
+      ['📡', 'Le métier', '', '#/learn/prepa/metier', 'Salaires, emploi, réalités du journalisme']
     ]);
     if (section === 'exercer') return nav + hub(['✍️', 'Écrire un article', 'Titre, chapô, attaque : un exercice sur l\'actu du jour', '#/learn/prepa/ecriture'], [
-      ['🧩', 'Synthèse de dépêches', '', 'start:train:synth'],
-      ['🎤', 'Simulation d\'entretien', '', '#/learn/prepa/oral'],
-      ['📰', 'Raconter l\'actu à l\'oral', '', 'start:train:oral'],
-      ['📚', 'Sujets réels des concours', '', '#/learn/prepa/annales']
+      ['🧩', 'Synthèse de dépêches', '', 'start:train:synth', 'Résumer plusieurs dépêches en titre et chapô'],
+      ['🎤', 'Simulation d\'entretien', '', '#/learn/prepa/oral', 'Répondre aux questions d\'un jury'],
+      ['📰', 'Raconter l\'actu à l\'oral', '', 'start:train:oral', 'Présenter 5 infos du jour, comme à l\'oral'],
+      ['📚', 'Sujets réels des concours', '', '#/learn/prepa/annales', 'Les sujets et questions des années passées']
     ]);
     return nav + viewPrepa('plan');   // « Mes concours » s'ouvre sur le plan
   }
@@ -725,6 +734,7 @@
     const SEC_LABEL = { objectif: 'Mes candidatures', apprendre: 'Cours et fiches', exercer: 'Écrit et oral' }[sec];
     let html = `${sec !== 'objectif' ? `<p class="l-back"><a href="#/learn/${sec}">← ${SEC_LABEL}</a></p>` : ''}
       <nav class="p-tabs" aria-label="Rubriques : ${esc(SEC_LABEL)}">${SEC_TABS.map(id => PREPA_TABS.find(t => t[0] === id)).filter(Boolean).map(([id, ico, label]) => `<a class="p-tab ${id === tab ? 'on' : ''}" href="#/learn/prepa/${id}">${ico} ${label}</a>`).join('')}</nav>
+      <p class="l-line">${esc({ plan: 'Où tu en es : la phase de l\'année, tes prochaines échéances et ton niveau par domaine.', concours: 'Les écoles qui te correspondent, leurs dates d\'inscription et leurs frais.', dossier: 'Les pièces de ton dossier de candidature, avec brouillon gardé et vérifications.', ecoles: 'Les 16 écoles reconnues : diplôme, épreuves, dates, frais.', fond: 'Les infos des 14 derniers jours regroupées par sujet, pour préparer l\'oral.', methode: 'Les méthodes pour réussir chaque type d\'épreuve.', metier: 'Ce qu\'il faut savoir du métier de journaliste aujourd\'hui.', conseils: 'Ce que disent les jurys et les anciens candidats.', quiz: 'Vérifie ce que tu sais des écoles, du métier et des méthodes.', ecriture: 'Des exercices d\'écriture journalistique sur l\'actu du jour.', oral: 'Les questions d\'un jury, pour t\'entraîner à l\'oral.', annales: 'Les vrais sujets et les épreuves, école par école.', plus: '' }[tab] || '')}</p>
       ${tab === 'plan' ? `<p class="muted p-upd">Infos vérifiées le ${esc(PREPA.updated)}, sources à chaque bloc.</p>` : ''}`;
     if (tab === 'plus') html += `<div class="explore" style="margin-top:16px">${[['methode', '🧭', 'Méthode', 'Les fiches pour réussir'], ['metier', '📡', 'Le métier', 'Chiffres et réalités'], ['conseils', '💬', 'Conseils', 'Ce que disent les jurys'], ['quiz', '🧠', 'Quiz prépa', 'Teste tes connaissances']].map(([id, ico, t, d]) => `<a class="ex-tile" href="#/learn/prepa/${id}"><span>${ico}</span><b>${t}</b><small>${d}</small></a>`).join('')}</div>`;
 
