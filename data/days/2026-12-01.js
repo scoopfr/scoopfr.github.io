@@ -433,6 +433,56 @@ window.SCOOP_DAYS['2026-12-01'] = {
           "url": "https://www.mediapart.fr/journal/france/011226/mondial-2022-au-qatar-le-bureau-de-nicolas-sarkozy-perquisitionne"
         }
       ]
+    },
+    {
+      "tag": "Culture",
+      "title": "Michael Caine, acteur britannique doublement oscarisé, est mort à 93 ans",
+      "sujet": "Une carrière de près de sept décennies, de « Hannah et ses sœurs » à « The Dark Knight »",
+      "text": "L'acteur britannique **Michael Caine** est mort mardi 1er décembre à Londres à l'âge de **93 ans**, a annoncé sa famille. Il avait remporté **deux Oscars** du meilleur second rôle, pour « Hannah et ses sœurs » (1987) et « L'Œuvre de Dieu, la part du Diable » (2000). Il avait joué dans plus de 160 films depuis les années 1950 et était aussi connu du jeune public pour son rôle du majordome Alfred Pennyworth dans la trilogie « The Dark Knight » de **Christopher Nolan**. Le Figaro rapporte qu'il était à l'Angleterre « ce que Jean Gabin a représenté pour le cinéma français ».",
+      "why": "Une annonce de décès se rédige à partir de la source officielle (ici, le communiqué de la famille) : on rappelle l'âge, le lieu, la date et les faits marquants de la carrière.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/culture/cinema/l-acteur-britannique-oscarise-michael-caine-est-mort-a-l-age-de-93-ans_8309862.html"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/culture/20261201-michael-caine-ic%C3%B4ne-oscaris%C3%A9e-cin%C3%A9ma-britannique-est-mort-93-ans"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/culture/20261201-l-acteur-britannique-oscaris%C3%A9-michael-caine-est-mort-%C3%A0-93-ans"
+        },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/01/michael-caine-acteur-britannique-doublement-oscarise-est-mort-a-l-age-de-93-ans_6817264_3382.html"
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "États-Unis : Chuck Schumer reconduit à la tête des démocrates du Sénat",
+      "sujet": "Il s'impose face au progressiste Chris Van Hollen après les élections de mi-mandat",
+      "text": "Les sénateurs démocrates ont réélu mardi 1er décembre **Chuck Schumer**, 76 ans, sénateur de New York, à leur tête, lors d'un scrutin à huis clos. Il l'a emporté face à son concurrent de l'aile progressiste, le sénateur du Maryland **Chris Van Hollen**, dans un climat de fronde après les **élections de mi-mandat**. Schumer s'est dit investi d'une « lourde responsabilité » face à **Donald Trump**. Il mènera le groupe démocrate pour la prochaine législature.",
+      "why": "Le chef de groupe au Sénat est élu par ses pairs, pas par les électeurs : ce vote interne montre l'équilibre des forces entre l'establishment du parti démocrate et son aile progressiste.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/usa/midterms-2018/midterms-2026-l-essentiel-des-elections-de-mi-mandat/chuck-schumer-reelu-chef-des-democrates-au-senat-americain-se-dit-investi-d-une-lourde-responsabilite-face-a-donald-trump_8309997.html"
+        },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/01/les-democrates-reconduisent-chuck-schumer-a-leur-tete-au-senat-malgre-une-fronde-progressiste-apres-les-elections-de-mi-mandat_6817266_3210.html"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261201-%C3%A9tats-unis-chuck-schumer-r%C3%A9%C3%A9lu-chef-des-s%C3%A9nateurs-d%C3%A9mocrates-malgr%C3%A9-les-divisions-internes"
+        },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/monde/les-democrates-reelisent-chuck-schumer-76-ans-pour-mener-la-prochaine-legislature-au-senat"
+        }
+      ]
     }
   ],
   "shorts": [
@@ -1147,11 +1197,98 @@ window.SCOOP_DAYS['2026-12-01'] = {
           "crit": ["70 signes maximum", "Eisenkot et Israël sont identifiés", "L'accord de coalition est mentionné"]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel âge avait l'acteur Michael Caine à sa mort ?",
+          "c": [
+            "83 ans",
+            "88 ans",
+            "93 ans",
+            "98 ans"
+          ],
+          "a": 2,
+          "x": "Il est mort à Londres à 93 ans, a annoncé sa famille.",
+          "qv": [
+            "À quel âge Michael Caine est-il mort ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Michael Caine a remporté deux Oscars.",
+          "a": true,
+          "x": "Il a été oscarisé en 1987 pour « Hannah et ses sœurs » et en 2000 pour « L'Œuvre de Dieu, la part du Diable ».",
+          "vv": [
+            {
+              "q": "Michael Caine est un acteur doublement oscarisé.",
+              "a": true,
+            "x": "Il a reçu deux Oscars du meilleur second rôle."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel personnage Michael Caine incarnait-il dans la trilogie « The Dark Knight » ? (prénom)",
+          "a": [
+            "Alfred"
+          ],
+          "x": "Il jouait le majordome Alfred Pennyworth.",
+          "qv": [
+            "Comment s'appelle le majordome joué par Michael Caine dans « The Dark Knight » ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Qui a été réélu chef des démocrates au Sénat américain ?",
+          "c": [
+            "Chris Van Hollen",
+            "Chuck Schumer",
+            "Bernie Sanders",
+            "Mitch McConnell"
+          ],
+          "a": 1,
+          "x": "Chuck Schumer, 76 ans, a battu Chris Van Hollen.",
+          "qv": [
+            "Quel sénateur new-yorkais reste à la tête des démocrates du Sénat ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Chris Van Hollen a battu Chuck Schumer.",
+          "a": false,
+          "x": "C'est Schumer qui a été réélu face à Van Hollen, candidat de l'aile progressiste.",
+          "vv": [
+            {
+              "q": "Chuck Schumer a été réélu face à Chris Van Hollen.",
+              "a": true,
+            "x": "Schumer l\'a emporté face au candidat progressiste."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "✍️ Titre",
+          "src": "Dépêche :\n\nL'acteur britannique Michael Caine, doublement oscarisé, est mort mardi à Londres à l'âge de 93 ans, a annoncé sa famille.",
+          "max": 70,
+          "model": "Michael Caine, acteur doublement oscarisé, est mort à 93 ans",
+          "crit": [
+            "70 signes maximum",
+            "Michael Caine est identifié",
+            "L'âge ou la mort est mentionné"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
     { "at": "11:00", "stories": [10, 11, 12] },
     { "at": "14:00", "stories": [13, 14, 15] },
-    { "at": "18:00", "stories": [16, 17] }
+    { "at": "18:00", "stories": [16, 17] },
+    { "at": "21:00", "stories": [18, 19] }
   ]
 };
