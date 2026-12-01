@@ -395,6 +395,44 @@ window.SCOOP_DAYS['2026-12-01'] = {
           "url": "https://www.rfi.fr/fr/moyen-orient/20261201-cisjordanie-occup%C3%A9e-des-colons-isra%C3%A9liens-s-attaquent-%C3%A0-des-%C3%A9glises-col%C3%A8re-de-l-ambassadeur-am%C3%A9ricain"
         }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Israël : Eisenkot conclut un accord de coalition et vise un gouvernement sans Netanyahou",
+      "sujet": "Le centriste affirme avoir l'accord de tous les partis de son « bloc du changement »",
+      "text": "Le centriste **Gadi Eisenkot**, principal rival du Premier ministre sortant **Benjamin Netanyahou**, a affirmé mardi 1er décembre avoir conclu des accords de coalition avec l'ensemble des partis de son bloc, dont ceux de **Naftali Bennett** et **Yaïr Lapid**. Il entend soumettre rapidement un gouvernement à l'approbation de la **Knesset**, le Parlement israélien. Selon Al Jazeera, il a jusqu'au 6 décembre pour réunir une majorité.",
+      "why": "En Israël, le chef de l'État charge un député de former un gouvernement, qui doit obtenir la confiance de la majorité de la Knesset : ces accords de coalition sont donc l'étape qui peut décider d'un changement de Premier ministre.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/01/israel-gadi-eisenkot-conclut-un-accord-de-coalition_6817206_3210.html"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261201-isra%C3%ABl-gadi-eisenkot-scelle-un-accord-avec-naftali-bennett-et-ya%C3%AFr-lapid-et-s-approche-de-former-un-gouvernement"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now"
+        }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Qatargate : les bureaux parisiens de Nicolas Sarkozy perquisitionnés en février",
+      "sujet": "Une information révélée au lendemain de la condamnation de l'ancien président en appel",
+      "text": "Selon **Le Monde** et **Mediapart**, le bureau parisien de l'ancien président **Nicolas Sarkozy**, rue de Miromesnil, a été perquisitionné en février. La perquisition s'inscrit dans l'information judiciaire sur l'attribution controversée de la Coupe du monde de football 2022 au **Qatar**. L'information est publiée au lendemain de sa condamnation en appel, lundi 30 novembre, à cinq ans de prison ferme dans l'affaire du financement libyen.",
+      "why": "Une information judiciaire est menée par un juge d'instruction : une perquisition est un acte d'enquête, qui n'est pas une condamnation et laisse la présomption d'innocence intacte.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/01/qatargate-les-bureaux-parisiens-de-nicolas-sarkozy-perquisitionnes-en-fevrier_6817208_3224.html"
+        },
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/france/011226/mondial-2022-au-qatar-le-bureau-de-nicolas-sarkozy-perquisitionne"
+        }
+      ]
     }
   ],
   "shorts": [
@@ -1089,10 +1127,31 @@ window.SCOOP_DAYS['2026-12-01'] = {
           "crit": ["70 signes maximum", "L'Estonie et la Russie sont identifiées", "La durée de la fermeture est indiquée"]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {"t": "qcm", "q": "Quel est le nom du centriste qui affirme avoir conclu des accords de coalition en Israël ?", "c": ["Gadi Eisenkot", "Naftali Bennett", "Yaïr Lapid", "Benjamin Netanyahou"], "a": 0, "x": "Gadi Eisenkot, rival du Premier ministre sortant, a conclu des accords avec les partis de son bloc.", "qv": ["Quel centriste israélien annonce être sur le point de former un gouvernement ?", "Qui est le rival du Premier ministre sortant dans cette coalition ?"]},
+        {"t": "vf", "q": "Gadi Eisenkot veut soumettre un gouvernement à l'approbation de la Knesset.", "a": true, "x": "La Knesset est le Parlement israélien.", "vv": [{"q": "Eisenkot veut présenter rapidement un gouvernement à la Knesset.", "a": true, "x": "Selon Le Monde."}, {"q": "Eisenkot refuse de former un gouvernement.", "a": false, "x": "Il dit vouloir agir rapidement."}]},
+        {"t": "input", "q": "Comment s'appelle le Parlement israélien ?", "a": ["Knesset", "la Knesset"], "x": "Le gouvernement doit obtenir sa confiance.", "qv": ["Quelle assemblée doit approuver le gouvernement Eisenkot ?", "Cite le nom du Parlement d'Israël."]},
+        {"t": "qcm", "q": "Dans quelle enquête le bureau parisien de Nicolas Sarkozy a-t-il été perquisitionné en février ?", "c": ["L'attribution du Mondial 2022 au Qatar", "Le financement libyen", "L'affaire Bygmalion", "Les écoutes"], "a": 0, "x": "Selon Le Monde et Mediapart, c'est dans le cadre de l'information judiciaire sur la Coupe du monde 2022.", "qv": ["Quelle enquête a motivé la perquisition révélée mardi ?", "À quel événement sportif se rapporte cette information judiciaire ?"]},
+        {"t": "vf", "q": "La perquisition du bureau de Nicolas Sarkozy a eu lieu lundi 30 novembre.", "a": false, "x": "Elle a eu lieu en février ; c'est son existence qui a été révélée le 1er décembre.", "vv": [{"q": "La perquisition date de février.", "a": true, "x": "Selon Le Monde."}, {"q": "La perquisition a eu lieu après la condamnation en appel.", "a": false, "x": "Elle l'a précédée de plusieurs mois."}]},
+        {
+          "t": "write",
+          "q": "✍️ Titre",
+          "src": "Dépêche :\n\nLe centriste Gadi Eisenkot, rival du Premier ministre israélien sortant Benjamin Netanyahou, a affirmé mardi 1er décembre avoir conclu des accords de coalition avec l'ensemble des partis de son bloc, dont ceux de Naftali Bennett et Yaïr Lapid.",
+          "max": 70,
+          "model": "Israël : Eisenkot scelle une coalition contre Netanyahou",
+          "crit": ["70 signes maximum", "Eisenkot et Israël sont identifiés", "L'accord de coalition est mentionné"]
+        }
+      ]
     }
   ],
   "updates": [
     { "at": "11:00", "stories": [10, 11, 12] },
-    { "at": "14:00", "stories": [13, 14, 15] }
+    { "at": "14:00", "stories": [13, 14, 15] },
+    { "at": "18:00", "stories": [16, 17] }
   ]
 };
