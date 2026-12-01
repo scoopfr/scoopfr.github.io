@@ -1150,3 +1150,10 @@ body.in-welcome { overflow: hidden; }
 .ag-mine { font-size: 13.5px; background: color-mix(in srgb, var(--green) 12%, transparent); padding: 8px 10px; border-radius: 10px; }
 .ag-more > summary { cursor: pointer; color: var(--blue); font-weight: 700; font-size: 14px; margin-top: 10px; }
 .ag-foot { font-size: 12px; color: var(--muted); margin-top: 10px; }
+/* coup de cœur : petite pastille sur chaque info */
+.s-head { position: relative; }
+.s-fav { margin-left: auto; flex: none; width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid var(--line); background: var(--card); font-size: 16px; line-height: 1; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; padding: 0; }
+.s-fav.on { border-color: #E63946; background: color-mix(in srgb, #E63946 12%, var(--card)); }
+.s-fav.pop { animation: favpop .35s ease-out; }
+@keyframes favpop { 0% { transform: scale(.7); } 60% { transform: scale(1.25); } 100% { transform: scale(1); } }
+.toc-chip.fav span::after { content: " ❤️"; font-size: 10px; }

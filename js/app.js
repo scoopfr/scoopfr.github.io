@@ -880,10 +880,19 @@
     }
   });
 
+  // Coups de cœur : une pastille sur chaque info ; même liste que le bouton du fil vidéo (S.saved), affichée dans les archives
+  const favBtn = (date, i) => { const on = S.saved.some(x => x.key === `${date}:${i}`); return `<button class="s-fav ${on ? 'on' : ''}" data-fav="${esc(date)}:${i}" aria-pressed="${on}" aria-label="${on ? 'Retirer de mes coups de cœur' : 'Ajouter à mes coups de cœur'}" title="Coup de cœur">${on ? '❤️' : '🤍'}</button>`; };
+  function toggleFav(date, i) {
+    const d = DAYS[date], s = d && d.stories[i]; if (!s) return false;
+    const key = `${date}:${i}`, at = S.saved.findIndex(x => x.key === key);
+    if (at >= 0) S.saved.splice(at, 1);
+    else { const l = storySources(s); S.saved.push({ key, date, title: s.title, tag: s.tag, source: l.map(x => x.name).join(', '), link: (l.find(x => x.url) || {}).url || '' }); }
+    save(); return at < 0;
+  }
   function storyCard(day, s, i) {
     const date = day.date, col = esc(s.color || (day.tagColors || {})[s.tag] || '#E63946'), rd = isRead(date, i);
     return `<article class="story s-card ${rd ? 'read' : ''}" id="s-${date}-${i}" data-s="${sKey(date, i)}" style="--tag:${col}">
-      <header class="s-head"><span class="tag">${esc(s.tag)}</span>${readBadge(day, i)}<span class="s-ago">${esc(agoTs(storyTs(day, i)))}</span></header>
+      <header class="s-head"><span class="tag">${esc(s.tag)}</span>${readBadge(day, i)}<span class="s-ago">${esc(agoTs(storyTs(day, i)))}</span>${favBtn(date, i)}</header>
       ${storyImage(date, i)}
       <h3>${esc(s.title)}</h3>
       <div class="s-body"><p class="s-text">${linkTerms(rich(s.text))}</p>
@@ -897,7 +906,7 @@
   // la ligne de résumé montre déjà les rubriques et leur nombre d'infos
   const tocChip = ({ day, s, i }) => {
     const v = (S.retain || {})[sKey(day.date, i)];
-    return `<button class="toc-chip ${isRead(day.date, i) ? 'read' : ''}" data-scroll="s-${day.date}-${i}" data-sk="${sKey(day.date, i)}" style="--tag:${esc(s.color || (day.tagColors || {})[s.tag] || '#E63946')}"><i></i><span>${esc(s.title.length > 46 ? s.title.slice(0, 44) + '…' : s.title)}</span><b class="toc-pct">${v == null ? '' : v + ' %'}</b>${EXT.storyBar ? EXT.storyBar(day.date, i, true) : ''}</button>`;
+    return `<button class="toc-chip ${isRead(day.date, i) ? 'read' : ''} ${S.saved.some(x => x.key === sKey(day.date, i)) ? 'fav' : ''}" data-scroll="s-${day.date}-${i}" data-sk="${sKey(day.date, i)}" style="--tag:${esc(s.color || (day.tagColors || {})[s.tag] || '#E63946')}"><i></i><span>${esc(s.title.length > 46 ? s.title.slice(0, 44) + '…' : s.title)}</span><b class="toc-pct">${v == null ? '' : v + ' %'}</b>${EXT.storyBar ? EXT.storyBar(day.date, i, true) : ''}</button>`;
   };
   const tocChips = items => {
     const groups = new Map();
@@ -958,7 +967,7 @@
   function viewArchive() {
     if (!INDEX.length) return `<div class="empty"><div class="big">🗂️</div><h2>Archives vides</h2><p class="muted">Les éditions s'accumuleront ici, jour après jour.</p></div>`;
     const saved = S.saved.slice().reverse();
-    return `${saved.length ? `<div class="kicker">🔖 Infos gardées</div><h1 style="font-size:28px;margin:8px 0 14px">Ta revue de presse perso</h1>
+    return `${saved.length ? `<div class="kicker">❤️ Mes coups de cœur</div><h1 style="font-size:28px;margin:8px 0 14px">Les infos que tu as gardées</h1>
       <div class="list" style="margin-bottom:34px">${saved.map(s => `
         <div class="card" style="padding:14px 16px;display:flex;gap:12px;align-items:flex-start">
           <div style="flex:1;min-width:0"><div class="muted" style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em">${esc(s.tag)} · ${esc(frDate(s.date, { day: 'numeric', month: 'short' }))} · ${esc(s.source)}</div>
@@ -985,7 +994,7 @@
     return `<div class="kicker">Profil</div>
       <h1 style="font-size:34px;margin:8px 0 4px">${esc(S.settings.name || 'Futur·e journaliste')}</h1>
       <p class="muted">${esc(lv.name)} · niveau ${lv.n} · ${S.xp} XP</p>
-      <p style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap"><a class="btn small ghost" href="#/archive">🗂️ Archives et infos gardées</a><a class="btn small ghost" href="#/learn/prepa">🎯 Ma prépa</a></p>
+      <p style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap"><a class="btn small ghost" href="#/archive">❤️ Mes coups de cœur${S.saved.length ? ` (${S.saved.length})` : ''}</a><a class="btn small ghost" href="#/learn/prepa">🎯 Ma prépa</a></p>
 
       <div class="grid2" style="margin-top:20px">
         <div class="card"><div class="big-num">🔥 ${streakNow()}</div><div class="muted" style="font-size:13px">jours d'affilée (record : ${S.best})</div></div>
@@ -1121,6 +1130,8 @@
     if (s && !s.disabled) { e.preventDefault(); startLesson(s.dataset.start); return; }
     const g = e.target.closest('[data-guide]');
     if (g) { openGuide(g.dataset.guide); return; }
+    const fv = e.target.closest('[data-fav]');
+    if (fv) { e.preventDefault(); const [d, k] = [fv.dataset.fav.slice(0, 10), +fv.dataset.fav.slice(11)]; const on = toggleFav(d, k); fv.classList.toggle('on', on); fv.setAttribute('aria-pressed', on); fv.textContent = on ? '❤️' : '🤍'; fv.classList.remove('pop'); void fv.offsetWidth; fv.classList.add('pop'); if (on) sfx.tick(); const chip = document.querySelector(`.toc-chip[data-sk="${fv.dataset.fav}"]`); if (chip) chip.classList.toggle('fav', on); return; }
     const sc = e.target.closest('[data-scroll]');
     // défilement dans la page : on bloque le lien « #archives », qui changeait l'adresse et renvoyait à l'accueil
     if (sc) { e.preventDefault(); const t = document.getElementById(sc.dataset.scroll); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
@@ -2009,7 +2020,7 @@
           <div class="f-src">${(() => { const l = storySources(s); return l.length >= 2 ? `✓ Recoupé par ${l.length} sources : ${l.map(x => esc(x.name)).join(' · ')}` : `Source : ${esc(l.map(x => x.name).join(', '))}`; })()}</div>
         </div>
         <div class="f-rail">
-          <button class="f-act ${sv ? 'on' : ''}" data-save="${it.i}" aria-pressed="${sv}"><span>🔖</span><small>${sv ? 'Gardée' : 'Garder'}</small></button>
+          <button class="f-act ${sv ? 'on' : ''}" data-save="${it.i}" aria-pressed="${sv}"><span>${sv ? '❤️' : '🤍'}</span><small>Coup de cœur</small></button>
           ${(() => { const u = (storySources(s).find(x => x.url) || {}).url; return u ? `<a class="f-act" href="${esc(u)}" target="_blank" rel="noopener"><span>↗</span><small>Source</small></a>` : ''; })()}
         </div>
       </section>`;
@@ -2331,7 +2342,7 @@
     else { const l = storySources(s); S.saved.push({ key, date: F.date, title: s.title, tag: s.tag, source: l.map(x => x.name).join(', '), link: (l.find(x => x.url) || {}).url || '' }); }
     save();
     const b = $(`[data-save="${i}"]`, $('#f-track')), on = at < 0;
-    if (b) { b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); $('small', b).textContent = on ? 'Gardée' : 'Garder'; }
+    if (b) { b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); $('span', b).textContent = on ? '❤️' : '🤍'; }
     if (on) sfx.pair();
   }
 

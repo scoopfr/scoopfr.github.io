@@ -4,7 +4,7 @@
 
 - **L'appli en ligne** : https://scoopfr.github.io/
 - **Le code** : https://github.com/scoopfr/scoopfr.github.io (ce dépôt)
-- **Dernière mise à jour de ce document** : 26 novembre 2026, version **v71** de l'appli.
+- **Dernière mise à jour de ce document** : 26 novembre 2026, version **v73** de l'appli.
 
 Ce document a deux parties :
 1. **Pour tout le monde** : à quoi sert l'appli, comment elle marche, sans jargon.
@@ -170,7 +170,7 @@ Le projet est préparé mais n'est pas publié : les comptes développeur sont p
 - Pas de `gh` sur le PC. Pour lancer un workflow à la main, passe par le navigateur (GitHub, Actions, Run workflow).
 - Après une modification, le navigateur de test peut garder l'ancien code en cache, même avec le même `?v=`. Avant de conclure qu'un correctif ne marche pas, désinscris le service worker et vide les caches.
 
-### Où on en est (30/11/2026, v71)
+### Où on en est (01/12/2026, v73)
 
 **Fait récemment :**
 - v44 : plus de reformulation « Explique en une ou deux phrases ».
@@ -198,6 +198,7 @@ Le projet est préparé mais n'est pas publié : les comptes développeur sont p
   - **limite physique** : `max` (signes) devient un `maxlength`. Une limite en mots écrite dans la consigne (« 12 mots maximum ») bloque la frappe au mot suivant et coupe un collage trop long. Les ateliers « questions », « angle » et la justification d'un vrai/faux ont maintenant une limite chiffrée.
 - v54 : quand l'élève place « Je pense avoir retenu » à **100 %** sous une info, le test de cette info (« Me tester ») ne pose plus que des questions **à réponse tapée** (QCM sans choix, champs à remplir, vrai/faux à justifier par écrit). Les quiz globaux ne changent pas : l'élève y garde le bouton « Choix ». Voir `typedOnly` dans `js/memoire.js` et `variantize` dans `js/app.js`.
 - v55 : **chaque question d'actu affiche sa source primaire**. Si l'info a un document d'origine vérifié (champ `primary` de l'édition, ou site officiel parmi les `sources`), un lien « Lire la source primaire » ; sinon un lien de recherche sur les sites officiels de la rubrique. Le libellé est neutre avant la réponse (le nom de l'institution peut être la réponse), puis le document est nommé avec la correction. Les rapprochements automatiques de `data/live/primary.js` ne sont pas utilisés dans les questions : sur le 25/11, ils reliaient par exemple un discours de von der Leyen au débat Philippe-Lisnard. Voir `questionPrimary`, `primaryAsk` et `primaryAfter` dans `js/app.js`. Documents vérifiés ajoutés : ONS (Royaume-Uni), ministère de l'Éducation (Goncourt des lycéens), ONU Info (CIJ et Rohingyas, féminicides du 24/11).
+- v73 : **coups de cœur** : une pastille 🤍/❤️ sur chaque info de l'Actu (`favBtn`, `toggleFav`), même liste que le bouton du fil vidéo (`S.saved`), affichée dans « ❤️ Mes coups de cœur » (archives, lien depuis le Profil) ; un petit cœur marque aussi l'info dans le sommaire.
 - v71 : l'agenda de la semaine est déplacé de l'Actu vers le **Profil** (en haut, avant les réglages ; `ctx.addProfileTop`).
 - v70 : **agenda de la semaine par ville** dans l'Actu (« Cette semaine à… », `js/agenda.js`, données `data/agenda.js`) : manifestations, grèves, institutions, conférences, culture et sport d'aujourd'hui à J+7, avec sources et écarts signalés ; l'élève choisit sa ville et coche ce qu'il suit (`S.agenda`). Mis à jour chaque matin par la routine (étape 9 de `DAILY_PROMPT.md`, vérifié par `node scripts/check-agenda.js`) ; les événements passés disparaissent d'eux-mêmes côté app. Villes suivies : Paris, Bordeaux, Lille, Lyon, Marseille, Toulouse (Paris et Bordeaux remplies le 30/11, les autres à la première mise à jour du matin).
 - v69 : profil de journaliste **modifiable** (plusieurs types et plusieurs formats cochés : `S.jprof.types`, `S.jprof.formats`), nouveau format **revue de presse** (comparer au moins 3 rédactions du dossier), et **3 missions au choix** chaque semaine (`mission:<lundi>:<n>`), avec 3 formats différents qui tournent d'une semaine à l'autre ; la photo seulement pour un reportage ou un portrait.
