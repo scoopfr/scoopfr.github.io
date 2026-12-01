@@ -328,6 +328,73 @@ window.SCOOP_DAYS['2026-12-01'] = {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss", titre: 'Nvidia\'s Huang faces national security questions from Congress over alleged China spy', extrait: 'The Nvidia CEO\'s questioning could become a politically tricky subject for Donald Trump.' }
       ]
+    },
+    {
+      "tag": "Europe",
+      "title": "Ukraine : une attaque russe de grande ampleur fait au moins cinq morts à Kiev",
+      "sujet": "Frappes de jour sur la capitale, ponts du centre-ville visés",
+      "text": "Une attaque russe a visé **Kiev** mardi 1er décembre : selon des données préliminaires citées par **Volodymyr Zelensky**, elle a mobilisé quatre missiles balistiques, 36 missiles de croisière et une centaine de drones. Elle a fait au moins cinq morts, et des ponts du centre-ville ont été visés.",
+      "why": "Frapper en plein jour des infrastructures comme les ponts perturbe la vie de la capitale : les bilans donnés au début d'une attaque sont provisoires et évoluent souvent.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/01/en-direct-guerre-en-ukraine-a-kiev-une-attaque-russe-de-grande-ampleur-fait-au-moins-5-morts_6816226_3210.html"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/veuillez-rester-en-securite-volodymyr-zelensky-previent-d-une-possible-attaque-russe-de-missiles-sur-kiev-et-d-autres-villes-d-ukraine_8308200.html"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/europe/le-centre-de-kyiv-vise-par-une-attaque-massive-de-drones-et-missiles-russes-20261201_6SHJD5B2K5ETHEUWNDZ6G23C5Y/"
+        }
+      ]
+    },
+    {
+      "tag": "Europe",
+      "title": "L'Estonie ferme sa frontière avec la Russie pour au moins six mois",
+      "sujet": "Après une tentative de sabotage que Tallinn attribue à Moscou",
+      "text": "L'**Estonie** a fermé mardi 1er décembre ses postes-frontières routiers et piétonniers avec la **Russie** pour au moins six mois, après une tentative de sabotage que Tallinn attribue à Moscou. Le gouvernement estonien y voyait une « faille de sécurité majeure ». La Lettonie, la Lituanie et la Pologne gardent des postes-frontières ouverts avec la Russie.",
+      "why": "Une frontière de l'UE et de l'Otan est aussi une frontière de l'Union : sa fermeture est une décision de sécurité nationale, qui pèse sur les familles vivant des deux côtés, notamment autour de la ville de Narva.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-estonie-la-fronti%C3%A8re-avec-la-russie-ferm%C3%A9e-sur-fond-de-tension"
+        },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/video/2026/12/01/les-premieres-images-de-la-frontiere-estonienne-fermee-face-a-la-russie_6817195_3210.html"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/monde/russie/4267064-20261201-estonie-ferme-frontiere-pourquoi-ville-narva-point-friction-russie"
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Cisjordanie : des colons israéliens s'attaquent à des églises",
+      "sujet": "L'armée israélienne reconnaît une forme de perte de contrôle sur une partie de ses troupes",
+      "text": "Dans la nuit du lundi au mardi, des colons israéliens ont attaqué des lieux de culte chrétiens en **Cisjordanie occupée**, dont une église incendiée à **Taybeh**, selon France 24. Le chef d'état-major israélien a publiquement admis, selon Le Monde, une forme de perte de contrôle sur une partie de ses troupes, et l'ambassadeur américain en Israël a exprimé sa colère, rapporte RFI.",
+      "why": "La Cisjordanie est un territoire palestinien occupé par Israël depuis 1967 : l'armée y a la charge de la sécurité, ce qui rend son aveu d'impuissance face à des colons notable.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/01/apres-l-attaque-de-sites-chretiens-en-cisjordanie-occupee-l-aveu-d-impuissance-de-l-armee-israelienne-face-au-terrorisme-juif_6817168_3210.html"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/israel/des-actes-de-terreur-trois-lieux-de-culte-chretiens-de-cisjordanie-occupee-ont-ete-attaques-par-de-colons-israeliens_8309349.html"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/moyen-orient/20261201-cisjordanie-occup%C3%A9e-deux-%C3%A9glises-vis%C3%A9es-par-des-attaques-de-colons-isra%C3%A9liens"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261201-cisjordanie-occup%C3%A9e-des-colons-isra%C3%A9liens-s-attaquent-%C3%A0-des-%C3%A9glises-col%C3%A8re-de-l-ambassadeur-am%C3%A9ricain"
+        }
+      ]
     }
   ],
   "shorts": [
@@ -1001,9 +1068,31 @@ window.SCOOP_DAYS['2026-12-01'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {"t": "qcm", "q": "Quels moyens la Russie a-t-elle engagés dans l'attaque sur Kiev, selon les données préliminaires de Zelensky ?", "c": ["Quatre missiles balistiques, 36 missiles de croisière et une centaine de drones", "Uniquement des drones", "Une centaine de missiles balistiques", "Des bombardiers sans missiles"], "a": 0, "x": "Zelensky a détaillé ces chiffres sur les réseaux sociaux.", "qv": ["Que comprenait l'attaque russe du 1er décembre sur Kiev ?", "Quelle était la composition de la frappe russe sur la capitale ukrainienne ?"]},
+        {"t": "vf", "q": "L'attaque russe sur Kiev a fait au moins cinq morts.", "a": true, "x": "C'est le bilan provisoire donné mardi, avec des ponts du centre-ville visés.", "vv": [{"q": "Au moins cinq personnes ont été tuées à Kiev mardi.", "a": true, "x": "Bilan provisoire."}, {"q": "L'attaque sur Kiev n'a fait aucune victime.", "a": false, "x": "Au moins cinq morts."}]},
+        {"t": "qcm", "q": "Pour quelle durée minimale l'Estonie a-t-elle fermé ses postes-frontières avec la Russie ?", "c": ["Une semaine", "Un mois", "Au moins six mois", "Un an exactement"], "a": 2, "x": "La fermeture suit une tentative de sabotage que Tallinn attribue à Moscou.", "qv": ["Combien de temps l'Estonie prévoit-elle de garder sa frontière russe fermée ?", "La fermeture estonienne de la frontière avec la Russie doit durer combien de temps au minimum ?"]},
+        {"t": "input", "q": "Quelle ville estonienne est un point de friction avec la Russie à la frontière ?", "a": ["Narva"], "x": "20 Minutes explique pourquoi Narva est un point de friction.", "qv": ["Quelle ville estonienne située à la frontière russe est évoquée par 20 Minutes ?", "Citez la ville estonienne frontalière de la Russie au cœur de cette fermeture."]},
+        {"t": "qcm", "q": "Qui a publiquement admis une forme de perte de contrôle sur une partie des troupes après les attaques d'églises en Cisjordanie ?", "c": ["Le chef d'état-major israélien", "Le président américain", "Le patriarche de Jérusalem", "L'ambassadeur de France"], "a": 0, "x": "Selon Le Monde, il a reconnu une forme de perte de contrôle sur une partie de ses troupes.", "qv": ["Quel responsable israélien a reconnu une perte de contrôle après les attaques de colons contre des églises ?", "Après les attaques d'églises en Cisjordanie, qui a avoué une forme d'impuissance de l'armée ?"]},
+        {"t": "vf", "q": "Une église a été incendiée à Taybeh, en Cisjordanie occupée.", "a": true, "x": "France 24 rapporte l'incendie d'une église à Taybeh et une tentative à Aboud.", "vv": [{"q": "Des colons ont incendié une église à Taybeh.", "a": true, "x": "Selon France 24."}, {"q": "L'ambassadeur américain en Israël n'a pas réagi à ces attaques.", "a": false, "x": "RFI rapporte sa colère."}]},
+        {
+          "t": "write",
+          "q": "✍️ Titre",
+          "src": "Dépêche :\n\nL'Estonie a fermé mardi ses postes-frontières routiers et piétonniers avec la Russie pour au moins six mois, après une tentative de sabotage que Tallinn attribue à Moscou.",
+          "max": 70,
+          "model": "L'Estonie ferme sa frontière avec la Russie pour six mois",
+          "crit": ["70 signes maximum", "L'Estonie et la Russie sont identifiées", "La durée de la fermeture est indiquée"]
+        }
+      ]
     }
   ],
   "updates": [
-    { "at": "11:00", "stories": [10, 11, 12] }
+    { "at": "11:00", "stories": [10, 11, 12] },
+    { "at": "14:00", "stories": [13, 14, 15] }
   ]
 };
