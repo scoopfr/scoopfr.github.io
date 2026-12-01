@@ -262,6 +262,72 @@ window.SCOOP_DAYS['2026-12-01'] = {
           "name": "France 24 English",
           "url": "https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia", titre: 'German Chancellor Merz warns Ukraine against expanding the war with Russia', extrait: 'German Chancellor Friedrich Merz on Monday urged Kyiv not to widen the conflict geographically following recent Ukrainian strikes on Russian vessels in the Baltic Sea and off the coast of Libya. While reaffirming Germany’s military support ...' }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Liban : l'ONU dénonce de probables crimes contre l'humanité commis par Israël",
+      "sujet": "Un rapport du Haut-Commissariat de l'ONU aux droits humains sur la guerre menée depuis mars",
+      "text": "Dans un rapport publié mardi 1er décembre, le **Haut-Commissariat de l'ONU aux droits humains** estime qu'il existe des « motifs raisonnables » de croire qu'**Israël** a commis des crimes de guerre et que certains de ses agissements pourraient constituer des crimes contre l'humanité au **Liban** depuis mars. Le texte détaille aussi des attaques du **Hezbollah** contre des civils dans le nord d'Israël, potentiellement constitutives de crimes de guerre, et appelle à une action internationale contre l'« impunité ».",
+      "why": "Un crime contre l'humanité désigne des actes graves commis de façon systématique contre des civils : le droit international distingue ces crimes des crimes de guerre, commis en temps de conflit armé.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/l-onu-denonce-de-probables-crimes-contre-l-humanite-commis-par-israel-au-liban-et-appelle-a-une-action-internationale-pour-mettre-fin-a-l-impunite_8308272.html#xtor=RSS-3-[lestitres]", titre: 'L\'ONU dénonce de probables crimes contre l\'humanité commis par Israël au Liban et appelle à une action internationale pour mettre fin à l\'"impunité"', extrait: 'L\'ONU détaille aussi des attaques "indiscriminées et ciblées" du Hezbollah pro-iranien contre des civils dans le nord d\'Israël, potentiellement constitutives selon elle de crimes de guerre.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/moyen-orient/20261201-l-onu-d%C3%A9nonce-de-probables-crimes-contre-l-humanit%C3%A9-commis-par-isra%C3%ABl-au-liban"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/liban-l-onu-denonce-de-probables-crimes-contre-l-humanite-commis-par-israel-et-appelle-a-une-action-internationale-20261201"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss", titre: 'UN investigation says Israel committed war crimes in Lebanon', extrait: 'This is a breaking news story.' }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Présidentielle 2027 : Bruno Le Maire n'est pas candidat, la droite toujours dans l'impasse",
+      "sujet": "Après un dîner au Sénat sans accord sur un mode de départage",
+      "text": "Invité de **LCI** mardi 1er décembre, **Bruno Le Maire** a annoncé qu'il ne serait « pas candidat » à la présidentielle de 2027, dénonçant un « désordre ambiant » à droite et appelant à organiser cinq débats en janvier. La veille, le président du Sénat **Gérard Larcher** avait réuni **Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau** pour trouver un mode de départage : selon Le Figaro et Le Monde, le dîner n'a pas débloqué la situation.",
+      "why": "Une primaire est un scrutin interne organisé par un camp politique pour désigner un candidat unique et éviter la dispersion des voix au premier tour de la présidentielle.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/01/presidentielle-2027-chez-gerard-larcher-un-diner-presque-pour-rien-entre-les-quatre-candidats-de-la-droite-et-du-centre_6817151_823448.html", titre: 'Présidentielle 2027 : chez Gérard Larcher, un dîner presque pour rien entre Gabriel Attal, David Lisnard, Edouard Philippe et Bruno Retailleau', extrait: 'Le président du Sénat avait réuni lundi soir les quatre candidats de la droite et du centre pour tenter de débloquer la situation. A la sortie, la possibilité d’une primaire paraissait toujours aussi éloignée.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-bruno-le-maire-ne-sera-pas-candidat-et-appelle-a-l-organisation-de-5-debats-en-janvier-20261201"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-annonce-quil-ne-sera-pas-candidat-a-lelection-et-blame-la-droite-qui-va-dans-le-mur-en-klaxonnant-408baefa-ed5e-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Présidentielle 2027 : Bruno Le Maire annonce qu’il ne sera pas candidat à l’élection et blâme la droite qui va « dans le mur en klaxonnant »', extrait: 'L’ancien ministre de l’Économie et des Finances Bruno Le Maire a annoncé mardi 1er décembre sur « LCI » son intention de ne pas se présenter à l’élection présidentielle de 2027. « Pas là pour ajouter de la confusion », Bruno Le Maire alerte...' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/politique/4267027-20261201-direct-presidentielle-2027-diner-larcher-fait-avancer-question-departage-droite?at_medium=display&at_campaign=149", titre: 'EN DIRECT Présidentielle 2027 : Un dîner chez Larcher infructueux, encore des défections dans l’équipe Riner…', extrait: 'Suivez avec nous les informations de ce mardi 1er décembre concernant la campagne présidentielle 2027' }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Nvidia : Jensen Huang auditionné au Congrès américain sur ses liens avec la Chine",
+      "sujet": "Le patron réintégré du géant des puces face aux élus, huit jours après son retour",
+      "text": "Réintégré à la tête de **Nvidia** il y a huit jours, **Jensen Huang** est attendu mardi 1er décembre au Congrès américain, où des élus l'interrogent sur des soupçons de contournement des restrictions commerciales et sur des risques pour la sécurité nationale. L'audition fait suite aux révélations sur sa liaison avec une femme soupçonnée d'être liée à la Chine, selon la BBC.",
+      "why": "Les puces avancées sont au cœur de la rivalité technologique entre Washington et Pékin : les États-Unis encadrent leurs exportations vers la Chine pour des raisons de sécurité nationale.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261201-nvidia-jensen-huang-sur-le-gril-du-congr%C3%A8s-am%C3%A9ricain", titre: 'Nvidia : Jensen Huang sur le gril du Congrès américain', extrait: 'Huit jours après son retour à la tête de Nvidia, Jensen Huang doit être entendu sous serment par les élus américains. Soupçons de contournement des restrictions commerciales, risques pour la sécurité nationale, intervention de Donald Trump....' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261201-%C3%A9tats-unis-le-patron-de-nvidia-devant-le-congr%C3%A8s-pour-s-expliquer-sur-ses-relations-avec-la-chine", titre: 'États-Unis: le patron de Nvidia devant le Congrès pour s\'expliquer sur ses relations avec la Chine', extrait: 'Jensen Huang est, ce 1er décembre 2026, devant le Congrès des États-Unis cette semaine. Le patron de Nvidia, géant de la tech américaine, est prié de s\'expliquer à propos de ses relations avec la Chine. Notamment de ses écarts conjugaux ave...' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/01/jensen-huang-patron-retabli-de-nvidia-auditionne-au-congres-sur-ses-puces-vendues-a-la-chi", titre: 'Jensen Huang, patron rétabli de Nvidia, auditionné au Congrès sur ses puces vendues à la Chine', extrait: 'Le directeur général réintégré de Nvidia, Jensen Huang, est attendu mardi au Capitole pour des auditions, alors que des élus enquêtent sur les risques pour la sécurité nationale liés à sa liaison avec une femme soupçonnée par Washington d\'e...' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss", titre: 'Nvidia\'s Huang faces national security questions from Congress over alleged China spy', extrait: 'The Nvidia CEO\'s questioning could become a politically tricky subject for Donald Trump.' }
+      ]
     }
   ],
   "shorts": [
@@ -858,6 +924,86 @@ window.SCOOP_DAYS['2026-12-01'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Que conclut le rapport du Haut-Commissariat de l'ONU aux droits humains sur le Liban ?",
+          "c": [
+            "Il écarte toute responsabilité d'Israël",
+            "Il estime qu'Israël a probablement commis des crimes de guerre et que certains actes pourraient être des crimes contre l'humanité",
+            "Il accuse uniquement le Hezbollah",
+            "Il demande un référendum au Liban"
+          ],
+          "a": 1,
+          "x": "L'ONU parle de « motifs raisonnables » de croire qu'Israël a commis des crimes de guerre, et dénonce aussi des attaques du Hezbollah."
+        },
+        {
+          "t": "vf",
+          "q": "Le rapport de l'ONU ne mentionne que des actes attribués à Israël.",
+          "a": false,
+          "x": "Il détaille aussi des attaques du Hezbollah contre des civils dans le nord d'Israël, potentiellement constitutives de crimes de guerre.",
+          "vv": [
+            {"q": "Le rapport de l'ONU évoque aussi des attaques du Hezbollah contre des civils dans le nord d'Israël.", "a": true, "x": "Elles sont potentiellement constitutives de crimes de guerre."},
+            {"q": "Le rapport de l'ONU sur le Liban ne vise que les actes d'Israël.", "a": false, "x": "Il mentionne aussi le Hezbollah."}
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Qu'a annoncé Bruno Le Maire sur LCI mardi 1er décembre ?",
+          "c": [
+            "Qu'il est candidat à la présidentielle",
+            "Qu'il ne sera pas candidat",
+            "Qu'il rejoint Gabriel Attal",
+            "Qu'il organise une primaire"
+          ],
+          "a": 1,
+          "x": "Il a dit clairement ne pas être candidat et a appelé à organiser cinq débats en janvier.",
+          "qv": ["Quelle décision Bruno Le Maire a-t-il annoncée mardi sur LCI au sujet de 2027 ?", "Bruno Le Maire sera-t-il candidat à la présidentielle de 2027 ?"]
+        },
+        {
+          "t": "input",
+          "q": "Qui a réuni lundi soir Attal, Lisnard, Philippe et Retailleau à dîner ?",
+          "a": [
+            "Gérard Larcher",
+            "Larcher"
+          ],
+          "x": "Le président du Sénat, Gérard Larcher, cherchait un mode de départage entre les candidats de la droite et du centre.",
+          "qv": ["Quel responsable politique a organisé lundi soir le dîner des candidats de la droite et du centre ?", "Qui, au Sénat, a convié Attal, Lisnard, Philippe et Retailleau ?"]
+        },
+        {
+          "t": "qcm",
+          "q": "Devant quelle institution Jensen Huang, patron de Nvidia, est-il auditionné ?",
+          "c": [
+            "Le Congrès américain",
+            "L'Union européenne",
+            "L'OMC",
+            "Le Parlement chinois"
+          ],
+          "a": 0,
+          "x": "Les élus américains l'interrogent sur ses relations avec la Chine et les risques pour la sécurité nationale.",
+          "qv": ["Quelle institution américaine auditionne le patron de Nvidia mardi ?", "Jensen Huang doit s'expliquer devant qui sur ses liens avec la Chine ?"]
+        },
+        {
+          "t": "write",
+          "q": "✍️ Titre",
+          "src": "Dépêche :\n\nLe Haut-Commissariat de l'ONU aux droits humains a estimé mardi dans un rapport qu'il existe des motifs raisonnables de croire qu'Israël a commis des crimes de guerre et que certains actes pourraient constituer des crimes contre l'humanité au Liban depuis mars.\n\nÉcris un **titre** de 70 signes maximum.",
+          "max": 70,
+          "model": "Liban : l'ONU dénonce de probables crimes contre l'humanité d'Israël",
+          "crit": [
+            "70 signes maximum",
+            "L'ONU et le Liban sont identifiés",
+            "Un titre factuel, sans opinion"
+          ]
+        }
+      ]
     }
+  ],
+  "updates": [
+    { "at": "11:00", "stories": [10, 11, 12] }
   ]
 };
