@@ -409,6 +409,81 @@ window.SCOOP_DAYS['2026-12-02'] = {
           "name": "La Croix",
           "url": "https://www.la-croix.com/societe/disparition-de-marion-wagon-trente-ans-apres-un-temoignage-relance-l-enquete-20261113", titre: 'Disparition de Marion Wagon : 30 ans après, un témoignage et des fouilles relancent l’enquête', extrait: 'Trente ans après la disparition de Marion Wagon, les enquêteurs fouillent depuis lundi 30 novembre la propriété d’un agriculteur près d’Agen. Quelques semaines plus tôt, une femme avait affirmé avoir été suivie par un homme suspect près du ...' }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Ukraine : Moscou annonce avoir abattu 852 drones, Kharkiv frappée par une attaque russe",
+      "sujet": "Nouvelle nuit de frappes croisées entre la Russie et l'Ukraine",
+      "text": "La **Russie** a annoncé mercredi 2 décembre avoir abattu **852 drones ukrainiens** dans la nuit, une vague d'attaques qui a fait au moins **trois morts** dans la région russe de Briansk. La veille, Moscou avait tiré **40 missiles** et une centaine de drones sur l'**Ukraine**, avec au moins cinq morts à **Kiev**. À **Kharkiv**, une frappe russe sur une **gare routière** a fait **six morts** et douze blessés, selon le maire. Face aux ministres de l'**OTAN** à Bruxelles, le secrétaire d'État américain **Marco Rubio** a averti que la guerre risquait de s'étendre à d'autres pays.",
+      "why": "Les bilans viennent de **sources officielles de chaque camp** : le chiffre de 852 drones est une annonce de Moscou, que la presse rapporte sans pouvoir le vérifier seule. Lis-le toujours avec l'attribution.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/russie/la-russie-annonce-avoir-abattu-852-drones-ukrainiens-dans-une-vague-d-attaques-qui-a-fait-trois-morts_8310687.html",
+          "titre": "La Russie annonce avoir abattu 852 drones ukrainiens dans une vague d'attaques qui a fait trois morts",
+          "extrait": "La veille, Moscou a tiré 40 missiles et lancé une centaine de drones sur l'Ukraine, au cours d'une rare attaque en plein jour qui a fait au moins cinq morts à Kiev"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261202-la-russie-continue-ses-frappes-et-dit-avoir-abattu-852-drones-ukrainiens",
+          "titre": "La Russie dit avoir abattu 852 drones ukrainiens et continue ses frappes, faisant au moins six morts",
+          "extrait": "La Russie a annoncé mercredi avoir abattu 852 drones ukrainiens dans la nuit, lors d'une vague d'attaques dans laquelle au moins trois personnes ont été tuées."
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/l-ennemi-a-frappe-la-gare-routiere-six-morts-apres-une-attaque-russe-a-kharkiv-en-ukraine-indique-le-maire-20261202",
+          "titre": "«L’ennemi a frappé la gare routière» : six morts après une attaque russe à Kharkiv, en Ukraine, indique le maire",
+          "extrait": "La Russie a intensifié ses frappes sur l’Ukraine à l’arrivée de l’hiver, près de cinq ans après le déclenchement de son invasion de grande ampleur, ravageant des infrastructures énergétiques déjà à bout à travers le pays."
+        }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Présidentielle 2027 : un sondage donne Lisnard au second tour face à Le Pen",
+      "sujet": "Un premier sondage rebat les cartes à droite",
+      "text": "Un sondage **Ifop-Fiducial** pour *Le Figaro*, **LCI** et **Sud Radio**, publié mardi soir, place pour la première fois **David Lisnard**, maire de Cannes, en position de se qualifier pour le **second tour** de la présidentielle, **s'il était le candidat unique** de la droite et du centre. Il l'affronterait **Marine Le Pen** et recueillerait **47 %** des voix contre **53 %** pour la candidate du **Rassemblement national**, gagnante dans tous les cas testés. Lisnard dit vouloir « affronter » **Édouard Philippe** plutôt que gouverner avec lui.",
+      "why": "Un sondage mesure des **intentions de vote** à un instant donné, dans une hypothèse précise : ici, un **candidat unique** à droite. Ce n'est pas une prévision du résultat.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/elections/un-premier-sondage-donne-david-lisnard-au-second-tour-de-l-election-presidentielle-s-il-est-le-candidat-unique-de-la-droite-et-du-centre_8310714.html",
+          "titre": "Un sondage place pour la première fois David Lisnard en position de se qualifier au second tour de l'élection présidentielle, s'il est le candidat unique de la droite et du centre",
+          "extrait": "Dans ce sondage, le maire de Cannes est également le candidat qui se rapproche le plus de Marine Le Pen dans les intentions de vote au second tour, avec 47% des voix contre 53% pour la candidate du Rassemblement national"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-lisnard-seul-candidat-de-la-droite-et-du-centre-donne-au-second-tour-face-a-le-pen-decouvrez-le-sondage-du-figaro-20261201",
+          "titre": "Présidentielle 2027 : Lisnard seul candidat de la droite et du centre donné au second tour face à Le Pen… Découvrez le sondage du Figaro",
+          "extrait": "EXCLUSIF - Au second tour, le maire de Cannes recueillerait 47% contre 53% pour la candidate du Rassemblement national, révèle le baromètre Ifop-Fiducial pour Le Figaro, LCI et Sud Radio."
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/politique/4267226-20261202-direct-presidentielle-2027-sondage-donne-lisnard-second-tour-seul-droite-repas-polemique",
+          "titre": "EN DIRECT Présidentielle 2027 : Un sondage donne Lisnard au second tour, le doute s’insinue chez les soutiens de Philippe…",
+          "extrait": "Suivez avec nous les informations de ce mercredi 2 décembre concernant la campagne présidentielle 2027"
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Liban : l'ONU évoque de possibles crimes de guerre d'Israël et du Hezbollah",
+      "sujet": "Un rapport onusien met en cause les deux camps",
+      "text": "Le bureau des droits de l'homme de l'**ONU** estime qu'**Israël** et le **Hezbollah** ont pu commettre des **crimes de guerre** pendant leur conflit au **Liban**, selon la BBC. Le *New York Times* écrit qu'Israël a « probablement » commis de tels crimes, et que les deux camps ont pu agir de façon illégale. **Israël** rejette le rapport, qu'il juge partial : pour lui, le message de l'ONU est que « le terrorisme paie ».",
+      "why": "Le rapport parle de crimes **possibles** ou **probables** : ce n'est pas une condamnation. Seule une juridiction peut établir un **crime de guerre**.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o",
+          "titre": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+          "extrait": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”."
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+          "titre": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
+          "extrait": "A United Nations report suggests that in Israel’s conflict with the militant group Hezbollah, both sides may have acted unlawfully. Israel denounced the claims against it."
+        }
+      ]
     }
   ],
   "shorts": [
@@ -1128,6 +1203,91 @@ window.SCOOP_DAYS['2026-12-02'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « La Russie annonce avoir abattu 852 drones ukrainiens dans une vague d'attaques qui a fait trois morts » ?",
+          "c": [
+            "franceinfo",
+            "Libération",
+            "Euronews",
+            "Ouest-France"
+          ],
+          "a": 0,
+          "x": "Titre publié par franceinfo."
+        },
+        {
+          "t": "vf",
+          "q": "Selon le rapport de l'ONU sur le Liban, Israël et le Hezbollah ont pu commettre des crimes de guerre : Israël rejette ce rapport, qu'il juge partial.",
+          "a": true,
+          "x": "Le texte parle de crimes possibles ; Israël rejette le rapport et le juge partial."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par franceinfo : « La Russie annonce avoir abattu _____ drones ukrainiens dans une vague d'attaques qui a fait trois morts »",
+          "a": [
+            "852"
+          ],
+          "x": "Titre exact : « La Russie annonce avoir abattu 852 drones ukrainiens dans une vague d'attaques qui a fait trois morts »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Présidentielle 2027 : Lisnard seul candidat de la droite et du centre donné au second tour face à Le Pen… Découvrez le sondage du Figaro » ?",
+          "c": [
+            "Le Figaro",
+            "Libération",
+            "Le Temps",
+            "RFI"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Figaro."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par BBC News : « UN says Israel and Hezbollah may have committed _____ in Lebanon conflict »",
+          "a": [
+            "war crimes"
+          ],
+          "x": "Titre exact : « UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict »"
+        },
+        {
+          "t": "match",
+          "q": "Associe chaque titre à la rédaction qui l'a publié",
+          "pairs": [
+            [
+              "La Russie annonce avoir abattu 852 drones ukrainiens dans une vague",
+              "franceinfo"
+            ],
+            [
+              "Présidentielle 2027 : Lisnard seul candidat de la droite et du centre donné",
+              "Le Figaro"
+            ],
+            [
+              "UN says Israel and Hezbollah may have committed war crimes in Lebanon",
+              "BBC News"
+            ]
+          ],
+          "x": "Chaque titre est cité tel qu'il a été publié."
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Présidentielle 2027 : Lisnard seul candidat de la droite et du centre donné au second tour face à Le Pen… Découvrez le sondage du Figaro\n\nLe Figaro : « EXCLUSIF - Au second tour, le maire de Cannes recueillerait 47% contre 53% pour la candidate du Rassemblement national, révèle le baromètre Ifop-Fiducial pour Le Figaro, LCI et Sud Radio. » franceinfo : « Dans ce sondage, le maire de Cannes est également le candidat qui se rapproche le plus de Marine Le Pen dans les intentions de vote au second tour, avec 47% des voix contre 53% pour la candidate du Rassemblement national » Information également rapportée par 20 Minutes.",
+          "model": "**Chapô publié par Le Figaro :** EXCLUSIF - Au second tour, le maire de Cannes recueillerait 47% contre 53% pour la candidate du Rassemblement national, révèle le baromètre Ifop-Fiducial pour Le Figaro, LCI et Sud Radio.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1137,6 +1297,14 @@ window.SCOOP_DAYS['2026-12-02'] = {
         10,
         11,
         12
+      ]
+    },
+    {
+      "at": "11:00",
+      "stories": [
+        13,
+        14,
+        15
       ]
     }
   ]
