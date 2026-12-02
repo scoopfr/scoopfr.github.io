@@ -563,6 +563,39 @@ window.SCOOP_DAYS['2026-12-02'] = {
           "extrait": "Selon notre envoyée spéciale, les vitres de l’ambassade ont été brisées, et un morceau de drone gît devant un bout du mur de Berlin, rapporté d’Allemagne."
         }
       ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Macron dans « Time » : il battrait « probablement » Le Pen et se dit prêt à se représenter en 2032",
+      "sujet": "Un entretien du président relance le débat sur son avenir politique",
+      "text": "Dans un entretien accordé au magazine américain **Time**, publié mercredi 2 décembre, **Emmanuel Macron** revient sur son héritage politique. Selon *franceinfo*, le président estime qu'il battrait « **probablement** » la candidate du RN, **Marine Le Pen**, s'il pouvait briguer un **troisième mandat consécutif**. Selon *Euronews*, la Constitution lui interdit de se présenter au printemps **2027**, mais cette règle ne vise que les mandats **successifs** : il se dit prêt à briguer un nouveau mandat en **2032**. Marine Le Pen y voit « une drôle d'arrogance ».",
+      "why": "La Constitution limite le nombre de mandats **consécutifs** du président de la République : un ancien président peut donc, en théorie, se représenter plus tard, après une pause.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html",
+          "titre": "Présidentielle 2027 : \"C'est une drôle d'arrogance pour Emmanuel Macron de penser qu'il serait probablement réélu s'il pouvait se représenter\", estime Marine Le Pen",
+          "extrait": "Dans une interview au \"Time\", le président a estimé qu'il battrait \"probablement\" la candidate du RN s'il pouvait briguer un troisième mandat consécutif."
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/02/emmanuel-macron-se-dit-pret-a-briguer-un-nouveau-mandat-en-2032",
+          "titre": "Emmanuel Macron se dit prêt à briguer un nouveau mandat en 2032",
+          "extrait": "Selon la constitution française, Emmanuel Macron ne peut pas se présenter pour un troisième mandat consécutif au printemps 2027, mais cette règle ne vise que les mandats successifs."
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-emmanuel-macron-assure-qu-il-pourrait-a-nouveau-battre-marine-le-pen-s-il-pouvait-se-representer-20261202",
+          "titre": "Présidentielle 2027 : Emmanuel Macron assure qu’il pourrait à nouveau battre Marine Le Pen s’il pouvait se représenter",
+          "extrait": "Dans un entretien fleuve accordé au magazine Time publié ce mercredi 2 décembre, le président revient sur son héritage politique."
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/politique/4267226-20261202-direct-presidentielle-2027-sondage-donne-lisnard-second-tour-seul-droite-repas-polemique",
+          "titre": "EN DIRECT Présidentielle 2027 : Macron est certain qu'il battrait Le Pen s'il pouvait se représenter, le camp de Philippe en plein doute…",
+          "extrait": "Suivez avec nous les informations de ce mercredi 2 décembre concernant la campagne présidentielle 2027"
+        }
+      ]
     }
   ],
   "shorts": [
@@ -1459,6 +1492,31 @@ window.SCOOP_DAYS['2026-12-02'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {"t": "qcm", "q": "Dans quel magazine américain Emmanuel Macron a-t-il donné un long entretien, publié le 2 décembre ?", "c": ["Time", "Newsweek", "Forbes", "The Economist"], "a": 0, "x": "Le Figaro : « un entretien fleuve accordé au magazine Time publié ce mercredi 2 décembre »."},
+        {"t": "vf", "q": "Selon Euronews, la Constitution française interdit à Emmanuel Macron de se présenter pour un troisième mandat consécutif au printemps 2027.", "a": true, "x": "Euronews : « Emmanuel Macron ne peut pas se présenter pour un troisième mandat consécutif au printemps 2027 »."},
+        {"t": "qcm", "q": "En quelle année Emmanuel Macron se dit-il prêt à briguer un nouveau mandat, selon Euronews ?", "c": ["2032", "2029", "2037", "2030"], "a": 0, "x": "Titre d'Euronews : « Emmanuel Macron se dit prêt à briguer un nouveau mandat en 2032 »."},
+        {"t": "input", "q": "Complète la citation de Marine Le Pen publiée par franceinfo : « C'est une drôle d'_____ pour Emmanuel Macron de penser qu'il serait probablement réélu »", "a": ["arrogance"], "x": "Titre exact de franceinfo : « C'est une drôle d'arrogance pour Emmanuel Macron de penser qu'il serait probablement réélu s'il pouvait se représenter »."},
+        {"t": "vf", "q": "Selon Euronews, la règle de la Constitution ne vise que les mandats successifs.", "a": true, "x": "Euronews : « cette règle ne vise que les mandats successifs »."},
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Macron dans « Time » : il battrait « probablement » Le Pen et se dit prêt à se représenter en 2032\n\nLe Figaro : « Dans un entretien fleuve accordé au magazine Time publié ce mercredi 2 décembre, le président revient sur son héritage politique. » franceinfo : « Dans une interview au \"Time\", le président a estimé qu'il battrait \"probablement\" la candidate du RN s'il pouvait briguer un troisième mandat consécutif. » Euronews : « Selon la constitution française, Emmanuel Macron ne peut pas se présenter pour un troisième mandat consécutif au printemps 2027, mais cette règle ne vise que les mandats successifs. »",
+          "model": "Dans un entretien au magazine Time publié mercredi 2 décembre, Emmanuel Macron estime qu'il battrait « probablement » Marine Le Pen s'il pouvait se représenter. Il se dit aussi prêt à briguer un nouveau mandat en 2032.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1484,6 +1542,7 @@ window.SCOOP_DAYS['2026-12-02'] = {
         16
       ]
     },
-    {"at": "18:00", "stories": [17, 18]}
+    {"at": "18:00", "stories": [17, 18]},
+    {"at": "21:00", "stories": [19]}
   ]
 };
