@@ -1,0 +1,873 @@
+/* Scoop — édition du 2026-12-02 (actualité du mardi 1er décembre 2026) */
+window.SCOOP_DAYS = window.SCOOP_DAYS || {};
+window.SCOOP_DAYS['2026-12-02'] = {
+  "date": "2026-12-02",
+  "title": "Buffett meurt à 96 ans, Nvidia sous le feu du Congrès, Eisenkot vise le pouvoir",
+  "intro": "Le Congrès américain auditionne à huis clos le patron de Nvidia, tandis que l'investisseur Warren Buffett meurt à 96 ans. En France, Sébastien Lecornu n'exclut pas le 49.3 pour faire adopter le budget avant Noël.",
+  "word": {
+    "term": "Huis clos",
+    "def": "Une séance ou une audience tenue à huis clos se déroule sans public ni presse, seuls les participants étant admis. Le contenu n'est connu que par les comptes rendus et les déclarations des participants. L'audition de **Jensen Huang** devant le Congrès américain s'est tenue ainsi."
+  },
+  "glossary": [
+    {
+      "term": "Juridiction d'exception",
+      "def": "Juridiction spéciale, distincte des tribunaux ordinaires, compétente pour certaines affaires seulement. Son recours est souvent débattu parce qu'elle déroge au droit commun.",
+      "cat": "Justice",
+      "aliases": [
+        "Juridiction d'exception",
+        "juridiction d’exception"
+      ]
+    },
+    {
+      "term": "Conglomérat",
+      "def": "Groupe d'entreprises actives dans des secteurs très différents, réunies sous une même direction ou une même société mère, souvent une holding.",
+      "cat": "Économie",
+      "aliases": [
+        "Conglomérat",
+        "conglomérats"
+      ]
+    },
+    {
+      "term": "El Niño",
+      "def": "Phénomène climatique naturel lié au réchauffement des eaux du Pacifique, qui modifie les pluies et les températures dans de nombreuses régions du monde.",
+      "cat": "Climat",
+      "aliases": [
+        "El Niño",
+        "El Nino"
+      ]
+    }
+  ],
+  "tagColors": {
+    "Politique": "#3A86FF",
+    "Climat": "#2B9348",
+    "Monde": "#0FA3B1",
+    "Économie": "#F4A261",
+    "Médias": "#E63946",
+    "Justice": "#8E44AD",
+    "Europe": "#4361EE",
+    "Société": "#D6336C",
+    "Culture": "#FB8500",
+    "Sport": "#06A77D",
+    "Sciences": "#7B2CBF"
+  },
+  "stories": [
+    {
+      "tag": "Économie",
+      "title": "Nvidia : Jensen Huang auditionné à huis clos par le Congrès américain",
+      "sujet": "Le patron d'un géant des puces face aux élus à Washington",
+      "text": "Le PDG de **Nvidia**, **Jensen Huang**, a été entendu à **huis clos** mardi 1er décembre par deux commissions de la Chambre des représentants, lors d'une séance de **11 heures** selon Al Jazeera. Il a assuré n'avoir transmis aucune information « sensible ou confidentielle » à sa maîtresse, **Alice Huang**, fondatrice de **Megaspeed**, soupçonnée d'espionnage au profit de la Chine. Des poids lourds du Congrès l'ont jugé « très naïf » et peu transparent, et un haut responsable démocrate a accusé la Maison Blanche d'une possible dissimulation, tandis que **Donald Trump** continue d'afficher son soutien au patron. Jensen Huang avait été réinstallé à son poste sous la pression de Donald Trump le 23 novembre.",
+      "why": "Une audition à **huis clos** se tient sans public ni presse : les journalistes n'en connaissent le contenu que par les déclarations des élus et des témoins, ce qui impose de recouper plusieurs sources. L'affaire illustre la guerre technologique entre les États-Unis et la Chine, autour des règles américaines d'exportation des puces.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/02/auditionne-a-huis-clos-par-le-congres-le-pdg-de-nvidia-jensen-huang-dement-avoir-viole-les-regles-americaines-d-exportation-sans-convaincre_6817483_3210.html", titre: 'Auditionné à huis clos par le Congrès, le PDG de Nvidia, Jensen Huang, dément avoir violé les règles américaines d’exportation, sans convaincre', extrait: 'Réinstallé à son poste sous la pression de Donald Trump le 23 novembre, le patron fondateur du géant des microprocesseurs a été longuement entendu, mardi, par deux commissions de la Chambre des représentants.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/internet/nvidia/il-y-a-un-aveuglement-tres-volontaire-le-patron-de-nvidia-jensen-huang-juge-tres-naif-face-a-la-chine-apres-son-audition-devant-le-congres-americain_8310504.html#xtor=RSS-3-[lestitres]", titre: '"Il y a un aveuglement très volontaire" : le patron de Nvidia Jensen Huang jugé "très naïf" face à la Chine, après son audition devant le Congrès américain', extrait: 'Le PDG de ce géant de l\'intelligence artificielle a assuré n\'avoir jamais communiqué à sa maîtresse des informations "sensibles ou confidentielles" sur son entreprise "ou quoi que ce soit d\'autre".' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261202-audition-jensen-huang-congres-patron-de-nvidia-juge-tres-naif-peu-transparent", titre: 'Audition de Jensen Huang au Congrès : le patron de Nvidia jugé "très naïf" et peu transparent', extrait: 'Des poids lourds du Congrès ont fait part de leurs impressions, mardi soir, à l\'issue de l\'audition à huis-clos du patron de Nvidia au Capitole. Le président de la commission des Affaires étrangères de la Chambre des représentants, Brian Ma...' },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/tres-naif-aveuglement-tres-volontaire-le-patron-de-nvidia-sous-le-feu-des-critiques-au-congres-americain-20261202"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss", titre: 'Jensen Huang tells US Congress he doesn\'t believe he gave sensitive information to alleged China spy', extrait: 'The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.' },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/us-lawmakers-react-to-jensen-huang-closed-door-testimony?traffic_source=rss", titre: 'US lawmakers react to Jensen Huang closed-door testimony', extrait: 'Nvidia CEO Jensen Huang has been grilled by US lawmakers in an 11-hour long closed-door session on Capitol Hill.' }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Budget 2027 : Lecornu n'exclut pas le 49.3 pour l'adopter avant Noël",
+      "sujet": "Le Premier ministre face au calendrier budgétaire de fin d'année",
+      "text": "Le Premier ministre **Sébastien Lecornu** veut un budget « dans les temps, **avant Noël** », conforme à l'objectif de ramener le déficit public à **5 %** en 2027. Il n'exclut pas de recourir à l'**article 49.3** : il doit évoquer mercredi 2 décembre, en **Conseil des ministres**, « la perspective d'engager la responsabilité du gouvernement » pour faire adopter les budgets de l'État et de la Sécurité sociale. Dans un entretien au Figaro, il prévient que « l'absence de budget provoquerait un désordre absolu » et que, « si tout le monde joue l'irresponsabilité, il y aura un drame ».",
+      "why": "Le **49.3** (article 49, alinéa 3 de la Constitution) permet au gouvernement d'engager sa responsabilité sur un texte : celui-ci est adopté sans vote, sauf si une **motion de censure** est votée. Le budget de l'État est le projet de loi de finances (PLF), celui de la Sécurité sociale le PLFSS.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/02/sebastien-lecornu-pret-a-recourir-au-49-3-pour-faire-passer-les-budgets-de-l-etat-et-de-la-securite-sociale_6817375_823448.html", titre: 'Sébastien Lecornu prêt à recourir au 49.3 pour faire passer les budgets de l’Etat et de la Sécurité sociale', extrait: 'Le premier ministre répète vouloir un budget « dans les temps, avant Noël », conforme à l’objectif que s’est fixé le gouvernement de ramener le déficit public à 5 % en 2027, malgré un contexte économique dégradé.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html#xtor=RSS-3-[lestitres]", titre: 'Sébastien Lecornu souhaite une adoption du budget 2027 "avant Noël" et affirme ne pas exclure le recours au 49.3', extrait: 'Le Premier ministre évoquera lors du Conseil des ministres, mercredi, "la perspective d\'engager la responsabilité du gouvernement" pour adopter le budget 2027.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/politique/sebastien-lecornu-au-figaro-l-absence-de-budget-provoquerait-un-desordre-absolu-une-dinguerie-20261201", titre: 'Sébastien Lecornu au Figaro : « L’absence de budget provoquerait un désordre absolu, une dinguerie »', extrait: 'ENTRETIEN EXCLUSIF - Le premier ministre met en garde les oppositions alors que l’examen du budget 2027 entre dans sa dernière phase. « Si tout le monde joue l’irresponsabilité, il y aura un drame », avertit-il.' }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Essais nucléaires : le Parlement élargit l'indemnisation des victimes",
+      "sujet": "Un texte sur les victimes d'anciens essais, adopté malgré les réserves du gouvernement",
+      "text": "Le Parlement a **définitivement adopté** mardi 1er décembre une proposition de loi qui élargit l'**indemnisation** des victimes des **essais nucléaires français** en **Polynésie** et en **Algérie**. Les députés l'ont voté à l'**unanimité**, selon Le Monde, malgré l'opposition du gouvernement. Le texte facilite la reconnaissance de l'exposition aux rayonnements et améliore le dédommagement des personnes exposées aux retombées radioactives. Selon Mediapart, **tous les amendements du gouvernement ont été rejetés**.",
+      "why": "Une **proposition de loi** émane des parlementaires, un projet de loi du gouvernement. Le texte est « définitivement » adopté quand l'Assemblée nationale et le Sénat se sont accordés sur la même version : ici, les députés ont écarté tous les amendements du gouvernement.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/outre-mer/article/2026/12/01/polynesie-francaise-malgre-l-opposition-du-gouvernement-l-assemblee-nationale-adopte-definitivement-l-elargissement-de-l-indemnisation-des-victimes-des-essais-nucleaires_6817290_1840826.html", titre: 'Polynésie française : malgré l’opposition du gouvernement, l’Assemblée nationale adopte définitivement l’élargissement de l’indemnisation des victimes des essais nucléaires', extrait: 'Les députés ont voté à l’unanimité, mardi, en faveur de la proposition de loi visant à reconnaître les personnes exposées aux retombées radioactives et à améliorer leur dédommagement. La ministre des armées, Catherine Vautrin, a pointé le c...' },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/actualite-france/le-parlement-adopte-definitivement-un-texte-renforcant-l-indemnisation-des-victimes-des-essais-nucleaires-20261202"
+        },
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/ecologie/011226/l-assemblee-enterine-l-indemnisation-des-victimes-de-tirs-nucleaires-et-ignore-les-reticences-du-gouvern", titre: 'L’Assemblée entérine l’indemnisation des victimes de tirs nucléaires et ignore les réticences du gouvernement', extrait: 'La proposition de loi sur l’indemnisation des victimes des «essais» nucléaires en Algérie et dans le Pacifique a été définitivement adoptée par les députés. Tous les amendements du gouvernement ont été rejetés.' }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Nucléaire : Macron va annoncer huit nouveaux réacteurs « dans quelques jours »",
+      "sujet": "Le chef de l'État prépare une annonce sur l'avenir du parc électrique français",
+      "text": "**Emmanuel Macron** va annoncer « dans quelques jours » la construction de **huit nouveaux réacteurs** nucléaires en France. Ils s'ajouteraient aux **six EPR2** annoncés en 2022, dont le coût est estimé à plus de **70 milliards d'euros** et dont les deux premiers doivent entrer en service en **2038**. Selon l'AFP, le chef de l'État entend faire de l'électricité nucléaire un **atout de la France dans la course à l'intelligence artificielle**.",
+      "why": "Les centres de données qui font tourner l'intelligence artificielle consomment beaucoup d'électricité : l'énergie devient un enjeu de souveraineté industrielle. Les EPR2 sont des réacteurs de nouvelle génération, dont la construction s'étale sur de longues années.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/emmanuel-macron-va-annoncer-dans-quelques-jours-la-construction-de-huit-nouveaux-reacteurs-nucleaires-en-france_8310525.html#xtor=RSS-3-[lestitres]", titre: 'Emmanuel Macron va annoncer "dans quelques jours" la construction de huit nouveaux réacteurs nucléaires en France', extrait: 'En 2022, le chef de l\'Etat avait annoncé la construction de six réacteurs de nouvelle génération EPR2, dont le coût est estimé à plus de 70 milliards d\'euros et dont les deux premiers doivent entrer en service en 2038.' },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/societes/nucleaire-emmanuel-macron-va-annoncer-huit-nouveaux-reacteurs-dans-quelques-jours-20261202"
+        }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Mort de Warren Buffett, l'« Oracle d'Omaha » de la finance",
+      "sujet": "Disparition d'une figure du capitalisme américain",
+      "text": "L'investisseur américain **Warren Buffett** est mort mardi 1er décembre à **96 ans**, a annoncé son entreprise **Berkshire Hathaway**. Surnommé l'« **Oracle d'Omaha** », il était la **7ᵉ fortune mondiale** selon Forbes et un grand donateur philanthrope. Les rédactions divergent sur la valorisation de Berkshire Hathaway : environ **1 000** milliards de dollars pour Euronews, **1,1 millier** de milliards pour France 24 English et **1 250** milliards pour Le Figaro. Des figures de la tech et de la finance, dont **Bill Gates** et **Tim Cook**, ont salué sa mémoire.",
+      "why": "Berkshire Hathaway est un **conglomérat** : une holding qui détient des participations dans de nombreuses entreprises. Quand les chiffres divergent d'une rédaction à l'autre, le journaliste donne une fourchette ou cite sa source plutôt que de trancher au hasard. Le recoupement suit un ordre : repérer l'information dans un premier média, chercher une deuxième rédaction qui la confirme, comparer les faits et les chiffres entre les sources, puis citer les sources dans l'article.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/02/warren-buffett-le-grand-oracle-de-la-finance-est-mort_6817310_3382.html", titre: 'Warren Buffett, le grand oracle de la finance, est mort', extrait: 'L’homme d’affaires, investisseur de génie, grand donateur à des œuvres philanthropiques, dont le parcours reflète l’évolution du capitalisme américain depuis plus d’un demi-siècle, s’est éteint, mardi, à l’âge de 96 ans.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/usa/l-investisseur-americain-warren-buffett-l-un-des-hommes-les-plus-riches-de-la-planete-est-mort-a-l-age-de-96-ans_8310447.html#xtor=RSS-3-[lestitres]", titre: 'L\'investisseur américain Warren Buffett, l\'un des hommes les plus riches de la planète, est mort à l\'âge de 96 ans', extrait: 'Gourou du capitalisme moderne, Warren Buffett était suivi par des millions d\'investisseurs à travers le monde, attentifs à ses lettres annuelles et à ses conseils d\'investissement sur le long terme.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261201-fortune-etats-unis-milliardaire-americain-warren-buffett-mort-berkshire-hathaway", titre: 'Le milliardaire américain Warren Buffett, grand oracle de la finance, est mort', extrait: 'Septième fortune mondiale selon Forbes, Warren Buffett "s\'est éteint paisiblement" mardi à l\'âge de 96 ans, selon un communiqué de son entreprise Berkshire Hathaway. Réputé pour ses investissements fructueux, il avait quitté ses fonctions d...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261201-%C3%A9tats-unis-mort-de-l-investisseur-warren-buffett-l-un-des-hommes-les-plus-riches-du-monde", titre: 'États-Unis: mort de l\'investisseur Warren Buffett, l\'un des hommes les plus riches du monde', extrait: 'L\'Américain Warren Buffett, géant de l\'investissement devenu l\'un des hommes les plus riches du monde, est mort mardi à 96 ans, a annoncé son entreprise Berkshire Hathaway dans un communiqué. Aujourd\'hui 7e fortune mondiale selon Forbes, ce...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/flash-eco/le-plus-grand-investisseur-de-tous-les-temps-unique-en-son-genre-les-hommages-affluent-apres-la-mort-de-warren-buffett-20261202", titre: '«Le plus grand investisseur de tous les temps», «unique en son genre»… Les hommages affluent après la mort de Warren Buffett', extrait: 'Décédé mardi à l’âge de 96 ans, le milliardaire américain avait fait de Berkshire Hathaway un empire financier valorisé à quelque 1250 milliards de dollars. De Bill Gates à Tim Cook, les grandes figures de la tech et de la finance ont salué...' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/02/warren-buffett-geant-de-linvestissement-et-philanthrope-est-mort-a-96-ans", titre: 'Warren Buffett, géant de l\'investissement et philanthrope, est mort à 96 ans', extrait: 'Connu sous le surnom de "Oracle d\'Omaha", Warren Buffett a consacré plus de six décennies à bâtir Berkshire Hathaway, devenu un conglomérat valorisé autour de 1 000 milliards de dollars. Mardi, Forbes estimait sa fortune personnelle à 157,5...' },
+        {
+          "name": "France 24 English",
+          "url": "https://www.france24.com/en/americas/20261201-warren-buffett-legendary-investor-and-former-berkshire-hathaway-ceo-dies-at-96", titre: 'Warren Buffett, legendary investor and former Berkshire Hathaway CEO, dies at 96', extrait: 'Warren Buffett, the billionaire investor who transformed Berkshire Hathaway from a struggling textile company into a $1.1 trillion conglomerate, has died aged 96, the company said on Tuesday. Known as the “Oracle of Omaha”, Buffett champion...' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Israël : Eisenkot annonce des accords pour former un gouvernement sans Netanyahou",
+      "sujet": "L'opposition israélienne tente de bâtir une nouvelle coalition",
+      "text": "L'ancien chef d'état-major **Gadi Eisenkot**, chef de l'opposition, a scellé mardi 1er décembre un accord avec deux anciens premiers ministres, **Naftali Bennett** et **Yaïr Lapid**, pour former un gouvernement sans **Benyamin Netanyahou**. Faute de majorité, il dépend du soutien des **partis arabes**. Quelques milliers de personnes ont manifesté devant la **Knesset** contre un gouvernement qui s'appuierait sur les partis arabes et exclurait le **Likoud**. Selon le New York Times, un vote et un transfert du pouvoir pourraient intervenir dans quelques jours. Donald Trump affirme être sur la « même longueur d'onde » qu'Eisenkot au sujet de l'Iran.",
+      "why": "Dans un régime parlementaire, un gouvernement doit disposer d'une majorité à la **Knesset**, le Parlement israélien. Faute de majorité propre, un chef de coalition dépend de partenaires : c'est ce qui rend l'accord fragile et contesté.",
+      "sources": [
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/international/011226/en-israel-gadi-eisenkot-aux-portes-du-pouvoir", titre: 'En Israël, Gadi Eisenkot aux portes du pouvoir', extrait: 'Ancien chef d’état-major de l’armée israélienne, Gadi Eisenkot a scellé, mardi 1er décembre, un accord avec deux anciens premiers ministres, Naftali Bennett et Yaïr Lapid. Mais faute de majorité, il dépend du soutien des partis arabes pour ...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261201-isra%C3%ABl-manifestation-devant-la-knesset-contre-la-formation-du-gouvernement-d-eisenkot-sans-le-likoud", titre: 'Israël: manifestation devant la Knesset contre la formation du gouvernement d\'Eisenkot sans le Likoud', extrait: 'Quelques milliers de manifestants se sont rassemblés devant la Knesset mardi 1ᵉʳ décembre contre la formation d’un gouvernement qui s’appuierait sur les partis arabes pour obtenir son soutien et exclurait le Likoud du Premier ministre intér...' },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html", titre: 'Israel’s Eisenkot Poised to Form New Government Without Netanyahu', extrait: 'Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.' },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/international/israel-donald-trump-affirme-etre-sur-la-meme-longueur-d-onde-que-gadi-eisenkot-au-sujet-de-l-iran-20261202"
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Cisjordanie : des sites chrétiens attaqués par des colons israéliens",
+      "sujet": "Des attaques contre des lieux de culte suscitent de vives réactions internationales",
+      "text": "Dans la nuit du 1er décembre, des **colons israéliens** ont attaqué des sites chrétiens de **Cisjordanie** : selon Courrier international, une église et la voiture d'un prêtre ont été incendiées et un monastère a été profané. Le bilan varie selon les rédactions : la BBC et le New York Times parlent de **deux églises** visées, Radio-Canada de **trois sites chrétiens**. Selon la BBC, les assaillants ont laissé le graffiti « holy war » (« guerre sainte »). L'ambassadeur américain a évoqué des « terroristes israéliens » et demandé qu'ils soient arrêtés ; même le gouvernement israélien s'est indigné. La communauté chrétienne palestinienne compte **45 000 fidèles** en Cisjordanie et à Jérusalem-Est.",
+      "why": "Quand les bilans divergent (deux églises ou trois sites), le journaliste le signale au lecteur et attribue chaque chiffre à sa source. Ces attaques s'inscrivent dans les violences de colons en Cisjordanie, qui provoquent régulièrement des réactions diplomatiques.",
+      "sources": [
+        {
+          "name": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/des-eglises-de-cisjordanie-attaquees-par-des-colons-meme-le-gouvernement-israelien-s-indigne_292108", titre: 'Des églises de Cisjordanie attaquées par des colons, même le gouvernement israélien s’indigne', extrait: 'Une église et la voiture d’un prêtre incendiées, un monastère profané : survenues dans la nuit du 1ᵉʳ décembre, ces attaques ont suscité de fortes réactions de la communauté internationale, notamment des États-Unis, que les colons n’ont pas...' },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2304324/cisjordanie-attaques-colons-israeliens-sites-chretiens", titre: 'Cisjordanie : tollé après des attaques de colons israéliens contre trois sites chrétiens', extrait: 'La communauté chrétienne palestinienne compte 45 000 fidèles en Cisjordanie et à Jérusalem-Est.' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss", titre: 'Israeli extremists set fire to West Bank churches as US envoy condemns \'disgusting acts\'', extrait: 'Two churches are damaged, one heavily, with attackers leaving graffiti saying "holy war".' },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html", titre: 'Israeli Extremists Attack 2 Churches in West Bank', extrait: 'The buildings were vandalized and set on fire, local officials said. The U.S. ambassador said “Israeli terrorists” were behind the attacks, and called on Israel to arrest the perpetrators.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Liban : l'affaire des explosifs du Hezbollah renvoyée devant le Conseil de justice",
+      "sujet": "Un bras de fer s'engage entre le gouvernement libanais et un mouvement pro-iranien",
+      "text": "Le gouvernement libanais a décidé mardi 1er décembre de renvoyer l'affaire des explosifs dits de **Dahr el-Baïdar**, saisis début octobre, devant le **Conseil de justice**, une **juridiction d'exception**. Cinq membres du **Hezbollah** arrêtés sont concernés ; Le Monde évoque la saisie d'une demi-tonne d'explosifs. Le Hezbollah a condamné la décision, et des centaines de ses partisans ont manifesté et bloqué des routes autour de **Beyrouth**. L'armée a indiqué qu'un soldat avait été heurté par une voiture.",
+      "why": "Une **juridiction d'exception** est une juridiction spéciale, distincte des tribunaux ordinaires, compétente pour certaines affaires seulement. Recourir à elle rend la décision plus politique et explique la colère du Hezbollah, qui y voit une pression sur le mouvement.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/02/au-liban-les-tensions-s-accentuent-apres-la-decision-du-gouvernement-de-porter-l-affaire-des-explosifs-du-hezbollah-devant-une-justice-d-exception_6817475_3210.html", titre: 'Au Liban, les tensions s’accentuent après la décision du gouvernement de porter l’affaire des explosifs du Hezbollah devant une justice d’exception', extrait: 'Des partisans du groupe pro-iranien ont manifesté et bloqué des routes pour protester contre la décision de porter devant le Conseil de justice les personnes arrêtées après la saisie d’une demi-tonne d’explosifs appartenant au Hezbollah, en...' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/moyen-orient/20261201-le-liban-durcit-sa-position-sur-le-hezbollah-ses-partisans-bloquent-les-routes-%C3%A0-beyrouth", titre: 'Le Liban durcit sa position sur le Hezbollah dont les partisans bloquent des routes à Beyrouth', extrait: 'Le gouvernement libanais a intensifié mardi sa pression sur le Hezbollah, en annonçant le renvoi de l\'affaire des explosifs dits de Dahr el-Baïdar (saisis début octobre) devant le Conseil de justice. Une décision condamnée par le Hezbollah,...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261201-liban-frictions-entre-le-hezbollah-et-le-pouvoir-apr%C3%A8s-l-envoi-de-cinq-membres-devant-la-cour-de-justice", titre: 'Liban: heurts entre le Hezbollah et le pouvoir après l\'envoi de cinq membres devant la Cour de justice', extrait: 'À Beyrouth, des centaines de partisans du Hezbollah se sont rassemblés à la lisière de la banlieue sud pour protester contre l’arrestation de cinq membres du parti qui ont été déférés devant une juridiction d’exception. Après plusieurs heur...' }
+      ]
+    },
+    {
+      "tag": "Europe",
+      "title": "L'Estonie ferme ses postes-frontières avec la Russie pour au moins six mois",
+      "sujet": "Un pays balte prend une mesure radicale à sa frontière orientale",
+      "text": "L'**Estonie** a fermé lundi 30 novembre l'ensemble de ses **postes-frontières** avec la Russie pour **au moins six mois**, en invoquant la sécurité nationale. Euronews évoque une réponse à des actes de **sabotage** visant son industrie de défense, que France 24 English qualifie d'« allégués ». La mesure supprime l'un des rares passages terrestres entre l'**Union européenne** et la Russie pendant la guerre en Ukraine. L'Estonie est membre de l'**OTAN** et de l'UE, et des centaines de camions se sont retrouvés bloqués à la frontière entre la Lettonie et la Russie.",
+      "why": "Les sabotages sont ici **allégués** : tant qu'ils ne sont pas établis, la presse les attribue à ceux qui les affirment. La décision s'inscrit dans les tensions entre la Russie et les pays de l'OTAN voisins depuis le début de la guerre en Ukraine.",
+      "sources": [
+        {
+          "name": "France 24 English",
+          "url": "https://www.france24.com/en/estonia-shuts-russia-border-over-ukraine-war-alleged-sabotage", titre: 'Estonia shuts Russia border over Ukraine war, alleged sabotage', extrait: 'Estonia on Monday shut its border crossings with Russia for at least six months, citing national security reasons, closing one of the few land links between the EU and Russia during the Ukraine war. NATO and EU member Estonia is a staunch c...' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/01/des-centaines-de-camions-bloques-a-la-frontiere-entre-la-lettonie-et-la-russie"
+        }
+      ]
+    },
+    {
+      "tag": "Climat",
+      "title": "Californie : alerte maximale à Los Angeles face aux inondations",
+      "sujet": "Des pluies diluviennes déclenchent des évacuations dans une grande métropole américaine",
+      "text": "Des pluies diluviennes s'abattent depuis mardi 1er décembre sur le sud de la **Californie**. Selon France 24, 20 cm de pluie sont tombés en quelques heures dans le comté de **Ventura**. Les services météo de **Los Angeles** ont mis en garde contre des inondations « potentiellement mortelles », et des centaines d'habitants font l'objet d'ordres ou d'avis d'évacuation. Selon Le Temps, un homme de 72 ans est présumé mort après qu'une coulée de débris s'est abattue sur sa maison. Ouest-France rappelle que la ville est déjà éprouvée par le phénomène climatique **El Niño** et par de violents incendies.",
+      "why": "**El Niño** est un phénomène climatique naturel lié au réchauffement des eaux du Pacifique, qui modifie les pluies à l'échelle mondiale. Les alertes officielles des services météo sont une source primaire à citer dans ce type de dépêche.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261201-etats-unis-los-angeles-californie-alerte-risques-inondations-potentiellement-mortelles-crues-tempete-el-nino-evacuation-intemperies", titre: 'États-Unis : Los Angeles en alerte face aux risques d\'inondations "potentiellement mortelles"', extrait: 'Des trombes d\'eau s\'abattent sur le sud de la Californie, depuis mardi. Les services météo de Los Angeles ont mis en garde contre des inondations "potentiellement mortelles", notamment sur les routes. Alors que certaines zones des comtés de...' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/monde/etats-unis/los-angeles/etats-unis-tempete-en-californie-los-angeles-en-alerte-maximale-face-aux-risques-dinondations-potentiellement-mortelles-746593fc-ee0e-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'États-Unis : tempête en Californie, Los Angeles en alerte maximale face aux risques d’inondations « potentiellement mortelles »', extrait: 'Des pluies diluviennes se sont abattues mardi sur le sud de la Californie, en particulier Los Angeles. La ville, déjà éprouvée par les effets du phénomène climatique El Niño et de violents incendies, traverse une tempête susceptible de prov...' },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2304395/alerte-los-angeles-inondations-el-nino", titre: 'Alerte maximale à Los Angeles face aux risques d’inondations « potentiellement mortelles »', extrait: 'Des centaines d\'habitants font l\'objet d\'ordres ou d\'avis d\'évacuation.' },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/monde/trombes-d-eau-en-californie-los-angeles-face-aux-risques-d-inondations-potentiellement-mortelles"
+        }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "id": "5SjgMidqiF4",
+      "source": "franceinfo",
+      "title": "Audition de Jensen Huang",
+      "tag": "Économie",
+      "story": 0
+    },
+    {
+      "id": "nmzVSSXRGL4",
+      "source": "Brut",
+      "title": "Une loi pour élargir l’indemnisation des victimes de l’exposition aux essais nucléaires français.",
+      "tag": "Politique",
+      "story": 2
+    },
+    {
+      "id": "KUdDR4UkqYI",
+      "source": "franceinfo",
+      "title": "Cisjordanie : des églises attaquées par des colons",
+      "tag": "Monde",
+      "story": 6
+    },
+    {
+      "id": "MLpAHlndmgk",
+      "source": "Le Monde",
+      "title": "Les premières images de la frontière estonienne, fermée face à la Russie",
+      "tag": "Europe",
+      "story": 8
+    },
+    {
+      "id": "CJJveQYfevY",
+      "source": "France 24",
+      "title": "Épidémie d'Ebola : un vaccin expérimental testé en RD Congo",
+      "tag": "Sciences"
+    },
+    {
+      "id": "Go-bZ60xSAk",
+      "source": "Brut",
+      "title": "Le député Steevy Gustave interpelle Laurent Nuñez sur les contrôles au faciès",
+      "tag": "Société"
+    },
+    {
+      "id": "Sc2PlpEK7yM",
+      "source": "RFI",
+      "title": "Guerre en Ukraine : pourquoi Pyongyang aurait-il suspendu son aide militaire à Moscou ?",
+      "tag": "Monde"
+    },
+    {
+      "id": "AA1ye0qQx1c",
+      "source": "euronews",
+      "title": "Christine Lagarde pressentie pour prendre la tête du Forum économique mondial",
+      "tag": "Économie"
+    },
+    {
+      "id": "fsnF23ZCvlo",
+      "source": "TF1 INFO",
+      "title": "L'appel de lycéens pour le droit de vote à seize ans",
+      "tag": "Société"
+    }
+  ],
+  "memo": [
+    "Le **49.3** engage la responsabilité du gouvernement : le texte est adopté sans vote sauf motion de censure ; Lecornu vise un budget **avant Noël** et un déficit de **5 %** en 2027.",
+    "Le Parlement a **définitivement adopté**, à l'unanimité des députés, l'élargissement de l'indemnisation des victimes des **essais nucléaires** en Polynésie et en Algérie.",
+    "Macron annoncera **huit nouveaux réacteurs**, en plus des **six EPR2** de 2022 (plus de 70 milliards d'euros, premiers en service en 2038).",
+    "**Warren Buffett**, « Oracle d'Omaha », est mort à **96 ans** ; les rédactions chiffrent Berkshire Hathaway entre 1 000 et 1 250 milliards de dollars.",
+    "L'**Estonie** a fermé ses postes-frontières avec la Russie pour **au moins six mois** ; le Liban renvoie l'affaire des explosifs du Hezbollah devant le **Conseil de justice**."
+  ],
+  "lessons": [
+    {
+      "title": "Le quiz de la une",
+      "icon": "☕",
+      "desc": "France",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Pourquoi Sébastien Lecornu n'exclut-il pas de recourir au 49.3 ?",
+          "c": [
+            "Pour faire adopter les budgets avant Noël",
+            "Pour dissoudre l'Assemblée nationale",
+            "Pour réviser la Constitution",
+            "Pour organiser un référendum"
+          ],
+          "a": 0,
+          "x": "Il veut un budget « dans les temps, avant Noël » et évoquera mercredi, en Conseil des ministres, la perspective d'engager la responsabilité du gouvernement.",
+          "qv": [
+            "Dans quel but le Premier ministre envisage-t-il d'engager la responsabilité du gouvernement sur les budgets ?",
+            "Qu'espère obtenir Sébastien Lecornu s'il utilise le 49.3 sur les budgets de l'État et de la Sécurité sociale ?",
+            "Quelle raison pousse le gouvernement à évoquer le 49.3 pour le budget 2027 ?",
+            "À quoi servirait, d'après Lecornu, un recours au 49.3 sur les budgets ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Le 49.3 permet au gouvernement d'adopter un texte sans vote, sauf si une motion de censure est votée.",
+          "a": true,
+          "x": "C'est le principe de l'article 49, alinéa 3 : le texte est adopté sans vote tant qu'aucune motion de censure n'est votée.",
+          "vv": [
+            {
+              "q": "Avec le 49.3, un texte est adopté sans vote tant qu'aucune motion de censure n'est votée.",
+              "a": true,
+              "x": "C'est le mécanisme décrit dans l'info sur le budget."
+            },
+            {
+              "q": "Le 49.3 oblige l'Assemblée nationale à voter le budget article par article.",
+              "a": false,
+              "x": "Au contraire : le texte est adopté sans vote, sauf motion de censure votée."
+            },
+            {
+              "q": "Lecornu envisage le 49.3 pour les budgets de l'État et de la Sécurité sociale.",
+              "a": true,
+              "x": "Le Monde parle bien des budgets de l'État et de la Sécurité sociale."
+            },
+            {
+              "q": "Le 49.3 ne peut pas s'appliquer au budget de la Sécurité sociale.",
+              "a": false,
+              "x": "Les deux budgets, celui de l'État et celui de la Sécurité sociale, sont concernés."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel objectif de déficit public le gouvernement s'est-il fixé pour 2027 ?",
+          "c": [
+            "5 %",
+            "3 %",
+            "7 %",
+            "1 %"
+          ],
+          "a": 0,
+          "x": "Selon Le Monde, le gouvernement veut ramener le déficit public à 5 % en 2027, malgré un contexte économique dégradé.",
+          "qv": [
+            "À combien le gouvernement veut-il ramener le déficit public en 2027 ?",
+            "Quel taux de déficit public vise le budget 2027 défendu par Sébastien Lecornu ?",
+            "Quelle part de déficit public le gouvernement veut-il atteindre en 2027 ?",
+            "Selon Le Monde, quel est l'objectif de déficit public pour 2027 ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Devant quelle instance Sébastien Lecornu évoquera-t-il mercredi la perspective d'engager la responsabilité du gouvernement ?",
+          "a": [
+            "Conseil des ministres",
+            "le Conseil des ministres",
+            "Un Conseil des ministres"
+          ],
+          "hint": "Quatre mots, réunion hebdomadaire du gouvernement.",
+          "x": "franceinfo : le Premier ministre l'évoquera lors du Conseil des ministres, mercredi 2 décembre.",
+          "qv": [
+            "Mercredi 2 décembre, dans quelle réunion le Premier ministre abordera-t-il le 49.3 ?",
+            "Quelle réunion gouvernementale doit traiter de la perspective d'engager la responsabilité du gouvernement ?",
+            "Dans quel cadre le 49.3 doit-il être discuté mercredi ?",
+            "Où Sébastien Lecornu doit-il parler du recours au 49.3 pour le budget 2027 ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Que prévoit la proposition de loi définitivement adoptée sur les essais nucléaires ?",
+          "c": [
+            "Elle élargit l'indemnisation des victimes",
+            "Elle interdit tout nouvel essai",
+            "Elle crée une taxe sur l'énergie nucléaire",
+            "Elle ferme des centrales"
+          ],
+          "a": 0,
+          "x": "Le texte facilite la reconnaissance de l'exposition aux rayonnements et améliore le dédommagement des victimes en Polynésie et en Algérie.",
+          "qv": [
+            "Quel est l'objet de la loi adoptée mardi sur les essais nucléaires français ?",
+            "Que change le texte voté par le Parlement pour les personnes exposées aux retombées radioactives ?",
+            "Qu'apporte la proposition de loi sur les essais nucléaires en Polynésie et en Algérie ?",
+            "Quelle mesure le Parlement a-t-il définitivement adoptée mardi 1er décembre sur les essais nucléaires ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Les députés ont adopté à l'unanimité le texte sur l'indemnisation des victimes des essais nucléaires.",
+          "a": true,
+          "x": "Selon Le Monde, le vote a eu lieu à l'unanimité, malgré l'opposition du gouvernement.",
+          "vv": [
+            {
+              "q": "Le gouvernement s'opposait au texte sur l'indemnisation des victimes des essais nucléaires.",
+              "a": true,
+              "x": "Le Monde parle d'une adoption « malgré l'opposition du gouvernement »."
+            },
+            {
+              "q": "Tous les amendements du gouvernement ont été adoptés par les députés.",
+              "a": false,
+              "x": "Selon Mediapart, ils ont tous été rejetés."
+            },
+            {
+              "q": "Tous les amendements du gouvernement ont été rejetés.",
+              "a": true,
+              "x": "C'est ce que rapporte Mediapart."
+            },
+            {
+              "q": "Le texte sur les essais nucléaires a été rejeté par les députés.",
+              "a": false,
+              "x": "Il a été définitivement adopté mardi 1er décembre."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Combien de nouveaux réacteurs Emmanuel Macron va-t-il annoncer « dans quelques jours » ?",
+          "c": [
+            "Huit",
+            "Six",
+            "Quatre",
+            "Douze"
+          ],
+          "a": 0,
+          "x": "Ils s'ajouteraient aux six EPR2 annoncés en 2022 : huit réacteurs supplémentaires.",
+          "qv": [
+            "Quel nombre de nouveaux réacteurs le chef de l'État s'apprête-t-il à annoncer ?",
+            "Les six EPR2 de 2022 seront complétés par combien de réacteurs ?",
+            "Combien de réacteurs nucléaires de plus Emmanuel Macron compte-t-il annoncer ?",
+            "Quel est le nombre de nouveaux réacteurs prévu par la prochaine annonce présidentielle ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi Emmanuel Macron veut-il miser sur l'électricité nucléaire, selon l'AFP ?",
+          "c": [
+            "Pour en faire un atout dans la course à l'intelligence artificielle",
+            "Pour supprimer les énergies renouvelables",
+            "Pour baisser le prix des carburants",
+            "Pour fermer les deux premiers EPR2"
+          ],
+          "a": 0,
+          "x": "L'IA et ses centres de données consomment beaucoup d'électricité : le nucléaire est présenté comme un atout français.",
+          "qv": [
+            "Quel avantage le chef de l'État voit-il dans les huit nouveaux réacteurs ?",
+            "À quelle course le nucléaire doit-il donner un atout à la France, selon l'AFP ?",
+            "Dans quel but Macron veut-il construire huit réacteurs supplémentaires ?",
+            "Quel enjeu justifie, selon l'AFP, l'annonce de nouveaux réacteurs ?"
+          ]
+        },
+        {
+          "t": "match",
+          "q": "Associe chaque personnalité ou lieu à son actualité",
+          "pairs": [
+            [
+              "Sébastien Lecornu",
+              "Budget 2027 et 49.3"
+            ],
+            [
+              "Emmanuel Macron",
+              "Huit nouveaux réacteurs"
+            ],
+            [
+              "Warren Buffett",
+              "Berkshire Hathaway"
+            ],
+            [
+              "Polynésie et Algérie",
+              "Essais nucléaires français"
+            ]
+          ],
+          "x": "Lecornu veut un budget avant Noël, Macron annoncera huit réacteurs, Buffett dirigeait Berkshire Hathaway et le Parlement a élargi l'indemnisation des victimes des essais nucléaires menés en Polynésie et en Algérie."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nLe Parlement a définitivement adopté mardi 1er décembre une proposition de loi qui élargit l'indemnisation des victimes des essais nucléaires français en Polynésie et en Algérie. Le texte a été voté à l'unanimité par les députés, malgré l'opposition du gouvernement, dont tous les amendements ont été rejetés.\n\nÉcris un **chapô** de 2 phrases, 250 signes maximum.",
+          "max": 250,
+          "model": "Le Parlement a définitivement adopté mardi un texte qui élargit l'indemnisation des victimes des essais nucléaires en Polynésie et en Algérie. Les députés l'ont voté à l'unanimité, malgré l'opposition du gouvernement.",
+          "crit": [
+            "250 signes maximum, en 2 phrases",
+            "Qui, quoi, quand : le Parlement, l'indemnisation, mardi 1er décembre",
+            "Le contraste (unanimité, opposition du gouvernement) est signalé",
+            "Aucune information absente de la dépêche"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Le tour du monde",
+      "icon": "🌍",
+      "desc": "International",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Pourquoi des poids lourds du Congrès jugent-ils Jensen Huang « très naïf » ?",
+          "c": [
+            "À cause de sa maîtresse, soupçonnée d'espionnage au profit de la Chine",
+            "Parce qu'il a refusé de comparaître",
+            "Parce qu'il a vendu ses actions Nvidia",
+            "Parce qu'il a licencié ses salariés américains"
+          ],
+          "a": 0,
+          "x": "Il assure n'avoir transmis aucune information sensible à sa maîtresse, Alice Huang, soupçonnée d'espionnage au profit de la Chine.",
+          "qv": [
+            "Qu'est-ce qui vaut au patron de Nvidia le qualificatif de « très naïf » ?",
+            "Sur quoi porte le reproche de naïveté adressé à Jensen Huang par des élus ?",
+            "Pourquoi l'audition de Jensen Huang a-t-elle tourné à la critique de sa naïveté ?",
+            "Quel élément explique que des élus jugent le patron de Nvidia peu transparent et naïf ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Donald Trump a retiré son soutien à Jensen Huang après son audition.",
+          "a": false,
+          "x": "Euronews rapporte que Donald Trump continue d'afficher son soutien au patron du fabricant de puces.",
+          "vv": [
+            {
+              "q": "Donald Trump continue d'afficher son soutien au patron de Nvidia.",
+              "a": true,
+              "x": "C'est ce que rapporte Euronews."
+            },
+            {
+              "q": "Jensen Huang a reconnu avoir transmis des informations sensibles à sa maîtresse.",
+              "a": false,
+              "x": "Il a assuré n'avoir transmis aucune information sensible ou confidentielle."
+            },
+            {
+              "q": "Jensen Huang a assuré n'avoir transmis aucune information sensible à sa maîtresse.",
+              "a": true,
+              "x": "C'est sa ligne de défense, rapportée par franceinfo et Radio-Canada."
+            },
+            {
+              "q": "L'audition de Jensen Huang s'est tenue en public et en direct.",
+              "a": false,
+              "x": "Elle s'est déroulée à huis clos, sans public ni presse."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Avec quels anciens premiers ministres Gadi Eisenkot a-t-il scellé un accord ?",
+          "c": [
+            "Naftali Bennett et Yaïr Lapid",
+            "Ehud Barak et Ehud Olmert",
+            "Shimon Peres et Ariel Sharon",
+            "Benyamin Netanyahou et Naftali Bennett"
+          ],
+          "a": 0,
+          "x": "Selon Mediapart, l'accord a été scellé mardi 1er décembre avec Naftali Bennett et Yaïr Lapid.",
+          "qv": [
+            "Quels deux anciens chefs de gouvernement Eisenkot a-t-il rallié pour former un gouvernement ?",
+            "Avec qui l'ancien chef d'état-major a-t-il conclu un accord mardi 1er décembre ?",
+            "Quels anciens premiers ministres ont signé l'accord avec Gadi Eisenkot ?",
+            "Gadi Eisenkot s'est-il allié avec quels anciens premiers ministres israéliens ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi des manifestants se sont-ils rassemblés devant la Knesset ?",
+          "c": [
+            "Contre un gouvernement qui s'appuierait sur les partis arabes et exclurait le Likoud",
+            "Pour réclamer des élections immédiates",
+            "Pour demander la fin de la guerre à Gaza",
+            "Pour soutenir Benyamin Netanyahou à l'étranger"
+          ],
+          "a": 0,
+          "x": "RFI rapporte que quelques milliers de personnes protestaient contre la formation d'un gouvernement qui s'appuierait sur les partis arabes et exclurait le Likoud.",
+          "qv": [
+            "Contre quoi les manifestants de la Knesset protestaient-ils mardi 1er décembre ?",
+            "Quelle formule de gouvernement a provoqué la manifestation devant le Parlement israélien ?",
+            "Qu'est-ce qui a fait descendre quelques milliers de personnes devant la Knesset ?",
+            "Quel projet de coalition les manifestants refusaient-ils devant la Knesset ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Le gouvernement israélien lui-même s'est indigné des attaques contre les sites chrétiens de Cisjordanie.",
+          "a": true,
+          "x": "Courrier international titre : « même le gouvernement israélien s'indigne ».",
+          "vv": [
+            {
+              "q": "Les attaques contre les sites chrétiens de Cisjordanie n'ont suscité aucune réaction internationale.",
+              "a": false,
+              "x": "L'ambassadeur américain a notamment condamné ces attaques."
+            },
+            {
+              "q": "L'ambassadeur américain a demandé l'arrestation des auteurs des attaques.",
+              "a": true,
+              "x": "Le New York Times rapporte qu'il a appelé Israël à arrêter les responsables."
+            },
+            {
+              "q": "Les attaques visaient des mosquées de Cisjordanie.",
+              "a": false,
+              "x": "Elles visaient des sites chrétiens : églises et monastère."
+            },
+            {
+              "q": "Les attaques de colons ont visé des sites chrétiens en Cisjordanie.",
+              "a": true,
+              "x": "Les quatre rédactions citées le confirment."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi les partisans du Hezbollah ont-ils bloqué des routes autour de Beyrouth ?",
+          "c": [
+            "Pour protester contre le renvoi de l'affaire devant une juridiction d'exception",
+            "Pour célébrer une victoire électorale",
+            "Pour réclamer le départ de l'armée du sud du pays",
+            "Pour soutenir la fermeture d'une frontière"
+          ],
+          "a": 0,
+          "x": "Le Hezbollah a condamné la décision du gouvernement de renvoyer l'affaire des explosifs devant le Conseil de justice.",
+          "qv": [
+            "Qu'est-ce qui a provoqué les blocages de routes des partisans du Hezbollah ?",
+            "Contre quelle décision du gouvernement libanais les partisans du Hezbollah ont-ils manifesté ?",
+            "Quel renvoi judiciaire a déclenché la colère du Hezbollah ?",
+            "Pourquoi des centaines de partisans du Hezbollah se sont-ils rassemblés mardi ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pour combien de temps au minimum l'Estonie a-t-elle fermé ses postes-frontières avec la Russie ?",
+          "c": [
+            "Au moins six mois",
+            "Une semaine",
+            "Un an",
+            "Trois jours"
+          ],
+          "a": 0,
+          "x": "France 24 English : la fermeture court pour « au moins six mois », au nom de la sécurité nationale.",
+          "qv": [
+            "Quelle est la durée minimale annoncée pour la fermeture des postes-frontières estoniens ?",
+            "La frontière entre l'Estonie et la Russie reste fermée pendant combien de temps au moins ?",
+            "Combien de temps dure au minimum la fermeture décidée par Tallinn ?",
+            "Quelle durée plancher l'Estonie a-t-elle retenue pour sa frontière avec la Russie ?"
+          ]
+        },
+        {
+          "t": "match",
+          "q": "Associe chaque pays à son actualité",
+          "pairs": [
+            [
+              "Estonie",
+              "Fermeture des postes-frontières avec la Russie"
+            ],
+            [
+              "Liban",
+              "Affaire des explosifs renvoyée devant le Conseil de justice"
+            ],
+            [
+              "Californie",
+              "Alerte aux inondations à Los Angeles"
+            ],
+            [
+              "Israël",
+              "Accord d'Eisenkot avec Bennett et Lapid"
+            ]
+          ],
+          "x": "Quatre actualités du 1er décembre : frontière estonienne fermée, affaire des explosifs au Liban, pluies diluviennes en Californie et coalition en construction en Israël."
+        },
+        {
+          "t": "write",
+          "q": "📝 Résumé",
+          "src": "Dépêche :\n\nLe gouvernement libanais a décidé mardi de renvoyer l'affaire des explosifs dits de Dahr el-Baïdar, saisis début octobre, devant le Conseil de justice, une juridiction d'exception. Cinq membres du Hezbollah arrêtés sont concernés. Le Hezbollah a condamné la décision, et ses partisans ont bloqué des routes autour de Beyrouth.\n\n**Résume** cette dépêche en 2 phrases, 280 signes maximum.",
+          "max": 280,
+          "model": "Le gouvernement libanais renvoie l'affaire des explosifs saisis début octobre devant le Conseil de justice, une juridiction d'exception. Le Hezbollah condamne la décision et ses partisans bloquent des routes autour de Beyrouth.",
+          "crit": [
+            "280 signes maximum, en 2 phrases",
+            "La décision du gouvernement et la juridiction visée sont claires",
+            "La réaction du Hezbollah est mentionnée",
+            "Aucun fait absent de la dépêche"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Médias & atelier",
+      "icon": "🎙️",
+      "desc": "Médias + écriture",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle bonne pratique s'applique quand les rédactions donnent des valorisations différentes de Berkshire Hathaway ?",
+          "c": [
+            "Donner une fourchette ou citer sa source",
+            "Retenir le chiffre le plus élevé",
+            "Ne jamais publier de chiffre",
+            "Reprendre le chiffre du premier média"
+          ],
+          "a": 0,
+          "x": "Quand les chiffres divergent, on donne une fourchette ou on cite sa source plutôt que de trancher au hasard. Le recoupement suit un ordre : repérer l'information dans un premier média, chercher une deuxième rédaction qui la confirme, comparer les faits et les chiffres entre les sources, puis citer les sources dans l'article.",
+          "qv": [
+            "Que doit faire le journaliste face à des chiffres de valorisation différents d'un média à l'autre ?",
+            "Comment traiter l'écart entre 1 000 et 1 250 milliards de dollars sur Berkshire Hathaway ?",
+            "Quelle règle de rédaction s'applique à des chiffres qui divergent entre rédactions ?",
+            "Face à des estimations contradictoires, quelle attitude adopter dans un article ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Toutes les rédactions donnent le même chiffre pour la valorisation de Berkshire Hathaway.",
+          "a": false,
+          "x": "Euronews parle d'environ 1 000 milliards de dollars, France 24 English de 1,1 millier de milliards et Le Figaro de 1 250 milliards.",
+          "vv": [
+            {
+              "q": "Euronews évoque environ 1 000 milliards de dollars pour Berkshire Hathaway.",
+              "a": true,
+              "x": "C'est la fourchette basse parmi les rédactions citées."
+            },
+            {
+              "q": "Le Figaro évoque 1 250 milliards de dollars pour Berkshire Hathaway.",
+              "a": true,
+              "x": "C'est la fourchette haute parmi les rédactions citées."
+            },
+            {
+              "q": "France 24 English évoque 1 250 milliards de dollars pour Berkshire Hathaway.",
+              "a": false,
+              "x": "France 24 English avance 1,1 millier de milliards, soit environ 1 100 milliards."
+            },
+            {
+              "q": "Les rédactions s'accordent sur une valorisation unique de 1 000 milliards de dollars.",
+              "a": false,
+              "x": "Les chiffres vont d'environ 1 000 à 1 250 milliards de dollars."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Que signifie qu'une audition se déroule « à huis clos » ?",
+          "c": [
+            "Sans public ni presse",
+            "En direct à la télévision",
+            "Sous serment devant un juge",
+            "En présence de la presse uniquement"
+          ],
+          "a": 0,
+          "x": "À huis clos, seuls les participants sont présents : les journalistes dépendent des comptes rendus et des déclarations des élus.",
+          "qv": [
+            "Qu'est-ce qu'une séance tenue à huis clos, comme l'audition de Jensen Huang ?",
+            "Quand dit-on qu'une audition parlementaire est à huis clos ?",
+            "Comment le public suit-il une audition à huis clos ?",
+            "Quelle caractéristique a l'audition du patron de Nvidia devant les deux commissions ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi la presse écrit-elle que les sabotages en Estonie sont « allégués » ?",
+          "c": [
+            "Parce qu'ils ne sont pas établis et sont attribués à ceux qui les affirment",
+            "Parce qu'un tribunal les a prouvés",
+            "Parce que les faits sont très anciens",
+            "Parce qu'ils viennent d'une rumeur sur les réseaux"
+          ],
+          "a": 0,
+          "x": "Tant qu'un fait n'est pas établi, le journaliste l'attribue à sa source : c'est le sens du mot « allégués ».",
+          "qv": [
+            "Que signale le mot « allégués » pour les sabotages visant l'industrie de défense estonienne ?",
+            "Pourquoi France 24 English parle-t-elle de sabotages « allégués » ?",
+            "Quelle précaution de vocabulaire s'applique à un fait non établi ?",
+            "Comment un journaliste présente-t-il un fait avancé par une partie mais non prouvé ?"
+          ]
+        },
+        {
+          "t": "order",
+          "q": "Remets dans l'ordre les étapes du recoupement d'une information",
+          "items": [
+            "Repérer l'information dans un premier média",
+            "Chercher une deuxième rédaction qui la confirme",
+            "Comparer les faits et les chiffres entre les sources",
+            "Citer les sources dans l'article"
+          ],
+          "x": "Un fait n'est publié qu'après confirmation par au moins deux rédactions différentes ; si les chiffres divergent, on le signale."
+        },
+        {
+          "t": "qcm",
+          "q": "Combien de sites chrétiens ont été visés en Cisjordanie selon Radio-Canada, alors que la BBC et le New York Times parlent de deux églises ?",
+          "c": [
+            "Trois",
+            "Un",
+            "Cinq",
+            "Dix"
+          ],
+          "a": 0,
+          "x": "Radio-Canada titre sur trois sites chrétiens, la BBC et le New York Times sur deux églises : un écart à signaler au lecteur.",
+          "qv": [
+            "Quel bilan donne Radio-Canada pour les attaques de colons contre des sites chrétiens ?",
+            "Selon Radio-Canada, combien de sites chrétiens ont été visés par des colons ?",
+            "Quel nombre de sites chrétiens attaqués avance Radio-Canada, contre deux églises pour la BBC ?",
+            "Quelle divergence de bilan existe entre Radio-Canada et la BBC sur les attaques en Cisjordanie ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nL'Estonie a fermé lundi tous ses postes-frontières avec la Russie pour au moins six mois, en invoquant la sécurité nationale. La mesure supprime l'un des rares passages terrestres entre l'Union européenne et la Russie pendant la guerre en Ukraine.\n\nÉcris un **titre** de 70 signes maximum.",
+          "max": 70,
+          "model": "L'Estonie ferme sa frontière avec la Russie pour six mois au moins",
+          "crit": [
+            "70 signes maximum",
+            "L'Estonie, la Russie et la fermeture sont identifiées",
+            "La durée (au moins six mois) apparaît",
+            "Un titre factuel, sans opinion"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🎯 Attaque",
+          "src": "Dépêche :\n\nLe PDG de Nvidia, Jensen Huang, a été entendu mardi à huis clos pendant 11 heures par deux commissions de la Chambre des représentants. Il a assuré n'avoir transmis aucune information sensible à sa maîtresse, soupçonnée d'espionnage au profit de la Chine. Des élus l'ont jugé « très naïf » et peu transparent.\n\nÉcris l'**attaque** de l'article en une phrase de 200 signes maximum.",
+          "max": 200,
+          "model": "Le patron de Nvidia, Jensen Huang, a nié mardi devant le Congrès avoir livré des informations sensibles à sa maîtresse, soupçonnée d'espionnage pour la Chine.",
+          "crit": [
+            "200 signes maximum, en une phrase",
+            "Qui, quoi, où : Jensen Huang, la dénégation, le Congrès",
+            "Le soupçon d'espionnage est attribué (« soupçonnée »)",
+            "Aucune information absente de la dépêche"
+          ]
+        }
+      ]
+    }
+  ]
+};

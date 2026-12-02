@@ -1,5 +1,6 @@
 /* Scoop — index des éditions (le plus récent en premier). Mis à jour automatiquement. */
 window.SCOOP_DAYS_INDEX = [
+  {"date": "2026-12-02", "title": "Buffett meurt à 96 ans, Nvidia sous le feu du Congrès, Eisenkot vise le pouvoir", "lessons": 3},
   {"date": "2026-12-01", "title": "Sarkozy condamné en appel, accord Écologistes-LFI, Vox à la porte du pouvoir", "lessons": 7},
   {"date": "2026-11-30", "title": "Espagne : la droite et Vox au pouvoir, Sarkozy fixé, Duterte jugé à La Haye", "lessons": 7},
   {"date": "2026-11-29", "title": "Espagne aux urnes, Nétanyahou offre la rotation, Biarritz sous tension", "lessons": 7},
