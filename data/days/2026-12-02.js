@@ -484,6 +484,19 @@ window.SCOOP_DAYS['2026-12-02'] = {
           "extrait": "A United Nations report suggests that in Israel’s conflict with the militant group Hezbollah, both sides may have acted unlawfully. Israel denounced the claims against it."
         }
       ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Écrits antisémites attribués à Bardella : le parquet de Paris ouvre une enquête pour faux et usage de faux",
+      "sujet": "Une plainte du président du RN débouche sur une enquête",
+      "text": "Le **parquet de Paris** a ouvert une **enquête pour faux et usage de faux** après la plainte de **Jordan Bardella**, président du RN, visant la publication de *Mediapart* qui lui attribue des **écrits antisémites** lors d'échanges sur Facebook. La plainte contre X avait été déposée le **10 novembre**, et les investigations sont confiées à la section affaires économiques, financières et commerciales du parquet. Son avocat envisage un complément de plainte visant directement *Mediapart* et *Le Monde*.",
+      "why": "Une plainte déposée n'entraîne pas toujours une enquête : c'est le **parquet** qui décide de l'ouvrir. L'ouverture d'une enquête n'établit ni la véracité des écrits ni une culpabilité.",
+      "sources": [
+        {"name": "franceinfo", "url": "https://www.franceinfo.fr/politique/jordan-bardella/ecrits-antisemites-attribues-a-jordan-bardella-le-parquet-de-paris-ouvre-une-enquete-pour-faux-et-usage-de-faux-apres-une-plainte-du-president-du-rn_8310981.html", "titre": "Écrits antisémites attribués à Jordan Bardella : le parquet de Paris ouvre une enquête pour faux et usage de faux après une plainte du président du RN", "extrait": "Cette enquête est ouverte après le dépôt d'une plainte contre X le 10 novembre."},
+        {"name": "Le Figaro", "url": "https://www.lefigaro.fr/politique/ecrits-antisemites-attribues-a-jordan-bardella-enquete-ouverte-contre-mediapart-apres-une-plainte-du-president-du-rn-20261202", "titre": "Écrits antisémites attribués à Jordan Bardella : enquête ouverte contre Mediapart après une plainte du président du RN", "extrait": "Une enquête a été ouverte pour faux et usage de faux après une plainte de Jordan Bardella visant Mediapart, a annoncé le parquet à l'AFP ce mercredi."},
+        {"name": "Libération", "url": "https://www.liberation.fr/politique/elections/ecrits-antisemites-une-enquete-ouverte-apres-la-plainte-de-jordan-bardella-pour-faux-et-usage-de-faux-20261202_3RZ6YCPMRRGQ7H2EH7SFBOIZ44/", "titre": "Ecrits antisémites : une enquête ouverte après la plainte de Jordan Bardella pour faux et usage de faux", "extrait": "Les investigations sont confiées à la section affaires économiques, financières et commerciales du parquet de Paris."},
+        {"name": "20 Minutes", "url": "https://www.20minutes.fr/justice/4267328-20261202-ecrits-antisemites-attribues-bardella-enquete-ouverte-faux-usage-faux-apres-plainte-visant-mediapart", "titre": "Ecrits antisémites attribués à Bardella : Enquête ouverte pour faux et usage de faux après la plainte visant Mediapart", "extrait": "Le parquet de Paris a ouvert une enquête après la plainte déposée par Jordan Bardella visant l'enquête de Mediapart lui attribuant des écrits antisémites lors d'échanges sur Facebook"}
+      ]
     }
   ],
   "shorts": [
@@ -1288,6 +1301,22 @@ window.SCOOP_DAYS['2026-12-02'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {"t": "qcm", "q": "Quelle rédaction a publié ce titre : « Écrits antisémites attribués à Jordan Bardella : enquête ouverte contre Mediapart après une plainte du président du RN » ?", "c": ["Le Figaro", "Euronews", "BBC News", "Le Temps"], "a": 0, "x": "Titre publié par Le Figaro."},
+        {"t": "vf", "q": "Le parquet de Paris a ouvert une enquête pour faux et usage de faux après la plainte de Jordan Bardella.", "a": true, "x": "C'est ce qu'ont annoncé le parquet à l'AFP, franceinfo, Le Figaro, Libération et 20 Minutes."},
+        {"t": "vf", "q": "La plainte de Jordan Bardella a été déposée le 10 décembre.", "a": false, "x": "Elle a été déposée le 10 novembre (plainte contre X), selon franceinfo."},
+        {"t": "input", "q": "Complète le titre publié par Libération : « Ecrits antisémites : une enquête ouverte après la plainte de Jordan Bardella pour faux et usage de _____ »", "a": ["faux"], "x": "Titre exact : « Ecrits antisémites : une enquête ouverte après la plainte de Jordan Bardella pour faux et usage de faux »"},
+        {"t": "qcm", "q": "À quelle section du parquet de Paris les investigations sont-elles confiées, selon Libération ?", "c": ["Affaires économiques, financières et commerciales", "Terrorisme", "Mineurs", "Presse"], "a": 0, "x": "Libération : « Les investigations sont confiées à la section affaires économiques, financières et commerciales du parquet de Paris. »"},
+        {"t": "write", "max": 300, "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+         "src": "Titre : Écrits antisémites attribués à Jordan Bardella : le parquet de Paris ouvre une enquête pour faux et usage de faux après une plainte du président du RN\n\nLe Figaro : « Une enquête a été ouverte pour faux et usage de faux après une plainte de Jordan Bardella visant Mediapart, a annoncé le parquet à l'AFP ce mercredi. » franceinfo : « Cette enquête est ouverte après le dépôt d'une plainte contre X le 10 novembre. » Libération : « Les investigations sont confiées à la section affaires économiques, financières et commerciales du parquet de Paris. »",
+         "model": "**Chapô publié par Le Figaro :** Une enquête a été ouverte pour faux et usage de faux après une plainte de Jordan Bardella visant Mediapart, a annoncé le parquet à l'AFP ce mercredi.",
+         "crit": ["Il donne l'essentiel (qui, quoi, où, quand)", "Il fait moins de 300 signes", "Il ne recopie pas le titre", "Tout ce qui est écrit figure dans les citations"]}
+      ]
     }
   ],
   "updates": [
@@ -1305,6 +1334,12 @@ window.SCOOP_DAYS['2026-12-02'] = {
         13,
         14,
         15
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        16
       ]
     }
   ]
