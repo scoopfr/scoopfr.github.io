@@ -497,6 +497,72 @@ window.SCOOP_DAYS['2026-12-02'] = {
         {"name": "Libération", "url": "https://www.liberation.fr/politique/elections/ecrits-antisemites-une-enquete-ouverte-apres-la-plainte-de-jordan-bardella-pour-faux-et-usage-de-faux-20261202_3RZ6YCPMRRGQ7H2EH7SFBOIZ44/", "titre": "Ecrits antisémites : une enquête ouverte après la plainte de Jordan Bardella pour faux et usage de faux", "extrait": "Les investigations sont confiées à la section affaires économiques, financières et commerciales du parquet de Paris."},
         {"name": "20 Minutes", "url": "https://www.20minutes.fr/justice/4267328-20261202-ecrits-antisemites-attribues-bardella-enquete-ouverte-faux-usage-faux-apres-plainte-visant-mediapart", "titre": "Ecrits antisémites attribués à Bardella : Enquête ouverte pour faux et usage de faux après la plainte visant Mediapart", "extrait": "Le parquet de Paris a ouvert une enquête après la plainte déposée par Jordan Bardella visant l'enquête de Mediapart lui attribuant des écrits antisémites lors d'échanges sur Facebook"}
       ]
+    },
+    {
+      "tag": "Climat",
+      "title": "Climat : le seuil de 2 °C de réchauffement dépassé pour la première fois sur un mois, en novembre 2026",
+      "sujet": "Novembre 2026, premier mois à plus de 2 °C au-dessus de l'ère préindustrielle",
+      "text": "Selon les données du programme européen **Copernicus**, le monde s'est réchauffé de plus de **2 °C** en **novembre 2026** par rapport à l'**ère préindustrielle**, une **première** sur un mois entier. Ces températures, attisées par un épisode très intense d'**El Niño**, étaient aussi élevées que celles d'un mois d'octobre des années 2000. Le précédent mois le plus anormal, **décembre 2023**, affichait **1,78 °C** au-dessus des normales préindustrielles.",
+      "why": "Il s'agit d'**un seul mois**, pas d'une moyenne annuelle : l'objectif de l'**accord de Paris** (limiter le réchauffement bien en dessous de 2 °C) se mesure sur des moyennes de long terme. Ne confonds pas les deux.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/02/climat-le-seuil-de-2-c-de-rechauffement-par-rapport-a-l-ere-preindustrielle-depasse-en-novembre-une-premiere_6817568_3244.html",
+          "titre": "Le seuil de 2 °C de réchauffement par rapport à l’ère préindustrielle a été dépassé pour la première fois en novembre 2026",
+          "extrait": "Selon les données du programme européen Copernicus, les températures, attisées par un épisode très intense d’El Niño, étaient aussi élevées que celles d’un mois d’octobre des années 2000."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/le-monde-s-est-rechauffe-de-plus-de-2-c-en-novembre-2026-par-rapport-a-l-ere-preindustrielle-une-premiere_8311164.html",
+          "titre": "Le monde s'est réchauffé de plus de 2°C en novembre 2026 par rapport à l'ère préindustrielle, une première",
+          "extrait": "Le précédent mois le plus anormal, décembre 2023, affichait des températures 1,78°C au-dessus des normales préindustrielles."
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/planete/rechauffement-climatique/4267352-20261202-climat-planete-rechauffee-plus-2-novembre-rapport-xixe-siecle-premiere?at_medium=display&at_campaign=149",
+          "titre": "Climat : La planète s’est réchauffée de plus de 2 °C en novembre par rapport au XIXe siècle, une première",
+          "extrait": "Le monde s’est réchauffé de plus de 2 °C en novembre par rapport à l’ère préindustrielle. Il s’agit d’une première"
+        },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2304449/climat-mondial-2-degres-ere-preindustrielle-novembre",
+          "titre": "Climat : le mercure mondial a dépassé en novembre de 2 °C l’ère préindustrielle",
+          "extrait": "Ces températures étaient aussi chaudes que celles d'un mois d'octobre des années 2000."
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Ukraine : au moins huit morts dans des frappes russes à Kiev, l'ambassade d'Allemagne endommagée",
+      "sujet": "Une attaque de drones russes touche le centre de Kiev",
+      "text": "Une attaque de **drones russes** a fait au moins **huit morts** à **Kiev** et dans sa région, a annoncé le président ukrainien, et des dizaines de blessés. L'**ambassade d'Allemagne** a été endommagée : ses vitres ont été brisées et un morceau de drone gisait devant l'ambassade, selon *Le Monde*. À **Kharkiv**, une frappe sur une **gare routière** a par ailleurs fait six morts, selon les autorités locales.",
+      "why": "Les bilans sont donnés par les **autorités ukrainiennes** et évoluent au fil de la journée (quatre, huit, puis davantage selon les directs) : cite toujours la source du chiffre et l'heure.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/huit-morts-dans-des-frappes-russes-a-kiev-et-sa-region-l-ambassade-d-allemagne-endommagee_8311467.html",
+          "titre": "Huit morts dans des frappes russes à Kiev et sa région, l'ambassade d'Allemagne endommagée",
+          "extrait": "La Russie, qui pilonne l'Ukraine quasi quotidiennement depuis près de cinq ans, a intensifié ses attaques contre le pays voisin à l'approche de l'hiver."
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-au-moins-huit-morts-dans-des-frappes-russes-a-kiev-l-ambassade-d-allemagne-ciblee-par-des-drones-20261202",
+          "titre": "Guerre en Ukraine : au moins huit morts dans des frappes russes à Kiev, l’ambassade d’Allemagne ciblée par des drones",
+          "extrait": "Le président ukrainien a annoncé ce mercredi un bilan d’au moins huit victimes et de plusieurs dizaines de blessés à la suite d’une série de bombardements."
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/02/guerre-en-ukraine-un-drone-russe-secrase-pres-de-lambassade-dallemagne-a-kyiv",
+          "titre": "Guerre en Ukraine : un drone russe s’écrase près de l’ambassade d’Allemagne à Kyiv",
+          "extrait": "Selon des médias concordants, un drone russe s'est écrasé près de l'ambassade d'Allemagne à Kyiv. Selon des témoins, des vitres ont été brisées."
+        },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/02/en-direct-guerre-en-ukraine-une-attaque-de-drones-russes-sur-kiev-fait-quatre-morts-et-17-blesses_6816226_3210.html",
+          "titre": "EN DIRECT, guerre en Ukraine : l’ambassade d’Allemagne à Kiev endommagée après une attaque de drones russes, au moins huit personnes tuées dans la capitale ukrainienne",
+          "extrait": "Selon notre envoyée spéciale, les vitres de l’ambassade ont été brisées, et un morceau de drone gît devant un bout du mur de Berlin, rapporté d’Allemagne."
+        }
+      ]
     }
   ],
   "shorts": [
@@ -1317,6 +1383,82 @@ window.SCOOP_DAYS['2026-12-02'] = {
          "model": "**Chapô publié par Le Figaro :** Une enquête a été ouverte pour faux et usage de faux après une plainte de Jordan Bardella visant Mediapart, a annoncé le parquet à l'AFP ce mercredi.",
          "crit": ["Il donne l'essentiel (qui, quoi, où, quand)", "Il fait moins de 300 signes", "Il ne recopie pas le titre", "Tout ce qui est écrit figure dans les citations"]}
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel programme européen a fourni les données sur le réchauffement de novembre 2026, selon Le Monde ?",
+          "c": [
+            "Copernicus",
+            "Galileo",
+            "Erasmus",
+            "Horizon"
+          ],
+          "a": 0,
+          "x": "Le Monde : « Selon les données du programme européen Copernicus… »"
+        },
+        {
+          "t": "vf",
+          "q": "Novembre 2026 est le premier mois à dépasser 2 °C de réchauffement par rapport à l'ère préindustrielle.",
+          "a": true,
+          "x": "franceinfo, Le Monde, 20 Minutes et Radio-Canada parlent d'une première."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par franceinfo : « Le monde s'est réchauffé de plus de 2°C en novembre 2026 par rapport à l'ère préindustrielle, une _____ »",
+          "a": [
+            "première"
+          ],
+          "x": "Titre exact : « Le monde s'est réchauffé de plus de 2°C en novembre 2026 par rapport à l'ère préindustrielle, une première »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quel phénomène a attisé ces températures, selon Le Monde ?",
+          "c": [
+            "Un épisode très intense d'El Niño",
+            "Une éruption volcanique",
+            "Un cycle solaire",
+            "La Niña"
+          ],
+          "a": 0,
+          "x": "Le Monde : « les températures, attisées par un épisode très intense d’El Niño »."
+        },
+        {
+          "t": "vf",
+          "q": "Selon franceinfo, le Figaro et Euronews, l'ambassade d'Allemagne à Kiev a été endommagée lors de l'attaque russe du 2 décembre.",
+          "a": true,
+          "x": "Titres de franceinfo, Le Figaro et Euronews (drone écrasé près de l'ambassade)."
+        },
+        {
+          "t": "qcm",
+          "q": "Quel bilan minimal le président ukrainien a-t-il annoncé à Kiev, selon Le Figaro ?",
+          "c": [
+            "Au moins huit victimes",
+            "Au moins deux victimes",
+            "Au moins vingt victimes",
+            "Aucune victime"
+          ],
+          "a": 0,
+          "x": "Le Figaro : « un bilan d’au moins huit victimes et de plusieurs dizaines de blessés »."
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Climat : le seuil de 2 °C de réchauffement dépassé pour la première fois sur un mois, en novembre 2026\n\nfranceinfo : « Le précédent mois le plus anormal, décembre 2023, affichait des températures 1,78°C au-dessus des normales préindustrielles. » Le Monde : « Selon les données du programme européen Copernicus, les températures, attisées par un épisode très intense d’El Niño, étaient aussi élevées que celles d’un mois d’octobre des années 2000. » 20 Minutes : « Le monde s’est réchauffé de plus de 2 °C en novembre par rapport à l’ère préindustrielle. Il s’agit d’une première »",
+          "model": "**Chapô publié par 20 Minutes :** Le monde s’est réchauffé de plus de 2 °C en novembre par rapport à l’ère préindustrielle. Il s’agit d’une première.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1341,6 +1483,7 @@ window.SCOOP_DAYS['2026-12-02'] = {
       "stories": [
         16
       ]
-    }
+    },
+    {"at": "18:00", "stories": [17, 18]}
   ]
 };
