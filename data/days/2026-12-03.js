@@ -230,6 +230,43 @@ window.SCOOP_DAYS['2026-12-03'] = {
           "name": "RFI",
           "url": "https://www.rfi.fr/fr/afrique-foot/20261202-caf-awards-2026-temwa-chawinga-et-achraf-hakimi-%C3%A9lus-meilleure-joueuse-et-meilleur-joueur-de-l-ann%C3%A9e", titre: 'CAF Awards 2026: Temwa Chawinga et Achraf Hakimi, élus Meilleure joueuse et Meilleur joueur de l\'année', extrait: 'Achraf Hakimi a conservé son prestigieux trophée individuel de Meilleur joueur africain de l’année décerné par la Confédération africaine de football ce mercredi 2 décembre à Lagos au Nigeria. Côté féminin, Temwa Chawinga (Malawi) a été dés...' }
       ]
+    },
+    {
+      "tag": "Climat",
+      "title": "L'année 2026 sera « la plus chaude jamais enregistrée en France », annonce le gouvernement",
+      "sujet": "Le bilan climatique de l'année en France bat un record de chaleur",
+      "text": "La ministre de la Transition écologique, **Monique Barbut**, a annoncé jeudi 3 décembre que l'année 2026 sera **la plus chaude jamais enregistrée en France**, avec une **température moyenne de 15 °C**. Le Monde rappelle que l'été 2026, marqué par plusieurs épisodes de canicule, était déjà le plus chaud depuis le début des mesures par Météo-France, en 1900. « Le panorama de l'année nous enjoint plus que jamais à l'action », a déclaré la ministre.",
+      "why": "Un **record** climatique se vérifie par une source officielle (ici le gouvernement et **Météo-France**) et se chiffre : 15 °C de moyenne, mesures depuis **1900**. Le journaliste distingue le fait mesuré de l'appel politique à l'action.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/03/climat-l-annee-2026-sera-la-plus-chaude-jamais-enregistree-en-france-selon-le-gouvernement_6817854_3244.html", titre: 'Climat : l’année 2026 sera « la plus chaude jamais enregistrée en France », selon le gouvernement', extrait: 'L’été 2026, marqué par plusieurs épisodes de canicule, était déjà l’été le plus chaud jamais enregistré dans le pays depuis le début des mesures par Météo-France, en 1900.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/l-annee-2026-a-ete-la-plus-chaude-jamais-enregistree-en-france-avec-une-temperature-moyenne-de-15-c-annonce-la-ministre-de-la-transition-ecologique_8312388.html#xtor=RSS-3-[lestitres]", titre: 'L\'année 2026 sera "la plus chaude jamais enregistrée en France", avec une température moyenne de 15°C, annonce la ministre de la Transition écologique', extrait: '"Le panorama de l’année nous enjoint plus que jamais à l’action", a complété Monique Barbut, après une année marquée par des canicules à répétition.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/sciences/climat-l-annee-2026-sera-la-plus-chaude-jamais-enregistree-en-france-annonce-la-ministre-de-la-transition-ecologique-20261203"
+        }
+      ]
+    },
+    {
+      "tag": "Culture",
+      "title": "Houellebecq : Flammarion suspend la sortie de son prochain livre",
+      "sujet": "Un éditeur suspend un livre après une plainte visant son auteur",
+      "text": "La maison d'édition **Flammarion** a suspendu la sortie du prochain roman de **Michel Houellebecq**, prévue début 2027, selon une information révélée jeudi 3 décembre par **Mediapart** et France Inter. La décision intervient alors que l'écrivain de 70 ans est visé par une plainte d'une actrice pour **agressions sexuelles** et **complicité de viol en réunion**, sur le tournage du film « Thalasso ». Mediapart avait révélé le 19 novembre qu'il faisait l'objet d'une enquête judiciaire.",
+      "why": "Une **plainte** et une **enquête** ne valent pas condamnation : le journaliste écrit « visé par une plainte » et attribue l'information (« selon Mediapart »). Il distingue la décision de l'éditeur, qui est un fait, des accusations, qui restent à établir par la justice.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/harcelement-sexuel/la-sortie-du-prochain-livre-de-michel-houellebecq-suspendue-par-flammarion_8312286.html#xtor=RSS-3-[lestitres]", titre: 'La sortie du prochain livre de Michel Houellebecq suspendue par Flammarion', extrait: 'Cette décision de la maison d\'édition, révélée jeudi par Mediapart, intervient après la plainte d\'une actrice visant l\'écrivain pour agressions sexuelles et complicité de viol en réunion.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/culture/livres/la-maison-dedition-flammarion-suspend-la-sortie-du-prochain-livre-de-michel-houellebecq-20261203_KL6LUSALVFHLRFB2JO55SBN5SQ/", titre: 'La maison d’édition Flammarion suspend la sortie du prochain livre de Michel Houellebecq', extrait: 'Révélée ce jeudi 3 décembre par «Mediapart» et France Inter, cette décision survient alors que l’écrivain de 70 ans est visé par une plainte pour complicité de viol en réunion et agressions sexuelles sur le tournage du film «Thalasso», aux ...' },
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/france/031226/flammarion-suspend-la-parution-du-prochain-livre-de-michel-houellebecq", titre: 'Flammarion suspend la parution du prochain livre de Michel Houellebecq', extrait: 'Selon nos informations, la sortie du prochain roman de Michel Houellebecq, prévue début 2027, a été suspendue par sa maison d’édition. Le 19 novembre, «Mediapart» a révélé que l’écrivain était visé par une enquête judiciaire pour agressions...' }
+      ]
     }
   ],
   "shorts": [
@@ -817,6 +854,86 @@ window.SCOOP_DAYS['2026-12-03'] = {
             "Une seule phrase"
           ]
         }
+      ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle ministre a annoncé que 2026 sera l'année la plus chaude jamais enregistrée en France ?",
+          "c": [
+            "Monique Barbut",
+            "Catherine Vautrin",
+            "Agnès Pannier-Runacher",
+            "Élisabeth Borne"
+          ],
+          "a": 0,
+          "x": "Franceinfo et Le Figaro citent Monique Barbut, ministre de la Transition écologique."
+        },
+        {
+          "t": "vf",
+          "q": "Selon l'annonce du 3 décembre, la température moyenne de l'année 2026 en France est estimée à 15 °C.",
+          "a": true,
+          "x": "Franceinfo et Le Figaro Flash (AFP) donnent une moyenne estimée à 15 °C."
+        },
+        {
+          "t": "input",
+          "q": "Complète : l'été 2026 était déjà le plus chaud depuis le début des mesures par Météo-France, en _____ (Le Monde).",
+          "a": [
+            "1900"
+          ],
+          "x": "Le Monde : depuis le début des mesures par Météo-France, en 1900."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle maison d'édition a suspendu la sortie du prochain livre de Michel Houellebecq ?",
+          "c": [
+            "Flammarion",
+            "Gallimard",
+            "Grasset",
+            "Albin Michel"
+          ],
+          "a": 0,
+          "x": "Franceinfo, Libération et Mediapart citent Flammarion."
+        },
+        {
+          "t": "vf",
+          "q": "Selon Libération, Mediapart et France Inter ont révélé cette décision le jeudi 3 décembre.",
+          "a": true,
+          "x": "Libération : « Révélée ce jeudi 3 décembre par Mediapart et France Inter »."
+        },
+        {
+          "t": "input",
+          "q": "Complète : Michel Houellebecq est visé par une plainte pour agressions sexuelles et complicité de viol en réunion sur le tournage du film « _____ » (Libération).",
+          "a": [
+            "Thalasso"
+          ],
+          "x": "Libération : sur le tournage du film « Thalasso »."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nFlammarion a suspendu la sortie du prochain roman de Michel Houellebecq, prévue début 2027, révèlent jeudi 3 décembre Mediapart et France Inter. L'écrivain de 70 ans est visé par une plainte d'une actrice pour agressions sexuelles et complicité de viol en réunion, sur le tournage du film « Thalasso ». Mediapart avait révélé le 19 novembre une enquête judiciaire à son sujet.",
+          "max": 250,
+          "model": "Flammarion suspend la parution du prochain roman de Michel Houellebecq, prévue début 2027, selon Mediapart. L'écrivain est visé par une plainte pour agressions sexuelles et complicité de viol en réunion.",
+          "crit": [
+            "250 signes maximum, en 2 phrases",
+            "Qui, quoi, quand : Flammarion, la suspension du roman, jeudi 3 décembre",
+            "La plainte est attribuée (« visé par une plainte »), sans présenter l'écrivain comme coupable"
+          ]
+        }
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "at": "11:00",
+      "stories": [
+        10,
+        11
       ]
     }
   ]
