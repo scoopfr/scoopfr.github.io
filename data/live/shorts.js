@@ -1,229 +1,45 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-02T05:24:21.915Z' }, /*DATA*/{
- "date": "2026-12-01",
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-03T06:14:47.452Z' }, /*DATA*/{
+ "date": "2026-12-03",
  "videos": [
   {
-   "id": "uxQGIBYlzzY",
-   "source": "franceinfo",
-   "title": "Nicolas Sarkozy se pourvoit en cassation après sa condamnation à 5 ans de prison ferme",
-   "published": null,
+   "id": "XLwgX0SRB2k",
+   "source": "Le Figaro",
+   "title": "«David Lisnard a plusieurs sources électorales : celles de Zemmour, Macron et Pécresse",
+   "published": "2026-12-02T15:47:04+00:00",
    "story": 0,
    "curated": true
   },
   {
-   "id": "8aHvfrsHzkc",
-   "source": "Brut",
-   "title": "Emmanuel Macron appelle Donald Trump à ne pas \"s'ingérer\" dans la présidentielle de 2027.",
-   "published": "2026-12-01T10:31:28+00:00",
+   "id": "jhAGvj5QHF0",
+   "source": "Le Monde",
+   "title": "Guerre en Ukraine : le cœur de Kiev ciblé par des drones russes",
+   "published": "2026-12-02T19:20:23+00:00",
    "story": 2,
-   "curated": false
+   "curated": true
   },
   {
-   "id": "LebMtdrlo-s",
-   "source": "euronews",
-   "title": "Vox devrait entrer en coalition gouvernementale avec le PP en Espagne",
-   "published": "2026-11-30T17:03:12+00:00",
+   "id": "ziHjrtMvb9w",
+   "source": "AFP",
+   "title": "Nvidia : revirement de Huang devant le congrès américain",
+   "published": "2026-12-02T15:30:49+00:00",
    "story": 3,
    "curated": true
   },
   {
-   "id": "SKtcu8C7PPk",
-   "source": "euronews",
-   "title": "Kim Jong-un attendu en Chine pour une visite d'État",
-   "published": "2026-11-30T16:50:02+00:00",
-   "story": 5,
+   "id": "VV6dqfB6Wy4",
+   "source": "TV5MONDE Info",
+   "title": "Israël : le nouveau gouvernement bientôt formé ?",
+   "published": "2026-12-02T12:49:29+00:00",
+   "story": 4,
    "curated": true
   },
   {
-   "id": "E5HPD19QE_4",
-   "source": "euronews",
-   "title": "Israël : la rencontre entre Netanyahu et Eisenkot n'a débouché sur aucun accord",
-   "published": null,
-   "story": 6,
-   "curated": true
-  },
-  {
-   "id": "OACywZKFZp0",
-   "source": "euronews",
-   "title": "Fusillade de Fort hood : la justice suspend l'exécution par peloton du tireur",
-   "published": "2026-12-01T09:38:09+00:00",
-   "story": 8,
-   "curated": false
-  },
-  {
-   "id": "Sc2PlpEK7yM",
-   "source": "RFI",
-   "title": "Guerre en Ukraine : pourquoi Pyongyang aurait-il suspendu son aide militaire à Moscou ? • #corea",
-   "published": "2026-12-01T16:45:08+00:00",
-   "story": 9,
-   "curated": false
-  },
-  {
-   "id": "pYb6q3SZu7o",
-   "source": "France 24",
-   "title": "Liban : l'ONU dénonce de probables \"crimes contre l'humanité\" commis par Israël",
-   "published": "2026-12-01T16:55:24+00:00",
-   "story": 10,
-   "curated": false
-  },
-  {
-   "id": "1TpNrIGgub4",
-   "source": "LCI",
-   "title": "Présidentielle de 2027 : \"Je ne suis pas candidat\", annonce Bruno Le Maire",
-   "published": "2026-12-01T08:27:01+00:00",
-   "story": 11,
-   "curated": false
-  },
-  {
-   "id": "MvN_-v0DK4k",
-   "source": "Le Parisien",
-   "title": "La Russie frappe l'Ukraine en plein jour, au moins cinq morts à Kiev",
-   "published": "2026-12-01T16:07:38+00:00",
-   "story": 13,
-   "curated": false
-  },
-  {
-   "id": "JGDLoiPDE04",
-   "source": "euronews",
-   "title": "Des centaines de camions bloqués à la frontière entre la Lettonie et la Russie",
-   "published": "2026-12-01T19:14:11+00:00",
-   "story": 14,
-   "curated": false
-  },
-  {
-   "id": "KUdDR4UkqYI",
-   "source": "franceinfo",
-   "title": "Cisjordanie : des églises attaquées par des colons",
-   "published": "2026-12-01T21:00:59+00:00",
-   "story": 15,
-   "curated": false
-  },
-  {
-   "id": "zKGJYxEypBU",
-   "source": "France Inter",
-   "title": "Condamnation de Nicolas Sarkozy : pourquoi n'a-t-il pas été incarcéré ?",
-   "published": "2026-12-01T21:30:06+00:00",
-   "story": 17,
-   "curated": false
-  },
-  {
-   "id": "2g1jqZOovNg",
-   "source": "franceinfo",
-   "title": "Michael Caine est m*rt à l’âge de 93 ans",
-   "published": "2026-12-01T18:20:02+00:00",
-   "story": 18,
-   "curated": false
-  },
-  {
-   "id": "nmzVSSXRGL4",
-   "source": "Brut",
-   "title": "Une loi pour élargir l’indemnisation des victimes de l’exposition aux essais nucléaires français.",
-   "published": "2026-12-02T05:01:52+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "9tsA09MvBiE",
-   "source": "franceinfo",
-   "title": "Alimentation saine : 12 mesures aux candidats",
-   "published": "2026-12-02T05:01:03+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "7bMaIGVmaq4",
+   "id": "huG5GoX7Ffw",
    "source": "Le Figaro",
-   "title": "Il manque 5 millions d'euros pour sauver l'Hermione, actuellement en rénovation",
-   "published": "2026-12-01T22:50:34+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "zncsiGtV02U",
-   "source": "France Inter",
-   "title": "André Dussollier : la vie comme une course de demi-fond, au micro de Nagui",
-   "published": "2026-12-01T21:00:22+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "OMxFogI7ph4",
-   "source": "TF1 INFO",
-   "title": "Ce multimillionnaire veut payer plus d'impôts : il nous explique pourquoi",
-   "published": "2026-12-01T21:00:20+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "UjBzisSDl0Q",
-   "source": "Brut",
-   "title": "Netflix reçoit une amende de 420 000 euros pour une blague sur le pénis d’une statue de David.",
-   "published": "2026-12-01T20:31:49+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "HIhRvcaX3rQ",
-   "source": "TF1 INFO",
-   "title": "Grenoble : une statue de 400kg dérobée dans un jardin public !",
-   "published": "2026-12-01T20:00:06+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "o0HrcdvmOzA",
-   "source": "France 24",
-   "title": "Nigéria : la raffinerie Dangote fait une entrée historique en bourse",
-   "published": "2026-12-01T19:33:26+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "4UCRNsvi8DY",
-   "source": "Brut",
-   "title": "En Martinique, des centaines de milliers d'habitants subissent des coupures d’eau.",
-   "published": "2026-12-01T19:30:51+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "uCp0WZrwvD8",
-   "source": "France Inter",
-   "title": "La vitesse des fake news de santé sur les réseaux sociaux",
-   "published": "2026-12-01T19:30:03+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "EP9AyuO91Qc",
-   "source": "Le Monde",
-   "title": "Grève du 1er décembre : des manifestants moins nombreux",
-   "published": "2026-12-01T19:15:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "mRnDRxbvO1k",
-   "source": "TF1 INFO",
-   "title": "Des accidents en série à cause d'un épais brouillard",
-   "published": "2026-12-01T19:15:15+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "uECc3-Sgs-c",
-   "source": "franceinfo",
-   "title": "C’est Benjamin... avec Papy René, quartier des Etouvies",
-   "published": "2026-12-01T19:01:51+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "VMcC6WNGmwE",
-   "source": "TF1 INFO",
-   "title": "🇺🇦 Ukraine : ce drone est capable d'évacuer des blessés",
-   "published": "2026-12-01T19:00:33+00:00",
-   "story": null,
+   "title": "Élections en Espagne : «Le parti Vox a capitalisé auprès des jeunes sur le dégagisme, l'immigration",
+   "published": "2026-12-01T06:48:39+00:00",
+   "story": 5,
    "curated": false
   },
   {
@@ -231,94 +47,278 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-02T05:24:21.915Z' }, /*DAT
    "source": "RFI",
    "title": "CAF Awards : qui pour devenir le meilleur joueur et la meilleure joueuse 2026 ?",
    "published": "2026-12-01T18:45:12+00:00",
+   "story": 9,
+   "curated": true
+  },
+  {
+   "id": "tAl1chgyZQA",
+   "source": "France Culture",
+   "title": "Journalistes sur Youtube : quel est le prix de leur indépendance ?",
+   "published": "2026-12-03T06:00:23+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "pRv6BGidkuQ",
-   "source": "Le Parisien",
-   "title": "Cisjordanie : trois lieux de culte chrétiens attaqués par des colons",
-   "published": "2026-12-01T18:44:47+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "haWZuZjCgR0",
-   "source": "Brut",
-   "title": "Emma, une intelligence artificielle, n’arrive pas à répéter cent fois la lettre “A”.",
-   "published": "2026-12-01T18:31:43+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "HpkYn9cybFg",
-   "source": "TV5MONDE Info",
-   "title": "Kenya : augmentation des contaminations du Sida",
-   "published": "2026-12-01T18:26:02+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "KmOkhgVRsdc",
+   "id": "m-oF0UVkWlg",
    "source": "franceinfo",
-   "title": "IST : un site pour prévenir anonymement ses partenaires sexuels",
-   "published": "2026-12-01T18:01:01+00:00",
+   "title": "Crans-Montana, un an après le drame",
+   "published": "2026-12-03T05:01:13+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "nEPYr6IKG1c",
+   "id": "OCSXW5NsCK8",
    "source": "Brut",
-   "title": "Ce restaurant a pris une amende de 10 000 € après avoir refusé de servir de l'eau à ses clients.",
-   "published": "2026-12-01T17:46:46+00:00",
+   "title": "La 2G et la 3G vont disparaître, ce qui pourrait compliquer les appels d'urgence...",
+   "published": "2026-12-03T05:00:56+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "z6dA2eNnpTU",
-   "source": "HugoDécrypte",
-   "title": "La réaction des joueurs de l’US Castanet après avoir tiré l’OM en 32es de finale",
-   "published": "2026-12-01T17:18:18+00:00",
+   "id": "MTOT5N1AAx8",
+   "source": "Brut",
+   "title": "Ce combattant de MMA est mort après des blessures subies lors de son dernier combat.",
+   "published": "2026-12-02T22:01:36+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "KK4GJP2tORc",
+   "id": "JnnzTAENqiI",
    "source": "franceinfo",
-   "title": "Le pass Navigo devrait dépasser les 1 000€ en 2027",
-   "published": "2026-12-01T17:15:09+00:00",
+   "title": "Chili : les 14 Français arrêtés ont été libérés sous conditions",
+   "published": "2026-12-02T22:01:32+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "Glt7yCrQQYU",
-   "source": "Le Monde",
-   "title": "Craindre une « submersion migratoire » est une constante de l’extrême droite depuis le XIXe siècle",
-   "published": "2026-12-01T17:10:33+00:00",
+   "id": "bgVmTZAbpJk",
+   "source": "France Inter",
+   "title": "Jeanne Friot, la créatrice de mode qui a habillé Jeanne d'Arc",
+   "published": "2026-12-02T21:30:01+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "Wo18Boul834",
-   "source": "France 24",
-   "title": "Afrique du Sud : le pays menacé par une sécheresse",
-   "published": "2026-12-01T17:00:59+00:00",
+   "id": "aAZVUu2wt3o",
+   "source": "TF1 INFO",
+   "title": "Cheffes de clan, trafiquantes : ces femmes au cœur du crime organisé",
+   "published": "2026-12-02T21:00:28+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "IFlYJoK6v44",
+   "id": "tgrqIkk1dDo",
+   "source": "France Inter",
+   "title": "L’épitaphe originale d’Amélie Nothomb pour sa tombe",
+   "published": "2026-12-02T21:00:25+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "MBPxwxHYmGE",
+   "source": "franceinfo",
+   "title": "Disparition du saxophoniste Maceo Parker",
+   "published": "2026-12-02T20:36:57+00:00",
+   "story": null,
+   "curated": true
+  },
+  {
+   "id": "QepGSc2nxPI",
+   "source": "France Inter",
+   "title": "La peur de se retrouver seul - Eddy de Pretto",
+   "published": "2026-12-02T20:30:21+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "LyrkOes58fM",
+   "source": "France Inter",
+   "title": "Être une femme dans la recherche aujourd’hui",
+   "published": "2026-12-02T20:00:35+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "OugdAuW2Nds",
+   "source": "TF1 INFO",
+   "title": "Ce distributeur propose des plats et... des s*xtoys !",
+   "published": "2026-12-02T20:00:14+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ywWj_fXybpQ",
+   "source": "Libération",
+   "title": "Warren Buffett : où ira la fortune du milliardaire ?",
+   "published": "2026-12-02T19:49:14+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "NY38INqA0hM",
+   "source": "RFI",
+   "title": "Côte d'Ivoire : la mosquée de Bouna retrouve sa splendeur - ​​​​​​​#mosquée #soudan #mali #unesco",
+   "published": "2026-12-02T19:42:49+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Ui6nyU2EzJg",
+   "source": "Brut",
+   "title": "Un barman tue involontairement un client après lui avoir servi des shots, il écope d'un an de prison",
+   "published": "2026-12-02T19:31:39+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "BVIR5fj8JSk",
+   "source": "franceinfo",
+   "title": "Emmanuel Macron en une du Time",
+   "published": "2026-12-02T19:30:19+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "XqM30BBi0Kw",
+   "source": "France Inter",
+   "title": "Fiona Gianilla et Samuel Jensky réunis pour se moquer des plus vieux de Franche Culture",
+   "published": "2026-12-02T19:30:10+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "e89BqH-OXG4",
+   "source": "TF1 INFO",
+   "title": "Il simule son enlèvement pour voler 5 000 euros !",
+   "published": "2026-12-02T19:19:57+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "D0MzA3H4UdM",
    "source": "euronews",
-   "title": "Espagne : démantèlement d'un réseau de fraude à la TVA sur les hydrocarbures",
-   "published": "2026-12-01T16:59:03+00:00",
+   "title": "UE : l’interdiction des IA de deepfakes sexuels entre en vigueur",
+   "published": "2026-12-02T19:06:47+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "CJJveQYfevY",
+   "id": "hudBdxaOrPk",
+   "source": "franceinfo",
+   "title": "Espace : ces Français qui veulent concurrencer SpaceX",
+   "published": "2026-12-02T19:01:17+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "EWXTC5EBebo",
+   "source": "TF1 INFO",
+   "title": "ARCHIVES : La première interview de Maëva Coucke, Miss France 2018, sur TF1",
+   "published": "2026-12-02T19:00:38+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "cUdCNTCsydI",
+   "source": "Libération",
+   "title": "Le porte-parole de la campagne de Marine Le Pen était présent au mariage du Frédéric Chatillon",
+   "published": "2026-12-02T18:55:39+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "DkghKvYCa38",
+   "source": "euronews",
+   "title": "Un coup de froid s'abat sur les Balkans avec des températures jusqu'à -20°C",
+   "published": "2026-12-02T18:44:07+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "tgnvba_Ul2k",
    "source": "France 24",
-   "title": "Épidémie d'Ebola : un vaccin expérimental testé en RD Congo",
-   "published": "2026-12-01T16:46:55+00:00",
+   "title": "Sénégal : colère et tristesse à Bargny après un drame migratoire",
+   "published": "2026-12-02T18:38:12+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "L5vVhLGyZrM",
+   "source": "Brut",
+   "title": "Qui était Warren Buffet ?",
+   "published": "2026-12-02T18:33:10+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Uw6NcX6DLV8",
+   "source": "TF1 INFO",
+   "title": "Donald Trump reçoit un tapis géant à son effigie de la part du président de l'Azerbaïdjan",
+   "published": "2026-12-02T18:30:16+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "tr2mtnWkM6g",
+   "source": "France Inter",
+   "title": "Des citoyens tirés au sort peuvent-ils faire mieux que les élus ?",
+   "published": "2026-12-02T18:15:09+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "6e2gUFOif9o",
+   "source": "Mediapart",
+   "title": "Nicolas Sarkozy condamné : des faits « uniques dans l’histoire de la…",
+   "published": "2026-12-02T18:04:58+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "i8Zl3D5JphQ",
+   "source": "franceinfo",
+   "title": "Détention de cétacés : le Marineland d'Antibes mis en demeure",
+   "published": "2026-12-02T18:01:15+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "FY2dutxZQgs",
+   "source": "TF1 INFO",
+   "title": "Elle est sa femme, elle est devenue son aidante : leur vie face à la maladie de Charcot",
+   "published": "2026-12-02T18:00:41+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "73fwNSxV9_Q",
+   "source": "Le Parisien",
+   "title": "Mexique : une voiture emportée par les pluies causées par El Niño",
+   "published": "2026-12-02T17:52:47+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "B5IRBz2c1ZY",
+   "source": "TV5MONDE Info",
+   "title": "États-Unis : la Californie en proie aux inondations",
+   "published": "2026-12-02T17:49:49+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "iwZtPuHTAcI",
+   "source": "euronews",
+   "title": "De fortes pluies teintent en rouge la mer autour de l’île iranienne de Hormuz",
+   "published": "2026-12-02T17:40:33+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "mcD8EjxKeTo",
+   "source": "Libération",
+   "title": "Macron candidat en 2032 ? Ce n’est vraiment pas le moment",
+   "published": "2026-12-02T17:37:29+00:00",
    "story": null,
    "curated": false
   }
