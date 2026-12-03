@@ -1,0 +1,823 @@
+/* Scoop — édition du 2026-12-03 */
+window.SCOOP_DAYS = window.SCOOP_DAYS || {};
+window.SCOOP_DAYS['2026-12-03'] = {
+  "date": "2026-12-03",
+  "title": "Lisnard bouscule la droite, frappes russes sur Kiev, Nvidia : nouvelle révélation",
+  "intro": "À cinq mois de la présidentielle, David Lisnard grimpe dans les sondages pendant qu'Édouard Philippe décroche, et Sébastien Lecornu prépare un remaniement. À l'international, Moscou frappe Kiev jusqu'au quartier des ambassades et l'affaire Nvidia s'alourdit.",
+  "word": {
+    "term": "Sondage d'intentions de vote",
+    "def": "Un sondage d'intentions de vote est une enquête menée auprès d'un échantillon d'électeurs, qui mesure leurs choix **à un moment donné**. Il s'accompagne d'une marge d'erreur et ne prédit pas le résultat : à cinq mois d'une élection, la place de **David Lisnard** ou d'**Édouard Philippe** peut encore changer."
+  },
+  "glossary": [
+    {
+      "term": "Remaniement",
+      "def": "Changement de la composition du gouvernement (ministres nommés, déplacés ou écartés), décidé par le président de la République sur proposition du Premier ministre.",
+      "cat": "Institutions",
+      "aliases": [
+        "Remaniement",
+        "remaniements"
+      ]
+    },
+    {
+      "term": "Cour suprême",
+      "def": "Plus haute juridiction d'un pays. Aux États-Unis, ses neuf juges, nommés à vie, tranchent en dernier ressort les questions de constitutionnalité.",
+      "cat": "Justice",
+      "aliases": [
+        "Cour suprême"
+      ]
+    },
+    {
+      "term": "Garde civile",
+      "def": "Corps de police espagnol à statut militaire, chargé notamment de la police judiciaire, des frontières et des zones rurales.",
+      "cat": "Institutions",
+      "aliases": [
+        "Garde civile",
+        "garde civile"
+      ]
+    }
+  ],
+  "tagColors": {
+    "Politique": "#3A86FF",
+    "Climat": "#2B9348",
+    "Monde": "#0FA3B1",
+    "Économie": "#F4A261",
+    "Médias": "#E63946",
+    "Justice": "#8E44AD",
+    "Europe": "#4361EE",
+    "Société": "#D6336C",
+    "Culture": "#FB8500",
+    "Sport": "#06A77D",
+    "Sciences": "#7B2CBF"
+  },
+  "stories": [
+    {
+      "tag": "Politique",
+      "title": "Présidentielle : David Lisnard s'impose dans les sondages, Édouard Philippe décroche",
+      "sujet": "Les rapports de force à droite évoluent dans les sondages de la campagne",
+      "text": "Selon un sondage cité par franceinfo, **David Lisnard** pourrait être présent au **second tour** de la présidentielle, un « virage » qui pourrait bouleverser les stratégies de la campagne, même si tous les acteurs restent prudents face à un sondage publié à cinq mois du scrutin. Dans les cotes d'avenir publiées par *Le Figaro*, le maire de Cannes gagne **17 points en deux mois** et se hisse à la **troisième place**, derrière **Marine Le Pen** et **Jordan Bardella**, tandis qu'**Édouard Philippe** poursuit son décrochage. Le candidat d'Horizons juge de son côté que le second quinquennat d'Emmanuel Macron « sera le plus raté de la Ve République » et regrette qu'on ait laissé « les vannes ouvertes » après le Covid-19, alors que lui avait ramené le déficit sous 3 %.",
+      "why": "Un **sondage** est une photographie à un moment donné, pas une prévision : à cinq mois du scrutin, les journalistes doivent rappeler cette prudence. Le **second tour** de la présidentielle oppose les deux candidats arrivés en tête du premier tour, au suffrage universel direct.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/elections/ca-plie-le-match-a-droite-david-lisnard-au-second-tour-dans-un-sondage-un-virage-dans-la-campagne-presidentielle_8311014.html#xtor=RSS-3-[lestitres]", titre: '“Ça plie le match à droite” : David Lisnard au second tour dans un sondage, un virage dans la campagne présidentielle', extrait: 'Même si tous les acteurs de la campagne restent prudents par rapport à un sondage publié à cinq mois de l\'élection, la possibilité de la présence de David Lisnard au second tour pourrait bouleverser les stratégies prévues.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/sondages/cotes-d-avenir-des-personnalites-politiques-david-lisnard-confirme-son-incroyable-percee-edouard-philippe-poursuit-son-decrochage-20261202", titre: 'Cotes d’avenir des personnalités politiques : David Lisnard confirme son incroyable percée, Édouard Philippe poursuit son décrochage', extrait: 'EXCLUSIF - Avec une hausse de 17 points en seulement deux mois, le score du maire de Cannes explose. Il se hisse à la troisième place du classement, derrière Marine Le Pen et Jordan Bardella.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html#xtor=RSS-3-[lestitres]", titre: 'Présidentielle 2027 : le second quinquennat d\'Emmanuel Macron "sera le plus raté de la Ve République", juge Edouard Philippe', extrait: 'Le candidat à la présidentielle regrette notamment qu\'on ait laissé "les vannes ouvertes" après le Covid-19, alors que lui avait ramené le déficit sous 3%.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-sondage-second-tour-edouard-philippe-teddy-riner-20261202", titre: 'Présidentielle 2027 : Philippe estime que le deuxième quinquennat de Macron est le «plus raté de la Ve République»', extrait: 'L’ancien premier ministre est en total décrochage dans les sondages.' }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Sébastien Lecornu envisage un remaniement du gouvernement en janvier",
+      "sujet": "Un changement de composition du gouvernement se prépare pour le début de l'année",
+      "text": "Le Premier ministre **Sébastien Lecornu** a l'intention de procéder à un **remaniement** du gouvernement début janvier, selon une information du journal *Le Parisien* confirmée par franceinfo et par l'AFP. Il envisagerait de réduire le nombre de ministres, notamment pour permettre à certains de se consacrer à la campagne présidentielle de 2027. La mesure pourrait redessiner les contours de l'exécutif dès le début de l'année.",
+      "why": "Le président de la République nomme et met fin aux fonctions des ministres **sur proposition du Premier ministre** (article 8 de la Constitution) : un **remaniement** change la composition du gouvernement sans que celui-ci démissionne forcément. C'est un classique des questions sur les institutions.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/politique/remaniement/sebastien-lecornu-a-l-intention-de-proceder-a-un-remaniement-du-gouvernement-en-janvier_8311674.html#xtor=RSS-3-[lestitres]", titre: 'Sébastien Lecornu a l\'intention de procéder à un remaniement du gouvernement en janvier', extrait: 'La mesure pourrait redessiner les contours de l\'exécutif dès le début de l\'année. Le Premier ministre Sébastien Lecornu envisage un remaniement gouvernemental pour le mois de janvier, une information du journal "Le Parisien", confirmée par ...' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/politique/4267463-20261202-lecornu-envisage-remanier-gouvernement-debut-janvier-afin-liberer-certains-ministres?at_medium=display&at_campaign=149", titre: 'Lecornu envisage de remanier le gouvernement début janvier, afin de libérer certains ministres', extrait: 'Le Premier ministre envisagerait de réduire le nombre de ministres début janvier, notamment pour permettre à certains de se consacrer à la campagne présidentielle de 2027, selon des informations du Parisien confirmées à l’AFP' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Ukraine : frappes russes sur Kiev, l'ambassade d'Allemagne endommagée",
+      "sujet": "Une journée de bombardements meurtriers frappe plusieurs villes ukrainiennes",
+      "text": "Des frappes russes menées en pleine journée mercredi 2 décembre ont fait **au moins 24 morts** en Ukraine, dont dix à **Kiev** et six à **Kharkiv**, selon RFI (la BBC en compte 25). L'**ambassade d'Allemagne** a été endommagée, la troisième représentation diplomatique touchée en quinze jours, selon *Le Monde*. Le journal juge que Moscou cherche à décourager le soutien à l'Ukraine : ces frappes visent aussi les alliés de Zelensky. Un contrebassiste de 80 ans a été tué lors d'une répétition de ballet à l'**Opéra national d'Ukraine**, qui a annulé toutes ses prochaines représentations. **Volodymyr Zelensky** dénonce des « actes de terreur russes tout à fait délibérés », et la France condamne des frappes « cyniques et inacceptables ».",
+      "why": "Quand deux rédactions donnent des bilans différents (24 ou 25 morts), on écrit « au moins 24 morts, 25 selon la BBC » plutôt que de trancher. Les frappes contre les ambassades et les lieux de culture relèvent du **droit international humanitaire**, qui protège les civils.",
+      "sources": [
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261202-ukraine-17-morts-dans-des-frappes-russes-l-ambassade-allemande-endommag%C3%A9e-%C3%A0-kiev", titre: 'Ukraine: 24 morts dans des frappes russes, l\'ambassade allemande endommagée à Kiev', extrait: 'Des frappes russes mercredi 2 décembre en pleine journée en Ukraine ont fait au moins 24 morts, dont dix à Kiev et six à Kharkiv, et ont endommagé l\'ambassade d\'Allemagne dans la capitale ukrainienne. Les frappes massives sont d\'ordinaire e...' },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/03/guerre-en-ukraine-en-semant-la-terreur-dans-le-quartier-des-ambassades-a-kiev-moscou-provoque-les-allies-de-zelensky_6817812_3210.html", titre: 'Guerre en Ukraine : en semant la terreur dans le quartier des ambassades à Kiev, Moscou provoque les alliés de Zelensky', extrait: 'Une frappe russe a embrasé le quartier de l’Opéra, mercredi après-midi, endommageant la représentation de l’Allemagne, la troisième touchée en quinze jours. Poutine cherche à décourager le soutien à l’Ukraine, alors que le débat monte en Eu...' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss", titre: 'German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say', extrait: 'Ukraine\'s President Volodymyr Zelensky describes drone strikes as "absolutely deliberate, brazen and vile Russian terror".' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-opera-national-d-ukraine-annule-toutes-ses-prochaines-representations-apres-la-mort-d-un-musicien-dans-une-frappe-russe-sur-kiev_8312043.html#xtor=RSS-3-[lestitres]", titre: 'L\'Opéra national d\'Ukraine annule toutes ses prochaines représentations après la mort d\'un musicien dans une frappe russe sur Kiev', extrait: 'Le bâtiment de l\'institution fondée au XIXe siècle a été visé en pleine répétition de ballet.' }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Affaire Nvidia : Alice Huang aurait demandé à Jensen Huang de l'embaucher",
+      "sujet": "De nouvelles révélations embarrassent le patron d'un géant des puces devant le Congrès",
+      "text": "Après l'audition du PDG de **Nvidia**, c'est le directeur juridique, **Tim Teter**, qui a été entendu mercredi par les élus du Congrès américain. Selon le député démocrate **Gregory Meeks**, il a confié que la femme d'affaires chinoise **Alice Huang**, maîtresse de **Jensen Huang**, avait demandé à ce dernier de l'embaucher à un poste de chargé de relations avec le gouvernement en Chine. Le directeur juridique dit avoir conseillé à Jensen Huang de « ne pas le faire ». Le patron de Nvidia n'avait pas mentionné cette demande lors de sa première audition.",
+      "why": "Ces faits sont rapportés par un **élu** à partir d'une audition à huis clos : il faut donc les attribuer (« selon le député démocrate… ») au lieu de les présenter comme établis. L'affaire touche aux contrôles d'exportation des puces vers la Chine.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-alice-huang-la-maitresse-de-jensen-huang-lui-a-demande-de-l-embaucher-revele-un-depute-democrate_6817771_3210.html", titre: 'Affaire Nvidia : Alice Huang, la maîtresse de Jensen Huang, lui a demandé de l’embaucher, affirme un cadre de l’entreprise', extrait: 'Après l’audition du patron de Nvidia, c’était au tour de Tim Teter, directeur juridique de la société, d’être entendu, mercredi, par les élus du Congrès américain. Les révélations issues de cet échange mettent dans l’embarras Jensen Huang, ...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/affaire-nvidia-alice-huang-avait-demande-a-jensen-huang-de-l-embaucher-20261203", titre: 'Affaire Nvidia : Alice Huang avait demandé à Jensen Huang de l’embaucher', extrait: 'Selon le chef de file des démocrates à la commission des Affaires étrangères, le directeur juridique de Nvidia a confié avoir été contacté par Jensen Huang à ce sujet et lui avoir conseillé de «ne pas le faire».' },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/economie/nouvelle-revelation-embarrassante-alice-huang-a-demande-a-jensen-huang-de-l-embaucher-chez-nvidia"
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Israël : Gadi Eisenkot proche de former un gouvernement sans Nétanyahou",
+      "sujet": "Une coalition se dessine pour remplacer le Premier ministre israélien",
+      "text": "Le chef de l'opposition **Gadi Eisenkot** affirme avoir conclu des accords de coalition avec des partis hostiles à **Benyamin Nétanyahou** ; un vote et une transition du pouvoir pourraient intervenir dans les jours qui viennent, selon le *New York Times*. Avec **48 sièges sur 120**, il doit encore trouver des soutiens, notamment auprès des partis **ultraorthodoxes**, selon France 24. Son allié **Naftali Bennett** refuse toutefois de soutenir un gouvernement minoritaire qui dépendrait du plus grand parti arabe.",
+      "why": "La **Knesset** compte 120 sièges : il faut 61 voix pour obtenir la confiance. Un gouvernement minoritaire dépend de partis extérieurs à sa coalition, ce qui le rend fragile. Le recours aux partis arabes ou ultraorthodoxes est au cœur des négociations.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261202-isra%C3%ABl-vers-la-fin-de-l-%C3%A8re-netanyahu", titre: 'Israël : Vers la fin de l’ère Netanyahu ?', extrait: 'En Israël, Gadi Eisenkot se rapproche de la formation d’un gouvernement pour mettre fin à l’ère Netanyahu. Mais avec 48 sièges sur 120, il doit encore trouver des soutiens, notamment auprès des partis ultraorthodoxes. Le principal point de ...' },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html", titre: 'Israel’s Eisenkot Poised to Form New Government Without Netanyahu', extrait: 'Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.' },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html", titre: 'Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis', extrait: 'Gadi Eiskenkot’s bid to unseat Benjamin Netanyahu as prime minister could depend on striking a deal with an ultra-Orthodox Jewish party.' }
+      ]
+    },
+    {
+      "tag": "Europe",
+      "title": "Espagne : Pedro Sánchez rattrapé par une enquête visant le Parti socialiste",
+      "sujet": "Un rapport de police met en cause le chef du gouvernement sortant à Madrid",
+      "text": "Dans un rapport rendu public mercredi, la **garde civile** espagnole pointe le rôle du Premier ministre sortant **Pedro Sánchez** dans une présumée officine qui interférerait dans les dossiers judiciaires visant ses proches. Battu dimanche aux législatives, il a dénoncé ce rapport. Selon le *New York Times*, la police demande à pouvoir enquêter sur lui, et c'est la première fois qu'il est visé directement par de telles accusations. Son cabinet n'a pas souhaité commenter.",
+      "why": "La **garde civile** est un corps de police à statut militaire, placé en Espagne sous l'autorité des ministères de l'Intérieur et de la Défense. Le fait qu'un chef de gouvernement sortant soit mis en cause illustre la frontière entre pouvoir politique et justice.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/03/en-espagne-pedro-sanchez-rattrape-par-une-enquete-visant-le-parti-socialiste_6817672_3210.html", titre: 'En Espagne, Pedro Sanchez rattrapé par une enquête visant le Parti socialiste', extrait: 'Dans un rapport rendu public mercredi, la garde civile espagnole pointe le rôle du premier ministre sortant dans une présumée officine interférant dans les dossiers judiciaires concernant ses proches. Le chef du gouvernement, battu lors des...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261202-espagne-pedro-sanchez-rattrap%C3%A9-par-une-enqu%C3%AAte-sur-le-parti-socialiste", titre: 'Espagne: Pedro Sanchez rattrapé par une enquête sur le Parti socialiste', extrait: 'Le Premier ministre espagnol sortant Pedro Sanchez, battu dimanche aux législatives, a dénoncé mercredi un rapport de la police qui pointe son rôle présumé dans une prétendue officine interférant dans les dossiers judiciaires visant ses pro...' },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html", titre: 'Spanish Police Ask to Investigate Pedro Sánchez', extrait: 'Critics of Pedro Sánchez, Spain’s caretaker prime minister, have long accused his allies of graft. On Wednesday, he faced direct allegations himself for the first time. His office declined to comment.' }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "États-Unis : feu vert à l'exécution de l'auteur de la tuerie de Fort Hood",
+      "sujet": "Une cour d'appel américaine tranche sur l'exécution d'un condamné à mort",
+      "text": "Une cour d'appel américaine a annulé la suspension de l'exécution de **Nidal Hasan**, condamné à mort pour la fusillade de **Fort Hood** (2009), qui avait fait 13 morts sur cette base militaire du Texas. Elle a estimé que le juge de première instance, qui avait suspendu l'exécution lundi, avait commis une « **erreur juridique** ». L'armée reprogramme l'exécution par **peloton** à samedi, alors qu'elle était prévue jeudi. Les avocats du condamné disent qu'ils saisiront la **Cour suprême**.",
+      "why": "Une **cour d'appel** réexamine le droit appliqué par le premier juge : ici, elle juge qu'il s'est trompé en suspendant l'exécution. La **Cour suprême** des États-Unis est la dernière juridiction à pouvoir être saisie.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/03/aux-etats-unis-la-justice-autorise-finalement-l-execution-de-nidal-hasan-condamne-a-mort-pour-la-tuerie-de-fort-hood-en-2009_6817706_3210.html", titre: 'Aux Etats-Unis, la justice autorise finalement l’exécution de Nidal Hasan, condamné à mort pour la tuerie de Fort Hood en 2009', extrait: 'Une cour d’appel a estimé que le juge de première instance ayant prononcé, lundi, la suspension de l’exécution, avait commis une « erreur juridique ». La fusillade, commise sur une base militaire texane, s’était soldée par la mort de treize...' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261203-fusillade-fort-hood-2009-execution-nidal-hassan-sursis-accorde-tireur-rejete-appel", titre: 'Fusillade de Fort Hood en 2009 : le sursis accordé au tireur rejeté en appel', extrait: 'Une cour d\'appel américaine a rejeté mardi une décision de première instance qui avait suspendu l\'exécution par peloton, prévue ce jeudi, du condamné à mort Nidal Hasan, auteur d\'une fusillade meurtrière en 2009 sur la base militaire de For...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/etats-unis-la-justice-autorise-l-execution-de-l-auteur-de-la-tuerie-de-fort-hood-20261203"
+        }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Cour suprême américaine : les interdictions de fusils AR-15 devant les juges",
+      "sujet": "Les neuf juges fédéraux examinent la constitutionnalité de lois sur les armes",
+      "text": "La **Cour suprême** des États-Unis examine l'interdiction des fusils d'assaut **AR-15**, utilisés dans plusieurs tueries de masse. Des groupes de défense des armes à feu, soutenus par la Maison Blanche, demandent l'annulation des mesures qui, dans une **douzaine d'États**, empêchent d'acheter ou de posséder ces fusils semi-automatiques. Selon la BBC, les neuf juges paraissent divisés. La décision pourrait fixer jusqu'où les États peuvent aller dans l'interdiction de ces armes, détenues par des millions d'Américains.",
+      "why": "La question porte sur le **deuxième amendement** de la Constitution américaine (1791), qui protège le droit de détenir des armes. La Cour suprême compte neuf juges nommés à vie ; sa décision s'imposera à tous les États.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/03/etats-unis-la-cour-supreme-se-penche-sur-l-interdiction-des-fusils-ar-15-des-armes-d-assaut-utilisees-dans-plusieurs-tueries-de-masse_6817819_3210.html", titre: 'Etats-Unis : la Cour suprême se penche sur l’interdiction des fusils AR-15, des armes d’assaut utilisées dans plusieurs tueries de masse', extrait: 'Des groupes de défense des armes à feu, soutenus par la Maison Blanche, demandent l’annulation des mesures empêchant, dans une douzaine d’Etats, d’acheter ou de posséder ces fusils semi-automatiques très répandus dans le pays.' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss", titre: 'US Supreme Court divided over bans on assault-style rifles used in many mass shootings', extrait: 'The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.' },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles?traffic_source=rss", titre: 'US Supreme Court weighs challenge to bans on AR-15-style rifles', extrait: 'A major Second Amendment case could determine how far states can go in banning the firearms owned by millions.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Bolivie : l'ex-général Zúñiga condamné à quinze ans pour le putsch raté de 2024",
+      "sujet": "Un ancien chef militaire est jugé pour une tentative de coup de force",
+      "text": "L'ancien général **Juan José Zúñiga**, meneur du coup d'État raté du **26 juin 2024**, a été condamné mercredi à **quinze ans de prison**. Il a été reconnu coupable de « complicité de terrorisme et soulèvement armé ». À l'issue du verdict, il a répété qu'il n'avait jamais eu l'intention de renverser le pouvoir et qu'il avait agi sur ordre du président de l'époque, **Luis Arce**, dans une mise en scène.",
+      "why": "Un **putsch** est une prise de pouvoir par la force, souvent menée par des militaires. Ici, l'accusé conteste l'intention putschiste en invoquant un ordre du président de l'époque : sa version est donc à attribuer à lui seul.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/03/en-bolivie-juan-jose-zuniga-meneur-du-coup-d-etat-rate-de-2024-condamne-a-quinze-ans-de-prison_6817814_3210.html", titre: 'En Bolivie, Juan José Zuñiga, meneur du coup d’Etat raté de 2024, condamné à quinze ans de prison', extrait: 'A l’issue du verdict, prononcé mercredi, l’ancien général a répété qu’il n’avait jamais eu l’intention de renverser le pouvoir, le 26 juin 2024, mais qu’il s’agissait d’une mise en scène fomentée avec le président de l’époque et visant à re...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/bolivie-l-ancien-chef-de-l-armee-condamne-a-15-ans-de-prison-pour-un-putsch-rate-en-2024-20261203"
+        }
+      ]
+    },
+    {
+      "tag": "Sport",
+      "title": "CAF Awards 2026 : Achraf Hakimi de nouveau sacré joueur africain de l'année",
+      "sujet": "Les trophées du football africain récompensent leurs meilleurs joueurs",
+      "text": "Le Marocain **Achraf Hakimi** a conservé le titre de meilleur joueur africain de l'année, décerné par la **Confédération africaine de football** (CAF) mercredi 2 décembre à **Lagos**, au Nigeria : c'est la deuxième année consécutive. France 24 salue une saison XXL entre Ligue des champions avec Paris et finale de la CAN avec le Maroc. Chez les femmes, la Malawienne **Temwa Chawinga** est élue meilleure joueuse.",
+      "why": "La CAF organise la Coupe d'Afrique des nations (CAN) et ces trophées annuels. Un fait de sport se traite avec les mêmes règles que les autres : deux sources, des chiffres vérifiés, des noms exacts.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/sports/20261202-ballon-or-africain-marocain-achraf-hakimi-caf-awards"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/afrique-foot/20261202-caf-awards-2026-temwa-chawinga-et-achraf-hakimi-%C3%A9lus-meilleure-joueuse-et-meilleur-joueur-de-l-ann%C3%A9e", titre: 'CAF Awards 2026: Temwa Chawinga et Achraf Hakimi, élus Meilleure joueuse et Meilleur joueur de l\'année', extrait: 'Achraf Hakimi a conservé son prestigieux trophée individuel de Meilleur joueur africain de l’année décerné par la Confédération africaine de football ce mercredi 2 décembre à Lagos au Nigeria. Côté féminin, Temwa Chawinga (Malawi) a été dés...' }
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "id": "XLwgX0SRB2k",
+      "source": "Le Figaro",
+      "title": "«David Lisnard a plusieurs sources électorales : celles de Zemmour, Macron et Pécresse",
+      "tag": "Politique",
+      "story": 0
+    },
+    {
+      "id": "jhAGvj5QHF0",
+      "source": "Le Monde",
+      "title": "Guerre en Ukraine : le cœur de Kiev ciblé par des drones russes",
+      "tag": "Monde",
+      "story": 2
+    },
+    {
+      "id": "ziHjrtMvb9w",
+      "source": "AFP",
+      "title": "Nvidia : revirement de Huang devant le congrès américain",
+      "tag": "Économie",
+      "story": 3
+    },
+    {
+      "id": "VV6dqfB6Wy4",
+      "source": "TV5MONDE Info",
+      "title": "Israël : le nouveau gouvernement bientôt formé ?",
+      "tag": "Monde",
+      "story": 4
+    },
+    {
+      "id": "1lel20pIHBo",
+      "source": "RFI",
+      "title": "CAF Awards : qui pour devenir le meilleur joueur et la meilleure joueuse 2026 ?",
+      "tag": "Sport",
+      "story": 9
+    },
+    {
+      "id": "KOaoDN-3IH4",
+      "source": "France 24",
+      "title": "Le Liban durcit sa position sur le Hezbollah, ses soutiens manifestent",
+      "tag": "Monde"
+    },
+    {
+      "id": "MBPxwxHYmGE",
+      "source": "franceinfo",
+      "title": "Disparition du saxophoniste Maceo Parker",
+      "tag": "Culture"
+    },
+    {
+      "id": "iJpmH1ZRXEA",
+      "source": "franceinfo",
+      "title": "Droit de vote à 16 ans ?",
+      "tag": "Société"
+    },
+    {
+      "id": "pRv6BGidkuQ",
+      "source": "Le Parisien",
+      "title": "Cisjordanie : trois lieux de culte chrétiens attaqués par des colons",
+      "tag": "Monde"
+    }
+  ],
+  "memo": [
+    "David Lisnard gagne **17 points en deux mois** dans les cotes d'avenir du *Figaro* : il est **troisième**, derrière Marine Le Pen et Jordan Bardella.",
+    "Sébastien Lecornu envisage un **remaniement en janvier**, avec moins de ministres, selon *Le Parisien*.",
+    "Frappes russes du 2 décembre : **au moins 24 morts** (25 selon la BBC) ; l'**ambassade d'Allemagne** à Kiev est endommagée.",
+    "Nvidia : **Alice Huang** aurait demandé un poste à Jensen Huang, qui ne l'avait pas mentionné lors de sa première audition.",
+    "Fort Hood : exécution de **Nidal Hasan** reprogrammée à **samedi** ; Bolivie : **15 ans** de prison pour Zúñiga."
+  ],
+  "lessons": [
+    {
+      "title": "Le quiz de la une",
+      "icon": "☕",
+      "desc": "France",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "À quelle place David Lisnard se hisse-t-il dans les cotes d'avenir du Figaro ?",
+          "c": [
+            "La troisième, derrière Marine Le Pen et Jordan Bardella",
+            "La première",
+            "La deuxième, derrière Marine Le Pen",
+            "La cinquième"
+          ],
+          "a": 0,
+          "x": "Il gagne 17 points en deux mois, tandis qu'Édouard Philippe poursuit son décrochage.",
+          "qv": [
+            "Où le classement des cotes d'avenir du Figaro place-t-il le maire de Cannes ?",
+            "Derrière quels deux responsables politiques David Lisnard se situe-t-il dans ce classement ?",
+            "Quelle position occupe désormais le maire de Cannes parmi les personnalités politiques testées par Le Figaro ?",
+            "Dans les cotes d'avenir publiées par Le Figaro, quel est le rang de David Lisnard ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Que risque de bouleverser la possibilité d'un David Lisnard au second tour ?",
+          "c": [
+            "Les stratégies prévues par les acteurs de la campagne",
+            "Le calendrier officiel de l'élection",
+            "Le mode de scrutin de la présidentielle",
+            "La date du premier tour"
+          ],
+          "a": 0,
+          "x": "franceinfo parle d'un « virage » dans la campagne, tout en rappelant la prudence de rigueur face à un sondage publié à cinq mois du scrutin.",
+          "qv": [
+            "Que change, selon franceinfo, un sondage qui place David Lisnard au second tour ?",
+            "Pourquoi franceinfo parle-t-elle d'un « virage dans la campagne » ?",
+            "Que pourrait bouleverser la présence de David Lisnard au second tour ?",
+            "Qu'est-ce que le sondage sur David Lisnard risque de remettre en cause ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Selon Le Figaro, le score de David Lisnard a progressé de 17 points en seulement deux mois.",
+          "a": true,
+          "x": "C'est la hausse décrite par Le Figaro dans ses cotes d'avenir.",
+          "vv": [
+            {
+              "q": "Le score de David Lisnard a progressé de 17 points en deux mois, selon Le Figaro.",
+              "a": true,
+              "x": "C'est exactement la hausse relevée par Le Figaro."
+            },
+            {
+              "q": "David Lisnard a gagné 7 points en un mois dans les cotes d'avenir du Figaro.",
+              "a": false,
+              "x": "La hausse est de 17 points en deux mois."
+            },
+            {
+              "q": "Édouard Philippe poursuit son décrochage dans les cotes d'avenir du Figaro.",
+              "a": true,
+              "x": "Il recule pendant que Lisnard progresse."
+            },
+            {
+              "q": "Dans les cotes d'avenir du Figaro, Édouard Philippe progresse et devance David Lisnard.",
+              "a": false,
+              "x": "Philippe poursuit son décrochage et Lisnard se hisse à la troisième place."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Que reproche Édouard Philippe au second quinquennat d'Emmanuel Macron ?",
+          "c": [
+            "D'avoir laissé « les vannes ouvertes » après le Covid-19",
+            "D'avoir supprimé le poste de Premier ministre",
+            "D'avoir reporté la présidentielle",
+            "D'avoir quitté l'Union européenne"
+          ],
+          "a": 0,
+          "x": "Il juge ce quinquennat « le plus raté de la Ve République » et rappelle qu'il avait ramené le déficit sous 3 %.",
+          "qv": [
+            "Pourquoi Édouard Philippe juge-t-il le second quinquennat de Macron « le plus raté de la Ve République » ?",
+            "Quel reproche budgétaire le candidat d'Horizons adresse-t-il à Emmanuel Macron ?",
+            "Que dénonce Édouard Philippe à propos de l'après-Covid-19 ?",
+            "Sur quoi Édouard Philippe fonde-t-il sa critique du bilan d'Emmanuel Macron ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Édouard Philippe affirme avoir ramené le déficit public sous 3 %.",
+          "a": true,
+          "x": "Il l'oppose à l'attitude de Macron, qui aurait laissé « les vannes ouvertes ».",
+          "vv": [
+            {
+              "q": "Le candidat d'Horizons dit avoir ramené le déficit sous 3 %.",
+              "a": true,
+              "x": "C'est son argument face au second quinquennat de Macron."
+            },
+            {
+              "q": "Édouard Philippe reconnaît avoir laissé le déficit dépasser 3 %.",
+              "a": false,
+              "x": "Il affirme au contraire l'avoir ramené sous 3 %."
+            },
+            {
+              "q": "Édouard Philippe juge le second quinquennat d'Emmanuel Macron « le plus raté de la Ve République ».",
+              "a": true,
+              "x": "C'est sa formule, rapportée par franceinfo et Le Figaro."
+            },
+            {
+              "q": "Édouard Philippe estime que le second quinquennat de Macron est le meilleur de la Ve République.",
+              "a": false,
+              "x": "Il le juge « le plus raté de la Ve République »."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel Premier ministre envisage un remaniement du gouvernement en janvier ?",
+          "c": [
+            "Sébastien Lecornu",
+            "François Bayrou",
+            "Gabriel Attal",
+            "Michel Barnier"
+          ],
+          "a": 0,
+          "x": "L'information vient du Parisien et a été confirmée par franceinfo et par l'AFP.",
+          "qv": [
+            "Qui, à Matignon, a l'intention de procéder à un remaniement début janvier ?",
+            "Quel chef de gouvernement veut réduire le nombre de ministres début janvier ?",
+            "À qui Le Parisien attribue-t-il le projet de remaniement de janvier ?",
+            "Quel Premier ministre pourrait redessiner le gouvernement dès le début de l'année ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi Sébastien Lecornu envisagerait-il de réduire le nombre de ministres ?",
+          "c": [
+            "Pour libérer certains ministres qui se consacreraient à la campagne présidentielle de 2027",
+            "Pour faire des économies de fonctionnement exigées par l'Union européenne",
+            "Pour répondre à une décision du Conseil constitutionnel",
+            "Pour préparer sa démission"
+          ],
+          "a": 0,
+          "x": "Selon 20 Minutes et l'AFP, il s'agirait notamment de permettre à certains ministres de faire campagne.",
+          "qv": [
+            "Quel motif est avancé pour un remaniement avec moins de ministres début janvier ?",
+            "À quoi servirait la réduction du nombre de ministres, selon 20 Minutes ?",
+            "Pourquoi certains ministres pourraient-ils quitter le gouvernement en janvier ?",
+            "Quelle raison liée à 2027 explique le projet de remaniement ?"
+          ]
+        },
+        {
+          "t": "match",
+          "q": "Associe chaque acteur à son rôle dans l'actualité politique du jour",
+          "pairs": [
+            [
+              "Sébastien Lecornu",
+              "Premier ministre qui envisage un remaniement"
+            ],
+            [
+              "David Lisnard",
+              "Maire de Cannes en forte hausse dans les sondages"
+            ],
+            [
+              "Édouard Philippe",
+              "Candidat d'Horizons qui juge le quinquennat de Macron « le plus raté »"
+            ],
+            [
+              "Le Parisien",
+              "Journal à l'origine de l'information sur le remaniement"
+            ]
+          ],
+          "x": "Le Parisien a donné l'information, confirmée par franceinfo et par l'AFP."
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe Premier ministre Sébastien Lecornu a l'intention de procéder à un remaniement du gouvernement début janvier, selon Le Parisien, information confirmée par franceinfo et l'AFP. Il envisagerait de réduire le nombre de ministres, notamment pour permettre à certains de se consacrer à la campagne présidentielle de 2027.\n\nÉcris un **titre** de 90 signes maximum.",
+          "max": 90,
+          "model": "Remaniement : Lecornu veut réduire le nombre de ministres début janvier",
+          "crit": [
+            "90 signes maximum",
+            "L'information principale (le remaniement) est claire",
+            "Le Premier ministre est nommé",
+            "Le titre ne contient ni jugement ni information inventée"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Le tour du monde",
+      "icon": "🌍",
+      "desc": "International et Europe",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Où se trouve l'ambassade endommagée par une frappe russe mercredi 2 décembre ?",
+          "c": [
+            "À Kiev, c'est celle de l'Allemagne",
+            "À Kharkiv, c'est celle de la France",
+            "À Kiev, c'est celle du Royaume-Uni",
+            "À Odessa, c'est celle de la Pologne"
+          ],
+          "a": 0,
+          "x": "Pour Le Monde, c'est la troisième représentation diplomatique touchée en quinze jours.",
+          "qv": [
+            "Quelle représentation diplomatique a été endommagée à Kiev par une frappe russe ?",
+            "Quel pays voit son ambassade touchée dans le quartier de l'Opéra de Kiev ?",
+            "Quelle ambassade est la troisième touchée en quinze jours, selon Le Monde ?",
+            "Dans quelle capitale et pour quel pays une ambassade a-t-elle été endommagée mercredi ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi Le Monde juge-t-il que ces frappes visent aussi les alliés de Zelensky ?",
+          "c": [
+            "Parce que Moscou cherche à décourager le soutien à l'Ukraine, selon Le Monde",
+            "Parce que l'Ukraine a demandé leur évacuation",
+            "Parce que les ambassades étaient fermées",
+            "Parce que l'ONU l'a ordonné"
+          ],
+          "a": 0,
+          "x": "Le Monde parle d'une volonté de décourager le soutien à l'Ukraine, alors que le débat monte chez ses alliés.",
+          "qv": [
+            "Quelle intention Le Monde prête-t-il à Moscou en frappant le quartier des ambassades ?",
+            "Que cherche à obtenir Vladimir Poutine selon Le Monde ?",
+            "Quel est, d'après Le Monde, l'enjeu des frappes sur le quartier de l'Opéra de Kiev ?",
+            "Que risque de décourager la répétition des frappes près des ambassades ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Les autorités ukrainiennes ont compté au moins 24 morts dans les frappes russes du 2 décembre, selon RFI.",
+          "a": true,
+          "x": "La BBC parle de 25 morts : les médias n'ont pas tous le même bilan, d'où le « au moins ».",
+          "vv": [
+            {
+              "q": "RFI fait état d'au moins 24 morts dans les frappes russes du 2 décembre.",
+              "a": true,
+              "x": "Dont dix à Kiev et six à Kharkiv."
+            },
+            {
+              "q": "Selon RFI, les frappes russes du 2 décembre ont fait six morts à Kiev.",
+              "a": false,
+              "x": "Dix à Kiev, six à Kharkiv."
+            },
+            {
+              "q": "La BBC compte 25 morts dans les frappes russes du 2 décembre.",
+              "a": true,
+              "x": "RFI en compte au moins 24 : le bilan diffère selon les médias."
+            },
+            {
+              "q": "La BBC compte 14 morts dans les frappes russes du 2 décembre.",
+              "a": false,
+              "x": "La BBC parle de 25 morts."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Qui a été tué lors de la frappe sur l'Opéra national d'Ukraine ?",
+          "c": [
+            "Un contrebassiste de 80 ans",
+            "Le directeur de l'Opéra",
+            "Une danseuse étoile",
+            "Un chef d'orchestre de 50 ans"
+          ],
+          "a": 0,
+          "x": "L'Opéra a annulé toutes ses prochaines représentations.",
+          "qv": [
+            "Quel musicien est mort pendant une répétition de ballet à Kiev ?",
+            "Quelle victime a été signalée à l'Opéra national d'Ukraine ?",
+            "Qui a perdu la vie lors d'une répétition de ballet touchée par un drone russe ?",
+            "Quel âge avait le musicien tué à l'Opéra de Kiev et quel était son instrument ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Selon le député démocrate Gregory Meeks, que Alice Huang avait-elle demandé à Jensen Huang ?",
+          "c": [
+            "De l'embaucher à un poste de relations avec le gouvernement en Chine",
+            "De lui vendre des actions Nvidia",
+            "De démissionner de Nvidia",
+            "De financer une campagne électorale"
+          ],
+          "a": 0,
+          "x": "Le directeur juridique de Nvidia dit lui avoir conseillé de « ne pas le faire ».",
+          "qv": [
+            "Quel poste Alice Huang aurait-elle réclamé à Jensen Huang ?",
+            "Quelle demande le directeur juridique de Nvidia a-t-il déconseillé au PDG ?",
+            "Qu'aurait voulu obtenir la femme d'affaires chinoise Alice Huang de la part de Jensen Huang ?",
+            "À quelle demande Tim Teter a-t-il répondu « ne pas le faire » ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi la demande d'Alice Huang embarrasse-t-elle Jensen Huang ?",
+          "c": [
+            "Il ne l'avait pas mentionnée lors de sa première audition",
+            "Il avait refusé de comparaître",
+            "Elle a été publiée par Nvidia",
+            "Elle a été rejetée par la justice chinoise"
+          ],
+          "a": 0,
+          "x": "Le Temps souligne que le patron de Nvidia n'avait pas évoqué cette demande lors de sa première audition.",
+          "qv": [
+            "Qu'est-ce qui rend cette révélation embarrassante pour le patron de Nvidia ?",
+            "Que n'avait pas dit Jensen Huang aux élus lors de sa première audition ?",
+            "Quel reproche implicite pèse sur Jensen Huang après le témoignage de Tim Teter ?",
+            "Pourquoi Le Temps parle-t-il d'une « nouvelle révélation embarrassante » ?"
+          ]
+        },
+        {
+          "t": "match",
+          "q": "Associe chaque pays à son actualité judiciaire ou politique du jour",
+          "pairs": [
+            [
+              "Espagne",
+              "Un rapport de la garde civile met en cause Pedro Sánchez"
+            ],
+            [
+              "Israël",
+              "Gadi Eisenkot négocie une coalition contre Nétanyahou"
+            ],
+            [
+              "Bolivie",
+              "L'ex-général Zúñiga est condamné à quinze ans de prison"
+            ],
+            [
+              "États-Unis",
+              "La Cour suprême examine les interdictions des fusils AR-15"
+            ]
+          ],
+          "x": "Quatre infos du jour, quatre régions : Europe, Moyen-Orient, Amérique du Sud, Amérique du Nord."
+        },
+        {
+          "t": "order",
+          "q": "Remets dans l'ordre les étapes de l'affaire de l'exécution de Nidal Hasan",
+          "items": [
+            "Fusillade de Fort Hood",
+            "Condamnation à mort de Nidal Hasan",
+            "Suspension de l'exécution par un juge de première instance",
+            "Annulation de cette suspension par une cour d'appel",
+            "Exécution reprogrammée à samedi"
+          ],
+          "x": "La fusillade date de 2009 ; le juge a suspendu l'exécution lundi, la cour d'appel a annulé cette décision mercredi."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nL'ancien général Juan José Zúñiga, meneur du coup d'État raté du 26 juin 2024 en Bolivie, a été condamné mercredi à quinze ans de prison, reconnu coupable de « complicité de terrorisme et soulèvement armé ». Il maintient avoir agi sur ordre du président de l'époque, Luis Arce.\n\nRédige un **chapô** de 200 signes maximum.",
+          "max": 200,
+          "model": "L'ex-général Zúñiga, meneur du putsch raté de 2024 en Bolivie, est condamné à quinze ans de prison. Il affirme avoir agi sur ordre de l'ancien président Arce.",
+          "crit": [
+            "200 signes maximum",
+            "Le condamné et la peine sont indiqués",
+            "La version de l'accusé est attribuée à lui seul",
+            "Le chapô ne recopie pas le titre"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Médias & atelier",
+      "icon": "🎙️",
+      "desc": "Médias + écriture",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel joueur a été élu meilleur joueur africain de l'année aux CAF Awards 2026 ?",
+          "c": [
+            "Achraf Hakimi",
+            "Mohamed Salah",
+            "Victor Osimhen",
+            "Sadio Mané"
+          ],
+          "a": 0,
+          "x": "C'est sa deuxième année consécutive, selon France 24 et RFI.",
+          "qv": [
+            "Qui conserve le titre de meilleur joueur africain en 2026 ?",
+            "Quel Marocain a été sacré à Lagos mercredi 2 décembre ?",
+            "Quel joueur du Maroc remporte les CAF Awards pour la deuxième année de suite ?",
+            "Qui succède à lui-même au palmarès du meilleur joueur africain ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle joueuse a été élue meilleure joueuse africaine de l'année ?",
+          "c": [
+            "Temwa Chawinga",
+            "Asisat Oshoala",
+            "Ghizlane Chebbak",
+            "Barbra Banda"
+          ],
+          "a": 0,
+          "x": "Elle est originaire du Malawi, selon RFI.",
+          "qv": [
+            "Qui est la meilleure joueuse africaine de l'année 2026 ?",
+            "Quelle Malawienne est récompensée aux CAF Awards ?",
+            "Quelle joueuse du Malawi est distinguée à Lagos ?",
+            "Qui, côté féminin, est élue aux CAF Awards 2026 ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Les CAF Awards 2026 ont été décernés à Lagos, au Nigeria.",
+          "a": true,
+          "x": "La cérémonie a eu lieu mercredi 2 décembre.",
+          "vv": [
+            {
+              "q": "La cérémonie des CAF Awards 2026 s'est tenue à Lagos.",
+              "a": true,
+              "x": "Au Nigeria, mercredi 2 décembre."
+            },
+            {
+              "q": "Les CAF Awards 2026 ont eu lieu à Casablanca, au Maroc.",
+              "a": false,
+              "x": "Ils ont eu lieu à Lagos, au Nigeria."
+            },
+            {
+              "q": "Achraf Hakimi a reçu ce trophée pour la deuxième année consécutive.",
+              "a": true,
+              "x": "Il l'avait déjà gagné en 2025."
+            },
+            {
+              "q": "Achraf Hakimi a reçu ce trophée pour la première fois en 2026.",
+              "a": false,
+              "x": "Il l'avait déjà remporté en 2025."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Comment écrire proprement le bilan des frappes russes du 2 décembre quand RFI compte 24 morts et la BBC 25 ?",
+          "c": [
+            "« Au moins 24 morts, 25 selon la BBC »",
+            "Toujours retenir le chiffre le plus élevé",
+            "Ne donner aucun chiffre",
+            "Faire la moyenne des deux bilans"
+          ],
+          "a": 0,
+          "x": "Quand deux rédactions divergent, on signale l'écart plutôt que de trancher.",
+          "qv": [
+            "Que doit faire un journaliste quand deux médias donnent un bilan différent ?",
+            "Quelle formule respecte l'écart entre le bilan de RFI et celui de la BBC ?",
+            "Pourquoi écrit-on « au moins 24 morts » plutôt qu'un chiffre unique ?",
+            "Comment présenter deux bilans qui divergent sans inventer ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi faut-il écrire « selon le député démocrate Gregory Meeks » à propos de l'affaire Nvidia ?",
+          "c": [
+            "Parce que ces faits sont rapportés par un élu à partir d'une audition à huis clos",
+            "Parce que le député a signé un document officiel",
+            "Parce que Nvidia l'a confirmé",
+            "Parce que l'audition était publique"
+          ],
+          "a": 0,
+          "x": "On attribue les faits à leur source tant qu'ils ne sont pas établis par un document vérifié.",
+          "qv": [
+            "Pourquoi attribuer l'information sur Alice Huang à un élu démocrate ?",
+            "Quelle précaution journalistique s'impose pour les faits rapportés depuis une audition à huis clos ?",
+            "Que justifie l'emploi de « selon… » dans un article sur l'affaire Nvidia ?",
+            "Pourquoi ne pas présenter comme établis les propos de Tim Teter ?"
+          ]
+        },
+        {
+          "t": "match",
+          "q": "Associe chaque média à l'information qu'il a rapportée aujourd'hui",
+          "pairs": [
+            [
+              "RFI",
+              "Un bilan d'au moins 24 morts dans les frappes russes"
+            ],
+            [
+              "Le Temps",
+              "Une demande d'embauche d'Alice Huang à Jensen Huang"
+            ],
+            [
+              "BBC News",
+              "Des juges américains divisés sur les fusils AR-15"
+            ],
+            [
+              "The New York Times",
+              "Des accords de coalition revendiqués par Gadi Eisenkot"
+            ]
+          ],
+          "x": "Recouper, c'est retrouver le même fait chez plusieurs rédactions."
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nL'ancien général Juan José Zúñiga, meneur du coup d'État raté du 26 juin 2024 en Bolivie, a été condamné mercredi à quinze ans de prison, reconnu coupable de « complicité de terrorisme et soulèvement armé ».\n\nÉcris un **titre** de 80 signes maximum.",
+          "max": 80,
+          "model": "Bolivie : quinze ans de prison pour l'ex-général Zúñiga, meneur du putsch raté",
+          "crit": [
+            "80 signes maximum",
+            "Le condamné et la peine apparaissent",
+            "Le pays est précisé",
+            "Le titre reste factuel"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🎯 Attaque",
+          "src": "Faits : la garde civile espagnole a rendu public un rapport mercredi · le rapport pointe le rôle présumé de Pedro Sánchez dans une officine qui interférerait dans des dossiers judiciaires visant ses proches · Pedro Sánchez, Premier ministre sortant, a été battu dimanche aux législatives · il a dénoncé le rapport.\n\nRédige l'**attaque** (première phrase) d'un article, 250 signes maximum.",
+          "max": 250,
+          "model": "Battu dimanche aux législatives, le Premier ministre sortant espagnol Pedro Sánchez est visé par un rapport de la garde civile, qui pointe son rôle présumé dans une officine interférant dans des dossiers judiciaires.",
+          "crit": [
+            "250 signes maximum",
+            "L'information principale (le rapport) figure dans la phrase",
+            "Le mot « présumé » ou « selon » protège la personne visée",
+            "Une seule phrase"
+          ]
+        }
+      ]
+    }
+  ]
+};
