@@ -323,8 +323,7 @@ window.SCOOP_DAYS['2026-12-03'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/03/jensen-huang-reconnait-devant-le-congres-americain-que-des-puces-nvidia-font-l-objet-d-une-contrebande-vers-l-etranger_6817913_3210.html"
-        },
+          "url": "https://www.lemonde.fr/international/article/2026/12/03/jensen-huang-reconnait-devant-le-congres-americain-que-des-puces-nvidia-font-l-objet-d-une-contrebande-vers-l-etranger_6817913_3210.html", titre: 'Jensen Huang reconnaît devant le Congrès américain que des puces Nvidia font l’objet de contrebande vers l’étranger', extrait: 'Le PDG de Nvidia est auditionné devant la commission bancaire du Sénat sur le scandale mêlant adultère, espionnage et contrebande qui remue l’entreprise américaine depuis plus d’un mois.' },
         {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/conjoncture/affaire-nvidia-jensen-huang-reconnait-a-son-grand-regret-que-des-puces-font-l-objet-d-une-contrebande-vers-l-etranger-20261203"
@@ -356,8 +355,46 @@ window.SCOOP_DAYS['2026-12-03'] = {
         },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/economie-et-social/031226/cancer-du-sein-et-travail-l-assemblee-presse-le-gouvernement-d-agir"
-        }
+          "url": "https://www.mediapart.fr/journal/economie-et-social/031226/cancer-du-sein-et-travail-l-assemblee-presse-le-gouvernement-d-agir", titre: 'Cancer du sein et travail: l’Assemblée presse le gouvernement d’agir', extrait: 'Jeudi 3 décembre, l’Assemblée nationale a adopté sans opposition une résolution qui invite le gouvernement à inscrire le cancer du sein, le plus meurtrier chez les femmes, dans les tableaux de maladies professionnelles. Un vote symbolique: ...' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Russie : Moscou convoque les ambassadeurs français et britannique après un « faux grossier »",
+      "sujet": "Un document attribué à Emmanuel Macron et au Premier ministre britannique provoque une crise diplomatique",
+      "text": "La diplomatie russe a **convoqué jeudi 3 décembre** les ambassadeurs de **France** et du **Royaume-Uni** à Moscou, à partir d'une **fausse transcription** d'un échange entre le président français et le Premier ministre britannique, **affirment Paris et Londres**. La présidence française juge ce document, qui prêterait à Emmanuel Macron l'intention de prolonger la guerre en Ukraine « au moins jusqu'en 2029 », de la « **propagande russe** », selon franceinfo.",
+      "why": "Le journaliste **attribue** chaque qualification (« faux grossier », « propagande russe ») à Paris et Londres au lieu de la présenter comme un fait établi, et cite les mots exacts.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/moscou-convoque-les-ambassadeurs-francais-et-britannique-apres-la-fuite-d-un-faux-document-selon-paris-et-londres_8313240.html#xtor=RSS-3-[lestitres]", titre: 'Moscou convoque les ambassadeurs français et britannique après la "fuite" d\'un document qualifié de "faux grossier" par Paris', extrait: 'La présidence française a qualifié de "propagande russe" ce document, qui prête à Emmanuel Macron l\'intention de prolonger la guerre en Ukraine "au moins jusqu\'en 2029".' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261203-faux-grossier-paris-londres-d%C3%A9noncent-convocation-leurs-ambassadeurs-moscou", titre: '"Un faux grossier" : Paris et Londres dénoncent la convocation de leurs ambassadeurs à Moscou', extrait: 'La diplomatie russe a convoqué jeudi les ambassadeurs français et britannique à Moscou sur la base d\'une fausse transcription d\'échange entre le président français et le Premier ministre britannique, affirment Paris et Londres.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261203-moscou-convoque-les-ambassadeurs-fran%C3%A7ais-et-britannique-apr%C3%A8s-une-fuite-un-faux-grossier-selon-paris", titre: 'Moscou convoque les ambassadeurs français et britannique après une «fuite», un «faux grossier», selon Paris', extrait: 'La diplomatie russe a convoqué les ambassadeurs français et britannique, ont rapporté jeudi les agences russes, après que Moscou a dénoncé le « contenu » d\'une transcription d\'échange entre le président français et le Premier ministre brita...' },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-la-russie-convoque-les-ambassadeurs-francais-et-britannique_6816226_3210.html", titre: 'EN DIRECT, guerre en Ukraine : Paris dénonce un « faux grossier » à l’origine de la convocation par la Russie des ambassadeurs français et britannique', extrait: 'Le porte-parole du Kremlin et le ministère de la défense russe ont affirmé jeudi que plusieurs pays européens préparaient l’annexion de l’exclave russe de Kaliningrad. Ces accusations font écho à une prétendue transcription d’un entretien t...' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Otan : la Pologne défend l'idée d'abattre des missiles russes dans le ciel ukrainien, Moscou menace",
+      "sujet": "Une proposition polonaise divise les alliés et suscite des menaces russes",
+      "text": "Lors d'une réunion de l'**Otan** mercredi 2 décembre, la **Pologne** a défendu la possibilité d'**abattre dans le ciel ukrainien** des drones ou missiles russes se dirigeant vers un pays de l'Alliance, selon France 24. **Moscou** a mis en garde l'Otan contre toute interception, et la proposition, soutenue par le secrétaire d'État américain **Marco Rubio**, **divise les alliés**, d'après Euronews.",
+      "why": "Le fait est **daté et attribué** : une proposition polonaise (et non une décision de l'Otan) et une mise en garde de Moscou, rapportées par deux rédactions.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261203-chasse-drones-missiles-russes-quand-pologne-menace-intervenir-ciel-ukrainien", titre: 'Chasse aux drones et missiles russes : quand la Pologne menace d\'intervenir dans le ciel ukrainien', extrait: 'La Pologne a défendu lors d\'une réunion de l\'Otan, mercredi, la possibilité d\'abattre dans le ciel ukrainien des drones ou missiles russes qui se dirigeraient vers un pays de l\'Alliance atlantique. Ce serait franchir ce qui était considéré ...' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/03/moscou-met-en-garde-lotan-contre-toute-interception-de-missiles-russes-dans-le-ciel-ukrain", titre: 'Moscou met en garde l\'OTAN contre toute interception de missiles russes dans le ciel ukrainien', extrait: 'Soutenue par le secrétaire d\'État américain Marco Rubio, la proposition polonaise d\'abattre les missiles et drones russes menaçant le territoire de l\'Alliance, avant même qu\'ils ne quittent l\'espace aérien ukrainien divise les alliés.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/monde/ukraine/4267606-20261203-guerre-ukraine-russie-menace-clairement-pologne-continue-prendre-civils?at_medium=display&at_campaign=149", titre: 'Guerre en Ukraine : La Russie menace clairement la Pologne et continue de s’en prendre aux civils', extrait: '« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce jeudi, la Russie a menacé la Pologne de fortes représailles en cas d’interception de missiles dans le ciel ukrainien, tandis que des frappes ont visé un centre commerc...' }
       ]
     }
   ],
@@ -1161,6 +1198,69 @@ window.SCOOP_DAYS['2026-12-03'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Comment Paris qualifie-t-elle le document à l'origine de la convocation des ambassadeurs ?",
+          "c": [
+            "Un faux grossier",
+            "Un accord secret",
+            "Un communiqué officiel",
+            "Un traité signé"
+          ],
+          "a": 0,
+          "x": "franceinfo, France 24 et RFI : le document est qualifié de « faux grossier » par Paris."
+        },
+        {
+          "t": "vf",
+          "q": "Paris et Londres affirment que la convocation repose sur une fausse transcription d'un échange entre Emmanuel Macron et le Premier ministre britannique.",
+          "a": true,
+          "x": "France 24 : « une fausse transcription d'échange », affirment Paris et Londres."
+        },
+        {
+          "t": "input",
+          "q": "Complète : la présidence française qualifie le document de « propagande _____ » (franceinfo).",
+          "a": [
+            "russe"
+          ],
+          "x": "franceinfo : « propagande russe »."
+        },
+        {
+          "t": "qcm",
+          "q": "Que la Pologne a-t-elle défendu lors d'une réunion de l'Otan mercredi ?",
+          "c": [
+            "Abattre dans le ciel ukrainien des drones ou missiles russes visant l'Alliance",
+            "Un cessez-le-feu immédiat",
+            "Le départ de l'Ukraine de l'Otan",
+            "L'envoi de troupes à Moscou"
+          ],
+          "a": 0,
+          "x": "France 24 : la possibilité d'abattre dans le ciel ukrainien des drones ou missiles russes."
+        },
+        {
+          "t": "vf",
+          "q": "Selon Euronews, la proposition polonaise est soutenue par Marco Rubio.",
+          "a": true,
+          "x": "Euronews : proposition soutenue par le secrétaire d'État américain Marco Rubio."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Titre",
+          "src": "Dépêche :\n\nLa diplomatie russe a convoqué jeudi 3 décembre les ambassadeurs de France et du Royaume-Uni à Moscou, à partir d'une fausse transcription d'un échange entre le président français et le Premier ministre britannique, affirment Paris et Londres.",
+          "max": 90,
+          "model": "Moscou convoque les ambassadeurs français et britannique après un « faux grossier »",
+          "crit": [
+            "90 signes maximum",
+            "Le fait nouveau est énoncé : la convocation des ambassadeurs",
+            "La qualification de « faux » est attribuée à Paris (et Londres)"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1183,6 +1283,13 @@ window.SCOOP_DAYS['2026-12-03'] = {
       "stories": [
         14,
         15
+      ]
+    },
+    {
+      "at": "21:00",
+      "stories": [
+        16,
+        17
       ]
     }
   ]
