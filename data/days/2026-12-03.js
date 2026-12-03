@@ -313,6 +313,52 @@ window.SCOOP_DAYS['2026-12-03'] = {
           "url": "https://www.lefigaro.fr/sports/autres-sports/en-direct-mondiaux-de-natation-en-petit-bassin-marchand-vise-le-titre-sur-le-200m-papillon-un-record-du-monde-a-la-cle-20261203"
         }
       ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Affaire Nvidia : Jensen Huang reconnaît devant le Sénat américain une contrebande de puces",
+      "sujet": "Un patron auditionné admet un trafic qu'il disait ignorer",
+      "text": "Lors de sa **première audition publique** devant la commission bancaire du **Sénat américain**, jeudi 3 décembre, le PDG de **Nvidia**, **Jensen Huang**, a reconnu « à son grand regret » que des puces de l'entreprise font l'objet d'une **contrebande** vers l'étranger. Il a toutefois affirmé que **Megaspeed**, au cœur du scandale, n'avait pas elle-même fait passer de puces vers la Chine, selon *Le Figaro* et *Libération*.",
+      "why": "Un aveu devant le Congrès est un **fait nouveau** : le journaliste cite les mots exacts (« à son grand regret ») et **attribue** la défense de Jensen Huang sur Megaspeed (« il a affirmé »), sans la présenter comme établie.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/03/jensen-huang-reconnait-devant-le-congres-americain-que-des-puces-nvidia-font-l-objet-d-une-contrebande-vers-l-etranger_6817913_3210.html"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/affaire-nvidia-jensen-huang-reconnait-a-son-grand-regret-que-des-puces-font-l-objet-d-une-contrebande-vers-l-etranger-20261203"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/lifestyle/hightech/jensen-huang-reconnait-que-des-puces-nvidia-font-lobjet-dune-contrebande-vers-letranger-20261203_OJW37HLMMFEGVNQNVXIPTO43SE/"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261203-affaire-nvidia-%C3%A9lus-am%C3%A9ricains-mettent-garde-jensen-huang-contre-toute-dissimulation"
+        }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Assemblée : cancer du sein et réparations de l'esclavage votés dans la niche écologiste",
+      "sujet": "Les députés adoptent deux textes lors de la journée réservée aux écologistes",
+      "text": "Jeudi 3 décembre, l'**Assemblée nationale** a adopté **à l'unanimité** une **résolution** invitant le gouvernement à inscrire le **cancer du sein** dans les tableaux de **maladies professionnelles**, un vote symbolique. Elle a aussi adopté une **proposition de loi** sur les **réparations de la traite et de l'esclavage**, qui doit encore être examinée au **Sénat**. Ces votes ouvrent la « niche parlementaire » du groupe **Écologiste et social**, selon *Le Monde*.",
+      "why": "Une **résolution** n'a pas de force de loi : elle **invite** le gouvernement, alors qu'une **proposition de loi** doit encore passer au Sénat. Le journaliste distingue les deux textes et précise leur étape (« doit encore être examiné »).",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/03/les-ecologistes-obtiennent-trois-succes-a-l-assemblee-nationale-sur-le-cancer-du-sein-les-reparations-liees-a-l-esclavage-et-l-indemnisation-des-degats-de-la-secheresse_6817895_823448.html"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sante/cancer/les-deputes-adoptent-a-l-unanimite-une-resolution-pour-faciliter-la-reconnaissance-du-cancer-du-sein-comme-maladie-professionnelle_8312577.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/economie-et-social/031226/cancer-du-sein-et-travail-l-assemblee-presse-le-gouvernement-d-agir"
+        }
+      ]
     }
   ],
   "shorts": [
@@ -1044,6 +1090,77 @@ window.SCOOP_DAYS['2026-12-03'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Devant quelle instance Jensen Huang a-t-il été auditionné publiquement jeudi 3 décembre ?",
+          "c": [
+            "La commission bancaire du Sénat américain",
+            "La Chambre des représentants",
+            "La Cour suprême",
+            "La Maison-Blanche"
+          ],
+          "a": 0,
+          "x": "Le Monde : audition devant la commission bancaire du Sénat."
+        },
+        {
+          "t": "vf",
+          "q": "Jensen Huang a affirmé que Megaspeed n'avait pas elle-même fait passer de puces vers la Chine.",
+          "a": true,
+          "x": "Le Figaro et Libération : il a affirmé que Megaspeed n'était pas impliquée."
+        },
+        {
+          "t": "input",
+          "q": "Complète : Jensen Huang a reconnu « à son grand _____ » que des puces font l'objet de contrebande (Le Figaro).",
+          "a": [
+            "regret"
+          ],
+          "x": "Le Figaro : « à son grand regret »."
+        },
+        {
+          "t": "qcm",
+          "q": "Quel texte l'Assemblée a-t-elle adopté à l'unanimité sur le cancer du sein ?",
+          "c": [
+            "Une résolution",
+            "Une loi définitive",
+            "Un décret",
+            "Une ordonnance"
+          ],
+          "a": 0,
+          "x": "franceinfo : une résolution adoptée à l'unanimité, vote symbolique."
+        },
+        {
+          "t": "vf",
+          "q": "La proposition de loi sur les réparations de la traite et de l'esclavage doit encore être examinée au Sénat.",
+          "a": true,
+          "x": "franceinfo : le texte doit encore être examiné au Sénat."
+        },
+        {
+          "t": "input",
+          "q": "Complète : ces votes ouvrent la « niche parlementaire » du groupe Écologiste et _____ (Le Monde).",
+          "a": [
+            "social"
+          ],
+          "x": "Le Monde : groupe Écologiste et social."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Titre",
+          "src": "Dépêche :\n\nLe PDG de Nvidia, Jensen Huang, auditionné jeudi 3 décembre devant la commission bancaire du Sénat américain, a reconnu « à son grand regret » que des puces de l'entreprise font l'objet d'une contrebande vers l'étranger. Il a affirmé que Megaspeed, au cœur du scandale, n'était pas impliquée.",
+          "max": 90,
+          "model": "Nvidia : Jensen Huang reconnaît devant le Sénat une contrebande de puces",
+          "crit": [
+            "90 signes maximum",
+            "Le nom de l'entreprise ou de son patron figure dans le titre",
+            "Le fait nouveau est énoncé : l'aveu d'une contrebande"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1059,6 +1176,13 @@ window.SCOOP_DAYS['2026-12-03'] = {
       "stories": [
         12,
         13
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        14,
+        15
       ]
     }
   ]

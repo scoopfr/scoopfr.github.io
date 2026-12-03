@@ -1,6 +1,6 @@
 /* Scoop — index des éditions (le plus récent en premier). Mis à jour automatiquement. */
 window.SCOOP_DAYS_INDEX = [
-  {"date": "2026-12-03", "title": "Lisnard bouscule la droite, frappes russes sur Kiev, Nvidia : nouvelle révélation", "lessons": 5},
+  {"date": "2026-12-03", "title": "Lisnard bouscule la droite, frappes russes sur Kiev, Nvidia : nouvelle révélation", "lessons": 6},
   {"date": "2026-12-02", "title": "Buffett meurt à 96 ans, Nvidia sous le feu du Congrès, Eisenkot vise le pouvoir", "lessons": 8},
   {"date": "2026-12-01", "title": "Sarkozy condamné en appel, accord Écologistes-LFI, Vox à la porte du pouvoir", "lessons": 7},
   {"date": "2026-11-30", "title": "Espagne : la droite et Vox au pouvoir, Sarkozy fixé, Duterte jugé à La Haye", "lessons": 7},
