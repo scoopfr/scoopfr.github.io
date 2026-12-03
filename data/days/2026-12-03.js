@@ -267,6 +267,52 @@ window.SCOOP_DAYS['2026-12-03'] = {
           "name": "Mediapart",
           "url": "https://www.mediapart.fr/journal/france/031226/flammarion-suspend-la-parution-du-prochain-livre-de-michel-houellebecq", titre: 'Flammarion suspend la parution du prochain livre de Michel Houellebecq', extrait: 'Selon nos informations, la sortie du prochain roman de Michel Houellebecq, prévue début 2027, a été suspendue par sa maison d’édition. Le 19 novembre, «Mediapart» a révélé que l’écrivain était visé par une enquête judiciaire pour agressions...' }
       ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Logement : députés et sénateurs échouent à s'accorder sur le projet de loi",
+      "sujet": "Un texte du gouvernement bloqué faute de compromis au Parlement",
+      "text": "Les sept députés et sept sénateurs de la **commission mixte paritaire** réunis mercredi 2 décembre au soir ne sont pas parvenus à un accord sur le **projet de loi sur le logement**, porté par le ministre **Vincent Jeanbrun**. Celui-ci a déploré un « échec collectif » et s'est dit « très sincèrement écœuré ». Selon Mediapart, le **RN** a voté contre le texte malgré plusieurs concessions obtenues.",
+      "why": "Une **commission mixte paritaire** (CMP) réunit 7 députés et 7 sénateurs pour tenter de rapprocher les deux chambres : son **échec** est un fait vérifiable, à distinguer des réactions politiques, qu'on attribue (« selon Mediapart », « a déploré »).",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/immobilier/reforme-du-logement/les-deputes-et-les-senateurs-echouent-a-s-accorder-sur-le-projet-de-loi-sur-le-logement-un-revers-pour-le-gouvernement_8312346.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/logement/il-y-a-eu-des-postures-des-egoismes-des-jusquau-boutismes-le-projet-de-loi-logement-echoue-en-commission-mixte-paritaire-20261203_HQDW6J3WPJAH3CVO2CTXPTJZSA/"
+        },
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/economie-et-social/031226/projet-de-loi-logement-le-gouvernement-se-prend-un-mur"
+        }
+      ]
+    },
+    {
+      "tag": "Sport",
+      "title": "Natation : Léon Marchand champion du monde et record du monde du 200 m papillon en petit bassin",
+      "sujet": "Un nageur français décroche un deuxième titre mondial",
+      "text": "Le Français **Léon Marchand** a remporté jeudi 3 décembre le **200 m papillon** des championnats du monde de natation en petit bassin, à Pékin, avec un **nouveau record du monde** en **1 min 46 s 30**, selon Le Figaro. C'est son **deuxième titre mondial**, deux jours après son premier sur le 200 m quatre nages. Il s'est imposé au terme d'un duel avec l'Américain **Luca Urlando**.",
+      "why": "En sport, un **record** s'énonce avec le **chrono exact**, l'épreuve et le **bassin** (ici petit bassin, 25 m) : sans cette précision, le lecteur confond avec le grand bassin. Le chiffre est attribué à sa source (« selon Le Figaro »).",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/03/leon-marchand-enchaine-avec-un-nouveau-titre-mondial-et-le-record-du-monde-sur-200-m-papillon-en-petit-bassin_6817875_3242.html"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sports/natation/leon-marchand/leon-marchand-bat-encore-le-record-du-monde-sur-200-m-papillon-et-decroche-son-deuxieme-titre-mondial-en-petit-bassin_8312535.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/sports/mondiaux-de-natation-leon-marchand-survole-les-series-en-papillon-et-fait-tomber-un-vieux-record-de-france-20261203_2FIPYZKG5JGMDAX7Q5R3P3RTQI/"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/sports/autres-sports/en-direct-mondiaux-de-natation-en-petit-bassin-marchand-vise-le-titre-sur-le-200m-papillon-un-record-du-monde-a-la-cle-20261203"
+        }
+      ]
     }
   ],
   "shorts": [
@@ -926,6 +972,78 @@ window.SCOOP_DAYS['2026-12-03'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Combien de députés et de sénateurs siégeaient à la commission mixte paritaire sur le logement ?",
+          "c": [
+            "7 députés et 7 sénateurs",
+            "5 députés et 5 sénateurs",
+            "10 députés et 10 sénateurs",
+            "14 députés et 7 sénateurs"
+          ],
+          "a": 0,
+          "x": "Libération : « Les sept députés et sept sénateurs réunis mercredi 2 décembre au soir »."
+        },
+        {
+          "t": "vf",
+          "q": "Le ministre du Logement Vincent Jeanbrun a parlé d'un « échec collectif » après l'absence de compromis.",
+          "a": true,
+          "x": "franceinfo : il a déploré un « échec collectif »."
+        },
+        {
+          "t": "input",
+          "q": "Complète : le ministre du Logement qui porte le texte s'appelle Vincent _____ (franceinfo).",
+          "a": [
+            "Jeanbrun"
+          ],
+          "x": "franceinfo et Libération : le ministre du Logement, Vincent Jeanbrun."
+        },
+        {
+          "t": "qcm",
+          "q": "Dans quelle ville se déroulent les championnats du monde de natation en petit bassin où Léon Marchand a gagné ?",
+          "c": [
+            "Pékin",
+            "Singapour",
+            "Budapest",
+            "Doha"
+          ],
+          "a": 0,
+          "x": "Le Monde et franceinfo : dans le bassin de Pékin."
+        },
+        {
+          "t": "vf",
+          "q": "Selon Le Figaro, Léon Marchand a battu le record du monde du 200 m papillon en petit bassin en 1 min 46 s 30.",
+          "a": true,
+          "x": "Le Figaro : nouveau record du monde (1'46''30)."
+        },
+        {
+          "t": "input",
+          "q": "Complète : deux jours plus tôt, Marchand avait remporté son premier titre sur le 200 m _____ (Le Monde).",
+          "a": [
+            "quatre nages",
+            "4 nages"
+          ],
+          "x": "Le Monde : premier titre dans l'épreuve du 200 m quatre nages."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nLéon Marchand a remporté jeudi 3 décembre le 200 m papillon des Mondiaux de natation en petit bassin, à Pékin, en battant le record du monde (1 min 46 s 30). C'est son deuxième titre en deux jours, après le 200 m quatre nages. Il a devancé l'Américain Luca Urlando au terme d'un duel serré.",
+          "max": 250,
+          "model": "Léon Marchand est sacré champion du monde du 200 m papillon en petit bassin, jeudi à Pékin, avec un nouveau record du monde en 1 min 46 s 30. C'est son deuxième titre de ces Mondiaux.",
+          "crit": [
+            "250 signes maximum, en 2 phrases",
+            "Qui, quoi, où, quand : Marchand, le titre et le record, Pékin, jeudi 3 décembre",
+            "Le chrono du record est donné avec précision"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -934,6 +1052,13 @@ window.SCOOP_DAYS['2026-12-03'] = {
       "stories": [
         10,
         11
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        12,
+        13
       ]
     }
   ]
