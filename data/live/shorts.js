@@ -1,12 +1,12 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-04T15:40:10.427Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-04T22:58:57.455Z' }, /*DATA*/{
  "date": "2026-12-04",
  "videos": [
   {
    "id": "3HoE5_lsEn8",
    "source": "franceinfo",
    "title": "Jensen Huang, patron de Nvidia, devant le Sénat",
-   "published": "2026-12-03T21:07:15+00:00",
+   "published": null,
    "story": 0,
    "curated": true
   },
@@ -38,7 +38,7 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-04T15:40:10.427Z' }, /*DAT
    "id": "99SxjsTa21k",
    "source": "franceinfo",
    "title": "Attentat de Trappes et La Verrière",
-   "published": "2026-12-04T05:01:33+00:00",
+   "published": null,
    "story": 5,
    "curated": true
   },
@@ -51,10 +51,10 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-04T15:40:10.427Z' }, /*DAT
    "curated": true
   },
   {
-   "id": "R4M8HxoSzZk",
-   "source": "Brut",
-   "title": "Le dernier hommage à Pengo Bossio Wangi avec un air de gospel qu'il aimait particulièrement",
-   "published": "2026-12-04T14:24:57+00:00",
+   "id": "oVx3tx37vHc",
+   "source": "France 24",
+   "title": "Dernier souvenir, situation en France : la soeur de Pengo Bossio Wangi prend la parole sur France 24",
+   "published": "2026-12-04T17:46:25+00:00",
    "story": 10,
    "curated": false
   },
@@ -67,10 +67,10 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-04T15:40:10.427Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "wRkgEMt_dZs",
-   "source": "Le Parisien",
-   "title": "Incident sur un site nucléaire en Russie fait cinq morts",
-   "published": "2026-12-04T11:05:13+00:00",
+   "id": "vUQHEsrejjA",
+   "source": "franceinfo",
+   "title": "Un incendie sur un site nucléaire fait cinq m0rts en Russie",
+   "published": "2026-12-04T17:30:45+00:00",
    "story": 13,
    "curated": false
   },
@@ -83,242 +83,242 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-04T15:40:10.427Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "yf6KJu2wMHU",
-   "source": "Le Parisien",
-   "title": "Turquie : un trottoir s'effondre et engloutit trois passants",
-   "published": "2026-12-04T15:34:38+00:00",
+   "id": "xPdbfq_wjCg",
+   "source": "franceinfo",
+   "title": "Des anciens proches de Marine Le Pen mis en examen",
+   "published": "2026-12-04T22:33:31+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "34pPW8yeoUQ",
-   "source": "euronews",
-   "title": "Un conseiller de la Commission européenne juge \"nécessaire\" d’abattre les missiles russes",
-   "published": "2026-12-04T15:15:24+00:00",
+   "id": "wGr6uM0e998",
+   "source": "franceinfo",
+   "title": "Le militant Andreas Malm arrêté puis expulsé vers la Suède",
+   "published": "2026-12-04T22:01:08+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "xeWyd5HBQsk",
-   "source": "RFI",
-   "title": "Tchad : comment expliquer la libération anticipée de Idriss Youssouf Boy ?",
-   "published": "2026-12-04T15:00:23+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "tpVihjphIGk",
-   "source": "France 24",
-   "title": "France 24 fête ses 20 ans cette semaine",
-   "published": "2026-12-04T14:48:38+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "6b4YKfM8uhM",
+   "id": "Foq0ZogV6Jo",
    "source": "TF1 INFO",
-   "title": "🏊‍♂️ Mondiaux petit bassin : Léon Marchand bat le record du monde du 200 m nage libre",
-   "published": "2026-12-04T14:34:11+00:00",
+   "title": "Quand l'IA dénonce des criminels",
+   "published": "2026-12-04T22:00:40+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "KprbJ3pmyaQ",
-   "source": "euronews",
-   "title": "Au Vietnam, un homme sauve un motard inconscient des rails juste avant le passage d’un train",
-   "published": "2026-12-04T14:05:38+00:00",
+   "id": "rPdeZ06fzx8",
+   "source": "France Inter",
+   "title": "Gaspard G : “La neutralité journalistique est un fantasme”",
+   "published": "2026-12-04T21:30:22+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "xgvuTWbcZ7w",
+   "id": "LKbRkKxrMVc",
+   "source": "Libération",
+   "title": "Pour Pengo, une journée, deux hommages",
+   "published": "2026-12-04T21:22:08+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "MJFq0h9Ki7g",
    "source": "Brut",
-   "title": "Terrain catastrophique, maillot épileptique : action classique !",
-   "published": "2026-12-04T14:00:16+00:00",
+   "title": "Brad Pitt nous parle de sa relation avec David Fincher.",
+   "published": "2026-12-04T21:02:42+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "2PYO_oF2v6E",
-   "source": "Brut",
-   "title": "Un plafond du lycée Thiers à Marseille s’effondre devant les élèves, des salles de classes inondées.",
-   "published": "2026-12-04T13:55:52+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "xan6FxZwOuU",
-   "source": "France 24",
-   "title": "L'expérience de reporter pour notre journaliste Pauline Godart",
-   "published": "2026-12-04T13:37:03+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "YcO1j22xwY4",
-   "source": "France 24",
-   "title": "Sénégal : Bargny attend le retour des rescapés après le drame en mer",
-   "published": "2026-12-04T13:24:54+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "pDjYwHdYbik",
-   "source": "TF1 INFO",
-   "title": "New York : un robot humanoïde se balade au milieu des passants et fait le show !",
-   "published": "2026-12-04T13:09:04+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "IcYt6Ly-TsM",
-   "source": "franceinfo",
-   "title": "Le vote Mélenchon va-t-il pourrir le réveillon de Noël ?",
-   "published": "2026-12-04T12:08:14+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "4_DBuKgNweI",
+   "id": "lEPH7Gx3GRY",
    "source": "France Inter",
-   "title": "Comment la parole raciste se libère en France, un dossier du Monde",
-   "published": "2026-12-04T12:00:45+00:00",
+   "title": "Cancer de Kate Middleton : la future reine d’Angleterre, une femme comme les autres ?",
+   "published": "2026-12-04T21:00:31+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "kSBYyOYpcP0",
-   "source": "Le Parisien",
-   "title": "GTA 6 : Justice joue Flower in a Hurricane à Paris",
-   "published": "2026-12-04T11:39:14+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "LmfgyHwb0kY",
-   "source": "euronews",
-   "title": "Noël plus cher au Portugal : le panier de 16 produits grimpe de 11 % en un an",
-   "published": "2026-12-04T11:22:17+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Qt3t0_bVoG4",
+   "id": "rkuoR8LkoT4",
    "source": "franceinfo",
-   "title": "L’Algérie fait inscrire l’art du zellige au patrimoine de l’Unesco",
-   "published": "2026-12-04T11:09:37+00:00",
+   "title": "Glucksmann en meeting, Hollande en embuscade",
+   "published": "2026-12-04T21:00:28+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "8tWKTZPhros",
-   "source": "LCI",
-   "title": "Violences en France : \"Nous sommes sur une pente dangereuse\", selon Alain Bauer",
-   "published": "2026-12-04T11:00:53+00:00",
+   "id": "C4CoofaKr_s",
+   "source": "franceinfo",
+   "title": "Kim Jong-un : escapade chinoise en grande pompe",
+   "published": "2026-12-04T20:01:12+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "Xx_DJK8S_2I",
-   "source": "France Culture",
-   "title": "Assistons-nous à un retour des réflexes racistes ?",
-   "published": "2026-12-04T11:00:23+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "a1MZrbnZxO8",
+   "id": "FVKngAU5d8Y",
    "source": "France Inter",
-   "title": "Adèle Exarchopoulos sur son personnage dans \"Mariage au goût d'orange\"",
-   "published": "2026-12-04T11:00:00+00:00",
+   "title": "Adèle Exarchopoulos sur les violences intrafamiliales",
+   "published": "2026-12-04T20:00:10+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "5CjfrFlNeRw",
-   "source": "franceinfo",
-   "title": "Les trésors des narc0s aux enchères",
-   "published": "2026-12-04T10:56:36+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "pIc5N_Q-unI",
-   "source": "euronews",
-   "title": "Serbie : le parti de Vučić boycotte la présidentielle et ouvre la voie au candidat de la Liste...",
-   "published": "2026-12-04T10:47:01+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "V3NoZdydTNc",
-   "source": "franceinfo",
-   "title": "Ali Rabeh est l'invité du 8.30 Franceinfo",
-   "published": "2026-12-04T09:46:31+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "gmGHBYieVC8",
-   "source": "France Inter",
-   "title": "François Sureau : que faire face à “l’effondrement de nos institutions” ?",
-   "published": "2026-12-04T09:30:18+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "qcwDPyBqSUc",
-   "source": "franceinfo",
-   "title": "Après près de 50 ans de service, les trains Corail remplacés",
-   "published": "2026-12-04T09:00:47+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "lUHKYYBTMdA",
-   "source": "TF1 INFO",
-   "title": "Disparition de Marion Wagon : fin des fouilles entamées lundi, des véhicules saisis",
-   "published": "2026-12-04T08:49:01+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "YNSOt9iFppc",
-   "source": "franceinfo",
-   "title": "Enfant du Téléthon, Lubin est devenu photographe professionnel",
-   "published": "2026-12-04T08:01:21+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "abykzC14o-M",
-   "source": "Brut",
-   "title": "Des jouets boostés à l’IA vendus pour Noël provoquent l’inquiétude des parents et du gouvernement.",
-   "published": "2026-12-04T07:01:42+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "5daVbGdxc-Q",
-   "source": "France Inter",
-   "title": "Le Chou farci en mode terrine",
-   "published": "2026-12-04T06:00:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "jmEkC6kVyUM",
-   "source": "France Culture",
-   "title": "Crimes racistes : 1983, 2026, rien n'a changé ?",
-   "published": "2026-12-04T06:00:26+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "MhPCN19S-_8",
+   "id": "z8U9nfgM1AI",
    "source": "TV5MONDE Info",
-   "title": "Haïti : l'hôpital général rouvre ses portes",
-   "published": "2026-12-04T04:45:12+00:00",
+   "title": "Gangs en Haïti: opération par la mer menée par le Salvador",
+   "published": "2026-12-04T19:50:24+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "eflu0Ic8c34",
+   "source": "Brut",
+   "title": "12 hommes soupçonnés d'avoir commandité des viols de mineurs en live ont été interpellés.",
+   "published": "2026-12-04T19:46:35+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ihzQ6Xow0BQ",
+   "source": "franceinfo",
+   "title": "Fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
+   "published": "2026-12-04T19:30:38+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "kHBi4VMto-E",
+   "source": "France Inter",
+   "title": "Bekar et la maîtrise technique de Lesram",
+   "published": "2026-12-04T19:30:30+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "EQPhOMjrTjg",
+   "source": "TF1 INFO",
+   "title": "Strasbourg : circulation à contresens, un nouveau drame évité",
+   "published": "2026-12-04T19:30:07+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "RKDRLCIUeWk",
+   "source": "TF1 INFO",
+   "title": "VÉRIF' - \"Dis 100 fois la lettre A\" : que sait-on de la vidéo de cette IA qui déraille ?",
+   "published": "2026-12-04T19:00:29+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Qs85D6sZeqc",
+   "source": "Mediapart",
+   "title": "Rania Kissi : « Le RN n'aime pas les enfants »",
+   "published": "2026-12-04T19:00:16+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "z95_8wFJPl0",
+   "source": "franceinfo",
+   "title": "Et si on votait dès 16 ans ?",
+   "published": "2026-12-04T18:56:04+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "vyHkNP2WcVI",
+   "source": "AFP",
+   "title": "Le campus de Jussieu occupé par des étudiants",
+   "published": "2026-12-04T18:31:00+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "gz22N1RiYYE",
+   "source": "TF1 INFO",
+   "title": "Pourquoi cette nouvelle journée de colère des pompiers ?",
+   "published": "2026-12-04T18:21:27+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "_Rs8cch3Ka8",
+   "source": "Le Parisien",
+   "title": "Paris : des écoliers face aux dangers des poids lourds",
+   "published": "2026-12-04T18:20:52+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "eDKeL_ZXWJk",
+   "source": "Brut",
+   "title": "Un homme qui prévoyait de tuer sa femme dénoncé par l’intelligence artificielle Claude.",
+   "published": "2026-12-04T18:17:32+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "qlqsMhA4CU0",
+   "source": "franceinfo",
+   "title": "Qui est cette momie trouvée dans un glacier suisse ?",
+   "published": "2026-12-04T18:01:38+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "L9gAO9uB2c8",
+   "source": "TF1 INFO",
+   "title": "Vietnam : inanimé sur les rails, un motard sauvé de justesse avant le passage d’un train",
+   "published": "2026-12-04T18:00:37+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ps5ft4aLyb0",
+   "source": "euronews",
+   "title": "Fake news sur un échange entre Paris et Londres : la France convoque le chargé d'affaires russe",
+   "published": "2026-12-04T17:57:49+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "27bAFxrxpkU",
+   "source": "France 24",
+   "title": "Ebola en RDC : la résistance communautaire envers la riposte reste forte à Beni",
+   "published": "2026-12-04T17:53:57+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "lAXLtyPPmzE",
+   "source": "Brut",
+   "title": "La Chine a présenté son tout premier robot-soldat humanoïde.",
+   "published": "2026-12-04T17:32:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "OVvkbhC06Go",
+   "source": "France Inter",
+   "title": "Sardina, le premier bateau de Tamara Klink au prix d'un vélo",
+   "published": "2026-12-04T17:30:16+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "hgmCWKsD0ZA",
+   "source": "Le Parisien",
+   "title": "Un mur de 1 000 drones pour protéger le ciel",
+   "published": "2026-12-04T17:16:02+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "TXcfP91MXJk",
+   "source": "franceinfo",
+   "title": "Votre \"jumeau musical\" est peut-être à l'autre bout du monde",
+   "published": "2026-12-04T17:01:30+00:00",
    "story": null,
    "curated": false
   }
