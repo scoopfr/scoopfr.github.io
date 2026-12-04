@@ -557,7 +557,62 @@ window.SCOOP_DAYS['2026-12-04'] = {
           "extrait": "Une intrusion malveillante dans le système d’information de l’hôpital a été décelée fin novembre, a fait savoir la direction de l’établissement girondin ce vendredi. Néanmoins, l’activité de soin se poursuit."
         }
       ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Affaire libyenne : Nicolas Sarkozy clame de nouveau son innocence",
+      "sujet": "La première réaction de l'ancien président après sa condamnation en appel",
+      "text": "**Nicolas Sarkozy** a de nouveau clamé son **innocence** vendredi 4 décembre, dans sa première réaction depuis sa condamnation en appel, le lundi 30 novembre, à **cinq ans de prison ferme** pour **association de malfaiteurs** dans l'affaire du financement libyen. L'ancien chef de l'État s'est exprimé sur X, après s'être **pourvu en cassation**.",
+      "why": "Quand une personnalité condamnée proclame son innocence, le journaliste rapporte ses mots entre guillemets en les **attribuant**, mais rappelle le **fait établi** : la condamnation en appel. Le pourvoi en cassation montre que la procédure n'est pas terminée.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/04/affaire-du-financement-libyen-nicolas-sarkozy-clame-son-innoncence-apres-sa-condamnation-en-appel_6818275_3224.html",
+          "titre": "Affaire du financement libyen : Nicolas Sarkozy clame son innocence, après sa condamnation en appel",
+          "extrait": "« Je suis innocent et, jusqu’à mon dernier souffle, ce sera mon cri », a assuré l’ancien président, quatre jours après la confirmation de sa condamnation historique pour association de malfaiteurs."
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/police-justice/affaire-libyenne-nicolas-sarkozy-nacceptera-jamais-quon-laccuse-davoir-trahi-les-francais-et-poursuit-son-combat-judiciaire-20261204_22KQQV3EDBES7N2T7IY7Z377NE/",
+          "titre": "Affaire libyenne : Nicolas Sarkozy n’acceptera «jamais» qu’on l’accuse «d’avoir trahi» les Français et poursuit son «combat judiciaire»",
+          "extrait": "Condamné lundi 30 novembre en appel à cinq ans de prison ferme pour association de malfaiteurs, l’ancien chef de l’Etat a de nouveau clamé son innocence ce vendredi 4 décembre sur X, après s’être pourvu en cassation."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/politique/nicolas-sarkozy/apres-sa-condamnation-dans-l-affaire-libyenne-nicolas-sarkozy-assure-de-nouveau-etre-innocent_8315031.html",
+          "titre": "Après sa condamnation dans l'affaire libyenne, Nicolas Sarkozy assure de nouveau être \"innocent\"",
+          "extrait": "\"Jamais on ne pourra m'obliger à reconnaître ce que je n'ai pas fait\", ajoute l'ex-chef d'Etat, dans sa première réaction depuis sa condamnation en appel à cinq ans de prison."
+        }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Périscolaire à Paris : 281 animateurs suspendus depuis début 2026",
+      "sujet": "Le bilan des violences dans le périscolaire parisien",
+      "text": "Le maire de Paris, **Emmanuel Grégoire**, a fait un point d'étape vendredi 4 décembre sur son plan de **refondation du périscolaire** : **281 animateurs** ont été **suspendus** depuis le début de 2026, dont **108** pour suspicion de **violences sexuelles**. Le précédent bilan, à la fin août, faisait état de **195 suspensions**, dont **74** pour violences sexuelles.",
+      "why": "Un chiffre n'a de sens que **comparé** : en rappelant le bilan précédent (195 suspensions fin août), les rédactions montrent l'évolution. Le journaliste précise aussi qu'il s'agit de **suspicions**, pas de faits jugés.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/04/violences-dans-le-periscolaire-parisien-281-agents-suspendus-en-2026-dont-108-pour-violences-sexuelles-supposees-sur-des-enfants_6818265_3224.html",
+          "titre": "Violences dans le périscolaire à Paris : 281 agents suspendus en 2026, dont 108 pour « violences sexuelles supposées » sur des enfants",
+          "extrait": "Le précédent bilan, à la fin août, faisait état de 195 suspensions dont 74 pour violences sexuelles, a rappelé l’édile socialiste."
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/periscolaire-a-paris-281-animateurs-suspendus-dont-108-pour-suspicions-de-violences-sexuelles-depuis-debut-2026-20261204_JQ6ERDPWZ5H77KQN54SXUXYPEE/",
+          "titre": "Périscolaire à Paris : 281 animateurs suspendus, dont 108 pour suspicions de violences sexuelles, depuis début 2026",
+          "extrait": "Emmanuel Grégoire a fait le point ce vendredi 4 décembre sur les procédures engagées, dans le cadre du plan de refondation du secteur engagé dans la capitale."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/violences-dans-le-periscolaire-a-paris-281-animateurs-ont-ete-suspendus-depuis-debut-2026-dont-108-pour-suspicions-de-faits-sexuels_8314968.html",
+          "titre": "Violences dans le périscolaire à Paris : 281 animateurs ont été suspendus depuis début 2026, dont 108 pour suspicions de faits sexuels",
+          "extrait": "Le précédent bilan, à la fin août, faisait état de 195 suspensions, dont 74 pour violences sexuelles, a rappelé, lors d'une conférence de presse, le maire de la capitale."
+        }
+      ]
     }
+
   ],
   "shorts": [
     {
@@ -1378,7 +1433,74 @@ window.SCOOP_DAYS['2026-12-04'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Affaire libyenne : Nicolas Sarkozy n’acceptera «jamais» qu’on l’accuse «d’avoir trahi» les Français et poursuit son «combat judiciaire» » ?",
+          "c": [
+            "Libération",
+            "franceinfo",
+            "Le Monde",
+            "RFI"
+          ],
+          "a": 0,
+          "x": "Titre publié par Libération."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Monde : « Affaire du financement libyen : Nicolas Sarkozy clame son _____, après sa condamnation en appel »",
+          "a": [
+            "innocence"
+          ],
+          "x": "Titre exact : « Affaire du financement libyen : Nicolas Sarkozy clame son innocence, après sa condamnation en appel »"
+        },
+        {
+          "t": "vf",
+          "q": "Libération écrit que Nicolas Sarkozy a été condamné en appel à trois ans de prison ferme pour association de malfaiteurs.",
+          "a": false,
+          "x": "Libération écrit : « Condamné lundi 30 novembre en appel à cinq ans de prison ferme pour association de malfaiteurs »."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Violences dans le périscolaire à Paris : 281 animateurs ont été suspendus depuis début 2026, dont 108 pour suspicions de faits sexuels » ?",
+          "c": [
+            "Libération",
+            "franceinfo",
+            "Le Monde",
+            "Le Figaro"
+          ],
+          "a": 1,
+          "x": "Titre publié par franceinfo."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Libération : « Périscolaire à Paris : 281 animateurs suspendus, dont 108 pour suspicions de violences sexuelles, depuis début _____ »",
+          "a": [
+            "2026"
+          ],
+          "x": "Titre exact : « Périscolaire à Paris : 281 animateurs suspendus, dont 108 pour suspicions de violences sexuelles, depuis début 2026 »"
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Périscolaire à Paris : 281 animateurs suspendus, dont 108 pour suspicions de violences sexuelles, depuis début 2026\n\nLibération : « Emmanuel Grégoire a fait le point ce vendredi 4 décembre sur les procédures engagées, dans le cadre du plan de refondation du secteur engagé dans la capitale. »\n\nfranceinfo : « Le précédent bilan, à la fin août, faisait état de 195 suspensions, dont 74 pour violences sexuelles, a rappelé, lors d'une conférence de presse, le maire de la capitale. »",
+          "model": "**Chapô inspiré de Libération et franceinfo :** Le maire de Paris, Emmanuel Grégoire, a fait le point vendredi 4 décembre sur le périscolaire : 281 animateurs ont été suspendus depuis début 2026, dont 108 pour suspicions de violences sexuelles, contre 195 suspensions fin août.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
+
   ],
   "updates": [
     {
@@ -1402,6 +1524,13 @@ window.SCOOP_DAYS['2026-12-04'] = {
         15,
         16,
         17
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        18,
+        19
       ]
     }
   ]
