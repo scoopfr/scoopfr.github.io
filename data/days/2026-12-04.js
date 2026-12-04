@@ -404,6 +404,72 @@ window.SCOOP_DAYS['2026-12-04'] = {
           "name": "Ouest-France",
           "url": "https://www.ouest-france.fr/education/ecole/colere-des-lyceens-et-des-etudiants-le-premier-ministre-sebastien-lecornu-fera-des-annonces-importantes-lundi-220af716-efb5-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Colère des lycéens et des étudiants : le Premier ministre Sébastien Lecornu fera des « annonces importantes » lundi 7 décembre', extrait: 'Le Premier ministre Sébastien Lecornu tiendra une conférence de presse le lundi 7 décembre pour « faire des annonces importantes concernant les lycéens et les étudiants », annonce son entourage, ce vendredi 4 décembre.' }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Russie : cinq morts dans un incendie au centre nucléaire de Sarov",
+      "sujet": "Un accident sur un site nucléaire sensible, et la communication des autorités",
+      "text": "Un incident s'est produit jeudi 3 décembre au soir au **Centre fédéral nucléaire russe de Sarov**, un institut de recherche installé à environ 400 km de Moscou. Selon les services de secours cités par franceinfo, **cinq personnes** sont mortes dans un **incendie**. Euronews rapporte que la direction évoque une « situation anormale » survenue « lors de travaux planifiés ». Le groupe nucléaire public **Rosatom** assure que l'incident « ne présente aucune menace pour la population ni pour l'environnement ». Le Figaro précise que les niveaux de radiation restent dans les limites normales.",
+      "why": "Quand un accident touche un site nucléaire, les premières informations viennent presque toujours des autorités elles-mêmes. Pour un journaliste, c'est un cas d'école : on **attribue** chaque affirmation (« selon Rosatom », « selon les services de secours ») et on la **recoupe** auprès de plusieurs rédactions avant de la tenir pour acquise.",
+      "sources": [
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/russie-incident-sur-un-site-militaire-nucleaire-au-moins-cinq-personnes-sont-mortes-20261204",
+          "titre": "Russie : incident sur un site militaire nucléaire, au moins cinq personnes sont mortes",
+          "extrait": "Un incident a eu lieu jeudi 3 décembre dans un centre de recherche nucléaire en Russie. Cinq personnes sont mortes parmi les membres du personnel. Les niveaux de radiation sur le site restent toutefois dans les limites normales."
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/europe/un-incident-sur-un-site-nucleaire-fait-cinq-morts-20261204_3JVJYJOIXNDNDPDH36ZVXFVAJI/",
+          "titre": "Un incendie sur un site nucléaire russe fait au moins 5 morts, selon les autorités",
+          "extrait": "L’incident aurait eu lieu jeudi soir dans un institut de recherche installé à Sarov, à 400 km de Moscou. Selon le centre, ses conséquences «ne présentent aucune menace pour la population»."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/russie/direct-incendie-sur-un-site-nucleaire-russe-l-incident-a-fait-cinq-morts-selon-les-services-de-secours_8313933.html#xtor=RSS-3-[lestitres]",
+          "titre": "Un incendie sur un site nucléaire russe a fait cinq morts, selon les services de secours",
+          "extrait": "Cet incident \"ne présente aucune menace pour la population ni pour l'environnement, et ses conséquences ont été éliminées\", a déclaré Rosatom."
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/04/russie-incident-dans-un-centre-nucleaire-victimes-parmi-le-personnel",
+          "titre": "Russie : incident dans un centre nucléaire, victimes parmi le personnel",
+          "extrait": "Jeudi soir, une \"situation anormale\" est survenue \"lors de travaux planifiés\" au Centre fédéral nucléaire russe de Sarov, avec de \"lourdes conséquences\". La direction assure qu'il n'y a \"aucune menace pour la population et l'environnement\"."
+        }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Canon français : le banquet de Vannes maintenu sous haute sécurité",
+      "sujet": "Un rassemblement controversé et le maintien de l'ordre",
+      "text": "Le préfet du Morbihan, **Michaël Galy**, a maintenu le banquet du **Canon français** prévu samedi 5 décembre à Vannes, malgré des « risques importants » de troubles selon Le Figaro. Un dispositif de sécurité « extrêmement important » sera déployé. Selon franceinfo, la manifestation des opposants est autorisée uniquement sous forme de **rassemblement « statique »**, à bonne distance du banquet, sans défilé. Les autorités attendent entre **2 000 et 3 000 opposants**, d'après Libération, qui précise que les organisateurs, partenaires du milliardaire d'extrême droite **Pierre-Edouard Stérin**, attendent autant de convives. Le Figaro rapporte que le Canon français a par ailleurs annulé un banquet à La Roche-sur-Yon pour des raisons « techniques et logistiques ».",
+      "why": "Le préfet doit concilier deux libertés : celle de se réunir et celle de manifester. Pour un journaliste, c'est un sujet sur les **pouvoirs de l'État en matière de maintien de l'ordre**, à traiter en donnant la parole aux organisateurs comme aux opposants et en citant ses sources pour chaque chiffre.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/un-dispositif-de-securite-extremement-important-deploye-a-vannes-pour-garantir-la-tenue-d-un-banquet-du-canon-francais-et-la-liberte-de-manifester-annonce-le-prefet_8313981.html#xtor=RSS-3-[lestitres]",
+          "titre": "Un dispositif de sécurité \"extrêmement important\" déployé à Vannes pour garantir la tenue d'un banquet du Canon français et la liberté de manifester, annonce le préfet",
+          "extrait": "La manifestation sera autorisée uniquement sous forme de rassemblement \"statique\", à bonne distance du lieu du banquet, mais pas de défilé comme initialement demandé par les organisateurs."
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/canon-francais-samedi-a-vannes-le-prefet-annonce-un-dispositif-de-securite-extremement-important-20261204_Y3SWEB63JVBDBI3DK4I5762GPY/",
+          "titre": "Canon français samedi à Vannes : le préfet annonce un dispositif de sécurité «extrêmement important»",
+          "extrait": "Les autorités attendent entre 2 000 et 3 000 personnes parmi les opposants, samedi 5 décembre, tandis que les organisateurs du banquet, partenaires du milliardaire d’extrême droite Pierre-Edouard Stérin, attendent autant de convives."
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/nantes/le-banquet-francais-a-vannes-maintenu-samedi-malgre-des-risques-importants-de-troubles-20261204",
+          "titre": "Le banquet du Canon français à Vannes maintenu samedi, malgré « des risques importants » de troubles",
+          "extrait": "Plus de 2000 contre-manifestants sont attendus le 5 décembre a annoncé le préfet du Morbihan. Un important dispositif de sécurité sera mis en place."
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/societe/4267806-20261204-aucune-violence-toleree-banquet-canon-francais-bien-lieu-vannes?at_medium=display&at_campaign=149",
+          "titre": "« Aucune violence ne sera tolérée »… Le banquet du Canon français aura bien lieu à Vannes",
+          "extrait": "Le préfet du Morbihan Michaël Galy a maintenu le banquet et autorisé la manifestation des opposants ce samedi"
+        }
+      ]
     }
   ],
   "shorts": [
@@ -1097,6 +1163,67 @@ window.SCOOP_DAYS['2026-12-04'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "vf",
+          "q": "Le Figaro a publié ce titre : « Russie : incident sur un site militaire nucléaire, au moins cinq personnes sont mortes »",
+          "a": true,
+          "x": "Titre exact publié par Le Figaro."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Un incendie sur un site nucléaire russe fait au moins 5 morts, selon les autorités » ?",
+          "c": [
+            "Libération",
+            "Mediapart",
+            "Al Jazeera",
+            "Courrier international"
+          ],
+          "a": 0,
+          "x": "Titre publié par Libération."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par franceinfo : « Un incendie sur un site nucléaire russe a fait _____ morts, selon les services de secours »",
+          "a": [
+            "cinq",
+            "5"
+          ],
+          "x": "Titre exact : « Un incendie sur un site nucléaire russe a fait cinq morts, selon les services de secours »"
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par 20 Minutes : « « Aucune violence ne sera tolérée »… Le banquet du Canon français aura bien lieu à _____ »",
+          "a": [
+            "Vannes"
+          ],
+          "x": "Titre exact : « « Aucune violence ne sera tolérée »… Le banquet du Canon français aura bien lieu à Vannes »"
+        },
+        {
+          "t": "vf",
+          "q": "Libération a publié ce titre : « Canon français samedi à Vannes : le maire annonce un dispositif de sécurité «extrêmement important» »",
+          "a": false,
+          "x": "Le titre exact est : « Canon français samedi à Vannes : le préfet annonce un dispositif de sécurité «extrêmement important» »"
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Canon français samedi à Vannes : le préfet annonce un dispositif de sécurité «extrêmement important»\n\nLibération : « Les autorités attendent entre 2 000 et 3 000 personnes parmi les opposants, samedi 5 décembre, tandis que les organisateurs du banquet, partenaires du milliardaire d’extrême droite Pierre-Edouard Stérin, attendent autant de convives. » franceinfo : « La manifestation sera autorisée uniquement sous forme de rassemblement \"statique\", à bonne distance du lieu du banquet, mais pas de défilé comme initialement demandé par les organisateurs. » 20 Minutes : « Le préfet du Morbihan Michaël Galy a maintenu le banquet et autorisé la manifestation des opposants ce samedi. » Information également rapportée par Le Figaro.",
+          "model": "**Chapô inspiré de 20 Minutes et franceinfo :** Le préfet du Morbihan, Michaël Galy, a maintenu le banquet du Canon français samedi à Vannes et autorisé la manifestation des opposants, uniquement sous forme de rassemblement « statique », à bonne distance du lieu du banquet.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1106,6 +1233,13 @@ window.SCOOP_DAYS['2026-12-04'] = {
         10,
         11,
         12
+      ]
+    },
+    {
+      "at": "11:00",
+      "stories": [
+        13,
+        14
       ]
     }
   ]
