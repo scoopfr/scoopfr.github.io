@@ -1,4 +1,4 @@
-/* Scoop — édition du 2026-12-04 */
+/* Scoop — édition du 2026-12-04 (mise à jour de secours sans IA) */
 window.SCOOP_DAYS = window.SCOOP_DAYS || {};
 window.SCOOP_DAYS['2026-12-04'] = {
   "date": "2026-12-04",
@@ -76,16 +76,28 @@ window.SCOOP_DAYS['2026-12-04'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html", titre: '« J’aurais dû être plus prudent » : bousculé par les sénateurs américains, Jensen Huang reconnaît que les puces Nvidia ont fait l’objet d’un trafic vers la Chine', extrait: 'Entendu par la commission bancaire du Sénat alors que le scandale d’adultère et d’espionnage qui secoue l’entreprise est en passe de devenir une affaire d’Etat et de sécurité nationale, le PDG a admis l’existence d’une contrebande mais nié ...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html",
+          "titre": "« J’aurais dû être plus prudent » : bousculé par les sénateurs américains, Jensen Huang reconnaît que les puces Nvidia ont fait l’objet d’un trafic vers la Chine",
+          "extrait": "Entendu par la commission bancaire du Sénat alors que le scandale d’adultère et d’espionnage qui secoue l’entreprise est en passe de devenir une affaire d’Etat et de sécurité nationale, le PDG a admis l’existence d’une contrebande mais nié ..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261203-les-puces-nvidia-font-l-objet-d-une-contrebande-vers-l-%C3%A9tranger-reconna%C3%AEt-jensen-huang-lors-de-son-audition-au-s%C3%A9nat", titre: 'Les puces Nvidia font l\'objet d\'une contrebande vers l\'étranger, reconnaît Jensen Huang lors de son audition au Sénat', extrait: 'Le patron de Nvidia est sur le grill du Sénat jeudi 3 décembre, dans le cadre de l\'affaire de sa liaison avec la femme d\'affaires chinoise Alice Huang. Jensen Huang a reconnu que les puces de son entreprise font l\'objet d\'une contrebande ve...' },
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261203-les-puces-nvidia-font-l-objet-d-une-contrebande-vers-l-%C3%A9tranger-reconna%C3%AEt-jensen-huang-lors-de-son-audition-au-s%C3%A9nat",
+          "titre": "Les puces Nvidia font l'objet d'une contrebande vers l'étranger, reconnaît Jensen Huang lors de son audition au Sénat",
+          "extrait": "Le patron de Nvidia est sur le grill du Sénat jeudi 3 décembre, dans le cadre de l'affaire de sa liaison avec la femme d'affaires chinoise Alice Huang. Jensen Huang a reconnu que les puces de son entreprise font l'objet d'une contrebande ve..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/affaire-nvidia-jensen-huang-reconnait-a-son-grand-regret-que-des-puces-font-l-objet-d-une-contrebande-vers-l-etranger-20261203", titre: 'Affaire Nvidia : Jensen Huang reconnaît à son «grand regret» que des puces font l\'objet d\'une contrebande vers l\'étranger', extrait: 'Le patron de Nvidia a précisé que, selon lui, l’entreprise Megaspeed, au cœur du scandale, n’avait elle-même pas fait passer de puces vers la Chine.' },
+          "url": "https://www.lefigaro.fr/conjoncture/affaire-nvidia-jensen-huang-reconnait-a-son-grand-regret-que-des-puces-font-l-objet-d-une-contrebande-vers-l-etranger-20261203",
+          "titre": "Affaire Nvidia : Jensen Huang reconnaît à son «grand regret» que des puces font l'objet d'une contrebande vers l'étranger",
+          "extrait": "Le patron de Nvidia a précisé que, selon lui, l’entreprise Megaspeed, au cœur du scandale, n’avait elle-même pas fait passer de puces vers la Chine."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss", titre: 'Jensen Huang says AI chips were smuggled into China in bruising Senate hearing', extrait: 'The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.' }
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "titre": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "extrait": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns."
+        }
       ]
     },
     {
@@ -97,16 +109,28 @@ window.SCOOP_DAYS['2026-12-04'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/moscou-convoque-les-ambassadeurs-francais-et-britannique-apres-la-fuite-d-un-faux-document-selon-paris-et-londres_8313240.html#xtor=RSS-3-[lestitres]", titre: 'Moscou convoque les ambassadeurs français et britannique après la "fuite" d\'un document qualifié de "faux grossier" par Paris', extrait: 'La présidence française a qualifié de "propagande russe" ce document, qui prête à Emmanuel Macron l\'intention de prolonger la guerre en Ukraine "au moins jusqu\'en 2029".' },
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/moscou-convoque-les-ambassadeurs-francais-et-britannique-apres-la-fuite-d-un-faux-document-selon-paris-et-londres_8313240.html#xtor=RSS-3-[lestitres]",
+          "titre": "Moscou convoque les ambassadeurs français et britannique après la \"fuite\" d'un document qualifié de \"faux grossier\" par Paris",
+          "extrait": "La présidence française a qualifié de \"propagande russe\" ce document, qui prête à Emmanuel Macron l'intention de prolonger la guerre en Ukraine \"au moins jusqu'en 2029\"."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261203-faux-grossier-paris-londres-d%C3%A9noncent-convocation-leurs-ambassadeurs-moscou", titre: '"Un faux grossier" : Paris et Londres dénoncent la convocation de leurs ambassadeurs à Moscou', extrait: 'La diplomatie russe a convoqué jeudi les ambassadeurs français et britannique à Moscou sur la base d\'une fausse transcription d\'échange entre le président français et le Premier ministre britannique, affirment Paris et Londres.' },
+          "url": "https://www.france24.com/fr/europe/20261203-faux-grossier-paris-londres-d%C3%A9noncent-convocation-leurs-ambassadeurs-moscou",
+          "titre": "\"Un faux grossier\" : Paris et Londres dénoncent la convocation de leurs ambassadeurs à Moscou",
+          "extrait": "La diplomatie russe a convoqué jeudi les ambassadeurs français et britannique à Moscou sur la base d'une fausse transcription d'échange entre le président français et le Premier ministre britannique, affirment Paris et Londres."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/europe/pretendue-discussion-macron-burnham-paris-et-londres-denoncent-un-faux-la-russie-convoque-les-ambassadeurs-20261203_OY3KQ6OAJFGPBD4KOOWXLCQJSY/", titre: 'Prétendue discussion Macron-Burnham : Paris et Londres dénoncent «un faux», la Russie convoque les ambassadeurs', extrait: 'Selon des captures d’écran d’un échange prêté par Moscou aux deux dirigeants, daté du «16 octobre 2008», le président français aurait proposé de prolonger la guerre en Ukraine «au moins jusqu’en 2029».' },
+          "url": "https://www.liberation.fr/international/europe/pretendue-discussion-macron-burnham-paris-et-londres-denoncent-un-faux-la-russie-convoque-les-ambassadeurs-20261203_OY3KQ6OAJFGPBD4KOOWXLCQJSY/",
+          "titre": "Prétendue discussion Macron-Burnham : Paris et Londres dénoncent «un faux», la Russie convoque les ambassadeurs",
+          "extrait": "Selon des captures d’écran d’un échange prêté par Moscou aux deux dirigeants, daté du «16 octobre 2008», le président français aurait proposé de prolonger la guerre en Ukraine «au moins jusqu’en 2029»."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261203-moscou-convoque-les-ambassadeurs-fran%C3%A7ais-et-britannique-apr%C3%A8s-une-fuite-un-faux-grossier-selon-paris", titre: 'Moscou convoque les ambassadeurs français et britannique après une «fuite», un «faux grossier», selon Paris', extrait: 'La diplomatie russe a convoqué les ambassadeurs français et britannique, ont rapporté jeudi les agences russes, après que Moscou a dénoncé le « contenu » d\'une transcription d\'échange entre le président français et le Premier ministre brita...' }
+          "url": "https://www.rfi.fr/fr/europe/20261203-moscou-convoque-les-ambassadeurs-fran%C3%A7ais-et-britannique-apr%C3%A8s-une-fuite-un-faux-grossier-selon-paris",
+          "titre": "Moscou convoque les ambassadeurs français et britannique après une «fuite», un «faux grossier», selon Paris",
+          "extrait": "La diplomatie russe a convoqué les ambassadeurs français et britannique, ont rapporté jeudi les agences russes, après que Moscou a dénoncé le « contenu » d'une transcription d'échange entre le président français et le Premier ministre brita..."
+        }
       ]
     },
     {
@@ -118,13 +142,22 @@ window.SCOOP_DAYS['2026-12-04'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/04/guerre-en-ukraine-les-allies-cherchent-a-faire-bloc-avec-kiev-pour-asphyxier-les-routes-maritimes-russes_6818170_3210.html", titre: 'Guerre en Ukraine : les alliés cherchent à faire bloc avec Kiev pour asphyxier les routes maritimes russes', extrait: 'A l’initiative du Royaume-Uni et de la France, une conférence internationale sur la flotte fantôme russe doit avoir lieu, à Paris, vendredi 4 décembre. L’Ukraine et ses soutiens cherchent à renforcer leur coordination contre les navires sou...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/04/guerre-en-ukraine-les-allies-cherchent-a-faire-bloc-avec-kiev-pour-asphyxier-les-routes-maritimes-russes_6818170_3210.html",
+          "titre": "Guerre en Ukraine : les alliés cherchent à faire bloc avec Kiev pour asphyxier les routes maritimes russes",
+          "extrait": "A l’initiative du Royaume-Uni et de la France, une conférence internationale sur la flotte fantôme russe doit avoir lieu, à Paris, vendredi 4 décembre. L’Ukraine et ses soutiens cherchent à renforcer leur coordination contre les navires sou..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/europe/sanctions-pressions-diplomatiques-arraisonnements-la-laborieuse-lutte-contre-la-flotte-fantome-russe-20261203_34BT3Y2O5JEEHNEMKDVKYOJG44/", titre: 'Sanctions, pressions diplomatiques, arraisonnements… La laborieuse lutte contre la flotte fantôme russe', extrait: 'Les Occidentaux, sans les Etats-Unis, cherchent toujours la parade contre les tankers qui continuent d’acheminer du brut russe par voie maritime. Paris et Londres organisent, ce vendredi 4 décembre, une conférence ministérielle internationa...' },
+          "url": "https://www.liberation.fr/international/europe/sanctions-pressions-diplomatiques-arraisonnements-la-laborieuse-lutte-contre-la-flotte-fantome-russe-20261203_34BT3Y2O5JEEHNEMKDVKYOJG44/",
+          "titre": "Sanctions, pressions diplomatiques, arraisonnements… La laborieuse lutte contre la flotte fantôme russe",
+          "extrait": "Les Occidentaux, sans les Etats-Unis, cherchent toujours la parade contre les tankers qui continuent d’acheminer du brut russe par voie maritime. Paris et Londres organisent, ce vendredi 4 décembre, une conférence ministérielle internationa..."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/04/face-a-la-flotte-fantome-russe-une-quarantaine-de-pays-se-reunissent-a-paris", titre: 'Face à la flotte fantôme russe, une quarantaine de pays se réunissent à Paris', extrait: 'La flotte fantôme transporte encore près des deux tiers des exportations russes de pétrole par mer. Une conférence internationale, à Paris, ce vendredi, est consacrée aux moyens de réduire la capacité de Moscou à financer sa guerre en Ukrai...' }
+          "url": "https://fr.euronews.com/2026/12/04/face-a-la-flotte-fantome-russe-une-quarantaine-de-pays-se-reunissent-a-paris",
+          "titre": "Face à la flotte fantôme russe, une quarantaine de pays se réunissent à Paris",
+          "extrait": "La flotte fantôme transporte encore près des deux tiers des exportations russes de pétrole par mer. Une conférence internationale, à Paris, ce vendredi, est consacrée aux moyens de réduire la capacité de Moscou à financer sa guerre en Ukrai..."
+        }
       ]
     },
     {
@@ -136,17 +169,26 @@ window.SCOOP_DAYS['2026-12-04'] = {
       "sources": [
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261204-guerre-en-ukraine-la-d%C3%A9fense-antia%C3%A9rienne-ukrainienne-%C3%A0-l-%C3%A9preuve-des-nouveaux-drones-russes", titre: 'Guerre en Ukraine: la défense antiaérienne ukrainienne à l’épreuve des nouveaux drones russes', extrait: 'Une nouvelle vague de frappes russes a fait cinq morts, dont quatre dans un centre commercial, jeudi 3 décembre, à Kiev. C\'était la troisième journée consécutive d\'attaques russes meurtrières en plein jour dans la capitale ukrainienne. La d...' },
+          "url": "https://www.rfi.fr/fr/europe/20261204-guerre-en-ukraine-la-d%C3%A9fense-antia%C3%A9rienne-ukrainienne-%C3%A0-l-%C3%A9preuve-des-nouveaux-drones-russes",
+          "titre": "Guerre en Ukraine: la défense antiaérienne ukrainienne à l’épreuve des nouveaux drones russes",
+          "extrait": "Une nouvelle vague de frappes russes a fait cinq morts, dont quatre dans un centre commercial, jeudi 3 décembre, à Kiev. C'était la troisième journée consécutive d'attaques russes meurtrières en plein jour dans la capitale ukrainienne. La d..."
+        },
         {
           "name": "AFP (via Le Figaro)",
           "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-de-nouvelles-frappes-russes-en-plein-jour-font-huit-morts-20261204"
         },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss", titre: 'Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv', extrait: 'The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.' },
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+          "titre": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "extrait": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html", titre: 'Russian Strikes, Including on Opera House, Kill Civilians in Kyiv', extrait: 'Firefighters were almost done at the opera house in Kyiv when a building nearby was gutted. A day of relentless attacks on the Ukrainian capital was not over.' }
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+          "titre": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+          "extrait": "Firefighters were almost done at the opera house in Kyiv when a building nearby was gutted. A day of relentless attacks on the Ukrainian capital was not over."
+        }
       ]
     },
     {
@@ -158,13 +200,22 @@ window.SCOOP_DAYS['2026-12-04'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/03/presidentielle-2027-marine-le-pen-precise-sa-politique-etrangere-entre-alignement-avec-israel-timides-critiques-de-moscou-et-minorite-de-blocage-a-bruxelles_6817937_3210.html", titre: 'Présidentielle 2027 : Marine Le Pen précise sa politique étrangère entre alignement avec Israël, timides critiques de Moscou et « minorité de blocage » à Bruxelles', extrait: 'Au moment où son candidat pour Matignon, Jordan Bardella, s’enferre dans le déni de ses anciens écrits antisémites, la candidate du Rassemblement national promet, en cas de victoire, de « dénoncer » la reconnaissance de la Palestine et de c...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/03/presidentielle-2027-marine-le-pen-precise-sa-politique-etrangere-entre-alignement-avec-israel-timides-critiques-de-moscou-et-minorite-de-blocage-a-bruxelles_6817937_3210.html",
+          "titre": "Présidentielle 2027 : Marine Le Pen précise sa politique étrangère entre alignement avec Israël, timides critiques de Moscou et « minorité de blocage » à Bruxelles",
+          "extrait": "Au moment où son candidat pour Matignon, Jordan Bardella, s’enferre dans le déni de ses anciens écrits antisémites, la candidate du Rassemblement national promet, en cas de victoire, de « dénoncer » la reconnaissance de la Palestine et de c..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261203-pr%C3%A9sidentielle-2027-marine-le-pen-veut-revenir-sur-la-reconnaissance-de-l-%C3%A9tat-de-palestine-par-la-france", titre: 'Présidentielle 2027: Marine Le Pen veut revenir sur la reconnaissance de l\'État de Palestine par la France', extrait: 'Assez peu bavarde jusque-là dans sa campagne sur les questions internationales et diplomatiques, Marine Le Pen, la candidate de l\'extrême droite à la présidentielle de 2027, a convié la presse diplomatique jeudi 3 décembre pour faire une an...' },
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261203-pr%C3%A9sidentielle-2027-marine-le-pen-veut-revenir-sur-la-reconnaissance-de-l-%C3%A9tat-de-palestine-par-la-france",
+          "titre": "Présidentielle 2027: Marine Le Pen veut revenir sur la reconnaissance de l'État de Palestine par la France",
+          "extrait": "Assez peu bavarde jusque-là dans sa campagne sur les questions internationales et diplomatiques, Marine Le Pen, la candidate de l'extrême droite à la présidentielle de 2027, a convié la presse diplomatique jeudi 3 décembre pour faire une an..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/politique/il-faut-parler-a-tout-le-monde-meme-aux-mechants-a-l-international-marine-le-pen-veut-renverser-la-table-20261204", titre: '« Il faut parler à tout le monde, même aux méchants » : à l’international, Marine Le Pen veut renverser la table', extrait: 'DÉCRYPTAGE - Reçue par les journalistes de la presse diplomatique, la candidate du RN veut revenir sur la reconnaissance d’un État palestinien et quitter le commandement intégré de l’Otan.' }
+          "url": "https://www.lefigaro.fr/politique/il-faut-parler-a-tout-le-monde-meme-aux-mechants-a-l-international-marine-le-pen-veut-renverser-la-table-20261204",
+          "titre": "« Il faut parler à tout le monde, même aux méchants » : à l’international, Marine Le Pen veut renverser la table",
+          "extrait": "DÉCRYPTAGE - Reçue par les journalistes de la presse diplomatique, la candidate du RN veut revenir sur la reconnaissance d’un État palestinien et quitter le commandement intégré de l’Otan."
+        }
       ]
     },
     {
@@ -176,16 +227,28 @@ window.SCOOP_DAYS['2026-12-04'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/france/20261203-attentat-de-trappes-les-victimes-refusent-que-le-rn-participe-%C3%A0-l-hommage-national", titre: 'Attentat de Trappes : les victimes refusent que le RN participe à l\'hommage national', extrait: 'Alors que le Rassemblement national doit être représenté par la présidente du groupe au Sénat, Edwige Diaz, et par le député Kévin Mauvieux, lors de l\'hommage national qui sera rendu aux Invalides, les victimes de l\'attentat raciste du 23 o...' },
+          "url": "https://www.france24.com/fr/france/20261203-attentat-de-trappes-les-victimes-refusent-que-le-rn-participe-%C3%A0-l-hommage-national",
+          "titre": "Attentat de Trappes : les victimes refusent que le RN participe à l'hommage national",
+          "extrait": "Alors que le Rassemblement national doit être représenté par la présidente du groupe au Sénat, Edwige Diaz, et par le député Kévin Mauvieux, lors de l'hommage national qui sera rendu aux Invalides, les victimes de l'attentat raciste du 23 o..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261204-attentat-raciste-en-france-un-hommage-national-qui-divise-%C3%A0-cause-de-la-pr%C3%A9sence-du-rn", titre: 'Attentat raciste en France: un hommage national qui divise à cause de la présence du RN', extrait: 'Six semaines après l\'attentat raciste dans les Yvelines, en région parisienne, qui a fait un mort et sept blessés, un hommage national est organisé ce vendredi 4 décembre aux Invalides à Paris. Il sera présidé non pas par le chef de l\'État,...' },
+          "url": "https://www.rfi.fr/fr/france/20261204-attentat-raciste-en-france-un-hommage-national-qui-divise-%C3%A0-cause-de-la-pr%C3%A9sence-du-rn",
+          "titre": "Attentat raciste en France: un hommage national qui divise à cause de la présence du RN",
+          "extrait": "Six semaines après l'attentat raciste dans les Yvelines, en région parisienne, qui a fait un mort et sept blessés, un hommage national est organisé ce vendredi 4 décembre aux Invalides à Paris. Il sera présidé non pas par le chef de l'État,..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/societe/4267709-20261203-attentat-trappes-victimes-appellent-retrait-rn-lors-hommage-national?at_medium=display&at_campaign=149", titre: 'Attentat de Trappes : Les victimes appellent au retrait du RN lors de l’hommage national', extrait: 'Les victimes de l’attentat raciste de Trappes et La Verrière appellent au retrait du RN de l’hommage national et dénoncent leurs « discours de haine » ayant « alimenté le passage à l’acte de l’assaillant »' },
+          "url": "https://www.20minutes.fr/societe/4267709-20261203-attentat-trappes-victimes-appellent-retrait-rn-lors-hommage-national?at_medium=display&at_campaign=149",
+          "titre": "Attentat de Trappes : Les victimes appellent au retrait du RN lors de l’hommage national",
+          "extrait": "Les victimes de l’attentat raciste de Trappes et La Verrière appellent au retrait du RN de l’hommage national et dénoncent leurs « discours de haine » ayant « alimenté le passage à l’acte de l’assaillant »"
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/temoignage-je-n-ai-fait-que-mon-travail-rencontre-avec-christelle-policiere-municipale-alors-qu-un-hommage-national-est-rendu-aux-victimes-de-l-attentat-de-trappes-et-la-verriere_8291009.html#xtor=RSS-3-[lestitres]", titre: '"Je n\'ai fait que mon travail" : rencontre avec Christelle, policière municipale, alors qu\'un hommage national est rendu aux victimes de l\'attentat de Trappes et La Verrière', extrait: 'Alors que l\'hommage national aux victimes de l\'attentat d\'octobre 2026 se tient vendredi aux Invalides, l\'unique policière municipale de La Verrière, Christelle, revient sur son intervention le jour du drame et sur son aide portée aux victi...' }
+          "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/temoignage-je-n-ai-fait-que-mon-travail-rencontre-avec-christelle-policiere-municipale-alors-qu-un-hommage-national-est-rendu-aux-victimes-de-l-attentat-de-trappes-et-la-verriere_8291009.html#xtor=RSS-3-[lestitres]",
+          "titre": "\"Je n'ai fait que mon travail\" : rencontre avec Christelle, policière municipale, alors qu'un hommage national est rendu aux victimes de l'attentat de Trappes et La Verrière",
+          "extrait": "Alors que l'hommage national aux victimes de l'attentat d'octobre 2026 se tient vendredi aux Invalides, l'unique policière municipale de La Verrière, Christelle, revient sur son intervention le jour du drame et sur son aide portée aux victi..."
+        }
       ]
     },
     {
@@ -197,20 +260,32 @@ window.SCOOP_DAYS['2026-12-04'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/04/venezuela-l-ex-candidat-de-l-opposition-a-la-presidentielle-edmundo-gonzalez-urrutia-de-retour-apres-deux-ans-d-exil_6818176_3210.html", titre: 'Venezuela : l’ex-candidat de l’opposition à la présidentielle Edmundo Gonzalez Urrutia de retour, après deux ans d’exil', extrait: 'L’ancien diplomate s’était réfugié en Espagne après le scrutin de 2024, lors duquel le président d’alors, Nicolas Maduro, avait été déclaré vainqueur. A son arrivée à Caracas, jeudi, il a été accueilli par la cheffe de file de l’opposition ...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/04/venezuela-l-ex-candidat-de-l-opposition-a-la-presidentielle-edmundo-gonzalez-urrutia-de-retour-apres-deux-ans-d-exil_6818176_3210.html",
+          "titre": "Venezuela : l’ex-candidat de l’opposition à la présidentielle Edmundo Gonzalez Urrutia de retour, après deux ans d’exil",
+          "extrait": "L’ancien diplomate s’était réfugié en Espagne après le scrutin de 2024, lors duquel le président d’alors, Nicolas Maduro, avait été déclaré vainqueur. A son arrivée à Caracas, jeudi, il a été accueilli par la cheffe de file de l’opposition ..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261204-venezuela-edmundo-gonzalez-urrutia-ex-candidat-opposition-de-retour-d-exil", titre: 'Edmundo Gonzalez Urrutia, ex-candidat de l\'opposition au Venezuela, est de retour d\'exil', extrait: 'Après plus de deux ans d\'exil en Espagne, Edmundo Gonzalez Urrutia, ancien candidat à la présidentielle au Venezuela, est arrivé à Caracas jeudi soir, accueilli par la cheffe de l\'opposition María Corina Machado.' },
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261204-venezuela-edmundo-gonzalez-urrutia-ex-candidat-opposition-de-retour-d-exil",
+          "titre": "Edmundo Gonzalez Urrutia, ex-candidat de l'opposition au Venezuela, est de retour d'exil",
+          "extrait": "Après plus de deux ans d'exil en Espagne, Edmundo Gonzalez Urrutia, ancien candidat à la présidentielle au Venezuela, est arrivé à Caracas jeudi soir, accueilli par la cheffe de l'opposition María Corina Machado."
+        },
         {
           "name": "AFP (via Le Figaro)",
           "url": "https://www.lefigaro.fr/international/venezuela-l-ex-candidat-de-l-opposition-gonzalez-urrutia-de-retour-apres-plus-de-deux-ans-d-exil-20261204"
         },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss", titre: 'Exiled opposition leader Edmundo González returns to Venezuela', extrait: 'He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.' },
+          "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+          "titre": "Exiled opposition leader Edmundo González returns to Venezuela",
+          "extrait": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html", titre: 'Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home', extrait: 'His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.' }
+          "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+          "titre": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+          "extrait": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader."
+        }
       ]
     },
     {
@@ -222,10 +297,16 @@ window.SCOOP_DAYS['2026-12-04'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/emmanuel-macron-annonce-trois-nouveaux-projets-de-petits-reacteurs-nucleaires-innovants_8313339.html#xtor=RSS-3-[lestitres]", titre: 'Emmanuel Macron annonce trois nouveaux projets de petits réacteurs nucléaires innovants', extrait: 'Le chef de l\'Etat a parallèlement confirmé qu\'il annoncerait mardi huit nouveaux grands réacteurs nucléaires EPR, après les six lancés en 2022.' },
+          "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/emmanuel-macron-annonce-trois-nouveaux-projets-de-petits-reacteurs-nucleaires-innovants_8313339.html#xtor=RSS-3-[lestitres]",
+          "titre": "Emmanuel Macron annonce trois nouveaux projets de petits réacteurs nucléaires innovants",
+          "extrait": "Le chef de l'Etat a parallèlement confirmé qu'il annoncerait mardi huit nouveaux grands réacteurs nucléaires EPR, après les six lancés en 2022."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/economie/nucleaire-trois-nouveaux-projets-de-petits-reacteurs-modulaires-annonces-par-emmanuel-macron-20261203_2UA674VF4VCSFGHPTVWWQ7PORI/", titre: 'Nucléaire : trois nouveaux projets de petits réacteurs modulaires annoncés par Emmanuel Macron', extrait: 'Ces trois nouvelles structures devraient ainsi s’ajouter aux deux déjà validés dans le cadre du programme d’investissement public France 2030.' }
+          "url": "https://www.liberation.fr/economie/nucleaire-trois-nouveaux-projets-de-petits-reacteurs-modulaires-annonces-par-emmanuel-macron-20261203_2UA674VF4VCSFGHPTVWWQ7PORI/",
+          "titre": "Nucléaire : trois nouveaux projets de petits réacteurs modulaires annoncés par Emmanuel Macron",
+          "extrait": "Ces trois nouvelles structures devraient ainsi s’ajouter aux deux déjà validés dans le cadre du programme d’investissement public France 2030."
+        }
       ]
     },
     {
@@ -237,10 +318,16 @@ window.SCOOP_DAYS['2026-12-04'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/france/20261203-attaques-chimiques-syrie-2013-ex-g%C3%A9n%C3%A9ral-al-hassan-mis-examen-%C3%A9crou%C3%A9-france", titre: 'Syrie : l\'ex-général Bassam al-Hassan écroué en France dans l\'affaire des attaques chimiques de 2013', extrait: 'L\'ancien général ⁠syrien Bassam al-Hassan, remis ​mercredi à la France par les autorités libanaises, a été mis en ​examen jeudi pour complicité de crimes contre l\'humanité et de guerre pour son implication présumée dans les attaques au sari...' },
+          "url": "https://www.france24.com/fr/france/20261203-attaques-chimiques-syrie-2013-ex-g%C3%A9n%C3%A9ral-al-hassan-mis-examen-%C3%A9crou%C3%A9-france",
+          "titre": "Syrie : l'ex-général Bassam al-Hassan écroué en France dans l'affaire des attaques chimiques de 2013",
+          "extrait": "L'ancien général ⁠syrien Bassam al-Hassan, remis ​mercredi à la France par les autorités libanaises, a été mis en ​examen jeudi pour complicité de crimes contre l'humanité et de guerre pour son implication présumée dans les attaques au sari..."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/03/lex-general-syrien-bassam-al-hassan-mis-en-examen-en-france-pour-complicite-de-crimes-cont", titre: 'L\'ex-général syrien Bassam al-Hassan mis en examen en France pour complicité de crimes contre l\'humanité', extrait: 'L\'ancien conseiller aux affaires stratégiques de Bachar al-Assad est soupçonné d\'être impliqué dans des attaques chimiques qui ont fait plus de 1 400 morts en août 2013 en Syrie.' }
+          "url": "https://fr.euronews.com/2026/12/03/lex-general-syrien-bassam-al-hassan-mis-en-examen-en-france-pour-complicite-de-crimes-cont",
+          "titre": "L'ex-général syrien Bassam al-Hassan mis en examen en France pour complicité de crimes contre l'humanité",
+          "extrait": "L'ancien conseiller aux affaires stratégiques de Bachar al-Assad est soupçonné d'être impliqué dans des attaques chimiques qui ont fait plus de 1 400 morts en août 2013 en Syrie."
+        }
       ]
     },
     {
@@ -252,10 +339,70 @@ window.SCOOP_DAYS['2026-12-04'] = {
       "sources": [
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/ecologie/031226/climat-l-annee-2026-sera-la-plus-chaude-jamais-enregistree-en-france", titre: 'Climat: l’année 2026 sera la plus chaude jamais enregistrée en France', extrait: 'Météo-France estime la température moyenne sur toute l’année à la valeur inédite de 15 °C, soit une forte anomalie de + 3,3 °C par rapport à l’ère préindustrielle. Ce nouveau record signe l’intensification du chaos climatique en France dura...' },
+          "url": "https://www.mediapart.fr/journal/ecologie/031226/climat-l-annee-2026-sera-la-plus-chaude-jamais-enregistree-en-france",
+          "titre": "Climat: l’année 2026 sera la plus chaude jamais enregistrée en France",
+          "extrait": "Météo-France estime la température moyenne sur toute l’année à la valeur inédite de 15 °C, soit une forte anomalie de + 3,3 °C par rapport à l’ère préindustrielle. Ce nouveau record signe l’intensification du chaos climatique en France dura..."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/03/la-france-va-enregistrer-en-2026-lannee-la-plus-chaude-jamais-observee-de-son-histoire", titre: 'La France va enregistrer en 2026 l\'année la plus chaude jamais observée de son histoire', extrait: 'La chaleur a causé près de 8 000 décès supplémentaires à travers le pays cette année, et brûlé 140 000 hectares de forêts selon des chiffres provisoires des autorités sanitaires françaises.' }
+          "url": "https://fr.euronews.com/2026/12/03/la-france-va-enregistrer-en-2026-lannee-la-plus-chaude-jamais-observee-de-son-histoire",
+          "titre": "La France va enregistrer en 2026 l'année la plus chaude jamais observée de son histoire",
+          "extrait": "La chaleur a causé près de 8 000 décès supplémentaires à travers le pays cette année, et brûlé 140 000 hectares de forêts selon des chiffres provisoires des autorités sanitaires françaises."
+        }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Pengo Bossio Wangi, Samba Coulibaly… Qui sont les victimes de l'attentat raciste de Trappes et La Verrière, auxquelles Sébastien Lecornu rend hommage ?",
+      "text": "franceinfo : « Le Parquet national antiterroriste recense trente victimes : un mort, sept blessés et 22 personnes qui n'ont pas été touchées physiquement, mais qui ont été visées par le tireur le 23 octobre, dans les Yvelines. » France 24 : « Un hommage national aux victimes de l'attentat raciste de Trappes, survenu le 23 octobre, est organisé vendredi aux Invalides, à Paris. Le Premier ministre, Sébastien Lecornu, présidera la cérémonie à 10 h. » Information également rapportée par Libération, Ouest-France.",
+      "why": "",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/pengo-bossio-wangi-samba-coulibaly-qui-sont-les-victimes-de-l-attentat-raciste-de-trappes-et-la-verriere-auxquelles-sebastien-lecornu-rend-hommage_8309586.html#xtor=RSS-3-[lestitres]", titre: 'Pengo Bossio Wangi, Samba Coulibaly… Qui sont les victimes de l\'attentat raciste de Trappes et La Verrière, auxquelles Sébastien Lecornu rend hommage ?', extrait: 'Le Parquet national antiterroriste recense trente victimes : un mort, sept blessés et 22 personnes qui n\'ont pas été touchées physiquement, mais qui ont été visées par le tireur le 23 octobre, dans les Yvelines. Une attaque pour laquelle Ke...' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/france/20261204-attentat-raciste-dans-yvelines-hommage-national-victimes-organis%C3%A9-invalides-s%C3%A9bastien-lecornu-trappes", titre: 'Attentat raciste dans les Yvelines : un hommage national aux victimes organisé aux Invalides', extrait: 'Un hommage national aux victimes de l\'attentat raciste de Trappes, survenu le 23 octobre, est organisé vendredi aux Invalides, à Paris. Le Premier ministre, Sébastien Lecornu, présidera la cérémonie à 10 h. Les victimes ont demandé le retra...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/europe/hommage-national-aux-victimes-de-lattentat-de-trappes-bardella-chahute-en-guadeloupe-et-manifs-de-pompiers-lactu-de-ce-vendredi-4-decembre-au-matin-20261204_LXMX5XV4MJB6LHKJKJRL2DBXOA/", titre: 'Hommage national aux victimes de l’attentat de Trappes, Bardella chahuté en Guadeloupe et manifs de pompiers… L’actu de ce vendredi 4 décembre au matin', extrait: 'La rédaction de «Libération» compile les principales infos du jour.' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/faits-divers/attentat/le-rn-na-pas-sa-place-a-lhommage-national-ce-vendredi-selon-des-victimes-de-lattentat-raciste-de-trappes-a5949b60-ef6e-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: '« Le RN n’a pas sa place à l’hommage national », ce vendredi, selon des victimes de l’attentat raciste de Trappes', extrait: 'Des victimes et des proches de Pengo Bossio Wangi, assassiné le 23 octobre lors de l’attentat raciste de Trappes et La Verrière, fustigent la présence du Rassemblement national lors de l’hommage national qui sera rendu aux Invalides à Paris...' }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Jordan Bardella pris à partie par des manifestants en Guadeloupe",
+      "text": "Le Monde : « Près de 50 personnes, parmi lesquelles des militants de La France insoumise, ont encerclé, jeudi, les voitures du président du Rassemblement national et de son équipe, à Pointe-à-Pitre, alors qu’il se rendait au siège de la chaîne de télévi […] » La Croix : « Sondages, programmes… Les candidats poursuivent leur campagne pour l’élection présidentielle 2027. La présence du RN à la cérémonie d’hommage national après l’attentat de Trappes suscite des critiques de certains proches des victimes. » Information également rapportée par Euronews.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/outre-mer/article/2026/12/04/guadeloupe-des-manifestants-tentent-d-empecher-jordan-bardella-de-se-rendre-sur-un-plateau-de-television_6818178_1840826.html", titre: 'Jordan Bardella pris à partie par des manifestants en Guadeloupe', extrait: 'Près de 50 personnes, parmi lesquelles des militants de La France insoumise, ont encerclé, jeudi, les voitures du président du Rassemblement national et de son équipe, à Pointe-à-Pitre, alors qu’il se rendait au siège de la chaîne de télévi...' },
+        {
+          "name": "La Croix",
+          "url": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130", titre: 'DIRECT. Présidentielle 2027 : Jordan Bardella pris à partie par des manifestants en Guadeloupe', extrait: 'Sondages, programmes… Les candidats poursuivent leur campagne pour l’élection présidentielle 2027. La présence du RN à la cérémonie d’hommage national après l’attentat de Trappes suscite des critiques de certains proches des victimes. Suive...' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/04/pas-le-bienvenu-chahute-en-guadeloupe-jordan-bardella-porte-plainte", titre: '"Pas le bienvenu" : accueilli par des manifestants hostiles en Guadeloupe, Jordan Bardella porte plainte', extrait: 'Les opposants au RN dénoncent le manque d\'engagement du parti sur de nombreux dossiers locaux, comme l\'accès à l\'eau, la vie chère, la jeunesse et l\'insécurité.' }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Le Premier ministre fera \"des annonces importantes concernant les lycéens et les étudiants\" lors d'une conférence de presse lundi",
+      "text": "franceinfo : « La veille, les sénateurs socialistes ont invité Sébastien Lecornu à soutenir certaines propositions budgétaires pour la jeunesse, mobilisée depuis plus de deux mois. » Libération : « Matignon fait savoir ce vendredi que le Premier ministre tiendra une conférence de presse, dans laquelle il présentera des mesures qu’il compte «intégrer au budget» 2027. » Information également rapportée par Ouest-France.",
+      "why": "",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-premier-ministre-fera-des-annonces-importantes-concernant-les-lyceens-et-les-etudiants-lors-d-une-conference-de-presse-lundi-7-decembre_8313876.html#xtor=RSS-3-[lestitres]", titre: 'Le Premier ministre fera "des annonces importantes concernant les lycéens et les étudiants" lors d\'une conférence de presse lundi', extrait: 'La veille, les sénateurs socialistes ont invité Sébastien Lecornu à soutenir certaines propositions budgétaires pour la jeunesse, mobilisée depuis plus de deux mois.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/education/mobilisation-de-la-jeunesse-sebastien-lecornu-promet-des-annonces-importantes-a-venir-lundi-20261204_GYPTU6XHENDKPENBNS4HXN3ZOE/", titre: 'Mobilisation de la jeunesse : Sébastien Lecornu promet des «annonces importantes» à venir lundi', extrait: 'Matignon fait savoir ce vendredi que le Premier ministre tiendra une conférence de presse, dans laquelle il présentera des mesures qu’il compte «intégrer au budget» 2027.' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/education/ecole/colere-des-lyceens-et-des-etudiants-le-premier-ministre-sebastien-lecornu-fera-des-annonces-importantes-lundi-220af716-efb5-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Colère des lycéens et des étudiants : le Premier ministre Sébastien Lecornu fera des « annonces importantes » lundi 7 décembre', extrait: 'Le Premier ministre Sébastien Lecornu tiendra une conférence de presse le lundi 7 décembre pour « faire des annonces importantes concernant les lycéens et les étudiants », annonce son entourage, ce vendredi 4 décembre.' }
       ]
     }
   ],
@@ -857,6 +1004,108 @@ window.SCOOP_DAYS['2026-12-04'] = {
             "Le ton reste neutre"
           ]
         }
+      ]
+    },
+    {
+      "title": "⚡ Flash de 9 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "vf",
+          "q": "Le Monde a publié ce titre : « Jordan Trappes pris à partie par des manifestants en Guadeloupe »",
+          "a": false,
+          "x": "Le titre exact est : « Jordan Bardella pris à partie par des manifestants en Guadeloupe »"
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par franceinfo : « Le _____ ministre fera \"des annonces importantes concernant les lycéens et les étudiants\" lors d'une conférence de presse lundi »",
+          "a": [
+            "Premier"
+          ],
+          "x": "Titre exact : « Le Premier ministre fera \"des annonces importantes concernant les lycéens et les étudiants\" lors d'une conférence de presse lundi »"
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Monde : « Jordan _____ pris à partie par des manifestants en Guadeloupe »",
+          "a": [
+            "Bardella"
+          ],
+          "x": "Titre exact : « Jordan Bardella pris à partie par des manifestants en Guadeloupe »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Jordan Bardella pris à partie par des manifestants en Guadeloupe » ?",
+          "c": [
+            "Le Monde",
+            "Ouest-France",
+            "RFI",
+            "Libération"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Monde."
+        },
+        {
+          "t": "vf",
+          "q": "franceinfo a publié ce titre : « Pengo Bossio Wangi, Samba Coulibaly… Qui sont les victimes de l'attentat raciste de Trappes et La Verrière, auxquelles Sébastien Lecornu rend hommage ? »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Le Premier ministre fera \"des annonces importantes concernant les lycéens et les étudiants\" lors d'une conférence de presse lundi » ?",
+          "c": [
+            "franceinfo",
+            "BBC News",
+            "AFP (via Le Figaro)",
+            "Mediapart"
+          ],
+          "a": 0,
+          "x": "Titre publié par franceinfo."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Pengo Bossio Wangi, Samba Coulibaly… Qui sont les victimes de l'attentat raciste de Trappes et La Verrière, auxquelles Sébastien Lecornu » ?",
+          "c": [
+            "franceinfo",
+            "BBC News",
+            "AFP (via Le Figaro)",
+            "Le Monde"
+          ],
+          "a": 0,
+          "x": "Titre publié par franceinfo."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par franceinfo : « Pengo Bossio Wangi, Samba Coulibaly… Qui sont les victimes de l'attentat raciste de _____ et La Verrière, auxquelles Sébastien Lecornu rend hommage ? »",
+          "a": [
+            "Trappes"
+          ],
+          "x": "Titre exact : « Pengo Bossio Wangi, Samba Coulibaly… Qui sont les victimes de l'attentat raciste de Trappes et La Verrière, auxquelles Sébastien Lecornu rend hommage ? »"
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Pengo Bossio Wangi, Samba Coulibaly… Qui sont les victimes de l'attentat raciste de Trappes et La Verrière, auxquelles Sébastien Lecornu rend hommage ?\n\nfranceinfo : « Le Parquet national antiterroriste recense trente victimes : un mort, sept blessés et 22 personnes qui n'ont pas été touchées physiquement, mais qui ont été visées par le tireur le 23 octobre, dans les Yvelines. » France 24 : « Un hommage national aux victimes de l'attentat raciste de Trappes, survenu le 23 octobre, est organisé vendredi aux Invalides, à Paris. Le Premier ministre, Sébastien Lecornu, présidera la cérémonie à 10 h. » Information également rapportée par Libération, Ouest-France.",
+          "model": "**Chapô publié par franceinfo :** Le Parquet national antiterroriste recense trente victimes : un mort, sept blessés et 22 personnes qui n'ont pas été touchées physiquement, mais qui ont été visées par le tireur le 23 octobre, dans les Yvelines.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "at": "09:00",
+      "stories": [
+        10,
+        11,
+        12
       ]
     }
   ]
