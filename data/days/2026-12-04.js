@@ -470,6 +470,93 @@ window.SCOOP_DAYS['2026-12-04'] = {
           "extrait": "Le préfet du Morbihan Michaël Galy a maintenu le banquet et autorisé la manifestation des opposants ce samedi"
         }
       ]
+    },
+    {
+      "tag": "Société",
+      "title": "Attentat de Trappes : hommage national aux Invalides, Lecornu appelle à « regarder en face le racisme qui tue »",
+      "sujet": "Une cérémonie nationale et les mots choisis pour parler du racisme",
+      "text": "Six semaines après l'**attentat raciste** de Trappes et La Verrière (Yvelines), un **hommage national** a été rendu vendredi 4 décembre aux Invalides, à Paris. Le Premier ministre **Sébastien Lecornu** a présidé la cérémonie en mémoire de **Pengo Bossio Wangi**, 26 ans, tué le 23 octobre, et des sept personnes blessées. Il a appelé à « regarder en face le racisme qui tue en France » et, selon Le Figaro, a remis à titre posthume deux distinctions à la victime, dont la médaille de reconnaissance aux victimes du terrorisme. Libération signale qu'une marche contre le racisme était prévue à Paris à 14 heures.",
+      "why": "Une cérémonie officielle se couvre en citant les **paroles prononcées** entre guillemets et en les attribuant à leur auteur. Le journaliste distingue ce que dit le gouvernement de ce que disent les victimes, et vérifie chaque fait (date, nombre de blessés) dans plusieurs rédactions.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/04/aux-invalides-l-hommage-du-gouvernement-aux-victimes-de-l-attentat-raciste-de-trappes-aimer-la-france-oblige-a-regarder-en-face-le-racisme-qui-tue_6818236_3224.html",
+          "titre": "Aux Invalides, l’hommage du gouvernement aux victimes de l’attentat raciste de Trappes : « Aimer la France oblige à regarder en face le racisme qui tue »",
+          "extrait": "Sébastien Lecornu a présidé la cérémonie d’hommage à Pengo Bossio Wengi, jeune homme de 26 ans tué le 23 octobre par un homme qui a revendiqué une attaque raciste, ainsi qu’aux sept personnes blessées."
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/politique/attentat-raciste-a-trappes-aimer-la-france-oblige-a-regarder-en-face-le-racisme-qui-tue-en-france-declare-sebastien-lecornu-20261204",
+          "titre": "Attentat raciste à Trappes : «Aimer la France oblige à regarder en face le racisme qui tue en France», déclare Sébastien Lecornu",
+          "extrait": "Le chef du gouvernement a également défendu les valeurs de fraternité et de laïcité, avant de remettre à titre posthume à Pengo Bossio Wangi deux distinctions, dont la médaille de reconnaissance aux victimes du terrorisme."
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/en-direct-attentat-raciste-dans-les-yvelines-lhommage-national-aux-invalides-debute-a-10-heures-20261204_KC4EQYCMUVH2BGPWOLZCH4V3AE/",
+          "titre": "EN DIRECT – Hommage aux victimes de l’attentat de Trappes : après la cérémonie aux Invalides, une marche contre le racisme prévue à Paris à 14 heures",
+          "extrait": "L’hommage national s’est tenu ce matin un mois après le drame. Sébastien Lecornu a notamment appelé à «regarder en face le racisme qui tue»."
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/faits-divers/attentat/en-images-aucune-idee-ne-donne-un-droit-sur-la-vie-dautrui-lhommage-national-aux-victimes-de-lattentat-de-trappes-empli-demotion-533d8990-efcc-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "EN IMAGES. « Aucune idée ne donne un droit sur la vie d’autrui » : l’hommage national aux victimes de l’attentat de Trappes empli d’émotion",
+          "extrait": "Plus d’un mois après l’attentat raciste survenu dans les Yvelines, le Premier ministre a rendu, ce vendredi 4 décembre à Paris, un hommage national aux victimes. Il a appelé à « regarder en face le racisme qui tue en France »"
+        }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Statuettes reçues par Dominique de Villepin : l'enquête classée sans suite",
+      "sujet": "Une enquête du Parquet national financier close faute de preuves",
+      "text": "Le **Parquet national financier** (PNF) a classé sans suite, vendredi 4 décembre, l'enquête visant **Dominique de Villepin** à propos de statuettes reçues en cadeau lorsqu'il était ministre des Affaires étrangères. Ouverte en mai 2026 après les révélations du lobbyiste **Robert Bourgi**, elle portait sur des soupçons de **recel de détournement de fonds publics** au préjudice d'un État étranger et de **détournement de biens publics** au préjudice de l'État français. Selon le PNF, « il est apparu qu'aucune de ces infractions n'était susceptible d'être caractérisée avec une force probante suffisante ».",
+      "why": "Un **classement sans suite** n'est pas une condamnation, ni une preuve d'innocence au sens d'un jugement : c'est la décision du parquet de ne pas poursuivre. Le journaliste cite le **motif donné** par le PNF et rappelle l'origine de l'affaire, sans en dire plus que les sources.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/04/statuettes-recues-en-cadeau-l-enquete-visant-dominique-de-villepin-classee-sans-suite_6818219_823448.html",
+          "titre": "Statuettes reçues en cadeau : l’enquête visant Dominique de Villepin classée sans suite",
+          "extrait": "Une enquête avait été ouverte en mai par le Parquet national financier des chefs de recel de détournement de fonds publics au préjudice d’un Etat étranger et de détournement de biens publics au préjudice de l’Etat français."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/justice/l-enquete-sur-des-statuettes-recues-par-dominique-de-villepin-lorsqu-il-etait-ministre-des-affaires-etrangeres-a-ete-classee-sans-suite_8314092.html#xtor=RSS-3-[lestitres]",
+          "titre": "L'enquête sur des statuettes reçues par Dominique de Villepin lorsqu'il était ministre des Affaires étrangères a été classée sans suite",
+          "extrait": "Selon les investigations du Parquet national financier, \"il est apparu qu’aucune de ces infractions n’était susceptible d’être caractérisée avec une force probante suffisante\"."
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/affaire-des-statuettes-lenquete-ciblant-dominique-de-villepin-classee-sans-suite-20261204_HI7LFN2D7NHLNDGTYBDT2LSQW4/",
+          "titre": "Affaire des statuettes : l’enquête ciblant Dominique de Villepin classée sans suite",
+          "extrait": "Le dossier ouvert en mai 2026 autour de soupçons de recel concernant deux statuettes de Napoléon offertes à l’ancien Premier ministre est désormais clos, a fait savoir la justice ce vendredi 4 décembre."
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/politique/dominique-de-villepin/affaire-des-statuettes-lenquete-visant-dominique-de-villepin-lorsquil-etait-ministre-des-affaires-etrangeres-a-ete-classee-sans-suite-b77e99e0-efda-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublic",
+          "titre": "Affaire des statuettes : l’enquête visant Dominique de Villepin lorsqu’il était ministre des Affaires étrangères a été classée sans suite",
+          "extrait": "Ouverte en mai 2026 après les révélations du lobbyiste Robert Bourgi sur deux statuettes offertes à l’ancien ministre des Affaires étrangères entre 2002 et 2004, l’enquête a été classée sans suite"
+        }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Cyberattaque au CHU de Bordeaux : les données de près de quatre millions de personnes ont fuité",
+      "sujet": "Une fuite de données de santé et ses suites judiciaires",
+      "text": "Le **CHU de Bordeaux** a annoncé vendredi 4 décembre avoir été victime d'une **cyberattaque** : les données d'identité et de santé de « **près de quatre millions de personnes** » ont fuité. L'intrusion, constatée le lundi 23 novembre, a été décelée fin novembre ; l'activité de soin se poursuit. Selon Le Figaro (dépêche AFP), une **section spécialisée du parquet de Paris** s'est saisie du dossier.",
+      "why": "Quand des données personnelles fuitent, le journaliste distingue ce qui est **établi** (le chiffre annoncé par l'hôpital, la saisine du parquet) de ce qui reste à déterminer. Il attribue le nombre à sa source (« selon la direction du CHU ») et reste prudent sur les causes.",
+      "sources": [
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-au-chu-de-bordeaux-une-fuite-de-donnees-d-identite-et-de-sante-concerne-pres-de-quatre-millions-de-personnes-20261204",
+          "titre": "Cyberattaque au CHU de Bordeaux : une fuite de données d’identité et de santé concerne «près de quatre millions de personnes»",
+          "extrait": "Constatée le lundi 23 novembre par le Centre hospitalier universitaire de Bordeaux, une section spécialisée du parquet de Paris s’est saisie du dossier."
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/sante/le-chu-de-bordeaux-victime-dune-cyberattaque-les-donnees-de-pres-de-quatre-millions-de-personnes-ont-fuite-20261204_QWSQ2J4EOFAMPO34J5AYBNHMIQ/",
+          "titre": "Le CHU de Bordeaux victime d’une cyberattaque, les données de près de quatre millions de personnes ont fuité",
+          "extrait": "Une intrusion malveillante dans le système d’information de l’hôpital a été décelée fin novembre, a fait savoir la direction de l’établissement girondin ce vendredi. Néanmoins, l’activité de soin se poursuit."
+        }
+      ]
     }
   ],
   "shorts": [
@@ -1224,6 +1311,73 @@ window.SCOOP_DAYS['2026-12-04'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Affaire des statuettes : l’enquête ciblant Dominique de Villepin classée sans suite » ?",
+          "c": [
+            "Libération",
+            "Mediapart",
+            "RFI",
+            "Euronews"
+          ],
+          "a": 0,
+          "x": "Titre publié par Libération."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Monde : « Statuettes reçues en cadeau : l’enquête visant Dominique de _____ classée sans suite »",
+          "a": [
+            "Villepin"
+          ],
+          "x": "Titre exact : « Statuettes reçues en cadeau : l’enquête visant Dominique de Villepin classée sans suite »"
+        },
+        {
+          "t": "vf",
+          "q": "Libération a publié ce titre : « Le CHU de Bordeaux victime d’une cyberattaque, les données de près de dix millions de personnes ont fuité »",
+          "a": false,
+          "x": "Le titre exact est : « Le CHU de Bordeaux victime d’une cyberattaque, les données de près de quatre millions de personnes ont fuité »"
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Figaro : « Cyberattaque au CHU de Bordeaux : une fuite de données d’identité et de santé concerne «près de _____ millions de personnes» »",
+          "a": [
+            "quatre",
+            "4"
+          ],
+          "x": "Titre exact : « Cyberattaque au CHU de Bordeaux : une fuite de données d’identité et de santé concerne «près de quatre millions de personnes» »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Attentat raciste à Trappes : «Aimer la France oblige à regarder en face le racisme qui tue en France», déclare Sébastien Lecornu » ?",
+          "c": [
+            "Le Figaro",
+            "Libération",
+            "franceinfo",
+            "20 Minutes"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Figaro."
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Affaire des statuettes : l’enquête ciblant Dominique de Villepin classée sans suite\n\nLibération : « Le dossier ouvert en mai 2026 autour de soupçons de recel concernant deux statuettes de Napoléon offertes à l’ancien Premier ministre est désormais clos, a fait savoir la justice ce vendredi 4 décembre. »\n\nfranceinfo : « Selon les investigations du Parquet national financier, \"il est apparu qu’aucune de ces infractions n’était susceptible d’être caractérisée avec une force probante suffisante\". »",
+          "model": "**Chapô inspiré de Libération et franceinfo :** Le Parquet national financier a classé sans suite, vendredi 4 décembre, l'enquête ouverte en mai sur des statuettes offertes à Dominique de Villepin, faute d'infraction pouvant être caractérisée avec une force probante suffisante.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1240,6 +1394,14 @@ window.SCOOP_DAYS['2026-12-04'] = {
       "stories": [
         13,
         14
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        15,
+        16,
+        17
       ]
     }
   ]
