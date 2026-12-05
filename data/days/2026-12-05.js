@@ -458,6 +458,58 @@ window.SCOOP_DAYS['2026-12-05'] = {
           "name": "Courrier international",
           "url": "https://www.courrierinternational.com/article/culture-billie-holiday-legende-du-jazz-condamnee-pour-possession-de-stupefiant-en-1947-gracie-par-donald-trump-70-ans-apres-sa-mort_292911", titre: 'Billie Holiday, légende du jazz condamnée pour possession de stupéfiants en 1947, gracié par Donald Trump 70 ans après sa mort', extrait: 'La chanteuse, figure emblématique de la lutte pour les droits civiques, connue notamment pour “Strange Fruit”, fait partie des 63 personnes graciées ou ayant obtenu une commutation de peine cette semaine.' }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Pakistan : prise d'otages sur le site minier de Reko Diq, au moins cinq morts",
+      "sujet": "Des séparatistes baloutches s'en prennent au plus grand projet minier du pays",
+      "text": "Samedi 5 décembre, des séparatistes du **Baloutchistan** ont attaqué un camp du projet minier de **Reko Diq**, exploité par le groupe canadien **Barrick**, dans le district de **Chagai** (sud-ouest du **Pakistan**). Les autorités font état d'au moins **5 morts** et **14 blessés**, et disent avoir tué **trois assaillants**. Selon le gouvernement provincial, **30 personnes** ont été prises en otage, dont des étrangers ; la BBC évoque des Australiens et des Sud-Africains. Une opération de secours était en cours. Les militants accusent Islamabad d'exploiter les ressources de la province au détriment des habitants.",
+      "why": "Une attaque contre un site minier étranger touche à la fois la sécurité, l'économie et la diplomatie : le journaliste doit distinguer le **bilan officiel** des **revendications** des assaillants, et dire qui avance quoi.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/pakistan-des-separatistes-du-baloutchistan-revendiquent-la-prise-en-otage-de-30-personnes-dans-un-camp-minier-dont-des-etrangers_6818528_3210.html", titre: 'Au Pakistan, au moins 5 morts dans l’attaque d’une mine suivie d’une prise d’otages par des séparatistes du Baloutchistan', extrait: 'Le gouvernement de la province pakistanaise a fait état de la prise en otage de 30 personnes, parmi lesquelles figurent des étrangers. Selon les autorités locales, trois assaillants ont péri, et l’opération de secours est toujours en cours.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261205-pakistan-plusieurs-morts-dans-l-attaque-d-une-mine-suivie-d-une-prise-d-otages-au-baloutchistan", titre: 'Pakistan: plusieurs morts dans l\'attaque d\'une mine suivie d\'une prise d\'otages au Baloutchistan', extrait: 'Au Pakistan, un assaut est en cours après une prise d\'otage dans le sud-ouest du pays, samedi 5 décembre. Au moins cinq personnes ont été tuées et quatorze autres blessées dans un camp minier du Baloutchistan, province riche en minerais mai...' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/05/pakistan-cinq-morts-dans-lattaque-dun-projet-minier-canadien-au-baloutchistan", titre: 'Pakistan : cinq morts dans l’attaque d’un projet minier canadien au Baloutchistan', extrait: 'Au Pakistan, la province riche en ressources du Baloutchistan est en proie depuis longtemps à une insurrection séparatiste ; les militants accusent Islamabad d’exploiter les ressources naturelles au détriment des communautés locales.' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss", titre: 'Five killed and foreign hostages seized in militant attack on Pakistan mine', extrait: 'Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.' },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss", titre: 'Reko Diq attack: Can Pakistan protect its biggest mining bet?', extrait: 'Pakistan’s security assurances under scrutiny after Baloch separatists stormed a camp at its biggest mining project.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/dozens-taken-hostage-in-pakistan-after-gunmen-attack-canadian-gold-mine", titre: 'Dozens taken hostage in Pakistan after gunmen attack Canadian gold mine', extrait: 'In Pakistan’s Balochistan province, separatist militants attacked a major mining site this Saturday, taking dozens of people hostage, including foreigners. It took place in Balochistan province, in the southwest of the country, at a gold an...' }
+      ]
+    },
+    {
+      "tag": "Sport",
+      "title": "Natation : Léon Marchand sacré sur 400 m 4 nages, quatrième record du monde en quatre courses",
+      "sujet": "Le Français domine les Mondiaux en petit bassin de Pékin",
+      "text": "Samedi 5 décembre à **Pékin**, **Léon Marchand** (24 ans) a remporté le **400 m 4 nages** des Mondiaux de natation en petit bassin, avec un nouveau **record du monde**, pour sa dernière course individuelle. C'est son **troisième titre** en trois épreuves individuelles, après le 200 m 4 nages et le 200 m papillon. Le Toulousain signe ainsi un **quatrième record du monde en quatre courses**, en comptant celui du 200 m nage libre lors d'un relais. Le même jour, **Maxime Grousset** (27 ans) a gagné le **100 m papillon**, son premier titre individuel en petit bassin, échouant de peu à battre le record du monde.",
+      "why": "Un exploit sportif se raconte avec des **chiffres exacts** (distance, nombre de titres, records) : c'est ce qui distingue un compte rendu précis d'un simple enthousiasme.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/05/mondiaux-de-natation-leon-marchand-s-impose-sur-400-m-4-nages-et-signe-un-quatrieme-record-du-monde-en-quatre-courses_6818556_3242.html", titre: 'Mondiaux de natation : Léon Marchand s’impose sur 400 m 4 nages et signe un quatrième record du monde en quatre courses', extrait: 'Après ses médailles d’or sur 200 m 4 nages et 200 m papillon, le Toulousain de 24 ans s’est de nouveau imposé samedi, à Pékin, en petit bassin. Une moisson à laquelle s’ajoute son record du monde du 200 m nage libre lors d’un relais que la ...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/leon-marchand-s-offre-un-troisieme-titre-mondial-en-petit-bassin-sur-400-m-4-ages-avec-un-nouveau-record-du-monde_8316132.html#xtor=RSS-3-[lestitres]", titre: 'Léon Marchand s\'offre un troisième titre mondial en petit bassin, sur 400 m 4 nages avec un nouveau record du monde', extrait: 'Le Français a décroché une troisième médaille d\'or en trois épreuves individuelles lors des Mondiaux de natation en petit bassin de Pékin, samedi.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/sports/mondiaux-de-natation-leon-marchand-decroche-lor-et-le-record-du-monde-en-400-m-quatre-nages-20261205_D6P4C7LECBC7FE56ABL6PBSBG4/", titre: 'Mondiaux de natation : Léon Marchand décroche l’or et le record du monde en 400 m quatre nages', extrait: 'Le quadruple champion olympique s’est offert une nouvelle victoire ce samedi à Pékin, pour sa dernière course individuelle des Championnats du monde en petit bassin.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/sports/autres-sports/mondiaux-de-natation-en-petit-bassin-la-fabuleuse-passe-de-trois-de-leon-marchand-20261205", titre: 'Mondiaux de natation en petit bassin : sur une autre planète, la fabuleuse passe de trois de Léon Marchand', extrait: 'De nouveau impressionnant, le Français décroche son troisième titre mondial à Pékin en dominant la finale du 400m 4 nages, avec un 4e record du monde à la clé.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/sports/20261205-records-leon-marchand-natation-mondiaux-raisons-succes"
+        }
+      ]
     }
   ],
   "memo": [
@@ -1134,6 +1186,104 @@ window.SCOOP_DAYS['2026-12-05'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Où a eu lieu l'attaque du 5 décembre visant un projet minier ?",
+          "c": [
+            "Au Baloutchistan, dans le sud-ouest du Pakistan",
+            "Au Cachemire indien",
+            "Dans le nord de l'Afghanistan",
+            "À la frontière iranienne de l'Irak"
+          ],
+          "a": 0,
+          "x": "Le site de Reko Diq se trouve dans le district de Chagai, au Baloutchistan.",
+          "qv": [
+            "Dans quelle province pakistanaise le camp minier a-t-il été attaqué ?",
+            "Quelle région du Pakistan est visée par l'attaque de Reko Diq ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Les autorités pakistanaises font état d'au moins cinq morts dans l'attaque du site de Reko Diq.",
+          "a": true,
+          "x": "Le Monde, RFI et Euronews parlent d'au moins 5 morts et 14 blessés.",
+          "vv": [
+            {
+              "q": "Selon le gouvernement provincial, environ 30 personnes ont été prises en otage.",
+              "a": true,
+              "x": "C'est le chiffre rapporté par Le Monde."
+            },
+            {
+              "q": "Les autorités disent avoir tué dix assaillants.",
+              "a": false,
+              "x": "Elles parlent de trois assaillants tués."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel groupe canadien exploite le projet minier de Reko Diq ?",
+          "a": [
+            "Barrick",
+            "Barrick Mining",
+            "Barrick Mining Corporation"
+          ],
+          "x": "Le site visé est celui du géant canadien Barrick Mining Corporation.",
+          "qv": [
+            "Quel géant minier canadien était visé par l'attaque au Baloutchistan ?"
+          ],
+          "hint": "Un seul mot"
+        },
+        {
+          "t": "qcm",
+          "q": "Combien de titres individuels Léon Marchand a-t-il remportés à Pékin lors de ces Mondiaux en petit bassin ?",
+          "c": [
+            "Trois",
+            "Deux",
+            "Quatre",
+            "Un"
+          ],
+          "a": 0,
+          "x": "Le 200 m 4 nages, le 200 m papillon et le 400 m 4 nages, soit trois titres en trois épreuves individuelles.",
+          "qv": [
+            "Combien d'épreuves individuelles Marchand a-t-il gagnées sur trois disputées ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Sur quelle distance Maxime Grousset a-t-il été sacré samedi 5 décembre ?",
+          "a": [
+            "100 m papillon",
+            "100 papillon",
+            "100m papillon",
+            "100 mètres papillon"
+          ],
+          "x": "Maxime Grousset a gagné le 100 m papillon, son premier titre individuel en petit bassin.",
+          "qv": [
+            "Quelle épreuve a offert à Grousset son premier titre individuel en petit bassin ?"
+          ],
+          "hint": "Distance et nage"
+        },
+        {
+          "t": "write",
+          "q": "✍️ Titre",
+          "src": "Dépêche :\n\nSamedi 5 décembre à Pékin, Léon Marchand a remporté le 400 m 4 nages des Mondiaux de natation en petit bassin, avec un nouveau record du monde. Il signe un troisième titre en trois épreuves individuelles et un quatrième record du monde en quatre courses.\n\nÉcris un **titre** de 12 mots maximum.",
+          "max": 90,
+          "model": "Léon Marchand gagne le 400 m 4 nages et bat un nouveau record du monde",
+          "crit": [
+            "Il nomme Léon Marchand et son exploit",
+            "Il tient en 12 mots maximum",
+            "Il contient un verbe",
+            "Il ne recopie pas la dépêche mot pour mot"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [
@@ -1198,6 +1348,13 @@ window.SCOOP_DAYS['2026-12-05'] = {
         10,
         11,
         12
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        13,
+        14
       ]
     }
   ]
