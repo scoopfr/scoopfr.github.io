@@ -1,4 +1,4 @@
-/* Scoop — édition du 2026-12-05 (actualité du vendredi 4 décembre 2026) */
+/* Scoop — édition du 2026-12-05 (mise à jour de secours sans IA) */
 window.SCOOP_DAYS = window.SCOOP_DAYS || {};
 window.SCOOP_DAYS['2026-12-05'] = {
   "date": "2026-12-05",
@@ -405,16 +405,28 @@ window.SCOOP_DAYS['2026-12-05'] = {
       "sources": [
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261205-%C3%A9tats-unis-donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche", titre: 'États-Unis: Donald Trump nomme Mike Waltz nouveau porte-parole de la Maison Blanche', extrait: 'Le président américain Donald Trump a annoncé, vendredi 4 décembre, nommer l\'actuel ambassadeur américain auprès de l\'ONU, Mike Waltz, nouveau porte-parole de la Maison Blanche, près de quatre mois après le départ de Karoline Leavitt.' },
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261205-%C3%A9tats-unis-donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche",
+          "titre": "États-Unis: Donald Trump nomme Mike Waltz nouveau porte-parole de la Maison Blanche",
+          "extrait": "Le président américain Donald Trump a annoncé, vendredi 4 décembre, nommer l'actuel ambassadeur américain auprès de l'ONU, Mike Waltz, nouveau porte-parole de la Maison Blanche, près de quatre mois après le départ de Karoline Leavitt."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261205-donald-trump-nomme-l-ambassadreur-mike-waltz-nouveau-porte-parole-de-la-maison-blanche", titre: 'Donald Trump nomme l\'ambassadeur Mike Waltz nouveau porte-parole de la Maison Blanche', extrait: 'Après quatre mois sans porte-parole attitré, la Maison Blanche accueillera un nouveau visage dès le 1er janvier. Donald Trump a annoncé la nomination de Mike Waltz, ancien officier des forces spéciales en Afghanistan et actuel ambassadeur a...' },
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261205-donald-trump-nomme-l-ambassadreur-mike-waltz-nouveau-porte-parole-de-la-maison-blanche",
+          "titre": "Donald Trump nomme l'ambassadeur Mike Waltz nouveau porte-parole de la Maison Blanche",
+          "extrait": "Après quatre mois sans porte-parole attitré, la Maison Blanche accueillera un nouveau visage dès le 1er janvier. Donald Trump a annoncé la nomination de Mike Waltz, ancien officier des forces spéciales en Afghanistan et actuel ambassadeur a..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss", titre: 'US Ambassador to UN Mike Waltz named as new White House press secretary', extrait: 'Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.' },
+          "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+          "titre": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+          "extrait": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss", titre: 'Trump names UN envoy Mike Waltz as White House press secretary', extrait: 'Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term.' },
+          "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+          "titre": "Trump names UN envoy Mike Waltz as White House press secretary",
+          "extrait": "Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/ameriques/apres-deux-echecs-donald-trump-confie-la-communication-de-la-maison-blanche-a-mike-waltz"
@@ -430,10 +442,16 @@ window.SCOOP_DAYS['2026-12-05'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html", titre: 'Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang', extrait: 'Le patron du géant américain des puces d’intelligence artificielle doit de nouveau être entendu par des parlementaires américains, le 10 décembre, lors d’une audition à huis clos, devant la commission du renseignement de la Chambre des repr...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html",
+          "titre": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang",
+          "extrait": "Le patron du géant américain des puces d’intelligence artificielle doit de nouveau être entendu par des parlementaires américains, le 10 décembre, lors d’une audition à huis clos, devant la commission du renseignement de la Chambre des repr..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/economie/economie-numerique/crise-a-nvidia-apres-laudition-chaotique-de-jensen-huang-le-geant-des-puces-reconnait-des-faiblesses-dans-ses-procedures-de-controle-20261205_L3IDCVQ22VH4NOEPFZMGV4D4FE/", titre: 'Crise à Nvidia : après l’audition chaotique de Jensen Huang, le géant des puces reconnaît des «faiblesses» dans ses procédures de contrôle', extrait: 'Le mastodonte des puces électroniques a reconnu vendredi 4 décembre auprès du gendarme de la Bourse américain que ses déclarations liées au contrôle financier du groupe entre 2025 et la première partie de 2026 ne peuvent être «considérées c...' },
+          "url": "https://www.liberation.fr/economie/economie-numerique/crise-a-nvidia-apres-laudition-chaotique-de-jensen-huang-le-geant-des-puces-reconnait-des-faiblesses-dans-ses-procedures-de-controle-20261205_L3IDCVQ22VH4NOEPFZMGV4D4FE/",
+          "titre": "Crise à Nvidia : après l’audition chaotique de Jensen Huang, le géant des puces reconnaît des «faiblesses» dans ses procédures de contrôle",
+          "extrait": "Le mastodonte des puces électroniques a reconnu vendredi 4 décembre auprès du gendarme de la Bourse américain que ses déclarations liées au contrôle financier du groupe entre 2025 et la première partie de 2026 ne peuvent être «considérées c..."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/economie/nvidia-reconnait-des-faiblesses-importantes-dans-ses-controles-financiers-apres-l-affaire-jensen-huang"
@@ -449,14 +467,20 @@ window.SCOOP_DAYS['2026-12-05'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/05/billie-holiday-legende-du-jazz-condamne-pour-drogue-dans-les-annees-1940-graciee-a-titre-posthume-par-donald-trump_6818398_3210.html", titre: 'Billie Holiday, légende du jazz condamnée pour détention de drogue en 1947, graciée à titre posthume par Donald Trump', extrait: 'Considérée comme l’une des plus grandes voix américaines du XXᵉ siècle, l’artiste, en proie à la toxicomanie, avait été condamnée à une peine de prison d’un an et un jour en Pennsylvanie.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/billie-holiday-legende-du-jazz-condamne-pour-drogue-dans-les-annees-1940-graciee-a-titre-posthume-par-donald-trump_6818398_3210.html",
+          "titre": "Billie Holiday, légende du jazz condamnée pour détention de drogue en 1947, graciée à titre posthume par Donald Trump",
+          "extrait": "Considérée comme l’une des plus grandes voix américaines du XXᵉ siècle, l’artiste, en proie à la toxicomanie, avait été condamnée à une peine de prison d’un an et un jour en Pennsylvanie."
+        },
         {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/culture/donald-trump-accorde-une-grace-a-titre-posthume-a-billie-holiday-icone-americaine-du-jazz-du-xxe-siecle-20261205"
         },
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/culture-billie-holiday-legende-du-jazz-condamnee-pour-possession-de-stupefiant-en-1947-gracie-par-donald-trump-70-ans-apres-sa-mort_292911", titre: 'Billie Holiday, légende du jazz condamnée pour possession de stupéfiants en 1947, gracié par Donald Trump 70 ans après sa mort', extrait: 'La chanteuse, figure emblématique de la lutte pour les droits civiques, connue notamment pour “Strange Fruit”, fait partie des 63 personnes graciées ou ayant obtenu une commutation de peine cette semaine.' }
+          "url": "https://www.courrierinternational.com/article/culture-billie-holiday-legende-du-jazz-condamnee-pour-possession-de-stupefiant-en-1947-gracie-par-donald-trump-70-ans-apres-sa-mort_292911",
+          "titre": "Billie Holiday, légende du jazz condamnée pour possession de stupéfiants en 1947, gracié par Donald Trump 70 ans après sa mort",
+          "extrait": "La chanteuse, figure emblématique de la lutte pour les droits civiques, connue notamment pour “Strange Fruit”, fait partie des 63 personnes graciées ou ayant obtenu une commutation de peine cette semaine."
+        }
       ]
     },
     {
@@ -468,22 +492,40 @@ window.SCOOP_DAYS['2026-12-05'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/05/pakistan-des-separatistes-du-baloutchistan-revendiquent-la-prise-en-otage-de-30-personnes-dans-un-camp-minier-dont-des-etrangers_6818528_3210.html", titre: 'Au Pakistan, au moins 5 morts dans l’attaque d’une mine suivie d’une prise d’otages par des séparatistes du Baloutchistan', extrait: 'Le gouvernement de la province pakistanaise a fait état de la prise en otage de 30 personnes, parmi lesquelles figurent des étrangers. Selon les autorités locales, trois assaillants ont péri, et l’opération de secours est toujours en cours.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/pakistan-des-separatistes-du-baloutchistan-revendiquent-la-prise-en-otage-de-30-personnes-dans-un-camp-minier-dont-des-etrangers_6818528_3210.html",
+          "titre": "Au Pakistan, au moins 5 morts dans l’attaque d’une mine suivie d’une prise d’otages par des séparatistes du Baloutchistan",
+          "extrait": "Le gouvernement de la province pakistanaise a fait état de la prise en otage de 30 personnes, parmi lesquelles figurent des étrangers. Selon les autorités locales, trois assaillants ont péri, et l’opération de secours est toujours en cours."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/asie-pacifique/20261205-pakistan-plusieurs-morts-dans-l-attaque-d-une-mine-suivie-d-une-prise-d-otages-au-baloutchistan", titre: 'Pakistan: plusieurs morts dans l\'attaque d\'une mine suivie d\'une prise d\'otages au Baloutchistan', extrait: 'Au Pakistan, un assaut est en cours après une prise d\'otage dans le sud-ouest du pays, samedi 5 décembre. Au moins cinq personnes ont été tuées et quatorze autres blessées dans un camp minier du Baloutchistan, province riche en minerais mai...' },
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261205-pakistan-plusieurs-morts-dans-l-attaque-d-une-mine-suivie-d-une-prise-d-otages-au-baloutchistan",
+          "titre": "Pakistan: plusieurs morts dans l'attaque d'une mine suivie d'une prise d'otages au Baloutchistan",
+          "extrait": "Au Pakistan, un assaut est en cours après une prise d'otage dans le sud-ouest du pays, samedi 5 décembre. Au moins cinq personnes ont été tuées et quatorze autres blessées dans un camp minier du Baloutchistan, province riche en minerais mai..."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/05/pakistan-cinq-morts-dans-lattaque-dun-projet-minier-canadien-au-baloutchistan", titre: 'Pakistan : cinq morts dans l’attaque d’un projet minier canadien au Baloutchistan', extrait: 'Au Pakistan, la province riche en ressources du Baloutchistan est en proie depuis longtemps à une insurrection séparatiste ; les militants accusent Islamabad d’exploiter les ressources naturelles au détriment des communautés locales.' },
+          "url": "https://fr.euronews.com/2026/12/05/pakistan-cinq-morts-dans-lattaque-dun-projet-minier-canadien-au-baloutchistan",
+          "titre": "Pakistan : cinq morts dans l’attaque d’un projet minier canadien au Baloutchistan",
+          "extrait": "Au Pakistan, la province riche en ressources du Baloutchistan est en proie depuis longtemps à une insurrection séparatiste ; les militants accusent Islamabad d’exploiter les ressources naturelles au détriment des communautés locales."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss", titre: 'Five killed and foreign hostages seized in militant attack on Pakistan mine', extrait: 'Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.' },
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "titre": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+          "extrait": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss", titre: 'Reko Diq attack: Can Pakistan protect its biggest mining bet?', extrait: 'Pakistan’s security assurances under scrutiny after Baloch separatists stormed a camp at its biggest mining project.' },
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
+          "titre": "Reko Diq attack: Can Pakistan protect its biggest mining bet?",
+          "extrait": "Pakistan’s security assurances under scrutiny after Baloch separatists stormed a camp at its biggest mining project."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/en/dozens-taken-hostage-in-pakistan-after-gunmen-attack-canadian-gold-mine", titre: 'Dozens taken hostage in Pakistan after gunmen attack Canadian gold mine', extrait: 'In Pakistan’s Balochistan province, separatist militants attacked a major mining site this Saturday, taking dozens of people hostage, including foreigners. It took place in Balochistan province, in the southwest of the country, at a gold an...' }
+          "url": "https://www.france24.com/en/dozens-taken-hostage-in-pakistan-after-gunmen-attack-canadian-gold-mine",
+          "titre": "Dozens taken hostage in Pakistan after gunmen attack Canadian gold mine",
+          "extrait": "In Pakistan’s Balochistan province, separatist militants attacked a major mining site this Saturday, taking dozens of people hostage, including foreigners. It took place in Balochistan province, in the southwest of the country, at a gold an..."
+        }
       ]
     },
     {
@@ -495,20 +537,88 @@ window.SCOOP_DAYS['2026-12-05'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/sport/article/2026/12/05/mondiaux-de-natation-leon-marchand-s-impose-sur-400-m-4-nages-et-signe-un-quatrieme-record-du-monde-en-quatre-courses_6818556_3242.html", titre: 'Mondiaux de natation : Léon Marchand s’impose sur 400 m 4 nages et signe un quatrième record du monde en quatre courses', extrait: 'Après ses médailles d’or sur 200 m 4 nages et 200 m papillon, le Toulousain de 24 ans s’est de nouveau imposé samedi, à Pékin, en petit bassin. Une moisson à laquelle s’ajoute son record du monde du 200 m nage libre lors d’un relais que la ...' },
+          "url": "https://www.lemonde.fr/sport/article/2026/12/05/mondiaux-de-natation-leon-marchand-s-impose-sur-400-m-4-nages-et-signe-un-quatrieme-record-du-monde-en-quatre-courses_6818556_3242.html",
+          "titre": "Mondiaux de natation : Léon Marchand s’impose sur 400 m 4 nages et signe un quatrième record du monde en quatre courses",
+          "extrait": "Après ses médailles d’or sur 200 m 4 nages et 200 m papillon, le Toulousain de 24 ans s’est de nouveau imposé samedi, à Pékin, en petit bassin. Une moisson à laquelle s’ajoute son record du monde du 200 m nage libre lors d’un relais que la ..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/leon-marchand-s-offre-un-troisieme-titre-mondial-en-petit-bassin-sur-400-m-4-ages-avec-un-nouveau-record-du-monde_8316132.html#xtor=RSS-3-[lestitres]", titre: 'Léon Marchand s\'offre un troisième titre mondial en petit bassin, sur 400 m 4 nages avec un nouveau record du monde', extrait: 'Le Français a décroché une troisième médaille d\'or en trois épreuves individuelles lors des Mondiaux de natation en petit bassin de Pékin, samedi.' },
+          "url": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/leon-marchand-s-offre-un-troisieme-titre-mondial-en-petit-bassin-sur-400-m-4-ages-avec-un-nouveau-record-du-monde_8316132.html#xtor=RSS-3-[lestitres]",
+          "titre": "Léon Marchand s'offre un troisième titre mondial en petit bassin, sur 400 m 4 nages avec un nouveau record du monde",
+          "extrait": "Le Français a décroché une troisième médaille d'or en trois épreuves individuelles lors des Mondiaux de natation en petit bassin de Pékin, samedi."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/sports/mondiaux-de-natation-leon-marchand-decroche-lor-et-le-record-du-monde-en-400-m-quatre-nages-20261205_D6P4C7LECBC7FE56ABL6PBSBG4/", titre: 'Mondiaux de natation : Léon Marchand décroche l’or et le record du monde en 400 m quatre nages', extrait: 'Le quadruple champion olympique s’est offert une nouvelle victoire ce samedi à Pékin, pour sa dernière course individuelle des Championnats du monde en petit bassin.' },
+          "url": "https://www.liberation.fr/sports/mondiaux-de-natation-leon-marchand-decroche-lor-et-le-record-du-monde-en-400-m-quatre-nages-20261205_D6P4C7LECBC7FE56ABL6PBSBG4/",
+          "titre": "Mondiaux de natation : Léon Marchand décroche l’or et le record du monde en 400 m quatre nages",
+          "extrait": "Le quadruple champion olympique s’est offert une nouvelle victoire ce samedi à Pékin, pour sa dernière course individuelle des Championnats du monde en petit bassin."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/sports/autres-sports/mondiaux-de-natation-en-petit-bassin-la-fabuleuse-passe-de-trois-de-leon-marchand-20261205", titre: 'Mondiaux de natation en petit bassin : sur une autre planète, la fabuleuse passe de trois de Léon Marchand', extrait: 'De nouveau impressionnant, le Français décroche son troisième titre mondial à Pékin en dominant la finale du 400m 4 nages, avec un 4e record du monde à la clé.' },
+          "url": "https://www.lefigaro.fr/sports/autres-sports/mondiaux-de-natation-en-petit-bassin-la-fabuleuse-passe-de-trois-de-leon-marchand-20261205",
+          "titre": "Mondiaux de natation en petit bassin : sur une autre planète, la fabuleuse passe de trois de Léon Marchand",
+          "extrait": "De nouveau impressionnant, le Français décroche son troisième titre mondial à Pékin en dominant la finale du 400m 4 nages, avec un 4e record du monde à la clé."
+        },
         {
           "name": "France 24",
           "url": "https://www.france24.com/fr/sports/20261205-records-leon-marchand-natation-mondiaux-raisons-succes"
         }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "La France va baisser de 50% le nombre de visas touristiques octroyés aux ressortissants russes",
+      "text": "franceinfo : « Paris souhaite aussi renforcer le contrôle des déplacements au sein de l'espace Schengen des diplomates russes. » France 24 : « Malgré une chute du tourisme russe depuis 2019, la France est restée une terre d'accueil pour de nombreux touristes russes huppés, en dépit de l'absence de vol direct entre Paris et Moscou. » Information également rapportée par AFP (via Le Figaro), Libération.",
+      "why": "",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/russie/la-france-va-baisser-de-50-le-nombre-de-visas-touristiques-octroyes-aux-ressortissants-russes_8316204.html#xtor=RSS-3-[lestitres]", titre: 'La France va baisser de 50% le nombre de visas touristiques octroyés aux ressortissants russes', extrait: 'Paris souhaite aussi renforcer le contrôle des déplacements au sein de l\'espace Schengen des diplomates russes.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261205-france-va-diviser-nombre-visas-touristiques-accord%C3%A9s-russes", titre: 'La France va diviser par deux le nombre de visas touristiques accordés aux Russes', extrait: 'Malgré une chute du tourisme russe depuis 2019, la France est restée une terre d\'accueil pour de nombreux touristes russes huppés, en dépit de l\'absence de vol direct entre Paris et Moscou.' },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/conjoncture/tourisme-jean-noel-barrot-annonce-baisser-de-moitie-le-nombre-de-visas-touristiques-octroyes-aux-russes-20261205"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/le-nombre-de-visas-touristiques-francais-octroyes-aux-russes-bientot-divise-par-deux-20261205_CKCHGIUSWNDVFOVNS5IOLG5EYA/", titre: 'Le nombre de visas touristiques français octroyés aux Russes bientôt divisé par deux', extrait: 'La diplomatie française a annoncé la réduction des délivrances de ces titres de séjour en 2027 depuis l’Estonie, où le ministre des Affaires étrangères est en visite ce samedi.' }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Le Français Isack Hadjar signe à Abu Dhabi la première pole position de sa carrière en Formule 1",
+      "text": "franceinfo : « Le jeune pilote de l'écurie Red Bull a impressionné lors de la séance de qualifications du Grand Prix des Emirats arabes unis, samedi. » AFP (via Le Figaro) : « Le Français a signé le meilleur temps de la séance de qualifications du Grand Prix d’Abou Dhabi, devant le nouveau champion du monde Kimi Antonelli. » Information également rapportée par Ouest-France.",
+      "why": "",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sports/auto-moto/formule-1/le-francais-isack-hadjar-signe-a-abu-dhabi-la-premiere-pole-position-de-sa-carriere-en-formule-1_8316282.html#xtor=RSS-3-[lestitres]", titre: 'Le Français Isack Hadjar signe à Abu Dhabi la première pole position de sa carrière en Formule 1', extrait: 'Le jeune pilote de l\'écurie Red Bull a impressionné lors de la séance de qualifications du Grand Prix des Emirats arabes unis, samedi.' },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/sports/formule-1/formule-1-isack-hadjar-s-offre-la-premiere-pole-position-de-sa-carriere-20261205"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/sport/formule-1/f1-la-grille-de-depart-du-grand-prix-dabou-dabi-avec-le-francais-isack-hadjar-en-pole-position-c926320e-f0c3-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'F1. La grille de départ du Grand Prix d’Abou Dabi, avec le Français Isack Hadjar en pole position', extrait: 'Dominateur du début à la fin des qualifications, Isack Hadjar a signé sa première pole position en carrière, ce samedi 5 décembre, à Abou Dabi. Le Français tentera de bonifier sa position en une première victoire, ce dimanche.' }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Des tensions autour du banquet du Canon français à Vannes, trois personnes ont été placées en garde à vue",
+      "text": "franceinfo : « Dès la fin de matinée, les forces de l'ordre ont utilisé un canon à eau et des grenades lacrymogènes avant de charger pour repousser un groupe de manifestants venus dénoncer la tenue de cet événement, organisé par une entreprise dont le mil […] » 20 Minutes : « Des manifestants étaient réunis à Vannes pour dénoncer l’organisation d’un banquet du Canon Français, derrière laquelle on trouve le milliardaire d’extrême droite Pierre-Édouard Stérin […] » Information également rapportée par La Croix.",
+      "why": "",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/le-canon-francais/des-tensions-signalees-autour-du-canon-francais-a-vannes-trois-personnes-ont-ete-placees-en-garde-a-vue_8316246.html#xtor=RSS-3-[lestitres]", titre: 'Des tensions autour du banquet du Canon français à Vannes, trois personnes ont été placées en garde à vue', extrait: 'Dès la fin de matinée, les forces de l\'ordre ont utilisé un canon à eau et des grenades lacrymogènes avant de charger pour repousser un groupe de manifestants venus dénoncer la tenue de cet événement, organisé par une entreprise dont le mil...' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/faits_divers/4268055-20261205-banquet-canon-francais-vannes-trois-gardes-vue-trentaine-verbalisations?at_medium=display&at_campaign=149", titre: 'Banquet du Canon Français à Vannes : Trois gardes à vue et une trentaine de verbalisations', extrait: 'Des manifestants étaient réunis à Vannes pour dénoncer l’organisation d’un banquet du Canon Français, derrière laquelle on trouve le milliardaire d’extrême droite Pierre-Édouard Stérin' },
+        {
+          "name": "La Croix",
+          "url": "https://www.la-croix.com/manifestation-et-banquet-du-canon-francais-samedi-sous-tension-a-vannes-20261204", titre: 'Canon français à Vannes : des tensions autour de l’organisation du banquet', extrait: 'Convives du Canon français d’un côté, opposants au banquet de l’autre et un important dispositif policier entre les deux. Vannes était sous haute sécurité ce samedi 5 décembre pour prévenir une répétition des violences qui avaient fait 12 b...' }
       ]
     }
   ],
@@ -1284,6 +1394,96 @@ window.SCOOP_DAYS['2026-12-05'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 17 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Des tensions autour du banquet du Canon français à Vannes, trois personnes ont été placées en garde à vue » ?",
+          "c": [
+            "franceinfo",
+            "France 24",
+            "AFP (via Le Figaro)",
+            "France 24 English"
+          ],
+          "a": 0,
+          "x": "Titre publié par franceinfo."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par franceinfo : « Le Français Isack Hadjar signe à Abu Dhabi la première pole position de sa carrière en _____ 1 »",
+          "a": [
+            "Formule"
+          ],
+          "x": "Titre exact : « Le Français Isack Hadjar signe à Abu Dhabi la première pole position de sa carrière en Formule 1 »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Le Français Isack Hadjar signe à Abu Dhabi la première pole position de sa carrière en Formule 1 » ?",
+          "c": [
+            "franceinfo",
+            "Libération",
+            "20 Minutes",
+            "Mediapart"
+          ],
+          "a": 0,
+          "x": "Titre publié par franceinfo."
+        },
+        {
+          "t": "vf",
+          "q": "franceinfo a publié ce titre : « La France va baisser de 50% le nombre de visas touristiques octroyés aux ressortissants russes »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "vf",
+          "q": "franceinfo a publié ce titre : « Le Français Canon Hadjar signe à Abu Dhabi la première pole position de sa carrière en Formule 1 »",
+          "a": false,
+          "x": "Le titre exact est : « Le Français Isack Hadjar signe à Abu Dhabi la première pole position de sa carrière en Formule 1 »"
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par franceinfo : « La _____ va baisser de 50% le nombre de visas touristiques octroyés aux ressortissants russes »",
+          "a": [
+            "France"
+          ],
+          "x": "Titre exact : « La France va baisser de 50% le nombre de visas touristiques octroyés aux ressortissants russes »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « La France va baisser de 50% le nombre de visas touristiques octroyés aux ressortissants russes » ?",
+          "c": [
+            "franceinfo",
+            "The New York Times",
+            "RFI",
+            "Le Temps"
+          ],
+          "a": 0,
+          "x": "Titre publié par franceinfo."
+        },
+        {
+          "t": "vf",
+          "q": "franceinfo a publié ce titre : « Des tensions autour du banquet du Canon français à Vannes, trois personnes ont été placées en garde à vue »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : La France va baisser de 50% le nombre de visas touristiques octroyés aux ressortissants russes\n\nfranceinfo : « Paris souhaite aussi renforcer le contrôle des déplacements au sein de l'espace Schengen des diplomates russes. » France 24 : « Malgré une chute du tourisme russe depuis 2019, la France est restée une terre d'accueil pour de nombreux touristes russes huppés, en dépit de l'absence de vol direct entre Paris et Moscou. » Information également rapportée par AFP (via Le Figaro), Libération.",
+          "model": "**Chapô publié par franceinfo :** Paris souhaite aussi renforcer le contrôle des déplacements au sein de l'espace Schengen des diplomates russes.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [
@@ -1355,6 +1555,14 @@ window.SCOOP_DAYS['2026-12-05'] = {
       "stories": [
         13,
         14
+      ]
+    },
+    {
+      "at": "17:00",
+      "stories": [
+        15,
+        16,
+        17
       ]
     }
   ]
