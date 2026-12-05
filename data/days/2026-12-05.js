@@ -65,19 +65,34 @@ window.SCOOP_DAYS['2026-12-05'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/05/guerre-en-ukraine-moscou-manie-la-propagande-pour-ejecter-les-europeens-des-pourparlers-de-paix_6818509_3210.html", titre: 'Guerre en Ukraine : Moscou manie la propagande pour éjecter les Européens des pourparlers de paix', extrait: 'Après la publication d’un échange vraisemblablement faux entre le président français et le premier ministre britannique, des responsables russes ont copieusement accusé les Européens de haine anti-russe. Un message usurpant l’identité d’une...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/guerre-en-ukraine-moscou-manie-la-propagande-pour-ejecter-les-europeens-des-pourparlers-de-paix_6818509_3210.html",
+          "titre": "Guerre en Ukraine : Moscou manie la propagande pour éjecter les Européens des pourparlers de paix",
+          "extrait": "Après la publication d’un échange vraisemblablement faux entre le président français et le premier ministre britannique, des responsables russes ont copieusement accusé les Européens de haine anti-russe. Un message usurpant l’identité d’une..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/il-est-temps-que-les-europeens-participent-aux-pourparlers-sur-l-ukraine-declare-l-ambassadeur-francais-convoque-par-moscou_8315307.html#xtor=RSS-3-[lestitres]", titre: '"Il est temps que les Européens participent" aux pourparlers sur l\'Ukraine, déclare l\'ambassadeur français convoqué par Moscou', extrait: 'Le diplomate français a été convoqué après la diffusion d\'un prétendu échange entre le président français Emmanuel Macron et le Premier ministre britannique, Andy Burnham, qualifié de "faux" par Paris et Londres.' },
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/il-est-temps-que-les-europeens-participent-aux-pourparlers-sur-l-ukraine-declare-l-ambassadeur-francais-convoque-par-moscou_8315307.html#xtor=RSS-3-[lestitres]",
+          "titre": "\"Il est temps que les Européens participent\" aux pourparlers sur l'Ukraine, déclare l'ambassadeur français convoqué par Moscou",
+          "extrait": "Le diplomate français a été convoqué après la diffusion d'un prétendu échange entre le président français Emmanuel Macron et le Premier ministre britannique, Andy Burnham, qualifié de \"faux\" par Paris et Londres."
+        },
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/guerre-en-ukraine-la-france-et-le-royaume-uni-denoncent-la-desinformation-grossiere-du-kremlin-visant-a-les-ecarter-des-negociations_292878", titre: 'La France et le Royaume-Uni dénoncent la désinformation “grossière” du Kremlin visant à les écarter des négociations', extrait: 'Apparue sur un blog anonyme et rapidement identifiée comme un faux, la transcription d’un appel où Emmanuel Macron et Andy Burnham auraient comploté pour faire durer la guerre en Ukraine a été reprise à son compte par le Kremlin. La presse ...' },
+          "url": "https://www.courrierinternational.com/article/guerre-en-ukraine-la-france-et-le-royaume-uni-denoncent-la-desinformation-grossiere-du-kremlin-visant-a-les-ecarter-des-negociations_292878",
+          "titre": "La France et le Royaume-Uni dénoncent la désinformation “grossière” du Kremlin visant à les écarter des négociations",
+          "extrait": "Apparue sur un blog anonyme et rapidement identifiée comme un faux, la transcription d’un appel où Emmanuel Macron et Andy Burnham auraient comploté pour faire durer la guerre en Ukraine a été reprise à son compte par le Kremlin. La presse ..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss", titre: 'Russia\'s claims of Burnham-Macron call \'a new low\', say UK and France', extrait: 'The two governments condemn Moscow\'s claims of a leaked call between their leaders and the summoning of their ambassadors.' },
+          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+          "titre": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+          "extrait": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html", titre: 'Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks', extrait: 'A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming.' }
+          "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+          "titre": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
+          "extrait": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming."
+        }
       ]
     },
     {
@@ -89,19 +104,34 @@ window.SCOOP_DAYS['2026-12-05'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/l-emotion-de-la-mere-de-pengo-bossio-wangi-le-discours-de-sebastien-lecornu-quatre-moments-marquants-de-l-hommage-aux-victimes-de-trappes-et-la-verriere_8314200.html#xtor=RSS-3-[lestitres]", titre: 'L\'émotion de la mère de Pengo Bossio Wangi, le discours de Sébastien Lecornu... Quatre moments marquants de l\'hommage aux victimes de l\'attentat raciste de Trappes et La Verrière', extrait: 'En ouverture de la cérémonie organisée vendredi aux Invalides, à Paris, la mère de l\'homme tué dans l\'attentat a rappelé que son fils "a été assassiné parce qu\'il était noir", alors qu\'il "allait simplement travailler."' },
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/l-emotion-de-la-mere-de-pengo-bossio-wangi-le-discours-de-sebastien-lecornu-quatre-moments-marquants-de-l-hommage-aux-victimes-de-trappes-et-la-verriere_8314200.html#xtor=RSS-3-[lestitres]",
+          "titre": "L'émotion de la mère de Pengo Bossio Wangi, le discours de Sébastien Lecornu... Quatre moments marquants de l'hommage aux victimes de l'attentat raciste de Trappes et La Verrière",
+          "extrait": "En ouverture de la cérémonie organisée vendredi aux Invalides, à Paris, la mère de l'homme tué dans l'attentat a rappelé que son fils \"a été assassiné parce qu'il était noir\", alors qu'il \"allait simplement travailler.\""
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/societe/hommage-aux-victimes-de-lattentat-de-trappes-le-discours-integral-de-valerie-brouziza-la-mere-de-pengo-bossio-wangi-20261204_MPP7TGV3F5C2JOTCHX6HZXGX6Q/", titre: 'Hommage aux victimes de l’attentat de Trappes : le discours intégral de Valérie Brouziza, la mère de Pengo Bossio Wangi', extrait: 'Le jeune homme est mort le 23 octobre dans la commune des Yvelines, sous les balles de Kevin Tessier. Ce vendredi 4 décembre, sa mère a prononcé un vibrant discours que «Libé» publie dans son intégralité.' },
+          "url": "https://www.liberation.fr/societe/hommage-aux-victimes-de-lattentat-de-trappes-le-discours-integral-de-valerie-brouziza-la-mere-de-pengo-bossio-wangi-20261204_MPP7TGV3F5C2JOTCHX6HZXGX6Q/",
+          "titre": "Hommage aux victimes de l’attentat de Trappes : le discours intégral de Valérie Brouziza, la mère de Pengo Bossio Wangi",
+          "extrait": "Le jeune homme est mort le 23 octobre dans la commune des Yvelines, sous les balles de Kevin Tessier. Ce vendredi 4 décembre, sa mère a prononcé un vibrant discours que «Libé» publie dans son intégralité."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/societe/4267874-20261204-attentat-trappes-hommage-national-victimes-necessaire-cause-macron-rn?at_medium=display&at_campaign=149", titre: 'Attentat de Trappes : Un hommage national aux victimes « nécessaire » mais controversé à cause de Macron et du RN', extrait: 'Ce vendredi après-midi, la mère de Pengo Bossio Wangi a organisé une marche à Paris en mémoire de son fils et contre le racisme, quelques heures seulement après un hommage national aux Invalides jugé bancal par certains' },
+          "url": "https://www.20minutes.fr/societe/4267874-20261204-attentat-trappes-hommage-national-victimes-necessaire-cause-macron-rn?at_medium=display&at_campaign=149",
+          "titre": "Attentat de Trappes : Un hommage national aux victimes « nécessaire » mais controversé à cause de Macron et du RN",
+          "extrait": "Ce vendredi après-midi, la mère de Pengo Bossio Wangi a organisé une marche à Paris en mémoire de son fils et contre le racisme, quelques heures seulement après un hommage national aux Invalides jugé bancal par certains"
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/france/041226/hommage-aux-victimes-de-trappes-une-journee-entre-recueillement-et-colere", titre: 'Hommage aux victimes de Trappes: une journée entre recueillement et colère', extrait: 'Très attendu par certaines familles, l’hommage national aux victimes de l’attentat raciste de Trappes et de La Verrière, vendredi 4 décembre aux Invalides, a montré les contradictions du pouvoir face au racisme, jusqu’à l’invitation du RN. ...' },
+          "url": "https://www.mediapart.fr/journal/france/041226/hommage-aux-victimes-de-trappes-une-journee-entre-recueillement-et-colere",
+          "titre": "Hommage aux victimes de Trappes: une journée entre recueillement et colère",
+          "extrait": "Très attendu par certaines familles, l’hommage national aux victimes de l’attentat raciste de Trappes et de La Verrière, vendredi 4 décembre aux Invalides, a montré les contradictions du pouvoir face au racisme, jusqu’à l’invitation du RN. ..."
+        },
         {
           "name": "France 24 English",
-          "url": "https://www.france24.com/en/video/20261204-black-man-killed-in-racially-motivated-attack-near-paris-honored-at-national-tribute", titre: 'Black man killed in racially motivated attack near Paris honored at national tribute', extrait: 'The mother of Pengo Bossio Wangi paid homage to her son Friday at a national tribute in the shadow of the gold-domed Invalides monument in Paris with France’s prime minister at her side. Wangi, a 26-year-old martial arts fighter, was killed...' }
+          "url": "https://www.france24.com/en/video/20261204-black-man-killed-in-racially-motivated-attack-near-paris-honored-at-national-tribute",
+          "titre": "Black man killed in racially motivated attack near Paris honored at national tribute",
+          "extrait": "The mother of Pengo Bossio Wangi paid homage to her son Friday at a national tribute in the shadow of the gold-domed Invalides monument in Paris with France’s prime minister at her side. Wangi, a 26-year-old martial arts fighter, was killed..."
+        }
       ]
     },
     {
@@ -113,19 +143,34 @@ window.SCOOP_DAYS['2026-12-05'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/04/christine-lagarde-elue-a-la-tete-du-forum-economique-mondial-de-davos_6818287_3234.html", titre: 'Christine Lagarde élue à la tête du Forum économique mondial de Davos', extrait: 'L’ancienne ministre des finances française avait annoncé le 29 octobre qu’elle quitterait la présidence de la Banque centrale européenne le 7 février 2027, à l’issue d’une réunion du conseil des gouverneurs de l’institution monétaire.' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/04/christine-lagarde-elue-a-la-tete-du-forum-economique-mondial-de-davos_6818287_3234.html",
+          "titre": "Christine Lagarde élue à la tête du Forum économique mondial de Davos",
+          "extrait": "L’ancienne ministre des finances française avait annoncé le 29 octobre qu’elle quitterait la présidence de la Banque centrale européenne le 7 février 2027, à l’issue d’une réunion du conseil des gouverneurs de l’institution monétaire."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/christine-lagarde-elue-presidente-du-forum-economique-mondial-20261204", titre: 'Christine Lagarde élue présidente du Forum économique mondial', extrait: '«Sa prise de fonctions est prévue pour la seconde moitié du mois de mars, sous réserve de l’approbation du Comité d’éthique de la Banque centrale européenne (BCE)», précise le Forum, organisateur du sommet annuel de Davos, ce vendredi.' },
+          "url": "https://www.lefigaro.fr/conjoncture/christine-lagarde-elue-presidente-du-forum-economique-mondial-20261204",
+          "titre": "Christine Lagarde élue présidente du Forum économique mondial",
+          "extrait": "«Sa prise de fonctions est prévue pour la seconde moitié du mois de mars, sous réserve de l’approbation du Comité d’éthique de la Banque centrale européenne (BCE)», précise le Forum, organisateur du sommet annuel de Davos, ce vendredi."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/economie/christine-lagarde-en-passe-detre-elue-a-la-tete-du-forum-economique-mondial-de-davos-20261204_THJY7HKCJZBUDOOG2OHEVFAOOA/", titre: 'Christine Lagarde «profondément honorée» après son élection à la tête du Forum économique mondial de Davos', extrait: 'Le conseil d’administration de l’organisation a voté ce vendredi 4 décembre pour désigner sa nouvelle présidente. La dirigeante française, sur le départ de la Banque centrale européenne (BCE), était seule en lice.' },
+          "url": "https://www.liberation.fr/economie/christine-lagarde-en-passe-detre-elue-a-la-tete-du-forum-economique-mondial-de-davos-20261204_THJY7HKCJZBUDOOG2OHEVFAOOA/",
+          "titre": "Christine Lagarde «profondément honorée» après son élection à la tête du Forum économique mondial de Davos",
+          "extrait": "Le conseil d’administration de l’organisation a voté ce vendredi 4 décembre pour désigner sa nouvelle présidente. La dirigeante française, sur le départ de la Banque centrale européenne (BCE), était seule en lice."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/economie/4267983-20261204-christine-lagarde-prend-tete-forum-davos-eloigne-elysee?at_medium=display&at_campaign=149", titre: 'Christine Lagarde prend la tête du Forum de Davos et s’éloigne de l’Elysée', extrait: 'Elue à la présidence du Forum économique mondial de Davos ce vendredi, Christine Lagarde devrait prendre ses fonctions en mars 2027, en pleine campagne présidentielle française' },
+          "url": "https://www.20minutes.fr/economie/4267983-20261204-christine-lagarde-prend-tete-forum-davos-eloigne-elysee?at_medium=display&at_campaign=149",
+          "titre": "Christine Lagarde prend la tête du Forum de Davos et s’éloigne de l’Elysée",
+          "extrait": "Elue à la présidence du Forum économique mondial de Davos ce vendredi, Christine Lagarde devrait prendre ses fonctions en mars 2027, en pleine campagne présidentielle française"
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/04/christine-lagarde-elue-presidente-du-forum-economique-mondial", titre: 'Christine Lagarde élue présidente du Forum économique mondial', extrait: 'L\'actuelle présidente de la Banque centrale européenne, qui y quittera ses fonctions en février, devrait prendre la tête de l\'organisateur du sommet annuel de Davos au cours de la seconde moitié du mois de mars prochain.' }
+          "url": "https://fr.euronews.com/2026/12/04/christine-lagarde-elue-presidente-du-forum-economique-mondial",
+          "titre": "Christine Lagarde élue présidente du Forum économique mondial",
+          "extrait": "L'actuelle présidente de la Banque centrale européenne, qui y quittera ses fonctions en février, devrait prendre la tête de l'organisateur du sommet annuel de Davos au cours de la seconde moitié du mois de mars prochain."
+        }
       ]
     },
     {
@@ -137,19 +182,34 @@ window.SCOOP_DAYS['2026-12-05'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/05/au-texas-l-armee-americaine-s-apprete-a-fusiller-nidal-hasan-une-premiere-depuis-le-precedent-desastreux-de-1945_6818516_3210.html", titre: 'Au Texas, l’armée américaine s’apprête à fusiller Nidal Hasan, une première depuis le précédent désastreux de 1945', extrait: 'L’auteur de l’attaque djihadiste meurtrière de Fort Hood, en 2009, doit être exécuté par un peloton militaire, samedi. L’armée n’y avait plus eu recours depuis la mise à mort calamiteuse d’un déserteur en France, à la fin de la seconde guer...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/au-texas-l-armee-americaine-s-apprete-a-fusiller-nidal-hasan-une-premiere-depuis-le-precedent-desastreux-de-1945_6818516_3210.html",
+          "titre": "Au Texas, l’armée américaine s’apprête à fusiller Nidal Hasan, une première depuis le précédent désastreux de 1945",
+          "extrait": "L’auteur de l’attaque djihadiste meurtrière de Fort Hood, en 2009, doit être exécuté par un peloton militaire, samedi. L’armée n’y avait plus eu recours depuis la mise à mort calamiteuse d’un déserteur en France, à la fin de la seconde guer..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/la-cour-supreme-americaine-autorise-l-execution-par-l-armee-de-l-auteur-d-un-attentat-contre-des-soldats-20261204", titre: 'États-Unis : la justice autorise l’exécution par l’armée de l’auteur d’un attentat contre des soldats', extrait: 'RÉCIT - Nidal Hasan doit être fusillé ce samedi sur la base de Fort Hood, au Texas. Cette mise à mort sera la première effectuée par l’armée américaine depuis 1961, et la première par peloton d’exécution depuis 1945.' },
+          "url": "https://www.lefigaro.fr/international/la-cour-supreme-americaine-autorise-l-execution-par-l-armee-de-l-auteur-d-un-attentat-contre-des-soldats-20261204",
+          "titre": "États-Unis : la justice autorise l’exécution par l’armée de l’auteur d’un attentat contre des soldats",
+          "extrait": "RÉCIT - Nidal Hasan doit être fusillé ce samedi sur la base de Fort Hood, au Texas. Cette mise à mort sera la première effectuée par l’armée américaine depuis 1961, et la première par peloton d’exécution depuis 1945."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/amerique/etats-unis-nidal-hassan-sera-fusille-samedi-une-premiere-execution-de-ce-type-dans-le-pays-depuis-la-seconde-guerre-mondiale-20261203_GGLVL5FDGJF35HPPFQAMQCQEZE/", titre: 'Etats-Unis : Nidal Hasan sera fusillé samedi, une première exécution de ce type dans le pays depuis la Seconde Guerre mondiale', extrait: 'Condamné à mort en 2013 par un jury militaire, Nidal Hasan sera exécuté samedi 5 décembre. Il a été reconnu coupable d’avoir tué 13 personnes en 2009 sur une base militaire pour protester contre les interventions militaires en Afghanistan e...' },
+          "url": "https://www.liberation.fr/international/amerique/etats-unis-nidal-hassan-sera-fusille-samedi-une-premiere-execution-de-ce-type-dans-le-pays-depuis-la-seconde-guerre-mondiale-20261203_GGLVL5FDGJF35HPPFQAMQCQEZE/",
+          "titre": "Etats-Unis : Nidal Hasan sera fusillé samedi, une première exécution de ce type dans le pays depuis la Seconde Guerre mondiale",
+          "extrait": "Condamné à mort en 2013 par un jury militaire, Nidal Hasan sera exécuté samedi 5 décembre. Il a été reconnu coupable d’avoir tué 13 personnes en 2009 sur une base militaire pour protester contre les interventions militaires en Afghanistan e..."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2305173/cour-supreme-execution-nidal-hasan-fort-hood", titre: 'L’exécution de Nidal Hasan autorisée par la Cour suprême américaine', extrait: 'L\'auteur d\'un attentat contre des militaires au Texas en 2009 doit être fusillé samedi.' },
+          "url": "https://ici.radio-canada.ca/article/info/2305173/cour-supreme-execution-nidal-hasan-fort-hood",
+          "titre": "L’exécution de Nidal Hasan autorisée par la Cour suprême américaine",
+          "extrait": "L'auteur d'un attentat contre des militaires au Texas en 2009 doit être fusillé samedi."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss", titre: 'US Supreme Court will not stop Fort Hood attacker\'s execution', extrait: 'Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.' }
+          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+          "titre": "US Supreme Court will not stop Fort Hood attacker's execution",
+          "extrait": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution."
+        }
       ]
     },
     {
@@ -161,16 +221,28 @@ window.SCOOP_DAYS['2026-12-05'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/04/l-arrestation-a-paris-suivie-de-l-expulsion-du-chercheur-suedois-controverse-andreas-malm-suscitent-l-indignation_6818305_3224.html", titre: 'L’arrestation à Paris et l’expulsion du chercheur suédois controversé Andreas Malm suscitent l’indignation', extrait: 'Mis en cause sur les réseaux sociaux en raison de sa sympathie pour le Front populaire de libération de la Palestine et de ses propos polémiques, Andreas Malm a été visé, le 4 décembre, par un arrêté d’expulsion pour « menace réelle et séri...' },
+          "url": "https://www.lemonde.fr/societe/article/2026/12/04/l-arrestation-a-paris-suivie-de-l-expulsion-du-chercheur-suedois-controverse-andreas-malm-suscitent-l-indignation_6818305_3224.html",
+          "titre": "L’arrestation à Paris et l’expulsion du chercheur suédois controversé Andreas Malm suscitent l’indignation",
+          "extrait": "Mis en cause sur les réseaux sociaux en raison de sa sympathie pour le Front populaire de libération de la Palestine et de ses propos polémiques, Andreas Malm a été visé, le 4 décembre, par un arrêté d’expulsion pour « menace réelle et séri..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/france/20261204-militant-propalestinien-suedois-andreas-malm-interpellation-paris-france-expulsion-stockholm-laurent-nunez", titre: 'Le militant pro-palestinien suédois Andreas Malm interpellé à Paris et expulsé à Stockholm', extrait: 'Le militant suédois anticapitaliste et propalestinien Andreas Malm, figure majeure de l\'écologie radicale, a été expulsé de France vers la Suède vendredi, après son interpellation la veille à Paris, où il était invité à une rencontre organi...' },
+          "url": "https://www.france24.com/fr/france/20261204-militant-propalestinien-suedois-andreas-malm-interpellation-paris-france-expulsion-stockholm-laurent-nunez",
+          "titre": "Le militant pro-palestinien suédois Andreas Malm interpellé à Paris et expulsé à Stockholm",
+          "extrait": "Le militant suédois anticapitaliste et propalestinien Andreas Malm, figure majeure de l'écologie radicale, a été expulsé de France vers la Suède vendredi, après son interpellation la veille à Paris, où il était invité à une rencontre organi..."
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/france/041226/arrete-paris-le-theoricien-ecologiste-andreas-malm-expulse-vers-la-suede", titre: 'Arrêté à Paris, le théoricien écologiste Andreas Malm expulsé vers la Suède', extrait: 'L’universitaire suédois a été interpellé par une dizaine de policiers en civil jeudi 3 décembre à Paris, après une réunion publique. Visé par une interdiction de territoire dont il ignorait l’existence, motivée par un risque de «troubles à ...' },
+          "url": "https://www.mediapart.fr/journal/france/041226/arrete-paris-le-theoricien-ecologiste-andreas-malm-expulse-vers-la-suede",
+          "titre": "Arrêté à Paris, le théoricien écologiste Andreas Malm expulsé vers la Suède",
+          "extrait": "L’universitaire suédois a été interpellé par une dizaine de policiers en civil jeudi 3 décembre à Paris, après une réunion publique. Visé par une interdiction de territoire dont il ignorait l’existence, motivée par un risque de «troubles à ..."
+        },
         {
           "name": "France 24 English",
-          "url": "https://www.france24.com/en/france/20261204-france-deports-swedish-climate-academic-andreas-malm-over-october-7-comments", titre: 'France deports Swedish climate academic Andreas Malm over October 7 comments', extrait: 'France on Friday deported Swedish climate academic Andreas Malm over comments seen as praising the October 7 Hamas attacks on Israel. The pro-Palestinian activist, arrested in Paris on Thursday, was also barred from entering the UK last mon...' }
+          "url": "https://www.france24.com/en/france/20261204-france-deports-swedish-climate-academic-andreas-malm-over-october-7-comments",
+          "titre": "France deports Swedish climate academic Andreas Malm over October 7 comments",
+          "extrait": "France on Friday deported Swedish climate academic Andreas Malm over comments seen as praising the October 7 Hamas attacks on Israel. The pro-Palestinian activist, arrested in Paris on Thursday, was also barred from entering the UK last mon..."
+        }
       ]
     },
     {
@@ -182,19 +254,34 @@ window.SCOOP_DAYS['2026-12-05'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261204-donald-trump-se-f%C3%A9licite-de-la-condamnation-de-john-bolton-son-ex-conseiller-qualifi%C3%A9-de-raclure", titre: 'Donald Trump se félicite de la condamnation de John Bolton, son ex-conseiller, qualifié de "raclure"', extrait: 'John Bolton, diplomate américain et ex-conseiller à la sécurité nationale de Donald Trump, a été condamné à six mois de prison ferme. Le président américain, qui avait désigné son ancien allié comme une cible depuis son retour à la Maison B...' },
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261204-donald-trump-se-f%C3%A9licite-de-la-condamnation-de-john-bolton-son-ex-conseiller-qualifi%C3%A9-de-raclure",
+          "titre": "Donald Trump se félicite de la condamnation de John Bolton, son ex-conseiller, qualifié de \"raclure\"",
+          "extrait": "John Bolton, diplomate américain et ex-conseiller à la sécurité nationale de Donald Trump, a été condamné à six mois de prison ferme. Le président américain, qui avait désigné son ancien allié comme une cible depuis son retour à la Maison B..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261204-%C3%A9tats-unis-john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamn%C3%A9-%C3%A0-six-mois-de-prison-ferme", titre: 'États-Unis: John Bolton, ex-conseiller de Donald Trump devenu son adversaire, condamné à six mois de prison ferme', extrait: 'Ex-ambassadeur des États-Unis à l\'ONU et ancien conseiller à la sécurité nationale du président étatsunien Donald Trump lors de son premier mandat, John Bolton a été condamné vendredi 4 décembre à six mois de prison ferme pour rétention de ...' },
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261204-%C3%A9tats-unis-john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamn%C3%A9-%C3%A0-six-mois-de-prison-ferme",
+          "titre": "États-Unis: John Bolton, ex-conseiller de Donald Trump devenu son adversaire, condamné à six mois de prison ferme",
+          "extrait": "Ex-ambassadeur des États-Unis à l'ONU et ancien conseiller à la sécurité nationale du président étatsunien Donald Trump lors de son premier mandat, John Bolton a été condamné vendredi 4 décembre à six mois de prison ferme pour rétention de ..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison-20261204", titre: '«Une parfaite raclure» : Donald Trump se félicite de la condamnation de John Bolton, son ex-conseiller devenu adversaire politique', extrait: 'L’ancien conseiller à la sécurité nationale était accusé d’avoir conservé illégalement des informations classifiées en vue de préparer ses mémoires. Il a été condamné à six mois de prison.' },
+          "url": "https://www.lefigaro.fr/international/john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamne-a-six-mois-de-prison-20261204",
+          "titre": "«Une parfaite raclure» : Donald Trump se félicite de la condamnation de John Bolton, son ex-conseiller devenu adversaire politique",
+          "extrait": "L’ancien conseiller à la sécurité nationale était accusé d’avoir conservé illégalement des informations classifiées en vue de préparer ses mémoires. Il a été condamné à six mois de prison."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2305108/john-bolton-securite-nationale-prison-retention-documents", titre: 'John Bolton, ex-conseiller de Trump devenu son adversaire, condamné à six mois de prison', extrait: 'Il avait plaidé coupable d\'un chef d\'accusation de rétention de documents relevant de la défense nationale.' },
+          "url": "https://ici.radio-canada.ca/article/info/2305108/john-bolton-securite-nationale-prison-retention-documents",
+          "titre": "John Bolton, ex-conseiller de Trump devenu son adversaire, condamné à six mois de prison",
+          "extrait": "Il avait plaidé coupable d'un chef d'accusation de rétention de documents relevant de la défense nationale."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss", titre: 'Ex-Trump adviser John Bolton jailed for mishandling classified material', extrait: 'Trump\'s former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.' }
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+          "titre": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+          "extrait": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
+        }
       ]
     },
     {
@@ -206,13 +293,22 @@ window.SCOOP_DAYS['2026-12-05'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html", titre: 'Deux meetings, deux dynamiques : le match à distance entre Jean-Luc Mélenchon et Raphaël Glucksmann', extrait: 'Entre Le Havre, Paris et Avion, Jean-Luc Mélenchon, Raphaël Glucksmann, et Fabien Roussel s’affrontent à distance. Si La France insoumise affiche une forme d’assurance, le candidat du Parti socialiste et de Place publique cherche à franchir...' },
+          "url": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html",
+          "titre": "Deux meetings, deux dynamiques : le match à distance entre Jean-Luc Mélenchon et Raphaël Glucksmann",
+          "extrait": "Entre Le Havre, Paris et Avion, Jean-Luc Mélenchon, Raphaël Glucksmann, et Fabien Roussel s’affrontent à distance. Si La France insoumise affiche une forme d’assurance, le candidat du Parti socialiste et de Place publique cherche à franchir..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-melenchon-glucksmann-le-match-des-meetings-pour-s-imposer-a-gauche-20261204", titre: 'Présidentielle 2027 : Mélenchon-Glucksmann, le match des meetings pour s’imposer à gauche', extrait: 'RÉCIT - Le social-démocrate veut s’offrir dimanche à Paris sa première démonstration de force militante, au lendemain du raout Insoumis au Havre.' },
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-melenchon-glucksmann-le-match-des-meetings-pour-s-imposer-a-gauche-20261204",
+          "titre": "Présidentielle 2027 : Mélenchon-Glucksmann, le match des meetings pour s’imposer à gauche",
+          "extrait": "RÉCIT - Le social-démocrate veut s’offrir dimanche à Paris sa première démonstration de force militante, au lendemain du raout Insoumis au Havre."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/politique/pour-raphael-glucksmann-un-grand-meeting-en-guise-de-deja-quitte-ou-double-20261204_PILF6QQWM5B25KJ475GZECSSOI/", titre: 'Pour Raphaël Glucksmann, un grand meeting en guise de (déjà) quitte ou double', extrait: 'Le candidat du PS et de Place publique tiendra, dimanche 6 décembre à Paris, son premier grand rassemblement de campagne porte de la Villette à Paris. Un exercice à ne pas rater pour l’eurodéputé, deux mois après sa désignation.' }
+          "url": "https://www.liberation.fr/politique/pour-raphael-glucksmann-un-grand-meeting-en-guise-de-deja-quitte-ou-double-20261204_PILF6QQWM5B25KJ475GZECSSOI/",
+          "titre": "Pour Raphaël Glucksmann, un grand meeting en guise de (déjà) quitte ou double",
+          "extrait": "Le candidat du PS et de Place publique tiendra, dimanche 6 décembre à Paris, son premier grand rassemblement de campagne porte de la Villette à Paris. Un exercice à ne pas rater pour l’eurodéputé, deux mois après sa désignation."
+        }
       ]
     },
     {
@@ -224,13 +320,22 @@ window.SCOOP_DAYS['2026-12-05'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-deux-anciens-proches-de-marine-le-pen-ont-ete-mis-en-examen-soupconnes-de-surfacturations-dans-de-recentes-campagnes-du-rn_8314914.html#xtor=RSS-3-[lestitres]", titre: 'Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, ont été mis en examen, soupçonnés de surfacturations dans de récentes campagnes du RN', extrait: 'Les deux hommes, âgés respectivement de 58 et 55 ans, ont par ailleurs été placés sous contrôle judiciaire, conformément aux réquisitions du parquet.' },
+          "url": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-deux-anciens-proches-de-marine-le-pen-ont-ete-mis-en-examen-soupconnes-de-surfacturations-dans-de-recentes-campagnes-du-rn_8314914.html#xtor=RSS-3-[lestitres]",
+          "titre": "Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, ont été mis en examen, soupçonnés de surfacturations dans de récentes campagnes du RN",
+          "extrait": "Les deux hommes, âgés respectivement de 58 et 55 ans, ont par ailleurs été placés sous contrôle judiciaire, conformément aux réquisitions du parquet."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261204-enqu%C3%AAte-sur-les-campagnes-du-rn-deux-ex-proches-de-marine-le-pen-mis-en-examen", titre: 'Enquête sur les campagnes du RN: deux ex-proches de Marine Le Pen mis en examen', extrait: 'Frédéric Chatillon et Axel Loustau, figures emblématiques de l\'ex-GUD et anciens proches de la figure de l\'extrême droite française Marine Le Pen, ont été mis en examen vendredi 4 décembre pour détournement de fonds publics en bande organis...' },
+          "url": "https://www.rfi.fr/fr/france/20261204-enqu%C3%AAte-sur-les-campagnes-du-rn-deux-ex-proches-de-marine-le-pen-mis-en-examen",
+          "titre": "Enquête sur les campagnes du RN: deux ex-proches de Marine Le Pen mis en examen",
+          "extrait": "Frédéric Chatillon et Axel Loustau, figures emblématiques de l'ex-GUD et anciens proches de la figure de l'extrême droite française Marine Le Pen, ont été mis en examen vendredi 4 décembre pour détournement de fonds publics en bande organis..."
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/politique/041226/soupcons-de-surfacturation-lors-des-campagnes-du-rn-frederic-chatillon-et-axel-loustau-anciens-cadres-d", titre: 'Soupçons de surfacturation lors des campagnes du RN: Frédéric Chatillon et Axel Loustau, anciens cadres du GUD, mis en examen', extrait: 'Les deux néofascistes, prestataires historiques du Rassemblement national, ont été mis en examen vendredi 4 décembre, notamment pour détournement de fonds publics en bande organisée. Ils sont suspectés d’avoir bénéficié d’impressions surfac...' }
+          "url": "https://www.mediapart.fr/journal/politique/041226/soupcons-de-surfacturation-lors-des-campagnes-du-rn-frederic-chatillon-et-axel-loustau-anciens-cadres-d",
+          "titre": "Soupçons de surfacturation lors des campagnes du RN: Frédéric Chatillon et Axel Loustau, anciens cadres du GUD, mis en examen",
+          "extrait": "Les deux néofascistes, prestataires historiques du Rassemblement national, ont été mis en examen vendredi 4 décembre, notamment pour détournement de fonds publics en bande organisée. Ils sont suspectés d’avoir bénéficié d’impressions surfac..."
+        }
       ]
     },
     {
@@ -242,14 +347,20 @@ window.SCOOP_DAYS['2026-12-05'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/sports/foot/ligue-1/la-decision-pour-l-appel-d-offres-des-droits-tv-de-la-ligue-1-reportee-de-plusieurs-jours-par-la-ligue-de-football-professionnel_8315460.html#xtor=RSS-3-[lestitres]", titre: 'La décision pour l\'appel d\'offres des droits TV de la Ligue 1 reportée de plusieurs jours par la Ligue de football professionnel', extrait: 'La Ligue de football professionnel devait donner son verdict après le premier tour de l\'appel d\'offres vendredi, mais a repoussé une première fois son conseil d\'administration avant de le décaler.' },
+          "url": "https://www.franceinfo.fr/sports/foot/ligue-1/la-decision-pour-l-appel-d-offres-des-droits-tv-de-la-ligue-1-reportee-de-plusieurs-jours-par-la-ligue-de-football-professionnel_8315460.html#xtor=RSS-3-[lestitres]",
+          "titre": "La décision pour l'appel d'offres des droits TV de la Ligue 1 reportée de plusieurs jours par la Ligue de football professionnel",
+          "extrait": "La Ligue de football professionnel devait donner son verdict après le premier tour de l'appel d'offres vendredi, mais a repoussé une première fois son conseil d'administration avant de le décaler."
+        },
         {
           "name": "AFP (via Le Figaro)",
           "url": "https://www.lefigaro.fr/sports/football/ligue-1/droits-tv-de-la-ligue-1-disney-ou-bein-sports-la-decision-reportee-20261204"
         },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/sport/football/ligue-1/4267995-20261204-ligue-1-decision-appel-offres-droits-tv-reportee?at_medium=display&at_campaign=149", titre: 'Ligue 1 : la décision sur l’appel d’offres pour les droits TV est reportée', extrait: 'La décision sur les droits TV de la Ligue 1 pour 2027-2032 a été reportée ce vendredi. Seuls Disney+ et beIN Sports étaient en lice' }
+          "url": "https://www.20minutes.fr/sport/football/ligue-1/4267995-20261204-ligue-1-decision-appel-offres-droits-tv-reportee?at_medium=display&at_campaign=149",
+          "titre": "Ligue 1 : la décision sur l’appel d’offres pour les droits TV est reportée",
+          "extrait": "La décision sur les droits TV de la Ligue 1 pour 2027-2032 a été reportée ce vendredi. Seuls Disney+ et beIN Sports étaient en lice"
+        }
       ]
     },
     {
@@ -261,16 +372,91 @@ window.SCOOP_DAYS['2026-12-05'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/05/le-pilote-d-un-avion-de-chasse-americain-f-16-a-ete-secouru-pres-de-l-iran-annonce-donald-trump_6818365_3210.html", titre: 'Le pilote d’un avion de chasse américain F-16 a été secouru près de l’Iran, après le crash de son appareil', extrait: '« Le pilote est en bonne santé », a fait savoir le Commandement militaire américain pour le Moyen-Orient, vendredi soir. Plusieurs médias américains ont rapporté que l’appareil se serait écrasé aux abords du détroit d’Ormuz.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/le-pilote-d-un-avion-de-chasse-americain-f-16-a-ete-secouru-pres-de-l-iran-annonce-donald-trump_6818365_3210.html",
+          "titre": "Le pilote d’un avion de chasse américain F-16 a été secouru près de l’Iran, après le crash de son appareil",
+          "extrait": "« Le pilote est en bonne santé », a fait savoir le Commandement militaire américain pour le Moyen-Orient, vendredi soir. Plusieurs médias américains ont rapporté que l’appareil se serait écrasé aux abords du détroit d’Ormuz."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/monde/etats-unis/4268018-20261205-guerre-iran-trump-affirme-pilote-f-16-secouru-detroit-ormuz?at_medium=display&at_campaign=149", titre: 'Guerre en Iran : Trump affirme qu’un pilote de F-16 a été secouru dans le détroit d’Ormuz', extrait: 'Donald Trump a confirmé vendredi le sauvetage d’un pilote américain après le crash de son F-16 près du détroit d’Ormuz. Missiles iraniens, problème technique… la cause reste pour le moment inconnue' },
+          "url": "https://www.20minutes.fr/monde/etats-unis/4268018-20261205-guerre-iran-trump-affirme-pilote-f-16-secouru-detroit-ormuz?at_medium=display&at_campaign=149",
+          "titre": "Guerre en Iran : Trump affirme qu’un pilote de F-16 a été secouru dans le détroit d’Ormuz",
+          "extrait": "Donald Trump a confirmé vendredi le sauvetage d’un pilote américain après le crash de son F-16 près du détroit d’Ormuz. Missiles iraniens, problème technique… la cause reste pour le moment inconnue"
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss", titre: 'Pilot rescued after US fighter jet downed in Strait of Hormuz', extrait: 'Donald Trump says the pilot "is in great shape" and "nobody knows exactly what happened to the plane".' },
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "titre": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "extrait": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss", titre: 'Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’', extrait: 'Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.' }
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+          "titre": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+          "extrait": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction."
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Donald Trump nomme Mike Waltz porte-parole de la Maison Blanche",
+      "sujet": "La présidence américaine annonce un nouveau visage pour porter sa parole auprès de la presse",
+      "text": "Vendredi 4 décembre, **Donald Trump** a annoncé la nomination de **Mike Waltz**, actuel ambassadeur des États-Unis auprès de l'**ONU**, comme **porte-parole de la Maison Blanche**. Il prendra ses fonctions le **1er janvier**, près de **quatre mois** après le départ de **Karoline Leavitt**. Waltz avait quitté son poste de **conseiller à la sécurité nationale** en mai 2025, après avoir ajouté par mégarde un journaliste à un groupe de discussion **Signal** gouvernemental. Il sera le troisième porte-parole du second mandat de Trump, selon Al Jazeera.",
+      "why": "Choisir qui parle au nom du pouvoir est un acte politique : le journaliste rappelle le parcours du nouveau porte-parole, ici un ancien conseiller écarté après une **affaire de fuite**, sans commenter à la place des faits.",
+      "sources": [
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261205-%C3%A9tats-unis-donald-trump-nomme-mike-waltz-nouveau-porte-parole-de-la-maison-blanche", titre: 'États-Unis: Donald Trump nomme Mike Waltz nouveau porte-parole de la Maison Blanche', extrait: 'Le président américain Donald Trump a annoncé, vendredi 4 décembre, nommer l\'actuel ambassadeur américain auprès de l\'ONU, Mike Waltz, nouveau porte-parole de la Maison Blanche, près de quatre mois après le départ de Karoline Leavitt.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261205-donald-trump-nomme-l-ambassadreur-mike-waltz-nouveau-porte-parole-de-la-maison-blanche", titre: 'Donald Trump nomme l\'ambassadeur Mike Waltz nouveau porte-parole de la Maison Blanche', extrait: 'Après quatre mois sans porte-parole attitré, la Maison Blanche accueillera un nouveau visage dès le 1er janvier. Donald Trump a annoncé la nomination de Mike Waltz, ancien officier des forces spéciales en Afghanistan et actuel ambassadeur a...' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss", titre: 'US Ambassador to UN Mike Waltz named as new White House press secretary', extrait: 'Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.' },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss", titre: 'Trump names UN envoy Mike Waltz as White House press secretary', extrait: 'Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term.' },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/monde/ameriques/apres-deux-echecs-donald-trump-confie-la-communication-de-la-maison-blanche-a-mike-waltz"
+        }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes",
+      "sujet": "Le géant des puces admet que ses comptes de contrôle financier ne sont plus fiables, alors que son patron est attendu au Congrès",
+      "text": "Vendredi 4 décembre, **Nvidia** a reconnu auprès du **gendarme de la Bourse américain** des **« faiblesses importantes »** dans ses contrôles internes : ses déclarations sur le contrôle financier pour **2025 et le début de 2026** ne peuvent plus être considérées comme fiables. L'**enquête interne** liée à l'affaire de **contrebande de puces vers la Chine** est toujours en cours. Son patron, **Jensen Huang**, doit être entendu de nouveau le **10 décembre**, à huis clos, par la commission du renseignement de la Chambre des représentants. **Donald Trump** continue de le soutenir, selon Le Monde.",
+      "why": "Quand une entreprise admet une défaillance de ses contrôles, le journaliste précise **ce qui est reconnu** (déclarations non fiables) et **ce qui reste à établir** (l'enquête interne).",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html", titre: 'Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang', extrait: 'Le patron du géant américain des puces d’intelligence artificielle doit de nouveau être entendu par des parlementaires américains, le 10 décembre, lors d’une audition à huis clos, devant la commission du renseignement de la Chambre des repr...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/economie/economie-numerique/crise-a-nvidia-apres-laudition-chaotique-de-jensen-huang-le-geant-des-puces-reconnait-des-faiblesses-dans-ses-procedures-de-controle-20261205_L3IDCVQ22VH4NOEPFZMGV4D4FE/", titre: 'Crise à Nvidia : après l’audition chaotique de Jensen Huang, le géant des puces reconnaît des «faiblesses» dans ses procédures de contrôle', extrait: 'Le mastodonte des puces électroniques a reconnu vendredi 4 décembre auprès du gendarme de la Bourse américain que ses déclarations liées au contrôle financier du groupe entre 2025 et la première partie de 2026 ne peuvent être «considérées c...' },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/economie/nvidia-reconnait-des-faiblesses-importantes-dans-ses-controles-financiers-apres-l-affaire-jensen-huang"
+        }
+      ]
+    },
+    {
+      "tag": "Culture",
+      "title": "Donald Trump gracie à titre posthume la chanteuse de jazz Billie Holiday",
+      "sujet": "Une artiste américaine majeure du XXe siècle voit effacée une condamnation prononcée il y a près de huit décennies",
+      "text": "**Donald Trump** a accordé une **grâce à titre posthume** à **Billie Holiday**, de son vrai nom **Eleanora Fagan**, morte en **1959** à 44 ans. Elle avait été condamnée en **1947** pour **détention de drogue** à **un an et un jour de prison** en Pennsylvanie. La chanteuse, figure de la lutte pour les droits civiques et connue notamment pour **« Strange Fruit »**, fait partie des **63 personnes** graciées ou ayant obtenu une commutation de peine cette semaine, selon Courrier international.",
+      "why": "Une grâce présidentielle efface une condamnation, pas l'histoire : le journaliste rappelle le **contexte** (une artiste condamnée en 1947) et la **liste plus large** des 63 bénéficiaires, pour ne pas isoler un nom célèbre.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/billie-holiday-legende-du-jazz-condamne-pour-drogue-dans-les-annees-1940-graciee-a-titre-posthume-par-donald-trump_6818398_3210.html", titre: 'Billie Holiday, légende du jazz condamnée pour détention de drogue en 1947, graciée à titre posthume par Donald Trump', extrait: 'Considérée comme l’une des plus grandes voix américaines du XXᵉ siècle, l’artiste, en proie à la toxicomanie, avait été condamnée à une peine de prison d’un an et un jour en Pennsylvanie.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/culture/donald-trump-accorde-une-grace-a-titre-posthume-a-billie-holiday-icone-americaine-du-jazz-du-xxe-siecle-20261205"
+        },
+        {
+          "name": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/culture-billie-holiday-legende-du-jazz-condamnee-pour-possession-de-stupefiant-en-1947-gracie-par-donald-trump-70-ans-apres-sa-mort_292911", titre: 'Billie Holiday, légende du jazz condamnée pour possession de stupéfiants en 1947, gracié par Donald Trump 70 ans après sa mort', extrait: 'La chanteuse, figure emblématique de la lutte pour les droits civiques, connue notamment pour “Strange Fruit”, fait partie des 63 personnes graciées ou ayant obtenu une commutation de peine cette semaine.' }
       ]
     }
   ],
@@ -808,6 +994,146 @@ window.SCOOP_DAYS['2026-12-05'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Qui Donald Trump a-t-il nommé porte-parole de la Maison Blanche ?",
+          "c": [
+            "Mike Waltz",
+            "Karoline Leavitt",
+            "Jensen Huang",
+            "Sébastien Lecornu"
+          ],
+          "a": 0,
+          "x": "Mike Waltz, ambassadeur auprès de l'ONU, prend ses fonctions le 1er janvier.",
+          "qv": [
+            "Quel ambassadeur américain devient le nouveau porte-parole de la présidence ?",
+            "Quel nom Trump a-t-il annoncé vendredi pour la communication de la Maison Blanche ?",
+            "Qui succède, après quatre mois sans porte-parole, à Karoline Leavitt ?",
+            "Quel représentant des États-Unis à l'ONU change de poste le 1er janvier ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi Mike Waltz avait-il quitté son poste de conseiller à la sécurité nationale en mai 2025 ?",
+          "c": [
+            "Il avait ajouté par mégarde un journaliste à un groupe Signal gouvernemental",
+            "Il avait démissionné pour devenir ambassadeur",
+            "Il avait été condamné par la justice",
+            "Il avait refusé une mission en Afghanistan"
+          ],
+          "a": 0,
+          "x": "BBC News et Le Temps rappellent l'affaire du journaliste ajouté par erreur à un groupe Signal.",
+          "qv": [
+            "Qu'est-ce qui a coûté son poste de conseiller à la sécurité nationale à Waltz ?",
+            "Quel incident lié à Signal est rappelé à propos du nouveau porte-parole ?",
+            "Quelle erreur est reprochée à Mike Waltz en 2025 ?",
+            "Pour quelle raison Waltz a-t-il quitté la sécurité nationale ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Qu'est-ce que Nvidia a reconnu vendredi 4 décembre ?",
+          "c": [
+            "Des « faiblesses importantes » dans ses contrôles internes",
+            "Un rachat de son concurrent",
+            "La fin de son enquête interne",
+            "Une interdiction de vendre en Chine"
+          ],
+          "a": 0,
+          "x": "Le groupe admet que ses déclarations sur le contrôle financier de 2025 et début 2026 ne sont plus fiables.",
+          "qv": [
+            "Que Nvidia admet-elle à propos de ses contrôles financiers ?",
+            "Quel aveu Nvidia a-t-elle fait auprès du gendarme de la Bourse américain ?",
+            "Comment Nvidia qualifie-t-elle ses contrôles internes ?",
+            "Quelle reconnaissance le géant des puces a-t-il faite vendredi ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Jensen Huang doit de nouveau être entendu par des parlementaires américains le 10 décembre.",
+          "a": true,
+          "x": "L'audition, à huis clos, aura lieu devant la commission du renseignement de la Chambre des représentants.",
+          "vv": [
+            {
+              "q": "L'audition de Jensen Huang du 10 décembre se tiendra à huis clos.",
+              "a": true,
+              "x": "Elle est prévue à huis clos."
+            },
+            {
+              "q": "Jensen Huang doit être entendu devant le Sénat américain.",
+              "a": false,
+              "x": "C'est devant la commission du renseignement de la Chambre des représentants."
+            },
+            {
+              "q": "L'enquête interne de Nvidia liée à la contrebande vers la Chine est terminée.",
+              "a": false,
+              "x": "Elle est toujours en cours, selon Le Temps."
+            },
+            {
+              "q": "Donald Trump continue de soutenir Jensen Huang, selon Le Monde.",
+              "a": true,
+              "x": "Le Monde rapporte ce soutien."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "En quelle année Billie Holiday a-t-elle été condamnée pour détention de drogue ?",
+          "a": [
+            "1947"
+          ],
+          "x": "La grâce posthume concerne une affaire remontant à 1947.",
+          "qv": [
+            "Quelle année date la condamnation de Billie Holiday graciée par Trump ?",
+            "Billie Holiday avait été condamnée en quelle année ?",
+            "À quelle date remonte l'affaire de drogue visée par la grâce ?",
+            "Quelle année est citée pour la condamnation de la chanteuse en Pennsylvanie ?"
+          ],
+          "hint": "Quatre chiffres"
+        },
+        {
+          "t": "match",
+          "q": "Associe chaque nom à l'élément qui lui correspond",
+          "pairs": [
+            [
+              "Mike Waltz",
+              "Ambassadeur auprès de l'ONU"
+            ],
+            [
+              "Jensen Huang",
+              "Patron de Nvidia"
+            ],
+            [
+              "Billie Holiday",
+              "« Strange Fruit »"
+            ],
+            [
+              "Karoline Leavitt",
+              "Ancienne porte-parole de la Maison Blanche"
+            ]
+          ],
+          "x": "Waltz est ambassadeur à l'ONU, Huang dirige Nvidia, Holiday est connue pour « Strange Fruit » et Leavitt a quitté le poste de porte-parole."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Titre",
+          "src": "Dépêche :\n\nDonald Trump a annoncé vendredi 4 décembre la nomination de Mike Waltz, actuel ambassadeur des États-Unis auprès de l'ONU, comme porte-parole de la Maison Blanche. Il prendra ses fonctions le 1er janvier, près de quatre mois après le départ de Karoline Leavitt. Waltz avait quitté son poste de conseiller à la sécurité nationale en mai 2025.\n\nÉcris un **titre** de 12 mots maximum.",
+          "max": 90,
+          "model": "Trump nomme Mike Waltz porte-parole de la Maison Blanche à partir du 1er janvier",
+          "crit": [
+            "Il nomme Mike Waltz et son futur poste",
+            "Il tient en 12 mots maximum",
+            "Il contient un verbe",
+            "Il ne recopie pas la dépêche mot pour mot"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [
@@ -863,6 +1189,16 @@ window.SCOOP_DAYS['2026-12-05'] = {
       "source": "Le Monde",
       "title": "Les data centers créent-ils véritablement des emplois ?",
       "tag": "Économie"
+    }
+  ],
+  "updates": [
+    {
+      "at": "11:00",
+      "stories": [
+        10,
+        11,
+        12
+      ]
     }
   ]
 };
