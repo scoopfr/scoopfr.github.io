@@ -620,6 +620,40 @@ window.SCOOP_DAYS['2026-12-05'] = {
           "name": "La Croix",
           "url": "https://www.la-croix.com/manifestation-et-banquet-du-canon-francais-samedi-sous-tension-a-vannes-20261204", titre: 'Canon français à Vannes : des tensions autour de l’organisation du banquet', extrait: 'Convives du Canon français d’un côté, opposants au banquet de l’autre et un important dispositif policier entre les deux. Vannes était sous haute sécurité ce samedi 5 décembre pour prévenir une répétition des violences qui avaient fait 12 b...' }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Chine : 26 morts dans l'incendie d'un tunnel autoroutier, dans l'est du pays",
+      "text": "RFI : « Un incendie dans un tunnel autoroutier dans l'est de la Chine a fait 26 morts, piégés par un camion en flammes, selon les médias d'État, le feu le plus meurtrier dans un tunnel routier depuis des années. » The Guardian : « Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports. » Information également rapportée par BBC News.",
+      "why": "",
+      "sources": [
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261205-chine-une-vingtaine-de-morts-dans-l-incendie-d-un-tunnel-autoroutier-dans-l-est-du-pays", titre: 'Chine: plus d\'une vingtaine de morts dans l\'incendie d\'un tunnel autoroutier dans l\'est du pays', extrait: 'Un incendie dans un tunnel autoroutier dans l\'est de la Chine a fait 26 morts, piégés par un camion en flammes, selon les médias d\'État, le feu le plus meurtrier dans un tunnel routier depuis des années.' },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel", titre: 'Twenty-six killed in China after truck catches fire in expressway tunnel', extrait: 'Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state...' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss", titre: 'Highway tunnel fire in China kills 26, state media reports', extrait: 'A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.' }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, dénonce un \"négationnisme écologique\"",
+      "text": "franceinfo : « Le tribun a aussi appelé à \"élargir la base électorale\" de La France insoumise, alors qu'il est menacé par le candidat de droite libérale David Lisnard pour une qualification au second tour. » Le Figaro : « En meeting dans le fief de l’ancien premier ministre, le chef des Insoumis s’en est pris ce samedi au maire de Cannes, prenant soin de le ranger dans le camp de Marine Le Pen. » Information également rapportée par Le Monde.",
+      "why": "",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-[lestitres]", titre: 'Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, dénonce un "négationnisme écologique"', extrait: 'Le tribun a aussi appelé à "élargir la base électorale" de La France insoumise, alors qu\'il est menacé par le candidat de droite libérale David Lisnard pour une qualification au second tour.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/ces-gens-detruisent-tout-au-havre-jean-luc-melenchon-snobe-edouard-philippe-et-charge-david-lisnard-20261205", titre: '«Ces gens détruisent tout» : au Havre, Jean-Luc Mélenchon snobe Édouard Philippe et charge David Lisnard', extrait: 'En meeting dans le fief de l’ancien premier ministre, le chef des Insoumis s’en est pris ce samedi au maire de Cannes, prenant soin de le ranger dans le camp de Marine Le Pen.' },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-dit-que-lfi-doit-imperativement-elargir-sa-base-electorale-au-debut-de-son-meeting-au-havre_6818550_823448.html", titre: 'EN DIRECT, présidentielle 2027 | Jean-Luc Mélenchon associe David Lisnard à Marine Le Pen et se pose en rempart contre l’ultralibéralisme sur les retraites, le climat, l’école', extrait: 'Le quadruple candidat à la présidentielle voit le candidat de droite et la candidate d’extrême droite comme des figures du « fanatisme du marché » et du « négationnisme écologique ».' }
+      ]
     }
   ],
   "memo": [
@@ -1484,6 +1518,78 @@ window.SCOOP_DAYS['2026-12-05'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Chine: plus d'une vingtaine de morts dans l'incendie d'un tunnel autoroutier dans l'est du pays » ?",
+          "c": [
+            "RFI",
+            "Libération",
+            "franceinfo",
+            "Le Figaro"
+          ],
+          "a": 0,
+          "x": "Titre publié par RFI."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par The Guardian : « Twenty-six killed in China after truck catches fire in expressway _____ »",
+          "a": [
+            "tunnel"
+          ],
+          "x": "Titre exact : « Twenty-six killed in China after truck catches fire in expressway tunnel »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, dénonce un \"négationnisme écologique\" » ?",
+          "c": [
+            "franceinfo",
+            "Mediapart",
+            "France 24",
+            "RFI"
+          ],
+          "a": 0,
+          "x": "Titre publié par franceinfo."
+        },
+        {
+          "t": "vf",
+          "q": "BBC News a publié ce titre : « Highway tunnel fire in China kills 26, state media reports »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "vf",
+          "q": "The Guardian a publié ce titre : « Highway tunnel fire in China kills 26, state media reports »",
+          "a": false,
+          "x": "Ce titre a été publié par BBC News, pas par The Guardian."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par franceinfo : « Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, dénonce un \"négationnisme _____\" »",
+          "a": [
+            "écologique"
+          ],
+          "x": "Titre exact : « Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, dénonce un \"négationnisme écologique\" »"
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Présidentielle 2027 : Jean-Luc Mélenchon, en meeting au Havre, dénonce un \"négationnisme écologique\"\n\nfranceinfo : « Le tribun a aussi appelé à \"élargir la base électorale\" de La France insoumise, alors qu'il est menacé par le candidat de droite libérale David Lisnard pour une qualification au second tour. » Le Figaro : « En meeting dans le fief de l’ancien premier ministre, le chef des Insoumis s’en est pris ce samedi au maire de Cannes, prenant soin de le ranger dans le camp de Marine Le Pen. » Information également rapportée par Le Monde.",
+          "model": "**Chapô publié par franceinfo :** Le tribun a aussi appelé à \"élargir la base électorale\" de La France insoumise, alors qu'il est menacé par le candidat de droite libérale David Lisnard pour une qualification au second tour.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [
@@ -1563,6 +1669,13 @@ window.SCOOP_DAYS['2026-12-05'] = {
         15,
         16,
         17
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        18,
+        19
       ]
     }
   ]
