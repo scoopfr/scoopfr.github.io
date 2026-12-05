@@ -1,93 +1,29 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-04T22:58:57.455Z' }, /*DATA*/{
- "date": "2026-12-04",
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-05T13:59:53.198Z' }, /*DATA*/{
+ "date": "2026-12-05",
  "videos": [
   {
-   "id": "3HoE5_lsEn8",
-   "source": "franceinfo",
-   "title": "Jensen Huang, patron de Nvidia, devant le Sénat",
-   "published": null,
+   "id": "xWOPsox9MKY",
+   "source": "TV5MONDE Info",
+   "title": "La Russie accuse, Londres et Paris dénoncent un faux",
+   "published": "2026-12-04T20:17:04+00:00",
    "story": 0,
    "curated": true
   },
   {
-   "id": "dfKu1RpizWY",
-   "source": "euronews",
-   "title": "Une frégate espagnole arraisonne un pétrolier de la flotte fantôme russe en mer d'Arabie",
-   "published": "2026-12-03T09:41:42+00:00",
-   "story": 2,
-   "curated": true
-  },
-  {
-   "id": "jW3Gj2AAulI",
-   "source": "Le Monde",
-   "title": "Kiev : voici le moment où un centre commercial a été bombardé par un drone russe",
-   "published": "2026-12-03T14:31:13+00:00",
-   "story": 3,
-   "curated": true
-  },
-  {
-   "id": "P1aMbmCoMbQ",
-   "source": "Le Figaro",
-   "title": "Présidentielle : «Si Marine Le Pen est élue après une campagne face à LFI, la polarisation ne va",
-   "published": "2026-12-03T21:45:43+00:00",
-   "story": 4,
-   "curated": false
-  },
-  {
-   "id": "99SxjsTa21k",
-   "source": "franceinfo",
-   "title": "Attentat de Trappes et La Verrière",
+   "id": "Yqjqgf4kt_A",
+   "source": "AFP",
+   "title": "Hommage national aux victimes de l’attentat raciste des Yvelines",
    "published": null,
-   "story": 5,
+   "story": 1,
    "curated": true
   },
   {
-   "id": "u5XBWIdVMjQ",
+   "id": "aV3hwGVLKNc",
    "source": "euronews",
-   "title": "La France va enregistrer en 2026 l'année la plus chaude jamais observée de son histoire",
-   "published": "2026-12-03T18:58:58+00:00",
-   "story": 9,
-   "curated": true
-  },
-  {
-   "id": "oVx3tx37vHc",
-   "source": "France 24",
-   "title": "Dernier souvenir, situation en France : la soeur de Pengo Bossio Wangi prend la parole sur France 24",
-   "published": "2026-12-04T17:46:25+00:00",
-   "story": 10,
-   "curated": false
-  },
-  {
-   "id": "TS3oLgsT3K0",
-   "source": "Le Monde",
-   "title": "Jordan Bardella, pris à partie par des manifestants à la Guadeloupe",
-   "published": "2026-12-04T11:45:44+00:00",
-   "story": 11,
-   "curated": false
-  },
-  {
-   "id": "vUQHEsrejjA",
-   "source": "franceinfo",
-   "title": "Un incendie sur un site nucléaire fait cinq m0rts en Russie",
-   "published": "2026-12-04T17:30:45+00:00",
-   "story": 13,
-   "curated": false
-  },
-  {
-   "id": "hM5pFkI4KZo",
-   "source": "TF1 INFO",
-   "title": "Canon Français : après les violences à Biarritz, Vannes craint des débordements samedi",
-   "published": "2026-12-04T07:06:16+00:00",
-   "story": 14,
-   "curated": false
-  },
-  {
-   "id": "xPdbfq_wjCg",
-   "source": "franceinfo",
-   "title": "Des anciens proches de Marine Le Pen mis en examen",
-   "published": "2026-12-04T22:33:31+00:00",
-   "story": null,
+   "title": "L'armée américaine s'apprête à fusiller Nidal Hasan, le tireur de Fort Hood",
+   "published": "2026-12-05T11:09:33+00:00",
+   "story": 3,
    "curated": false
   },
   {
@@ -95,6 +31,198 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-04T22:58:57.455Z' }, /*DAT
    "source": "franceinfo",
    "title": "Le militant Andreas Malm arrêté puis expulsé vers la Suède",
    "published": "2026-12-04T22:01:08+00:00",
+   "story": 4,
+   "curated": true
+  },
+  {
+   "id": "eC3KlcdfIQA",
+   "source": "euronews",
+   "title": "Six mois de prison ferme pour l'ex-conseiller de Trump John Bolton",
+   "published": "2026-12-05T11:50:53+00:00",
+   "story": 5,
+   "curated": false
+  },
+  {
+   "id": "rkuoR8LkoT4",
+   "source": "franceinfo",
+   "title": "Glucksmann en meeting, Hollande en embuscade",
+   "published": "2026-12-04T21:00:28+00:00",
+   "story": 6,
+   "curated": true
+  },
+  {
+   "id": "xPdbfq_wjCg",
+   "source": "franceinfo",
+   "title": "Des anciens proches de Marine Le Pen mis en examen",
+   "published": "2026-12-04T22:33:31+00:00",
+   "story": 7,
+   "curated": true
+  },
+  {
+   "id": "7MPREpf_hWE",
+   "source": "France Inter",
+   "title": "Nayib Bukele, fils spirituel de Donald Trump ?",
+   "published": "2026-12-05T11:30:11+00:00",
+   "story": 10,
+   "curated": false
+  },
+  {
+   "id": "rDmvLVWNxaA",
+   "source": "TF1 INFO",
+   "title": "Maxime Grousset sacré champion du monde du 100 m papillon petit bassin",
+   "published": "2026-12-05T12:34:03+00:00",
+   "story": 14,
+   "curated": false
+  },
+  {
+   "id": "LjdYTbUt1Gg",
+   "source": "euronews",
+   "title": "Chine : au moins 26 morts dans l'incendie d'un tunnel autoroutier dans le Fujian",
+   "published": "2026-12-05T13:46:06+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "0_t8ZgUG-O0",
+   "source": "HugoDécrypte",
+   "title": "Orelsan en feat avec Jul bientôt ?",
+   "published": "2026-12-05T13:14:09+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "WCWkRKO0ReE",
+   "source": "Le Parisien",
+   "title": "Tensions autour du banquet du Canon français à Vannes",
+   "published": "2026-12-05T12:48:03+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "NXRuLQQRR9M",
+   "source": "HugoDécrypte",
+   "title": "Un candidat avoue avoir triché et entraîne la démission du ministre de l’Éducation en Corée du Sud",
+   "published": "2026-12-05T12:17:04+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "rqC8Lr_knjI",
+   "source": "TV5MONDE Info",
+   "title": "Sarah Marquis: nouvelle pionnière de l'exploration",
+   "published": "2026-12-05T12:11:57+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "NQj32ygxGR8",
+   "source": "Brut",
+   "title": "Leïla Bekhti : l'importance du corps dans son métier d'actrice",
+   "published": "2026-12-05T12:00:40+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Nab6YhtCfA0",
+   "source": "France Inter",
+   "title": "Jean Reno sur la perte d'un proche, au micro de Sonia Devillers",
+   "published": "2026-12-05T12:00:38+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "lV0Ovwhw_WQ",
+   "source": "franceinfo",
+   "title": "Un tramway déraille à Vénissieux",
+   "published": "2026-12-05T11:28:04+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "UZuHU49EN4Y",
+   "source": "franceinfo",
+   "title": "Yannick Jadot est l'invité du .30 franceinfo",
+   "published": "2026-12-05T11:01:05+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "2YWkkmcOIWc",
+   "source": "Le Parisien",
+   "title": "Mika remonte sur scène pour les 20 ans de « Life in Cartoon Motion »",
+   "published": "2026-12-05T10:41:23+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "316moE4tn2Y",
+   "source": "Le Monde",
+   "title": "En France, l’extrême droite a toujours porté des projets dangereux",
+   "published": "2026-12-05T10:00:45+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "w77u7UR_BCE",
+   "source": "France Inter",
+   "title": "La génération Covid use-t-elle de la technologie pour mieux se connecter aux autres ?",
+   "published": "2026-12-05T10:00:05+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "EiRa9WeSSBo",
+   "source": "France Inter",
+   "title": "François Sureau : “On est à la veille d’une société autoritaire, arrêtée et immobile”",
+   "published": "2026-12-05T09:30:06+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Gnzs_8o2LFI",
+   "source": "Brut",
+   "title": "Un homme de 26 ans meurt après avoir mangé trop de noyaux d’abricot : on vous explique.",
+   "published": "2026-12-05T09:01:15+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "wgqcCP2SnCg",
+   "source": "France Inter",
+   "title": "Faut-il, oui ou non, prendre un petit-déjeuner ? par David Castello-Lopes",
+   "published": "2026-12-05T09:00:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "RPB2Ek1iZRQ",
+   "source": "TF1 INFO",
+   "title": "Places de parking XXL : la nouvelle tendance qui séduit les automobilistes",
+   "published": "2026-12-05T09:00:06+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "n69aKlXl1Y0",
+   "source": "France Culture",
+   "title": "Jean-Michel Jarre : \"La musique est la meilleure des thérapies\"",
+   "published": "2026-12-05T06:00:10+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "7QC_98JtOWs",
+   "source": "franceinfo",
+   "title": "Nos écrans font de nous de \"petits lecteurs\"",
+   "published": "2026-12-05T05:01:34+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "p0RK459jNJ8",
+   "source": "France Inter",
+   "title": "Indépendance : le nouveau graal des artistes ?",
+   "published": "2026-12-05T05:00:13+00:00",
    "story": null,
    "curated": false
   },
@@ -135,14 +263,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-04T22:58:57.455Z' }, /*DAT
    "source": "France Inter",
    "title": "Cancer de Kate Middleton : la future reine d’Angleterre, une femme comme les autres ?",
    "published": "2026-12-04T21:00:31+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "rkuoR8LkoT4",
-   "source": "franceinfo",
-   "title": "Glucksmann en meeting, Hollande en embuscade",
-   "published": "2026-12-04T21:00:28+00:00",
    "story": null,
    "curated": false
   },
@@ -199,126 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-04T22:58:57.455Z' }, /*DAT
    "source": "TF1 INFO",
    "title": "Strasbourg : circulation à contresens, un nouveau drame évité",
    "published": "2026-12-04T19:30:07+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "RKDRLCIUeWk",
-   "source": "TF1 INFO",
-   "title": "VÉRIF' - \"Dis 100 fois la lettre A\" : que sait-on de la vidéo de cette IA qui déraille ?",
-   "published": "2026-12-04T19:00:29+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Qs85D6sZeqc",
-   "source": "Mediapart",
-   "title": "Rania Kissi : « Le RN n'aime pas les enfants »",
-   "published": "2026-12-04T19:00:16+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "z95_8wFJPl0",
-   "source": "franceinfo",
-   "title": "Et si on votait dès 16 ans ?",
-   "published": "2026-12-04T18:56:04+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "vyHkNP2WcVI",
-   "source": "AFP",
-   "title": "Le campus de Jussieu occupé par des étudiants",
-   "published": "2026-12-04T18:31:00+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "gz22N1RiYYE",
-   "source": "TF1 INFO",
-   "title": "Pourquoi cette nouvelle journée de colère des pompiers ?",
-   "published": "2026-12-04T18:21:27+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "_Rs8cch3Ka8",
-   "source": "Le Parisien",
-   "title": "Paris : des écoliers face aux dangers des poids lourds",
-   "published": "2026-12-04T18:20:52+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "eDKeL_ZXWJk",
-   "source": "Brut",
-   "title": "Un homme qui prévoyait de tuer sa femme dénoncé par l’intelligence artificielle Claude.",
-   "published": "2026-12-04T18:17:32+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "qlqsMhA4CU0",
-   "source": "franceinfo",
-   "title": "Qui est cette momie trouvée dans un glacier suisse ?",
-   "published": "2026-12-04T18:01:38+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "L9gAO9uB2c8",
-   "source": "TF1 INFO",
-   "title": "Vietnam : inanimé sur les rails, un motard sauvé de justesse avant le passage d’un train",
-   "published": "2026-12-04T18:00:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ps5ft4aLyb0",
-   "source": "euronews",
-   "title": "Fake news sur un échange entre Paris et Londres : la France convoque le chargé d'affaires russe",
-   "published": "2026-12-04T17:57:49+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "27bAFxrxpkU",
-   "source": "France 24",
-   "title": "Ebola en RDC : la résistance communautaire envers la riposte reste forte à Beni",
-   "published": "2026-12-04T17:53:57+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "lAXLtyPPmzE",
-   "source": "Brut",
-   "title": "La Chine a présenté son tout premier robot-soldat humanoïde.",
-   "published": "2026-12-04T17:32:28+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "OVvkbhC06Go",
-   "source": "France Inter",
-   "title": "Sardina, le premier bateau de Tamara Klink au prix d'un vélo",
-   "published": "2026-12-04T17:30:16+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "hgmCWKsD0ZA",
-   "source": "Le Parisien",
-   "title": "Un mur de 1 000 drones pour protéger le ciel",
-   "published": "2026-12-04T17:16:02+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "TXcfP91MXJk",
-   "source": "franceinfo",
-   "title": "Votre \"jumeau musical\" est peut-être à l'autre bout du monde",
-   "published": "2026-12-04T17:01:30+00:00",
    "story": null,
    "curated": false
   }
