@@ -1,5 +1,5 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-05T13:59:53.198Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-05T21:50:39.989Z' }, /*DATA*/{
  "date": "2026-12-05",
  "videos": [
   {
@@ -14,15 +14,15 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-05T13:59:53.198Z' }, /*DAT
    "id": "Yqjqgf4kt_A",
    "source": "AFP",
    "title": "Hommage national aux victimes de l’attentat raciste des Yvelines",
-   "published": null,
+   "published": "2026-12-04T17:02:39+00:00",
    "story": 1,
    "curated": true
   },
   {
-   "id": "aV3hwGVLKNc",
-   "source": "euronews",
-   "title": "L'armée américaine s'apprête à fusiller Nidal Hasan, le tireur de Fort Hood",
-   "published": "2026-12-05T11:09:33+00:00",
+   "id": "6-uaVQke62g",
+   "source": "TV5MONDE Info",
+   "title": "États-Unis : Nidal Hasan devant le peloton d'exécution",
+   "published": "2026-12-05T19:06:40+00:00",
    "story": 3,
    "curated": false
   },
@@ -59,10 +59,18 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-05T13:59:53.198Z' }, /*DAT
    "curated": true
   },
   {
-   "id": "7MPREpf_hWE",
-   "source": "France Inter",
-   "title": "Nayib Bukele, fils spirituel de Donald Trump ?",
-   "published": "2026-12-05T11:30:11+00:00",
+   "id": "TASHjKYfji8",
+   "source": "euronews",
+   "title": "Un drone maritime sauve le pilote d’un F-16 américain tombé dans le détroit d’Ormuz",
+   "published": "2026-12-05T17:06:02+00:00",
+   "story": 9,
+   "curated": false
+  },
+  {
+   "id": "H4789gXF8oc",
+   "source": "euronews",
+   "title": "L'ambassadeur américain à l'ONU Mike Waltz nommé porte-parole de la Maison Blanche",
+   "published": "2026-12-05T16:00:22+00:00",
    "story": 10,
    "curated": false
   },
@@ -75,10 +83,218 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-05T13:59:53.198Z' }, /*DAT
    "curated": false
   },
   {
+   "id": "tpAjddLNFcs",
+   "source": "franceinfo",
+   "title": "Hache et couteaux saisis, le banquet géant de Vannes sous surveillance",
+   "published": "2026-12-05T15:44:40+00:00",
+   "story": 17,
+   "curated": false
+  },
+  {
    "id": "LjdYTbUt1Gg",
    "source": "euronews",
    "title": "Chine : au moins 26 morts dans l'incendie d'un tunnel autoroutier dans le Fujian",
    "published": "2026-12-05T13:46:06+00:00",
+   "story": 18,
+   "curated": false
+  },
+  {
+   "id": "xhG4TqLUHbE",
+   "source": "Le Monde",
+   "title": "Jean-Luc Mélenchon appelle LFI à « élargir sa base électorale »",
+   "published": "2026-12-05T18:09:30+00:00",
+   "story": 19,
+   "curated": false
+  },
+  {
+   "id": "Vy3F81WFIuo",
+   "source": "LCI",
+   "title": "France-Algérie : Marine Le Pen indique qu’elle pourrait \"inviter le président Tebboune à Paris\"",
+   "published": "2026-12-05T21:45:39+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "WwsVVKR-XYQ",
+   "source": "France Inter",
+   "title": "Az s'est lancé dans l'humour... avec une recherche Google !",
+   "published": "2026-12-05T21:30:20+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "IRtITvkOcUw",
+   "source": "LCI",
+   "title": "Présidentielle : \"Si je perds, ce sera ma dernière campagne\" - Marine Le Pen",
+   "published": "2026-12-05T21:23:39+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "rMMQPK0sXa8",
+   "source": "franceinfo",
+   "title": "En Irlande du Nord, l'amour au-delà des divisions",
+   "published": "2026-12-05T21:01:01+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ymlSVxYJeMQ",
+   "source": "France Inter",
+   "title": "Immersion dans \"Le Musée Imaginaire d'Oli\"",
+   "published": "2026-12-05T21:00:19+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "z6r23TuwRpg",
+   "source": "France Inter",
+   "title": "Le documentaire de Kate Middleton sur son cancer, un moyen de sensibiliser ?",
+   "published": "2026-12-05T21:00:13+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "sRJM9-z0_-0",
+   "source": "LCI",
+   "title": "Quel est ce \"super drone\" russe qui terrorise les Ukrainiens ?",
+   "published": "2026-12-05T20:38:52+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ExmW4XT-EFI",
+   "source": "TV5MONDE Info",
+   "title": "La France expulse un militant écologiste propalestinien",
+   "published": "2026-12-05T20:18:33+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "wbhyREYBaxg",
+   "source": "France Inter",
+   "title": "Le rapport à la nuit \"était plutôt extrême\" de Camille Lellouche",
+   "published": "2026-12-05T19:30:33+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "7SCk1qEIwtM",
+   "source": "TF1 INFO",
+   "title": "L'IMAGE DU JOUR - Des policiers de la CRS 8 rendent visite aux enfants hospitalisés",
+   "published": "2026-12-05T19:09:22+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "lnwTYWoTuME",
+   "source": "RFI",
+   "title": "Malik Oussekine assassiné le 6 décembre 1986",
+   "published": "2026-12-05T19:00:09+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "7_EBONRMIug",
+   "source": "Brut",
+   "title": "La remise des diplomes du PSG",
+   "published": "2026-12-05T18:31:29+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "w521cZC3dbY",
+   "source": "Le Parisien",
+   "title": "Le BHV rouvre ses portes… avec des rayons vides",
+   "published": "2026-12-05T17:58:00+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "L3zmZPLeang",
+   "source": "France Inter",
+   "title": "Transition écologique : pourquoi le cliché du retraité climato-sceptique est faux",
+   "published": "2026-12-05T17:15:34+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "UArpAn5qu5E",
+   "source": "France Inter",
+   "title": "Sortir du nucléaire ou tout miser dessus ?",
+   "published": "2026-12-05T17:00:31+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "MIpZ8IwVwog",
+   "source": "TF1 INFO",
+   "title": "Un tramway éventré : 10 blessés dans un accident à Vénissieux",
+   "published": "2026-12-05T17:00:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "6VK9L8d7Ne4",
+   "source": "Le Parisien",
+   "title": "Manchester United : une centaine de supporters en colère bloquent le bus des joueurs",
+   "published": "2026-12-05T16:58:29+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "n_KD3rARD4s",
+   "source": "Brut",
+   "title": "1 milliard d’euros saisi au crime organisé",
+   "published": "2026-12-05T16:05:50+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "lDR1MN1gcpY",
+   "source": "TF1 INFO",
+   "title": "Une attaque de crocodile sur une plage au Mexique !",
+   "published": "2026-12-05T15:39:40+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "9iAB-h0QyJg",
+   "source": "euronews",
+   "title": "Le Qatar et ses alliés « font tout » pour la paix dans la guerre avec l’Iran",
+   "published": "2026-12-05T15:33:15+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "UD8fuPphVMQ",
+   "source": "TF1 INFO",
+   "title": "Des pluies diluviennes s'abattent sur les campements de fortune de Gaza",
+   "published": "2026-12-05T15:15:14+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "6DtZ4Qzl5H0",
+   "source": "franceinfo",
+   "title": "Fourmis : le secret de leur super-pouvoir révélé",
+   "published": "2026-12-05T15:01:23+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Hk4ehwDU6ck",
+   "source": "TV5MONDE Info",
+   "title": "RDCongo-Rwanda: un an après l'accord de Washington",
+   "published": "2026-12-05T14:32:44+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "xr2RBLF_bBA",
+   "source": "TF1 INFO",
+   "title": "Les jouets des années 90 font un carton en rayon !",
+   "published": "2026-12-05T14:06:09+00:00",
    "story": null,
    "curated": false
   },
@@ -87,14 +303,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-05T13:59:53.198Z' }, /*DAT
    "source": "HugoDécrypte",
    "title": "Orelsan en feat avec Jul bientôt ?",
    "published": "2026-12-05T13:14:09+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "WCWkRKO0ReE",
-   "source": "Le Parisien",
-   "title": "Tensions autour du banquet du Canon français à Vannes",
-   "published": "2026-12-05T12:48:03+00:00",
    "story": null,
    "curated": false
   },
@@ -111,214 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-05T13:59:53.198Z' }, /*DAT
    "source": "TV5MONDE Info",
    "title": "Sarah Marquis: nouvelle pionnière de l'exploration",
    "published": "2026-12-05T12:11:57+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "NQj32ygxGR8",
-   "source": "Brut",
-   "title": "Leïla Bekhti : l'importance du corps dans son métier d'actrice",
-   "published": "2026-12-05T12:00:40+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Nab6YhtCfA0",
-   "source": "France Inter",
-   "title": "Jean Reno sur la perte d'un proche, au micro de Sonia Devillers",
-   "published": "2026-12-05T12:00:38+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "lV0Ovwhw_WQ",
-   "source": "franceinfo",
-   "title": "Un tramway déraille à Vénissieux",
-   "published": "2026-12-05T11:28:04+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "UZuHU49EN4Y",
-   "source": "franceinfo",
-   "title": "Yannick Jadot est l'invité du .30 franceinfo",
-   "published": "2026-12-05T11:01:05+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "2YWkkmcOIWc",
-   "source": "Le Parisien",
-   "title": "Mika remonte sur scène pour les 20 ans de « Life in Cartoon Motion »",
-   "published": "2026-12-05T10:41:23+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "316moE4tn2Y",
-   "source": "Le Monde",
-   "title": "En France, l’extrême droite a toujours porté des projets dangereux",
-   "published": "2026-12-05T10:00:45+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "w77u7UR_BCE",
-   "source": "France Inter",
-   "title": "La génération Covid use-t-elle de la technologie pour mieux se connecter aux autres ?",
-   "published": "2026-12-05T10:00:05+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "EiRa9WeSSBo",
-   "source": "France Inter",
-   "title": "François Sureau : “On est à la veille d’une société autoritaire, arrêtée et immobile”",
-   "published": "2026-12-05T09:30:06+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Gnzs_8o2LFI",
-   "source": "Brut",
-   "title": "Un homme de 26 ans meurt après avoir mangé trop de noyaux d’abricot : on vous explique.",
-   "published": "2026-12-05T09:01:15+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "wgqcCP2SnCg",
-   "source": "France Inter",
-   "title": "Faut-il, oui ou non, prendre un petit-déjeuner ? par David Castello-Lopes",
-   "published": "2026-12-05T09:00:28+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "RPB2Ek1iZRQ",
-   "source": "TF1 INFO",
-   "title": "Places de parking XXL : la nouvelle tendance qui séduit les automobilistes",
-   "published": "2026-12-05T09:00:06+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "n69aKlXl1Y0",
-   "source": "France Culture",
-   "title": "Jean-Michel Jarre : \"La musique est la meilleure des thérapies\"",
-   "published": "2026-12-05T06:00:10+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "7QC_98JtOWs",
-   "source": "franceinfo",
-   "title": "Nos écrans font de nous de \"petits lecteurs\"",
-   "published": "2026-12-05T05:01:34+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "p0RK459jNJ8",
-   "source": "France Inter",
-   "title": "Indépendance : le nouveau graal des artistes ?",
-   "published": "2026-12-05T05:00:13+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Foq0ZogV6Jo",
-   "source": "TF1 INFO",
-   "title": "Quand l'IA dénonce des criminels",
-   "published": "2026-12-04T22:00:40+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "rPdeZ06fzx8",
-   "source": "France Inter",
-   "title": "Gaspard G : “La neutralité journalistique est un fantasme”",
-   "published": "2026-12-04T21:30:22+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "LKbRkKxrMVc",
-   "source": "Libération",
-   "title": "Pour Pengo, une journée, deux hommages",
-   "published": "2026-12-04T21:22:08+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "MJFq0h9Ki7g",
-   "source": "Brut",
-   "title": "Brad Pitt nous parle de sa relation avec David Fincher.",
-   "published": "2026-12-04T21:02:42+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "lEPH7Gx3GRY",
-   "source": "France Inter",
-   "title": "Cancer de Kate Middleton : la future reine d’Angleterre, une femme comme les autres ?",
-   "published": "2026-12-04T21:00:31+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "C4CoofaKr_s",
-   "source": "franceinfo",
-   "title": "Kim Jong-un : escapade chinoise en grande pompe",
-   "published": "2026-12-04T20:01:12+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "FVKngAU5d8Y",
-   "source": "France Inter",
-   "title": "Adèle Exarchopoulos sur les violences intrafamiliales",
-   "published": "2026-12-04T20:00:10+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "z8U9nfgM1AI",
-   "source": "TV5MONDE Info",
-   "title": "Gangs en Haïti: opération par la mer menée par le Salvador",
-   "published": "2026-12-04T19:50:24+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "eflu0Ic8c34",
-   "source": "Brut",
-   "title": "12 hommes soupçonnés d'avoir commandité des viols de mineurs en live ont été interpellés.",
-   "published": "2026-12-04T19:46:35+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ihzQ6Xow0BQ",
-   "source": "franceinfo",
-   "title": "Fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
-   "published": "2026-12-04T19:30:38+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "kHBi4VMto-E",
-   "source": "France Inter",
-   "title": "Bekar et la maîtrise technique de Lesram",
-   "published": "2026-12-04T19:30:30+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "EQPhOMjrTjg",
-   "source": "TF1 INFO",
-   "title": "Strasbourg : circulation à contresens, un nouveau drame évité",
-   "published": "2026-12-04T19:30:07+00:00",
    "story": null,
    "curated": false
   }
