@@ -595,6 +595,32 @@ window.SCOOP_DAYS['2026-12-06'] = {
           "titre": "« Rendre la Fifa vraiment responsable et transparente » : offensif envers Infantino, Philippe Diallo officialise une partie de son équipe"
         }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Israël : Gadi Eisenkot annonce pouvoir former un gouvernement pour remplacer Benyamin Netanyahou",
+      "text": "Le Figaro : « Le prochain gouvernement sera soumis dans les prochains jours à un vote de confiance au Parlement, a annoncé le rival centriste de Netanyahou. » Ouest-France : « L’ancien général israélien Gadi Eisenkot a annoncé dimanche avoir réussi à former un gouvernement minoritaire. Il pourrait ainsi écarter du pouvoir Benyamin Netanyahou, Premier ministre à la longévité inégalée dans l’histoire d’Israël. » Al Jazeera : « Gadi Eisenkot had been tasked by Israel's president to form a new government after Israel's October election. »",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/israel-gadi-eisenkot-a-annonce-etre-en-mesure-de-former-un-gouvernement-20261206",
+          "titre": "Israël : Gadi Eisenkot annonce être en mesure de former un gouvernement «d’urgence» pour remplacer celui de Netanyahou",
+          "extrait": "Le prochain gouvernement sera soumis dans les prochains jours à un vote de confiance au Parlement, a annoncé le rival centriste de Netanyahou."
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/monde/israel/israel-gadi-eisenkot-propose-un-gouvernement-minoritaire-sans-benyamin-netanyahou-et-en-attendant-un-soutien-dun-parti-ultraorthodoxe-d1a17054-f174-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Israël : Gadi Eisenkot propose un gouvernement minoritaire, sans Benyamin Netanyahou et en attendant le soutien d’un parti ultraorthodoxe",
+          "extrait": "L’ancien général israélien Gadi Eisenkot a annoncé dimanche avoir réussi à former un gouvernement minoritaire. Il pourrait ainsi écarter du pouvoir Benyamin Netanyahou, Premier ministre à la longévité inégalée dans l’histoire d’Israël."
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
+          "titre": "Eisenkot secures agreement to form a government in Israel",
+          "extrait": "Gadi Eisenkot had been tasked by Israel's president to form a new government after Israel's October election."
+        }
+      ]
     }
   ],
   "memo": [
@@ -1410,6 +1436,70 @@ window.SCOOP_DAYS['2026-12-06'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "vf",
+          "q": "Le Figaro a publié ce titre : « Israël : Gadi Eisenkot annonce être en mesure de former un gouvernement «d’urgence» pour remplacer celui de Netanyahou »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Israël : Gadi Eisenkot propose un gouvernement minoritaire, sans Benyamin Netanyahou et en attendant le soutien d’un parti ultraorthodoxe » ?",
+          "c": [
+            "Le Figaro",
+            "Ouest-France",
+            "Libération",
+            "RFI"
+          ],
+          "a": 1,
+          "x": "Titre publié par Ouest-France."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Eisenkot secures agreement to form a government in Israel » ?",
+          "c": [
+            "BBC News",
+            "Al Jazeera",
+            "Euronews",
+            "Le Monde"
+          ],
+          "a": 1,
+          "x": "Titre publié par Al Jazeera."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Figaro : « Israël : Gadi Eisenkot annonce être en mesure de former un gouvernement «d’urgence» pour remplacer celui de _____ »",
+          "a": [
+            "Netanyahou"
+          ],
+          "x": "Titre exact : « Israël : Gadi Eisenkot annonce être en mesure de former un gouvernement «d’urgence» pour remplacer celui de Netanyahou »"
+        },
+        {
+          "t": "vf",
+          "q": "Selon Ouest-France, Gadi Eisenkot a annoncé dimanche avoir réussi à former un gouvernement minoritaire.",
+          "a": true,
+          "x": "Extrait : « L’ancien général israélien Gadi Eisenkot a annoncé dimanche avoir réussi à former un gouvernement minoritaire. »"
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Israël : Gadi Eisenkot annonce pouvoir former un gouvernement pour remplacer Benyamin Netanyahou\n\nLe Figaro : « Le prochain gouvernement sera soumis dans les prochains jours à un vote de confiance au Parlement, a annoncé le rival centriste de Netanyahou. » Ouest-France : « L’ancien général israélien Gadi Eisenkot a annoncé dimanche avoir réussi à former un gouvernement minoritaire. Il pourrait ainsi écarter du pouvoir Benyamin Netanyahou, Premier ministre à la longévité inégalée dans l’histoire d’Israël. » Al Jazeera : « Gadi Eisenkot had been tasked by Israel's president to form a new government after Israel's October election. »",
+          "model": "**Chapô publié par Ouest-France :** L’ancien général israélien Gadi Eisenkot a annoncé dimanche avoir réussi à former un gouvernement minoritaire. Il pourrait ainsi écarter du pouvoir Benyamin Netanyahou, Premier ministre à la longévité inégalée dans l’histoire d’Israël.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1440,6 +1530,12 @@ window.SCOOP_DAYS['2026-12-06'] = {
       "at": "18:00",
       "stories": [
         18
+      ]
+    },
+    {
+      "at": "21:00",
+      "stories": [
+        19
       ]
     }
   ],
