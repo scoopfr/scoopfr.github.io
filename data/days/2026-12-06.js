@@ -570,6 +570,31 @@ window.SCOOP_DAYS['2026-12-06'] = {
           "url": "https://www.lefigaro.fr/sports/autres-sports/mondiaux-de-natation-en-petit-bassin-c-etait-terminator-le-dtn-dithyrambique-au-sujet-de-leon-marchand-20261206"
         }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Présidence de la Fifa : Philippe Diallo lance sa campagne et réclame la fin «du pouvoir d’un seul homme»",
+      "text": "Le Figaro : « Candidat à la tête de la Fifa face à Gianni Infantino, le président de la FFF a prononcé ce dimanche à Belfast son premier discours de campagne et dévoilé son directeur de campagne. » franceinfo : « Le président de la Fédération française de football, candidat pour succéder à Gianni Infantino, a livré sa profession de foi, dimanche, avant le tirage au sort des qualifications pour l'Euro 2028. » Information également rapportée par Ouest-France.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/sports/football/presidence-de-la-fifa-philippe-diallo-lance-sa-campagne-et-denonce-une-crise-morale-20261206",
+          "titre": "Présidence de la Fifa : Philippe Diallo lance sa campagne et réclame la fin «du pouvoir d’un seul homme»",
+          "extrait": "Candidat à la tête de la Fifa face à Gianni Infantino, le président de la FFF a prononcé ce dimanche à Belfast son premier discours de campagne et dévoilé son directeur de campagne."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sports/foot/la-confiance-a-ete-brisee-philippe-diallo-lance-sa-campagne-pour-la-presidence-de-la-fifa-devant-les-pays-membres-de-l-uefa_8317269.html#xtor=RSS-3-[lestitres]",
+          "titre": "\"La confiance a été brisée\" : Philippe Diallo lance sa campagne pour la présidence de la Fifa devant les pays membres de l'UEFA",
+          "extrait": "Le président de la Fédération française de football, candidat pour succéder à Gianni Infantino, a livré sa profession de foi, dimanche, avant le tirage au sort des qualifications pour l'Euro 2028."
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/sport/football/fifa/rendre-la-fifa-vraiment-responsable-et-transparente-offensif-envers-infantino-philippe-diallo-officialise-une-partie-de-son-equipe-eb5f4f66-f188-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "« Rendre la Fifa vraiment responsable et transparente » : offensif envers Infantino, Philippe Diallo officialise une partie de son équipe"
+        }
+      ]
     }
   ],
   "memo": [
@@ -1327,6 +1352,64 @@ window.SCOOP_DAYS['2026-12-06'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "vf",
+          "q": "Le Figaro a publié ce titre : « Présidence de la Fifa : Philippe Diallo lance sa campagne et réclame la fin «du pouvoir d’un seul homme» »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Présidence de la Fifa : Philippe Diallo lance sa campagne et réclame la fin «du pouvoir d’un seul homme» » ?",
+          "c": [
+            "Le Figaro",
+            "Le Monde",
+            "Libération",
+            "Mediapart"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Figaro."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « « Rendre la Fifa vraiment responsable et transparente » : offensif envers Infantino, Philippe Diallo officialise une partie de son équipe » ?",
+          "c": [
+            "Euronews",
+            "Ouest-France",
+            "20 Minutes",
+            "RFI"
+          ],
+          "a": 1,
+          "x": "Titre publié par Ouest-France."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Figaro : « Présidence de la Fifa : Philippe Diallo lance sa campagne et réclame la fin «du pouvoir d’un seul _____» »",
+          "a": [
+            "homme"
+          ],
+          "x": "Titre exact : « Présidence de la Fifa : Philippe Diallo lance sa campagne et réclame la fin «du pouvoir d’un seul homme» »"
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Présidence de la Fifa : Philippe Diallo lance sa campagne et réclame la fin «du pouvoir d’un seul homme»\n\nLe Figaro : « Candidat à la tête de la Fifa face à Gianni Infantino, le président de la FFF a prononcé ce dimanche à Belfast son premier discours de campagne et dévoilé son directeur de campagne. » franceinfo : « Le président de la Fédération française de football, candidat pour succéder à Gianni Infantino, a livré sa profession de foi, dimanche, avant le tirage au sort des qualifications pour l'Euro 2028. »",
+          "model": "**Chapô publié par Le Figaro :** Candidat à la tête de la Fifa face à Gianni Infantino, le président de la FFF a prononcé ce dimanche à Belfast son premier discours de campagne et dévoilé son directeur de campagne.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1351,6 +1434,12 @@ window.SCOOP_DAYS['2026-12-06'] = {
         15,
         16,
         17
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        18
       ]
     }
   ],
