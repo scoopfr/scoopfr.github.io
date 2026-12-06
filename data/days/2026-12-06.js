@@ -256,6 +256,93 @@ window.SCOOP_DAYS['2026-12-06'] = {
           "name": "20 Minutes",
           "url": "https://www.20minutes.fr/societe/4268087-20261205-loup-mal-aime-intermarche-fait-retour-nouvelle-publicite-tout-aussi-emouvante?at_medium=display&at_campaign=149", titre: 'VIDEO. Le Loup « mal-aimé » d’Intermarché fait son retour dans une nouvelle publicité… tout aussi émouvante', extrait: 'Le loup d’Intermarché qui avait ému le monde entier en 2025 revient dans un second opus diffusé ce samedi soir sur France Télévisions' }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Israël annonce avoir tué Nafaz Sabih, chef militaire du Hamas à Gaza",
+      "sujet": "Une frappe israélienne qui vise le haut commandement du Hamas",
+      "text": "Le cabinet du Premier ministre israélien **Benyamin Nétanyahou** a annoncé dimanche 6 décembre que l'armée avait tué, lors d'une **frappe à Gaza** dans la nuit, **Nafaz Sabih**, chef de la branche militaire du Hamas. Selon le communiqué israélien, il est « **le cinquième** » dirigeant de cette branche tué par l'armée depuis l'attaque du **7 octobre 2023**.",
+      "why": "L'information vient d'abord du camp israélien : le journaliste l'attribue (« selon le communiqué ») et cherche une confirmation indépendante avant de l'affirmer comme un fait établi.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/06/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-a-gaza_6818789_3210.html",
+          "titre": "Israël annonce avoir tué Nafaz Sabih, le chef militaire du Hamas à Gaza",
+          "extrait": "Dans un communiqué du cabinet du premier ministre sortant, Benyamin Nétanyahou, Israël affirme que Nafaz Sabih est « le cinquième » dirigeant de la branche militaire du Hamas tué depuis l’attaque du 7-Octobre."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/palestine/gaza/israel-annonce-avoir-tue-le-chef-militaire-du-hamas-a-gaza_8316819.html#xtor=RSS-3-[lestitres]",
+          "titre": "Israël annonce avoir tué le chef militaire du Hamas à Gaza",
+          "extrait": "Le communiqué israélien affirme que Nafaz Sabih est \"le cinquième\" dirigeant de la branche militaire du Hamas tué par l'armée depuis l'attaque du 7-Octobre 2023."
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/moyen-orient/israel-annonce-avoir-tue-nafaz-sabih-le-chef-militaire-du-hamas-20261206_ZVGNTIXDZ5HZHDDIWK4JADLUPY/",
+          "titre": "Israël annonce avoir tué Nafaz Sabih, le chef militaire du Hamas",
+          "extrait": "Selon Benyamin Nétanyahou et son ministre de la Défense, il s’agit du cinquième chef militaire du Hamas à périr dans des frappes israéliennes depuis l’attaque du 7 Octobre."
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261206-isra%C3%ABl-annonce-avoir-tu%C3%A9-le-chef-militaire-du-hamas-%C3%A0-gaza",
+          "titre": "Israël annonce avoir tué le chef militaire du Hamas à Gaza",
+          "extrait": "Le gouvernement israélien a annoncé dimanche 6 décembre que son armée avait tué le chef militaire du Hamas lors d'une frappe à Gaza dans la nuit."
+        }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Marine Le Pen à Rome pour rencontrer Giorgia Meloni, à la recherche d'alliés européens",
+      "sujet": "Une candidate à la présidentielle qui cherche des appuis hors de France",
+      "text": "**Marine Le Pen** doit rencontrer dimanche 6 décembre à **Rome** la Première ministre italienne **Giorgia Meloni**, à l'occasion d'**Atreju**, la fête du parti de cette dernière. Selon France 24, la candidate du RN aimerait constituer avec elle une « **minorité de blocage** » capable de modifier l'orientation de l'Union européenne si elle était élue l'an prochain. Elle est accompagnée de sa nièce **Marion Maréchal**, selon Le Figaro ; franceinfo évoque un rapprochement stratégique malgré des divergences politiques.",
+      "why": "Une rencontre entre dirigeants s'analyse par ce que chacun y gagne : le journaliste rapporte l'objectif affiché (une « minorité de blocage ») sans le présenter comme acquis, et relève les désaccords que les deux camps ne mettent pas en avant.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261206-en-qu%C3%AAte-de-nouveaux-alli%C3%A9s-europ%C3%A9ens-marine-le-pen-%C3%A0-rome-pour-rencontrer-giorgia-meloni",
+          "titre": "En quête de nouveaux alliés européens, Marine Le Pen à Rome pour rencontrer Giorgia Meloni",
+          "extrait": "Marine Le Pen doit rencontrer dimanche à Rome la Première ministre italienne, Giorgia Meloni, avec qui elle aimerait constituer une \"minorité de blocage\" capable de modifier l'orientation de l'Union européenne si elle était élue l'année pro..."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/politique/marine-le-pen/derriere-la-rencontre-entre-marine-le-pen-et-giorgia-meloni-a-rome-un-rapprochement-strategique-malgre-des-divergences-politiques_8313996.html#xtor=RSS-3-[lestitres]",
+          "titre": "Derrière la rencontre entre Marine Le Pen et Giorgia Meloni à Rome, un rapprochement stratégique malgré des divergences politiques",
+          "extrait": "Après des années de relations plutôt distantes, les deux figures d'extrême droite s'affichent à nouveau ensemble, dimanche, lors d'un événement organisé par le parti de la dirigeante italienne."
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/marine-le-pen-et-marion-marechal-en-italie-pour-sceller-une-alliance-avec-giorgia-meloni-20261203",
+          "titre": "Marine Le Pen et Marion Maréchal en Italie pour sceller une « alliance » avec Giorgia Meloni",
+          "extrait": "Après des années à se regarder de loin, la candidate du RN à la présidentielle, accompagnée de sa nièce, va rencontrer en tête-à-tête la présidente du Conseil italien ce dimanche."
+        },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/06/giorgia-meloni-de-retour-a-atreju-la-fete-de-son-parti-devenue-un-rendez-vous-de-l-internationale-reactionnaire_6818767_3210.html",
+          "titre": "Giorgia Meloni de retour à Atreju, la fête de son parti devenue un rendez-vous de l’internationale réactionnaire",
+          "extrait": "Lancé en 1998 par Giorgia Meloni comme une sorte de festival néofasciste bardé de références à la culture fantastique, Atreju a changé de dimension avec l’accession au pouvoir de sa fondatrice. Marine Le Pen doit s’y rendre, dimanche."
+        }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Présidentielle : Guillaume Kasbarian et un autre député macroniste soutiennent David Lisnard plutôt que Gabriel Attal",
+      "sujet": "Des défections dans le camp présidentiel au profit du candidat de la droite",
+      "text": "L'ancien ministre **Guillaume Kasbarian** et le député néo-calédonien **David Metzdorf**, tous deux élus du groupe présidé par **Gabriel Attal** à l'Assemblée, annoncent dans deux interviews qu'ils soutiendront **David Lisnard**, le candidat de Nouvelle Énergie, plutôt que celui de leur famille politique. Kasbarian, très proche d'Attal selon Le Figaro, dit quitter **Renaissance** pour rejoindre Lisnard, dont le « libéralisme populaire » s'inscrit selon lui « dans la continuité logique » de ses combats.",
+      "why": "Les ralliements changent la perception d'une campagne : le journaliste distingue l'annonce faite par les intéressés de son effet réel, qui se mesurera dans les sondages et les rapports de force entre candidats.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-2027-deux-deputes-macronistes-annoncent-soutenir-david-lisnard-plutot-que-gabriel-attal-le-president-de-leur-groupe_8316876.html#xtor=RSS-3-[lestitres]",
+          "titre": "Deux députés macronistes annoncent soutenir la candidature à la présidentielle de David Lisnard plutôt que celle de Gabriel Attal, président de leur groupe à l'Assemblée",
+          "extrait": "L'ancien ministre Guillaume Kasbarian et le député néo-calédonien David Metzdorf annoncent, dans deux interviews, qu'ils vont soutenir le candidat de Nouvelle Energie plutôt que celui de leur famille politique."
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/guillaume-kasbarian-ancien-ministre-macroniste-je-soutiens-david-lisnard-a-l-election-presidentielle-20261206",
+          "titre": "Guillaume Kasbarian, ancien ministre macroniste : «Je soutiens David Lisnard à l’élection présidentielle»",
+          "extrait": "ENTRETIEN EXCLUSIF - Ce très proche de Gabriel Attal annonce quitter Renaissance pour rejoindre David Lisnard, dont le «libéralisme populaire» s’inscrit «dans la continuité logique» de ses «combats politiques»."
+        }
+      ]
     }
   ],
   "memo": [
@@ -792,7 +879,74 @@ window.SCOOP_DAYS['2026-12-06'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Combien de dirigeants de la branche militaire du Hamas Israël dit-il avoir tués depuis le 7 octobre 2023, Nafaz Sabih compris ?",
+          "c": [
+            "Trois",
+            "Quatre",
+            "Cinq",
+            "Dix"
+          ],
+          "a": 2,
+          "x": "Le communiqué israélien parle du « cinquième » dirigeant de la branche militaire."
+        },
+        {
+          "t": "vf",
+          "q": "L'annonce de la mort de Nafaz Sabih vient d'un communiqué du cabinet de Benyamin Nétanyahou.",
+          "a": true,
+          "x": "Le Monde et franceinfo attribuent l'information au communiqué israélien."
+        },
+        {
+          "t": "input",
+          "q": "Quel est le nom de la fête du parti de Giorgia Meloni à laquelle Marine Le Pen doit se rendre à Rome ?",
+          "a": [
+            "Atreju"
+          ],
+          "x": "Atreju, lancée en 1998, est la fête du parti de Giorgia Meloni."
+        },
+        {
+          "t": "qcm",
+          "q": "Que souhaite constituer Marine Le Pen avec Giorgia Meloni, selon France 24 ?",
+          "c": [
+            "Un gouvernement commun",
+            "Une minorité de blocage au sein de l'Union européenne",
+            "Une primaire des droites",
+            "Un traité franco-italien"
+          ],
+          "a": 1,
+          "x": "Elle voudrait une « minorité de blocage » capable de modifier l'orientation de l'UE si elle était élue."
+        },
+        {
+          "t": "vf",
+          "q": "Guillaume Kasbarian annonce soutenir Gabriel Attal à la présidentielle.",
+          "a": false,
+          "x": "Il soutient David Lisnard, candidat de Nouvelle Énergie, plutôt qu'Attal."
+        },
+        {
+          "t": "write",
+          "q": "🎯 Titre",
+          "src": "Dépêche :\n\nDimanche 6 décembre, le cabinet de Benyamin Nétanyahou a annoncé que l'armée israélienne avait tué Nafaz Sabih, chef de la branche militaire du Hamas, lors d'une frappe à Gaza dans la nuit. Il serait le cinquième dirigeant de cette branche tué depuis le 7 octobre 2023.\n\nRédige un **titre** de 70 signes maximum, au présent.",
+          "max": 70,
+          "model": "Israël annonce avoir tué le chef militaire du Hamas à Gaza",
+          "crit": [
+            "Le fait (Israël annonce avoir tué) attribué à Israël",
+            "Le sujet : chef militaire du Hamas",
+            "Verbe au présent",
+            "70 signes maximum"
+          ]
+        }
+      ]
     }
+  ],
+  "updates": [
+    { "at": "11:00", "stories": [10, 11, 12] }
   ],
   "shorts": [
     {
