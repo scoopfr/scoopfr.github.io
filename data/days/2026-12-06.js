@@ -343,6 +343,72 @@ window.SCOOP_DAYS['2026-12-06'] = {
           "extrait": "ENTRETIEN EXCLUSIF - Ce très proche de Gabriel Attal annonce quitter Renaissance pour rejoindre David Lisnard, dont le «libéralisme populaire» s’inscrit «dans la continuité logique» de ses «combats politiques»."
         }
       ]
+    },
+    {
+      "tag": "Société",
+      "title": "Quarante ans après sa mort, Paris donnera le nom de Malik Oussekine à l'avenue Lamoricière",
+      "sujet": "Une commémoration qui devient un acte de mémoire dans l'espace public",
+      "text": "Quarante ans jour pour jour après la mort de **Malik Oussekine**, étudiant français d'origine algérienne tué par des policiers dans la nuit du 5 au 6 décembre 1986 en marge de manifestations étudiantes, la mairie de Paris a annoncé dimanche 6 décembre qu'elle rebaptiserait l'**avenue Lamoricière** (12e arrondissement) à son nom. Cette avenue porte le nom d'une **figure de la colonisation de l'Algérie**. Selon 20 Minutes, le maire socialiste **Emmanuel Grégoire** proposera prochainement ce changement au **Conseil de Paris**.",
+      "why": "Rebaptiser une rue est une décision politique et symbolique : le journaliste rapporte ce que la mairie annonce et précise que le changement doit encore être voté, sans le présenter comme déjà acquis.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html#xtor=RSS-3-[lestitres]",
+          "titre": "Paris va donner le nom de Malik Oussekine, 40 ans après la mort de l'étudiant tué par la police, à l'avenue Lamoricière, baptisée d'après un figure de la colonisation de l'Algérie",
+          "extrait": "La municipalité fait cette annonce alors qu'elle commémore, dans une cérémonie dimanche, la mort de ce jeune étudiant français d'origine algérienne battu à mort par la police en marge de manifestations."
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/france/20261206-quarante-ans-apres-mort-malik-oussekine-donne-nom-avenue-parisienne-lamoriciere",
+          "titre": "Quarante ans après sa mort, Malik Oussekine va donner son nom à une avenue parisienne",
+          "extrait": "La Ville de Paris a annoncé dimanche que l'avenue Lamoricière allait être débaptisée et qu'elle prendrait le nom de Malik Oussekine."
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261206-france-40-ans-apr%C3%A8s-la-mort-de-malik-oussekine-paris-rend-hommage-%C3%A0-l-%C3%A9tudiant-victime-du-racisme",
+          "titre": "France: 40 ans après la mort de Malik Oussekine, Paris rend hommage à l’étudiant «victime du racisme»",
+          "extrait": "Le maire PS de Paris Emmanuel Grégoire rend hommage dimanche 6 décembre à ce jeune étudiant français d'origine algérienne tué par des policiers en marge de manifestations étudiantes."
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/societe/4268128-20261206-paris-rend-hommage-malik-oussekine-rebaptisant-avenue-nom-etudiant-tue-police?at_medium=display&at_campaign=149",
+          "titre": "Paris rend hommage à Malik Oussekine en rebaptisant une avenue au nom de l’étudiant tué par la police",
+          "extrait": "Selon la municipalité, le maire socialiste Emmanuel Grégoire proposera prochainement en Conseil de Paris de changer la dénomination de l’avenue Lamoricière dans le 12e arrondissement."
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "RDC : l'OMS juge « presque impossible » de contenir Ebola si la violence ne cesse pas",
+      "sujet": "Une épidémie que les affrontements armés empêchent de combattre",
+      "text": "Le chef de l'**Organisation mondiale de la santé** a averti dimanche 6 décembre que, « si la violence ne cesse pas immédiatement, il deviendra presque impossible de contenir le virus Ebola **Bundibugyo** » en **République démocratique du Congo**. Selon Le Monde, la recrudescence des affrontements dans l'Est perturbe la réponse en **Ituri**, au **Haut-Uele** et au **Nord-Kivu**, épicentre de l'épidémie où plus de **95 %** des nouveaux cas sont signalés. Le Temps ajoute que l'OMS dénonce notamment les attaques ciblées contre les agents de santé.",
+      "why": "Le journaliste attribue l'alerte à l'OMS et en cite les mots exacts (« presque impossible ») : c'est un avertissement conditionnel (« si la violence ne cesse pas »), pas un constat que l'épidémie est hors de contrôle.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/06/en-rdc-l-oms-alerte-sur-l-impossibilite-de-contenir-ebola-face-a-l-intensification-des-violences-armees_6818805_3212.html",
+          "titre": "En RDC, l’OMS alerte sur l’impossibilité de contenir Ebola face à l’intensification des violences armées",
+          "extrait": "La recrudescence des affrontements dans l’Est « perturbe grandement la réponse à Ebola en Ituri, au Haut-Uele et au Nord-Kivu », l’épicentre de l’épidémie où plus de 95 % des nouveaux cas sont signalés."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-escalade-de-la-violence-en-rdc-rend-presque-impossible-la-lutte-contre-ebola-selon-l-oms_8316981.html#xtor=RSS-3-[lestitres]",
+          "titre": "L'escalade de la violence en RDC rend \"presque impossible\" la lutte contre Ebola, selon l'OMS",
+          "extrait": "\"Si la violence ne cesse pas immédiatement, il deviendra presque impossible de contenir le virus Ebola Bundibugyo\", a averti le patron de l'OMS."
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/afrique/20261206-rdc-l-escalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola-dit-l-oms",
+          "titre": "RDC: l'escalade de la violence rend «presque impossible» la lutte contre Ebola, dit l’OMS",
+          "extrait": "L'Organisation mondiale de la santé (OMS) a averti, dimanche 6 décembre, que l'escalade de la violence en République démocratique du Congo rendait « presque impossible » la lutte contre l'épidémie d'Ebola."
+        },
+        {
+          "name": "Le Temps (Suisse)",
+          "url": "https://www.letemps.ch/monde/afrique/en-rdc-la-violence-rend-presque-impossible-la-lutte-contre-ebola-alerte-l-oms",
+          "titre": "En RDC, la violence rend «presque impossible» la lutte contre Ebola, alerte l’OMS",
+          "extrait": "L’Organisation mondiale de la santé a appelé dimanche à la fin des affrontements en République démocratique du Congo, dénonçant notamment «les attaques ciblées contre les agents de santé»."
+        }
+      ]
     }
   ],
   "memo": [
@@ -943,10 +1009,78 @@ window.SCOOP_DAYS['2026-12-06'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle avenue parisienne la mairie veut-elle rebaptiser du nom de Malik Oussekine ?",
+          "c": [
+            "Avenue Foch",
+            "Avenue Lamoricière",
+            "Avenue de la République",
+            "Avenue Daumesnil"
+          ],
+          "a": 1,
+          "x": "L'avenue Lamoricière, dans le 12e arrondissement, porte le nom d'une figure de la colonisation de l'Algérie."
+        },
+        {
+          "t": "vf",
+          "q": "Le changement de nom de l'avenue est déjà voté : le maire proposera seulement une plaque.",
+          "a": false,
+          "x": "Selon 20 Minutes, Emmanuel Grégoire proposera prochainement le changement au Conseil de Paris : il doit encore être voté."
+        },
+        {
+          "t": "input",
+          "q": "Combien d'années après la mort de Malik Oussekine (1986) Paris lui rend-elle cet hommage ?",
+          "a": [
+            "40",
+            "quarante",
+            "40 ans",
+            "quarante ans"
+          ],
+          "x": "Il a été tué dans la nuit du 5 au 6 décembre 1986, soit quarante ans jour pour jour avant l'annonce."
+        },
+        {
+          "t": "qcm",
+          "q": "Quel virus l'OMS cite-t-elle dans son alerte sur la RDC ?",
+          "c": [
+            "Ebola Zaïre",
+            "Ebola Bundibugyo",
+            "Marburg",
+            "Mpox"
+          ],
+          "a": 1,
+          "x": "Le patron de l'OMS parle du virus Ebola Bundibugyo."
+        },
+        {
+          "t": "vf",
+          "q": "Selon Le Monde, plus de 95 % des nouveaux cas d'Ebola sont signalés dans l'épicentre de l'épidémie, qui comprend le Nord-Kivu.",
+          "a": true,
+          "x": "Le Monde parle de l'épicentre de l'épidémie (Ituri, Haut-Uele, Nord-Kivu) où plus de 95 % des nouveaux cas sont signalés."
+        },
+        {
+          "t": "write",
+          "q": "🎯 Titre",
+          "src": "Dépêche :\n\nDimanche 6 décembre, l'OMS a averti que, si la violence ne cesse pas immédiatement en République démocratique du Congo, il deviendra presque impossible de contenir le virus Ebola Bundibugyo. Les affrontements armés perturbent la réponse dans l'Est du pays.\n\nRédige un **titre** de 70 signes maximum, au présent.",
+          "max": 70,
+          "model": "RDC : l'OMS juge presque impossible de contenir Ebola",
+          "crit": [
+            "Le fait (l'OMS alerte) attribué à l'OMS",
+            "Le sujet : Ebola en RDC et la violence",
+            "Verbe au présent",
+            "70 signes maximum"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
-    { "at": "11:00", "stories": [10, 11, 12] }
+    { "at": "11:00", "stories": [10, 11, 12] },
+    { "at": "14:00", "stories": [13, 14] }
   ],
   "shorts": [
     {
