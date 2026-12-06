@@ -1,4 +1,4 @@
-/* Scoop — édition du 2026-12-06 */
+/* Scoop — édition du 2026-12-06 (mise à jour de secours sans IA) */
 window.SCOOP_DAYS = window.SCOOP_DAYS || {};
 window.SCOOP_DAYS['2026-12-06'] = {
   "date": "2026-12-06",
@@ -67,19 +67,34 @@ window.SCOOP_DAYS['2026-12-06'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/05/le-soldat-nidal-hasan-a-ete-fusille-par-un-peloton-militaire-au-texas-une-premiere-pour-l-armee-americaine-depuis-le-precedent-desastreux-de-1945_6818516_3211.html", titre: 'Le soldat Nidal Hasan a été fusillé par un peloton militaire au Texas, une première pour l’armée américaine depuis le précédent désastreux de 1945', extrait: 'L’auteur de l’attaque djihadiste meurtrière de Fort Hood, en 2009, a été exécuté par un peloton militaire, samedi. L’armée n’y avait plus eu recours depuis la mise à mort calamiteuse d’un déserteur en France, à la fin de la seconde guerre m...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/05/le-soldat-nidal-hasan-a-ete-fusille-par-un-peloton-militaire-au-texas-une-premiere-pour-l-armee-americaine-depuis-le-precedent-desastreux-de-1945_6818516_3211.html",
+          "titre": "Le soldat Nidal Hasan a été fusillé par un peloton militaire au Texas, une première pour l’armée américaine depuis le précédent désastreux de 1945",
+          "extrait": "L’auteur de l’attaque djihadiste meurtrière de Fort Hood, en 2009, a été exécuté par un peloton militaire, samedi. L’armée n’y avait plus eu recours depuis la mise à mort calamiteuse d’un déserteur en France, à la fin de la seconde guerre m..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/usa/auteur-d-un-attentat-mortel-contre-des-soldats-americains-en-2009-nidal-hasan-a-ete-fusille-au-texas-par-l-armee-americaine_8316528.html#xtor=RSS-3-[lestitres]", titre: 'Auteur d\'un attentat mortel contre des soldats américains en 2009, Nidal Hasan a été fusillé au Texas par l\'armée américaine', extrait: 'Le ministre de la Défense avait proposé que cette exécution, la première réalisée par l\'armée américaine depuis 1961, soit retransmise en direct. Après avoir initialement soutenu cette idée, le président Donald Trump y avait renoncé face au...' },
+          "url": "https://www.franceinfo.fr/monde/usa/auteur-d-un-attentat-mortel-contre-des-soldats-americains-en-2009-nidal-hasan-a-ete-fusille-au-texas-par-l-armee-americaine_8316528.html#xtor=RSS-3-[lestitres]",
+          "titre": "Auteur d'un attentat mortel contre des soldats américains en 2009, Nidal Hasan a été fusillé au Texas par l'armée américaine",
+          "extrait": "Le ministre de la Défense avait proposé que cette exécution, la première réalisée par l'armée américaine depuis 1961, soit retransmise en direct. Après avoir initialement soutenu cette idée, le président Donald Trump y avait renoncé face au..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261205-%C3%A9tats-unis-un-peloton-d-ex%C3%A9cution-de-l-arm%C3%A9e-a-fusill%C3%A9-l-auteur-de-la-tuerie-de-la-base-de-fort-hood", titre: 'États-Unis: l\'auteur de la tuerie de la base de Fort Hood a été exécuté par un peloton de l\'armée, une première depuis 1945', extrait: 'L\'auteur d\'un attentat mortel contre des soldats étatsuniens sur une base militaire du Texas en 2009 a été exécuté samedi 5 décembre par fusillade d\'un peloton d\'exécution, une première pour l\'armée étatsunienne depuis 1945. L\'homme a été e...' },
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261205-%C3%A9tats-unis-un-peloton-d-ex%C3%A9cution-de-l-arm%C3%A9e-a-fusill%C3%A9-l-auteur-de-la-tuerie-de-la-base-de-fort-hood",
+          "titre": "États-Unis: l'auteur de la tuerie de la base de Fort Hood a été exécuté par un peloton de l'armée, une première depuis 1945",
+          "extrait": "L'auteur d'un attentat mortel contre des soldats étatsuniens sur une base militaire du Texas en 2009 a été exécuté samedi 5 décembre par fusillade d'un peloton d'exécution, une première pour l'armée étatsunienne depuis 1945. L'homme a été e..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss", titre: 'US military executes Fort Hood attacker by firing squad', extrait: 'The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.' },
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "titre": "US military executes Fort Hood attacker by firing squad",
+          "extrait": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/amerique/etats-unis-nidal-hassan-sera-fusille-samedi-une-premiere-execution-de-ce-type-dans-le-pays-depuis-la-seconde-guerre-mondiale-20261203_GGLVL5FDGJF35HPPFQAMQCQEZE/", titre: 'Avec l’exécution de Nidal Hasan, l’armée américaine renoue avec la peine capitale', extrait: 'L’ancien psychiatre de l’armée de terre a été fusillé samedi à Fort Hood, au Texas. Condamné à mort par un jury militaire, il avait été reconnu coupable d’avoir tué 13 personnes en 2009 sur une base de l’armée pour protester contre les inte...' }
+          "url": "https://www.liberation.fr/international/amerique/etats-unis-nidal-hassan-sera-fusille-samedi-une-premiere-execution-de-ce-type-dans-le-pays-depuis-la-seconde-guerre-mondiale-20261203_GGLVL5FDGJF35HPPFQAMQCQEZE/",
+          "titre": "Avec l’exécution de Nidal Hasan, l’armée américaine renoue avec la peine capitale",
+          "extrait": "L’ancien psychiatre de l’armée de terre a été fusillé samedi à Fort Hood, au Texas. Condamné à mort par un jury militaire, il avait été reconnu coupable d’avoir tué 13 personnes en 2009 sur une base de l’armée pour protester contre les inte..."
+        }
       ]
     },
     {
@@ -91,19 +106,34 @@ window.SCOOP_DAYS['2026-12-06'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html", titre: 'Présidentielle 2027 : Au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen', extrait: 'Dans le fief d’Edouard Philippe, affaibli dans les sondages, le leader « insoumis » a concentré ses attaques sur le maire de Cannes. Se posant en défenseur des acquis sociaux contre la « droite Milei », il a appelé, pour la première fois, à...' },
+          "url": "https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html",
+          "titre": "Présidentielle 2027 : Au Havre, Jean-Luc Mélenchon s’attaque à l’ultralibéralisme du duo David Lisnard-Marine Le Pen",
+          "extrait": "Dans le fief d’Edouard Philippe, affaibli dans les sondages, le leader « insoumis » a concentré ses attaques sur le maire de Cannes. Se posant en défenseur des acquis sociaux contre la « droite Milei », il a appelé, pour la première fois, à..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/elections/il-faut-s-ouvrir-sans-se-denaturer-au-havre-les-partisans-de-jean-luc-melenchon-esperent-que-le-ralliement-s-imposera-largement-a-gauche-avant-la-presidentielle_8316252.html#xtor=RSS-3-[lestitres]", titre: '"Il faut s\'ouvrir sans se dénaturer" : au Havre, les partisans de Jean-Luc Mélenchon espèrent que le ralliement s\'imposera largement à gauche avant la présidentielle', extrait: 'Après avoir reçu le soutien des députés communistes et du parti Génération.s, La France insoumise a conclu un protocole d\'accord avec Les Ecologistes. De premiers mouvements qui en appellent d\'autres d\'ici au premier tour, veulent croire le...' },
+          "url": "https://www.franceinfo.fr/elections/il-faut-s-ouvrir-sans-se-denaturer-au-havre-les-partisans-de-jean-luc-melenchon-esperent-que-le-ralliement-s-imposera-largement-a-gauche-avant-la-presidentielle_8316252.html#xtor=RSS-3-[lestitres]",
+          "titre": "\"Il faut s'ouvrir sans se dénaturer\" : au Havre, les partisans de Jean-Luc Mélenchon espèrent que le ralliement s'imposera largement à gauche avant la présidentielle",
+          "extrait": "Après avoir reçu le soutien des députés communistes et du parti Génération.s, La France insoumise a conclu un protocole d'accord avec Les Ecologistes. De premiers mouvements qui en appellent d'autres d'ici au premier tour, veulent croire le..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261205-pr%C3%A9sidentielle-2027-au-havre-jean-luc-m%C3%A9lenchon-appelle-%C3%A0-%C3%A9largir-sa-base-%C3%A9lectorale", titre: 'Présidentielle 2027 : au Havre, Jean-Luc Mélenchon appelle à "élargir" sa base électorale', extrait: 'Lors d\'un meeting au Havre samedi, le leader de la France insoumise et candidat à l\'élection présidentielle, a appelé à élargir la base électorale du parti pour s\'assurer une place au second tour, alors que David Lisnard le talonne dans les...' },
+          "url": "https://www.france24.com/fr/europe/20261205-pr%C3%A9sidentielle-2027-au-havre-jean-luc-m%C3%A9lenchon-appelle-%C3%A0-%C3%A9largir-sa-base-%C3%A9lectorale",
+          "titre": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon appelle à \"élargir\" sa base électorale",
+          "extrait": "Lors d'un meeting au Havre samedi, le leader de la France insoumise et candidat à l'élection présidentielle, a appelé à élargir la base électorale du parti pour s'assurer une place au second tour, alors que David Lisnard le talonne dans les..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261205-pr%C3%A9sidentielle-en-france-en-meeting-au-havre-jean-luc-m%C3%A9lenchon-s-attaque-aux-pol%C3%A9miques-et-%C3%A0-david-lisnard", titre: 'Présidentielle en France: en meeting au Havre, Jean-Luc Mélenchon s\'attaque aux polémiques et à David Lisnard', extrait: 'En meeting samedi 5 décembre au Havre, le candidat des Insoumis Jean-Luc Mélenchon a balayé les polémiques du moment et s\'est attaqué pour la première fois à David Lisnard, candidat de la droite en pleine ascension dans les sondages. Il a c...' },
+          "url": "https://www.rfi.fr/fr/france/20261205-pr%C3%A9sidentielle-en-france-en-meeting-au-havre-jean-luc-m%C3%A9lenchon-s-attaque-aux-pol%C3%A9miques-et-%C3%A0-david-lisnard",
+          "titre": "Présidentielle en France: en meeting au Havre, Jean-Luc Mélenchon s'attaque aux polémiques et à David Lisnard",
+          "extrait": "En meeting samedi 5 décembre au Havre, le candidat des Insoumis Jean-Luc Mélenchon a balayé les polémiques du moment et s'est attaqué pour la première fois à David Lisnard, candidat de la droite en pleine ascension dans les sondages. Il a c..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/politique/elections/presidentielle-au-havre-jean-luc-melenchon-denonce-un-alignement-entre-marine-le-pen-et-david-lisnard-20261205_XAT7BNYGFZBQ3K5JJOEW5AMCC4/", titre: 'Présidentielle : au Havre, Jean-Luc Mélenchon dénonce «un alignement entre Marine Le Pen et David Lisnard»', extrait: 'Alors que son meeting dans la cité portuaire ce samedi 5 décembre avait initialement pour objectif d’étriller son maire Edouard Philippe, le leader insoumis a finalement concentré ses attaques sur l’édile de Cannes.' }
+          "url": "https://www.liberation.fr/politique/elections/presidentielle-au-havre-jean-luc-melenchon-denonce-un-alignement-entre-marine-le-pen-et-david-lisnard-20261205_XAT7BNYGFZBQ3K5JJOEW5AMCC4/",
+          "titre": "Présidentielle : au Havre, Jean-Luc Mélenchon dénonce «un alignement entre Marine Le Pen et David Lisnard»",
+          "extrait": "Alors que son meeting dans la cité portuaire ce samedi 5 décembre avait initialement pour objectif d’étriller son maire Edouard Philippe, le leader insoumis a finalement concentré ses attaques sur l’édile de Cannes."
+        }
       ]
     },
     {
@@ -115,19 +145,34 @@ window.SCOOP_DAYS['2026-12-06'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/06/canon-francais-a-vannes-une-journee-sous-tension-mais-sans-incident-grave-pour-3-000-convives-un-millier-de-manifestants-et-650-policiers_6818770_823448.html", titre: 'Canon français : à Vannes, une journée sous tension mais sans incident grave pour 3 000 convives, un millier de manifestants et 650 policiers', extrait: 'Après les affrontements observés à Biarritz une semaine plus tôt, un important dispositif a été déployé dans la préfecture du Morbihan, samedi, où s’est tenu un banquet accusé d’être un « cheval de Troie » de l’extrême droite par 26 organis...' },
+          "url": "https://www.lemonde.fr/politique/article/2026/12/06/canon-francais-a-vannes-une-journee-sous-tension-mais-sans-incident-grave-pour-3-000-convives-un-millier-de-manifestants-et-650-policiers_6818770_823448.html",
+          "titre": "Canon français : à Vannes, une journée sous tension mais sans incident grave pour 3 000 convives, un millier de manifestants et 650 policiers",
+          "extrait": "Après les affrontements observés à Biarritz une semaine plus tôt, un important dispositif a été déployé dans la préfecture du Morbihan, samedi, où s’est tenu un banquet accusé d’être un « cheval de Troie » de l’extrême droite par 26 organis..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/societe/le-canon-francais/reportage-on-a-montre-qu-on-savait-faire-la-fete-en-bretagne-les-opposants-au-canon-francais-ont-manifeste-dans-le-calme-a-vannes_8316375.html#xtor=RSS-3-[lestitres]", titre: '"On a montré qu\'on savait faire la fête en Bretagne" : les opposants au Canon français ont manifesté dans le calme à Vannes', extrait: 'Une "fête des solidarités" était organisée par des partis de gauche, des syndicats et des associations pour dénoncer la tenue du banquet, dont le milliardaire ultraconservateur Pierre-Édouard Stérin est actionnaire, et à qui ils reprochent ...' },
+          "url": "https://www.franceinfo.fr/societe/le-canon-francais/reportage-on-a-montre-qu-on-savait-faire-la-fete-en-bretagne-les-opposants-au-canon-francais-ont-manifeste-dans-le-calme-a-vannes_8316375.html#xtor=RSS-3-[lestitres]",
+          "titre": "\"On a montré qu'on savait faire la fête en Bretagne\" : les opposants au Canon français ont manifesté dans le calme à Vannes",
+          "extrait": "Une \"fête des solidarités\" était organisée par des partis de gauche, des syndicats et des associations pour dénoncer la tenue du banquet, dont le milliardaire ultraconservateur Pierre-Édouard Stérin est actionnaire, et à qui ils reprochent ..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/societe/4268072-20261205-canon-francais-vannes-banquet-acheve-opposants-dispersent-calme?at_medium=display&at_campaign=149", titre: 'Canon français : À Vannes, le banquet s’achève, ses opposants se dispersent dans le calme', extrait: 'Alors que les autorités craignaient des violences comme à Biarritz une semaine plus tôt, la manifestation contre la tenue du banquet qualifié d’extrême droite s’est achevée dans le calme' },
+          "url": "https://www.20minutes.fr/societe/4268072-20261205-canon-francais-vannes-banquet-acheve-opposants-dispersent-calme?at_medium=display&at_campaign=149",
+          "titre": "Canon français : À Vannes, le banquet s’achève, ses opposants se dispersent dans le calme",
+          "extrait": "Alors que les autorités craignaient des violences comme à Biarritz une semaine plus tôt, la manifestation contre la tenue du banquet qualifié d’extrême droite s’est achevée dans le calme"
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/societe/mobilisation-contre-le-canon-francais-a-vannes-on-est-la-parce-quon-ne-veut-pas-que-ce-genre-de-propos-violents-se-banalisent-20261205_4FNHPRD3WNHC3EQ2ZWDAWHVNHQ/", titre: 'Mobilisation contre le Canon français à Vannes : «On veut pas de fachos dans la culture bretonne»', extrait: 'Lors d’une journée sous haute surveillance, plus de 1000 contrôles de police ont été réalisés auprès des manifestants opposés à la tenue du banquet organisé par une entreprise où a investi le milliardaire d’extrême droite Pierre-Edouard Sté...' },
+          "url": "https://www.liberation.fr/societe/mobilisation-contre-le-canon-francais-a-vannes-on-est-la-parce-quon-ne-veut-pas-que-ce-genre-de-propos-violents-se-banalisent-20261205_4FNHPRD3WNHC3EQ2ZWDAWHVNHQ/",
+          "titre": "Mobilisation contre le Canon français à Vannes : «On veut pas de fachos dans la culture bretonne»",
+          "extrait": "Lors d’une journée sous haute surveillance, plus de 1000 contrôles de police ont été réalisés auprès des manifestants opposés à la tenue du banquet organisé par une entreprise où a investi le milliardaire d’extrême droite Pierre-Edouard Sté..."
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/france/051226/vannes-le-contre-canon-francais-goute-aux-gaz-lacrymogenes", titre: 'À Vannes, le contre-Canon français goûte aux gaz lacrymogènes', extrait: 'Un millier de manifestants se sont réunis dans la préfecture du Morbihan, samedi 5 décembre, contre le Canon français, banquet cofinancé par le milliardaire d’extrême droite Pierre-Édouard Stérin. Leur contre-rassemblement, qui se voulait f...' }
+          "url": "https://www.mediapart.fr/journal/france/051226/vannes-le-contre-canon-francais-goute-aux-gaz-lacrymogenes",
+          "titre": "À Vannes, le contre-Canon français goûte aux gaz lacrymogènes",
+          "extrait": "Un millier de manifestants se sont réunis dans la préfecture du Morbihan, samedi 5 décembre, contre le Canon français, banquet cofinancé par le milliardaire d’extrême droite Pierre-Édouard Stérin. Leur contre-rassemblement, qui se voulait f..."
+        }
       ]
     },
     {
@@ -139,19 +184,34 @@ window.SCOOP_DAYS['2026-12-06'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/video/2026/12/05/guerre-en-ukraine-les-images-des-nouvelles-frappes-russes-qui-ont-fait-au-moins-huit-morts-dans-le-pays_6818576_3210.html", titre: 'Les images des frappes russes qui ont fait au moins huit morts en Ukraine', extrait: 'Une attaque russe « de grande envergure » a fait huit morts à Kiev, Kaniv et Zaporijia, selon Volodymyr Zelensky.' },
+          "url": "https://www.lemonde.fr/international/video/2026/12/05/guerre-en-ukraine-les-images-des-nouvelles-frappes-russes-qui-ont-fait-au-moins-huit-morts-dans-le-pays_6818576_3210.html",
+          "titre": "Les images des frappes russes qui ont fait au moins huit morts en Ukraine",
+          "extrait": "Une attaque russe « de grande envergure » a fait huit morts à Kiev, Kaniv et Zaporijia, selon Volodymyr Zelensky."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-font-au-moins-huit-morts-en-ukraine_8316234.html#xtor=RSS-3-[lestitres]", titre: 'Des frappes russes font au moins huit morts en Ukraine', extrait: 'Le président ukrainien Volodymyr Zelensky a évoqué des frappes effectuées à l\'aide de drones et de missiles qui ont visé plusieurs régions d\'Ukraine.' },
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-font-au-moins-huit-morts-en-ukraine_8316234.html#xtor=RSS-3-[lestitres]",
+          "titre": "Des frappes russes font au moins huit morts en Ukraine",
+          "extrait": "Le président ukrainien Volodymyr Zelensky a évoqué des frappes effectuées à l'aide de drones et de missiles qui ont visé plusieurs régions d'Ukraine."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/europe/des-frappes-russes-font-au-moins-douze-morts-en-ukraine-20261205_7QSI4MPXRNHVDL3YDKXQNWTTF4/", titre: 'Des frappes russes font au moins douze morts en Ukraine', extrait: 'Les attaques ont touché plusieurs régions, notamment Kyiv et la centrale hydroélectrique de Kaniv. A Zaporijia, un drone russe a frappé la foule rassemblée autour du sapin de Noël, faisant cinq blessés.' },
+          "url": "https://www.liberation.fr/international/europe/des-frappes-russes-font-au-moins-douze-morts-en-ukraine-20261205_7QSI4MPXRNHVDL3YDKXQNWTTF4/",
+          "titre": "Des frappes russes font au moins douze morts en Ukraine",
+          "extrait": "Les attaques ont touché plusieurs régions, notamment Kyiv et la centrale hydroélectrique de Kaniv. A Zaporijia, un drone russe a frappé la foule rassemblée autour du sapin de Noël, faisant cinq blessés."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/05/selon-lue-les-dernieres-frappes-russes-en-ukraine-pourraient-etre-des-crimes-de-guerre", titre: 'Selon l\'UE, les dernières frappes russes en Ukraine pourraient être des crimes de guerre', extrait: 'La Russie a intensifié ses attaques aériennes contre l\'Ukraine à l\'approche de l\'hiver, visant à plusieurs reprises le réseau énergétique, les ponts et d\'autres infrastructures du pays.' },
+          "url": "https://fr.euronews.com/2026/12/05/selon-lue-les-dernieres-frappes-russes-en-ukraine-pourraient-etre-des-crimes-de-guerre",
+          "titre": "Selon l'UE, les dernières frappes russes en Ukraine pourraient être des crimes de guerre",
+          "extrait": "La Russie a intensifié ses attaques aériennes contre l'Ukraine à l'approche de l'hiver, visant à plusieurs reprises le réseau énergétique, les ponts et d'autres infrastructures du pays."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/monde/ukraine/4268074-20261205-guerre-ukraine-europe-accuse-russie-crimes-guerre-treve-localisee-autour-centrale-nucleaire?at_medium=display&at_campaign=149", titre: 'Guerre en Ukraine : L’Europe accuse la Russie de crimes de guerre, une trêve localisée autour d’une centrale nucléaire', extrait: '« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce samedi, une trêve a été décrétée à Zaporijia, l’Europe accuse la Russie de crimes de guerre et la France divise par deux le nombre de visas touristiques pour les Russe...' }
+          "url": "https://www.20minutes.fr/monde/ukraine/4268074-20261205-guerre-ukraine-europe-accuse-russie-crimes-guerre-treve-localisee-autour-centrale-nucleaire?at_medium=display&at_campaign=149",
+          "titre": "Guerre en Ukraine : L’Europe accuse la Russie de crimes de guerre, une trêve localisée autour d’une centrale nucléaire",
+          "extrait": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce samedi, une trêve a été décrétée à Zaporijia, l’Europe accuse la Russie de crimes de guerre et la France divise par deux le nombre de visas touristiques pour les Russe..."
+        }
       ]
     },
     {
@@ -163,16 +223,28 @@ window.SCOOP_DAYS['2026-12-06'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html", titre: 'Les informations sur la guerre en Ukraine, du 29 novembre au 5 décembre.', extrait: 'En visite en Estonie, le ministre des affaires étrangères français, Jean-Noël Barrot, a annoncé, samedi, que le nombre de visas de touristes délivrés par la France aux ressortissants russes va baisser de 50 % en 2027 par rapport à 2025.' },
+          "url": "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-les-dernieres-informations_6816226_3210.html",
+          "titre": "Les informations sur la guerre en Ukraine, du 29 novembre au 5 décembre.",
+          "extrait": "En visite en Estonie, le ministre des affaires étrangères français, Jean-Noël Barrot, a annoncé, samedi, que le nombre de visas de touristes délivrés par la France aux ressortissants russes va baisser de 50 % en 2027 par rapport à 2025."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss", titre: 'France to slash Russian tourist visas by half in 2027', extrait: 'Russian diplomats will also have to obtain French approval to travel from France to other Schengen countries.' },
+          "url": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
+          "titre": "France to slash Russian tourist visas by half in 2027",
+          "extrait": "Russian diplomats will also have to obtain French approval to travel from France to other Schengen countries."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/monde/ukraine/4268074-20261205-guerre-ukraine-europe-accuse-russie-crimes-guerre-treve-localisee-autour-centrale-nucleaire?at_medium=display&at_campaign=149", titre: 'Guerre en Ukraine : L’Europe accuse la Russie de crimes de guerre, une trêve localisée autour d’une centrale nucléaire', extrait: '« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce samedi, une trêve a été décrétée à Zaporijia, l’Europe accuse la Russie de crimes de guerre et la France divise par deux le nombre de visas touristiques pour les Russe...' },
+          "url": "https://www.20minutes.fr/monde/ukraine/4268074-20261205-guerre-ukraine-europe-accuse-russie-crimes-guerre-treve-localisee-autour-centrale-nucleaire?at_medium=display&at_campaign=149",
+          "titre": "Guerre en Ukraine : L’Europe accuse la Russie de crimes de guerre, une trêve localisée autour d’une centrale nucléaire",
+          "extrait": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce samedi, une trêve a été décrétée à Zaporijia, l’Europe accuse la Russie de crimes de guerre et la France divise par deux le nombre de visas touristiques pour les Russe..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-menace-russe-la-france-participe-%C3%A0-des-exercices-militaires-en-estonie-sous-mandat-de-l-otan", titre: 'Menace russe : la France participe à des exercices militaires en Estonie sous mandat de l\'Otan', extrait: 'Le chef de la diplomatie française Jean-Noël Barrot s\'est rendu samedi près de Kose, non loin de la capitale de l\'Estonie, pour soutenir les troupes françaises, estoniennes et britanniques qui ont commencé un exercice de quatre jours. Un mi...' }
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-menace-russe-la-france-participe-%C3%A0-des-exercices-militaires-en-estonie-sous-mandat-de-l-otan",
+          "titre": "Menace russe : la France participe à des exercices militaires en Estonie sous mandat de l'Otan",
+          "extrait": "Le chef de la diplomatie française Jean-Noël Barrot s'est rendu samedi près de Kose, non loin de la capitale de l'Estonie, pour soutenir les troupes françaises, estoniennes et britanniques qui ont commencé un exercice de quatre jours. Un mi..."
+        }
       ]
     },
     {
@@ -184,13 +256,22 @@ window.SCOOP_DAYS['2026-12-06'] = {
       "sources": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss", titre: 'Three foreigners among eight killed in militant attack on Pakistan mine', extrait: 'Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.' },
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "titre": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "extrait": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html", titre: 'Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan', extrait: 'Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.' },
+          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+          "titre": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+          "extrait": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed."
+        },
         {
           "name": "France 24 English",
-          "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage", titre: 'At least five killed in Pakistan mine attack, dozens still held hostage', extrait: 'A hostage situation is underway after an attack on a mining facility in Pakistan\'s southwestern Balochistan province by regional separatists. Several people were killed and around two dozen more Pakistani and foreign nationals have been tak...' }
+          "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
+          "titre": "At least five killed in Pakistan mine attack, dozens still held hostage",
+          "extrait": "A hostage situation is underway after an attack on a mining facility in Pakistan's southwestern Balochistan province by regional separatists. Several people were killed and around two dozen more Pakistani and foreign nationals have been tak..."
+        }
       ]
     },
     {
@@ -202,7 +283,10 @@ window.SCOOP_DAYS['2026-12-06'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/06/andreas-malm-expulse-la-justice-rejette-la-demande-de-l-universitaire-suedois-de-revenir-en-france_6818662_3224.html", titre: 'Andreas Malm expulsé : la justice rejette la demande de l’universitaire suédois de revenir en France', extrait: 'Le militant écologiste et propalestinien controversé, notamment pour ses propos sur les attaques du 7-Octobre en Israël, a été expulsé vendredi vers la Suède. Il devait rencontrer ses éditeurs dimanche et participer à une rencontre universi...' },
+          "url": "https://www.lemonde.fr/societe/article/2026/12/06/andreas-malm-expulse-la-justice-rejette-la-demande-de-l-universitaire-suedois-de-revenir-en-france_6818662_3224.html",
+          "titre": "Andreas Malm expulsé : la justice rejette la demande de l’universitaire suédois de revenir en France",
+          "extrait": "Le militant écologiste et propalestinien controversé, notamment pour ses propos sur les attaques du 7-Octobre en Israël, a été expulsé vendredi vers la Suède. Il devait rencontrer ses éditeurs dimanche et participer à une rencontre universi..."
+        },
         {
           "name": "AFP (via Le Figaro)",
           "url": "https://www.lefigaro.fr/actualite-france/le-militant-suedois-andreas-malm-voulait-revenir-en-france-sa-demande-rejetee-20261205"
@@ -218,10 +302,16 @@ window.SCOOP_DAYS['2026-12-06'] = {
       "sources": [
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/societe/logement/logement-social-le-gouvernement-propose-de-retirer-du-projet-de-loi-le-droit-de-veto-des-maires-20261205_ZRZNEQLV2BBIXAWW2BWEEZGNBM/", titre: 'Logement social : le gouvernement propose de retirer du projet de loi le droit de veto des maires', extrait: 'Après le rejet parlementaire de sa loi mercredi, le ministre du Logement a exprimé, samedi 5 décembre au «Parisien», son souhait de retirer l’article qui donne aux maires un droit de veto dans l’attribution des logements sociaux.' },
+          "url": "https://www.liberation.fr/societe/logement/logement-social-le-gouvernement-propose-de-retirer-du-projet-de-loi-le-droit-de-veto-des-maires-20261205_ZRZNEQLV2BBIXAWW2BWEEZGNBM/",
+          "titre": "Logement social : le gouvernement propose de retirer du projet de loi le droit de veto des maires",
+          "extrait": "Après le rejet parlementaire de sa loi mercredi, le ministre du Logement a exprimé, samedi 5 décembre au «Parisien», son souhait de retirer l’article qui donne aux maires un droit de veto dans l’attribution des logements sociaux."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/politique/assemblee_nationale/4268073-20261205-logement-social-gouvernement-propose-retirer-projet-loi-droit-veto-maires?at_medium=display&at_campaign=149", titre: 'Logement social : Le gouvernement propose de retirer du projet de loi le droit de veto des maires', extrait: 'Le très controversé article qui doit octroyer aux maires un droit de veto dans l’attribution des logements sociaux devrait être retiré du projet de loi sur le logement en discussion à l’Assemblée nationale' }
+          "url": "https://www.20minutes.fr/politique/assemblee_nationale/4268073-20261205-logement-social-gouvernement-propose-retirer-projet-loi-droit-veto-maires?at_medium=display&at_campaign=149",
+          "titre": "Logement social : Le gouvernement propose de retirer du projet de loi le droit de veto des maires",
+          "extrait": "Le très controversé article qui doit octroyer aux maires un droit de veto dans l’attribution des logements sociaux devrait être retiré du projet de loi sur le logement en discussion à l’Assemblée nationale"
+        }
       ]
     },
     {
@@ -233,10 +323,16 @@ window.SCOOP_DAYS['2026-12-06'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/sante/article/2026/12/06/la-40e-edition-du-telethon-recolte-pres-de-84-millions-d-euros-de-promesses-de-dons-un-montant-similaire-a-l-annee-precedente_6818728_1651302.html", titre: 'La 40ᵉ édition du Téléthon récolte près de 84 millions d’euros de promesses de dons, un montant similaire à l’année précédente', extrait: 'Les donateurs peuvent encore contribuer jusqu’au 11 décembre en appelant le 3637 ou sur le site telethon.fr, pour essayer d’approcher du record établi en 2006 avec 106 millions d’euros récoltés au total.' },
+          "url": "https://www.lemonde.fr/sante/article/2026/12/06/la-40e-edition-du-telethon-recolte-pres-de-84-millions-d-euros-de-promesses-de-dons-un-montant-similaire-a-l-annee-precedente_6818728_1651302.html",
+          "titre": "La 40ᵉ édition du Téléthon récolte près de 84 millions d’euros de promesses de dons, un montant similaire à l’année précédente",
+          "extrait": "Les donateurs peuvent encore contribuer jusqu’au 11 décembre en appelant le 3637 ou sur le site telethon.fr, pour essayer d’approcher du record établi en 2006 avec 106 millions d’euros récoltés au total."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/telethon-83-8-millions-d-euros-de-promesses-de-dons-pour-la-40e-edition-20261206", titre: 'Téléthon : 83,8 millions d\'euros de promesses de dons pour la 40e édition', extrait: 'Les donateurs peuvent encore contribuer jusqu’au 11 décembre en appelant le 3637, ou sur le site telethon.fr.' }
+          "url": "https://www.lefigaro.fr/actualite-france/telethon-83-8-millions-d-euros-de-promesses-de-dons-pour-la-40e-edition-20261206",
+          "titre": "Téléthon : 83,8 millions d'euros de promesses de dons pour la 40e édition",
+          "extrait": "Les donateurs peuvent encore contribuer jusqu’au 11 décembre en appelant le 3637, ou sur le site telethon.fr."
+        }
       ]
     },
     {
@@ -248,13 +344,22 @@ window.SCOOP_DAYS['2026-12-06'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/economie/le-mal-aime-2-le-loup-d-intermarche-fait-son-retour-dans-une-nouvelle-publicite-de-noel_8316516.html#xtor=RSS-3-[lestitres]", titre: '"Le Mal-Aimé 2" : le loup d\'Intermarché fait son retour dans une nouvelle publicité de Noël', extrait: 'Un an après le succès planétaire de son loup, Intermarché lance un deuxième épisode publicitaire dans lequel apparaît un louveteau. Entre produits dérivés et retombées commerciales, l\'enseigne entend prolonger le phénomène qui a cumulé un m...' },
+          "url": "https://www.franceinfo.fr/economie/le-mal-aime-2-le-loup-d-intermarche-fait-son-retour-dans-une-nouvelle-publicite-de-noel_8316516.html#xtor=RSS-3-[lestitres]",
+          "titre": "\"Le Mal-Aimé 2\" : le loup d'Intermarché fait son retour dans une nouvelle publicité de Noël",
+          "extrait": "Un an après le succès planétaire de son loup, Intermarché lance un deuxième épisode publicitaire dans lequel apparaît un louveteau. Entre produits dérivés et retombées commerciales, l'enseigne entend prolonger le phénomène qui a cumulé un m..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/lifestyle/consommation/le-loup-star-de-la-pub-intermarche-revient-dans-la-bergerie-avec-un-louveteau-20261205_2GEP7EC5B5ABVESOB77MRSSQ6M/", titre: 'Le loup star de la pub Intermarché revient dans la bergerie avec un louveteau', extrait: 'Un an après le carton de son spot publicitaire avec un canidé désormais décliné en produits dérivés, l’enseigne de grande distribution a diffusé un deuxième volet ce samedi soir sur France 2.' },
+          "url": "https://www.liberation.fr/lifestyle/consommation/le-loup-star-de-la-pub-intermarche-revient-dans-la-bergerie-avec-un-louveteau-20261205_2GEP7EC5B5ABVESOB77MRSSQ6M/",
+          "titre": "Le loup star de la pub Intermarché revient dans la bergerie avec un louveteau",
+          "extrait": "Un an après le carton de son spot publicitaire avec un canidé désormais décliné en produits dérivés, l’enseigne de grande distribution a diffusé un deuxième volet ce samedi soir sur France 2."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/societe/4268087-20261205-loup-mal-aime-intermarche-fait-retour-nouvelle-publicite-tout-aussi-emouvante?at_medium=display&at_campaign=149", titre: 'VIDEO. Le Loup « mal-aimé » d’Intermarché fait son retour dans une nouvelle publicité… tout aussi émouvante', extrait: 'Le loup d’Intermarché qui avait ému le monde entier en 2025 revient dans un second opus diffusé ce samedi soir sur France Télévisions' }
+          "url": "https://www.20minutes.fr/societe/4268087-20261205-loup-mal-aime-intermarche-fait-retour-nouvelle-publicite-tout-aussi-emouvante?at_medium=display&at_campaign=149",
+          "titre": "VIDEO. Le Loup « mal-aimé » d’Intermarché fait son retour dans une nouvelle publicité… tout aussi émouvante",
+          "extrait": "Le loup d’Intermarché qui avait ému le monde entier en 2025 revient dans un second opus diffusé ce samedi soir sur France Télévisions"
+        }
       ]
     },
     {
@@ -407,6 +512,62 @@ window.SCOOP_DAYS['2026-12-06'] = {
           "url": "https://www.letemps.ch/monde/afrique/en-rdc-la-violence-rend-presque-impossible-la-lutte-contre-ebola-alerte-l-oms",
           "titre": "En RDC, la violence rend «presque impossible» la lutte contre Ebola, alerte l’OMS",
           "extrait": "L’Organisation mondiale de la santé a appelé dimanche à la fin des affrontements en République démocratique du Congo, dénonçant notamment «les attaques ciblées contre les agents de santé»."
+        }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Formule 1 : Max Verstappen remporte le dernier Grand Prix de la saison à Abou Dabi, déception pour Isack Hadjar",
+      "text": "Le Monde : « Le Néerlandais de l’écurie Red Bull s’est imposé dimanche, devant l’Australien Oscar Piastri. » franceinfo : « Parti en quatrième position, le Néerlandais a gagné son duel avec Kimi Antonelli, dimanche, avant de prendre la tête dans l'avant-dernier tour. » Information également rapportée par AFP (via Le Figaro), Ouest-France.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/06/formule-1-max-verstappen-remporte-le-dernier-grand-prix-de-la-saison-a-abou-dabi-deception-pour-isack-hadjar_6818829_3242.html", titre: 'Formule 1 : Max Verstappen remporte le dernier Grand Prix de la saison à Abou Dabi, déception pour Isack Hadjar', extrait: 'Le Néerlandais de l’écurie Red Bull s’est imposé dimanche, devant l’Australien Oscar Piastri. Parti en pole position pour la première fois de sa carrière, le Français Isack Hadjar s’est fait doubler dès le premier virage et a terminé la cou...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sports/auto-moto/formule-1/max-verstappen-remporte-le-dernier-grand-prix-de-la-saison-de-formule-1-a-abu-dhabi_8317176.html#xtor=RSS-3-[lestitres]", titre: 'Max Verstappen remporte le dernier Grand Prix de la saison de Formule 1 à Abu Dhabi', extrait: 'Parti en quatrième position, le Néerlandais a gagné son duel avec Kimi Antonelli, dimanche, avant de prendre la tête dans l\'avant-dernier tour.' },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/sports/formule-1/formule-1-formidable-remontee-de-max-verstappen-qui-finit-la-saison-en-beaute-20261206"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/sport/formule-1/isack-hadjar/f1-cest-une-journee-un-peu-catastrophique-la-deception-disack-hadjar-8e-du-grand-prix-dabou-dabi-malgre-sa-pole-position-f7357d2e-f18d-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'F1. « C’est une journée un peu catastrophique » : la déception d’Isack Hadjar, 8e du Grand Prix d’Abou Dabi malgré sa pole position', extrait: 'Huitième à l’arrivée du Grand Prix d’Abou Dabi, dont il s’était élancé en tête ce dimanche 6 décembre 2026, Isack Hadjar (Red Bull) avait du mal à cacher sa frustration lors de son passage en zone mixte. Le Parisien a parlé d’« une journée ...' }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Présidentielle 2027 : s'il est élu, Raphaël Glucksmann fera voter l'instauration de la proportionnelle avant de dissoudre l'Assemblée",
+      "text": "franceinfo : « Le candidat Place publique-Parti socialiste tient à la Villette, dans le 19e arrondissement parisien, son premier grand meeting de campagne. » Libération : « Devant au moins 8 000 personnes réunies à Paris, le candidat social-démocrate a annoncé son intention de changer le mode de scrutin avant de convoquer de nouvelles élections législatives. » Information également rapportée par Euronews.",
+      "why": "",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-[lestitres]", titre: 'Présidentielle 2027 : s\'il est élu, Raphaël Glucksmann fera voter l\'instauration de la proportionnelle avant de dissoudre l\'Assemblée', extrait: 'Le candidat Place publique-Parti socialiste tient à la Villette, dans le 19e arrondissement parisien, son premier grand meeting de campagne.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/elections/raphael-glucksmann-en-meeting-jinstaurerai-la-proportionnelle-avant-toutes-elections-legislatives-20261206_ORRA6T3TBFBZNABGK2TDLIBCNE/", titre: 'Raphaël Glucksmann en meeting : «J’instaurerai la proportionnelle avant toute élection législative»', extrait: 'Devant au moins 8 000 personnes réunies à Paris, le candidat social-démocrate a annoncé son intention de changer le mode de scrutin avant de convoquer de nouvelles élections législatives.' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/06/presidentielle-2027-raphael-glucksmann-joue-gros-pour-son-premier-grand-meeting", titre: 'Présidentielle 2027 : Raphaël Glucksmann joue gros pour son premier grand meeting', extrait: 'Crédité de 10 à 12 % des intentions de vote, le candidat PS-Place publique espère relancer une campagne qui peine à décoller.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Portés par Léon Marchand et Maxime Grousset, les nageurs français décrochent le bronze sur 4x100 mètres 4 nages lors des Mondiaux de natation",
+      "text": "franceinfo : « La délégation française repart de Chine avec six médailles, dont quatre en or, une en argent et donc une en bronze. » France 24 : « Les Bleus ont conclu les mondiaux de natation en petit bassin par une médaille de bronze, dimanche à Pékin, grâce au relais masculin du 4x100 m quatre nages. » Information également rapportée par AFP (via Le Figaro).",
+      "why": "",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/emmenes-par-leon-marchand-les-nageurs-francais-decrochent-le-bronze-sur-4x100-metres-4-nages-lors-des-mondiaux-de-natation_8316996.html#xtor=RSS-3-[lestitres]", titre: 'Portés par Léon Marchand et Maxime Grousset, les nageurs français décrochent le bronze sur 4x100 mètres 4 nages lors des Mondiaux de natation', extrait: 'La délégation française repart de Chine avec six médailles, dont quatre en or, une en argent et donc une en bronze.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/sports/20261206-mondiaux-natation-petit-bassin-l%C3%A9on-marchand-termine-beaut%C3%A9-relais-fran%C3%A7ais-bronze", titre: 'Mondiaux en petit bassin : Léon Marchand termine en beauté, le relais français en bronze', extrait: 'Les Bleus ont conclu les mondiaux de natation en petit bassin par une médaille de bronze, dimanche à Pékin, grâce au relais masculin du 4x100 m quatre nages. Emmenés par Léon Marchand, auteur de quatre records du monde durant la compétition...' },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/sports/autres-sports/mondiaux-de-natation-en-petit-bassin-c-etait-terminator-le-dtn-dithyrambique-au-sujet-de-leon-marchand-20261206"
         }
       ]
     }
@@ -1076,11 +1237,122 @@ window.SCOOP_DAYS['2026-12-06'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 17 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "vf",
+          "q": "Le Monde a publié ce titre : « Formule 1 : Max Verstappen remporte le dernier Grand Prix de la saison à Abou Dabi, déception pour Isack Hadjar »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Formule 1 : Max Verstappen remporte le dernier Grand Prix de la saison à Abou Dabi, déception pour Isack Hadjar » ?",
+          "c": [
+            "Le Monde",
+            "Le Temps (Suisse)",
+            "Libération",
+            "Mediapart"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Monde."
+        },
+        {
+          "t": "vf",
+          "q": "franceinfo a publié ce titre : « Présidentielle 2027 : s'il est élu, Abou Glucksmann fera voter l'instauration de la proportionnelle avant de dissoudre l'Assemblée »",
+          "a": false,
+          "x": "Le titre exact est : « Présidentielle 2027 : s'il est élu, Raphaël Glucksmann fera voter l'instauration de la proportionnelle avant de dissoudre l'Assemblée »"
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par franceinfo : « Portés par Léon _____ et Maxime Grousset, les nageurs français décrochent le bronze sur 4x100 mètres 4 nages lors des Mondiaux de natation »",
+          "a": [
+            "Marchand"
+          ],
+          "x": "Titre exact : « Portés par Léon Marchand et Maxime Grousset, les nageurs français décrochent le bronze sur 4x100 mètres 4 nages lors des Mondiaux de natation »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Portés par Léon Marchand et Maxime Grousset, les nageurs français décrochent le bronze sur 4x100 mètres 4 nages lors des Mondiaux » ?",
+          "c": [
+            "franceinfo",
+            "France 24 English",
+            "Euronews",
+            "Al Jazeera"
+          ],
+          "a": 0,
+          "x": "Titre publié par franceinfo."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Présidentielle 2027 : s'il est élu, Raphaël Glucksmann fera voter l'instauration de la proportionnelle avant de dissoudre l'Assemblée » ?",
+          "c": [
+            "franceinfo",
+            "Le Monde",
+            "20 Minutes",
+            "France 24"
+          ],
+          "a": 0,
+          "x": "Titre publié par franceinfo."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Monde : « Formule 1 : Max Verstappen remporte le dernier Grand Prix de la saison à Abou Dabi, déception pour _____ Hadjar »",
+          "a": [
+            "Isack"
+          ],
+          "x": "Titre exact : « Formule 1 : Max Verstappen remporte le dernier Grand Prix de la saison à Abou Dabi, déception pour Isack Hadjar »"
+        },
+        {
+          "t": "vf",
+          "q": "franceinfo a publié ce titre : « Portés par Léon Marchand et Maxime Grousset, les nageurs français décrochent le bronze sur 4x100 mètres 4 nages lors des Mondiaux de natation »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Formule 1 : Max Verstappen remporte le dernier Grand Prix de la saison à Abou Dabi, déception pour Isack Hadjar\n\nLe Monde : « Le Néerlandais de l’écurie Red Bull s’est imposé dimanche, devant l’Australien Oscar Piastri. » franceinfo : « Parti en quatrième position, le Néerlandais a gagné son duel avec Kimi Antonelli, dimanche, avant de prendre la tête dans l'avant-dernier tour. » Information également rapportée par AFP (via Le Figaro), Ouest-France.",
+          "model": "**Chapô publié par Le Monde :** Le Néerlandais de l’écurie Red Bull s’est imposé dimanche, devant l’Australien Oscar Piastri.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
-    { "at": "11:00", "stories": [10, 11, 12] },
-    { "at": "14:00", "stories": [13, 14] }
+    {
+      "at": "11:00",
+      "stories": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        13,
+        14
+      ]
+    },
+    {
+      "at": "17:00",
+      "stories": [
+        15,
+        16,
+        17
+      ]
+    }
   ],
   "shorts": [
     {
