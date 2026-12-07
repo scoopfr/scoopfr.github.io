@@ -1,324 +1,324 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-06T22:14:31.384Z' }, /*DATA*/{
- "date": "2026-12-06",
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-07T16:39:49.248Z' }, /*DATA*/{
+ "date": "2026-12-07",
  "videos": [
   {
-   "id": "6-uaVQke62g",
+   "id": "xR8BwKH4bwg",
    "source": "TV5MONDE Info",
-   "title": "États-Unis : Nidal Hasan devant le peloton d'exécution",
-   "published": "2026-12-05T19:06:40+00:00",
+   "title": "Israël: tractations pour une large coalition sans Netanyahu",
+   "published": "2026-12-06T18:42:08+00:00",
    "story": 0,
    "curated": true
-  },
-  {
-   "id": "xhG4TqLUHbE",
-   "source": "Le Monde",
-   "title": "Jean-Luc Mélenchon appelle LFI à « élargir sa base électorale »",
-   "published": "2026-12-05T18:09:30+00:00",
-   "story": 1,
-   "curated": true
-  },
-  {
-   "id": "tpAjddLNFcs",
-   "source": "franceinfo",
-   "title": "Hache et couteaux saisis, le banquet géant de Vannes sous surveillance",
-   "published": null,
-   "story": 2,
-   "curated": true
-  },
-  {
-   "id": "UFjz9iIDUVE",
-   "source": "Le Monde",
-   "title": "Des nouvelles frappes russes font au moins huit morts en Ukraine",
-   "published": "2026-12-05T16:21:34+00:00",
-   "story": 3,
-   "curated": true
-  },
-  {
-   "id": "wGr6uM0e998",
-   "source": "franceinfo",
-   "title": "Le militant Andreas Malm arrêté puis expulsé vers la Suède",
-   "published": null,
-   "story": 6,
-   "curated": true
-  },
-  {
-   "id": "rfQ2ANUTxZs",
-   "source": "franceinfo",
-   "title": "Le loup d'Intermarché de retour dans une pub de Noël",
-   "published": "2026-12-06T10:20:58+00:00",
-   "story": 9,
-   "curated": false
-  },
-  {
-   "id": "u4mGFF98ik0",
-   "source": "euronews",
-   "title": "Israël affirme avoir tué le chef militaire du Hamas à Gaza",
-   "published": "2026-12-06T15:12:02+00:00",
-   "story": 10,
-   "curated": false
   },
   {
    "id": "IRtITvkOcUw",
    "source": "LCI",
    "title": "Présidentielle : \"Si je perds, ce sera ma dernière campagne\" - Marine Le Pen",
    "published": "2026-12-05T21:23:39+00:00",
-   "story": 11,
+   "story": 1,
+   "curated": false
+  },
+  {
+   "id": "lgpeLHO1kjo",
+   "source": "Le Parisien",
+   "title": "« Il ferait mieux de se retirer » : au meeting de Glucksmann, Hollande agace",
+   "published": "2026-12-06T18:30:38+00:00",
+   "story": 2,
    "curated": true
   },
   {
-   "id": "lnwTYWoTuME",
-   "source": "RFI",
-   "title": "Malik Oussekine assassiné le 6 décembre 1986",
-   "published": "2026-12-05T19:00:09+00:00",
-   "story": 13,
-   "curated": false
-  },
-  {
-   "id": "bIzcKcwgC9k",
-   "source": "France Inter",
-   "title": "Jordan Bardella, un adolescent “brillant et timide”",
-   "published": "2026-12-06T21:30:01+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ulc0TMVsI84",
-   "source": "France Inter",
-   "title": "André Dussollier sur son rôle dans “Claude” et sa relation à ses parents",
-   "published": "2026-12-06T21:00:29+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "xKi-eY8TRaI",
+   "id": "BXygBW7RZg4",
    "source": "euronews",
-   "title": "Tensions avec la Russie : l'Europe n'a pas l'intention d'isoler Kaliningrad, assure Jean-Noël Barrot",
-   "published": "2026-12-06T20:48:17+00:00",
-   "story": null,
+   "title": "Vincent Bolloré giflé à son arrivée au tribunal pour son procès pour corruption",
+   "published": "2026-12-07T15:24:37+00:00",
+   "story": 3,
    "curated": false
   },
   {
-   "id": "zTM45EnWoSU",
-   "source": "TF1 INFO",
-   "title": "Ils font 10h de route dans la journée pour payer leurs courses moins chères",
-   "published": "2026-12-06T20:03:11+00:00",
-   "story": null,
+   "id": "k7WEW7J7s8o",
+   "source": "France 24",
+   "title": "Gambie, Adama Barrow réélu pour un troisième mandat",
+   "published": "2026-12-07T15:09:15+00:00",
+   "story": 5,
    "curated": false
   },
   {
-   "id": "WvPyWf0FKdk",
+   "id": "JkfNr4mYiVk",
+   "source": "euronews",
+   "title": "Selon l'UE, les dernières frappes russes en Ukraine pourraient être des crimes de guerre",
+   "published": "2026-12-06T08:52:34+00:00",
+   "story": 7,
+   "curated": false
+  },
+  {
+   "id": "7VewYF3fr-I",
    "source": "franceinfo",
-   "title": "Lyon s'illumine avec 27 oeuvres pour la Fête des Lumières",
-   "published": "2026-12-06T20:01:06+00:00",
-   "story": null,
+   "title": "E. Macron inaugure les nouveaux vitraux de la cathédrale Notre-Dame",
+   "published": "2026-12-07T14:01:01+00:00",
+   "story": 11,
    "curated": false
   },
   {
-   "id": "nzmLbafa4hY",
-   "source": "France Inter",
-   "title": "Nathan Devers, “inquiet de l’avenir du judaïsme français”",
-   "published": "2026-12-06T20:00:12+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "MdPLLy9HJjk",
-   "source": "France Inter",
-   "title": "Combien de vrais amis le cerveau peut-il gérer ?",
-   "published": "2026-12-06T19:30:02+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "e4x9YoBzXzE",
-   "source": "France Inter",
-   "title": "Le \"mauvais côté de l'Histoire\" Aketo",
-   "published": "2026-12-06T19:00:33+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "xR8BwKH4bwg",
-   "source": "TV5MONDE Info",
-   "title": "Israël: tractations pour une large coalition sans Netanyahu",
-   "published": "2026-12-06T18:42:08+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "wvGIxCpLjV0",
-   "source": "franceinfo",
-   "title": "Des torrents de boue emportent les voitures aux Açores",
-   "published": "2026-12-06T18:00:43+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "q5jZOi7rSfU",
-   "source": "TF1 INFO",
-   "title": "▶️ Les corps de six Amérindiens sont revenus sur le sol guyanais",
-   "published": "2026-12-06T17:30:09+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "dqRfM0RzRSw",
-   "source": "Le Parisien",
-   "title": "Tour Eiffel : une canalisation rompt, des milliers de foyers sans eau et le RER C coupé",
-   "published": "2026-12-06T17:03:48+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "OJuxzDSsyZ8",
+   "id": "Xc2N5x1g1Wo",
    "source": "Brut",
-   "title": "Le retour de Laylow après 5 ans d'absence",
-   "published": "2026-12-06T17:02:28+00:00",
-   "story": null,
+   "title": "Le tueur en série Francis Heaulme est mort en prison à 67 ans. Il était incarcéré pour 11 homicides.",
+   "published": "2026-12-07T14:52:41+00:00",
+   "story": 14,
    "curated": false
   },
   {
-   "id": "nHp2wluH5dw",
-   "source": "RFI",
-   "title": "Détecter une image ou vidéo IA : les détecteurs les plus fiables du moment",
-   "published": "2026-12-06T17:00:36+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "lWTrCVHpESM",
-   "source": "AFP",
-   "title": "De Hong Kong au Ghana : un sac symbole de l'exil",
-   "published": "2026-12-06T16:48:27+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Hwf5nlJhxXk",
+   "id": "riVWt5UKhV8",
    "source": "France Inter",
-   "title": "Édouard Philippe met en garde sur la politique de la \"tronçonneuse\"",
-   "published": "2026-12-06T16:32:17+00:00",
+   "title": "Dans l'espace, il y a \"16 levers et couchers de soleil\" par jour",
+   "published": "2026-12-07T16:30:32+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "voGpWQn0S58",
-   "source": "TF1 INFO",
-   "title": "Que voulait Moscou en relayant cette fausse conversation entre Paris et Londres ?",
-   "published": "2026-12-06T16:30:29+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "-mZtsjPzeok",
-   "source": "TV5MONDE Info",
-   "title": "Côte d'Ivoire : Joshua Cooker et son poulet josh à Paris",
-   "published": "2026-12-06T16:00:13+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Y4HvfW5Rsuc",
-   "source": "RFI",
-   "title": "Stéphane Peu : 17 gardes à vue contre l'apartheid : « Je le referais »",
-   "published": "2026-12-06T16:00:03+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "M4DaPB6yTf4",
+   "id": "nlznfASArLk",
    "source": "Le Parisien",
-   "title": "Neymar, le petit pont à un joueur unijambiste qui fait débat",
-   "published": "2026-12-06T15:35:05+00:00",
+   "title": "Bourses, stages, places... ce que Lecornu promet aux lycéens",
+   "published": "2026-12-07T16:28:26+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "98BHWGo9FsA",
+   "id": "9Sdw1EZptV4",
    "source": "TF1 INFO",
-   "title": "Turquie : en pleine rue, un trottoir s'effondre et précipite trois personnes dans le vide",
-   "published": "2026-12-06T15:33:26+00:00",
+   "title": "Une gigantesque décharge sauvage découverte dans le parc protégé des Calanques de Marseille !",
+   "published": "2026-12-07T16:18:47+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "eboKOu4-UeU",
+   "id": "fnTdmpUJr6A",
+   "source": "Libération",
+   "title": "Jean-Luc Mélenchon : virage écolo sincère ou intéressé ?",
+   "published": "2026-12-07T16:06:21+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "_Agw6zoQ__U",
+   "source": "HugoDécrypte",
+   "title": "Le gouvernement souhaite octroyer le statut de boursier à 100 000 nouveaux étudiants dès 2027.",
+   "published": "2026-12-07T15:34:30+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "HbFDVl9-h6s",
+   "source": "HugoDécrypte",
+   "title": "Le premier ministre annonce 60 000 supplémentaires pour les étudiants, dont 30 000 en 2027",
+   "published": "2026-12-07T15:13:49+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "-l_cs9pO6c4",
+   "source": "France 24",
+   "title": "Madagascar : l'ex président Andry Rajoelina poursuivi dans l'affaire Mahan Air",
+   "published": "2026-12-07T15:00:41+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "zVqYg1cpXNo",
+   "source": "France 24",
+   "title": "Sénégal : Une marche pour des \"visas justes\" organisée à Dakar",
+   "published": "2026-12-07T15:00:34+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "fnLU0dfZ2P4",
+   "source": "Brut",
+   "title": "Il est soupçonné d’avoir détourné des cagnottes humanitaires destinées aux enfants de Madagascar.",
+   "published": "2026-12-07T14:43:46+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "92yl_F0GUIM",
    "source": "TF1 INFO",
-   "title": "Le tuanbo, cet étonnant format de streaming en direct qui explose en Chine",
-   "published": "2026-12-06T15:30:17+00:00",
+   "title": "Décédée après plus d'une heure d'attente en ligne avec le Samu",
+   "published": "2026-12-07T14:27:01+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "snl5O_FshVE",
-   "source": "franceinfo",
-   "title": "Pourquoi la lumière du soleil nous fait-elle éternuer ?",
-   "published": "2026-12-06T15:00:18+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "t0Aul9xGpTU",
+   "id": "Ag4RBzyWzjw",
    "source": "RFI",
-   "title": "Un réseau international clandestin d'enseignement à destination des femmes afghanes",
-   "published": "2026-12-06T15:00:15+00:00",
+   "title": "Gaza : le déploiement de 500 soldats peut-il changer la donne ? • RFI #gaza #étatsunis",
+   "published": "2026-12-07T14:15:13+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "dKRM0wzxpj4",
-   "source": "TF1 INFO",
-   "title": "Au moins 3 m0rts dans des inondations liées à El Niño",
-   "published": "2026-12-06T14:19:09+00:00",
+   "id": "vrnhs6keGT4",
+   "source": "euronews",
+   "title": "Violente tempête aux Açores : plus de deux millions d’euros de dégâts",
+   "published": "2026-12-07T13:53:22+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "GDGmeepC7UU",
-   "source": "Le Monde",
-   "title": "Airbnb : enquête sur des milliers d'annonces illégales",
-   "published": "2026-12-06T14:00:24+00:00",
+   "id": "SJTVKxxBkaY",
+   "source": "Brut",
+   "title": "Dernière minute. Les dernières infos avec @remybuisine au tribunal de Paris.",
+   "published": "2026-12-07T13:33:43+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "ZiMwbOZiRJ0",
+   "id": "m7bHdgnSuts",
+   "source": "Brut",
+   "title": "Des saluts fascistes pour célébrer un but de l’arrière-petit-fils de Benito Mussolini.",
+   "published": "2026-12-07T13:32:10+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Sz-tkDtq7hg",
    "source": "franceinfo",
-   "title": "Marlène Schiappa : \"Dans quelques années, Macron vous manquera\"",
-   "published": "2026-12-06T13:30:42+00:00",
+   "title": "Vincent Bolloré giflé à son arrivée au tribunal",
+   "published": "2026-12-07T12:49:06+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "SoXpI3pJBz8",
+   "id": "2RdmZ1bANLU",
+   "source": "HugoDécrypte",
+   "title": "Et si le téléphone devenait un moyen de se retrouver dans la vraie vie ? Avec @bumpbyamo",
+   "published": "2026-12-07T12:32:35+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "2gkU1Y3FE_o",
    "source": "franceinfo",
-   "title": "Trois cas de diphtérie dans le Nord",
-   "published": "2026-12-06T13:08:34+00:00",
+   "title": "Samu/décès : les parents de Morgane annoncent avoir porté plainte",
+   "published": "2026-12-07T12:26:31+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "nkLTYwgf5DA",
-   "source": "AFP",
-   "title": "États-Unis : des journalistes relatent le premier peloton d'exécution depuis 1945",
-   "published": "2026-12-06T12:03:35+00:00",
+   "id": "-19cblYT8b4",
+   "source": "Brut",
+   "title": "Cette femme est morte en attendant une réponse du SAMU pendant 1h14.",
+   "published": "2026-12-07T12:26:13+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "A9pgy_8-1ZI",
+   "id": "JOU4u8e_pSc",
+   "source": "France 24",
+   "title": "Sahel : neuf pays européens souhaitent renouer la coopération avec l'AES",
+   "published": "2026-12-07T12:16:55+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Tv0m9tXa0gY",
+   "source": "LCI",
+   "title": "François Hollande raconte son 1er échange téléphonique avec Donald Trump",
+   "published": "2026-12-07T12:00:30+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "E_--dd4YCqM",
+   "source": "France Inter",
+   "title": "Laure Adler a passé une nuit dans le mémorial Yad Vashem",
+   "published": "2026-12-07T12:00:16+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "WHMEI2tQnEI",
    "source": "franceinfo",
-   "title": "Andréa Kotarac est l'invité du 8.30 franceinfo",
-   "published": "2026-12-06T12:01:01+00:00",
+   "title": "Présidentielle 2027 : tous gaulistes ou presque !",
+   "published": "2026-12-07T11:58:26+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "46O2Z4IPcL8",
+   "id": "US7USp3JR5k",
    "source": "TV5MONDE Info",
-   "title": "Maghreb : le zellige est-il marocain ou algérien ?",
-   "published": "2026-12-06T12:01:01+00:00",
+   "title": "États-Unis : des villes détruites par les tornades",
+   "published": "2026-12-07T11:34:56+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "kqcbRjjAkcI",
+   "source": "France Inter",
+   "title": "Lucia, le personnage féminin de “GTA VI”, une icône de mode ?",
+   "published": "2026-12-07T11:30:24+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "90yFEcqeGKA",
+   "source": "Mediapart",
+   "title": "Gabriel Zucman : « On est au début d’un mouvement politique international » #shorts #mediapart",
+   "published": "2026-12-07T11:30:22+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ncs9XBfN-8k",
+   "source": "France Inter",
+   "title": "L’opinion impopulaire qui a mis \"Chez la belle-famille\"en ébullition",
+   "published": "2026-12-07T11:00:17+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "SwYFtmRn5N8",
+   "source": "France 24",
+   "title": "Afrique du Sud : le sort des réfugiés en suspens",
+   "published": "2026-12-07T10:30:18+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "fu8RSxpofAQ",
+   "source": "France Inter",
+   "title": "Édouard Philippe réagit à sa baisse dans les sondages",
+   "published": "2026-12-07T10:30:08+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "VlTknKcbMyA",
+   "source": "euronews",
+   "title": "Le tapis de Trump à son effigie : dans les coulisses de sa fabrication",
+   "published": "2026-12-07T10:08:14+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "bqrnXLjGNSI",
+   "source": "TV5MONDE Info",
+   "title": "Mauritanie : le choc des habitants après les naufrages de pirogues venues du Sénégal",
+   "published": "2026-12-07T10:03:45+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "efPwhJQIajA",
+   "source": "AFP",
+   "title": "Action anti-Bolloré surprise devant un cinéma UGC à Paris",
+   "published": "2026-12-07T09:30:42+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "9f79pjfx8TU",
+   "source": "Brut",
+   "title": "OM - OGC Nice : propos à caractère raciste",
+   "published": "2026-12-07T09:04:02+00:00",
    "story": null,
    "curated": false
   }
