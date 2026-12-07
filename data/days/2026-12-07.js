@@ -57,22 +57,40 @@ window.SCOOP_DAYS['2026-12-07'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/06/en-israel-gadi-eisenkot-reussit-a-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_6818857_3210.html", titre: 'En Israël, Gadi Eisenkot réussit à former un gouvernement pour succéder à Benyamin Nétanyahou', extrait: 'Si l’ancien chef d’état-major obtient un vote de confiance à la Knesset, il deviendra officiellement le quinzième premier ministre de l’Etat d’Israël, à la suite de Benyamin Nétanyahou, en poste depuis décembre 2022 et qui cumule dix-neuf a...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/06/en-israel-gadi-eisenkot-reussit-a-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_6818857_3210.html",
+          "titre": "En Israël, Gadi Eisenkot réussit à former un gouvernement pour succéder à Benyamin Nétanyahou",
+          "extrait": "Si l’ancien chef d’état-major obtient un vote de confiance à la Knesset, il deviendra officiellement le quinzième premier ministre de l’Etat d’Israël, à la suite de Benyamin Nétanyahou, en poste depuis décembre 2022 et qui cumule dix-neuf a..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_8317470.html#xtor=RSS-3-[lestitres]", titre: 'En Israël, le centriste Gadi Eisenkot annonce être en mesure de former un gouvernement pour remplacer Benyamin Nétanyahou', extrait: 'L\'ancien général dispose d\'un délai maximum de sept jours pour obtenir un vote de confiance de la Knesset, l\'Assemblée israélienne. S\'il l\'obtient, il deviendra le quinzième premier ministre de l\'Etat d\'Israël et succédera à Benyamin Nétany...' },
+          "url": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_8317470.html#xtor=RSS-3-[lestitres]",
+          "titre": "En Israël, le centriste Gadi Eisenkot annonce être en mesure de former un gouvernement pour remplacer Benyamin Nétanyahou",
+          "extrait": "L'ancien général dispose d'un délai maximum de sept jours pour obtenir un vote de confiance de la Knesset, l'Assemblée israélienne. S'il l'obtient, il deviendra le quinzième premier ministre de l'Etat d'Israël et succédera à Benyamin Nétany..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261206-isra%C3%ABl-le-centriste-gadi-eisenkot-annonce-%C3%AAtre-en-mesure-de-former-un-gouvernement", titre: 'Israël: le centriste Gadi Eisenkot annonce être en mesure de former un gouvernement pour évincer Benyamin Netanyahu', extrait: 'À trois heures de la fin du délai qui lui avait été accordé, Gadi Eisenkot, le rival centriste de Benjamin Netanyahu, a annoncé dimanche 6 décembre au président israélien qu\'il était en mesure de former le prochain gouvernement. Il dit qu\'i...' },
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261206-isra%C3%ABl-le-centriste-gadi-eisenkot-annonce-%C3%AAtre-en-mesure-de-former-un-gouvernement",
+          "titre": "Israël: le centriste Gadi Eisenkot annonce être en mesure de former un gouvernement pour évincer Benyamin Netanyahu",
+          "extrait": "À trois heures de la fin du délai qui lui avait été accordé, Gadi Eisenkot, le rival centriste de Benjamin Netanyahu, a annoncé dimanche 6 décembre au président israélien qu'il était en mesure de former le prochain gouvernement. Il dit qu'i..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/moyen-orient/israel-gadi-eisenkot-a-annonce-etre-mesure-de-former-un-gouvernement-20261206_CGEMZLZUEBBQXKXOQCTB3G6S6Y/", titre: 'Israël : Gadi Eisenkot annonce avoir un gouvernement pour remplacer Nétanyahou', extrait: 'Le général à la retraite, dont le bloc anti-Nétanyahou a remporté les élections générales le 27 octobre, a annoncé ce dimanche 6 décembre qu’il allait former un «gouvernement d’urgence» minoritaire pour remplacer au plus vite celui de l’act...' },
+          "url": "https://www.liberation.fr/international/moyen-orient/israel-gadi-eisenkot-a-annonce-etre-mesure-de-former-un-gouvernement-20261206_CGEMZLZUEBBQXKXOQCTB3G6S6Y/",
+          "titre": "Israël : Gadi Eisenkot annonce avoir un gouvernement pour remplacer Nétanyahou",
+          "extrait": "Le général à la retraite, dont le bloc anti-Nétanyahou a remporté les élections générales le 27 octobre, a annoncé ce dimanche 6 décembre qu’il allait former un «gouvernement d’urgence» minoritaire pour remplacer au plus vite celui de l’act..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss", titre: 'Eisenkot says he\'s ready to form Israeli government', extrait: 'His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.' },
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+          "titre": "Eisenkot says he's ready to form Israeli government",
+          "extrait": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html", titre: 'Gadi Eisenkot Says He Is Ready to Form New Government in Israel', extrait: 'The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.' }
+          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+          "titre": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+          "extrait": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote."
+        }
       ]
     },
     {
@@ -84,19 +102,34 @@ window.SCOOP_DAYS['2026-12-07'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/06/entre-marine-le-pen-et-giorgia-meloni-un-rapprochement-sans-effusions_6818859_3210.html", titre: 'Entre Marine Le Pen et Giorgia Meloni, un rapprochement sans effusions', extrait: 'Malgré un déjeuner et un discours de la candidate du RN à l’élection présidentielle 2027 à la fête du parti de la présidente du conseil italien, les deux figures d’extrême droite n’ont pas mis en scène leur rencontre, censée préfigurer une ...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/06/entre-marine-le-pen-et-giorgia-meloni-un-rapprochement-sans-effusions_6818859_3210.html",
+          "titre": "Entre Marine Le Pen et Giorgia Meloni, un rapprochement sans effusions",
+          "extrait": "Malgré un déjeuner et un discours de la candidate du RN à l’élection présidentielle 2027 à la fête du parti de la présidente du conseil italien, les deux figures d’extrême droite n’ont pas mis en scène leur rencontre, censée préfigurer une ..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html#xtor=RSS-3-[lestitres]", titre: 'Marine Le Pen, qui a rencontré Giorgia Meloni à Rome, promet une "alliance" avec l\'Italie et l\'Espagne pour "une grande réforme politique" de l\'Union européenne', extrait: 'La candidate du RN à la présidentielle dit voir dans l\'UE une "organisation technocratique (...) égarée politiquement entre le principe de précaution et la logique de la décroissance".' },
+          "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html#xtor=RSS-3-[lestitres]",
+          "titre": "Marine Le Pen, qui a rencontré Giorgia Meloni à Rome, promet une \"alliance\" avec l'Italie et l'Espagne pour \"une grande réforme politique\" de l'Union européenne",
+          "extrait": "La candidate du RN à la présidentielle dit voir dans l'UE une \"organisation technocratique (...) égarée politiquement entre le principe de précaution et la logique de la décroissance\"."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-%C3%A0-rome-marine-le-pen-se-cherche-une-alliance-france-italie-espagne-pour-une-r%C3%A9forme-de-l-ue", titre: 'Présidentielle 2027: à Rome, Marine Le Pen se cherche une alliance France-Italie-Espagne pour une réforme de l\'UE', extrait: 'La candidate de l\'extrême droite à la présidentielle française Marine Le Pen a effectué un rare déplacement de campagne à l’étranger : elle s’est affichée aux côtés de Giorgia Meloni à Rome dimanche 6 décembre. La Première ministre italienn...' },
+          "url": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-%C3%A0-rome-marine-le-pen-se-cherche-une-alliance-france-italie-espagne-pour-une-r%C3%A9forme-de-l-ue",
+          "titre": "Présidentielle 2027: à Rome, Marine Le Pen se cherche une alliance France-Italie-Espagne pour une réforme de l'UE",
+          "extrait": "La candidate de l'extrême droite à la présidentielle française Marine Le Pen a effectué un rare déplacement de campagne à l’étranger : elle s’est affichée aux côtés de Giorgia Meloni à Rome dimanche 6 décembre. La Première ministre italienn..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/a-rome-marine-le-pen-et-giorgia-meloni-mettent-en-scene-leur-rapprochement-20261206", titre: 'À Rome, Marine Le Pen et Giorgia Meloni mettent en scène leur rapprochement', extrait: 'RÉCIT - La candidate du RN cultive sa stature internationale en soignant son alliance avec la première ministre italienne. À cinq mois de la présidentielle, les deux femmes rêvent de l’émergence d’un « arc latin » capable de peser sur les é...' },
+          "url": "https://www.lefigaro.fr/elections/presidentielles/a-rome-marine-le-pen-et-giorgia-meloni-mettent-en-scene-leur-rapprochement-20261206",
+          "titre": "À Rome, Marine Le Pen et Giorgia Meloni mettent en scène leur rapprochement",
+          "extrait": "RÉCIT - La candidate du RN cultive sa stature internationale en soignant son alliance avec la première ministre italienne. À cinq mois de la présidentielle, les deux femmes rêvent de l’émergence d’un « arc latin » capable de peser sur les é..."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/06/invitee-de-giorgia-meloni-marine-le-pen-etrille-lue-technocratique-et-defend-une-renaissan", titre: 'Invitée de Giorgia Meloni, Marine Le Pen étrille l\'UE "technocratique" et défend une "Renaissance" de l\'Europe', extrait: 'Au festival Atreju de Fratelli d\'Italia, Marine Le Pen s\'en prend à Bruxelles, au Pacte vert et à l\'immigration irrégulière. Elle voit en Giorgia Meloni une partenaire pour la "Renaissance" de l\'Europe.' }
+          "url": "https://fr.euronews.com/2026/12/06/invitee-de-giorgia-meloni-marine-le-pen-etrille-lue-technocratique-et-defend-une-renaissan",
+          "titre": "Invitée de Giorgia Meloni, Marine Le Pen étrille l'UE \"technocratique\" et défend une \"Renaissance\" de l'Europe",
+          "extrait": "Au festival Atreju de Fratelli d'Italia, Marine Le Pen s'en prend à Bruxelles, au Pacte vert et à l'immigration irrégulière. Elle voit en Giorgia Meloni une partenaire pour la \"Renaissance\" de l'Europe."
+        }
       ]
     },
     {
@@ -108,19 +141,34 @@ window.SCOOP_DAYS['2026-12-07'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/elections/reportage-ca-donne-de-l-energie-raphael-glucksmann-pour-son-premier-grand-meeting-a-paris-remobilise-ses-soutiens-et-espere-lancer-sa-campagne_8317170.html#xtor=RSS-3-[lestitres]", titre: 'Pour son premier grand meeting à Paris, Raphaël Glucksmann "donne de l\'énergie" à ses soutiens et espère lancer sa campagne présidentielle', extrait: 'Le candidat Place publique et du Parti socialiste a réuni, selon sa campagne, 12 000 personnes à La Villette, dimanche. Dans la salle, des militants convaincus par son positionnement, mais qui voulaient le voir "convaincant sur scène" pour ...' },
+          "url": "https://www.franceinfo.fr/elections/reportage-ca-donne-de-l-energie-raphael-glucksmann-pour-son-premier-grand-meeting-a-paris-remobilise-ses-soutiens-et-espere-lancer-sa-campagne_8317170.html#xtor=RSS-3-[lestitres]",
+          "titre": "Pour son premier grand meeting à Paris, Raphaël Glucksmann \"donne de l'énergie\" à ses soutiens et espère lancer sa campagne présidentielle",
+          "extrait": "Le candidat Place publique et du Parti socialiste a réuni, selon sa campagne, 12 000 personnes à La Villette, dimanche. Dans la salle, des militants convaincus par son positionnement, mais qui voulaient le voir \"convaincant sur scène\" pour ..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-replay-rapha%C3%ABl-glucksmann-tient-son-premier-grand-meeting-de-campagne-%C3%A0-paris", titre: 'Replay : Raphaël Glucksmann tient son premier grand meeting de campagne à Paris', extrait: '"La République c\'est nous" : Raphaël Glucksmann a lancé dimanche à Paris sa campagne présidentielle lors de son premier grand meeting. Le candidat y a défendu sa vision de la présidence – "ni Dieu, ni César, ni tribun" – pour convaincre les...' },
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261206-replay-rapha%C3%ABl-glucksmann-tient-son-premier-grand-meeting-de-campagne-%C3%A0-paris",
+          "titre": "Replay : Raphaël Glucksmann tient son premier grand meeting de campagne à Paris",
+          "extrait": "\"La République c'est nous\" : Raphaël Glucksmann a lancé dimanche à Paris sa campagne présidentielle lors de son premier grand meeting. Le candidat y a défendu sa vision de la présidence – \"ni Dieu, ni César, ni tribun\" – pour convaincre les..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/politique/4268169-20261206-presidentielle-2027-glucksmann-roussel-meeting-lancer-campagnes-tandis-bayrou-tacle-lisnard?at_medium=display&at_campaign=149", titre: 'Présidentielle 2027 : Glucksmann et Roussel en meeting pour lancer leurs campagnes, tandis que Bayrou tacle Lisnard', extrait: 'D’ici à l’élection présidentielle en avril, « 20 Minutes » vous livre le dimanche soir les dernières informations de la campagne. Aujourd’hui, Raphaël Glucksmann (Place Publique) et Fabien Roussel (PCF) étaient en meeting…' },
+          "url": "https://www.20minutes.fr/politique/4268169-20261206-presidentielle-2027-glucksmann-roussel-meeting-lancer-campagnes-tandis-bayrou-tacle-lisnard?at_medium=display&at_campaign=149",
+          "titre": "Présidentielle 2027 : Glucksmann et Roussel en meeting pour lancer leurs campagnes, tandis que Bayrou tacle Lisnard",
+          "extrait": "D’ici à l’élection présidentielle en avril, « 20 Minutes » vous livre le dimanche soir les dernières informations de la campagne. Aujourd’hui, Raphaël Glucksmann (Place Publique) et Fabien Roussel (PCF) étaient en meeting…"
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/politique/061226/dans-le-bassin-minier-fabien-roussel-veut-reprendre-au-rn-les-coeurs-rouges-aveugles-par-la-colere-noir", titre: 'Dans le bassin minier, Fabien Roussel veut reprendre au RN les «cœurs rouges» aveuglés par la «colère noire»', extrait: 'À moins de 150 jours de la présidentielle, le candidat communiste a lancé sa campagne à Avion dans le Pas-de-Calais. Un ancien bastion de gauche où il s’est adressé à l’électorat ouvrier tenté par l’extrême droite, en parlant revenus du tra...' },
+          "url": "https://www.mediapart.fr/journal/politique/061226/dans-le-bassin-minier-fabien-roussel-veut-reprendre-au-rn-les-coeurs-rouges-aveugles-par-la-colere-noir",
+          "titre": "Dans le bassin minier, Fabien Roussel veut reprendre au RN les «cœurs rouges» aveuglés par la «colère noire»",
+          "extrait": "À moins de 150 jours de la présidentielle, le candidat communiste a lancé sa campagne à Avion dans le Pas-de-Calais. Un ancien bastion de gauche où il s’est adressé à l’électorat ouvrier tenté par l’extrême droite, en parlant revenus du tra..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/desordre-et-destruction-francois-bayrou-attaque-violemment-le-programme-de-david-lisnard-20261206", titre: '«Désordre» et «destruction» : François Bayrou attaque violemment le programme de David Lisnard', extrait: 'L’ex-premier ministre a toutefois salué sur BFMTV «un phénomène qui a été bien orchestré, bien organisé, avec une démarche très professionnelle».' }
+          "url": "https://www.lefigaro.fr/elections/presidentielles/desordre-et-destruction-francois-bayrou-attaque-violemment-le-programme-de-david-lisnard-20261206",
+          "titre": "«Désordre» et «destruction» : François Bayrou attaque violemment le programme de David Lisnard",
+          "extrait": "L’ex-premier ministre a toutefois salué sur BFMTV «un phénomène qui a été bien orchestré, bien organisé, avec une démarche très professionnelle»."
+        }
       ]
     },
     {
@@ -132,16 +180,28 @@ window.SCOOP_DAYS['2026-12-07'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/06/pourquoi-vincent-bollore-est-renvoye-devant-le-tribunal-pour-corruption-d-agent-public-etranger-au-togo_6818834_3224.html", titre: 'Pourquoi Vincent Bolloré est renvoyé devant le tribunal pour « corruption d’agent public étranger » au Togo', extrait: 'La justice soupçonne le groupe Bolloré d’avoir conseillé, à moindre coût, les campagnes de Faure Gnassingbé et d’Alpha Condé, candidats victorieux à la présidence respectivement du Togo et de la Guinée en 2010, en échange de la gestion de l...' },
+          "url": "https://www.lemonde.fr/societe/article/2026/12/06/pourquoi-vincent-bollore-est-renvoye-devant-le-tribunal-pour-corruption-d-agent-public-etranger-au-togo_6818834_3224.html",
+          "titre": "Pourquoi Vincent Bolloré est renvoyé devant le tribunal pour « corruption d’agent public étranger » au Togo",
+          "extrait": "La justice soupçonne le groupe Bolloré d’avoir conseillé, à moindre coût, les campagnes de Faure Gnassingbé et d’Alpha Condé, candidats victorieux à la présidence respectivement du Togo et de la Guinée en 2010, en échange de la gestion de l..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/economie/vincent-bollore/conseils-en-communication-contrats-portuaires-on-vous-explique-pourquoi-vincent-bollore-est-juge-a-paris-pour-corruption-au-togo_8312355.html#xtor=RSS-3-[lestitres]", titre: 'Conseils en communication, contrats portuaires... On vous explique pourquoi Vincent Bolloré est jugé à Paris pour corruption au Togo', extrait: 'Le milliardaire, qui encourt dix ans de prison, comparaît à partir de lundi pour des faits remontant à la période 2009-2011. Il est soupçonné d\'avoir corrompu le président togolais Faure Gnassingbé pour remporter des contrats sur le port de...' },
+          "url": "https://www.franceinfo.fr/economie/vincent-bollore/conseils-en-communication-contrats-portuaires-on-vous-explique-pourquoi-vincent-bollore-est-juge-a-paris-pour-corruption-au-togo_8312355.html#xtor=RSS-3-[lestitres]",
+          "titre": "Conseils en communication, contrats portuaires... On vous explique pourquoi Vincent Bolloré est jugé à Paris pour corruption au Togo",
+          "extrait": "Le milliardaire, qui encourt dix ans de prison, comparaît à partir de lundi pour des faits remontant à la période 2009-2011. Il est soupçonné d'avoir corrompu le président togolais Faure Gnassingbé pour remporter des contrats sur le port de..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261207-vincent-bollor%C3%A9-comparait-devant-la-justice-fran%C3%A7aise-pour-des-soup%C3%A7ons-de-corruption-au-togo", titre: 'Vincent Bolloré comparaît devant la justice française pour des soupçons de corruption au Togo', extrait: 'Le procès du milliardaire français Vincent Bolloré et de deux cadres de son groupe s’ouvre ce lundi 7 décembre devant le tribunal correctionnel de Paris. L’homme d’affaires de 74 ans est notamment soupçonné d\'avoir corrompu, entre 2009 et 2...' },
+          "url": "https://www.rfi.fr/fr/france/20261207-vincent-bollor%C3%A9-comparait-devant-la-justice-fran%C3%A7aise-pour-des-soup%C3%A7ons-de-corruption-au-togo",
+          "titre": "Vincent Bolloré comparaît devant la justice française pour des soupçons de corruption au Togo",
+          "extrait": "Le procès du milliardaire français Vincent Bolloré et de deux cadres de son groupe s’ouvre ce lundi 7 décembre devant le tribunal correctionnel de Paris. L’homme d’affaires de 74 ans est notamment soupçonné d'avoir corrompu, entre 2009 et 2..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/idees-et-debats/editorial/proces-de-bollore-pour-corruption-en-afrique-le-milliardaire-est-loin-davoir-perdu-sa-mainmise-20261206_7X3FOJYOG5FN7AXOJBRSKI7ZMY/", titre: 'Procès de Bolloré pour corruption : en Afrique, le milliardaire est loin d’avoir perdu sa mainmise', extrait: 'Alors que le milliardaire d’extrême droite comparait ce lundi 7 décembre à Paris pour corruption au Togo et abus de confiance en Guinée, «Libération» a enquêté sur sa stratégie d’expansion médiatique sur le continent africain. Une mainmise ...' }
+          "url": "https://www.liberation.fr/idees-et-debats/editorial/proces-de-bollore-pour-corruption-en-afrique-le-milliardaire-est-loin-davoir-perdu-sa-mainmise-20261206_7X3FOJYOG5FN7AXOJBRSKI7ZMY/",
+          "titre": "Procès de Bolloré pour corruption : en Afrique, le milliardaire est loin d’avoir perdu sa mainmise",
+          "extrait": "Alors que le milliardaire d’extrême droite comparait ce lundi 7 décembre à Paris pour corruption au Togo et abus de confiance en Guinée, «Libération» a enquêté sur sa stratégie d’expansion médiatique sur le continent africain. Une mainmise ..."
+        }
       ]
     },
     {
@@ -153,13 +213,22 @@ window.SCOOP_DAYS['2026-12-07'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/07/a-new-york-wall-street-va-fonctionner-23-heures-sur-24-pour-seduire-les-investisseurs-etrangers-et-concurrencer-les-bourses-asiatiques_6819063_3234.html", titre: 'A New York, Wall Street va fonctionner 23 heures sur 24 pour séduire les investisseurs étrangers et concurrencer les Bourses asiatiques', extrait: 'La séance numérique est étendue pour mieux attirer des capitaux du monde entier, au risque de créer des variations de prix inattendues, alors que cryptomonnaies et intelligence artificielle poussent les marchés à rester ouverts toute la nui...' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/07/a-new-york-wall-street-va-fonctionner-23-heures-sur-24-pour-seduire-les-investisseurs-etrangers-et-concurrencer-les-bourses-asiatiques_6819063_3234.html",
+          "titre": "A New York, Wall Street va fonctionner 23 heures sur 24 pour séduire les investisseurs étrangers et concurrencer les Bourses asiatiques",
+          "extrait": "La séance numérique est étendue pour mieux attirer des capitaux du monde entier, au risque de créer des variations de prix inattendues, alors que cryptomonnaies et intelligence artificielle poussent les marchés à rester ouverts toute la nui..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261207-%C3%A9tats-unis-wall-street-%C3%A9tend-ses-horaires-et-inaugure-la-cotation-quasi-continue", titre: 'États-Unis: Wall Street étend ses horaires et inaugure la cotation quasi continue', extrait: 'Wall Street est désormais ouvert 23 heures sur 24, cinq jours sur sept. Depuis ce lundi 7 décembre, les traders peuvent accéder à deux des principales plateformes électroniques de la Bourse américaine en dehors des horaires traditionnels. I...' },
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261207-%C3%A9tats-unis-wall-street-%C3%A9tend-ses-horaires-et-inaugure-la-cotation-quasi-continue",
+          "titre": "États-Unis: Wall Street étend ses horaires et inaugure la cotation quasi continue",
+          "extrait": "Wall Street est désormais ouvert 23 heures sur 24, cinq jours sur sept. Depuis ce lundi 7 décembre, les traders peuvent accéder à deux des principales plateformes électroniques de la Bourse américaine en dehors des horaires traditionnels. I..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss", titre: 'New 23-hour-a-day Wall Street trading kicks off in Asia', extrait: 'It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.' }
+          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+          "titre": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+          "extrait": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day."
+        }
       ]
     },
     {
@@ -171,19 +240,34 @@ window.SCOOP_DAYS['2026-12-07'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/06/presidentielle-en-gambie-adama-barrow-reelu-pour-un-troisieme-mandat-malgre-les-critiques-sur-la-limitation-des-mandats_6818861_3212.html", titre: 'Présidentielle en Gambie : Adama Barrow réélu pour un troisième mandat malgré les critiques sur la limitation des mandats', extrait: 'Malgré des promesses non tenues sur la limitation des mandats, Adama Barrow s’impose face à une opposition fragmentée dans un contexte de préoccupations économiques et sociales persistantes.' },
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/06/presidentielle-en-gambie-adama-barrow-reelu-pour-un-troisieme-mandat-malgre-les-critiques-sur-la-limitation-des-mandats_6818861_3212.html",
+          "titre": "Présidentielle en Gambie : Adama Barrow réélu pour un troisième mandat malgré les critiques sur la limitation des mandats",
+          "extrait": "Malgré des promesses non tenues sur la limitation des mandats, Adama Barrow s’impose face à une opposition fragmentée dans un contexte de préoccupations économiques et sociales persistantes."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/afrique/20261206-en-gambie-le-pr%C3%A9sident-adama-barrow-rempile-pour-un-troisi%C3%A8me-mandat", titre: 'En Gambie, le président Adama Barrow rempile pour un troisième mandat', extrait: 'Le président sortant gambien, Adama Barrow, 61 ans, a été réélu avec 39 % des voix pour un troisième mandat, à l\'issue de l\'élection présidentielle. Le président de la commission électorale a officialisé sa victoire dimanche. Adama Barrow d...' },
+          "url": "https://www.france24.com/fr/afrique/20261206-en-gambie-le-pr%C3%A9sident-adama-barrow-rempile-pour-un-troisi%C3%A8me-mandat",
+          "titre": "En Gambie, le président Adama Barrow rempile pour un troisième mandat",
+          "extrait": "Le président sortant gambien, Adama Barrow, 61 ans, a été réélu avec 39 % des voix pour un troisième mandat, à l'issue de l'élection présidentielle. Le président de la commission électorale a officialisé sa victoire dimanche. Adama Barrow d..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/afrique/20261206-pr%C3%A9sidentielle-en-gambie-le-sortant-adama-barrow-r%C3%A9%C3%A9lu-pour-un-troisi%C3%A8me-mandat", titre: 'Présidentielle en Gambie: le sortant Adama Barrow réélu pour un troisième mandat', extrait: 'Le président sortant Adama Barrow a été déclaré vainqueur de la présidentielle de 2026 en Gambie, a annoncé dimanche 6 décembre la commission électorale indépendante. Recueillant 39 % des voix au cours du vote de samedi 5 décembre, il a été...' },
+          "url": "https://www.rfi.fr/fr/afrique/20261206-pr%C3%A9sidentielle-en-gambie-le-sortant-adama-barrow-r%C3%A9%C3%A9lu-pour-un-troisi%C3%A8me-mandat",
+          "titre": "Présidentielle en Gambie: le sortant Adama Barrow réélu pour un troisième mandat",
+          "extrait": "Le président sortant Adama Barrow a été déclaré vainqueur de la présidentielle de 2026 en Gambie, a annoncé dimanche 6 décembre la commission électorale indépendante. Recueillant 39 % des voix au cours du vote de samedi 5 décembre, il a été..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss", titre: 'Gambian president wins third term in tight election', extrait: 'Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.' },
+          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+          "titre": "Gambian president wins third term in tight election",
+          "extrait": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html", titre: 'Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge', extrait: 'Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation.' }
+          "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+          "titre": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+          "extrait": "Adama Barrow, the leader of Gambia, once said he would be a transitional leader of his tiny West African nation."
+        }
       ]
     },
     {
@@ -195,7 +279,10 @@ window.SCOOP_DAYS['2026-12-07'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261207-en-chypre-du-nord-l-opposition-pro-r%C3%A9unification-arrive-en-t%C3%AAte-des-l%C3%A9gislatives", titre: 'En Chypre du Nord, l\'opposition pro-réunification arrive en tête des législatives', extrait: 'Le Parti républicain turc, de centre gauche et favorable à la réunification de l\'île, est arrivé en tête, dimanche, des législatives de la République turque de Chypre du Nord. La dynamique se renforce pour raviver les pourparlers sur la que...' },
+          "url": "https://www.france24.com/fr/europe/20261207-en-chypre-du-nord-l-opposition-pro-r%C3%A9unification-arrive-en-t%C3%AAte-des-l%C3%A9gislatives",
+          "titre": "En Chypre du Nord, l'opposition pro-réunification arrive en tête des législatives",
+          "extrait": "Le Parti républicain turc, de centre gauche et favorable à la réunification de l'île, est arrivé en tête, dimanche, des législatives de la République turque de Chypre du Nord. La dynamique se renforce pour raviver les pourparlers sur la que..."
+        },
         {
           "name": "AFP (via Le Figaro)",
           "url": "https://www.lefigaro.fr/flash-actu/chypre-du-nord-l-opposition-pro-reunification-en-tete-des-legislatives-20261207"
@@ -219,16 +306,28 @@ window.SCOOP_DAYS['2026-12-07'] = {
         },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html", titre: 'Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia', extrait: 'In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.' },
+          "url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
+          "titre": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+          "extrait": "In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss", titre: '\'Russia hates the UK\', Zelensky warns during UK visit', extrait: 'Ukraine\'s President said Russia will increase its hybrid attacks on the UK, especially its financial centre - London.' },
+          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+          "titre": "'Russia hates the UK', Zelensky warns during UK visit",
+          "extrait": "Ukraine's President said Russia will increase its hybrid attacks on the UK, especially its financial centre - London."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/monde/ukraine/4268160-20261206-guerre-ukraine-zelensky-visite-royaume-uni-kiev-reclame-plus-pression-americaine-poutine?at_medium=display&at_campaign=149", titre: 'Guerre en Ukraine : Zelensky en visite au Royaume-Uni, Kiev réclame plus de pression américaine sur Poutine', extrait: '« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce dimanche, Volodymyr Zelensky est en visite au Royaume-Uni et Kiev presse Washington de peser sur Poutine' },
+          "url": "https://www.20minutes.fr/monde/ukraine/4268160-20261206-guerre-ukraine-zelensky-visite-royaume-uni-kiev-reclame-plus-pression-americaine-poutine?at_medium=display&at_campaign=149",
+          "titre": "Guerre en Ukraine : Zelensky en visite au Royaume-Uni, Kiev réclame plus de pression américaine sur Poutine",
+          "extrait": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce dimanche, Volodymyr Zelensky est en visite au Royaume-Uni et Kiev presse Washington de peser sur Poutine"
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261206-%C3%A9tats-unis-%C3%A0-rebours-de-trump-le-directeur-de-la-cia-affirme-que-la-russie-n-est-pas-pr%C3%A8s-de-mettre-fin-%C3%A0-la-guerre-en-ukraine", titre: 'États-Unis: à rebours de Trump, le directeur de la CIA affirme que la Russie n\'est pas près de mettre fin à la guerre en Ukraine', extrait: 'À rebours des positions du président étatsunien Donald Trump et de ses émissaires pour la paix sur la situation en Ukraine, le directeur de la CIA a estimé dans une interview samedi 5 décembre que Vladimir Poutine n\'envisage pas une issue d...' }
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261206-%C3%A9tats-unis-%C3%A0-rebours-de-trump-le-directeur-de-la-cia-affirme-que-la-russie-n-est-pas-pr%C3%A8s-de-mettre-fin-%C3%A0-la-guerre-en-ukraine",
+          "titre": "États-Unis: à rebours de Trump, le directeur de la CIA affirme que la Russie n'est pas près de mettre fin à la guerre en Ukraine",
+          "extrait": "À rebours des positions du président étatsunien Donald Trump et de ses émissaires pour la paix sur la situation en Ukraine, le directeur de la CIA a estimé dans une interview samedi 5 décembre que Vladimir Poutine n'envisage pas une issue d..."
+        }
       ]
     },
     {
@@ -257,10 +356,16 @@ window.SCOOP_DAYS['2026-12-07'] = {
       "sources": [
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261207-consult%C3%A9s-sur-un-projet-de-m%C3%A9ga-incin%C3%A9rateur-les-habitants-de-vitry-sur-seine-rejettent-massivement-son-installation", titre: 'Consultés sur un projet de méga-incinérateur, les habitants de Vitry-sur-Seine rejettent massivement son installation', extrait: 'Appelés à se prononcer sur l\'installation dans leur commune d\'un incinérateur de déchets destiné à produire de la vapeur pour chauffer Paris et 16 communes environnantes dans le cadre du verdissement du réseau de chaleur urbain de la capita...' },
+          "url": "https://www.rfi.fr/fr/france/20261207-consult%C3%A9s-sur-un-projet-de-m%C3%A9ga-incin%C3%A9rateur-les-habitants-de-vitry-sur-seine-rejettent-massivement-son-installation",
+          "titre": "Consultés sur un projet de méga-incinérateur, les habitants de Vitry-sur-Seine rejettent massivement son installation",
+          "extrait": "Appelés à se prononcer sur l'installation dans leur commune d'un incinérateur de déchets destiné à produire de la vapeur pour chauffer Paris et 16 communes environnantes dans le cadre du verdissement du réseau de chaleur urbain de la capita..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/environnement/pollution/projet-dincinerateur-pres-de-paris-les-habitants-de-vitry-tres-mobilises-pour-voter-ce-dimanche-20261206_A56JGXZQFJBPLBR446KRSXK6DA/", titre: 'Incinérateur de Vitry : le projet près de Paris rejeté à près de 99 % par les habitants', extrait: 'Une consultation avait lieu dimanche sur la future usine qui doit permettre de produire de la chaleur en brûlant du bois et des combustibles solides de récupération. Beaucoup de riverains craignent pour leur santé.' }
+          "url": "https://www.liberation.fr/environnement/pollution/projet-dincinerateur-pres-de-paris-les-habitants-de-vitry-tres-mobilises-pour-voter-ce-dimanche-20261206_A56JGXZQFJBPLBR446KRSXK6DA/",
+          "titre": "Incinérateur de Vitry : le projet près de Paris rejeté à près de 99 % par les habitants",
+          "extrait": "Une consultation avait lieu dimanche sur la future usine qui doit permettre de produire de la chaleur en brûlant du bois et des combustibles solides de récupération. Beaucoup de riverains craignent pour leur santé."
+        }
       ]
     },
     {
@@ -289,12 +394,10 @@ window.SCOOP_DAYS['2026-12-07'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/incendie-de-notre-dame/article/2026/12/07/notre-dame-de-paris-emmanuel-macron-inaugure-les-nouveaux-vitraux-de-la-cathedrale-voulus-par-l-eglise-mais-critiques-par-les-defenseurs-du-patrimoine_6819077_5450561.html"
-        },
+          "url": "https://www.lemonde.fr/incendie-de-notre-dame/article/2026/12/07/notre-dame-de-paris-emmanuel-macron-inaugure-les-nouveaux-vitraux-de-la-cathedrale-voulus-par-l-eglise-mais-critiques-par-les-defenseurs-du-patrimoine_6819077_5450561.html", titre: 'Emmanuel Macron inaugure les nouveaux vitraux de la cathédrale Notre-Dame ; les premières images', extrait: 'Les imposants vitraux représentent chacun un verset de la Bible consacré à la Pentecôte. Le projet est né, après l’incendie, d’une « volonté commune » du chef de l’Etat et de l’archevêque de Paris, Laurent Ulrich.' },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261207-france-les-six-nouveaux-vitraux-controvers%C3%A9s-de-notre-dame-de-paris-d%C3%A9voil%C3%A9s-ce-lundi"
-        },
+          "url": "https://www.rfi.fr/fr/france/20261207-france-les-six-nouveaux-vitraux-controvers%C3%A9s-de-notre-dame-de-paris-d%C3%A9voil%C3%A9s-ce-lundi", titre: 'France: les six nouveaux vitraux controversés de Notre-Dame de Paris dévoilés', extrait: 'Deux ans tout juste après sa réouverture au public, Notre-Dame-de-Paris s\'offre de nouveaux vitraux. Les baies dessinées par la peintre Claire Tabouret ont été dévoilées lundi 7 décembre en présence du président Emmanuel Macron. Six panneau...' },
         {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/culture/patrimoine/notre-dame-de-paris-decouvrez-en-images-les-nouveaux-vitraux-de-la-cathedrale-20261207"
@@ -331,16 +434,14 @@ window.SCOOP_DAYS['2026-12-07'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/07/nigeria-le-gouvernement-declare-le-pays-exempt-d-ebola-apres-quarante-deux-jours-sans-nouveau-cas_6819111_3212.html"
-        },
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/07/nigeria-le-gouvernement-declare-le-pays-exempt-d-ebola-apres-quarante-deux-jours-sans-nouveau-cas_6819111_3212.html", titre: 'Nigeria : le gouvernement déclare le pays exempt d’Ebola, après quarante-deux jours sans nouveau cas', extrait: 'Le ministre de la santé du Nigeria, Muhammad Ali Pate, a déclaré lundi 7 décembre que son pays était désormais exempt d’Ebola. Le premier cas de la maladie avait été signalé en octobre.' },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/afrique/le-ministre-de-la-sante-declare-le-nigeria-exempt-d-ebola-apres-42-jours-sans-nouveau-cas"
         },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss"
-        }
+          "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss", titre: 'Nigeria declared free of Ebola after 42-day monitoring period', extrait: 'The only confirmed case was a 42-year-old Ugandan woman who travelled to Nigeria with her Swiss diplomat husband.' }
       ]
     },
     {
@@ -356,8 +457,7 @@ window.SCOOP_DAYS['2026-12-07'] = {
         },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261207-france-le-tueur-en-s%C3%A9rie-francis-heaulme-est-mort-en-prison-%C3%A0-67-ans"
-        },
+          "url": "https://www.rfi.fr/fr/france/20261207-france-le-tueur-en-s%C3%A9rie-francis-heaulme-est-mort-en-prison-%C3%A0-67-ans", titre: 'France: le tueur en série Francis Heaulme est mort en prison à 67 ans', extrait: 'Le tueur en série Francis Heaulme, surnommé « le routard du crime » et incarcéré depuis 1992, est mort à 67 ans dans la prison d\'Ensisheim (Haut-Rhin), ont indiqué lundi 7 décembre à l\'AFP une source proche du dossier et la cour d\'appel de ...' },
         {
           "name": "franceinfo",
           "url": "https://www.franceinfo.fr/societe/justice/francis-heaulme/mort-de-francis-heaulme-quels-sont-les-11-meurtres-pour-lesquels-le-tueur-en-serie-avait-ete-condamne_8318046.html#xtor=RSS-3-[lestitres]"
@@ -366,6 +466,48 @@ window.SCOOP_DAYS['2026-12-07'] = {
           "name": "20 Minutes",
           "url": "https://www.20minutes.fr/faits_divers/4268340-20261207-tueur-serie-francis-heaulme-decede-prison-age-67-ans?at_medium=display&at_campaign=149"
         }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Lycéens et étudiants : Lecornu annonce 60 000 places en plus dans le supérieur et 100 000 boursiers",
+      "sujet": "La réponse du gouvernement à plus de deux mois de mobilisation de la jeunesse",
+      "text": "Le Premier ministre **Sébastien Lecornu** a présenté lundi 7 décembre, à **Matignon**, des mesures pour répondre à la colère des lycéens et des étudiants, mobilisés depuis fin septembre : **60 000 places supplémentaires** dans l'enseignement supérieur, dont **30 000 dès l'an prochain**, et **100 000 nouveaux boursiers** à la rentrée 2027. Interrogé sur le budget 2027, il a affirmé qu'il « prendra » sa responsabilité (le **49.3**) « si personne au Parlement » ne le fait.",
+      "why": "Les syndicats étudiants sont divisés : la Fage appelle à mettre fin à la mobilisation, tandis que l'Unef et l'Union étudiante veulent la poursuivre, jugeant les annonces « encourageantes » mais « insuffisantes » (franceinfo, Le Figaro).",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/france/20261207-places-suppl%C3%A9mentaires-boursiers-les-annonces-de-lecornu-pour-les-lyc%C3%A9ens-et-%C3%A9tudiants", titre: 'Places supplémentaires, boursiers : les annonces du gouvernement pour les lycéens et les étudiants', extrait: 'Le Premier ministre Sébastien Lecornu a tenu, lundi, une conférence de presse à Matignon pour dévoiler "des annonces importantes" visant à répondre à la colère des lycéens et étudiants, mobilisés depuis fin septembre. Parmi les mesures anno...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261207-mouvement-lyc%C3%A9en-en-france-le-gouvernement-annonce-60-000-nouvelles-places-d-%C3%A9tudiants-et-100-000-nouveaux-boursiers", titre: 'Mouvement lycéen en France: le gouvernement annonce 60 000 nouvelles places d\'étudiants et 100 000 nouveaux boursiers', extrait: 'Le gouvernement français a annoncé lundi 7 décembre plusieurs mesures en réponse à la colère des lycéens et des étudiants qui secouent le pays depuis septembre. Le Premier ministre Sébastien Lecornu a annoncé la création de 60 000 places su...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/enseignement-superieur-le-gouvernement-va-creer-60-000-places-supplementaires-pour-les-etudiants-annonce-sebastien-lecornu-20261207", titre: 'Contrôle continu au lycée, 60 000 places en plus à l’université… Ce qu’il faut retenir des annonces du gouvernement pour les lycéens et étudiants', extrait: 'Face aux blocages de lycées et d’universités, le premier ministre et les ministres de l’Éducation et de l’Enseignement supérieur ont dévoilé ce lundi une série de mesures destinées à répondre aux attentes des jeunes.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/des-annonces-encourageantes-mais-insuffisantes-juge-l-union-etudiante-apres-la-conference-de-presse-de-sebastien-lecornu_8318550.html", titre: '"Des annonces encourageantes" mais "insuffisantes", juge l\'Union étudiante après la conférence de presse de Sébastien Lecornu', extrait: '"La mobilisation doit continuer à exister", défend Sabrine Kharbach, porte-parole de l\'Union étudiante, lundi sur franceinfo, alors que le syndicat étudiant la Fage appelle de son côté à mettre fin à la mobilisation.' }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Présidentielle 2027 : huit candidats passent un grand oral sur leur rapport à la presse",
+      "sujet": "Les candidats à l'Élysée interrogés sur la liberté d'informer et le pluralisme",
+      "text": "Huit candidats à la présidentielle ont été interrogés lundi 7 décembre par l'**Association de la presse présidentielle** lors d'un « grand oral » sur leur rapport aux journalistes, à l'heure où les responsables politiques sont tentés de **contourner les médias**. **Jean-Luc Mélenchon** (LFI) a assuré que « la presse se déchaînera contre moi » et proposé de créer « un vrai conseil de déontologie ».",
+      "why": "Les sujets abordés vont de l'audiovisuel public à l'intelligence artificielle et à la liberté d'informer (Le Figaro) : la place des médias sera un enjeu de la campagne.",
+      "sources": [
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/audiovisuel-public-ia-liberte-d-informer-ce-qu-il-faut-retenir-du-grand-oral-de-huit-candidats-a-la-presidentielle-sur-leur-rapport-a-la-presse-20261207", titre: 'Audiovisuel public, IA, liberté d’informer… Ce qu’il faut retenir du grand oral de huit candidats à la présidentielle sur leur rapport à la presse', extrait: 'Ce lundi, huit candidats étaient interrogés par l’Association de la presse présidentielle, lors d’un grand oral qui «s’inscrit dans une réflexion plus large à l’heure où les responsables politiques sont tentés de contourner les journalistes...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html", titre: 'Présidentielle 2027 : "La presse se déchaînera contre moi, c\'est certain", assure Jean-Luc Mélenchon, qui propose de créer "un vrai conseil de déontologie"', extrait: 'Le candidat de LFI était interrogé lundi, à l\'instar d\'autres prétendants à l\'Elysée, par l\'Association de la presse présidentielle sur sa conception de la liberté des journalistes et du pluralisme dans les médias.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/politique/4268325-20261207-direct-presidentielle-2027-glucksmann-appelle-rejeter-autant-melenchon-pen-colere-lfi", titre: 'EN DIRECT Présidentielle 2027 : Le Pen veut pouvoir critiquer la presse, Lecornu « lucide » sur sa situation précaire...', extrait: 'Annonces, petites phrases, programmes… Retrouvez les informations de ce lundi 7 décembre concernant la campagne présidentielle 2027' },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/07/jean-luc-melenchon-quinze-ans-d-un-rapport-conflictuel-aux-medias_6819072_3234.html", titre: 'Jean-Luc Mélenchon, quinze ans d’un rapport conflictuel aux médias', extrait: 'L’approche de l’élection présidentielle de 2027 ne semble pas inciter le candidat de La France insoumise à tempérer ses remontrances à la presse écrite, télévisée ou radio. Si certaines sont justifiées, elles témoignent surtout d’une straté...' }
       ]
     }
   ],
@@ -1036,9 +1178,100 @@ window.SCOOP_DAYS['2026-12-07'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Combien de places supplémentaires dans le supérieur Sébastien Lecornu a-t-il annoncées ?",
+          "c": [
+            "60 000",
+            "10 000",
+            "200 000",
+            "5 000"
+          ],
+          "a": 0,
+          "x": "France 24, RFI et Le Figaro : 60 000 places, dont 30 000 dès l'an prochain."
+        },
+        {
+          "t": "qcm",
+          "q": "Combien de nouveaux boursiers sont annoncés pour la rentrée 2027 ?",
+          "c": ["100 000", "10 000", "500 000", "1 000"],
+          "a": 0,
+          "x": "RFI et France 24 : 100 000 nouveaux boursiers à la rentrée 2027."
+        },
+        {
+          "t": "vf",
+          "q": "La Fage appelle à poursuivre la mobilisation, alors que l'Unef et l'Union étudiante veulent l'arrêter.",
+          "a": false,
+          "x": "C'est l'inverse : la Fage appelle à y mettre fin, l'Unef et l'Union étudiante veulent la poursuivre (Le Figaro, Libération)."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle association a interrogé huit candidats à la présidentielle sur leur rapport à la presse ?",
+          "c": [
+            "L'Association de la presse présidentielle",
+            "Reporters sans frontières",
+            "L'Arcom",
+            "Le Syndicat national des journalistes"
+          ],
+          "a": 0,
+          "x": "Le Figaro et franceinfo : grand oral organisé lundi 7 décembre par l'Association de la presse présidentielle."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle mesure Jean-Luc Mélenchon propose-t-il pour les médias ?",
+          "c": [
+            "Un conseil de déontologie",
+            "La suppression de l'audiovisuel public",
+            "Une taxe sur la presse",
+            "Un ministère de l'Information"
+          ],
+          "a": 0,
+          "x": "franceinfo : il propose de créer « un vrai conseil de déontologie »."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Titre",
+          "src": "Dépêche :\n\nLe Premier ministre Sébastien Lecornu a annoncé lundi 7 décembre 60 000 places supplémentaires dans l'enseignement supérieur, dont 30 000 dès l'an prochain, et 100 000 nouveaux boursiers à la rentrée 2027, en réponse à la mobilisation des lycéens et étudiants.\n\nRédige un **titre** de 80 signes maximum.",
+          "max": 80,
+          "model": "Lecornu annonce 60 000 places en plus dans le supérieur",
+          "crit": [
+            "Le fait : les annonces de Lecornu",
+            "Un chiffre : 60 000 places ou 100 000 boursiers",
+            "Moins de 80 signes, sans point final"
+          ]
+        }
+      ]
     }
   ],
-  "updates": [{"at": "11:00", "stories": [10, 11, 12]}, {"at": "14:00", "stories": [13, 14]}],
+  "updates": [
+    {
+      "at": "11:00",
+      "stories": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        13,
+        14
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        15,
+        16
+      ]
+    }
+  ],
   "shorts": [
     {
       "id": "xR8BwKH4bwg",
