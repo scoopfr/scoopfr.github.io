@@ -262,6 +262,65 @@ window.SCOOP_DAYS['2026-12-07'] = {
           "name": "Libération",
           "url": "https://www.liberation.fr/environnement/pollution/projet-dincinerateur-pres-de-paris-les-habitants-de-vitry-tres-mobilises-pour-voter-ce-dimanche-20261206_A56JGXZQFJBPLBR446KRSXK6DA/", titre: 'Incinérateur de Vitry : le projet près de Paris rejeté à près de 99 % par les habitants', extrait: 'Une consultation avait lieu dimanche sur la future usine qui doit permettre de produire de la chaleur en brûlant du bois et des combustibles solides de récupération. Beaucoup de riverains craignent pour leur santé.' }
       ]
+    },
+    {
+      "tag": "Climat",
+      "title": "Adaptation au changement climatique : le gouvernement annonce un plan de 50 milliards d'euros",
+      "sujet": "Après l'été caniculaire, un plan sur cinq ans pour adapter la France",
+      "text": "Après l'été caniculaire vécu en France, le gouvernement annonce lundi 7 décembre un plan de **50 milliards d'euros sur cinq ans** pour accélérer l'adaptation du pays au réchauffement climatique. La ministre de la Transition écologique, **Monique Barbut**, en esquisse les contours dans *Le Parisien* : écoles, hôpitaux, logements, transports et forêts doivent être adaptés à la montée des températures et aux incendies.",
+      "why": "On distingue l'**atténuation** (réduire les émissions de gaz à effet de serre) de l'**adaptation** (protéger les habitants et les bâtiments des effets déjà là, comme la canicule). Ce plan relève du second volet ; les sources ne détaillent pas encore chaque mesure.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/07/canicule-monique-barbut-annonce-que-le-gouvernement-va-investir-50-milliards-d-euros-pour-faire-face-a-la-montee-des-temperatures-et-aux-incendies_6819083_3244.html"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261207-france-apr%C3%A8s-l-%C3%A9t%C3%A9-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros-pour-l-adaptation"
+        }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Notre-Dame de Paris : Macron inaugure six vitraux contemporains, très controversés",
+      "sujet": "Des baies contemporaines inaugurées dans la cathédrale, deux ans après sa réouverture",
+      "text": "Emmanuel Macron a inauguré lundi 7 décembre, deux ans après la réouverture de la cathédrale, **six nouveaux vitraux** de la peintre **Claire Tabouret** à Notre-Dame de Paris. Hauts de sept mètres et larges de quatre, ils représentent chacun un verset de la Bible consacré à la **Pentecôte**. Le projet est né d'une « volonté commune » du chef de l'État et de l'archevêque de Paris, Laurent Ulrich. Il est critiqué par des défenseurs du patrimoine : l'association Sites et monuments dénonce « un caprice » du président.",
+      "why": "La polémique oppose deux conceptions du **patrimoine** : le conserver tel quel, ou y ajouter des créations contemporaines. Une bataille judiciaire est en cours, selon *Libération*, mais les vitraux ont tout de même été inaugurés.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/incendie-de-notre-dame/article/2026/12/07/notre-dame-de-paris-emmanuel-macron-inaugure-les-nouveaux-vitraux-de-la-cathedrale-voulus-par-l-eglise-mais-critiques-par-les-defenseurs-du-patrimoine_6819077_5450561.html"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261207-france-les-six-nouveaux-vitraux-controvers%C3%A9s-de-notre-dame-de-paris-d%C3%A9voil%C3%A9s-ce-lundi"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/culture/patrimoine/notre-dame-de-paris-decouvrez-en-images-les-nouveaux-vitraux-de-la-cathedrale-20261207"
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Vol MH370 : la Malaisie relance les recherches plus de douze ans après la disparition",
+      "sujet": "Un mystère de l'aviation qui dure depuis 2014",
+      "text": "La **Malaisie** relance les recherches du **vol MH370** de Malaysia Airlines. Le Boeing 777, qui reliait Kuala Lumpur à Pékin avec **239 personnes** à bord, a disparu des écrans radars le 8 mars 2014 ; le mystère reste entier. Les recherches, confiées à la société d'exploration en eaux profondes **Ocean Infinity**, seront « menées de manière intermittente sur une période cumulée de soixante jours », selon le ministère malaisien des Transports.",
+      "why": "La disparition du MH370 est souvent décrite comme l'un des plus grands mystères de l'aviation civile. Ocean Infinity est une société privée mandatée par l'État malaisien : les sources ne disent pas ce qui est attendu de cette nouvelle campagne.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/07/vol-mh370-la-malaisie-relance-les-recherches-plus-de-douze-ans-apres-la-disparition-du-boeing-777_6819080_3210.html"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/asie/boeing-disparu/les-recherches-pour-retrouver-le-vol-mh370-disparu-ont-repris-dans-l-ocean-indien_8317785.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/asie-pacifique/les-recherches-de-lepave-du-mh370-relancees-douze-ans-apres-la-mysterieuse-disparition-de-lavion-20261207_BCG7GIYYCFGXTFLSTF5JZEZVSA/"
+        }
+      ]
     }
   ],
   "memo": [
@@ -779,8 +838,91 @@ window.SCOOP_DAYS['2026-12-07'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel montant le gouvernement annonce-t-il pour adapter la France au réchauffement climatique ?",
+          "c": [
+            "50 milliards d'euros sur cinq ans",
+            "5 milliards d'euros sur un an",
+            "500 millions d'euros sur dix ans",
+            "50 milliards d'euros sur un an"
+          ],
+          "a": 0,
+          "x": "Le Monde et RFI : un plan de 50 milliards d'euros sur cinq ans."
+        },
+        {
+          "t": "qcm",
+          "q": "Dans quel journal la ministre Monique Barbut esquisse-t-elle ce plan ?",
+          "c": [
+            "Le Parisien",
+            "Le Figaro",
+            "Libération",
+            "Ouest-France"
+          ],
+          "a": 0,
+          "x": "Le Monde : elle en esquisse les contours dans « Le Parisien »."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle artiste a dessiné les six nouveaux vitraux de Notre-Dame de Paris ?",
+          "c": [
+            "Claire Tabouret",
+            "Laurent Ulrich",
+            "Giorgia Meloni",
+            "Monique Barbut"
+          ],
+          "a": 0,
+          "x": "RFI : les baies ont été dessinées par la peintre Claire Tabouret."
+        },
+        {
+          "t": "vf",
+          "q": "Les nouveaux vitraux de Notre-Dame représentent chacun un verset de la Bible consacré à la Pentecôte.",
+          "a": true,
+          "x": "Le Monde et Le Figaro : un verset consacré à la Pentecôte."
+        },
+        {
+          "t": "input",
+          "q": "Combien de personnes se trouvaient à bord du vol MH370 ?",
+          "a": [
+            "239",
+            "239 personnes"
+          ],
+          "x": "Franceinfo : le Boeing 777 transportait 239 personnes."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle société mène les recherches du vol MH370 pour la Malaisie ?",
+          "c": [
+            "Ocean Infinity",
+            "Malaysia Airlines",
+            "Rockstar Games",
+            "Boeing"
+          ],
+          "a": 0,
+          "x": "Libération et Le Temps : la Malaisie a renouvelé son contrat avec Ocean Infinity."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Titre",
+          "src": "Dépêche :\n\nLa Malaisie relance les recherches du vol MH370, un Boeing 777 de Malaysia Airlines disparu le 8 mars 2014 avec 239 personnes à bord entre Kuala Lumpur et Pékin. Les recherches, confiées à la société Ocean Infinity, seront menées de manière intermittente sur soixante jours cumulés.\n\nRédige un **titre** de 80 signes maximum.",
+          "max": 80,
+          "model": "MH370 : la Malaisie relance les recherches douze ans après",
+          "crit": [
+            "Le nom du vol (MH370)",
+            "Le fait : relance des recherches par la Malaisie",
+            "Moins de 80 signes, sans point final"
+          ]
+        }
+      ]
     }
   ],
+  "updates": [{"at": "11:00", "stories": [10, 11, 12]}],
   "shorts": [
     {
       "id": "xR8BwKH4bwg",
