@@ -321,6 +321,52 @@ window.SCOOP_DAYS['2026-12-07'] = {
           "url": "https://www.liberation.fr/international/asie-pacifique/les-recherches-de-lepave-du-mh370-relancees-douze-ans-apres-la-mysterieuse-disparition-de-lavion-20261207_BCG7GIYYCFGXTFLSTF5JZEZVSA/"
         }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Nigeria : le gouvernement déclare le pays exempt d'Ebola après quarante-deux jours sans nouveau cas",
+      "sujet": "La fin d'une épidémie d'Ebola au Nigeria",
+      "text": "Le ministre nigérian de la Santé, **Muhammad Ali Pate**, a déclaré lundi 7 décembre que le **Nigeria** était désormais **exempt d'Ebola**, après **quarante-deux jours** sans nouveau cas. Le premier cas de la maladie dans le pays avait été signalé en **octobre**.",
+      "why": "Une épidémie d'Ebola est déclarée terminée après une période de surveillance de **quarante-deux jours** sans nouveau cas, soit deux fois la durée maximale d'incubation du virus. Les sources citées ne détaillent pas ici le nombre total de cas.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/07/nigeria-le-gouvernement-declare-le-pays-exempt-d-ebola-apres-quarante-deux-jours-sans-nouveau-cas_6819111_3212.html"
+        },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/monde/afrique/le-ministre-de-la-sante-declare-le-nigeria-exempt-d-ebola-apres-42-jours-sans-nouveau-cas"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Francis Heaulme, tueur en série surnommé « le routard du crime », est mort en détention à 67 ans",
+      "sujet": "La mort d'un tueur en série emblématique des affaires criminelles françaises",
+      "text": "Le tueur en série **Francis Heaulme**, surnommé « **le routard du crime** », est mort lundi 7 décembre à l'âge de **67 ans** dans la prison d'**Ensisheim** (Haut-Rhin), ont indiqué à l'AFP une source proche du dossier et la cour d'appel de Colmar. Il avait été condamné pour **onze homicides** commis entre 1984 et 1992 et purgeait plusieurs peines, dont certaines à perpétuité.",
+      "why": "Sa mort éteint toute possibilité de le juger pour d'éventuels autres crimes : la fille d'une victime de 1989 dans le Vaucluse dit, selon son avocat, son « sentiment de gâchis » de ne pas pouvoir faire juger l'homme qui a tué son père (franceinfo).",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/07/francis-heaulme-tueur-en-serie-condamne-pour-onze-homicides-est-mort-en-detention-a-l-age-de-67-ans_6819090_3224.html"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261207-france-le-tueur-en-s%C3%A9rie-francis-heaulme-est-mort-en-prison-%C3%A0-67-ans"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/justice/francis-heaulme/mort-de-francis-heaulme-quels-sont-les-11-meurtres-pour-lesquels-le-tueur-en-serie-avait-ete-condamne_8318046.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/faits_divers/4268340-20261207-tueur-serie-francis-heaulme-decede-prison-age-67-ans?at_medium=display&at_campaign=149"
+        }
+      ]
     }
   ],
   "memo": [
@@ -920,9 +966,79 @@ window.SCOOP_DAYS['2026-12-07'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Après combien de jours sans nouveau cas le Nigeria a-t-il été déclaré exempt d'Ebola ?",
+          "c": [
+            "Quarante-deux jours",
+            "14 jours",
+            "21 jours",
+            "100 jours"
+          ],
+          "a": 0,
+          "x": "Le Monde et Le Temps : quarante-deux jours sans nouveau cas."
+        },
+        {
+          "t": "qcm",
+          "q": "Quel ministre a déclaré le Nigeria exempt d'Ebola ?",
+          "c": [
+            "Le ministre de la Santé, Muhammad Ali Pate",
+            "Le ministre de la Défense",
+            "Le président du Sénat",
+            "Le ministre des Transports"
+          ],
+          "a": 0,
+          "x": "Le Monde : le ministre de la Santé Muhammad Ali Pate, lundi 7 décembre."
+        },
+        {
+          "t": "vf",
+          "q": "Le premier cas d'Ebola au Nigeria avait été signalé en octobre.",
+          "a": true,
+          "x": "Le Monde : le premier cas de la maladie avait été signalé en octobre."
+        },
+        {
+          "t": "input",
+          "q": "À quel âge Francis Heaulme est-il mort ?",
+          "a": [
+            "67",
+            "67 ans"
+          ],
+          "x": "Le Monde, RFI et 20 Minutes : il est mort à 67 ans."
+        },
+        {
+          "t": "qcm",
+          "q": "Combien d'homicides ont valu à Francis Heaulme ses condamnations ?",
+          "c": [
+            "Onze",
+            "Trois",
+            "Sept",
+            "Vingt"
+          ],
+          "a": 0,
+          "x": "Le Monde et 20 Minutes : onze homicides commis entre 1984 et 1992."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Titre",
+          "src": "Dépêche :\n\nLe tueur en série Francis Heaulme, surnommé « le routard du crime », est mort lundi 7 décembre à 67 ans dans la prison d'Ensisheim (Haut-Rhin). Il avait été condamné pour onze homicides commis entre 1984 et 1992.\n\nRédige un **titre** de 80 signes maximum.",
+          "max": 80,
+          "model": "Mort du tueur en série Francis Heaulme en détention à 67 ans",
+          "crit": [
+            "Le nom : Francis Heaulme",
+            "Le fait : sa mort en détention",
+            "Moins de 80 signes, sans point final"
+          ]
+        }
+      ]
     }
   ],
-  "updates": [{"at": "11:00", "stories": [10, 11, 12]}],
+  "updates": [{"at": "11:00", "stories": [10, 11, 12]}, {"at": "14:00", "stories": [13, 14]}],
   "shorts": [
     {
       "id": "xR8BwKH4bwg",
