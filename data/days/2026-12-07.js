@@ -509,6 +509,41 @@ window.SCOOP_DAYS['2026-12-07'] = {
           "name": "Le Monde",
           "url": "https://www.lemonde.fr/economie/article/2026/12/07/jean-luc-melenchon-quinze-ans-d-un-rapport-conflictuel-aux-medias_6819072_3234.html", titre: 'Jean-Luc Mélenchon, quinze ans d’un rapport conflictuel aux médias', extrait: 'L’approche de l’élection présidentielle de 2027 ne semble pas inciter le candidat de La France insoumise à tempérer ses remontrances à la presse écrite, télévisée ou radio. Si certaines sont justifiées, elles témoignent surtout d’une straté...' }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Venezuela : une ONG chiffre à 36 milliards de dollars la corruption attribuée au couple Maduro",
+      "sujet": "Un rapport d'ONG sur la corruption de l'ancien président vénézuélien",
+      "text": "L'antenne vénézuélienne de **Transparency International** accuse l'ancien président **Nicolás Maduro** et son épouse **Cilia Flores**, tous deux enlevés par l'armée américaine début janvier, d'avoir détourné **36 milliards de dollars** en plus d'une dizaine d'années, via un vaste réseau de corruption au Venezuela et à l'étranger. Le rapport recense **154 affaires de corruption**.",
+      "why": "Le rapport a été remis à la justice américaine (Le Figaro, dépêche AFP) : il pourrait nourrir les procédures visant le couple.",
+      "sources": [
+        { "name": "Le Monde", "url": "https://www.lemonde.fr/international/article/2026/12/07/l-antenne-venezuelienne-de-transparency-international-accuse-le-couple-maduro-d-avoir-detourne-36-milliards-de-dollars_6819169_3210.html", titre: "L’antenne vénézuélienne de Transparency International accuse le couple Maduro d’avoir détourné 36 milliards de dollars", extrait: "L’ancien président vénézuélien et sa femme, tous deux enlevés par l’armée américaine au début de janvier, auraient, pendant plus d’une dizaine d’années, monté et entretenu un vaste réseau de corruption dans leur pays, et à l’étranger." },
+        { "name": "Le Figaro", "url": "https://www.lefigaro.fr/flash-actu/venezuela-la-corruption-attribuee-au-couple-maduro-a-coute-36-milliards-de-dollars-au-pays-denonce-une-ong-20261207", titre: "Venezuela : la corruption attribuée au couple Maduro a coûté 36 milliards de dollars au pays, dénonce une ONG", extrait: "Le rapport de la branche vénézuélienne de Transparency International recense 154 affaires de corruption. Il a été remis à la justice américaine." },
+        { "name": "Ouest-France", "url": "https://www.ouest-france.fr/faits-divers/corruption/lex-president-du-venezuela-nicolas-maduro-et-son-epouse-cilia-flores-sont-accuses-de-36-milliards-de-dollars-de-corruption-e980dc40-f26f-11f1-bc2f-c3f38f7e51a5", titre: "L’ex-président du Venezuela Nicolás Maduro et son épouse Cilia Flores sont accusés de 36 milliards de dollars de corruption par une ONG", extrait: "Le président déchu du Venezuela, Nicolás Maduro, et son épouse, Cilia Flores, sont accusés par une organisation non gouvernementale (ONG) d’avoir coûté à leur pays 36 milliards de dollars dans des affaires de corruption." }
+      ]
+    },
+    {
+      "tag": "Europe",
+      "title": "Bruxelles assouplit ses règles sur les fusions pour faire émerger des « champions mondiaux »",
+      "sujet": "Refonte de la politique européenne de la concurrence",
+      "text": "La **Commission européenne** a dévoilé lundi 7 décembre une refonte de sa politique de la concurrence : la **compétitivité** des entreprises, leur capacité à **innover** et la **résilience** du continent pèseront désormais davantage dans l'examen des concentrations. Cette nouvelle doctrine s'appliquera aux demandes de fusions et acquisitions notifiées à Bruxelles à compter du **1er janvier 2027**.",
+      "why": "Depuis de longues années, économistes et États de l'UE réclament des réformes pour aider les entreprises européennes à devenir leaders mondiaux (RFI) ; la Commission assure continuer à protéger la saine concurrence (Le Monde).",
+      "sources": [
+        { "name": "Le Monde", "url": "https://www.lemonde.fr/economie/article/2026/12/07/l-ue-assouplit-ses-regles-sur-les-fusions-des-entreprises-pour-faciliter-l-emergence-de-champions-mondiaux_6819098_3234.html", titre: "L’UE assouplit ses règles sur les fusions des entreprises pour faciliter l’émergence de « champions mondiaux »", extrait: "Cette nouvelle doctrine s’appliquera à toutes les demandes d’autorisation de fusions et acquisitions notifiées à Bruxelles à compter du 1ᵉʳ janvier 2027. La Commission européenne assure toutefois continuer à protéger la saine concurrence." },
+        { "name": "RFI", "url": "https://www.rfi.fr/fr/europe/20261207-l-ue-revoit-ses-r%C3%A8gles-sur-les-fusions-d-entreprises-pour-favoriser-la-cr%C3%A9ation-de-champions-mondiaux", titre: "L'UE revoit ses règles sur les fusions d'entreprises pour favoriser la création de «champions mondiaux»", extrait: "Depuis de longues années, les économistes et les États de l’Union européenne appellent à des réformes pour aider les entreprises à se positionner comme leaders sur les marchés mondiaux." }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "New York : un chef cuisinier chinois battu à mort dans le métro, trois adolescents inculpés",
+      "sujet": "Une agression qui ravive les craintes de violences anti-asiatiques",
+      "text": "Un chef cuisinier chinois, **Liang Jie Cai**, a succombé vendredi à ses blessures après avoir été agressé par des adolescents sur un quai du métro de New York. **Trois adolescents** sont poursuivis : deux garçons de 17 et 13 ans sont inculpés de tentative de meurtre, une fille de 15 ans d'agression en bande. Le procureur de **Brooklyn** va demander la requalification en « meurtre » pour le plus âgé.",
+      "why": "Sa mort a provoqué une vive émotion dans la communauté américano-asiatique, avec des rassemblements à Brooklyn (France 24) ; un garçon de 13 ans doit comparaître lundi devant un tribunal pour mineurs (France 24).",
+      "sources": [
+        { "name": "Le Monde", "url": "https://www.lemonde.fr/international/article/2026/12/07/etats-unis-vif-emoi-apres-le-tabassage-a-mort-d-un-immigre-chinois-a-new-york-trois-adolescents-arretes_6819124_3210.html", titre: "Etats-Unis : vif émoi après le tabassage à mort d’un immigré chinois à New York, trois adolescents arrêtés", extrait: "Deux garçons, de 17 et 13 ans, ont été inculpés de tentative de meurtre et une fille de 15 ans est poursuivie pour agression en bande." },
+        { "name": "France 24", "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-le-meurtre-d-un-chef-chinois-%C3%A0-new-york-ravive-les-inqui%C3%A9tudes-sur-les-violences-anti-asiatiques", titre: "Le meurtre d’un chef chinois à New York ravive les inquiétudes sur les violences anti-asiatiques", extrait: "Agressé par des adolescents dans le métro de New York, un chef cuisinier chinois a succombé à ses blessures vendredi." },
+        { "name": "BBC News", "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko", titre: "What we know about New York subway killing of chef Liang Jie Cai", extrait: "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform." }
+      ]
     }
   ],
   "memo": [
@@ -1246,6 +1281,27 @@ window.SCOOP_DAYS['2026-12-07'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        { "t": "qcm", "q": "Quelle somme l'ONG accuse-t-elle le couple Maduro d'avoir fait perdre au Venezuela ?", "c": ["36 milliards de dollars", "3,6 milliards de dollars", "360 millions de dollars", "154 milliards de dollars"], "a": 0, "x": "Le Monde, Le Figaro et Ouest-France : 36 milliards de dollars de corruption." },
+        { "t": "qcm", "q": "Quelle ONG a publié le rapport sur la corruption attribuée au couple Maduro ?", "c": ["La branche vénézuélienne de Transparency International", "Amnesty International", "Reporters sans frontières", "Human Rights Watch"], "a": 0, "x": "Le Monde et Le Figaro : le rapport vient de l'antenne vénézuélienne de Transparency International." },
+        { "t": "qcm", "q": "À partir de quand la nouvelle doctrine européenne sur les fusions s'applique-t-elle ?", "c": ["1er janvier 2027", "7 décembre 2026", "1er juillet 2027", "1er janvier 2030"], "a": 0, "x": "Le Monde : elle s'appliquera aux demandes notifiées à Bruxelles à compter du 1er janvier 2027." },
+        { "t": "vf", "q": "La Commission européenne renforce ses règles sur les fusions pour limiter la taille des entreprises.", "a": false, "x": "C'est l'inverse : Bruxelles assouplit ses règles pour favoriser l'émergence de « champions mondiaux » (Le Monde, RFI)." },
+        { "t": "qcm", "q": "Dans quel lieu le chef cuisinier chinois a-t-il été agressé à New York ?", "c": ["Sur un quai du métro", "Dans son restaurant", "À Central Park", "Dans un bus"], "a": 0, "x": "BBC News et France 24 : l'agression a eu lieu dans le métro de New York." },
+        { "t": "input", "q": "Combien d'adolescents sont poursuivis dans cette affaire (en chiffres) ?", "a": ["3", "trois"], "x": "Le Monde et BBC News : trois adolescents sont poursuivis." },
+        {
+          "t": "write",
+          "q": "✍️ Titre",
+          "src": "Dépêche :\n\nL'antenne vénézuélienne de Transparency International accuse l'ancien président Nicolás Maduro et son épouse Cilia Flores d'avoir détourné 36 milliards de dollars en plus de dix ans. Le rapport recense 154 affaires de corruption et a été remis à la justice américaine.\n\nRédige un **titre** de 80 signes maximum.",
+          "max": 80,
+          "model": "Venezuela : 36 milliards détournés par le couple Maduro, selon une ONG",
+          "crit": ["Le fait : l'accusation d'une ONG", "Un chiffre : 36 milliards de dollars", "Moins de 80 signes, sans point final"]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1269,6 +1325,14 @@ window.SCOOP_DAYS['2026-12-07'] = {
       "stories": [
         15,
         16
+      ]
+    },
+    {
+      "at": "21:00",
+      "stories": [
+        17,
+        18,
+        19
       ]
     }
   ],
