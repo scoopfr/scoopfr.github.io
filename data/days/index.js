@@ -1,5 +1,6 @@
 /* Scoop — index des éditions (le plus récent en premier). Mis à jour automatiquement. */
 window.SCOOP_DAYS_INDEX = [
+  {"date": "2026-12-07", "title": "Eisenkot prêt à gouverner Israël, Le Pen à Rome, procès Bolloré", "lessons": 3},
   {"date": "2026-12-06", "title": "Hasan fusillé au Texas, Mélenchon au Havre, frappes russes en Ukraine", "lessons": 8},
   {"date": "2026-12-05", "title": "Faux échange Macron-Burnham, Lagarde à Davos, hommage à Trappes", "lessons": 7},
   {"date": "2026-12-04", "title": "Huang avoue la contrebande de puces, faux document russe, hommage à Trappes", "lessons": 7},
