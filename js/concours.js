@@ -72,6 +72,40 @@
     return rows;
   }
 
+  // ---------- Portes ouvertes ----------
+  const JPO = D.jpo || {}, JPO_MISS = D.jpoMissing || {};
+  const MODES = { 'sur place': ['🏫', 'Sur place'], 'en ligne': ['💻', 'En ligne'], 'hybride': ['🏫💻', 'Sur place et en ligne'], '': ['❔', 'Format à confirmer'] };
+  const jpoDay = j => { const a = parseYmd(j.date), b = j.fin ? parseYmd(j.fin) : null, o = { weekday: 'short', day: 'numeric', month: 'short' };
+    return b ? `du ${a.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' })} au ${b.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' })}` : a.toLocaleDateString('fr-FR', o); };
+  const jpoNext = short => (JPO[short] || []).filter(j => (j.fin || j.date) >= TODAY).sort((a, b) => a.date < b.date ? -1 : 1);
+  const jpoMode = j => MODES[j.mode] || MODES[''];
+  let jpoFilter = 'all';
+  function jpoLine(j, short) {
+    const [ic, ml] = jpoMode(j), soon = days(parseYmd(j.date), today());
+    return `<li class="cc-jpo ${j.mode === 'en ligne' ? 'web' : ''}">
+      <span class="cc-jpo-d">${esc(jpoDay(j))}${j.heure ? `<small>${esc(j.heure)}</small>` : ''}</span>
+      <span class="cc-jpo-t"><span>${short ? `<b>${esc(short)}</b> · ` : ''}${esc(j.titre)}</span>
+        <small><span class="cc-jpo-m">${ic} ${esc(ml)}</span>${j.lieu ? ` · ${esc(j.lieu)}` : ''}${soon >= 0 && soon <= 7 ? ` · <b class="cc-jpo-soon">${soon === 0 ? 'aujourd\'hui' : soon === 1 ? 'demain' : `dans ${soon} j`}</b>` : ''}</small>
+        ${j.note ? `<small class="cc-jpo-n">ℹ️ ${esc(j.note)}</small>` : ''}
+        <a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.source)} ↗</a></span></li>`;
+  }
+  function jpoSection(rows) {
+    const on = rows.filter(r => r.on), list = [];
+    on.forEach(r => jpoNext(r.s.short).forEach(j => list.push([j, r.s.short])));
+    list.sort((a, b) => a[0].date < b[0].date ? -1 : 1);
+    const keep = ([j]) => jpoFilter === 'all' || (jpoFilter === 'web' ? (j.mode === 'en ligne' || j.mode === 'hybride') : (j.mode === 'sur place' || j.mode === 'hybride'));
+    const shown = list.filter(keep), nWeb = list.filter(([j]) => j.mode === 'en ligne' || j.mode === 'hybride').length;
+    const none = on.filter(r => !jpoNext(r.s.short).length);
+    const F = [['all', `Toutes (${list.length})`], ['place', `🏫 Sur place (${list.filter(([j]) => j.mode === 'sur place' || j.mode === 'hybride').length})`], ['web', `💻 En ligne (${nWeb})`]];
+    return `<div class="card cc-jpos"><div class="kicker">🚪 Portes ouvertes de mes écoles</div>
+      <p class="muted cc-jpo-intro">Sur place pour visiter et rencontrer les étudiants, en ligne pour poser tes questions de chez toi. C'est aussi là qu'on apprend les détails du concours.</p>
+      ${list.length ? `<div class="cc-chips cc-jpo-f">${F.map(([k, l]) => `<button type="button" class="cc-chip ${jpoFilter === k ? 'on' : ''}" data-cc-jpof="${k}" aria-pressed="${jpoFilter === k}">${l}</button>`).join('')}</div>
+        <ul class="cc-jpo-list">${shown.map(([j, s]) => jpoLine(j, s)).join('') || '<li class="muted">Aucune date dans ce format pour tes écoles.</li>'}</ul>` : `<p class="muted">${on.length ? 'Aucune date annoncée pour les écoles cochées.' : 'Coche des écoles pour voir leurs portes ouvertes.'}</p>`}
+      ${none.length ? `<details class="cc-jpo-none"><summary>${none.length} école${none.length > 1 ? 's' : ''} sans date annoncée</summary><ul>${none.map(r => `<li><b>${esc(r.s.short)}</b> : ${esc(JPO_MISS[r.s.short] || 'Pas de nouvelle date annoncée.')}</li>`).join('')}</ul></details>` : ''}
+      <p class="cc-jpo-foot">Dates vérifiées le ${esc(parseYmd(D.jpoUpdated || TODAY).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' }))} sur les sites des écoles. Elles s'ajoutent aussi à ton agenda (bouton 📅). Inscription souvent obligatoire : clique sur la source.</p>
+    </div>`;
+  }
+
   const TIERS = { top: ['Prioritaire', 'ok'], try: ['À tenter', 'info'], plan: ['Plan B', 'mute'], out: ['Hors niveau', 'mute'] };
   const gsearch = s => `https://www.google.com/search?q=${encodeURIComponent(s.name + ' concours journalisme inscription 2027')}`;
 
@@ -82,6 +116,7 @@
       <div class="cc-main">
         <div class="cc-top"><b class="cc-name">${esc(s.short)}</b><span class="cc-badge ${tc}">${tl}</span><span class="cc-city">${esc(s.city)}</span></div>
         <div class="cc-line"><span class="cc-st ${st.cls}">${esc(st.text)}</span><span class="cc-fee">${d.fee ? d.fee + ' €' : 'Gratuit'}</span></div>
+        ${(() => { const n = jpoNext(s.short)[0]; return n ? `<div class="cc-jpo-mini">🚪 Portes ouvertes : <b>${esc(jpoDay(n))}</b> · ${jpoMode(n)[0]} ${esc(jpoMode(n)[1].toLowerCase())}</div>` : ''; })()}
         ${r.tier === 'out' ? `<p class="cc-why-out">${esc(r.el.why)}</p>` : ''}
         <details class="cc-more"><summary>Détails</summary>
           <div class="cc-full">${esc(s.diploma)}</div>
@@ -89,6 +124,7 @@
           <dl><dt>Inscriptions</dt><dd>${esc(s.reg)}</dd><dt>Écrits / dossier</dt><dd>${esc(s.written)}</dd><dt>Oraux</dt><dd>${esc(s.oral)}</dd></dl>
           ${s.note ? `<p class="p-snote">💡 ${rich(s.note)}</p>` : ''}
           ${d.note ? `<p class="p-snote">📌 ${esc(d.note)}</p>` : ''}
+          <div class="cc-jpo-det"><b>🚪 Portes ouvertes</b>${jpoNext(s.short).length ? `<ul class="cc-jpo-list">${jpoNext(s.short).map(j => jpoLine(j)).join('')}</ul>` : `<p class="muted">${esc(JPO_MISS[s.short] || 'Pas de date annoncée.')}</p>`}</div>
           ${d.scholarship ? `<p class="p-snote">🎓 ${esc(d.scholarship)}</p>` : ''}
           <p style="margin-top:8px"><a href="${esc(gsearch(s))}" target="_blank" rel="noopener">Trouver la page officielle ↗</a>${d.platform ? ` · inscription via <b>${esc(d.platform)}</b>` : ''}</p>
         </details>
@@ -109,6 +145,7 @@
       </div>
       ${!p.level ? `<div class="banner">👆 <span>Indique ton niveau ci-dessus : je masque ce qui n'est pas accessible et je classe le reste pour toi.</span></div>` : ''}
       ${next.length ? `<div class="card cc-next"><div class="kicker">À faire en premier</div><ol>${next.map(r => `<li><b>${esc(r.s.short)}</b> : ${esc(r.st.text)}</li>`).join('')}</ol></div>` : ''}
+      ${jpoSection(rows)}
       <div class="cc-actions"><button class="btn small primary" data-cc-ics>📅 Mettre mes échéances dans mon agenda</button>
         <button class="btn small ghost" data-cc-reset>↺ Revenir à la sélection automatique</button></div>
       <h3 class="cc-h">Mes écoles <small>${on.length} sélectionnée${on.length > 1 ? 's' : ''}</small></h3>${on.map(card).join('') || '<p class="muted">Aucune école cochée pour l\'instant.</p>'}
@@ -140,7 +177,7 @@
       <details class="cc-out"><summary>🎓 Les aides si tu es boursier·ère</summary>
       <div class="list">${D.aides.map(a => `<div class="card p-voice"><div class="p-vwho">${esc(a.title)}</div><p style="margin:6px 0 4px;font-size:14px">${esc(a.text)}</p><div class="p-src"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.source)} ↗</a></div></div>`).join('')}</div></details>
       <p style="margin-top:12px"><a href="#/learn/prepa/ecoles">🏫 Voir les fiches détaillées des 16 écoles ›</a></p>
-      <p class="muted cc-foot">Dates : session 2026 reportées sur 2027 (L'Etudiant, mars 2026), sauf l'ESJ Lille dont l'école a publié les dates 2027. Elles changent chaque année : vérifie sur le site de l'école avant de t'inscrire.</p>
+      <p class="muted cc-foot">Portes ouvertes : dates 2026-2027 vérifiées sur les sites des écoles. Dates de concours : session 2026 reportées sur 2027 (L'Etudiant, mars 2026), sauf l'ESJ Lille dont l'école a publié les dates 2027. Elles changent chaque année : vérifie sur le site de l'école avant de t'inscrire.</p>
     </div>`;
   }
 
@@ -160,6 +197,10 @@
         'BEGIN:VALARM', `TRIGGER:-P${alarm}D`, 'ACTION:DISPLAY', `DESCRIPTION:${title}`, 'END:VALARM', 'END:VEVENT'].join('\r\n'));
       if (r.st.s.open && r.st.code === 'soon') mk(r.st.s.open, `🟢 Ouverture des inscriptions : ${r.s.short}`, 1);
       mk(r.st.s.close, `🔴 Clôture des inscriptions : ${r.s.short}`, 7);
+      jpoNext(r.s.short).forEach(j => ev.push(['BEGIN:VEVENT', `UID:scoop-jpo-${r.s.short.replace(/\W/g, '')}-${j.date.replace(/-/g, '')}@scoopfr`, `DTSTAMP:${dt(today())}T000000Z`,
+        `DTSTART;VALUE=DATE:${j.date.replace(/-/g, '')}`, `DTEND;VALUE=DATE:${dt(nextDay(parseYmd(j.fin || j.date)))}`,
+        `SUMMARY:🚪 Portes ouvertes ${r.s.short} (${jpoMode(j)[1].toLowerCase()})`, `DESCRIPTION:${(j.titre + (j.heure ? ' · ' + j.heure : '') + (j.lieu ? ' · ' + j.lieu : '') + ' · ' + j.url).replace(/[,;]/g, m => '\\' + m)}`,
+        'BEGIN:VALARM', 'TRIGGER:-P2D', 'ACTION:DISPLAY', `DESCRIPTION:Portes ouvertes ${r.s.short}`, 'END:VALARM', 'END:VEVENT'].join('\r\n')));
     });
     if (!ev.length) { alert('Sélectionne au moins un concours.'); return; }
     const txt = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Scoop//Concours//FR', 'CALSCALE:GREGORIAN', ...ev, 'END:VCALENDAR'].join('\r\n');
@@ -173,7 +214,7 @@
     const c = e.target.closest('.cc'); if (!c) return;
     const p = prof();
     const set = (key, val) => { p[key] = val; };
-    const chip = e.target.closest('.cc-chip');
+    const chip = e.target.closest('.cc-chip:not([data-cc-jpof])');
     if (chip) {
       const g = chip.parentElement, d = chip.dataset;
       if ('ccLevel' in d) set('level', p.level === d.ccLevel ? '' : d.ccLevel);
@@ -188,6 +229,8 @@
       $$('.cc-chip', g).forEach(b => { const on = sel[key].includes(b.dataset[key]); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
       refresh(); return;
     }
+    const jf = e.target.closest('[data-cc-jpof]');
+    if (jf) { jpoFilter = jf.dataset.ccJpof; const box = jf.closest('.cc-jpos'); if (box) box.outerHTML = jpoSection(evaluate()); return; }
     if (e.target.closest('[data-cc-ics]')) { ics(); return; }
     if (e.target.closest('[data-cc-reset]')) { ctx.S.prepa.picked = {}; refresh(); return; }
   });

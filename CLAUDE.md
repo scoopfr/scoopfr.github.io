@@ -24,7 +24,7 @@ Trois niveaux (détails : `docs/EDITION_AUTOMATIQUE.md`) :
 3. **Secours sans IA** (GitHub Actions, `scripts/edition_secours.py`) 1 h 45 après, seulement si aucune routine n'a publié : revue de presse aux citations exactes et aux questions exactes par construction.
 
 Deux tâches planifiées (compte Nico2) complètent l'édition :
-- **Agenda des villes**, chaque matin vers 8 h 40 : `scripts/AGENDA_PROMPT.md` → `data/agenda.js` (vérif : `node scripts/check-agenda.js`).
+- **Agenda des villes**, chaque matin vers 8 h 40 : `scripts/AGENDA_PROMPT.md` → `data/agenda.js` (vérif : `node scripts/check-agenda.js`) ; le lundi, elle met aussi à jour les portes ouvertes des écoles dans `data/concours.js` (vérif : `node scripts/check-jpo.js`).
 - **QCM blanc de la semaine**, chaque lundi vers 9 h 20 : `scripts/QCM_HEBDO_PROMPT.md` → `data/qcm-semaine.js` (vérif : `node scripts/check-qcm.js`).
 
 Pour une édition à la main (rare), suis `scripts/DAILY_PROMPT.md` :

@@ -28,7 +28,7 @@ Le fichier mis à jour est `data/agenda.js`, affiché dans le Profil (« Cette s
 
 - **Chaque événement a au moins une source avec son URL**, vue dans un résultat de recherche ou une page réellement ouverte.
 - **Jamais d'événement, d'horaire ou de lieu inventé ou deviné.** Si les sources divergent (horaire, lieu, parcours), garde l'événement et écris l'écart dans `note`. Si le lieu n'est pas encore connu, écris « lieu pas encore confirmé ».
-- Ne touche qu'à `data/agenda.js`.
+- Ne touche qu'à `data/agenda.js` (et, le lundi, aux champs `jpo`, `jpoMissing` et `jpoUpdated` de `data/concours.js`).
 
 ## 3. Format
 
@@ -36,6 +36,14 @@ Le fichier mis à jour est `data/agenda.js`, affiché dans le Profil (« Cette s
 - `id` stable d'un jour à l'autre : `<ville en 3 lettres>-<date>-<mot-clé>` (ex. `lyo-2026-12-10-greve-tcl`).
 - `type` parmi : manifestation, greve, institution, conference, culture, sport, solidarite, autre.
 - Un événement de plusieurs jours commencé avant aujourd'hui reste (avec `fin` ≥ aujourd'hui) : garde sa `date` de début.
+
+## 3 bis. Le lundi seulement : portes ouvertes des écoles
+
+Dans `data/concours.js`, `jpo` liste les portes ouvertes (sur place ou en ligne) des 16 écoles, et `jpoMissing` explique pourquoi une école n'en a pas.
+- Cherche les dates publiées depuis la dernière vérification, surtout pour les écoles de `jpoMissing` et celles où le jour ou le format est encore « à confirmer ».
+- Une date ne s'ajoute qu'avec une source (site de l'école, de son université, ou Onisep). `mode` : 'sur place', 'en ligne', 'hybride', ou '' si le format n'est pas dit. Ne devine jamais un format.
+- Laisse les dates passées (l'app les masque). Mets `jpoUpdated` à la date du jour.
+- `node scripts/check-jpo.js` doit afficher `OK`, puis commite aussi `data/concours.js` (message « Agenda et portes ouvertes du <date> »).
 
 ## 4. Publier
 

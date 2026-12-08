@@ -50,6 +50,170 @@ window.SCOOP_CONCOURS = {
   },
 
   // Aides pour les boursier·ères (chaque ligne a sa source)
+  // Portes ouvertes (JPO) : dates vérifiées le 8 décembre 2026 sur les sites des écoles ou d'universités.
+  // mode : 'sur place' | 'en ligne' | 'hybride' | '' (format non précisé). Vérifié par scripts/check-jpo.js.
+  jpoUpdated: '2026-12-08',
+  jpo: {
+    "CELSA": [
+      {
+        "date": "2027-01-09",
+        "heure": "10h - 17h",
+        "mode": "sur place",
+        "titre": "Journée portes ouvertes (licence et masters, dont le master journalisme)",
+        "lieu": "77 rue de Villiers, Neuilly-sur-Seine",
+        "note": "La page « Salons » du CELSA indique 10 h - 18 h.",
+        "url": "https://www.celsa.fr/actualites/le-celsa-reintroduit-lepreuve-ecrite-en-presentiel-pour-son-concours-dentree-en-licence-3-information-communication/",
+        "source": "CELSA"
+      }
+    ],
+    "CUEJ": [
+      {
+        "date": "2027-02-04",
+        "fin": "2027-02-05",
+        "heure": "9h - 17h",
+        "mode": "sur place",
+        "titre": "Journées des universités et des formations post-bac (stand du Cuej)",
+        "lieu": "Strasbourg (infos sur ju-strasbourg.fr)",
+        "url": "https://cuej.unistra.fr/en/agenda/journees-des-universites-des-formations-post-bac/",
+        "source": "Cuej"
+      },
+      {
+        "date": "2027-02-13",
+        "heure": "11h - 16h",
+        "mode": "sur place",
+        "titre": "Journée portes ouvertes : présentation du master et du concours, visite des locaux",
+        "lieu": "Bâtiment Escarpe, 11 rue du Maréchal-Juin, Strasbourg (2e étage)",
+        "url": "https://cuej.unistra.fr/agenda/journee-portes-ouvertes-au-cuej/",
+        "source": "Cuej"
+      }
+    ],
+    "EJC Cannes": [
+      {
+        "date": "2027-01-20",
+        "fin": "2027-01-27",
+        "mode": "sur place",
+        "titre": "Journées portes ouvertes d'Université Côte d'Azur (dont l'IUT, campus de Cannes)",
+        "lieu": "Campus Georges-Méliès, Cannes",
+        "note": "Le jour précis du campus de Cannes n'est pas encore publié : à vérifier sur le site de l'IUT.",
+        "url": "https://newsroom.univ-cotedazur.fr/evenements/agenda",
+        "source": "Université Côte d'Azur"
+      }
+    ],
+    "EJDG": [
+      {
+        "date": "2027-01-26",
+        "heure": "8h - 17h",
+        "mode": "sur place",
+        "titre": "Journée du lycéen de l'Université Grenoble Alpes",
+        "lieu": "Campus de Saint-Martin-d'Hères",
+        "note": "Journée de toute l'université, pensée pour les lycéens ; l'EJDG recrute en master.",
+        "url": "https://www.onisep.fr/ressources/structures-enseignement/auvergne-rhone-alpes/isere/ecole-de-journalisme-de-grenoble-universite-grenoble-alpes",
+        "source": "Onisep"
+      }
+    ],
+    "EPJT": [
+      {
+        "date": "2027-02-13",
+        "mode": "sur place",
+        "titre": "Portes ouvertes de l'Université de Tours",
+        "note": "En 2026, l'EPJT y avait ajouté une conférence en ligne. Programme 2027 publié mi-janvier.",
+        "url": "https://jpo.univ-tours.fr/",
+        "source": "Université de Tours"
+      }
+    ],
+    "ESJ Lille": [
+      {
+        "date": "2026-12-12",
+        "heure": "9h - 13h15",
+        "mode": "en ligne",
+        "titre": "Portes ouvertes virtuelles (webinaires sur Zoom)",
+        "url": "https://www.onisep.fr/ressources/structures-enseignement/hauts-de-france/nord/ecole-superieure-de-journalisme-de-lille-universite-de-lille",
+        "source": "Onisep"
+      },
+      {
+        "date": "2027-01-30",
+        "heure": "9h - 17h",
+        "mode": "sur place",
+        "titre": "Journée portes ouvertes (conférences sur le master, l'Académie post-bac et les licences pro)",
+        "lieu": "50 rue Gauthier-de-Châtillon, Lille",
+        "url": "https://esj-lille.fr/2026/09/07/rencontrons-nous/",
+        "source": "ESJ Lille"
+      }
+    ],
+    "IFP": [
+      {
+        "date": "2027-02-17",
+        "fin": "2027-02-18",
+        "mode": "sur place",
+        "titre": "Forum des formations : deux jours pour découvrir les masters de l'université",
+        "lieu": "Université Paris-Panthéon-Assas",
+        "url": "https://ifp.assas-universite.fr/fr",
+        "source": "IFP"
+      },
+      {
+        "date": "2027-02-27",
+        "heure": "9h - 17h",
+        "mode": "sur place",
+        "titre": "Journée portes ouvertes du centre Assas",
+        "lieu": "92 rue d'Assas, Paris 6e",
+        "note": "Présentations en amphithéâtre sur inscription, stands en accès libre.",
+        "url": "https://www.assas-universite.fr/fr/evenements/journee-portes-ouvertes-centre-assas",
+        "source": "Université Paris-Panthéon-Assas"
+      }
+    ],
+    "IPJ": [
+      {
+        "date": "2027-01-30",
+        "mode": "sur place",
+        "titre": "Journée portes ouvertes (avec visite des futurs locaux de la porte Dauphine)",
+        "note": "En 2026, la matinée était en ligne et l'après-midi sur place : vérifie le format 2027 à l'inscription.",
+        "url": "https://ipj.eu/",
+        "source": "IPJ Dauphine-PSL"
+      },
+      {
+        "date": "2027-02-01",
+        "fin": "2027-02-04",
+        "heure": "17h30 - 19h30",
+        "mode": "",
+        "titre": "Journées des masters de Dauphine-PSL",
+        "note": "Format (en ligne ou sur place) non précisé.",
+        "url": "https://dauphine.psl.eu/formations/masters/journalisme-ipj-dauphine",
+        "source": "Université Paris Dauphine-PSL"
+      }
+    ],
+    "IUT Lannion": [
+      {
+        "date": "2027-02-13",
+        "heure": "9h - 17h",
+        "mode": "sur place",
+        "titre": "Journée portes ouvertes du campus de Lannion (IUT et Enssat)",
+        "lieu": "Rue Édouard-Branly, Lannion",
+        "note": "Les conférences sur le BUT journalisme de l'an dernier sont en replay sur portesouvertes.univ-rennes.fr.",
+        "url": "https://iut-lannion.univ-rennes.fr/",
+        "source": "IUT de Lannion"
+      }
+    ],
+    "Metz": [
+      {
+        "date": "2027-01-16",
+        "fin": "2027-02-13",
+        "mode": "sur place",
+        "titre": "Journées portes ouvertes de l'Université de Lorraine",
+        "note": "Temps forts les 6 et 13 février ; le jour du master journalisme (campus du Saulcy) n'est pas encore précisé.",
+        "url": "https://www.univ-lorraine.fr/bienvenue-a-luniversite-de-lorraine/journees-portes-ouvertes/",
+        "source": "Université de Lorraine"
+      }
+    ]
+  },
+  jpoMissing: {
+    "CFJ": "Les portes ouvertes ont eu lieu le 28 novembre 2026 ; pas d'autre date annoncée.",
+    "CY Cergy": "Date 2027 pas encore publiée (en 2026 : samedi 7 février, sur place à Gennevilliers).",
+    "EJCAM": "Date 2027 pas encore publiée (en 2026 : 11 février).",
+    "EJT": "Date 2027 pas encore publiée sur le site de l'école.",
+    "IJBA": "Date 2027 « à venir » selon l'Université Bordeaux Montaigne.",
+    "Sciences Po": "Pas de portes ouvertes : l'école organise des webinaires d'information pour les candidats (dates sur sa page Master journalisme)."
+  },
+
   aides: [
     { title: 'Prépa égalité des chances de l\'ESJ Lille', text: 'Gratuite, réservée aux étudiant·es boursier·ères inscrit·es en L3 ; l\'école prend en charge les frais de concours et de déplacement (d\'après l\'Onisep).', url: 'https://www.onisep.fr/ressources/structures-enseignement/hauts-de-france/nord/ecole-superieure-de-journalisme-de-lille-universite-de-lille/classe-preparatoire-egalite-des-chances-aux-concours-des-ecoles-de-journalisme', source: 'Onisep' },
     { title: 'La Chance, pour la diversité dans les médias', text: 'Une association qui propose un accompagnement gratuit aux boursier·ères qui préparent les concours (mentorat par des journalistes, dans plusieurs grandes villes).', url: 'https://www.letudiant.fr/etudes/ecoles-specialisees/mixite-sociale-la-chance-pour-la-diversite-dans-les-medias-a-l-assaut-des-ecoles-de-journalisme.html', source: 'L\'Etudiant' },
