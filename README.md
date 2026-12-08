@@ -169,6 +169,8 @@ Le projet est préparé mais n'est pas publié : les comptes développeur sont p
 - L'API publique de GitHub limite le nombre de requêtes : pour savoir si un push est arrivé, utilise `git ls-remote`.
 - Pas de `gh` sur le PC. Pour lancer un workflow à la main, passe par le navigateur (GitHub, Actions, Run workflow).
 - Après une modification, le navigateur de test peut garder l'ancien code en cache, même avec le même `?v=`. Avant de conclure qu'un correctif ne marche pas, désinscris le service worker et vide les caches.
+- Une question fabriquée par l'app qui cite un texte d'édition de secours (« franceinfo : « … » ») ne doit pas demander quelle rédaction l'a publié : la phrase est déjà attribuée.
+- Fil vidéo : un nom de personnalité et des mots d'élection (« présidentielle », « campagne ») ne prouvent pas qu'une vidéo parle de la même info.
 
 ### Où on en est (01/12/2026, v73)
 
