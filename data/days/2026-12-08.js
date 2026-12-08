@@ -1,4 +1,4 @@
-/* Scoop — édition du 2026-12-08 */
+/* Scoop — édition du 2026-12-08 (mise à jour de secours sans IA) */
 window.SCOOP_DAYS = window.SCOOP_DAYS || {};
 window.SCOOP_DAYS['2026-12-08'] = {
   "date": "2026-12-08",
@@ -64,16 +64,28 @@ window.SCOOP_DAYS['2026-12-08'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/08/budget-2027-sebastien-lecornu-en-passe-d-enclencher-une-serie-de-49-3-avec-le-soutien-tacite-du-rn_6819355_823448.html", titre: 'Budget 2027 : Sébastien Lecornu en passe d’enclencher une série de 49.3 avec le soutien tacite du RN', extrait: 'Le premier ministre prépare les esprits à l’utilisation répétée de l’article 49.3 de la Constitution pour faire adopter son budget sans vote. Le premier recours pourrait être annoncé mardi. Le Rassemblement national se dit prêt à ne pas cen...' },
+          "url": "https://www.lemonde.fr/politique/article/2026/12/08/budget-2027-sebastien-lecornu-en-passe-d-enclencher-une-serie-de-49-3-avec-le-soutien-tacite-du-rn_6819355_823448.html",
+          "titre": "Budget 2027 : Sébastien Lecornu en passe d’enclencher une série de 49.3 avec le soutien tacite du RN",
+          "extrait": "Le premier ministre prépare les esprits à l’utilisation répétée de l’article 49.3 de la Constitution pour faire adopter son budget sans vote. Le premier recours pourrait être annoncé mardi. Le Rassemblement national se dit prêt à ne pas cen..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/economie/fonctionnaires-retraites-lyceens-avant-le-493-lecornu-sur-un-fil-pour-financer-des-concessions-aux-oppositions-sans-faire-deraper-le-budget-20261208_WHWG5QVJLNDRFPMFNKUTDA66IY/", titre: 'Fonctionnaires, retraités, lycéens : avant le 49.3, Lecornu sur un fil pour financer des concessions aux oppositions sans faire déraper le budget', extrait: 'Alors que le gouvernement cherche de nouvelles économies par rapport à sa copie initiale pour boucler le texte qu’il devrait faire passer par 49.3, les nouvelles mesures possiblement accordées en échange d’une non-censure compliquent la don...' },
+          "url": "https://www.liberation.fr/economie/fonctionnaires-retraites-lyceens-avant-le-493-lecornu-sur-un-fil-pour-financer-des-concessions-aux-oppositions-sans-faire-deraper-le-budget-20261208_WHWG5QVJLNDRFPMFNKUTDA66IY/",
+          "titre": "Fonctionnaires, retraités, lycéens : avant le 49.3, Lecornu sur un fil pour financer des concessions aux oppositions sans faire déraper le budget",
+          "extrait": "Alors que le gouvernement cherche de nouvelles économies par rapport à sa copie initiale pour boucler le texte qu’il devrait faire passer par 49.3, les nouvelles mesures possiblement accordées en échange d’une non-censure compliquent la don..."
+        },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-retraites-lyceens-contribuables-qui-serait-perdant-et-qui-serait-gagnant-selon-le-recours-au-49-3-ou-aux-ordonnances-3ccf0980-f239-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Budget 2027 : retraités, lycéens, contribuables... Qui serait perdant et qui serait gagnant, selon le recours au 49.3 ou aux ordonnances ?', extrait: 'Le Premier ministre Sébastien Lecornu pourrait dévoiler ses intentions cette semaine, concernant le recours au 49.3 ou aux ordonnances, afin de faire adopter le budget. On examine les répercussions en cas du choix de l’une ou l’autre soluti...' },
+          "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-retraites-lyceens-contribuables-qui-serait-perdant-et-qui-serait-gagnant-selon-le-recours-au-49-3-ou-aux-ordonnances-3ccf0980-f239-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Budget 2027 : retraités, lycéens, contribuables... Qui serait perdant et qui serait gagnant, selon le recours au 49.3 ou aux ordonnances ?",
+          "extrait": "Le Premier ministre Sébastien Lecornu pourrait dévoiler ses intentions cette semaine, concernant le recours au 49.3 ou aux ordonnances, afin de faire adopter le budget. On examine les répercussions en cas du choix de l’une ou l’autre soluti..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/politique/4268537-20261208-budget-2027-sebastien-lecornu-pret-prendre-responsabilites-quitte-laisser-poste?at_medium=display&at_campaign=149", titre: 'Budget 2027 : Sébastien Lecornu prêt à « prendre ses responsabilités », quitte à y laisser son poste', extrait: 'A la veille des débats sur le budget de la Sécurité sociale, le gouvernement cherche un compromis sur les retraites et envisage le 49.3 pour faire adopter les deux budgets avant Noël' }
+          "url": "https://www.20minutes.fr/politique/4268537-20261208-budget-2027-sebastien-lecornu-pret-prendre-responsabilites-quitte-laisser-poste?at_medium=display&at_campaign=149",
+          "titre": "Budget 2027 : Sébastien Lecornu prêt à « prendre ses responsabilités », quitte à y laisser son poste",
+          "extrait": "A la veille des débats sur le budget de la Sécurité sociale, le gouvernement cherche un compromis sur les retraites et envisage le 49.3 pour faire adopter les deux budgets avant Noël"
+        }
       ]
     },
     {
@@ -85,16 +97,28 @@ window.SCOOP_DAYS['2026-12-08'] = {
       "sources": [
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-sondage-marine-le-pen-edouard-philippe-raphael-glucksmann-20261208", titre: 'EN DIRECT - Présidentielle 2027 : un nouveau sondage donne David Lisnard vainqueur au second tour face à Marine Le Pen', extrait: 'Le candidat libéral battrait Marine Le Pen au second tour de la présidentielle, avec 53% des intentions de vote, selon un sondage Odoxa publié mardi, le premier depuis mars à donner le RN potentiellement perdant.' },
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-sondage-marine-le-pen-edouard-philippe-raphael-glucksmann-20261208",
+          "titre": "EN DIRECT - Présidentielle 2027 : un nouveau sondage donne David Lisnard vainqueur au second tour face à Marine Le Pen",
+          "extrait": "Le candidat libéral battrait Marine Le Pen au second tour de la présidentielle, avec 53% des intentions de vote, selon un sondage Odoxa publié mardi, le premier depuis mars à donner le RN potentiellement perdant."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/08/presidentielle-2027-david-lisnard-donne-vainqueur-face-a-marine-le-pen-selon-un-nouveau-so", titre: 'Présidentielle 2027 : David Lisnard donné vainqueur face à Marine Le Pen selon un nouveau sondage', extrait: 'L\'hypothèse testée par Odoxa indique que le maire de Cannes et candidat de Nouvelle Énergie pourrait récolter 53 % des suffrages exprimés.' },
+          "url": "https://fr.euronews.com/2026/12/08/presidentielle-2027-david-lisnard-donne-vainqueur-face-a-marine-le-pen-selon-un-nouveau-so",
+          "titre": "Présidentielle 2027 : David Lisnard donné vainqueur face à Marine Le Pen selon un nouveau sondage",
+          "extrait": "L'hypothèse testée par Odoxa indique que le maire de Cannes et candidat de Nouvelle Énergie pourrait récolter 53 % des suffrages exprimés."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/politique/4268461-20261208-presidentielle-2027-disent-derniers-sondages-quatre-mois-premier-tour?at_medium=display&at_campaign=149", titre: 'Présidentielle 2027 : Que disent les derniers sondages à quatre mois du premier tour ?', extrait: 'Marine Le Pen reste en tête des intentions de vote au premier tour chez l’Ifop, Harris Interactive et OpinionWay. David Lisnard est désormais troisième pour les trois instituts' },
+          "url": "https://www.20minutes.fr/politique/4268461-20261208-presidentielle-2027-disent-derniers-sondages-quatre-mois-premier-tour?at_medium=display&at_campaign=149",
+          "titre": "Présidentielle 2027 : Que disent les derniers sondages à quatre mois du premier tour ?",
+          "extrait": "Marine Le Pen reste en tête des intentions de vote au premier tour chez l’Ifop, Harris Interactive et OpinionWay. David Lisnard est désormais troisième pour les trois instituts"
+        },
         {
           "name": "France 24 English",
-          "url": "https://www.france24.com/en/an-astonishing-performance-david-lisnard-s-surge-in-polls-upends-french-presidential-race", titre: '\'An astonishing performance\' - David Lisnard\'s surge in polls upends French presidential race', extrait: 'A surge by the ultra-liberal mayor of Cannes has injected uncertainty into France\'s presidential race, with polls suggesting he was within striking distance of a run-off and even that he has a chance of beating far-right frontrunner Marine ...' }
+          "url": "https://www.france24.com/en/an-astonishing-performance-david-lisnard-s-surge-in-polls-upends-french-presidential-race",
+          "titre": "'An astonishing performance' - David Lisnard's surge in polls upends French presidential race",
+          "extrait": "A surge by the ultra-liberal mayor of Cannes has injected uncertainty into France's presidential race, with polls suggesting he was within striking distance of a run-off and even that he has a chance of beating far-right frontrunner Marine ..."
+        }
       ]
     },
     {
@@ -106,13 +130,22 @@ window.SCOOP_DAYS['2026-12-08'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/08/en-direct-guerre-en-ukraine-l-administration-trump-menace-de-suspendre-l-aide-americaine-en-cas-de-shutdown_6818765_3210.html", titre: 'EN DIRECT, guerre en Ukraine : l’administration Trump menace de suspendre l’aide américaine en cas de shutdown', extrait: 'Selon un projet de note du ministère de la défense américain, obtenu par le « Wall Street Journal », le Pentagone se prépare à l’éventualité de ne plus soutenir Kiev si le Congrès ne parvient pas à éviter, avant l’échéance de vendredi, une ...' },
+          "url": "https://www.lemonde.fr/international/live/2026/12/08/en-direct-guerre-en-ukraine-l-administration-trump-menace-de-suspendre-l-aide-americaine-en-cas-de-shutdown_6818765_3210.html",
+          "titre": "EN DIRECT, guerre en Ukraine : l’administration Trump menace de suspendre l’aide américaine en cas de shutdown",
+          "extrait": "Selon un projet de note du ministère de la défense américain, obtenu par le « Wall Street Journal », le Pentagone se prépare à l’éventualité de ne plus soutenir Kiev si le Congrès ne parvient pas à éviter, avant l’échéance de vendredi, une ..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/donald-trump-menace-de-retirer-des-troupes-d-europe-en-cas-de-paralysie-budgetaire_8319354.html#xtor=RSS-3-[lestitres]", titre: 'Donald Trump menace de retirer des troupes d\'Europe en cas de paralysie budgétaire aux Etats-Unis', extrait: '"Si les démocrates provoquent un shutdown, nous serons contraints de déplacer nos troupes d\'Asie, d\'Europe (y compris Ukraine et Otan), d\'Afrique et d\'autres régions du monde", a écrit Donald Trump sur sa plateforme Truth Social.' },
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/donald-trump-menace-de-retirer-des-troupes-d-europe-en-cas-de-paralysie-budgetaire_8319354.html#xtor=RSS-3-[lestitres]",
+          "titre": "Donald Trump menace de retirer des troupes d'Europe en cas de paralysie budgétaire aux Etats-Unis",
+          "extrait": "\"Si les démocrates provoquent un shutdown, nous serons contraints de déplacer nos troupes d'Asie, d'Europe (y compris Ukraine et Otan), d'Afrique et d'autres régions du monde\", a écrit Donald Trump sur sa plateforme Truth Social."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261208-en-direct-ukraine-russie-donald-trump-menace-de-reduire-aide-zelensky-poutine", titre: 'En direct : Donald Trump menace de réduire l’aide à l’Ukraine en cas de "shutdown"', extrait: 'Le président américain Donald Trump, confronté à la menace d’une paralysie budgétaire faute d’accord au Congrès sur le financement de l’administration fédérale d’ici vendredi, a encore brandi lundi la menace d’une réduction de l’aide à l’Uk...' }
+          "url": "https://www.france24.com/fr/europe/20261208-en-direct-ukraine-russie-donald-trump-menace-de-reduire-aide-zelensky-poutine",
+          "titre": "En direct : Donald Trump menace de réduire l’aide à l’Ukraine en cas de \"shutdown\"",
+          "extrait": "Le président américain Donald Trump, confronté à la menace d’une paralysie budgétaire faute d’accord au Congrès sur le financement de l’administration fédérale d’ici vendredi, a encore brandi lundi la menace d’une réduction de l’aide à l’Uk..."
+        }
       ]
     },
     {
@@ -124,13 +157,22 @@ window.SCOOP_DAYS['2026-12-08'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/08/en-syrie-les-ambitions-contrariees-du-parlement-de-l-ere-post-assad-deux-ans-apres-la-fuite-de-l-ancien-dictateur_6819391_3210.html", titre: 'En Syrie, les ambitions contrariées du Parlement de l’ère post-Assad, deux ans après la fuite de l’ancien dictateur', extrait: 'Chargés de réformer l’arsenal législatif hérité de la dictature, les députés syriens se heurtent à la faiblesse de leurs prérogatives, au manque de moyens et à la concentration du pouvoir présidentiel.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/08/en-syrie-les-ambitions-contrariees-du-parlement-de-l-ere-post-assad-deux-ans-apres-la-fuite-de-l-ancien-dictateur_6819391_3210.html",
+          "titre": "En Syrie, les ambitions contrariées du Parlement de l’ère post-Assad, deux ans après la fuite de l’ancien dictateur",
+          "extrait": "Chargés de réformer l’arsenal législatif hérité de la dictature, les députés syriens se heurtent à la faiblesse de leurs prérogatives, au manque de moyens et à la concentration du pouvoir présidentiel."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-le-nouveau-gouvernement-a-herite-d-une-situation-economique-catastrophique-la-syrie-peine-toujours-a-se-reconstruire-deux-ans-apres-la-chute-de-bachar-al-assad_8296944.html#xtor=RSS-3", titre: '"Le nouveau gouvernement a hérité d\'une situation économique catastrophique" : la Syrie peine toujours à se reconstruire, deux ans après la chute de Bachar al-Assad', extrait: 'Depuis l\'effondrement du régime de Bachar al-Assad, il y a deux ans, l\'ancien chef jihadiste, Ahmed al-Charaa, dirige toujours un gouvernement de transition. Mardi, les Syriens sont attendus dans les rues pour célébrer la révolution. Mais l...' },
+          "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-le-nouveau-gouvernement-a-herite-d-une-situation-economique-catastrophique-la-syrie-peine-toujours-a-se-reconstruire-deux-ans-apres-la-chute-de-bachar-al-assad_8296944.html#xtor=RSS-3",
+          "titre": "\"Le nouveau gouvernement a hérité d'une situation économique catastrophique\" : la Syrie peine toujours à se reconstruire, deux ans après la chute de Bachar al-Assad",
+          "extrait": "Depuis l'effondrement du régime de Bachar al-Assad, il y a deux ans, l'ancien chef jihadiste, Ahmed al-Charaa, dirige toujours un gouvernement de transition. Mardi, les Syriens sont attendus dans les rues pour célébrer la révolution. Mais l..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261207-forum-de-doha-la-diplomatie-du-pr%C3%A9sident-ahmed-al-charaa-pour-refaire-de-la-syrie-un-%C3%A9tat-fr%C3%A9quentable", titre: 'Chute de Bachar el-Assad: deux ans plus tard, la place de la Syrie à l’international n’est plus disputée', extrait: 'Le 8 décembre 2024, Bachar el-Assad fuyait la Syrie, trouvait refuge à Moscou, marquant la fin d\'un régime qu\'il dirigeait depuis 1970. Contrairement à son prédécesseur ostracisé, le nouveau président Ahmed al-Charaa est aujourd’hui un chef...' }
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261207-forum-de-doha-la-diplomatie-du-pr%C3%A9sident-ahmed-al-charaa-pour-refaire-de-la-syrie-un-%C3%A9tat-fr%C3%A9quentable",
+          "titre": "Chute de Bachar el-Assad: deux ans plus tard, la place de la Syrie à l’international n’est plus disputée",
+          "extrait": "Le 8 décembre 2024, Bachar el-Assad fuyait la Syrie, trouvait refuge à Moscou, marquant la fin d'un régime qu'il dirigeait depuis 1970. Contrairement à son prédécesseur ostracisé, le nouveau président Ahmed al-Charaa est aujourd’hui un chef..."
+        }
       ]
     },
     {
@@ -142,21 +184,30 @@ window.SCOOP_DAYS['2026-12-08'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261207-chinese-lives-matter-vif-%C3%A9moi-apr%C3%A8s-le-tabassage-%C3%A0-mort-d-un-immigr%C3%A9-chinois-%C3%A0-new-york", titre: '"Chinese Lives Matter" : vif émoi après le tabassage à mort d’un immigré chinois à New York', extrait: 'Roué de coups le 25 novembre, Liang Jiecai, un chef cuisinier d\'origine chinoise, a succombé à ses blessures vendredi 4 décembre. Deux garçons, de 17 et 13 ans, ont été inculpés de tentative de meurtre et une fille de 15 ans est poursuivie ...' },
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261207-chinese-lives-matter-vif-%C3%A9moi-apr%C3%A8s-le-tabassage-%C3%A0-mort-d-un-immigr%C3%A9-chinois-%C3%A0-new-york",
+          "titre": "\"Chinese Lives Matter\" : vif émoi après le tabassage à mort d’un immigré chinois à New York",
+          "extrait": "Roué de coups le 25 novembre, Liang Jiecai, un chef cuisinier d'origine chinoise, a succombé à ses blessures vendredi 4 décembre. Deux garçons, de 17 et 13 ans, ont été inculpés de tentative de meurtre et une fille de 15 ans est poursuivie ..."
+        },
         {
           "name": "AFP (via Le Figaro)",
           "url": "https://www.lefigaro.fr/international/deux-adolescents-poursuivis-pour-meurtre-apres-le-lynchage-d-un-cuisinier-chinois-a-new-york-20261208"
         },
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/violence-a-new-york-l-indignation-generale-continue-apres-la-mort-d-un-immigre-chinois-agresse-dans-le-metro_293637", titre: 'À New York, “l’indignation générale” continue après la mort d’un immigré chinois agressé dans le métro', extrait: 'Hier, deux des trois agresseurs de Jie Cai Liang, âgés de 17 et 13 ans, ont été inculpés pour “meurtre au second degré”. Ils avaient harcelé ce chef cuisinier de 42 ans avant de le pousser, de le frapper au sol et de lui sauter sur le visag...' },
+          "url": "https://www.courrierinternational.com/article/violence-a-new-york-l-indignation-generale-continue-apres-la-mort-d-un-immigre-chinois-agresse-dans-le-metro_293637",
+          "titre": "À New York, “l’indignation générale” continue après la mort d’un immigré chinois agressé dans le métro",
+          "extrait": "Hier, deux des trois agresseurs de Jie Cai Liang, âgés de 17 et 13 ans, ont été inculpés pour “meurtre au second degré”. Ils avaient harcelé ce chef cuisinier de 42 ans avant de le pousser, de le frapper au sol et de lui sauter sur le visag..."
+        },
         {
           "name": "Le Temps (Suisse)",
           "url": "https://www.letemps.ch/monde/deux-adolescents-sont-poursuivis-pour-meurtre-apres-le-passage-a-tabac-d-un-chinois-a-new-york"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss", titre: 'New York subway teens face murder over Chinese immigrant death', extrait: 'New York’s Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef ‘Jacky’.' }
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
+          "titre": "New York subway teens face murder over Chinese immigrant death",
+          "extrait": "New York’s Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef ‘Jacky’."
+        }
       ]
     },
     {
@@ -168,10 +219,16 @@ window.SCOOP_DAYS['2026-12-08'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/08/au-royaume-uni-l-interdiction-des-reseaux-sociaux-aux-moins-de-16-ans-prendra-effet-en-mai-2027_6819223_4408996.html", titre: 'Au Royaume-Uni, l’interdiction des réseaux sociaux aux moins de 16 ans prendra effet en mai 2027', extrait: 'La mesure avait été annoncée en juin par Keir Starmer, le prédécesseur d’Andy Burnham à la tête du gouvernement britannique, à l’issue d’une consultation nationale. Près de neuf parents répondants sur dix s’étaient alors déclarés favorables...' },
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/08/au-royaume-uni-l-interdiction-des-reseaux-sociaux-aux-moins-de-16-ans-prendra-effet-en-mai-2027_6819223_4408996.html",
+          "titre": "Au Royaume-Uni, l’interdiction des réseaux sociaux aux moins de 16 ans prendra effet en mai 2027",
+          "extrait": "La mesure avait été annoncée en juin par Keir Starmer, le prédécesseur d’Andy Burnham à la tête du gouvernement britannique, à l’issue d’une consultation nationale. Près de neuf parents répondants sur dix s’étaient alors déclarés favorables..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261207-royaume-uni-privera-adolescents-moins-de-16-ans-reseaux-sociaux-26-mai-2027", titre: 'Le Royaume-Uni privera les moins de 16 ans de réseaux sociaux dès le 26 mai 2027', extrait: 'Les réseaux sociaux qui proposent "un fil infini" ou des fonctionnalités "persuasives" incitant à rester connecté seront interdits aux moins de 16 ans à partir du 26 mai 2027, a annoncé lundi le gouvernement britannique. Les plateformes dev...' },
+          "url": "https://www.france24.com/fr/europe/20261207-royaume-uni-privera-adolescents-moins-de-16-ans-reseaux-sociaux-26-mai-2027",
+          "titre": "Le Royaume-Uni privera les moins de 16 ans de réseaux sociaux dès le 26 mai 2027",
+          "extrait": "Les réseaux sociaux qui proposent \"un fil infini\" ou des fonctionnalités \"persuasives\" incitant à rester connecté seront interdits aux moins de 16 ans à partir du 26 mai 2027, a annoncé lundi le gouvernement britannique. Les plateformes dev..."
+        },
         {
           "name": "AFP (via Le Figaro)",
           "url": "https://www.lefigaro.fr/secteur/high-tech/royaume-uni-les-reseaux-sociaux-interdits-aux-moins-de-16-ans-des-le-26-mai-2027-20261207"
@@ -191,10 +248,16 @@ window.SCOOP_DAYS['2026-12-08'] = {
       "sources": [
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261208-allemagne-aux-portes-du-pouvoir-en-saxe-anhalt-l-extr%C3%AAme-droite-d%C3%A9fie-le-cordon-sanitaire-au-parlement-r%C3%A9gional", titre: 'Allemagne: aux portes du pouvoir en Saxe-Anhalt, l\'extrême droite défie le «cordon sanitaire» au parlement régional', extrait: 'Toute l\'Allemagne a les yeux rivés sur Magdebourg, la capitale du petit Land de Saxe-Anhalt ce mardi 8 décembre 2026. Le parlement doit élire le chef du gouvernement de ce Land où l\'extrême-droite a réalisé un score historique lors des élec...' },
+          "url": "https://www.rfi.fr/fr/europe/20261208-allemagne-aux-portes-du-pouvoir-en-saxe-anhalt-l-extr%C3%AAme-droite-d%C3%A9fie-le-cordon-sanitaire-au-parlement-r%C3%A9gional",
+          "titre": "Allemagne: aux portes du pouvoir en Saxe-Anhalt, l'extrême droite défie le «cordon sanitaire» au parlement régional",
+          "extrait": "Toute l'Allemagne a les yeux rivés sur Magdebourg, la capitale du petit Land de Saxe-Anhalt ce mardi 8 décembre 2026. Le parlement doit élire le chef du gouvernement de ce Land où l'extrême-droite a réalisé un score historique lors des élec..."
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/international/071226/contre-la-prise-de-pouvoir-de-l-afd-en-saxe-anhalt-des-resistances-s-organisent", titre: 'Contre la prise de pouvoir de l’AfD en Saxe-Anhalt, des résistances s’organisent', extrait: 'Le chef de file de l’Alternative pour l’Allemagne pourrait être élu ministre-président de Saxe-Anhalt mardi 8 décembre. Réuni samedi à Halle, le monde associatif, éducatif et socioculturel du land cherche à se protéger de coupes budgétaires...' }
+          "url": "https://www.mediapart.fr/journal/international/071226/contre-la-prise-de-pouvoir-de-l-afd-en-saxe-anhalt-des-resistances-s-organisent",
+          "titre": "Contre la prise de pouvoir de l’AfD en Saxe-Anhalt, des résistances s’organisent",
+          "extrait": "Le chef de file de l’Alternative pour l’Allemagne pourrait être élu ministre-président de Saxe-Anhalt mardi 8 décembre. Réuni samedi à Halle, le monde associatif, éducatif et socioculturel du land cherche à se protéger de coupes budgétaires..."
+        }
       ]
     },
     {
@@ -206,10 +269,16 @@ window.SCOOP_DAYS['2026-12-08'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/07/pourquoi-la-fusion-entre-tesla-et-spacex-les-deux-groupes-d-elon-musk-a-echoue_6819176_3234.html", titre: 'Pourquoi la fusion entre Tesla et SpaceX, les deux groupes d’Elon Musk, a échoué', extrait: 'Les deux entreprises ont annoncé, lundi, avoir mis fin à leurs discussions, faute d’accord sur leur valorisation respective. Leur rapprochement aurait donné naissance à un conglomérat de 3 400 milliards de dollars à Wall Street.' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/07/pourquoi-la-fusion-entre-tesla-et-spacex-les-deux-groupes-d-elon-musk-a-echoue_6819176_3234.html",
+          "titre": "Pourquoi la fusion entre Tesla et SpaceX, les deux groupes d’Elon Musk, a échoué",
+          "extrait": "Les deux entreprises ont annoncé, lundi, avoir mis fin à leurs discussions, faute d’accord sur leur valorisation respective. Leur rapprochement aurait donné naissance à un conglomérat de 3 400 milliards de dollars à Wall Street."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss", titre: 'Elon Musk\'s Tesla and SpaceX call off talks over mega-merger', extrait: 'A combination of the two companies would have marked one of the largest mergers in history.' },
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+          "titre": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+          "extrait": "A combination of the two companies would have marked one of the largest mergers in history."
+        },
         {
           "name": "Le Temps (Suisse)",
           "url": "https://www.letemps.ch/economie/finance/la-bourse-asiatique-se-reveille-mardi-avec-une-nouvelle-gueule-de-bois-importee-de-wall-street"
@@ -225,13 +294,22 @@ window.SCOOP_DAYS['2026-12-08'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/sciences/espace/la-nasa-devoile-les-premieres-images-du-telescope-roman-charge-de-cartographier-le-cosmos_8319048.html#xtor=RSS-3-[lestitres]", titre: 'La Nasa dévoile les premières images du télescope Roman, chargé de cartographier le cosmos', extrait: 'Ce télescope envoyé dans l\'espace en août par l\'agence spatiale américaine doit permettre de lever le voile sur certains des plus grands mystères physiques.' },
+          "url": "https://www.franceinfo.fr/sciences/espace/la-nasa-devoile-les-premieres-images-du-telescope-roman-charge-de-cartographier-le-cosmos_8319048.html#xtor=RSS-3-[lestitres]",
+          "titre": "La Nasa dévoile les premières images du télescope Roman, chargé de cartographier le cosmos",
+          "extrait": "Ce télescope envoyé dans l'espace en août par l'agence spatiale américaine doit permettre de lever le voile sur certains des plus grands mystères physiques."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/08/nasa-devoile-les-premieres-images-du-telescope-spatial-roman-fenetre-geante-sur-le-cosmos", titre: 'NASA dévoile les premières images du télescope spatial Roman, fenêtre géante sur le cosmos', extrait: 'Grâce à un champ de vision plus de 100 fois plus large que celui de Hubble, Roman observe d\'immenses zones du ciel depuis un point situé à 1,5 million de kilomètres de la Terre.' },
+          "url": "https://fr.euronews.com/2026/12/08/nasa-devoile-les-premieres-images-du-telescope-spatial-roman-fenetre-geante-sur-le-cosmos",
+          "titre": "NASA dévoile les premières images du télescope spatial Roman, fenêtre géante sur le cosmos",
+          "extrait": "Grâce à un champ de vision plus de 100 fois plus large que celui de Hubble, Roman observe d'immenses zones du ciel depuis un point situé à 1,5 million de kilomètres de la Terre."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2305519/roman-telescope-spatial-nancy-grace-roman", titre: 'Les premières images du télescope Roman dévoilées', extrait: 'La NASA publie les toutes premières images captées par le télescope spatial Nancy Grace Roman.' },
+          "url": "https://ici.radio-canada.ca/article/info/2305519/roman-telescope-spatial-nancy-grace-roman",
+          "titre": "Les premières images du télescope Roman dévoilées",
+          "extrait": "La NASA publie les toutes premières images captées par le télescope spatial Nancy Grace Roman."
+        },
         {
           "name": "Le Temps (Suisse)",
           "url": "https://www.letemps.ch/sciences/paradis-pour-les-yeux-et-images-epoustouflantes-la-nasa-devoile-les-premiers-cliches-de-son-telescope-roman"
@@ -247,13 +325,22 @@ window.SCOOP_DAYS['2026-12-08'] = {
       "sources": [
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261208-proc%C3%A8s-bollor%C3%A9-apr%C3%A8s-un-d%C3%A9marrage-mouvement%C3%A9-la-d%C3%A9fense-plaide-la-nullit%C3%A9-de-la-proc%C3%A9dure", titre: 'Procès Bolloré: un premier jour «mouvementé», la défense plaide la nullité de la procédure', extrait: 'Le procès des affaires africaines de Vincent Bolloré et de deux anciens cadres de son groupe s\'est ouvert ce lundi 7 décembre 2026 à Paris. Le milliardaire ultraconservateur comparait jusqu\'au 17 décembre pour des soupçons de « corruption d...' },
+          "url": "https://www.rfi.fr/fr/france/20261208-proc%C3%A8s-bollor%C3%A9-apr%C3%A8s-un-d%C3%A9marrage-mouvement%C3%A9-la-d%C3%A9fense-plaide-la-nullit%C3%A9-de-la-proc%C3%A9dure",
+          "titre": "Procès Bolloré: un premier jour «mouvementé», la défense plaide la nullité de la procédure",
+          "extrait": "Le procès des affaires africaines de Vincent Bolloré et de deux anciens cadres de son groupe s'est ouvert ce lundi 7 décembre 2026 à Paris. Le milliardaire ultraconservateur comparait jusqu'au 17 décembre pour des soupçons de « corruption d..."
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/france/071226/vincent-bollore-juge-pour-corruption-en-afrique-un-premier-jour-de-proces-marque-par-les-revers", titre: 'Vincent Bolloré jugé pour corruption en Afrique: un premier jour de procès marqué par les revers', extrait: 'Après avoir tout fait pour échapper à un procès, le milliardaire d’extrême droite est jugé pour corruption à Paris pour avoir financé la campagne du président togolais Faure Gnassingbé en 2010. Il a de nouveau multiplié les recours de procé...' },
+          "url": "https://www.mediapart.fr/journal/france/071226/vincent-bollore-juge-pour-corruption-en-afrique-un-premier-jour-de-proces-marque-par-les-revers",
+          "titre": "Vincent Bolloré jugé pour corruption en Afrique: un premier jour de procès marqué par les revers",
+          "extrait": "Après avoir tout fait pour échapper à un procès, le milliardaire d’extrême droite est jugé pour corruption à Paris pour avoir financé la campagne du président togolais Faure Gnassingbé en 2010. Il a de nouveau multiplié les recours de procé..."
+        },
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/06/pourquoi-vincent-bollore-est-renvoye-devant-le-tribunal-pour-corruption-d-agent-public-etranger-au-togo_6818834_3224.html", titre: 'Pourquoi Vincent Bolloré est renvoyé devant le tribunal pour « corruption d’agent public étranger » au Togo', extrait: 'La justice soupçonne le groupe Bolloré d’avoir conseillé, à moindre coût, les campagnes de Faure Gnassingbé et d’Alpha Condé, candidats victorieux à la présidence respectivement du Togo et de la Guinée en 2010, en échange de la gestion de l...' }
+          "url": "https://www.lemonde.fr/societe/article/2026/12/06/pourquoi-vincent-bollore-est-renvoye-devant-le-tribunal-pour-corruption-d-agent-public-etranger-au-togo_6818834_3224.html",
+          "titre": "Pourquoi Vincent Bolloré est renvoyé devant le tribunal pour « corruption d’agent public étranger » au Togo",
+          "extrait": "La justice soupçonne le groupe Bolloré d’avoir conseillé, à moindre coût, les campagnes de Faure Gnassingbé et d’Alpha Condé, candidats victorieux à la présidence respectivement du Togo et de la Guinée en 2010, en échange de la gestion de l..."
+        }
       ]
     },
     {
@@ -265,13 +352,22 @@ window.SCOOP_DAYS['2026-12-08'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-la-commission-europeenne-entend-valider-l-aide-de-l-etat-francais-a-edf-pour-six-reacteurs-epr2_6819224_3234.html", titre: 'L’UE ouvre la voie au financement des six futurs réacteurs nucléaires d’EDF au moment où Emmanuel Macron donne le coup d’envoi du nouveau programme nucléaire français', extrait: 'Jamais Bruxelles n’aura autorisé une aide publique d’un tel montant – de l’ordre de 70 milliards d’euros – pour une entreprise. L’Etat Français est l’actionnaire unique d’EDF depuis 2023.' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-la-commission-europeenne-entend-valider-l-aide-de-l-etat-francais-a-edf-pour-six-reacteurs-epr2_6819224_3234.html",
+          "titre": "L’UE ouvre la voie au financement des six futurs réacteurs nucléaires d’EDF au moment où Emmanuel Macron donne le coup d’envoi du nouveau programme nucléaire français",
+          "extrait": "Jamais Bruxelles n’aura autorisé une aide publique d’un tel montant – de l’ordre de 70 milliards d’euros – pour une entreprise. L’Etat Français est l’actionnaire unique d’EDF depuis 2023."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/face-a-la-crise-energetique-emmanuel-macron-veut-relancer-le-nucleaire-mais-attend-encore-le-feu-vert-europeen_8319483.html", titre: 'Face à la crise énergétique, Emmanuel Macron veut relancer le nucléaire mais attend encore le feu vert européen', extrait: 'Le chef de l\'Etat doit annoncer mardi la construction de huit nouveaux réacteurs EPR2, mais le chantier précédent, qui concerne six réacteurs, est encore en attente de validation. La Commission européenne enquête sur les aides publiques fra...' },
+          "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/face-a-la-crise-energetique-emmanuel-macron-veut-relancer-le-nucleaire-mais-attend-encore-le-feu-vert-europeen_8319483.html",
+          "titre": "Face à la crise énergétique, Emmanuel Macron veut relancer le nucléaire mais attend encore le feu vert européen",
+          "extrait": "Le chef de l'Etat doit annoncer mardi la construction de huit nouveaux réacteurs EPR2, mais le chantier précédent, qui concerne six réacteurs, est encore en attente de validation. La Commission européenne enquête sur les aides publiques fra..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261208-emmanuel-macron-veut-faire-du-nucl%C3%A9aire-l-un-des-grands-h%C3%A9ritages-de-sa-pr%C3%A9sidence", titre: 'Emmanuel Macron veut faire du nucléaire l\'un des grands héritages de sa présidence', extrait: 'Emmanuel Macron réunit mardi un Conseil de politique nucléaire à l’Élysée. Le président français devrait confirmer la construction de huit réacteurs EPR2 supplémentaires, en plus des six annoncés en 2022.' }
+          "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261208-emmanuel-macron-veut-faire-du-nucl%C3%A9aire-l-un-des-grands-h%C3%A9ritages-de-sa-pr%C3%A9sidence",
+          "titre": "Emmanuel Macron veut faire du nucléaire l'un des grands héritages de sa présidence",
+          "extrait": "Emmanuel Macron réunit mardi un Conseil de politique nucléaire à l’Élysée. Le président français devrait confirmer la construction de huit réacteurs EPR2 supplémentaires, en plus des six annoncés en 2022."
+        }
       ]
     },
     {
@@ -283,15 +379,21 @@ window.SCOOP_DAYS['2026-12-08'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/08/saxe-anhalt-ulrich-siegmund-candidat-du-parti-d-extreme-droite-afd-elu-a-la-tete-du-land-une-premiere-en-allemagne-depuis-1945_6819455_3211.html", titre: 'Saxe-Anhalt : Ulrich Siegmund, candidat du parti d’extrême droite AfD, élu à la tête du Land ; une première en Allemagne depuis 1945', extrait: 'Au deuxième tour de vote, le candidat du parti d’extrême droite allemand a obtenu 44 votes, après avoir échoué de justesse au premier tour.'
+          "url": "https://www.lemonde.fr/international/article/2026/12/08/saxe-anhalt-ulrich-siegmund-candidat-du-parti-d-extreme-droite-afd-elu-a-la-tete-du-land-une-premiere-en-allemagne-depuis-1945_6819455_3211.html",
+          "titre": "Saxe-Anhalt : Ulrich Siegmund, candidat du parti d’extrême droite AfD, élu à la tête du Land ; une première en Allemagne depuis 1945",
+          "extrait": "Au deuxième tour de vote, le candidat du parti d’extrême droite allemand a obtenu 44 votes, après avoir échoué de justesse au premier tour."
         },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261208-allemagne-l-extr%C3%AAme-droite-prend-la-t%C3%AAte-de-la-r%C3%A9gion-de-saxe-anhalt-une-premi%C3%A8re-depuis-1945", titre: 'Allemagne: l\'extrême droite prend la tête de la région de Saxe-Anhalt, une première depuis 1945', extrait: 'Ulrich Siegmund, tête de liste du parti d\'extrême droite Alternative pour l\'Allemagne (AfD), est parvenu à obtenir la majorité absolue lors du second tour de scrutin au Parlement de Saxe-Anhalt pour devenir ministre-président de ce lan...'
+          "url": "https://www.rfi.fr/fr/europe/20261208-allemagne-l-extr%C3%AAme-droite-prend-la-t%C3%AAte-de-la-r%C3%A9gion-de-saxe-anhalt-une-premi%C3%A8re-depuis-1945",
+          "titre": "Allemagne: l'extrême droite prend la tête de la région de Saxe-Anhalt, une première depuis 1945",
+          "extrait": "Ulrich Siegmund, tête de liste du parti d'extrême droite Alternative pour l'Allemagne (AfD), est parvenu à obtenir la majorité absolue lors du second tour de scrutin au Parlement de Saxe-Anhalt pour devenir ministre-président de ce lan..."
         },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/europe/allemagne-au-parlement-de-saxe-anhalt-lafd-rate-dun-rien-lelection-au-premier-tour-un-nouveau-vote-attendu-20261208_PNZ7MHOFEVBH3HHHYBT3CXS5Z4/", titre: 'Allemagne : l’AfD remporte la présidence de la Saxe-Anhalt, premier Land dirigé par l’extrême droite depuis 1945', extrait: 'Après un début de séance houleuse, le candidat de l’Alternative für Deutschland, Ulrich Siegmund, a été élu au deuxième tour de scrutin avec 44 voix ce mardi 8 décembre.'
+          "url": "https://www.liberation.fr/international/europe/allemagne-au-parlement-de-saxe-anhalt-lafd-rate-dun-rien-lelection-au-premier-tour-un-nouveau-vote-attendu-20261208_PNZ7MHOFEVBH3HHHYBT3CXS5Z4/",
+          "titre": "Allemagne : l’AfD remporte la présidence de la Saxe-Anhalt, premier Land dirigé par l’extrême droite depuis 1945",
+          "extrait": "Après un début de séance houleuse, le candidat de l’Alternative für Deutschland, Ulrich Siegmund, a été élu au deuxième tour de scrutin avec 44 voix ce mardi 8 décembre."
         }
       ]
     },
@@ -304,15 +406,21 @@ window.SCOOP_DAYS['2026-12-08'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-coalition-de-pays-europeens-promet-100-millions-d-euros-d-aide-a-l-ukraine-pour-sa-protection-civile_8319996.html", titre: 'Une coalition de pays européens promet 100 millions d\'euros d\'aide à l\'Ukraine pour sa protection civile', extrait: 'Cette aide comprend "la livraison d\'abris mobiles et des financements de plus de 100 millions d\'euros", a précisé le Premier ministre finlandais.'
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-coalition-de-pays-europeens-promet-100-millions-d-euros-d-aide-a-l-ukraine-pour-sa-protection-civile_8319996.html",
+          "titre": "Une coalition de pays européens promet 100 millions d'euros d'aide à l'Ukraine pour sa protection civile",
+          "extrait": "Cette aide comprend \"la livraison d'abris mobiles et des financements de plus de 100 millions d'euros\", a précisé le Premier ministre finlandais."
         },
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/08/guerre-en-ukraine-les-frappes-russes-s-attaquent-aux-infrastructures-vitales-de-kiev_6819442_3210.html", titre: 'Guerre en Ukraine : les frappes russes touchent les infrastructures vitales de Kiev', extrait: 'En plus des réseaux électrique et de chauffage, Moscou cible désormais les points névralgiques des circuits d’eau potable et d’assainissement de la capitale ukrainienne, faisant craindre une crise sanitaire en plein hiver.'
+          "url": "https://www.lemonde.fr/international/article/2026/12/08/guerre-en-ukraine-les-frappes-russes-s-attaquent-aux-infrastructures-vitales-de-kiev_6819442_3210.html",
+          "titre": "Guerre en Ukraine : les frappes russes touchent les infrastructures vitales de Kiev",
+          "extrait": "En plus des réseaux électrique et de chauffage, Moscou cible désormais les points névralgiques des circuits d’eau potable et d’assainissement de la capitale ukrainienne, faisant craindre une crise sanitaire en plein hiver."
         },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/flash-actu/guerre-en-ukraine-une-coalition-de-pays-europeens-promet-100-millions-d-euros-d-aide-a-kiev-pour-sa-protection-civile", titre: 'Guerre en Ukraine : une coalition de pays européens promet 100 millions d\'euros d\'aide à Kiev pour sa protection civile', extrait: 'Le président ukrainien assiste ce mardi à Helsinki, en Finlande, à un sommet international sur la défense civile.'
+          "url": "https://www.lefigaro.fr/flash-actu/guerre-en-ukraine-une-coalition-de-pays-europeens-promet-100-millions-d-euros-d-aide-a-kiev-pour-sa-protection-civile",
+          "titre": "Guerre en Ukraine : une coalition de pays européens promet 100 millions d'euros d'aide à Kiev pour sa protection civile",
+          "extrait": "Le président ukrainien assiste ce mardi à Helsinki, en Finlande, à un sommet international sur la défense civile."
         }
       ]
     },
@@ -380,6 +488,63 @@ window.SCOOP_DAYS['2026-12-08'] = {
           "titre": "Alexandria Ocasio-Cortez to run for Senate in 2028",
           "extrait": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire."
         }
+      ]
+    },
+    {
+      "tag": "Culture",
+      "title": "Frank Miller, auteur culte des comics « Batman » et « Sin City », est mort à l’âge de 69 ans",
+      "text": "Le Monde : « Scénariste et dessinateur américain parmi les plus populaires, il a appliqué son style sombre aux licences de super-héros, Batman en tête, et fait quelques incursions au cinéma avec « Robocop 2 » et « 3 », « Sin City » et « 300 ». » RFI : « Le scénariste et dessinateur américain Frank Miller est mort dimanche 6 décembre à New York, à 69 ans. » Information également rapportée par 20 Minutes, Radio-Canada.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/08/frank-miller-auteur-culte-des-comics-batman-et-sin-city-est-mort-a-l-age-de-69-ans_6819523_3382.html", titre: 'Frank Miller, auteur culte des comics « Batman » et « Sin City », est mort à l’âge de 69 ans', extrait: 'Scénariste et dessinateur américain parmi les plus populaires, il a appliqué son style sombre aux licences de super-héros, Batman en tête, et fait quelques incursions au cinéma avec « Robocop 2 » et « 3 », « Sin City » et « 300 ».' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/culture/20261208-frank-miller-l-auteur-de-sin-city-et-de-the-dark-knight-returns-est-mort-%C3%A0-69-ans", titre: 'Frank Miller, l\'auteur de «Sin City» et de «The Dark Knight Returns», est mort à 69 ans', extrait: 'Le scénariste et dessinateur américain Frank Miller est mort dimanche 6 décembre à New York, à 69 ans. Avec Daredevil, The Dark Knight Returns, Sin City ou 300, il a inventé une tonalité sombre pour les super-héros et fait entrer les comics...' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/arts-stars/culture/4268744-20261208-mort-frank-miller-genie-contestable-comics-noirci-batman?at_medium=display&at_campaign=149", titre: 'Mort de Frank Miller : Le génie contestable du comics qui a noirci Batman', extrait: 'Le créateur de « Sin City », de « 300 » et de « The Dark Knight Returns » est mort. Auteur révolutionnaire de comics dans les années 1980, il laisse aussi derrière lui une œuvre accusée de misogynie, d’homophobie et d’islamophobie' },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2305874/mort-frank-miller-sin-city", titre: 'Frank Miller, l’auteur des BD 300 et Sin City, est décédé', extrait: 'Ce géant de la BD américaine avait aussi écrit The Dark Knight Returns, qui a redynamisé l\'univers de Batman.' }
+      ]
+    },
+    {
+      "tag": "Médias",
+      "title": "BeIN Sports obtient les droits télévisuels de la Ligue 1 de football pour la période 2027-2032",
+      "text": "Le Monde : « L’offre de BeIN est progressive et représentera en moyenne 300 millions d’euros par saison, avec un montant de départ de 280 millions d’euros qui progressera jusqu’à 335 millions d’euros la dernière année. » franceinfo : « La plateforme qatarienne, qui a déjà diffusé la Ligue 1 à plusieurs reprises, a convaincu la Ligue de football professionnel et a notamment battu Disney+, qui avait également manifesté son intérêt. » Information également rapportée par Libération, 20 Minutes.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/football/article/2026/12/08/bein-sports-obtient-les-droits-televisuels-de-la-ligue-1-de-football-pour-la-periode-2027-2032_6819542_1616938.html", titre: 'BeIN Sports obtient les droits télévisuels de la Ligue 1 de football pour la période 2027-2032', extrait: 'L’offre de BeIN est progressive et représentera en moyenne 300 millions d’euros par saison, avec un montant de départ de 280 millions d’euros qui progressera jusqu’à 335 millions d’euros la dernière année.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sports/foot/ligue-1/bein-sports-remporte-l-appel-d-offres-pour-les-droits-tv-de-la-ligue-1-pour-la-periode-2027-2032_8315217.html#xtor=RSS-3-[lestitres]", titre: 'BeIN Sports remporte l\'appel d\'offres pour les droits TV de la Ligue 1 pour la période 2027-2032', extrait: 'La plateforme qatarienne, qui a déjà diffusé la Ligue 1 à plusieurs reprises, a convaincu la Ligue de football professionnel et a notamment battu Disney+, qui avait également manifesté son intérêt.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/economie/medias/ligue-1-les-droits-tele-2027-2032-attribues-a-bein-sports-20261208_D4HCXYD7WBF5LEBFQXUB2RFR3E/", titre: 'Ligue 1 : les droits télé 2027-2032 attribués à beIN Sports', extrait: 'La chaîne qatarie remporte ce mardi 8 décembre l’appel d’offres avec une offre progressive de 300 millions d’euros par saison en moyenne.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/sport/football/ligue-1/4268750-20261208-droits-tv-bein-sports-rafle-mise-contre-disney-offre-300-millions-euros-saison?at_medium=display&at_campaign=149", titre: 'Droits TV : BeIN Sports rafle la mise contre Disney+ avec une offre à 300 millions d’euros par saison', extrait: 'Alors que Disney+ semblait tenir la corde vendredi soir, c’est finalement beIN Sports qui décroche les droits TV de la Ligue 1 pour la période 2027-2032' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Israël : Eisenkot proche d'un accord avec les ultra-orthodoxes, malgré la grogne dans son camp",
+      "text": "France 24 : « Alors qu'il se prépare à demander la confiance du Parlement israélien pour former un gouvernement minoritaire, Gadi Eisenkot a progressé mardi vers un accord de coalition avec un parti ultra-orthodoxe, alors que certains membres de son camp […] » RFI : « Toujours pas de date fixée pour le vote de confiance des députés israéliens. Gadi Eisenkot, qui pourrait devenir le prochain Premier ministre, a jusqu’au lundi 14 décembre pour solliciter la confiance du Parlement. » Information également rapportée par Radio-Canada.",
+      "why": "",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/moyen-orient/20261208-isra%C3%ABl-eisenkot-proche-accord-avec-ultra-orthodoxes-jut-malgr%C3%A9-grogne-dans-son-camp-netanyahu", titre: 'Israël : Eisenkot proche d\'un accord avec les ultra-orthodoxes, malgré la grogne dans son camp', extrait: 'Alors qu\'il se prépare à demander la confiance du Parlement israélien pour former un gouvernement minoritaire, Gadi Eisenkot a progressé mardi vers un accord de coalition avec un parti ultra-orthodoxe, alors que certains membres de son camp...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261208-isra%C3%ABl-gadi-eisenkot-confront%C3%A9-%C3%A0-des-divisions-dans-son-camp-avant-le-vote-de-confiance", titre: 'Israël: Gadi Eisenkot confronté à des divisions dans son camp avant le vote de confiance', extrait: 'Toujours pas de date fixée pour le vote de confiance des députés israéliens. Gadi Eisenkot, qui pourrait devenir le prochain Premier ministre, a jusqu’au lundi 14 décembre pour solliciter la confiance du Parlement. Alors que les discussions...' },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2305909/israel-eisenkot-gouvernement-netanyahou", titre: 'Israël : Eisenkot se rapproche d’un accord avec les ultra-orthodoxes malgré la grogne', extrait: 'L\'ex-chef d\'état-major a jusqu\'à lundi pour solliciter la confiance des députés israéliens.' }
       ]
     }
   ],
@@ -1034,12 +1199,68 @@ window.SCOOP_DAYS['2026-12-08'] = {
       "icon": "⚡",
       "desc": "Mise à jour",
       "exercises": [
-        {"t":"qcm","q":"Quel candidat a été élu ministre-président de la Saxe-Anhalt ?","c":["Ulrich Siegmund","Friedrich Merz","Alice Weidel","Olaf Scholz"],"a":0,"x":"Le Monde, RFI et Libération : Ulrich Siegmund, candidat de l'AfD, a été élu."},
-        {"t":"input","q":"Avec combien de voix Ulrich Siegmund a-t-il été élu au second tour ?","a":["44","44 voix"],"x":"Le Monde et Libération : il a obtenu 44 voix au second tour."},
-        {"t":"vf","q":"C'est la première fois depuis 1945 que l'extrême droite dirige un Land allemand.","a":true,"x":"Le Monde, RFI et Libération : première depuis 1945."},
-        {"t":"qcm","q":"Dans quelle ville finlandaise s'est tenu le sommet sur la défense civile ?","c":["Helsinki","Stockholm","Oslo","Tallinn"],"a":0,"x":"Le Figaro : sommet international sur la défense civile à Helsinki, en Finlande."},
-        {"t":"input","q":"Quel montant minimal, en millions d'euros, la coalition européenne promet-elle à l'Ukraine ?","a":["100","100 millions","100 millions d'euros"],"x":"franceinfo et Le Figaro : plus de 100 millions d'euros pour la protection civile."},
-        {"t":"write","q":"✍️ Titre","src":"Dépêche :\n\nUlrich Siegmund, candidat de l'AfD, a été élu mardi ministre-président de la Saxe-Anhalt au second tour, avec 44 voix, après avoir échoué à une voix près au premier tour. C'est la première fois depuis 1945 que l'extrême droite dirige un Land allemand.\n\nÉcris un **titre** de 90 signes maximum.","max":90,"model":"Allemagne : l'AfD prend la tête de la Saxe-Anhalt, une première depuis 1945","crit":["90 signes maximum","Le fait principal (élection de l'AfD en Saxe-Anhalt) figure","Un second élément (première depuis 1945, Siegmund ou Allemagne) apparaît","Un titre factuel, sans formule vague"]}
+        {
+          "t": "qcm",
+          "q": "Quel candidat a été élu ministre-président de la Saxe-Anhalt ?",
+          "c": [
+            "Ulrich Siegmund",
+            "Friedrich Merz",
+            "Alice Weidel",
+            "Olaf Scholz"
+          ],
+          "a": 0,
+          "x": "Le Monde, RFI et Libération : Ulrich Siegmund, candidat de l'AfD, a été élu."
+        },
+        {
+          "t": "input",
+          "q": "Avec combien de voix Ulrich Siegmund a-t-il été élu au second tour ?",
+          "a": [
+            "44",
+            "44 voix"
+          ],
+          "x": "Le Monde et Libération : il a obtenu 44 voix au second tour."
+        },
+        {
+          "t": "vf",
+          "q": "C'est la première fois depuis 1945 que l'extrême droite dirige un Land allemand.",
+          "a": true,
+          "x": "Le Monde, RFI et Libération : première depuis 1945."
+        },
+        {
+          "t": "qcm",
+          "q": "Dans quelle ville finlandaise s'est tenu le sommet sur la défense civile ?",
+          "c": [
+            "Helsinki",
+            "Stockholm",
+            "Oslo",
+            "Tallinn"
+          ],
+          "a": 0,
+          "x": "Le Figaro : sommet international sur la défense civile à Helsinki, en Finlande."
+        },
+        {
+          "t": "input",
+          "q": "Quel montant minimal, en millions d'euros, la coalition européenne promet-elle à l'Ukraine ?",
+          "a": [
+            "100",
+            "100 millions",
+            "100 millions d'euros"
+          ],
+          "x": "franceinfo et Le Figaro : plus de 100 millions d'euros pour la protection civile."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Titre",
+          "src": "Dépêche :\n\nUlrich Siegmund, candidat de l'AfD, a été élu mardi ministre-président de la Saxe-Anhalt au second tour, avec 44 voix, après avoir échoué à une voix près au premier tour. C'est la première fois depuis 1945 que l'extrême droite dirige un Land allemand.\n\nÉcris un **titre** de 90 signes maximum.",
+          "max": 90,
+          "model": "Allemagne : l'AfD prend la tête de la Saxe-Anhalt, une première depuis 1945",
+          "crit": [
+            "90 signes maximum",
+            "Le fait principal (élection de l'AfD en Saxe-Anhalt) figure",
+            "Un second élément (première depuis 1945, Siegmund ou Allemagne) apparaît",
+            "Un titre factuel, sans formule vague"
+          ]
+        }
       ]
     },
     {
@@ -1110,6 +1331,96 @@ window.SCOOP_DAYS['2026-12-08'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 20 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Monde : « BeIN Sports obtient les droits télévisuels de la Ligue _____ de football pour la période 2027-2032 »",
+          "a": [
+            "1"
+          ],
+          "x": "Titre exact : « BeIN Sports obtient les droits télévisuels de la Ligue 1 de football pour la période 2027-2032 »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Frank Miller, auteur culte des comics « Batman » et « Sin City », est mort à l’âge de 69 ans » ?",
+          "c": [
+            "Le Monde",
+            "Le Temps (Suisse)",
+            "AFP (via Le Figaro)",
+            "Al Jazeera"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Monde."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Monde : « Frank Miller, auteur culte des comics « Batman » et « Sin City », est mort à l’âge de _____ ans »",
+          "a": [
+            "69"
+          ],
+          "x": "Titre exact : « Frank Miller, auteur culte des comics « Batman » et « Sin City », est mort à l’âge de 69 ans »"
+        },
+        {
+          "t": "vf",
+          "q": "Le Monde a publié ce titre : « BeIN Eisenkot obtient les droits télévisuels de la Ligue 1 de football pour la période 2027-2032 »",
+          "a": false,
+          "x": "Le titre exact est : « BeIN Sports obtient les droits télévisuels de la Ligue 1 de football pour la période 2027-2032 »"
+        },
+        {
+          "t": "vf",
+          "q": "Le Monde a publié ce titre : « Frank Miller, auteur culte des comics « Batman » et « Sin City », est mort à l’âge de 69 ans »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « BeIN Sports obtient les droits télévisuels de la Ligue 1 de football pour la période 2027-2032 » ?",
+          "c": [
+            "Le Monde",
+            "RFI",
+            "France 24",
+            "Mediapart"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Monde."
+        },
+        {
+          "t": "vf",
+          "q": "France 24 a publié ce titre : « Israël : Eisenkot proche d'un accord avec les ultra-orthodoxes, malgré la grogne dans son camp »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Israël : Eisenkot proche d'un accord avec les ultra-orthodoxes, malgré la grogne dans son camp » ?",
+          "c": [
+            "France 24",
+            "20 Minutes",
+            "franceinfo",
+            "Le Figaro"
+          ],
+          "a": 0,
+          "x": "Titre publié par France 24."
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Frank Miller, auteur culte des comics « Batman » et « Sin City », est mort à l’âge de 69 ans\n\nLe Monde : « Scénariste et dessinateur américain parmi les plus populaires, il a appliqué son style sombre aux licences de super-héros, Batman en tête, et fait quelques incursions au cinéma avec « Robocop 2 » et « 3 », « Sin City » et « 300 ». » RFI : « Le scénariste et dessinateur américain Frank Miller est mort dimanche 6 décembre à New York, à 69 ans. » Information également rapportée par 20 Minutes, Radio-Canada.",
+          "model": "**Chapô publié par Le Monde :** Scénariste et dessinateur américain parmi les plus populaires, il a appliqué son style sombre aux licences de super-héros, Batman en tête, et fait quelques incursions au cinéma avec « Robocop 2",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1131,6 +1442,14 @@ window.SCOOP_DAYS['2026-12-08'] = {
       "stories": [
         13,
         14
+      ]
+    },
+    {
+      "at": "20:00",
+      "stories": [
+        15,
+        16,
+        17
       ]
     }
   ]
