@@ -255,6 +255,24 @@ window.SCOOP_DAYS['2026-12-08'] = {
           "name": "Le Monde",
           "url": "https://www.lemonde.fr/societe/article/2026/12/06/pourquoi-vincent-bollore-est-renvoye-devant-le-tribunal-pour-corruption-d-agent-public-etranger-au-togo_6818834_3224.html", titre: 'Pourquoi Vincent Bolloré est renvoyé devant le tribunal pour « corruption d’agent public étranger » au Togo', extrait: 'La justice soupçonne le groupe Bolloré d’avoir conseillé, à moindre coût, les campagnes de Faure Gnassingbé et d’Alpha Condé, candidats victorieux à la présidence respectivement du Togo et de la Guinée en 2010, en échange de la gestion de l...' }
       ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Nucléaire : Macron lance le programme EPR2, Bruxelles s'apprête à valider l'aide à EDF",
+      "sujet": "Un grand programme public de construction de réacteurs",
+      "text": "Emmanuel Macron réunit mardi un **Conseil de politique nucléaire** à l'Élysée et doit confirmer la construction de **huit réacteurs EPR2** supplémentaires, en plus des six annoncés en 2022. Selon Le Monde, la **Commission européenne** ouvre la voie à une aide de l'État français à EDF d'environ **70 milliards d'euros** pour les six premiers, un montant sans précédent pour une entreprise. Franceinfo précise que ce premier chantier attend encore le feu vert de Bruxelles, qui enquête sur ces aides publiques.",
+      "why": "Une **aide d'État** est un soutien public à une entreprise ; l'Union européenne l'encadre pour éviter de fausser la concurrence, d'où la nécessité d'un accord de la Commission pour financer les EPR2 d'EDF, dont l'État est l'actionnaire unique.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-la-commission-europeenne-entend-valider-l-aide-de-l-etat-francais-a-edf-pour-six-reacteurs-epr2_6819224_3234.html", titre: 'L’UE ouvre la voie au financement des six futurs réacteurs nucléaires d’EDF au moment où Emmanuel Macron donne le coup d’envoi du nouveau programme nucléaire français', extrait: 'Jamais Bruxelles n’aura autorisé une aide publique d’un tel montant – de l’ordre de 70 milliards d’euros – pour une entreprise. L’Etat Français est l’actionnaire unique d’EDF depuis 2023.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/face-a-la-crise-energetique-emmanuel-macron-veut-relancer-le-nucleaire-mais-attend-encore-le-feu-vert-europeen_8319483.html", titre: 'Face à la crise énergétique, Emmanuel Macron veut relancer le nucléaire mais attend encore le feu vert européen', extrait: 'Le chef de l\'Etat doit annoncer mardi la construction de huit nouveaux réacteurs EPR2, mais le chantier précédent, qui concerne six réacteurs, est encore en attente de validation. La Commission européenne enquête sur les aides publiques fra...' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261208-emmanuel-macron-veut-faire-du-nucl%C3%A9aire-l-un-des-grands-h%C3%A9ritages-de-sa-pr%C3%A9sidence", titre: 'Emmanuel Macron veut faire du nucléaire l\'un des grands héritages de sa présidence', extrait: 'Emmanuel Macron réunit mardi un Conseil de politique nucléaire à l’Élysée. Le président français devrait confirmer la construction de huit réacteurs EPR2 supplémentaires, en plus des six annoncés en 2022.' }
+      ]
     }
   ],
   "shorts": [
@@ -835,6 +853,80 @@ window.SCOOP_DAYS['2026-12-08'] = {
             "Ton factuel, sans opinion"
           ]
         }
+      ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Combien de réacteurs EPR2 supplémentaires Emmanuel Macron doit-il confirmer mardi ?",
+          "c": [
+            "Huit",
+            "Six",
+            "Quatre",
+            "Quatorze"
+          ],
+          "a": 0,
+          "x": "France 24 et franceinfo : huit nouveaux réacteurs EPR2, en plus des six annoncés en 2022."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle institution européenne doit valider l'aide de l'État français à EDF ?",
+          "c": [
+            "La Commission européenne",
+            "La Cour de justice de l'UE",
+            "Le Parlement européen",
+            "La Banque centrale européenne"
+          ],
+          "a": 0,
+          "x": "Le Monde et franceinfo : la Commission européenne enquête sur ces aides publiques et s'apprête à les valider."
+        },
+        {
+          "t": "input",
+          "q": "Quel est l'ordre de grandeur de l'aide publique à EDF pour six réacteurs, en milliards d'euros ?",
+          "a": [
+            "70",
+            "70 milliards",
+            "70 milliards d'euros"
+          ],
+          "x": "Le Monde : de l'ordre de 70 milliards d'euros, un montant jamais autorisé par Bruxelles pour une entreprise."
+        },
+        {
+          "t": "vf",
+          "q": "Depuis 2023, l'État français est l'actionnaire unique d'EDF.",
+          "a": true,
+          "x": "Le Monde : l'État est l'actionnaire unique d'EDF depuis 2023."
+        },
+        {
+          "t": "vf",
+          "q": "Selon franceinfo, le chantier des six premiers réacteurs a déjà reçu le feu vert définitif de Bruxelles.",
+          "a": false,
+          "x": "Franceinfo : ce chantier est encore en attente de validation."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Titre",
+          "src": "Dépêche :\n\nEmmanuel Macron réunit mardi à l'Élysée un Conseil de politique nucléaire et doit confirmer la construction de huit réacteurs EPR2 supplémentaires, en plus des six annoncés en 2022. La Commission européenne ouvre la voie à une aide publique d'environ 70 milliards d'euros à EDF pour les six premiers.\n\nÉcris un **titre** de 90 signes maximum.",
+          "max": 90,
+          "model": "Nucléaire : Macron relance huit réacteurs EPR2, Bruxelles ouvre la voie à l'aide à EDF",
+          "crit": [
+            "90 signes maximum",
+            "Le fait principal (nouveaux réacteurs EPR2) figure",
+            "Un second élément (Macron, Bruxelles, EDF ou l'aide) apparaît",
+            "Un titre factuel, sans formule vague"
+          ]
+        }
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "at": "11:00",
+      "stories": [
+        10
       ]
     }
   ]
