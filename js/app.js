@@ -612,7 +612,7 @@
 
   // ---------- Onglet « S'entraîner » : 4 espaces, un objectif chacun ----------
   //  ⚡ Réviser       : les quiz courts du quotidien (quiz du jour, épreuve blanche, culture G, noms et dates, rappel, erreurs)
-  //  📚 Apprendre     : le fond (sujets de fond, fondamentaux, culture G, glossaire, fiches méthode et métier)
+  //  📚 Apprendre     : le fond (sujets de fond, QCM blanc type concours, fondamentaux, culture G, glossaire, fiches méthode et métier)
   //  ✍️ S'exercer     : les épreuves (écriture, synthèse, oral, annales, source primaire)
   //  🎯 Mes concours  : l'organisation (plan et calendrier, choix des écoles, dossier, fiches des écoles, conseils)
   // Les anciennes adresses (#/learn/entrainement, /concours, /revoir, /prepa/<onglet>) restent valides.
@@ -661,6 +661,7 @@
       ]);
     }
     if (section === 'apprendre') return nav + hub(['🗂️', 'Les grands sujets du moment', 'Chaque sujet résumé : dates, acteurs, questions de jury', '#/learn/prepa/fond'], [
+      ['📝', 'QCM blanc type concours', 'nouveau', '#/qcm', 'Épreuve chronométrée, corrigé et erreurs à la fin'],
       ['🏛️', 'Cours de base', '', '#/learn/fondamentaux', 'Institutions, médias, déontologie : leçon par leçon'],
       ['🧠', 'Cours de culture G', '', '#/learn/culture', 'Histoire, géo, arts, sciences : leçon par leçon'],
       ['🧭', 'Fiches méthode', '', '#/learn/prepa/methode', 'Comment réussir chaque épreuve'],
