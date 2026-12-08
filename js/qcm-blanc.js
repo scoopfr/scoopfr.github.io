@@ -8,6 +8,8 @@
    - barème au choix : sans points négatifs, ou −0,5 par mauvaise réponse ;
    - corrigé complet à la fin : note sur 20, résultat par domaine, chaque question avec
      ta réponse, la bonne réponse et l'explication ; les erreurs vont dans « Mes erreurs ».
+   - « Sujet de la semaine » : un sujet commun écrit chaque lundi par une routine (data/qcm-semaine.js,
+     consigne scripts/QCM_HEBDO_PROMPT.md, vérifié par scripts/check-qcm.js) sur l'actu des 7 derniers jours.
    Adresse : #/qcm (tuile dans S'entraîner › Cours et fiches).
    ========================================================= */
 (window.SCOOP_MODULES = window.SCOOP_MODULES || []).push(ctx => {
@@ -34,6 +36,16 @@
 
   const st = () => { const s = S(); s.qcmb = s.qcmb || { cur: null, hist: [], pref: {} }; s.qcmb.hist = s.qcmb.hist || []; s.qcmb.pref = s.qcmb.pref || {}; return s.qcmb; };
   const save = () => ctx.save();
+  // sujet de la semaine (chargé à part, sans cache, comme l'agenda)
+  let SEM = null, semLoaded = null;
+  const loadSem = () => semLoaded || (semLoaded = new Promise(res => {
+    const sc = document.createElement('script'); sc.src = `data/qcm-semaine.js?t=${Date.now()}`;
+    sc.onload = () => { sc.remove(); const s = window.SCOOP_QCM_SEMAINE; SEM = s && Array.isArray(s.questions) && s.questions.length >= 10 ? s : null; res(SEM); };
+    sc.onerror = () => { sc.remove(); res(null); };
+    document.head.appendChild(sc);
+  }));
+  const dm = d => frDate(d, { day: 'numeric', month: 'long' }).replace(/^1 /, '1er ');
+  const semDates = () => SEM ? `du ${dm(SEM.du)} au ${dm(SEM.au)}` : '';
   let view = { i: 0, filter: 'erreurs', confirm: false, result: null };   // état d'affichage (non enregistré)
   let timer = null;
 
@@ -89,12 +101,20 @@
 
   async function start(fmt, mix, neg) {
     const F = FORMATS[fmt] || FORMATS.standard;
-    const pool = await pools();
-    const items = compose(pool, MIXES[mix] ? mix : 'mixte', F.n);
+    let items, minutes = F.min;
+    if (mix === 'semaine' && SEM) {
+      items = shuffle(SEM.questions.map((x, k) => toItem({ t: 'qcm', q: x.q, c: x.c, a: x.a, x: x.x }, DOMAINS[x.dom] ? x.dom : 'actu',
+        x.date ? `Actu du ${frDate(x.date, { day: 'numeric', month: 'long' })}` : 'Sujet de la semaine', `qcmb:sem:${SEM.semaine}:${k}`)));
+      items.forEach((it, k) => { it.src = (SEM.questions.find(x => x.q === it.q) || {}).sources || []; });
+      minutes = SEM.duree || Math.round(items.length * 0.75); fmt = 'semaine';
+    } else {
+      if (mix === 'semaine') mix = 'mixte';
+      items = compose(await pools(), MIXES[mix] ? mix : 'mixte', F.n);
+    }
     if (items.length < 10) { alertBox('Pas assez de questions pour composer une épreuve. Reviens après la prochaine édition.'); return; }
     const now = Date.now();
     const q = st();
-    q.cur = { fmt, mix, neg: !!neg, items, ans: items.map(() => null), flag: items.map(() => false), start: now, end: now + Math.round(F.min * 60e3 * items.length / F.n), at: TODAY };
+    q.cur = { fmt, mix, neg: !!neg, items, ans: items.map(() => null), flag: items.map(() => false), start: now, end: now + Math.round(minutes * 60e3 * (fmt === 'semaine' ? 1 : items.length / F.n)), at: TODAY, sem: fmt === 'semaine' ? SEM.semaine : null };
     q.pref = { fmt, mix, neg: !!neg };
     save();
     view = { i: 0, filter: 'erreurs', confirm: false, result: null };
@@ -133,7 +153,7 @@
       s.skills[b].push(cur.ans[k] === it.a ? 1 : 0); if (s.skills[b].length > 40) s.skills[b].shift();
     });
     ctx.addXp(r.ok * 2); ctx.markActive();
-    q.hist.push({ at: TODAY, fmt: cur.fmt, mix: cur.mix, neg: cur.neg, n: r.n, ok: r.ok, ko: r.ko, blank: r.blank, note: r.note, dur: r.dur });
+    q.hist.push({ at: TODAY, sem: cur.sem || null, fmt: cur.fmt, mix: cur.mix, neg: cur.neg, n: r.n, ok: r.ok, ko: r.ko, blank: r.blank, note: r.note, dur: r.dur });
     if (q.hist.length > 30) q.hist.shift();
     q.last = { cur, r };   // le dernier corrigé reste consultable
     q.cur = null;
@@ -152,7 +172,9 @@
   function alertBox(msg) { const el = $('#qb-root'); if (el) el.insertAdjacentHTML('afterbegin', `<div class="banner">ℹ️ <span>${esc(msg)}</span></div>`); }
 
   function viewSetup() {
-    const q = st(), p = q.pref, fmt = FORMATS[p.fmt] ? p.fmt : 'standard', mix = MIXES[p.mix] ? p.mix : 'mixte';
+    const q = st(), p = q.pref, fmt = FORMATS[p.fmt] ? p.fmt : 'standard';
+    const mix = SEM && (p.mix === 'semaine' || !p.mix) ? 'semaine' : MIXES[p.mix] ? p.mix : 'mixte';
+    const semDone = SEM ? q.hist.filter(h => h.sem === SEM.semaine) : [];
     const hist = q.hist.slice(-8);
     const best = q.hist.length ? Math.max(...q.hist.map(h => h.note)) : null;
     const radio = (name, key, val, on, t, sub) => `<label class="qb-opt ${on ? 'on' : ''}"><input type="radio" name="${name}" value="${esc(val)}" ${on ? 'checked' : ''}><span><b>${esc(t)}</b><small>${esc(sub)}</small></span></label>`;
@@ -162,9 +184,9 @@
       ${q.cur ? `<div class="card qb-resume"><div><b>⏱️ Une épreuve est en cours</b><small>${q.cur.ans.filter(a => a != null).length}/${q.cur.items.length} réponses · il reste ${mmss(q.cur.end - Date.now())}</small></div><button class="btn small primary" data-qb="resume">Reprendre</button></div>` : ''}
       <form class="card qb-setup" id="qb-form">
         <h3>Durée</h3>
-        <div class="qb-opts">${Object.entries(FORMATS).map(([k, f]) => radio('fmt', 'fmt', k, k === fmt, f.label, f.sub)).join('')}</div>
+        <div class="qb-opts qb-fmts ${mix === 'semaine' ? 'off' : ''}">${Object.entries(FORMATS).map(([k, f]) => radio('fmt', 'fmt', k, k === fmt, f.label, f.sub)).join('')}</div>
         <h3>Programme</h3>
-        <div class="qb-opts">${Object.entries(MIXES).map(([k, m]) => radio('mix', 'mix', k, k === mix, m.label, m.sub)).join('')}</div>
+        <div class="qb-opts">${SEM ? radio('mix', 'mix', 'semaine', mix === 'semaine', '📅 Sujet de la semaine', `${SEM.questions.length} questions sur l'actu ${semDates()} · ${SEM.duree || Math.round(SEM.questions.length * 0.75)} min · durée fixe${semDone.length ? ` · déjà passé : ${noteStr(semDone[semDone.length - 1].note)}/20` : ''}`) : ''}${Object.entries(MIXES).map(([k, m]) => radio('mix', 'mix', k, k === mix, m.label, m.sub)).join('')}</div>
         <h3>Barème</h3>
         <label class="qb-neg"><input type="checkbox" name="neg" ${p.neg ? 'checked' : ''}><span><b>Points négatifs</b><small>+1 par bonne réponse, −${noteStr(PENALTY)} par mauvaise, 0 sans réponse. Certains QCM de concours pénalisent les réponses au hasard : entraîne-toi à ne répondre que si tu sais.</small></span></label>
         <ul class="qb-rules">
@@ -177,7 +199,7 @@
       </form>
       ${q.last ? `<button class="btn ghost block qb-lastbtn" data-qb="last">📋 Revoir mon dernier corrigé (${noteStr(q.last.r.note)}/20)</button>` : ''}
       ${hist.length ? `<div class="card qb-histcard"><h3>Mes notes${best != null ? ` <small>meilleure : ${noteStr(best)}/20</small>` : ''}</h3>
-        <div class="pp-hist">${hist.map(h => `<span><b>${noteStr(h.note)}</b><small>${esc(frDate(h.at, { day: 'numeric', month: 'short' }))} · ${h.n} q.${h.neg ? ' · −' : ''}</small></span>`).join('')}</div></div>` : ''}`;
+        <div class="pp-hist">${hist.map(h => `<span><b>${noteStr(h.note)}</b><small>${esc(frDate(h.at, { day: 'numeric', month: 'short' }))} · ${h.sem ? 'semaine' : h.n + ' q.'}${h.neg ? ' · −' : ''}</small></span>`).join('')}</div></div>` : ''}`;
   }
 
   function viewExam() {
@@ -232,6 +254,7 @@
         <ul class="qb-cl">${it.c.map((c, j) => `<li class="${j === it.a ? 'good' : ''} ${j === a && !ok ? 'bad' : ''}"><span class="qb-l">${LETTERS[j]}</span><span>${rich(c)}</span>${j === it.a ? '<em>bonne réponse</em>' : j === a ? '<em>ta réponse</em>' : ''}</li>`).join('')}</ul>
         ${a == null ? `<p class="qb-blank">Pas de réponse.</p>` : ''}
         ${it.x ? `<p class="qb-x">💡 ${rich(it.x)}</p>` : ''}
+        ${it.src && it.src.length ? `<p class="qb-src">Sources : ${it.src.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)} ↗</a>`).join(' · ')}</p>` : ''}
       </div>`;
     }).join('');
     return `${back}<div class="kicker">Corrigé · QCM blanc</div>
@@ -308,6 +331,7 @@
   document.addEventListener('change', e => {   // option choisie : encadré mis à jour sans tout redessiner
     const inp = e.target.closest('#qb-form input[type=radio]'); if (!inp) return;
     document.querySelectorAll(`#qb-form input[name="${inp.name}"]`).forEach(x => x.closest('.qb-opt').classList.toggle('on', x.checked));
+    if (inp.name === 'mix') { const f = $('.qb-fmts'); if (f) f.classList.toggle('off', inp.value === 'semaine'); }
   });
   document.addEventListener('keydown', e => {
     const cur = st().cur; if (!cur || !$('#qb-exam') || e.ctrlKey || e.metaKey || e.altKey || /input|textarea|select/i.test((e.target.tagName || ''))) return;
@@ -319,6 +343,7 @@
 
   // ---------------------------------------------------------- Page #/qcm
   ctx.addRoute('qcm', async () => {
+    await loadSem();
     setTimeout(() => {
       document.querySelectorAll('.nav-link').forEach(a => a.classList.toggle('active', a.dataset.nav === 'learn'));
       if (view.result !== true || !st().last) view.result = null;
