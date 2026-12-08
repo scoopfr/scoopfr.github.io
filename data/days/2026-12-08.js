@@ -315,6 +315,72 @@ window.SCOOP_DAYS['2026-12-08'] = {
           "url": "https://www.lefigaro.fr/flash-actu/guerre-en-ukraine-une-coalition-de-pays-europeens-promet-100-millions-d-euros-d-aide-a-kiev-pour-sa-protection-civile", titre: 'Guerre en Ukraine : une coalition de pays européens promet 100 millions d\'euros d\'aide à Kiev pour sa protection civile', extrait: 'Le président ukrainien assiste ce mardi à Helsinki, en Finlande, à un sommet international sur la défense civile.'
         }
       ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Budget de la Sécu : Lecornu déclenche un premier 49.3, le PS et LFI déposent des motions de censure",
+      "sujet": "Le budget de la Sécurité sociale devant l'Assemblée",
+      "text": "Le Premier ministre **Sébastien Lecornu** a engagé mardi la responsabilité de son gouvernement, par l'**article 49.3**, sur la première partie du budget de la Sécurité sociale pour 2027. Le gouvernement a abandonné la **désindexation** de deux tiers des pensions de retraite sur l'inflation, et le texte vise un déficit de **14 milliards d'euros** pour la Sécurité sociale, contre 21,8 milliards dans la version initiale. Le **PS** d'un côté, la gauche (LFI, écologistes, communistes) de l'autre ont déposé deux **motions de censure**.",
+      "why": "Avec le **49.3**, le texte est adopté sans vote, sauf si une **motion de censure** recueille la majorité absolue des députés. Selon Libération et franceinfo, le **RN** ne devrait pas voter la censure, ce qui laisse au gouvernement de bonnes chances de survie.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/08/en-direct-budget-de-la-securite-sociale-sebastien-lecornu-engage-par-un-49-3-la-responsabilite-de-son-gouvernement-sur-la-premiere-partie-du-texte-le-ps-et-lfi-deposent-une-motion-de-censure_6819389_8234",
+          "titre": "EN DIRECT, budget de la Sécurité sociale : Sébastien Lecornu engage, par un 49.3, la responsabilité de son gouvernement sur la première partie du texte ; le PS et LFI déposent une motion de censure",
+          "extrait": "Mesure phare du texte initial, la désindexation de deux tiers des pensions de retraite sur l’inflation a été abandonnée par le gouvernement. Le texte visera un déficit pour la Sécurité sociale de 14 milliards d’euros, contre 21,8 milliards ."
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261208-budget-de-la-s%C3%A9cu-s%C3%A9bastien-lecornu-d%C3%A9gaine-le-49-3-la-gauche-d%C3%A9pose-deux-motions-de-censure",
+          "titre": "Budget de la Sécu : Sébastien Lecornu dégaine le 49.3, la gauche dépose deux motions de censure",
+          "extrait": "Faute de compromis à l'Assemblée, le Premier ministre a engagé ce mardi 8 décembre la responsabilité du gouvernement sur le budget de la Sécurité sociale pour 2027. Socialistes d'un côté, insoumis, écologistes et communistes de l'autre, ont.."
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/budget-2027-pourquoi-le-rn-ne-censurera-pas-le-gouvernement-20261208_J7RV576I2ZBJZHKZD6F6WG3UZI/",
+          "titre": "Budget 2027 : pourquoi le RN ne censurera pas le gouvernement",
+          "extrait": "Si le RN n’entend pas soutenir le projet du gouvernement, il devrait s’abstenir de provoquer sa chute, préférant ajuster la copie après une éventuelle victoire de Marine Le Pen plutôt que de susciter un nouveau choc politique."
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/budget-de-la-secu-sebastien-lecornu-declenche-un-premier-49-3-lfi-annonce-le-depot-d-une-motion-de-censure-20261208",
+          "titre": "Budget de la Sécu : Sébastien Lecornu déclenche un premier 49.3, LFI et le PS annoncent le dépôt de deux motions de censure",
+          "extrait": "Le premier ministre a dégainé mardi l’article 49-3 de la Constitution pour tenter de faire adopter la première partie du projet de loi de financement de la Sécurité sociale (PLFSS)."
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "États-Unis : Alexandria Ocasio-Cortez sera candidate au Sénat en 2028 et renonce à la présidentielle",
+      "sujet": "La gauche américaine et 2028",
+      "text": "La représentante démocrate **Alexandria Ocasio-Cortez**, dite « AOC », a annoncé mardi qu'elle serait candidate au **Sénat** américain en **2028**, pour le siège de New York que le sénateur **Chuck Schumer**, 76 ans, a annoncé quitter. Elle renonce ainsi à une candidature à l'investiture démocrate pour la présidentielle de 2028. Élue pour la première fois à la Chambre des représentants en **2018**, elle est une figure de la gauche progressiste.",
+      "why": "Le **Sénat** compte deux sénateurs par État, élus pour six ans, et celui de New York est aujourd'hui le siège de Chuck Schumer, chef de la minorité démocrate. Selon Libération et Courrier international, cette décision rebat les cartes à gauche pour 2028.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/08/etats-unis-alexandria-ocasio-cortez-annonce-sa-candidature-au-senat-en-2028_6819495_3210.html",
+          "titre": "Alexandria Ocasio-Cortez, figure majeure de la gauche américaine, annonce sa candidature au Sénat en 2028",
+          "extrait": "Actuel sénateur de New York, Chuck Schumer, âgé de 76 ans, a annoncé qu’il ne se représenterait pas dans deux ans."
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/amerique/candidate-au-senat-en-2028-alexandria-ocasio-cortez-renonce-a-la-maison-blanche-20261208_XLO5FC2HMFBSNBFQFCTEELKRJA/",
+          "titre": "Candidate au Sénat en 2028, Alexandria Ocasio-Cortez renonce à la Maison Blanche",
+          "extrait": "En annonçant ce mardi 8 décembre qu’elle brigue le siège que Chuck Schumer laissera vacant dans deux ans à New York, la figure de la gauche progressiste privilégie une stratégie prudente. Sans pour autant tirer un trait sur des ambitions pr..."
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/monde/etats-unis/alexandria-ocasio-cortez-figure-de-la-gauche-aux-etats-unis-sera-candidate-au-senat-en-2028-et-renonce-a-lelection-presidentielle-c025539a-f322-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Alexandria Ocasio-Cortez, figure de la gauche aux États-Unis, sera candidate au Sénat en 2028 et renonce à l’élection présidentielle",
+          "extrait": "La représentante progressiste Alexandria Ocasio-Cortez a déclaré ce mardi 8 décembre qu’elle briguerait un siège au Sénat américain en 2028, renonçant ainsi à une candidature à la présidentielle. De quoi rebattre les cartes de la course ..."
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+          "titre": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "extrait": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire."
+        }
+      ]
     }
   ],
   "shorts": [
@@ -975,6 +1041,75 @@ window.SCOOP_DAYS['2026-12-08'] = {
         {"t":"input","q":"Quel montant minimal, en millions d'euros, la coalition européenne promet-elle à l'Ukraine ?","a":["100","100 millions","100 millions d'euros"],"x":"franceinfo et Le Figaro : plus de 100 millions d'euros pour la protection civile."},
         {"t":"write","q":"✍️ Titre","src":"Dépêche :\n\nUlrich Siegmund, candidat de l'AfD, a été élu mardi ministre-président de la Saxe-Anhalt au second tour, avec 44 voix, après avoir échoué à une voix près au premier tour. C'est la première fois depuis 1945 que l'extrême droite dirige un Land allemand.\n\nÉcris un **titre** de 90 signes maximum.","max":90,"model":"Allemagne : l'AfD prend la tête de la Saxe-Anhalt, une première depuis 1945","crit":["90 signes maximum","Le fait principal (élection de l'AfD en Saxe-Anhalt) figure","Un second élément (première depuis 1945, Siegmund ou Allemagne) apparaît","Un titre factuel, sans formule vague"]}
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel article de la Constitution Sébastien Lecornu a-t-il utilisé pour le budget de la Sécurité sociale ?",
+          "c": [
+            "Le 49.3",
+            "Le 16",
+            "Le 11",
+            "Le 89"
+          ],
+          "a": 0,
+          "x": "Le Monde, RFI et Le Figaro : le Premier ministre a engagé la responsabilité du gouvernement par le 49.3."
+        },
+        {
+          "t": "input",
+          "q": "À combien de milliards d'euros le texte vise-t-il le déficit de la Sécurité sociale ?",
+          "a": [
+            "14",
+            "14 milliards",
+            "14 milliards d'euros"
+          ],
+          "x": "Le Monde : un déficit de 14 milliards d'euros, contre 21,8 milliards dans le texte initial."
+        },
+        {
+          "t": "vf",
+          "q": "Le gouvernement a abandonné la désindexation de deux tiers des pensions de retraite sur l'inflation.",
+          "a": true,
+          "x": "Le Monde : cette mesure phare du texte initial a été abandonnée."
+        },
+        {
+          "t": "qcm",
+          "q": "Quel sénateur Alexandria Ocasio-Cortez veut-elle remplacer à New York ?",
+          "c": [
+            "Chuck Schumer",
+            "Donald Trump",
+            "Joe Biden",
+            "Bernie Sanders"
+          ],
+          "a": 0,
+          "x": "Le Monde, Libération et BBC : elle brigue le siège de sénateur de New York laissé par Chuck Schumer, qui ne se représente pas."
+        },
+        {
+          "t": "input",
+          "q": "Quel sénateur new-yorkais, 76 ans, ne se représentera pas ?",
+          "a": [
+            "Schumer",
+            "Chuck Schumer"
+          ],
+          "x": "Le Monde : Chuck Schumer, 76 ans, a annoncé qu'il ne se représenterait pas."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Titre",
+          "src": "Dépêche :\n\nLe Premier ministre Sébastien Lecornu a engagé mardi la responsabilité de son gouvernement, par le 49.3, sur la première partie du budget de la Sécurité sociale pour 2027. Le PS et la gauche ont déposé chacun une motion de censure.\n\nÉcris un **titre** de 90 signes maximum.",
+          "max": 90,
+          "model": "Budget de la Sécu : Lecornu engage le 49.3, deux motions de censure déposées",
+          "crit": [
+            "90 signes maximum",
+            "Le fait principal (49.3 sur le budget de la Sécu) figure",
+            "Un second élément (motions de censure, Lecornu) apparaît",
+            "Un titre factuel, sans formule vague"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -989,6 +1124,13 @@ window.SCOOP_DAYS['2026-12-08'] = {
       "stories": [
         11,
         12
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        13,
+        14
       ]
     }
   ]

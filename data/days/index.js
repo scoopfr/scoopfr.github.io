@@ -1,6 +1,6 @@
 /* Scoop — index des éditions (le plus récent en premier). Mis à jour automatiquement. */
 window.SCOOP_DAYS_INDEX = [
-  {"date": "2026-12-08", "title": "49.3 en vue, Lisnard devant Le Pen dans un sondage, Trump menace Kiev", "lessons": 5},
+  {"date": "2026-12-08", "title": "49.3 en vue, Lisnard devant Le Pen dans un sondage, Trump menace Kiev", "lessons": 6},
   {"date": "2026-12-07", "title": "Eisenkot prêt à gouverner Israël, Le Pen à Rome, procès Bolloré", "lessons": 7},
   {"date": "2026-12-06", "title": "Hasan fusillé au Texas, Mélenchon au Havre, frappes russes en Ukraine", "lessons": 8},
   {"date": "2026-12-05", "title": "Faux échange Macron-Burnham, Lagarde à Davos, hommage à Trappes", "lessons": 7},
