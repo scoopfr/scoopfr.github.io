@@ -273,6 +273,48 @@ window.SCOOP_DAYS['2026-12-08'] = {
           "name": "France 24",
           "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261208-emmanuel-macron-veut-faire-du-nucl%C3%A9aire-l-un-des-grands-h%C3%A9ritages-de-sa-pr%C3%A9sidence", titre: 'Emmanuel Macron veut faire du nucléaire l\'un des grands héritages de sa présidence', extrait: 'Emmanuel Macron réunit mardi un Conseil de politique nucléaire à l’Élysée. Le président français devrait confirmer la construction de huit réacteurs EPR2 supplémentaires, en plus des six annoncés en 2022.' }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Allemagne : l'AfD prend la tête de la Saxe-Anhalt, une première depuis 1945",
+      "sujet": "L'extrême droite à la tête d'un Land allemand",
+      "text": "Ulrich Siegmund, candidat de l'**AfD**, a été élu **ministre-président** de la Saxe-Anhalt par le parlement régional, au **second tour** avec **44 voix**, après avoir échoué à une voix près au premier tour. C'est la première fois depuis **1945** que l'extrême droite dirige un Land allemand. Plusieurs milliers de manifestants s'étaient rassemblés à Magdebourg contre l'AfD.",
+      "why": "Le **ministre-président** dirige le gouvernement d'un Land, un État fédéré allemand. Cette élection rompt le **cordon sanitaire**, le refus des autres partis de s'allier à l'extrême droite. Selon franceinfo, l'AfD annonce notamment des expulsions d'étrangers et une réduction de la place de l'audiovisuel public.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/08/saxe-anhalt-ulrich-siegmund-candidat-du-parti-d-extreme-droite-afd-elu-a-la-tete-du-land-une-premiere-en-allemagne-depuis-1945_6819455_3211.html", titre: 'Saxe-Anhalt : Ulrich Siegmund, candidat du parti d’extrême droite AfD, élu à la tête du Land ; une première en Allemagne depuis 1945', extrait: 'Au deuxième tour de vote, le candidat du parti d’extrême droite allemand a obtenu 44 votes, après avoir échoué de justesse au premier tour.'
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261208-allemagne-l-extr%C3%AAme-droite-prend-la-t%C3%AAte-de-la-r%C3%A9gion-de-saxe-anhalt-une-premi%C3%A8re-depuis-1945", titre: 'Allemagne: l\'extrême droite prend la tête de la région de Saxe-Anhalt, une première depuis 1945', extrait: 'Ulrich Siegmund, tête de liste du parti d\'extrême droite Alternative pour l\'Allemagne (AfD), est parvenu à obtenir la majorité absolue lors du second tour de scrutin au Parlement de Saxe-Anhalt pour devenir ministre-président de ce lan...'
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/europe/allemagne-au-parlement-de-saxe-anhalt-lafd-rate-dun-rien-lelection-au-premier-tour-un-nouveau-vote-attendu-20261208_PNZ7MHOFEVBH3HHHYBT3CXS5Z4/", titre: 'Allemagne : l’AfD remporte la présidence de la Saxe-Anhalt, premier Land dirigé par l’extrême droite depuis 1945', extrait: 'Après un début de séance houleuse, le candidat de l’Alternative für Deutschland, Ulrich Siegmund, a été élu au deuxième tour de scrutin avec 44 voix ce mardi 8 décembre.'
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Ukraine : une coalition européenne promet 100 millions d'euros pour la protection civile",
+      "sujet": "Un soutien européen face aux frappes russes sur les infrastructures",
+      "text": "Réunie à **Helsinki**, en Finlande, lors d'un sommet sur la défense civile, une **coalition de pays européens** promet plus de **100 millions d'euros** à l'Ukraine pour sa protection civile. L'aide doit financer en partie des **abris mobiles** pour protéger les Ukrainiens des frappes et leur permettre de se réchauffer en cas de coupures d'électricité. Selon Le Monde, Moscou cible désormais aussi les circuits d'**eau potable** et d'assainissement de Kiev.",
+      "why": "La **protection civile** regroupe les moyens de secours et d'abri destinés à protéger la population en temps de guerre ou de crise. Frapper l'eau, le chauffage et l'électricité en hiver menace directement les civils.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-coalition-de-pays-europeens-promet-100-millions-d-euros-d-aide-a-l-ukraine-pour-sa-protection-civile_8319996.html", titre: 'Une coalition de pays européens promet 100 millions d\'euros d\'aide à l\'Ukraine pour sa protection civile', extrait: 'Cette aide comprend "la livraison d\'abris mobiles et des financements de plus de 100 millions d\'euros", a précisé le Premier ministre finlandais.'
+        },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/08/guerre-en-ukraine-les-frappes-russes-s-attaquent-aux-infrastructures-vitales-de-kiev_6819442_3210.html", titre: 'Guerre en Ukraine : les frappes russes touchent les infrastructures vitales de Kiev', extrait: 'En plus des réseaux électrique et de chauffage, Moscou cible désormais les points névralgiques des circuits d’eau potable et d’assainissement de la capitale ukrainienne, faisant craindre une crise sanitaire en plein hiver.'
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/flash-actu/guerre-en-ukraine-une-coalition-de-pays-europeens-promet-100-millions-d-euros-d-aide-a-kiev-pour-sa-protection-civile", titre: 'Guerre en Ukraine : une coalition de pays européens promet 100 millions d\'euros d\'aide à Kiev pour sa protection civile', extrait: 'Le président ukrainien assiste ce mardi à Helsinki, en Finlande, à un sommet international sur la défense civile.'
+        }
+      ]
     }
   ],
   "shorts": [
@@ -920,6 +962,19 @@ window.SCOOP_DAYS['2026-12-08'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {"t":"qcm","q":"Quel candidat a été élu ministre-président de la Saxe-Anhalt ?","c":["Ulrich Siegmund","Friedrich Merz","Alice Weidel","Olaf Scholz"],"a":0,"x":"Le Monde, RFI et Libération : Ulrich Siegmund, candidat de l'AfD, a été élu."},
+        {"t":"input","q":"Avec combien de voix Ulrich Siegmund a-t-il été élu au second tour ?","a":["44","44 voix"],"x":"Le Monde et Libération : il a obtenu 44 voix au second tour."},
+        {"t":"vf","q":"C'est la première fois depuis 1945 que l'extrême droite dirige un Land allemand.","a":true,"x":"Le Monde, RFI et Libération : première depuis 1945."},
+        {"t":"qcm","q":"Dans quelle ville finlandaise s'est tenu le sommet sur la défense civile ?","c":["Helsinki","Stockholm","Oslo","Tallinn"],"a":0,"x":"Le Figaro : sommet international sur la défense civile à Helsinki, en Finlande."},
+        {"t":"input","q":"Quel montant minimal, en millions d'euros, la coalition européenne promet-elle à l'Ukraine ?","a":["100","100 millions","100 millions d'euros"],"x":"franceinfo et Le Figaro : plus de 100 millions d'euros pour la protection civile."},
+        {"t":"write","q":"✍️ Titre","src":"Dépêche :\n\nUlrich Siegmund, candidat de l'AfD, a été élu mardi ministre-président de la Saxe-Anhalt au second tour, avec 44 voix, après avoir échoué à une voix près au premier tour. C'est la première fois depuis 1945 que l'extrême droite dirige un Land allemand.\n\nÉcris un **titre** de 90 signes maximum.","max":90,"model":"Allemagne : l'AfD prend la tête de la Saxe-Anhalt, une première depuis 1945","crit":["90 signes maximum","Le fait principal (élection de l'AfD en Saxe-Anhalt) figure","Un second élément (première depuis 1945, Siegmund ou Allemagne) apparaît","Un titre factuel, sans formule vague"]}
+      ]
     }
   ],
   "updates": [
@@ -927,6 +982,13 @@ window.SCOOP_DAYS['2026-12-08'] = {
       "at": "11:00",
       "stories": [
         10
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        11,
+        12
       ]
     }
   ]
