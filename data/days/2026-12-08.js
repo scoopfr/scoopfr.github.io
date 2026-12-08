@@ -1,4 +1,4 @@
-/* Scoop — édition du 2026-12-08 (mise à jour de secours sans IA) */
+/* Scoop — édition du 2026-12-08 (mise à jour de 21 h) */
 window.SCOOP_DAYS = window.SCOOP_DAYS || {};
 window.SCOOP_DAYS['2026-12-08'] = {
   "date": "2026-12-08",
@@ -498,16 +498,28 @@ window.SCOOP_DAYS['2026-12-08'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/08/frank-miller-auteur-culte-des-comics-batman-et-sin-city-est-mort-a-l-age-de-69-ans_6819523_3382.html", titre: 'Frank Miller, auteur culte des comics « Batman » et « Sin City », est mort à l’âge de 69 ans', extrait: 'Scénariste et dessinateur américain parmi les plus populaires, il a appliqué son style sombre aux licences de super-héros, Batman en tête, et fait quelques incursions au cinéma avec « Robocop 2 » et « 3 », « Sin City » et « 300 ».' },
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/08/frank-miller-auteur-culte-des-comics-batman-et-sin-city-est-mort-a-l-age-de-69-ans_6819523_3382.html",
+          "titre": "Frank Miller, auteur culte des comics « Batman » et « Sin City », est mort à l’âge de 69 ans",
+          "extrait": "Scénariste et dessinateur américain parmi les plus populaires, il a appliqué son style sombre aux licences de super-héros, Batman en tête, et fait quelques incursions au cinéma avec « Robocop 2 » et « 3 », « Sin City » et « 300 »."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/culture/20261208-frank-miller-l-auteur-de-sin-city-et-de-the-dark-knight-returns-est-mort-%C3%A0-69-ans", titre: 'Frank Miller, l\'auteur de «Sin City» et de «The Dark Knight Returns», est mort à 69 ans', extrait: 'Le scénariste et dessinateur américain Frank Miller est mort dimanche 6 décembre à New York, à 69 ans. Avec Daredevil, The Dark Knight Returns, Sin City ou 300, il a inventé une tonalité sombre pour les super-héros et fait entrer les comics...' },
+          "url": "https://www.rfi.fr/fr/culture/20261208-frank-miller-l-auteur-de-sin-city-et-de-the-dark-knight-returns-est-mort-%C3%A0-69-ans",
+          "titre": "Frank Miller, l'auteur de «Sin City» et de «The Dark Knight Returns», est mort à 69 ans",
+          "extrait": "Le scénariste et dessinateur américain Frank Miller est mort dimanche 6 décembre à New York, à 69 ans. Avec Daredevil, The Dark Knight Returns, Sin City ou 300, il a inventé une tonalité sombre pour les super-héros et fait entrer les comics..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/arts-stars/culture/4268744-20261208-mort-frank-miller-genie-contestable-comics-noirci-batman?at_medium=display&at_campaign=149", titre: 'Mort de Frank Miller : Le génie contestable du comics qui a noirci Batman', extrait: 'Le créateur de « Sin City », de « 300 » et de « The Dark Knight Returns » est mort. Auteur révolutionnaire de comics dans les années 1980, il laisse aussi derrière lui une œuvre accusée de misogynie, d’homophobie et d’islamophobie' },
+          "url": "https://www.20minutes.fr/arts-stars/culture/4268744-20261208-mort-frank-miller-genie-contestable-comics-noirci-batman?at_medium=display&at_campaign=149",
+          "titre": "Mort de Frank Miller : Le génie contestable du comics qui a noirci Batman",
+          "extrait": "Le créateur de « Sin City », de « 300 » et de « The Dark Knight Returns » est mort. Auteur révolutionnaire de comics dans les années 1980, il laisse aussi derrière lui une œuvre accusée de misogynie, d’homophobie et d’islamophobie"
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2305874/mort-frank-miller-sin-city", titre: 'Frank Miller, l’auteur des BD 300 et Sin City, est décédé', extrait: 'Ce géant de la BD américaine avait aussi écrit The Dark Knight Returns, qui a redynamisé l\'univers de Batman.' }
+          "url": "https://ici.radio-canada.ca/article/info/2305874/mort-frank-miller-sin-city",
+          "titre": "Frank Miller, l’auteur des BD 300 et Sin City, est décédé",
+          "extrait": "Ce géant de la BD américaine avait aussi écrit The Dark Knight Returns, qui a redynamisé l'univers de Batman."
+        }
       ]
     },
     {
@@ -518,16 +530,28 @@ window.SCOOP_DAYS['2026-12-08'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/football/article/2026/12/08/bein-sports-obtient-les-droits-televisuels-de-la-ligue-1-de-football-pour-la-periode-2027-2032_6819542_1616938.html", titre: 'BeIN Sports obtient les droits télévisuels de la Ligue 1 de football pour la période 2027-2032', extrait: 'L’offre de BeIN est progressive et représentera en moyenne 300 millions d’euros par saison, avec un montant de départ de 280 millions d’euros qui progressera jusqu’à 335 millions d’euros la dernière année.' },
+          "url": "https://www.lemonde.fr/football/article/2026/12/08/bein-sports-obtient-les-droits-televisuels-de-la-ligue-1-de-football-pour-la-periode-2027-2032_6819542_1616938.html",
+          "titre": "BeIN Sports obtient les droits télévisuels de la Ligue 1 de football pour la période 2027-2032",
+          "extrait": "L’offre de BeIN est progressive et représentera en moyenne 300 millions d’euros par saison, avec un montant de départ de 280 millions d’euros qui progressera jusqu’à 335 millions d’euros la dernière année."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/sports/foot/ligue-1/bein-sports-remporte-l-appel-d-offres-pour-les-droits-tv-de-la-ligue-1-pour-la-periode-2027-2032_8315217.html#xtor=RSS-3-[lestitres]", titre: 'BeIN Sports remporte l\'appel d\'offres pour les droits TV de la Ligue 1 pour la période 2027-2032', extrait: 'La plateforme qatarienne, qui a déjà diffusé la Ligue 1 à plusieurs reprises, a convaincu la Ligue de football professionnel et a notamment battu Disney+, qui avait également manifesté son intérêt.' },
+          "url": "https://www.franceinfo.fr/sports/foot/ligue-1/bein-sports-remporte-l-appel-d-offres-pour-les-droits-tv-de-la-ligue-1-pour-la-periode-2027-2032_8315217.html#xtor=RSS-3-[lestitres]",
+          "titre": "BeIN Sports remporte l'appel d'offres pour les droits TV de la Ligue 1 pour la période 2027-2032",
+          "extrait": "La plateforme qatarienne, qui a déjà diffusé la Ligue 1 à plusieurs reprises, a convaincu la Ligue de football professionnel et a notamment battu Disney+, qui avait également manifesté son intérêt."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/economie/medias/ligue-1-les-droits-tele-2027-2032-attribues-a-bein-sports-20261208_D4HCXYD7WBF5LEBFQXUB2RFR3E/", titre: 'Ligue 1 : les droits télé 2027-2032 attribués à beIN Sports', extrait: 'La chaîne qatarie remporte ce mardi 8 décembre l’appel d’offres avec une offre progressive de 300 millions d’euros par saison en moyenne.' },
+          "url": "https://www.liberation.fr/economie/medias/ligue-1-les-droits-tele-2027-2032-attribues-a-bein-sports-20261208_D4HCXYD7WBF5LEBFQXUB2RFR3E/",
+          "titre": "Ligue 1 : les droits télé 2027-2032 attribués à beIN Sports",
+          "extrait": "La chaîne qatarie remporte ce mardi 8 décembre l’appel d’offres avec une offre progressive de 300 millions d’euros par saison en moyenne."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/sport/football/ligue-1/4268750-20261208-droits-tv-bein-sports-rafle-mise-contre-disney-offre-300-millions-euros-saison?at_medium=display&at_campaign=149", titre: 'Droits TV : BeIN Sports rafle la mise contre Disney+ avec une offre à 300 millions d’euros par saison', extrait: 'Alors que Disney+ semblait tenir la corde vendredi soir, c’est finalement beIN Sports qui décroche les droits TV de la Ligue 1 pour la période 2027-2032' }
+          "url": "https://www.20minutes.fr/sport/football/ligue-1/4268750-20261208-droits-tv-bein-sports-rafle-mise-contre-disney-offre-300-millions-euros-saison?at_medium=display&at_campaign=149",
+          "titre": "Droits TV : BeIN Sports rafle la mise contre Disney+ avec une offre à 300 millions d’euros par saison",
+          "extrait": "Alors que Disney+ semblait tenir la corde vendredi soir, c’est finalement beIN Sports qui décroche les droits TV de la Ligue 1 pour la période 2027-2032"
+        }
       ]
     },
     {
@@ -538,13 +562,74 @@ window.SCOOP_DAYS['2026-12-08'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/moyen-orient/20261208-isra%C3%ABl-eisenkot-proche-accord-avec-ultra-orthodoxes-jut-malgr%C3%A9-grogne-dans-son-camp-netanyahu", titre: 'Israël : Eisenkot proche d\'un accord avec les ultra-orthodoxes, malgré la grogne dans son camp', extrait: 'Alors qu\'il se prépare à demander la confiance du Parlement israélien pour former un gouvernement minoritaire, Gadi Eisenkot a progressé mardi vers un accord de coalition avec un parti ultra-orthodoxe, alors que certains membres de son camp...' },
+          "url": "https://www.france24.com/fr/moyen-orient/20261208-isra%C3%ABl-eisenkot-proche-accord-avec-ultra-orthodoxes-jut-malgr%C3%A9-grogne-dans-son-camp-netanyahu",
+          "titre": "Israël : Eisenkot proche d'un accord avec les ultra-orthodoxes, malgré la grogne dans son camp",
+          "extrait": "Alors qu'il se prépare à demander la confiance du Parlement israélien pour former un gouvernement minoritaire, Gadi Eisenkot a progressé mardi vers un accord de coalition avec un parti ultra-orthodoxe, alors que certains membres de son camp..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261208-isra%C3%ABl-gadi-eisenkot-confront%C3%A9-%C3%A0-des-divisions-dans-son-camp-avant-le-vote-de-confiance", titre: 'Israël: Gadi Eisenkot confronté à des divisions dans son camp avant le vote de confiance', extrait: 'Toujours pas de date fixée pour le vote de confiance des députés israéliens. Gadi Eisenkot, qui pourrait devenir le prochain Premier ministre, a jusqu’au lundi 14 décembre pour solliciter la confiance du Parlement. Alors que les discussions...' },
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261208-isra%C3%ABl-gadi-eisenkot-confront%C3%A9-%C3%A0-des-divisions-dans-son-camp-avant-le-vote-de-confiance",
+          "titre": "Israël: Gadi Eisenkot confronté à des divisions dans son camp avant le vote de confiance",
+          "extrait": "Toujours pas de date fixée pour le vote de confiance des députés israéliens. Gadi Eisenkot, qui pourrait devenir le prochain Premier ministre, a jusqu’au lundi 14 décembre pour solliciter la confiance du Parlement. Alors que les discussions..."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2305909/israel-eisenkot-gouvernement-netanyahou", titre: 'Israël : Eisenkot se rapproche d’un accord avec les ultra-orthodoxes malgré la grogne', extrait: 'L\'ex-chef d\'état-major a jusqu\'à lundi pour solliciter la confiance des députés israéliens.' }
+          "url": "https://ici.radio-canada.ca/article/info/2305909/israel-eisenkot-gouvernement-netanyahou",
+          "titre": "Israël : Eisenkot se rapproche d’un accord avec les ultra-orthodoxes malgré la grogne",
+          "extrait": "L'ex-chef d'état-major a jusqu'à lundi pour solliciter la confiance des députés israéliens."
+        }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Mort de Quentin Deranque : Raphaël Arnault redit n’être « responsable de rien » après de nouvelles révélations",
+      "text": "Le Monde : « En réponse à de nouvelles révélations liées à la mort du militant d’extrême droite radicale, le député LFI, ciblé par des accusations, mais ne faisant l’objet d’aucune poursuite, a réitéré sa défense mardi. » franceinfo : « Du centre à l’extrême droite, les appels à la démission se multiplient après plusieurs révélations sur ses [...] » RFI : le député est de nouveau sous pression après la publication par Le Figaro de messages échangés avec des militants de la Jeune Garde ; LFI fait bloc. Information également rapportée par Libération et Mediapart.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/08/mort-de-quentin-deranque-raphael-arnault-redit-n-etre-responsable-de-rien-apres-de-nouvelles-revelations_6819548_3224.html",
+          "titre": "Mort de Quentin Deranque : Raphaël Arnault redit n’être « responsable de rien » après de nouvelles révélations",
+          "extrait": "En réponse à de nouvelles révélations liées à la mort du militant d’extrême droite radicale, le député LFI, ciblé par des accusations, mais ne faisant l’objet d’aucune poursuite, a réitéré sa défense mardi."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-on-vous-explique-la-polemique-visant-le-depute-lfi-raphael-arnault-apres-la-revelation-de-messages-qui-relancent-les-appels-a-sa-demission_8320266.html",
+          "titre": "Mort de Quentin Deranque : on vous explique la polémique visant le député LFI Raphaël Arnault, après la révélation de messages qui relancent les appels à sa démission",
+          "extrait": "L'élu insoumis du Vaucluse estime qu'il n'est \"responsable de rien\" dans la mort du militant d'extrême droite à Lyon, en février 2026."
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261208-les-messages-publi%C3%A9s-par-le-figaro-relancent-la-pression-sur-le-d%C3%A9put%C3%A9-lfi-rapha%C3%ABl-arnault",
+          "titre": "Affaire Deranque: les appels à la démission du député Raphaël Arnault se multiplient, LFI fait bloc",
+          "extrait": "Le député insoumis Raphaël Arnault est de nouveau sous pression après la publication par Le Figaro de messages échangés avec des militants de la Jeune Garde dans les heures qui ont suivi la mort de Quentin Deranque, à Lyon."
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Affaire Nvidia : un intermédiaire de Megaspeed inculpé aux États-Unis pour contrebande de puces vers la Chine",
+      "text": "Le Monde : « Jensen Huang, PDG de Nvidia, a toujours affirmé ne pas croire que Megaspeed ait pu contribuer à fournir des puces à des clients chinois. L’acte d’accusation ne met pas en cause le géant américain des puces, mais des intermédiaires [...] » The Guardian : le département américain de la Justice a annoncé mardi des poursuites contre trois personnes accusées d'avoir comploté pour détourner illégalement vers la Chine des serveurs équipés de technologie Nvidia. BBC News : Megaspeed est une firme singapourienne au cœur du scandale qui entoure Nvidia. Information également rapportée par Al Jazeera et Euronews.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/08/affaire-nvidia-un-intermediaire-de-megaspeed-inculpe-aux-etats-unis-pour-contrebande-de-puces-vers-la-chine_6819550_3210.html",
+          "titre": "Affaire Nvidia : un intermédiaire de Megaspeed inculpé aux Etats-Unis pour contrebande de puces vers la Chine",
+          "extrait": "Jensen Huang, PDG de Nvidia, a toujours affirmé ne pas croire que Megaspeed ait pu contribuer à fournir des puces à des clients chinois."
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china",
+          "titre": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+          "extrait": "DoJ charges three people of conspiring to illegally divert computer servers featuring Nvidia’s technology to China"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
+          "titre": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "extrait": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia."
+        }
       ]
     }
   ],
@@ -1421,6 +1506,82 @@ window.SCOOP_DAYS['2026-12-08'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Mort de Quentin Deranque : Raphaël Arnault redit n’être « responsable de rien » après de nouvelles révélations » ?",
+          "c": [
+            "Le Monde",
+            "Le Temps (Suisse)",
+            "Al Jazeera",
+            "BBC News"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Monde."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Monde : « Mort de Quentin Deranque : Raphaël Arnault redit n’être « responsable de _____ » après de nouvelles révélations »",
+          "a": [
+            "rien"
+          ],
+          "x": "Titre exact : « Mort de Quentin Deranque : Raphaël Arnault redit n’être « responsable de rien » après de nouvelles révélations »"
+        },
+        {
+          "t": "vf",
+          "q": "Selon Le Monde, le député LFI Raphaël Arnault fait l'objet de poursuites dans l'affaire Deranque.",
+          "a": false,
+          "x": "Le Monde précise qu'il est ciblé par des accusations mais « ne fait l’objet d’aucune poursuite »."
+        },
+        {
+          "t": "qcm",
+          "q": "Quel quotidien a publié les messages qui relancent la pression sur Raphaël Arnault, selon RFI ?",
+          "c": [
+            "Le Figaro",
+            "Le Monde",
+            "Libération",
+            "Le Temps"
+          ],
+          "a": 0,
+          "x": "RFI évoque la publication par Le Figaro de messages échangés avec des militants de la Jeune Garde."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle firme est au cœur du scandale Nvidia, selon la BBC ?",
+          "c": [
+            "Megaspeed, firme singapourienne",
+            "Huawei",
+            "TSMC",
+            "Samsung"
+          ],
+          "a": 0,
+          "x": "BBC News : « Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia »."
+        },
+        {
+          "t": "vf",
+          "q": "Selon Le Monde, l'acte d'accusation met directement en cause le géant américain Nvidia.",
+          "a": false,
+          "x": "Le Monde : l’acte d’accusation ne met pas en cause Nvidia, mais des intermédiaires."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Résumé",
+          "src": "Dépêche :\n\nLe département américain de la Justice a annoncé mardi des poursuites contre trois personnes accusées d'avoir comploté pour détourner illégalement vers la Chine des serveurs équipés de technologie Nvidia. Le PDG de Nvidia, Jensen Huang, a toujours affirmé ne pas croire que Megaspeed ait pu fournir des puces à des clients chinois. L’acte d’accusation ne met pas en cause Nvidia, mais des intermédiaires.\n\n**Résume** cette dépêche en 2 phrases (300 signes maximum).",
+          "max": 300,
+          "model": "La justice américaine poursuit trois personnes accusées d'avoir détourné vers la Chine des serveurs équipés de technologie Nvidia. L'acte d'accusation vise des intermédiaires liés à Megaspeed, pas Nvidia.",
+          "crit": [
+            "2 phrases, 300 signes maximum",
+            "Les poursuites américaines et la Chine sont citées",
+            "Il est précisé que Nvidia n'est pas mise en cause",
+            "Aucun détail inventé"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1450,6 +1611,13 @@ window.SCOOP_DAYS['2026-12-08'] = {
         15,
         16,
         17
+      ]
+    },
+    {
+      "at": "21:00",
+      "stories": [
+        18,
+        19
       ]
     }
   ]
