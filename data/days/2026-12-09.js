@@ -412,6 +412,20 @@ window.SCOOP_DAYS['2026-12-09'] = {
           "url": "https://www.lefigaro.fr/international/royaume-uni-l-influenceur-masculiniste-andrew-tate-inculpe-pour-de-nouvelles-infractions-sexuelles-presumees-sur-une-mineure-de-15-ans-20261209"
         }
       ]
+    },
+    {
+      "tag": "Société",
+      "title": "Ginette Kolinka, rescapée d'Auschwitz et passeuse de mémoire de la Shoah, est morte à 101 ans",
+      "sujet": "La mort de Ginette Kolinka",
+      "text": "**Ginette Kolinka**, l'une des dernières rescapées françaises d'**Auschwitz-Birkenau**, est morte mercredi 9 décembre à l'âge de **101 ans** (franceinfo, France 24, RFI). Déportée en avril 1944 à 19 ans, elle avait survécu à **trois camps nazis** (Le Figaro). Pendant une vingtaine d'années, elle a sillonné les écoles pour raconter son histoire aux jeunes (France 24). Libération rappelle qu'elle était la dernière du trio des « copines de déportation » formé avec **Simone Veil** et **Marceline Loridan-Ivens**.",
+      "why": "Un **passeur de mémoire** est un témoin qui transmet son histoire aux générations suivantes. Avec la disparition des derniers rescapés, ce sont les journalistes, les enseignants et les archives qui prennent le relais : d'où l'importance de citer précisément les témoignages.",
+      "sources": [
+        { "name": "franceinfo", "url": "https://www.franceinfo.fr/societe/antisemitisme/ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah-est-morte-a-l-age-de-101-ans_8322267.html", titre: 'Ginette Kolinka, rescapée d\'Auschwitz devenue passeuse de la mémoire de la Shoah, est morte à l\'âge de 101 ans', extrait: 'Arrêtée en 1944 à 19 ans, elle était une des dernières rescapées encore en vie du camp d\'extermination d\'Auschwitz.' },
+        { "name": "France 24", "url": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans" },
+        { "name": "RFI", "url": "https://www.rfi.fr/fr/france/20261209-rescap%C3%A9e-d-auschwitz-et-passeuse-de-m%C3%A9moire-ginette-kolinka-est-morte-%C3%A0-101-ans", titre: 'Rescapée d’Auschwitz et passeuse de mémoire, Ginette Kolinka est morte à 101 ans', extrait: 'Ginette Kolinka, née le 4 février 1925 à Paris, s\'est éteinte ce 9 décembre. Rescapée du camp nazi d’Auschwitz, elle a consacré les dernières décennies de sa vie à témoigner inlassablement de l\'horreur de la Shoah, devenant une figure essen...' },
+        { "name": "Le Figaro", "url": "https://www.lefigaro.fr/actualite-france/ginette-kolinka-rescapee-d-auschwitz-birkenau-est-morte-a-101-ans-20261209", titre: 'Ginette Kolinka, rescapée d’Auschwitz-Birkenau, est morte à 101 ans', extrait: 'DISPARITION - Déportée en avril 1944, à 19 ans, Ginette Kolinka avait survécu à trois camps nazis avant de devenir l’une des grandes voix françaises de la mémoire de la Shoah.' },
+        { "name": "Libération", "url": "https://www.liberation.fr/sciences/histoire/mort-de-ginette-kolinka-inlassable-memoire-des-camps-20261209_7MIYYDGGHNEXRIIBOCU3LYLQWM/", titre: 'Mort de Ginette Kolinka, inlassable mémoire des camps', extrait: 'Revenue d’Auschwitz, elle s’est longtemps tue avant de sillonner collèges et lycées pour témoigner des horreurs de la Shoah. Dernière du trio des «copines de déportation» qu’elle formait avec Simone Veil et Marceline Loridan-Ivens, elle est...' }
+      ]
     }
   ],
   "shorts": [
@@ -1314,11 +1328,25 @@ window.SCOOP_DAYS['2026-12-09'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        { "t": "qcm", "q": "À quel âge est morte Ginette Kolinka ?", "c": ["101 ans", "91 ans", "96 ans", "105 ans"], "a": 0, "x": "franceinfo, RFI : elle est morte à 101 ans." },
+        { "t": "vf", "q": "Ginette Kolinka était une rescapée du camp d'Auschwitz-Birkenau.", "a": true, "x": "franceinfo, Le Figaro : rescapée d'Auschwitz-Birkenau." },
+        { "t": "qcm", "q": "En quelle année Ginette Kolinka a-t-elle été déportée ?", "c": ["1944", "1940", "1942", "1945"], "a": 0, "x": "Le Figaro, franceinfo : déportée en avril 1944, à 19 ans." },
+        { "t": "input", "q": "Avec quelle femme politique et Marceline Loridan-Ivens formait-elle le trio des « copines de déportation » ? (nom de famille)", "a": ["veil", "simone veil"], "x": "Libération : le trio formé avec Simone Veil et Marceline Loridan-Ivens." },
+        { "t": "vf", "q": "Ginette Kolinka a survécu à un seul camp nazi.", "a": false, "x": "Le Figaro : elle avait survécu à trois camps nazis." },
+        { "t": "write", "q": "✍️ Chapô", "src": "Dépêche :\n\nGinette Kolinka, rescapée d'Auschwitz-Birkenau et passeuse de mémoire de la Shoah, est morte mercredi à 101 ans. Déportée en avril 1944 à 19 ans, elle avait survécu à trois camps nazis et témoignait depuis vingt ans dans les écoles.\n\n**Rédige** un chapô de 200 signes maximum.", "max": 200, "model": "Ginette Kolinka, l'une des dernières rescapées françaises d'Auschwitz, est morte à 101 ans. Déportée à 19 ans, elle témoignait depuis vingt ans dans les écoles.", "crit": ["200 signes maximum", "Son âge (101 ans) est cité", "Auschwitz ou son rôle de passeuse de mémoire est mentionné", "Aucune invention"] }
+      ]
     }
   ],
   "updates": [
     { "at": "11:00", "stories": [10, 11, 12] },
     { "at": "14:00", "stories": [13, 14, 15] },
-    { "at": "18:00", "stories": [16, 17, 18] }
+    { "at": "18:00", "stories": [16, 17, 18] },
+    { "at": "21:00", "stories": [19] }
   ]
 };
