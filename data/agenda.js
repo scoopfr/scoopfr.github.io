@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2026-12-08T11:00:00+01:00",
-  "from": "2026-12-08",
-  "to": "2026-12-15",
+  "updated": "2026-12-09T09:00:00+01:00",
+  "from": "2026-12-09",
+  "to": "2026-12-16",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -25,7 +25,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "bdx-2026-marche-noel",
         "date": "2026-11-30",
-        "fin": "2026-12-15",
+        "fin": "2026-12-16",
         "heure": "11:00",
         "titre": "Marché de Noël",
         "lieu": "Place des Quinconces (tous les jours, 11 h - 21 h, jusqu'au 27 décembre)",
@@ -54,21 +54,6 @@ window.SCOOP_AGENDA = {
       }
     ],
     "Paris": [
-      {
-        "id": "par-2026-12-08-fo-plfss",
-        "date": "2026-12-08",
-        "heure": "13:30",
-        "titre": "Mobilisation FO contre le budget de la Sécurité sociale (PLFSS 2027)",
-        "lieu": "Près de l'Assemblée nationale (point de rendez-vous précis non annoncé)",
-        "type": "manifestation",
-        "note": "Appel de FO Île-de-France aux salariés de la Sécurité sociale.",
-        "sources": [
-          {
-            "name": "Paris Évous",
-            "url": "https://paris.evous.fr/citoyen/manifestations/"
-          }
-        ]
-      },
       {
         "id": "par-2026-12-10-cgt-senat",
         "date": "2026-12-10",
@@ -136,13 +121,29 @@ window.SCOOP_AGENDA = {
             "url": "https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
           }
         ]
+      },
+      {
+        "id": "par-2026-12-15-conseil-paris",
+        "date": "2026-12-15",
+        "fin": "2026-12-18",
+        "heure": "09:00",
+        "titre": "Conseil de Paris, séance de décembre (en partie consacrée au budget 2027)",
+        "lieu": "Hôtel de Ville (accueil du public au 5, rue de Lobau)",
+        "type": "institution",
+        "note": "La Ville indique que la séance de décembre est en partie réservée au budget de l'année suivante.",
+        "sources": [
+          {
+            "name": "Ville de Paris",
+            "url": "https://www.paris.fr/pages/seances-du-conseil-de-paris-184"
+          }
+        ]
       }
     ],
     "Lille": [
       {
         "id": "lil-2026-marche-noel",
         "date": "2026-11-18",
-        "fin": "2026-12-15",
+        "fin": "2026-12-16",
         "titre": "Marché de Noël",
         "lieu": "Place Rihour (jusqu'au 30 décembre, entrée libre)",
         "type": "culture",
@@ -155,25 +156,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "JDS Lille",
             "url": "https://www.jds.fr/lille/manifestations/marche-de-noel/marche-de-noel-de-lille-180131_A"
-          }
-        ]
-      },
-      {
-        "id": "lil-2026-12-08-datacenters",
-        "date": "2026-12-08",
-        "heure": "17:00",
-        "titre": "Rassemblement contre les centres de données (« NO DataCenter Tour »)",
-        "lieu": "Devant le conseil régional, 151 avenue du Président-Hoover",
-        "type": "manifestation",
-        "note": "Évous annonce 17 h devant le conseil régional ; Manifs.fr indique 17 h 30 à Lille Grand Palais, juste à côté.",
-        "sources": [
-          {
-            "name": "Lille Évous",
-            "url": "https://lille.evous.fr/citoyen/manifestations-greves-et-rassemblements/"
-          },
-          {
-            "name": "Manifs.fr",
-            "url": "https://www.manifs.fr/"
           }
         ]
       },
@@ -213,69 +195,9 @@ window.SCOOP_AGENDA = {
     ],
     "Lyon": [
       {
-        "id": "lyo-2026-12-05-greve-bus-tcl",
-        "date": "2026-12-05",
-        "fin": "2026-12-08",
-        "titre": "Grève TCL pendant la Fête des Lumières",
-        "lieu": "Réseau TCL : le 8 décembre, métro B arrêté, lignes A et D à partir de midi et 17 h",
-        "type": "greve",
-        "note": "Fin de la grève non précisée au-delà du 8 décembre ; vérifier sur tcl.fr.",
-        "sources": [
-          {
-            "name": "Lyon Évous",
-            "url": "https://lyon.evous.fr/citoyen/manifestations-a-lyon-greves-et-rassemblements/"
-          },
-          {
-            "name": "Manifs en direct (Lyon Capitale)",
-            "url": "https://www.manifsendirect.fr/manifestation/lyon/"
-          }
-        ]
-      },
-      {
-        "id": "lyo-2026-12-05-fete-lumieres",
-        "date": "2026-12-05",
-        "fin": "2026-12-08",
-        "titre": "Fête des Lumières (dernier soir)",
-        "lieu": "Centre-ville de Lyon, périmètre piéton de 17 h à minuit",
-        "type": "culture",
-        "note": "Réseau TCL gratuit dès 16 h le 8 décembre, avec les restrictions dues à la grève.",
-        "sources": [
-          {
-            "name": "Ville de Lyon",
-            "url": "https://www.lyon.fr/node/952681"
-          },
-          {
-            "name": "Lyon Évous",
-            "url": "https://lyon.evous.fr/citoyen/manifestations-a-lyon-greves-et-rassemblements/"
-          },
-          {
-            "name": "JDS Lyon",
-            "url": "https://www.jds.fr/lyon/agenda/agenda-du-jour/mardi-8-decembre-2026-8-12-2026_JPJ"
-          }
-        ]
-      },
-      {
-        "id": "lyo-2026-12-08-interfac",
-        "date": "2026-12-08",
-        "heure": "10:30",
-        "titre": "Manifestation étudiante de l'inter-fac",
-        "lieu": "Campus Berges du Rhône, entrée quai Claude-Bernard ; AG inter-fac à 14 h à la Bourse du travail",
-        "type": "manifestation",
-        "sources": [
-          {
-            "name": "Rebellyon",
-            "url": "https://rebellyon.info/Mardi-8-decembre-Manifestation-de-l-inter-41949"
-          },
-          {
-            "name": "Lyon Évous",
-            "url": "https://lyon.evous.fr/citoyen/manifestations-a-lyon-greves-et-rassemblements/"
-          }
-        ]
-      },
-      {
         "id": "lyo-2026-12-09-greve-metropole",
         "date": "2026-12-09",
-        "fin": "2026-12-15",
+        "fin": "2026-12-16",
         "titre": "Préavis de grève à la Métropole de Lyon",
         "lieu": "Services de la Métropole (services touchés à confirmer)",
         "type": "greve",
@@ -334,7 +256,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "mrs-2026-foire-santons",
         "date": "2026-11-14",
-        "fin": "2026-12-15",
+        "fin": "2026-12-16",
         "titre": "Foire aux santons",
         "lieu": "Quai du Port, Vieux-Port (jusqu'au 3 janvier, entrée libre)",
         "type": "culture",
@@ -352,7 +274,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "mrs-2026-marche-noel",
         "date": "2026-11-28",
-        "fin": "2026-12-15",
+        "fin": "2026-12-16",
         "titre": "Marché de Noël",
         "lieu": "Quai de la Fraternité, Vieux-Port (jusqu'au 3 janvier, entrée libre)",
         "type": "culture",
@@ -400,7 +322,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "tls-2026-marche-noel",
         "date": "2026-11-26",
-        "fin": "2026-12-15",
+        "fin": "2026-12-16",
         "titre": "Marché de Noël",
         "lieu": "Place du Capitole, square Charles-de-Gaulle, allées Jean-Jaurès (jusqu'au 27 décembre)",
         "type": "culture",
@@ -416,6 +338,21 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
+        "id": "tls-2026-12-09-precarite",
+        "date": "2026-12-09",
+        "heure": "18:00",
+        "titre": "Rendez-vous de l'actu : « Hausse de la précarité : comment lutter ? »",
+        "lieu": "Médiathèque José-Cabanis, parquet de l'actualité (entrée libre)",
+        "type": "conference",
+        "note": "Table ronde avec Linkee, Main Tendue 31 et les Restos du Cœur.",
+        "sources": [
+          {
+            "name": "Toulouse Métropole",
+            "url": "https://metropole.toulouse.fr/agenda/rendez-vous-de-lactu-hausse-de-la-precarite-comment-lutter"
+          }
+        ]
+      },
+      {
         "id": "tls-2026-12-10-palestine",
         "date": "2026-12-10",
         "heure": "18:30",
@@ -427,6 +364,20 @@ window.SCOOP_AGENDA = {
           {
             "name": "Actu Alt Plus",
             "url": "https://www.actu-alt-plus.com/idees-solutions/prochaine-manifestation-toulouse-decembre-2026/46816/"
+          }
+        ]
+      },
+      {
+        "id": "tls-2026-12-10-geologie",
+        "date": "2026-12-10",
+        "heure": "18:30",
+        "titre": "Conférence « Géologie de la couleur : des saphirs du Louvre aux roches du Colorado »",
+        "lieu": "Muséum de Toulouse",
+        "type": "conference",
+        "sources": [
+          {
+            "name": "Toulouse Métropole",
+            "url": "https://metropole.toulouse.fr/agenda/geologie-de-la-couleur-des-saphirs-du-louvre-aux-roches-du-colorado"
           }
         ]
       }
