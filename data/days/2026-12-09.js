@@ -284,6 +284,73 @@ window.SCOOP_DAYS['2026-12-09'] = {
           "name": "Euronews",
           "url": "https://fr.euronews.com/2026/12/09/la-coree-du-nord-tire-au-moins-un-projectile-non-identifie-vers-la-mer-du-japon-selon-seou", titre: 'La Corée du Nord tire au moins un projectile non identifié vers la mer du Japon, selon Séoul', extrait: 'Malgré les sanctions de longue date de l\'ONU, la Corée du Nord a inscrit dans la loi son statut d\'État doté de l\'arme nucléaire, son régime déclarant à plusieurs reprises que son arsenal est permanent et irréversible.' }
       ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Présidentielle 2027 : Macron demande de « nouvelles consultations » sur les dates du scrutin",
+      "sujet": "Le calendrier de la présidentielle 2027",
+      "text": "**Emmanuel Macron** a demandé au ministre de l'Intérieur **Laurent Nuñez** de mener de « **nouvelles consultations** » sur les dates de l'élection présidentielle, a indiqué mercredi 9 décembre le porte-parole du gouvernement, **Mathieu Lefèvre** (Le Monde, franceinfo). Le premier tour est fixé au **18 avril** et le second au **2 mai**, lendemain du 1er-Mai, ce qui suscite des critiques (Le Figaro, Le Temps). Plusieurs candidats, ainsi que le président du Sénat **Gérard Larcher**, plaident pour avancer le calendrier d'une semaine (franceinfo). Le gouvernement refuse de « préjuger » de l'issue de ces concertations (Libération).",
+      "why": "La **date d'une élection** n'est pas anodine : elle peut peser sur la participation et sur le déroulement de la campagne. Ici, un second tour la veille d'un jour de manifestations et de fête inquiète les candidats. Un journaliste politique compare toujours les positions des candidats, du gouvernement et des institutions avant de conclure.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/elections/emmanuel-macron-a-demande-au-ministre-de-l-interieur-de-nouvelles-consultations-sur-les-dates-de-la-presidentielle_8321592.html"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-emmanuel-macron-demande-a-laurent-nunez-de-nouvelles-consultations-sur-le-calendrier-du-scrutin-20261209"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/elections/dates-de-la-presidentielle-2027-emmanuel-macron-a-demande-a-laurent-nunez-de-nouvelles-consultations-20261209_ZR3OIFPUEJAEBJK3XMV4WT4ZUA/"
+        },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/monde/france/emmanuel-macron-demande-de-nouvelles-consultations-sur-les-dates-de-l-election-presidentielle-afin-de-degager-un-consensus"
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Liban : des partisans du Hezbollah bloquent des routes de Beyrouth, l'armée les rouvre",
+      "sujet": "La confrontation entre le Hezbollah et les autorités libanaises",
+      "text": "Des partisans du **Hezbollah** ont bloqué mercredi 9 décembre plusieurs axes de **Beyrouth** et de sa banlieue, dont la route menant à l'**aéroport**, pour protester contre les autorités qui veulent désarmer le mouvement (RFI, Le Monde). Plus tard, l'**armée libanaise** est intervenue pour rouvrir les routes (France 24). C'est la première fois que le groupe procède à des blocages d'une telle ampleur depuis le début de la confrontation (Le Monde).",
+      "why": "Le **désarmement** du Hezbollah, mouvement armé et parti politique, oppose depuis des jours ses partisans à l'État libanais. Un **blocage de routes** est une forme de protestation qui paralyse la vie quotidienne : les journalistes précisent toujours qui bloque, pourquoi, et qui rétablit l'ordre.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/09/liban-des-partisans-du-hezbollah-bloquent-de-grands-axes-pour-protester-contre-les-autorites_6819764_3210.html"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-le-liban-rouvre-des-routes-bloqu%C3%A9es-par-les-partisans-du-hezbollah"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261209-liban-des-partisans-du-hezbollah-bloquent-plusieurs-axes-routiers-%C3%A0-beyrouth-et-dans-sa-banlieue"
+        }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Spotify supprime 400 postes, soit 5 % de ses effectifs",
+      "sujet": "Les suppressions d'emplois chez Spotify",
+      "text": "Le géant du streaming musical **Spotify** a annoncé mercredi qu'il allait réduire ses effectifs de **5 %**, soit environ **400 postes**, et que **250 autres** pourraient être concernés l'an prochain (Euronews, Le Temps). L'entreprise prévoit de fermer ses activités aux **Pays-Bas** et de réduire ses effectifs en **Allemagne** (Le Monde, Euronews). Le groupe suédois invoque l'impact de l'**intelligence artificielle** sur l'industrie musicale (Le Temps).",
+      "why": "Un **plan de réduction d'effectifs** est un thème classique de l'actualité économique : on rapporte le nombre de postes, la part des effectifs et les pays touchés, et on cite la justification donnée par l'entreprise sans la reprendre à son compte.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/09/spotify-supprime-400-postes-et-envisage-d-autres-reductions-d-effectifs-en-2027_6819766_3234.html"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/09/spotify-supprime-400-emplois-ferme-son-bureau-neerlandais-et-reduit-ses-equipes-en-allemag"
+        },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/economie/entreprises/submerge-par-les-contenus-generes-par-l-ia-spotify-supprime-400-postes-soit-5-de-ses-effectifs"
+        }
+      ]
     }
   ],
   "shorts": [
@@ -1041,9 +1108,78 @@ window.SCOOP_DAYS['2026-12-09'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Qui Emmanuel Macron a-t-il chargé de mener de nouvelles consultations sur les dates de la présidentielle ?",
+          "c": [
+            "Laurent Nuñez",
+            "Mathieu Lefèvre",
+            "Gérard Larcher",
+            "Roland Lescure"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo : il a demandé au ministre de l'Intérieur Laurent Nuñez de mener ces consultations."
+        },
+        {
+          "t": "vf",
+          "q": "Le second tour de la présidentielle est actuellement fixé au 2 mai.",
+          "a": true,
+          "x": "Le Figaro, Le Temps : le second tour est prévu le 2 mai, lendemain du 1er-Mai."
+        },
+        {
+          "t": "qcm",
+          "q": "Que demandent plusieurs candidats et le président du Sénat Gérard Larcher ?",
+          "c": [
+            "Avancer le calendrier d'une semaine",
+            "Reporter l'élection d'un mois",
+            "Supprimer le second tour",
+            "Voter un dimanche de juin"
+          ],
+          "a": 0,
+          "x": "franceinfo : ils plaident pour avancer le calendrier d'une semaine."
+        },
+        {
+          "t": "qcm",
+          "q": "Où des partisans du Hezbollah ont-ils bloqué des routes mercredi 9 décembre ?",
+          "c": [
+            "À Beyrouth et dans sa banlieue",
+            "À Damas",
+            "À Tripoli (Libye)",
+            "À Tel-Aviv"
+          ],
+          "a": 0,
+          "x": "RFI, Le Monde : plusieurs axes de Beyrouth et de sa banlieue, dont la route de l'aéroport."
+        },
+        {
+          "t": "vf",
+          "q": "Spotify a annoncé supprimer environ 400 postes, soit 5 % de ses effectifs.",
+          "a": true,
+          "x": "Euronews, Le Temps : 5 % des effectifs, environ 400 postes."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nSpotify a annoncé mercredi supprimer environ 400 postes, soit 5 % de ses effectifs, et 250 autres pourraient suivre l'an prochain. Le groupe ferme ses activités aux Pays-Bas et réduit ses équipes en Allemagne.\n\n**Rédige** un chapô de 200 signes maximum.",
+          "max": 200,
+          "model": "Spotify supprime environ 400 postes, soit 5 % de ses effectifs, ferme ses activités aux Pays-Bas et réduit ses équipes en Allemagne ; 250 autres emplois pourraient suivre.",
+          "crit": [
+            "200 signes maximum",
+            "Les 400 postes (5 %) sont cités",
+            "Pays-Bas et Allemagne mentionnés",
+            "Aucune invention"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
-    { "at": "11:00", "stories": [10, 11, 12] }
+    { "at": "11:00", "stories": [10, 11, 12] },
+    { "at": "14:00", "stories": [13, 14, 15] }
   ]
 };
