@@ -228,6 +228,62 @@ window.SCOOP_DAYS['2026-12-09'] = {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss", titre: 'Batman and Daredevil comic book author Frank Miller dies at 69', extrait: 'Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.' }
       ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Le gouvernement divise par deux sa prévision de croissance pour 2027, à 0,5 %",
+      "sujet": "Les prévisions économiques du gouvernement français",
+      "text": "Le gouvernement français a abaissé ses prévisions de croissance : **0,5 %** pour **2027**, contre 1 % prévu initialement, et **0,2 %** pour **2026**, contre 0,5 % jusqu'ici (Le Monde). Le ministre de l'Économie, **Roland Lescure**, l'a annoncé mercredi sur France Inter (franceinfo). L'exécutif maintient en revanche sa prévision de déficit public à **5 %** l'an prochain (Le Monde).",
+      "why": "La **prévision de croissance** est l'hypothèse sur laquelle repose le budget de l'État : si l'économie progresse moins vite que prévu, les recettes fiscales sont plus faibles et le **déficit** est plus difficile à réduire. C'est un chiffre que les journalistes économiques comparent toujours à celui des instituts indépendants.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/09/le-gouvernement-francais-divise-par-deux-sa-prevision-de-croissance-pour-2027-a-0-5-contre-1-prevu-initialement_6819756_3234.html", titre: 'Le gouvernement français divise par deux sa prévision de croissance pour 2027, à 0,5 %, contre 1 % prévu initialement', extrait: 'L’exécutif a également abaissé sa prévision de croissance à 0,2 % en 2026, contre 0,5 % jusqu’ici, tout en maintenant sa prévision de déficit à 5 % l’an prochain.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/la-prevision-de-croissance-pour-2027-sera-a-0-5-plutot-que-1-declare-ministre-de-l-economie_8321205.html#xtor=RSS-3-[lestitres]", titre: 'La prévision de croissance sera de 0,2% en 2026 et de 0,5% en 2027, déclare le ministre de l\'Economie', extrait: 'Roland Lescure indique sur France Inter, mercredi, que le gouvernement abaisse sa prévision de croissance à 0,2% en 2026 et 0,5% en 2027.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Alexandria Ocasio-Cortez renonce à la présidentielle et vise le Sénat en 2028",
+      "sujet": "La gauche démocrate américaine et l'élection de 2028",
+      "text": "La démocrate **Alexandria Ocasio-Cortez**, figure de l'aile gauche du parti, a annoncé mardi 8 décembre qu'elle serait candidate au **Sénat** de l'État de New York en **2028** (Le Temps, Le Monde). Elle veut succéder au sénateur **Chuck Schumer**, chef de la minorité démocrate, qui a annoncé récemment qu'il prendrait sa retraite (BBC). Elle écarte ainsi une candidature à la présidentielle, ce que Le Monde présente comme le départ de la course aux primaires démocrates.",
+      "why": "Les **primaires** sont les élections internes par lesquelles chaque parti américain désigne son candidat à la Maison-Blanche. Le **Sénat** compte deux sénateurs par État : celui de New York est élu pour six ans. Le renoncement d'une personnalité très médiatisée rebat les cartes pour la gauche du parti.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/09/aux-etats-unis-la-democrate-alexandria-ocasio-cortez-renonce-a-l-election-presidentielle-et-vise-le-senat_6819725_3210.html", titre: 'Aux Etats-Unis, la démocrate Alexandria Ocasio-Cortez renonce à l’élection présidentielle et vise le Sénat', extrait: 'La figure de l’aile gauche du Parti démocrate a annoncé, mardi 8 décembre, vouloir postuler à la succession du sénateur Chuck Schumer en 2028. Sa décision sonne le départ de la course aux primaires : des candidats pourraient se déclarer dès...' },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/monde/ameriques/alexandria-ocasio-cortez-annonce-sa-candidature-au-senat-de-new-york-en-2028-ecartant-la-presidentielle"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss", titre: 'Alexandria Ocasio-Cortez to run for Senate in 2028', extrait: 'She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "La Corée du Nord tire plusieurs missiles balistiques vers la mer du Japon",
+      "sujet": "Les tirs de missiles nord-coréens",
+      "text": "La **Corée du Nord** a tiré mercredi 9 décembre plusieurs **missiles balistiques** à courte portée en direction de la mer du Japon, a indiqué l'armée sud-coréenne (France 24, Le Figaro/AFP). Ces tirs interviennent quelques jours après le retour de **Kim Jong-un** d'une visite d'État en Chine (Le Monde, Le Figaro). Pyongyang a inscrit dans sa loi son statut d'État doté de l'arme nucléaire (Le Monde, Euronews). Euronews évoque, à ce stade, « au moins un projectile non identifié ».",
+      "why": "Un **missile balistique** suit une trajectoire courbe après une phase propulsée : les résolutions de l'ONU interdisent à la Corée du Nord d'en tirer. Les informations viennent ici de l'**armée sud-coréenne**, source principale en la matière : les médias précisent toujours d'où vient le décompte des tirs, faute de vérification indépendante.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/09/la-coree-du-nord-a-tire-plusieurs-missiles-balistiques-en-direction-de-la-mer-du-japon-selon-l-armee-sud-coreenne_6819763_3210.html", titre: 'La Corée du Nord a tiré plusieurs missiles balistiques en direction de la mer du Japon, selon l’armée sud-coréenne', extrait: 'Ces tirs interviennent alors que le dirigeant nord-coréen, Kim Jong-un, est rentré vendredi d’une visite d’Etat en Chine. Pyongyang a inscrit dans la loi son statut d’Etat doté de l’arme nucléaire, et exige la reconnaissance de ce statut pa...' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261209-cor%C3%A9e-du-nord-tire-projectile-non-identifi%C3%A9-alerte-arm%C3%A9e-cor%C3%A9e-du-sud-kim-jong-un", titre: 'La Corée du Nord tire plusieurs missiles balistiques, alerte l\'armée sud-coréenne', extrait: 'La Corée du Sud affirme que son voisin septentrional a lancé mercredi une salve de missiles balistiques en direction de la mer du Japon.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/la-coree-du-nord-tire-plusieurs-missiles-balistiques-a-courte-portee-selon-l-armee-sud-coreenne-20261209"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/09/la-coree-du-nord-tire-au-moins-un-projectile-non-identifie-vers-la-mer-du-japon-selon-seou", titre: 'La Corée du Nord tire au moins un projectile non identifié vers la mer du Japon, selon Séoul', extrait: 'Malgré les sanctions de longue date de l\'ONU, la Corée du Nord a inscrit dans la loi son statut d\'État doté de l\'arme nucléaire, son régime déclarant à plusieurs reprises que son arsenal est permanent et irréversible.' }
+      ]
     }
   ],
   "shorts": [
@@ -839,6 +895,155 @@ window.SCOOP_DAYS['2026-12-09'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "À combien le gouvernement a-t-il ramené sa prévision de croissance pour 2027 ?",
+          "c": [
+            "0,5 %",
+            "1 %",
+            "0,2 %",
+            "2 %"
+          ],
+          "a": 0,
+          "x": "Le Monde : 0,5 % en 2027, contre 1 % prévu initialement.",
+          "qv": [
+            "Quelle est la nouvelle prévision de croissance du gouvernement pour 2027 ?",
+            "De combien l'exécutif a-t-il divisé par deux sa prévision de croissance 2027 ?",
+            "Quel chiffre Roland Lescure a-t-il annoncé pour la croissance de 2027 ?",
+            "Quelle croissance le gouvernement attend-il désormais en 2027 ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Le gouvernement a aussi relevé sa prévision de déficit public pour l'an prochain.",
+          "a": false,
+          "x": "Le Monde : l'exécutif maintient sa prévision de déficit à 5 %.",
+          "vv": [
+            {
+              "q": "La prévision de croissance pour 2026 est abaissée à 0,2 %.",
+              "a": true,
+              "x": "Elle était de 0,5 % jusqu'ici (Le Monde)."
+            },
+            {
+              "q": "Roland Lescure a annoncé ces chiffres sur France Inter.",
+              "a": true,
+              "x": "franceinfo : il s'exprimait mercredi sur France Inter."
+            },
+            {
+              "q": "La prévision de croissance pour 2027 est désormais de 1 %.",
+              "a": false,
+              "x": "Elle est de 0,5 %, contre 1 % prévu initialement."
+            },
+            {
+              "q": "Le gouvernement maintient un déficit prévu de 5 % en 2027.",
+              "a": true,
+              "x": "Le Monde : prévision de déficit maintenue à 5 %."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Qu'a annoncé Alexandria Ocasio-Cortez mardi 8 décembre ?",
+          "c": [
+            "Qu'elle se présentera au Sénat en 2028",
+            "Qu'elle se présentera à la présidentielle de 2028",
+            "Qu'elle quitte le Parti démocrate",
+            "Qu'elle devient gouverneure de New York"
+          ],
+          "a": 0,
+          "x": "Elle vise le Sénat de New York en 2028 et écarte la présidentielle (Le Monde, Le Temps, BBC).",
+          "qv": [
+            "Quelle candidature Alexandria Ocasio-Cortez a-t-elle annoncée ?",
+            "Pour quelle élection de 2028 AOC a-t-elle déclaré sa candidature ?",
+            "Quel mandat l'élue new-yorkaise vise-t-elle en 2028 ?",
+            "Quelle ambition AOC a-t-elle écartée en annonçant viser le Sénat ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel sénateur Alexandria Ocasio-Cortez veut-elle remplacer en 2028 ?",
+          "a": [
+            "Chuck Schumer",
+            "Schumer"
+          ],
+          "x": "BBC : elle cherche à remplacer le chef de la minorité Chuck Schumer, qui a annoncé sa retraite.",
+          "qv": [
+            "Qui est le sénateur new-yorkais dont AOC vise le siège ?",
+            "Quel chef de la minorité démocrate au Sénat prend sa retraite ?",
+            "Dont quel élu AOC brigue-t-elle la succession ?",
+            "Quel sénateur de New York AOC espère-t-elle succéder ?"
+          ],
+          "hint": "Chef de la minorité démocrate au Sénat"
+        },
+        {
+          "t": "qcm",
+          "q": "Vers quelle mer la Corée du Nord a-t-elle tiré ses missiles balistiques ?",
+          "c": [
+            "La mer du Japon",
+            "La mer Jaune",
+            "La mer de Chine méridionale",
+            "La mer d'Okhotsk"
+          ],
+          "a": 0,
+          "x": "Selon l'armée sud-coréenne, les tirs visaient la mer du Japon.",
+          "qv": [
+            "Dans quelle direction maritime les missiles nord-coréens ont-ils été tirés ?",
+            "Quelle mer les tirs de Pyongyang visaient-ils mercredi ?",
+            "Vers quelle étendue d'eau la Corée du Nord a-t-elle lancé sa salve ?",
+            "Quelle mer l'armée sud-coréenne cite-t-elle pour ces tirs ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Ces tirs ont eu lieu quelques jours après une visite d'État de Kim Jong-un en Chine.",
+          "a": true,
+          "x": "Le Monde et Le Figaro/AFP font ce rapprochement.",
+          "vv": [
+            {
+              "q": "Les informations sur les tirs viennent de l'armée sud-coréenne.",
+              "a": true,
+              "x": "France 24, Le Monde et Le Figaro citent Séoul."
+            },
+            {
+              "q": "La Corée du Nord a tiré des missiles balistiques à longue portée.",
+              "a": false,
+              "x": "Le Figaro/AFP parle de missiles à courte portée."
+            },
+            {
+              "q": "La Corée du Nord a inscrit son statut d'État nucléaire dans sa loi.",
+              "a": true,
+              "x": "Le Monde et Euronews le rappellent."
+            },
+            {
+              "q": "Kim Jong-un est en visite en Chine au moment des tirs.",
+              "a": false,
+              "x": "Il est rentré de sa visite d'État en Chine quelques jours avant (Le Monde)."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nLe gouvernement français a abaissé sa prévision de croissance à 0,5 % en 2027, contre 1 % prévu, et à 0,2 % en 2026, a annoncé mercredi le ministre de l'Économie Roland Lescure. Le déficit prévu reste à 5 %.\n\n**Rédige** un chapô de 200 signes maximum.",
+          "max": 200,
+          "model": "Le gouvernement divise par deux sa prévision de croissance pour 2027, à 0,5 %, et la ramène à 0,2 % en 2026, mais maintient un déficit prévu de 5 %.",
+          "crit": [
+            "200 signes maximum",
+            "Les prévisions 2026 et 2027 sont citées",
+            "Le déficit de 5 % est mentionné",
+            "Aucune invention"
+          ]
+        }
+      ]
     }
+  ],
+  "updates": [
+    { "at": "11:00", "stories": [10, 11, 12] }
   ]
 };
