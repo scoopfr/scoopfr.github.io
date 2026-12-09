@@ -302,8 +302,7 @@ window.SCOOP_DAYS['2026-12-09'] = {
         },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/politique/elections/dates-de-la-presidentielle-2027-emmanuel-macron-a-demande-a-laurent-nunez-de-nouvelles-consultations-20261209_ZR3OIFPUEJAEBJK3XMV4WT4ZUA/"
-        },
+          "url": "https://www.liberation.fr/politique/elections/dates-de-la-presidentielle-2027-emmanuel-macron-a-demande-a-laurent-nunez-de-nouvelles-consultations-20261209_ZR3OIFPUEJAEBJK3XMV4WT4ZUA/", titre: 'France : le gouvernement ouvre la voie à une modification des dates de la présidentielle', extrait: 'L’exécutif a annoncé ce mercredi 9 décembre de «nouvelles consultations» avec les candidats et partis sur les dates de l’élection présidentielle contestées quasiment de toutes parts. Le second tour, à ce jour prévu le lendemain du 1er mai, ...' },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/france/emmanuel-macron-demande-de-nouvelles-consultations-sur-les-dates-de-l-election-presidentielle-afin-de-degager-un-consensus"
@@ -327,8 +326,7 @@ window.SCOOP_DAYS['2026-12-09'] = {
         },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261209-liban-des-partisans-du-hezbollah-bloquent-plusieurs-axes-routiers-%C3%A0-beyrouth-et-dans-sa-banlieue"
-        }
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261209-liban-des-partisans-du-hezbollah-bloquent-plusieurs-axes-routiers-%C3%A0-beyrouth-et-dans-sa-banlieue", titre: 'Liban: des partisans du Hezbollah bloquent plusieurs axes routiers à Beyrouth et dans sa banlieue', extrait: 'Des partisans du Hezbollah ont bloqué simultanément, mercredi 9 décembre au matin, plusieurs artères principales de Beyrouth et de sa banlieue, dont la route menant au seul aéroport du Liban. Ils protestent contre la décision du gouvernemen...' }
       ]
     },
     {
@@ -349,6 +347,69 @@ window.SCOOP_DAYS['2026-12-09'] = {
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/economie/entreprises/submerge-par-les-contenus-generes-par-l-ia-spotify-supprime-400-postes-soit-5-de-ses-effectifs"
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Israël : Eisenkot signe un accord avec les ultra-orthodoxes, la Knesset abroge la réforme de la justice",
+      "sujet": "La chute annoncée de Nétanyahou en Israël",
+      "text": "Gadi Eisenkot a signé mercredi 9 décembre un accord de coalition avec le parti ultra-orthodoxe **Judaïsme unifié de la Torah** (RFI, Libération). Il soumettra son gouvernement à un **vote de confiance** jeudi à la Knesset, où il lui faut une majorité simple pour succéder à **Benyamin Nétanyahou** (BBC News, The New York Times). Sans attendre, le Parlement a aussi **abrogé la réforme de la justice**, mesure phare de Nétanyahou (Le Temps, Al Jazeera).",
+      "why": "Un **vote de confiance** est le moment où un Parlement accepte ou refuse un nouveau gouvernement. Ici, l'**abrogation de la réforme de la justice** montre que la nouvelle majorité défait déjà l'héritage du Premier ministre sortant. Un journaliste distingue toujours ce qui est acquis (l'accord, l'abrogation) de ce qui reste à voter (la confiance).",
+      "sources": [
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261209-isra%C3%ABl-gadi-eisenkot-scelle-un-accord-de-derni%C3%A8re-minute-avec-juda%C3%AFsme-unifi%C3%A9-de-la-torah", titre: 'Israël: Gadi Eisenkot scelle un accord de dernière minute avec Judaïsme unifié de la Torah', extrait: 'C’est la guerre des nerfs en Israël. Sur le fil, Gadi Eisenkot a réussi à signer un accord de coalition avec les ultra-orthodoxes du Judaïsme unifié de la Torah, un accord qui renforce le peut-être futur Premier ministre. Le vote de confian...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/moyen-orient/en-direct-israel-laccord-de-coalition-deisenkot-devoile-le-vote-de-confiance-prevu-jeudi-a-la-knesset-20261209_YNHW6WSUKJDX7GTGL6QUEAWR2U/", titre: 'EN DIRECT – Israël : l’accord de coalition d’Eisenkot dévoilé, le vote de confiance prévu jeudi à la Knesset', extrait: 'Les médias israéliens ont révélé mercredi 9 décembre l’accord signé par les alliés du général à la retraite, qui a rallié les opposants à Benyamin Nétanyahou. Gadi Eisenkot soumettra son gouvernement au parlement israélien le 10 décembre.' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss", titre: 'Israel\'s Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party', extrait: 'The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.' },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html", titre: 'Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu', extrait: 'Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.' },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/monde/moyenorient/la-knesset-defait-l-heritage-de-benyamin-netanyahou-en-abolissant-la-reforme-de-la-justice"
+        }
+      ]
+    },
+    {
+      "tag": "Climat",
+      "title": "Catastrophes naturelles : un coût record de 7,3 milliards d'euros en France en 2026",
+      "sujet": "Le coût des catastrophes naturelles en 2026",
+      "text": "Le coût des **catastrophes naturelles** en France est estimé à **7,3 milliards d'euros** en 2026, un « record », a annoncé le gouvernement mercredi 9 décembre (Le Monde, franceinfo). La **sécheresse** pèserait à elle seule **6 milliards d'euros**, à cause du phénomène de **retrait-gonflement des argiles**, qui fragilise les maisons (Le Monde). C'est « presque deux fois plus que le dernier record historique » de 2022 (franceinfo).",
+      "why": "Le **retrait-gonflement des argiles** désigne des sols qui se rétractent en période de sécheresse puis gonflent avec la pluie, ce qui fissure les bâtiments. Un chiffre-record se met toujours en perspective : ici, la comparaison avec 2022 en donne l'ampleur.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/09/le-cout-des-catastrophes-naturelles-en-france-estime-a-7-3-milliards-d-euros-en-2026-un-record-selon-le-ministre-de-l-economie_6819812_3244.html", titre: 'Le coût des catastrophes naturelles en France estimé à 7,3 milliards d’euros en 2026, un « record » selon le ministre de l’économie', extrait: 'La sécheresse représenterait à elle seule 6 milliards d’euros, a précisé Roland Lescure, du fait du phénomène dévastateur de retrait-gonflement des argiles (RGA), qui fragilise les maisons.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/l-impact-des-catastrophes-naturelles-estime-a-7-3-milliards-d-euros-en-2026-un-record-annonce-le-gouvernement_8321862.html", titre: 'Le coût des catastrophes naturelles en France estimé à 7,3 milliards d\'euros en 2026, un "record", annonce le gouvernement', extrait: '"C\'est évidemment phénoménal, c\'est presque deux fois plus que le dernier record historique" de 2022, a déclaré le ministre de l\'Industrie.' }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Royaume-Uni : Andrew Tate inculpé pour des actes sexuels avec une mineure de 15 ans",
+      "sujet": "Les poursuites contre Andrew Tate",
+      "text": "Le parquet britannique a annoncé mercredi 9 décembre l'**inculpation** de l'influenceur masculiniste **Andrew Tate** pour **quatre nouvelles infractions** sexuelles impliquant une mineure de 15 ans (franceinfo, France 24, Libération). Il fait déjà l'objet de poursuites pour **42 chefs d'accusation**, dont dix pour viol (franceinfo, Libération). Le parquet poursuit ses démarches pour obtenir son **extradition** des États-Unis, où il vit (Le Figaro, Libération).",
+      "why": "**Inculper** quelqu'un, c'est l'accuser formellement d'une infraction : cela ne vaut pas condamnation, et l'intéressé reste présumé innocent tant qu'un tribunal ne l'a pas jugé. Les journalistes emploient donc « inculpé », « accusé » ou « mis en cause », jamais « coupable » avant un jugement.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/royaume-uni/au-royaume-uni-l-influenceur-masculiniste-andrew-tate-inculpe-pour-des-actes-sexuels-avec-une-mineure-de-15-ans_8321907.html", titre: 'L\'influenceur masculiniste Andrew Tate inculpé au Royaume-Uni pour des actes sexuels avec une mineure de 15 ans', extrait: 'Andrew Tate faisait déjà l\'objet de poursuites pour 42 chefs d\'accusation, dont dix pour viol.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261209-royaume-uni-l-influenceur-andrew-tate-inculpe-pour-des-actes-sexuels-impliquant-une-mineure", titre: 'Royaume-Uni : le masculiniste Andrew Tate inculpé pour des actes sexuels impliquant une mineure', extrait: 'L\'influenceur masculiniste Andrew Tate a été inculpé au Royaume-Uni pour une nouvelle affaire sexuelle, impliquant cette fois une mineure de 15 ans, a annoncé mercredi le parquet britannique. Andrew Tate, actuellement en détention aux États...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/europe/royaume-uni-l-influenceur-masculiniste-andrew-tate-inculpe-pour-des-infractions-sexuelles-commises-sur-une-mineure-de-15-ans-20261209_ROUW24THWVAUBKRLDY34RYZZTU/"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/royaume-uni-l-influenceur-masculiniste-andrew-tate-inculpe-pour-de-nouvelles-infractions-sexuelles-presumees-sur-une-mineure-de-15-ans-20261209"
         }
       ]
     }
@@ -1176,10 +1237,88 @@ window.SCOOP_DAYS['2026-12-09'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Avec quel parti ultra-orthodoxe Gadi Eisenkot a-t-il signé un accord de coalition ?",
+          "c": [
+            "Judaïsme unifié de la Torah",
+            "Likoud",
+            "Shass",
+            "Yesh Atid"
+          ],
+          "a": 0,
+          "x": "RFI, Libération : accord signé avec Judaïsme unifié de la Torah."
+        },
+        {
+          "t": "vf",
+          "q": "La Knesset a abrogé mercredi la réforme de la justice de Nétanyahou.",
+          "a": true,
+          "x": "Le Temps, Al Jazeera : le Parlement israélien a annulé cette mesure phare."
+        },
+        {
+          "t": "qcm",
+          "q": "À combien est estimé le coût des catastrophes naturelles en France en 2026 ?",
+          "c": [
+            "7,3 milliards d'euros",
+            "2 milliards d'euros",
+            "12 milliards d'euros",
+            "730 millions d'euros"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo : 7,3 milliards d'euros, un record."
+        },
+        {
+          "t": "input",
+          "q": "Quel phénomène, lié à la sécheresse, fragilise les maisons et pèse 6 milliards d'euros ? (trois mots, avec « argiles »)",
+          "a": [
+            "retrait-gonflement des argiles",
+            "retrait gonflement des argiles"
+          ],
+          "x": "Le Monde : le retrait-gonflement des argiles (RGA)."
+        },
+        {
+          "t": "vf",
+          "q": "Andrew Tate est inculpé pour quatre nouvelles infractions sexuelles impliquant une mineure de 15 ans.",
+          "a": true,
+          "x": "franceinfo, France 24 : quatre nouvelles infractions."
+        },
+        {
+          "t": "qcm",
+          "q": "Pour combien de chefs d'accusation Andrew Tate faisait-il déjà l'objet de poursuites au Royaume-Uni ?",
+          "c": [
+            "42",
+            "4",
+            "10",
+            "15"
+          ],
+          "a": 0,
+          "x": "franceinfo, Libération : 42 chefs d'accusation, dont dix pour viol."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nLe coût des catastrophes naturelles en France est estimé à 7,3 milliards d'euros en 2026, un record, a annoncé mercredi le gouvernement. La sécheresse en représente 6 milliards, à cause du retrait-gonflement des argiles.\n\n**Rédige** un chapô de 200 signes maximum.",
+          "max": 200,
+          "model": "Les catastrophes naturelles ont coûté 7,3 milliards d'euros à la France en 2026, un record, dont 6 milliards pour la sécheresse et le retrait-gonflement des argiles.",
+          "crit": [
+            "200 signes maximum",
+            "Les 7,3 milliards d'euros sont cités",
+            "La sécheresse (6 milliards) est mentionnée",
+            "Aucune invention"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
     { "at": "11:00", "stories": [10, 11, 12] },
-    { "at": "14:00", "stories": [13, 14, 15] }
+    { "at": "14:00", "stories": [13, 14, 15] },
+    { "at": "18:00", "stories": [16, 17, 18] }
   ]
 };
