@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2026-12-09T09:00:00+01:00",
-  "from": "2026-12-09",
-  "to": "2026-12-16",
+  "updated": "2026-12-10T09:10:00+01:00",
+  "from": "2026-12-10",
+  "to": "2026-12-17",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -25,7 +25,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "bdx-2026-marche-noel",
         "date": "2026-11-30",
-        "fin": "2026-12-16",
+        "fin": "2026-12-17",
         "heure": "11:00",
         "titre": "Marché de Noël",
         "lieu": "Place des Quinconces (tous les jours, 11 h - 21 h, jusqu'au 27 décembre)",
@@ -51,9 +51,42 @@ window.SCOOP_AGENDA = {
             "url": "https://oazis.app/en/event/manifestation-jeudi-10-decembre-2026-a-bordeaux-gilets"
           }
         ]
+      },
+      {
+        "id": "bdx-2026-12-14-conseil-municipal",
+        "date": "2026-12-14",
+        "heure": "10:00",
+        "titre": "Conseil municipal de Bordeaux (dernière séance de l'année)",
+        "lieu": "Hôtel de ville, place Pey-Berland",
+        "type": "institution",
+        "note": "Séance retransmise en direct sur le site de la Ville à partir de 10 h.",
+        "sources": [
+          {
+            "name": "Ville de Bordeaux (agenda)",
+            "url": "https://www.bordeaux.fr/agenda/conseil-municipal"
+          },
+          {
+            "name": "Ville de Bordeaux (séances)",
+            "url": "https://www.bordeaux.fr/les-seances-du-conseil-municipal"
+          }
+        ]
       }
     ],
     "Paris": [
+      {
+        "id": "par-2026-12-10-assos",
+        "date": "2026-12-10",
+        "heure": "19:00",
+        "titre": "Assemblée des salariés du secteur associatif face à l'austérité",
+        "lieu": "Bourse du travail, 3 rue du Château-d'Eau (10e)",
+        "type": "conference",
+        "sources": [
+          {
+            "name": "Paris Évous",
+            "url": "https://paris.evous.fr/citoyen/manifestations/"
+          }
+        ]
+      },
       {
         "id": "par-2026-12-10-cgt-senat",
         "date": "2026-12-10",
@@ -72,20 +105,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "par-2026-12-10-assos",
-        "date": "2026-12-10",
-        "heure": "19:00",
-        "titre": "Assemblée des salariés du secteur associatif face à l'austérité",
-        "lieu": "Bourse du travail, 3 rue du Château-d'Eau (10e)",
-        "type": "conference",
-        "sources": [
-          {
-            "name": "Paris Évous",
-            "url": "https://paris.evous.fr/citoyen/manifestations/"
-          }
-        ]
-      },
-      {
         "id": "par-2026-12-12-cnews",
         "date": "2026-12-12",
         "heure": "14:00",
@@ -97,6 +116,10 @@ window.SCOOP_AGENDA = {
           {
             "name": "Désarmer Bolloré (organisateurs)",
             "url": "https://desarmerbollore.net/news/cnews-cmort/appel-a-manifester-contre-cnews-le-12-12"
+          },
+          {
+            "name": "Politis",
+            "url": "https://www.politis.fr/articles/2026/11/12-decembre-une-marche-nationale-contre-cnews/"
           },
           {
             "name": "Paris Évous",
@@ -137,13 +160,43 @@ window.SCOOP_AGENDA = {
             "url": "https://www.paris.fr/pages/seances-du-conseil-de-paris-184"
           }
         ]
+      },
+      {
+        "id": "par-2026-12-17-greve-adp",
+        "date": "2026-12-17",
+        "fin": "2026-12-20",
+        "titre": "Mobilisation CGT et FO à Aéroports de Paris (Roissy et Orly)",
+        "lieu": "Aéroports de Roissy-Charles-de-Gaulle et d'Orly",
+        "type": "greve",
+        "note": "Revendications : hausse de l'indemnité de transport domicile-travail et recrutements sur les postes vacants. Horaires et terminaux touchés non précisés.",
+        "sources": [
+          {
+            "name": "Économie Matin",
+            "url": "https://www.economiematin.fr/greve-air-france-transavia-adp-noel-2026"
+          }
+        ]
+      },
+      {
+        "id": "par-2026-12-17-greve-air-france",
+        "date": "2026-12-17",
+        "fin": "2026-12-26",
+        "titre": "Grève des personnels navigants d'Air France et Transavia pour les vacances de Noël",
+        "lieu": "Vols au départ des aéroports parisiens (perturbations à préciser)",
+        "type": "greve",
+        "note": "Préavis des syndicats d'hôtesses et stewards (intersyndicale UNSA PNC-SNPNC FO) et de pilotes (SNPL, SPAF) du 17 au 26 décembre inclus.",
+        "sources": [
+          {
+            "name": "Économie Matin",
+            "url": "https://www.economiematin.fr/greve-air-france-transavia-adp-noel-2026"
+          }
+        ]
       }
     ],
     "Lille": [
       {
         "id": "lil-2026-marche-noel",
         "date": "2026-11-18",
-        "fin": "2026-12-16",
+        "fin": "2026-12-17",
         "titre": "Marché de Noël",
         "lieu": "Place Rihour (jusqu'au 30 décembre, entrée libre)",
         "type": "culture",
@@ -197,7 +250,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "lyo-2026-12-09-greve-metropole",
         "date": "2026-12-09",
-        "fin": "2026-12-16",
+        "fin": "2026-12-17",
         "titre": "Préavis de grève à la Métropole de Lyon",
         "lieu": "Services de la Métropole (services touchés à confirmer)",
         "type": "greve",
@@ -256,7 +309,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "mrs-2026-foire-santons",
         "date": "2026-11-14",
-        "fin": "2026-12-16",
+        "fin": "2026-12-17",
         "titre": "Foire aux santons",
         "lieu": "Quai du Port, Vieux-Port (jusqu'au 3 janvier, entrée libre)",
         "type": "culture",
@@ -274,7 +327,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "mrs-2026-marche-noel",
         "date": "2026-11-28",
-        "fin": "2026-12-16",
+        "fin": "2026-12-17",
         "titre": "Marché de Noël",
         "lieu": "Quai de la Fraternité, Vieux-Port (jusqu'au 3 janvier, entrée libre)",
         "type": "culture",
@@ -316,13 +369,32 @@ window.SCOOP_AGENDA = {
             "url": "https://maritima.fr/actualites/loisirs/marseille/16948/noel-2026-a-marseille-feu-dartifice-spectacle-de-drones-marche-et-animations-gratuites-dans-les-quartiers-le-programme-complet"
           }
         ]
+      },
+      {
+        "id": "mrs-2026-12-16-greve-rtm",
+        "date": "2026-12-16",
+        "fin": "2026-12-17",
+        "titre": "RTM : l'appel à la grève des 16 et 17 décembre est reporté, le préavis reste déposé",
+        "lieu": "Réseau de la RTM (métro, tram, bus)",
+        "type": "greve",
+        "note": "L'intersyndicale (CGT, CFDT, CFE-CGC, FO) a reporté son appel le 9 décembre après des négociations sur la situation financière de la RTM ; selon FO, « le préavis de grève reste pour l'heure maintenu ».",
+        "sources": [
+          {
+            "name": "Marsactu (report de l'appel)",
+            "url": "https://marsactu.fr/bref/pas-de-greve-a-la-rtm-les-16-et-17-decembre-prochains/"
+          },
+          {
+            "name": "Marsactu (appel initial)",
+            "url": "https://marsactu.fr/bref/une-intersyndicale-de-la-rtm-lance-un-appel-a-la-greve-le-16-et-17-decembre/"
+          }
+        ]
       }
     ],
     "Toulouse": [
       {
         "id": "tls-2026-marche-noel",
         "date": "2026-11-26",
-        "fin": "2026-12-16",
+        "fin": "2026-12-17",
         "titre": "Marché de Noël",
         "lieu": "Place du Capitole, square Charles-de-Gaulle, allées Jean-Jaurès (jusqu'au 27 décembre)",
         "type": "culture",
@@ -334,21 +406,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Toulouse Métropole",
             "url": "https://metropole.toulouse.fr/actualites/les-marches-et-villages-de-noel-toulouse"
-          }
-        ]
-      },
-      {
-        "id": "tls-2026-12-09-precarite",
-        "date": "2026-12-09",
-        "heure": "18:00",
-        "titre": "Rendez-vous de l'actu : « Hausse de la précarité : comment lutter ? »",
-        "lieu": "Médiathèque José-Cabanis, parquet de l'actualité (entrée libre)",
-        "type": "conference",
-        "note": "Table ronde avec Linkee, Main Tendue 31 et les Restos du Cœur.",
-        "sources": [
-          {
-            "name": "Toulouse Métropole",
-            "url": "https://metropole.toulouse.fr/agenda/rendez-vous-de-lactu-hausse-de-la-precarite-comment-lutter"
           }
         ]
       },
