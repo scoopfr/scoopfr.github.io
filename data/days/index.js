@@ -1,5 +1,6 @@
 /* Scoop — index des éditions (le plus récent en premier). Mis à jour automatiquement. */
 window.SCOOP_DAYS_INDEX = [
+  {"date": "2026-12-10", "title": "La Fed défie Trump, Eisenkot devant la Knesset, TF1 veut racheter M6", "lessons": 3},
   {"date": "2026-12-09", "title": "49.3 sur la Sécu, l'extrême droite prend la Saxe-Anhalt, Riyad frappée", "lessons": 7},
   {"date": "2026-12-08", "title": "49.3 en vue, Lisnard devant Le Pen dans un sondage, Trump menace Kiev", "lessons": 8},
   {"date": "2026-12-07", "title": "Eisenkot prêt à gouverner Israël, Le Pen à Rome, procès Bolloré", "lessons": 7},
