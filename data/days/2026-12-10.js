@@ -469,12 +469,10 @@ window.SCOOP_DAYS['2026-12-10'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/societe/pauvrete/age-sexe-situation-familiale-qui-sont-les-343-000-personnes-sans-domicile-fixe-dans-l-hexagone_8323389.html"
-        },
+          "url": "https://www.franceinfo.fr/societe/pauvrete/age-sexe-situation-familiale-qui-sont-les-343-000-personnes-sans-domicile-fixe-dans-l-hexagone_8323389.html", titre: 'Age, sexe, situation familiale... Qui sont les 343 000 personnes sans domicile fixe dans l\'Hexagone ?', extrait: 'L\'Insee publie jeudi 10 décembre une étude d\'ampleur sur la situation des personnes sans domicile fixe. Les femmes et les mineurs, peu visibles dans l\'espace public, en constituent une part importante.' },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261210-france-343000-personnes-sans-domicile-en-2025-dont-pr%C3%A8s-d-un-tiers-de-mineurs-selon-l-insee"
-        },
+          "url": "https://www.rfi.fr/fr/france/20261210-france-343000-personnes-sans-domicile-en-2025-dont-pr%C3%A8s-d-un-tiers-de-mineurs-selon-l-insee", titre: 'France: 343000 personnes sans domicile en 2025, dont près d\'un tiers de mineurs, selon l\'Insee', extrait: 'En France, l\'Insee, l\'Institut national de la statistique, dévoile une vaste étude sur les personnes sans domicile en France métropolitaine, la première depuis 15 ans. Les résultats de cette enquête de terrain, réalisée l\'année dernière, so...' },
         {
           "name": "Libération",
           "url": "https://www.liberation.fr/economie/social/en-france-le-nombre-de-personnes-sans-domicile-a-plus-que-double-en-treize-ans-20261210_VBIKZWTJENHFZHPMJWTWARULG4/"
@@ -502,12 +500,10 @@ window.SCOOP_DAYS['2026-12-10'] = {
         },
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/une/une-du-jour-dario-amodei-patron-d-anthropic-designe-personnalite-de-l-annee-par-le-magazine-time_294465"
-        },
+          "url": "https://www.courrierinternational.com/une/une-du-jour-dario-amodei-patron-d-anthropic-designe-personnalite-de-l-annee-par-le-magazine-time_294465", titre: 'Dario Amodei, patron d’Anthropic, désigné personnalité de l’année par le magazine “Time”', extrait: 'Le directeur d’Anthropic, l’entreprise spécialisée dans l’intelligence artificielle qui a connu un essor fulgurant en 2026, est nommé “personnalité de l’année” par l’hebdomadaire américain. Dans le portrait qu’il lui consacre, le magazine e...' },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2306346/dario-amodei-anthropic-personnalite-annee-time-magazine"
-        }
+          "url": "https://ici.radio-canada.ca/article/info/2306346/dario-amodei-anthropic-personnalite-annee-time-magazine", titre: 'Le magazine Time nomme le patron d’Anthropic, Dario Amodei, « personnalité de l’année »', extrait: 'Dario Amodei faisait partie des huit « architectes de l\'IA », nommés personnalités de l\'année par le Time .' }
       ]
     },
     {
@@ -523,16 +519,62 @@ window.SCOOP_DAYS['2026-12-10'] = {
         },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/monde/20261210-nobel-de-la-paix-navi-pillay-d%C3%A9nonce-les-attaques-honteuses-des-grandes-puissances-contre-la-cpi"
-        },
+          "url": "https://www.rfi.fr/fr/monde/20261210-nobel-de-la-paix-navi-pillay-d%C3%A9nonce-les-attaques-honteuses-des-grandes-puissances-contre-la-cpi", titre: 'Nobel de la paix: Navi Pillay dénonce les attaques «honteuses» des grandes puissances contre la CPI', extrait: 'En recevant son prix jeudi à Oslo, la juriste sud-africaine Navi Pillay a critiqué les sanctions américaines et les mandats d\'arrêt émis par la Russie contre des responsables de la Cour pénale internationale. Âgée de 85 ans, elle est récomp...' },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html"
-        },
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html", titre: 'Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.', extrait: 'In her acceptance speech, the South African jurist Navi Pillay said that the United States, like Russia, was attacking institutions intended to punish perpetrators of atrocities.' },
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-navi-pillay-nobel-peace-prize"
         }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Canada : Mark Carney annonce la création d'un service d'espionnage à l'étranger",
+      "sujet": "Le Canada se dote d'un service de renseignement extérieur",
+      "text": "Le Premier ministre canadien **Mark Carney** a annoncé jeudi la création d'un **service de renseignement extérieur**, une première pour le pays. Le Canada est la seule nation du **G7** sans service dédié à l'espionnage à l'étranger : il s'appuyait jusqu'ici sur les informations de ses alliés, comme le Royaume-Uni et les États-Unis, selon la BBC. Le New York Times replace cette décision dans un plan de modernisation du renseignement, alors que la relation avec Washington se dégrade ; le Guardian évoque aussi une nouvelle politique étrangère pour ne plus dépendre d'un seul partenaire.",
+      "why": "Distingue le fait annoncé (la création du service) des interprétations (la méfiance envers les États-Unis) : attribue-les à leur média (« selon le New York Times »).",
+      "sources": [
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2306386/canada-service-espionnage-etranger", titre: 'Le Canada met en place un service d’espionnage à l’étranger', extrait: 'C\'est ce qu\'a annoncé le premier ministre Mark Carney lors d\'une conférence de presse jeudi matin.' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o", titre: 'Canada has been quietly building its first ever foreign spy service, Carney says', extrait: 'Canada is the only G7 nation without its own dedicate foreign spy service, and has relied on intelligence collected from allies like the UK and the US.' },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html", titre: 'Canada Will Create Its First Foreign Spy Agency, Carney Says', extrait: 'The move is part of a plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.' },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service", titre: '‘Gap is being filled’: Canada’s Carney to launch foreign spy service', extrait: 'Prime minister says expanded intelligence on foreign diplomacy, trade will help Canada to determine its \'own destiny\'.' },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us", titre: 'Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US', extrait: 'First major update in two decades focuses on Ottawa’s ‘cornerstone’ relations with Europe, and underlines importance of China and India Canada says it will no longer be “overly reliant on any one partner” in its first new foreign policy pla...' }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Marine Le Pen : l'examen de son pourvoi en cassation « devrait se tenir » le 4 mars 2027",
+      "sujet": "Une date probable est évoquée dans l'affaire des assistants parlementaires du FN",
+      "text": "La **Cour de cassation** a indiqué jeudi que l'examen du pourvoi de **Marine Le Pen** dans l'affaire des assistants parlementaires du Front national « devrait se tenir » le **4 mars 2027**. Cette date sera retenue si aucune **question prioritaire de constitutionnalité (QPC)** n'est transmise au **Conseil constitutionnel** la semaine prochaine, à l'issue d'une audience dédiée. Dans le cas contraire, le Conseil aurait trois mois pour trancher et l'audience « pourrait être fixée au début du mois de juin », selon Le Figaro.",
+      "why": "Une QPC permet de contester la conformité d'une loi à la Constitution en cours de procès : elle suspend l'examen le temps que le Conseil constitutionnel réponde, d'où l'incertitude sur la date.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/10/proces-des-assistants-parlementaires-du-fn-l-examen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-annonce-la-cour-de-cassation_6820385_823448.html", titre: 'Procès des assistants parlementaires du FN : l’examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027, annonce la Cour de cassation', extrait: 'Cette date serait retenue si aucune question prioritaire de constitutionnalité (QPC) n’est transmise au Conseil constitutionnel la semaine prochaine à l’issue de l’audience spécifique, a indiqué la Cour, jeudi, dans un communiqué.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/l-examen-du-pourvoi-de-marine-le-pen-dans-l-affaire-des-assistants-parlementaires-du-front-national-devrait-se-tenir-le-4-mars-selon-la-cour-de-cassation_8324142.html", titre: 'L\'examen du pourvoi de Marine Le Pen dans l\'affaire des assistants parlementaires du Front national "devrait se tenir" le 4 mars, selon la Cour de cassation', extrait: 'Cette date sera retenue si aucune question prioritaire de constitutionnalité n\'est transmise au Conseil constitutionnel la semaine prochaine à l\'issue de l\'audience dédiée.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/presidentielle-2027-l-examen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-selon-la-cour-de-cassation-20261210", titre: 'Procès RN en cassation : l’examen du pourvoi de Marine Le Pen «devrait se tenir» le 4 mars 2027', extrait: 'En revanche si une QPC est transmise, sur laquelle le Conseil constitutionnel aura trois mois pour trancher, la Cour de cassation devra attendre son retour et l’audience d’examen des pourvois «pourrait être fixée au début du mois de juin 20...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/police-justice/lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-20261210_OTPBCPSNBRHZPOMSX3WEBPIHDQ/", titre: 'L’examen du pourvoi en cassation de Marine Le Pen «devrait se tenir» le 4 mars 2027, avant la présidentielle', extrait: 'La Cour de cassation a indiqué ce jeudi 10 décembre que cette date était retenue dans l’affaire des assistants parlementaires du Front National. La décision définitive devrait intervenir quatre semaines plus tard, soit quelques jours avant ...' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/societe/justice/proces-des-assistants-parlementaires-du-rn-lexamen-du-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-d4eb5964-f4cb-11f1-9da8-b471bf7a4477", titre: 'Procès des assistants parlementaires du RN : l’examen du pourvoi en cassation de Marine Le Pen « devrait se tenir » le 4 mars 2027', extrait: 'L’examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027, a annoncé la Cour de cassation, jeudi 10 décembre.' }
       ]
     }
   ],
@@ -1362,6 +1404,73 @@ window.SCOOP_DAYS['2026-12-10'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle annonce Mark Carney a-t-il faite jeudi ?",
+          "c": [
+            "La création d'un service de renseignement extérieur",
+            "Une sortie du G7",
+            "La fermeture d'une ambassade",
+            "Un accord de défense avec la Chine"
+          ],
+          "a": 0,
+          "x": "Radio-Canada, BBC, New York Times, Al Jazeera : un premier service d'espionnage à l'étranger."
+        },
+        {
+          "t": "vf",
+          "q": "Selon la BBC, le Canada est la seule nation du G7 sans service de renseignement extérieur dédié.",
+          "a": true,
+          "x": "BBC News : seule nation du G7 sans service dédié."
+        },
+        {
+          "t": "qcm",
+          "q": "Sur quels pays le Canada s'appuyait-il jusqu'ici pour son renseignement extérieur (BBC) ?",
+          "c": [
+            "Des alliés comme le Royaume-Uni et les États-Unis",
+            "La Russie et la Chine",
+            "L'ONU uniquement",
+            "L'Union européenne uniquement"
+          ],
+          "a": 0,
+          "x": "BBC News : renseignement fourni par des alliés comme le Royaume-Uni et les États-Unis."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle date la Cour de cassation retient-elle, si aucune QPC n'est transmise, pour examiner le pourvoi de Marine Le Pen ?",
+          "c": [
+            "Le 4 mars 2027",
+            "Le 4 juin 2027",
+            "Le 10 décembre 2026",
+            "Le 1er janvier 2027"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo, Le Figaro, Libération, Ouest-France : le 4 mars 2027."
+        },
+        {
+          "t": "vf",
+          "q": "Si une QPC est transmise, le Conseil constitutionnel dispose de trois mois pour trancher.",
+          "a": true,
+          "x": "Le Figaro : trois mois, et une audience possible début juin."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Titre",
+          "src": "Faits :\n\nLa Cour de cassation a indiqué jeudi que l'examen du pourvoi de Marine Le Pen dans l'affaire des assistants parlementaires du FN devrait se tenir le 4 mars 2027, sauf si une QPC est transmise au Conseil constitutionnel la semaine prochaine.\n\n**Écris** un titre de 12 mots maximum.",
+          "model": "Marine Le Pen : l'examen de son pourvoi en cassation prévu le 4 mars 2027",
+          "crit": [
+            "12 mots maximum",
+            "La date du 4 mars 2027 figure",
+            "Marine Le Pen et la cassation sont nommées",
+            "Aucune invention"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1386,6 +1495,13 @@ window.SCOOP_DAYS['2026-12-10'] = {
         15,
         16,
         17
+      ]
+    },
+    {
+      "at": "21:00",
+      "stories": [
+        18,
+        19
       ]
     }
   ]
