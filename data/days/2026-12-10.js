@@ -417,6 +417,48 @@ window.SCOOP_DAYS['2026-12-10'] = {
           "url": "https://www.liberation.fr/economie/le-prix-de-reference-du-gaz-va-encore-augmenter-en-janvier-de-39-20261210_LYICQBCXOZAD5LLT3B6ILQ3I2Q/"
         }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Poutine se dit prêt à rétablir des « relations pleines et entières » avec la France après la présidentielle de 2027",
+      "sujet": "Le président russe répond aux questions lors de sa conférence annuelle",
+      "text": "Lors de sa conférence annuelle, **Vladimir Poutine** a déclaré que la Russie était prête à travailler avec le prochain président français et à rétablir des « relations pleines et entières » avec la France après la **présidentielle de 2027**. Ces relations ont été rompues dans le cadre de la **guerre en Ukraine**. Le chef du Kremlin a aussi réaffirmé que **Volodymyr Zelensky** pouvait venir à Moscou pour des négociations, et que sa sécurité y serait « garantie ».",
+      "why": "Retiens que la politique étrangère entre dans la campagne : un dirigeant étranger commente l'élection française, et ses mots sont à lire avec recul.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/russie/vladimir-poutine/vladimir-poutine-se-dit-pret-a-retablir-des-relations-pleines-et-entieres-avec-la-france-apres-la-presidentielle-de-2027_8323536.html"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-vladimir-poutine-se-dit-pret-a-renouer-des-relations-pleines-et-entieres-avec-la-france-20261210"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261210-en-direct-ukraine-russie-conference-annuelle-vladimir-poutine-zelensky"
+        }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Violences sexuelles dans le périscolaire à Paris : deux nouveaux agents suspendus dans une école maternelle du 18e",
+      "sujet": "Des suspicions visent des agents du périscolaire parisien",
+      "text": "Deux agents du **périscolaire** ont été suspendus pour suspicion de violences sexuelles dans une école maternelle du **18e arrondissement** de Paris. Deux plaintes ont été déposées et une troisième devrait suivre, selon le collectif **SOS périscolaire**. La mairie évoque des faits « d'une extrême gravité ». Dans le 14e arrondissement, un animateur a aussi été suspendu le 3 décembre après le signalement d'attouchements par des parents.",
+      "why": "Distingue bien un fait établi (une suspension, une plainte) d'une accusation : tant qu'il n'y a pas de condamnation, on parle de « suspicion » ou de « faits reprochés ».",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/deux-agents-du-periscolaire-ont-ete-suspendus-pour-suspicion-de-violences-sexuelles-dans-une-ecole-parisienne-la-mairie-evoque-des-faits-d-une-extreme-gravite_8323341.html"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/violences-sexuelles-dans-le-periscolaire-deux-nouveaux-agents-dune-ecole-maternelle-parisienne-suspendus-20261210_H5CZRREPCNGBDN7IFKQG3WEJ3Y/"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/aujourd-hui-on-a-peur-de-deposer-nos-enfants-a-l-ecole-a-paris-un-animateur-periscolaire-suspendu-pour-soupcons-d-abus-sexuels-a-l-ecole-sarrette-20261210"
+        }
+      ]
     }
   ],
   "shorts": [
@@ -1115,6 +1157,69 @@ window.SCOOP_DAYS['2026-12-10'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Avec quel pays Vladimir Poutine se dit-il prêt à rétablir des « relations pleines et entières » après 2027 ?",
+          "c": [
+            "La France",
+            "L'Allemagne",
+            "Le Royaume-Uni",
+            "L'Italie"
+          ],
+          "a": 0,
+          "x": "franceinfo, Le Figaro : il évoque la France après la présidentielle de 2027."
+        },
+        {
+          "t": "vf",
+          "q": "Selon Le Monde, Poutine affirme que Volodymyr Zelensky peut venir à Moscou pour négocier.",
+          "a": true,
+          "x": "Le Monde, 20 Minutes : sa sécurité serait « garantie »."
+        },
+        {
+          "t": "input",
+          "q": "En quelle année a lieu la présidentielle évoquée par Poutine ?",
+          "a": [
+            "2027"
+          ],
+          "x": "franceinfo : « après la présidentielle de 2027 »."
+        },
+        {
+          "t": "qcm",
+          "q": "Dans quel arrondissement parisien deux agents du périscolaire ont-ils été suspendus ?",
+          "c": [
+            "Le 18e",
+            "Le 1er",
+            "Le 12e",
+            "Le 20e"
+          ],
+          "a": 0,
+          "x": "franceinfo, Libération : une école maternelle du 18e arrondissement."
+        },
+        {
+          "t": "vf",
+          "q": "Deux plaintes ont été déposées dans cette école maternelle du 18e.",
+          "a": true,
+          "x": "Libération, franceinfo : deux plaintes déposées, une troisième devrait suivre."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Faits :\n\nLors de sa conférence annuelle, Vladimir Poutine a dit que la Russie était prête à rétablir des « relations pleines et entières » avec la France après la présidentielle de 2027. Ces relations avaient été rompues à cause de la guerre en Ukraine. Il a aussi dit que Volodymyr Zelensky pouvait venir à Moscou, où sa sécurité serait « garantie ».\n\n**Écris** un chapô de 2 phrases maximum.",
+          "model": "Vladimir Poutine se dit prêt à rétablir des « relations pleines et entières » avec la France après la présidentielle de 2027, rompues à cause de la guerre en Ukraine. Le président russe a aussi répété que Volodymyr Zelensky pouvait venir négocier à Moscou, sa sécurité étant « garantie ».",
+          "crit": [
+            "Deux phrases maximum",
+            "La France et la présidentielle de 2027 figurent",
+            "Le lien avec la guerre en Ukraine apparaît",
+            "Aucune invention"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1124,6 +1229,13 @@ window.SCOOP_DAYS['2026-12-10'] = {
         10,
         11,
         12
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        13,
+        14
       ]
     }
   ]
