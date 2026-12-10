@@ -50,16 +50,28 @@ window.SCOOP_DAYS['2026-12-10'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/10/budget-2027-sebastien-lecornu-refait-ses-comptes-avant-le-49-3-entre-compromis-et-passage-en-force-sous-la-pression-des-marches-et-du-rn_6820218_823448.html", titre: 'Budget 2027 : Sébastien Lecornu refait ses comptes avant le 49.3, entre compromis et passage en force, sous la pression des marchés et du RN', extrait: 'Le premier ministre peaufine la version finale du projet de loi de finances, qu’il veut faire adopter en engageant la responsabilité du gouvernement. Avec une prévision de croissance divisée par deux et des gestes promis aux uns et aux autr...' },
+          "url": "https://www.lemonde.fr/politique/article/2026/12/10/budget-2027-sebastien-lecornu-refait-ses-comptes-avant-le-49-3-entre-compromis-et-passage-en-force-sous-la-pression-des-marches-et-du-rn_6820218_823448.html",
+          "titre": "Budget 2027 : Sébastien Lecornu refait ses comptes avant le 49.3, entre compromis et passage en force, sous la pression des marchés et du RN",
+          "extrait": "Le premier ministre peaufine la version finale du projet de loi de finances, qu’il veut faire adopter en engageant la responsabilité du gouvernement. Avec une prévision de croissance divisée par deux et des gestes promis aux uns et aux autr..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/economie/budget/pour-ameliorer-son-budget-le-gouvernement-veut-piocher-dans-l-argent-oublie-des-francais_8322276.html#xtor=RSS-3-[lestitres]", titre: 'Pour améliorer son budget, le gouvernement veut piocher dans l\'argent oublié des Français', extrait: 'Mercredi, le Sénat a voté le projet de loi de finances, après l\'avoir modifié. Le Premier ministre Sébastien Lecornu a redit aux sénateurs qu\'il comptait piocher dans leurs amendements pour trouver entre 3 et 4 milliards d\'euros d\'économies...' },
+          "url": "https://www.franceinfo.fr/economie/budget/pour-ameliorer-son-budget-le-gouvernement-veut-piocher-dans-l-argent-oublie-des-francais_8322276.html#xtor=RSS-3-[lestitres]",
+          "titre": "Pour améliorer son budget, le gouvernement veut piocher dans l'argent oublié des Français",
+          "extrait": "Mercredi, le Sénat a voté le projet de loi de finances, après l'avoir modifié. Le Premier ministre Sébastien Lecornu a redit aux sénateurs qu'il comptait piocher dans leurs amendements pour trouver entre 3 et 4 milliards d'euros d'économies..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261209-france-le-parti-de-marine-le-pen-accorde-un-sursis-au-gouvernement-de-s%C3%A9bastien-lecornu", titre: 'France: le parti de Marine Le Pen accorde un sursis au gouvernement de Sébastien Lecornu', extrait: 'Le Rassemblement national (RN) a accordé un sursis au gouvernement de Sébastien Lecornu. Il a fait savoir mercredi 9 décembre qu\'il ne voterait pas les motions de censure de la gauche sur le budget de la Sécurité sociale. Il se réserve en r...' },
+          "url": "https://www.rfi.fr/fr/france/20261209-france-le-parti-de-marine-le-pen-accorde-un-sursis-au-gouvernement-de-s%C3%A9bastien-lecornu",
+          "titre": "France: le parti de Marine Le Pen accorde un sursis au gouvernement de Sébastien Lecornu",
+          "extrait": "Le Rassemblement national (RN) a accordé un sursis au gouvernement de Sébastien Lecornu. Il a fait savoir mercredi 9 décembre qu'il ne voterait pas les motions de censure de la gauche sur le budget de la Sécurité sociale. Il se réserve en r..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-le-rn-accorde-un-sursis-au-gouvernement-les-ecologistes-se-prononcent-sur-leur-alliance-avec-lfi-20261210", titre: 'EN DIRECT - Présidentielle 2027 : le RN accorde un sursis au gouvernement, les Écologistes se prononcent sur leur alliance avec LFI', extrait: 'Le RN a fait savoir qu’il ne voterait pas les motions de censure déposées par la gauche sur le budget de la Sécurité sociale. Les adhérents Écologistes devraient sans surprise entériner le retrait de leur candidate Marine Tondelier au profi...' }
+          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-le-rn-accorde-un-sursis-au-gouvernement-les-ecologistes-se-prononcent-sur-leur-alliance-avec-lfi-20261210",
+          "titre": "EN DIRECT - Présidentielle 2027 : le RN accorde un sursis au gouvernement, les Écologistes se prononcent sur leur alliance avec LFI",
+          "extrait": "Le RN a fait savoir qu’il ne voterait pas les motions de censure déposées par la gauche sur le budget de la Sécurité sociale. Les adhérents Écologistes devraient sans surprise entériner le retrait de leur candidate Marine Tondelier au profi..."
+        }
       ]
     },
     {
@@ -71,16 +83,28 @@ window.SCOOP_DAYS['2026-12-10'] = {
       "sources": [
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/politique/041226/les-comptes-facebook-de-jean-luc-melenchon-partagent-des-posts-antisemites-et-complotistes-complotisme", titre: 'Les comptes Facebook de Jean-Luc Mélenchon ont partagé des posts antisémites et complotistes', extrait: 'Entre juin et septembre, une demi-douzaine de messages problématiques ont été publiés sur les deux comptes Facebook du candidat insoumis, l’un officiel, l’autre personnel. Son équipe, qui a supprimé la plupart des posts, plaide des «erreurs...' },
+          "url": "https://www.mediapart.fr/journal/politique/041226/les-comptes-facebook-de-jean-luc-melenchon-partagent-des-posts-antisemites-et-complotistes-complotisme",
+          "titre": "Les comptes Facebook de Jean-Luc Mélenchon ont partagé des posts antisémites et complotistes",
+          "extrait": "Entre juin et septembre, une demi-douzaine de messages problématiques ont été publiés sur les deux comptes Facebook du candidat insoumis, l’un officiel, l’autre personnel. Son équipe, qui a supprimé la plupart des posts, plaide des «erreurs..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/politique/melenchon/des-messages-antisemites-et-complotistes-reperes-par-mediapart-sur-les-comptes-facebook-de-jean-luc-melenchon-lfi-plaide-des-erreurs-dans-la-moderation_8322360.html#xtor=RSS-3-[lestitres]", titre: 'Des messages antisémites et complotistes repérés par Mediapart sur les comptes Facebook de Jean-Luc Mélenchon, LFI plaide des "erreurs" dans la modération', extrait: 'Contacté par le média d\'investigation, le parti explique que les membres chargés de la modération des contenus ont pu partager ces posts par erreur, "en copiant le lien sans volonté de le partager".' },
+          "url": "https://www.franceinfo.fr/politique/melenchon/des-messages-antisemites-et-complotistes-reperes-par-mediapart-sur-les-comptes-facebook-de-jean-luc-melenchon-lfi-plaide-des-erreurs-dans-la-moderation_8322360.html#xtor=RSS-3-[lestitres]",
+          "titre": "Des messages antisémites et complotistes repérés par Mediapart sur les comptes Facebook de Jean-Luc Mélenchon, LFI plaide des \"erreurs\" dans la modération",
+          "extrait": "Contacté par le média d'investigation, le parti explique que les membres chargés de la modération des contenus ont pu partager ces posts par erreur, \"en copiant le lien sans volonté de le partager\"."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/france/20261210-france-presidentielle-jean-luc-melenchon-mediapart-partage-messages-antisemites-facebook-erreurs", titre: 'Partage de messages antisémites sur Facebook : l\'équipe de Jean-Luc Mélenchon plaide "des erreurs"', extrait: 'Mediapart affirme mercredi qu\'au moins six messages antisémites ou complotistes ont été partagés sur les deux comptes Facebook du candidat à la présidentielle française Jean-Luc Mélenchon. L\'équipe du prétendant insoumis plaide des "erreurs...' },
+          "url": "https://www.france24.com/fr/france/20261210-france-presidentielle-jean-luc-melenchon-mediapart-partage-messages-antisemites-facebook-erreurs",
+          "titre": "Partage de messages antisémites sur Facebook : l'équipe de Jean-Luc Mélenchon plaide \"des erreurs\"",
+          "extrait": "Mediapart affirme mercredi qu'au moins six messages antisémites ou complotistes ont été partagés sur les deux comptes Facebook du candidat à la présidentielle française Jean-Luc Mélenchon. L'équipe du prétendant insoumis plaide des \"erreurs..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/epingle-par-mediapart-melenchon-denonce-une-campagne-d-accusation-d-antisemitisme-et-plaide-une-erreur-20261209", titre: 'Épinglé par Mediapart, Jean-Luc Mélenchon dénonce une «campagne d’accusation d’antisémitisme» et plaide une «erreur»', extrait: 'Accusé d’avoir partagé sur ses comptes Facebook, depuis juin, plusieurs publications antisémites, complotistes ou issues de l’«extrême droite», le leader insoumis se dit «triste» que le journal en ligne se livre à de telles mises en cause.' }
+          "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/epingle-par-mediapart-melenchon-denonce-une-campagne-d-accusation-d-antisemitisme-et-plaide-une-erreur-20261209",
+          "titre": "Épinglé par Mediapart, Jean-Luc Mélenchon dénonce une «campagne d’accusation d’antisémitisme» et plaide une «erreur»",
+          "extrait": "Accusé d’avoir partagé sur ses comptes Facebook, depuis juin, plusieurs publications antisémites, complotistes ou issues de l’«extrême droite», le leader insoumis se dit «triste» que le journal en ligne se livre à de telles mises en cause."
+        }
       ]
     },
     {
@@ -92,16 +116,28 @@ window.SCOOP_DAYS['2026-12-10'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/10/en-israel-gadi-eisenkot-s-apprete-a-tourner-la-page-netanyahou-avec-des-ministres-de-rupture_6820180_3210.html", titre: 'En Israël, Gadi Eisenkot s’apprête à tourner la page Nétanyahou avec des ministres de rupture', extrait: 'L’ancien chef d’état-major va soumettre son gouvernement au vote de confiance de la Knesset, jeudi après-midi. De la défense aux affaires étrangères en passant par les finances ou l’éducation, l’équipe issue de la nouvelle coalition au pouv...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/10/en-israel-gadi-eisenkot-s-apprete-a-tourner-la-page-netanyahou-avec-des-ministres-de-rupture_6820180_3210.html",
+          "titre": "En Israël, Gadi Eisenkot s’apprête à tourner la page Nétanyahou avec des ministres de rupture",
+          "extrait": "L’ancien chef d’état-major va soumettre son gouvernement au vote de confiance de la Knesset, jeudi après-midi. De la défense aux affaires étrangères en passant par les finances ou l’éducation, l’équipe issue de la nouvelle coalition au pouv..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html#xtor=RSS-3-[lestitres]", titre: '"Beaucoup ont découvert le personnage" : comment le novice Gadi Eisenkot a réussi à négocier pour former un gouvernement en Israël', extrait: 'L\'ancien chef d\'état-major de 66 ans va se soumettre au vote de confiance de la Knesset jeudi. S\'il l\'obtient, il poussera officiellement Benyamin Nétanyahou vers la sortie.' },
+          "url": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html#xtor=RSS-3-[lestitres]",
+          "titre": "\"Beaucoup ont découvert le personnage\" : comment le novice Gadi Eisenkot a réussi à négocier pour former un gouvernement en Israël",
+          "extrait": "L'ancien chef d'état-major de 66 ans va se soumettre au vote de confiance de la Knesset jeudi. S'il l'obtient, il poussera officiellement Benyamin Nétanyahou vers la sortie."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss", titre: 'Israel\'s Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party', extrait: 'The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.' },
+          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+          "titre": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+          "extrait": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/moyen-orient/en-direct-israel-laccord-de-coalition-deisenkot-devoile-le-vote-de-confiance-prevu-jeudi-a-la-knesset-20261209_YNHW6WSUKJDX7GTGL6QUEAWR2U/", titre: 'Israël : Nétanyahou crie à la «fraude électorale» et affirme qu’il va «se battre» contre Eisenkot', extrait: 'Les médias israéliens ont révélé mercredi 9 décembre l’accord signé par les alliés du général à la retraite, qui doit présenter demain son gouvernement au Parlement. Le Premier ministre sortant appelait ce soir ses partisans à manifester fa...' }
+          "url": "https://www.liberation.fr/international/moyen-orient/en-direct-israel-laccord-de-coalition-deisenkot-devoile-le-vote-de-confiance-prevu-jeudi-a-la-knesset-20261209_YNHW6WSUKJDX7GTGL6QUEAWR2U/",
+          "titre": "Israël : Nétanyahou crie à la «fraude électorale» et affirme qu’il va «se battre» contre Eisenkot",
+          "extrait": "Les médias israéliens ont révélé mercredi 9 décembre l’accord signé par les alliés du général à la retraite, qui doit présenter demain son gouvernement au Parlement. Le Premier ministre sortant appelait ce soir ses partisans à manifester fa..."
+        }
       ]
     },
     {
@@ -113,19 +149,34 @@ window.SCOOP_DAYS['2026-12-10'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/10/la-fed-releve-ses-taux-pour-contrer-l-inflation-donald-trump-denonce-une-volonte-de-tuer-l-economie-americaine_6819857_3234.html", titre: 'La Fed relève ses taux pour contrer l’inflation, Donald Trump dénonce une volonté de « tuer l’économie » américaine', extrait: 'Malgré les pressions du président des Etats-Unis, la Réserve fédérale a augmenté ses taux directeurs d’un quart de point, mercredi, et précisé que d’autres hausses risquaient d’intervenir en 2027 pour enrayer la hausse des prix.' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/10/la-fed-releve-ses-taux-pour-contrer-l-inflation-donald-trump-denonce-une-volonte-de-tuer-l-economie-americaine_6819857_3234.html",
+          "titre": "La Fed relève ses taux pour contrer l’inflation, Donald Trump dénonce une volonté de « tuer l’économie » américaine",
+          "extrait": "Malgré les pressions du président des Etats-Unis, la Réserve fédérale a augmenté ses taux directeurs d’un quart de point, mercredi, et précisé que d’autres hausses risquaient d’intervenir en 2027 pour enrayer la hausse des prix."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/09/la-fed-releve-ses-taux-et-prevoit-dautres-hausses-en-2027-malgre-trump", titre: 'La Fed relève ses taux et prévoit d\'autres hausses en 2027 malgré le souhait de Donald Trump', extrait: 'La Réserve fédérale américaine a voté à l\'unanimité pour relever son taux directeur à 4 %–4,25 %. Ses dernières prévisions annoncent deux nouvelles hausses de 0,25 point en 2027, malgré les appels du président américain Donald Trump à des t...' },
+          "url": "https://fr.euronews.com/2026/12/09/la-fed-releve-ses-taux-et-prevoit-dautres-hausses-en-2027-malgre-trump",
+          "titre": "La Fed relève ses taux et prévoit d'autres hausses en 2027 malgré le souhait de Donald Trump",
+          "extrait": "La Réserve fédérale américaine a voté à l'unanimité pour relever son taux directeur à 4 %–4,25 %. Ses dernières prévisions annoncent deux nouvelles hausses de 0,25 point en 2027, malgré les appels du président américain Donald Trump à des t..."
+        },
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/economie-la-fed-releve-ses-taux-sourde-aux-pressions-de-trump_294396", titre: 'La Fed relève ses taux, sourde aux pressions de Trump', extrait: 'La Réserve fédérale américaine (Fed) a relevé ses taux directeurs, mercredi 9 décembre, anticipant au moins deux nouvelles hausses en 2027 pour dompter l’inflation. Donald Trump, qui réclame obstinément une baisse des taux, a accusé la banq...' },
+          "url": "https://www.courrierinternational.com/article/economie-la-fed-releve-ses-taux-sourde-aux-pressions-de-trump_294396",
+          "titre": "La Fed relève ses taux, sourde aux pressions de Trump",
+          "extrait": "La Réserve fédérale américaine (Fed) a relevé ses taux directeurs, mercredi 9 décembre, anticipant au moins deux nouvelles hausses en 2027 pour dompter l’inflation. Donald Trump, qui réclame obstinément une baisse des taux, a accusé la banq..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss", titre: 'Federal Reserve hikes US interest rate and signals further rises likely in 2027', extrait: 'It comes after Trump called higher interest rates "very unfair" and said lower rates would help the government pay down its debt.' },
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+          "titre": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "extrait": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2306078/augmentation-taux-directeur-banque-canada-decembre-2026", titre: 'La Banque du Canada relève son taux directeur et le fait passer de 2,5 % à 2,75 %', extrait: 'La banque centrale estime que l\'inflation est trop haute.' }
+          "url": "https://ici.radio-canada.ca/article/info/2306078/augmentation-taux-directeur-banque-canada-decembre-2026",
+          "titre": "La Banque du Canada relève son taux directeur et le fait passer de 2,5 % à 2,75 %",
+          "extrait": "La banque centrale estime que l'inflation est trop haute."
+        }
       ]
     },
     {
@@ -137,16 +188,28 @@ window.SCOOP_DAYS['2026-12-10'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261210-nvidia-jensen-huang-reduit-salaire-1-dollar-renonce-189-millions-dollars-actions", titre: 'Nvidia : Jensen Huang a réduit son salaire à 1 dollar et renoncé à 189 millions de dollars d\'actions', extrait: 'Revenu à la tête du géant des puces Nvidia le 23 novembre après un scandale d\'espionnage, Jensen Huang a accepté d\'abaisser sa rémunération à un dollar par an, et a renoncé à tout programme d\'actions jusqu\'à fin janvier 2028, selon un docum...' },
+          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261210-nvidia-jensen-huang-reduit-salaire-1-dollar-renonce-189-millions-dollars-actions",
+          "titre": "Nvidia : Jensen Huang a réduit son salaire à 1 dollar et renoncé à 189 millions de dollars d'actions",
+          "extrait": "Revenu à la tête du géant des puces Nvidia le 23 novembre après un scandale d'espionnage, Jensen Huang a accepté d'abaisser sa rémunération à un dollar par an, et a renoncé à tout programme d'actions jusqu'à fin janvier 2028, selon un docum..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/jensen-huang-accepte-de-reduire-son-salaire-a-1-dollar-symbolique-par-an-chez-nvidia-20261209", titre: 'Jensen Huang accepte de réduire son salaire à 1 dollar symbolique par an chez Nvidia', extrait: 'Réintégré à la tête du géant américain des puces le 23 novembre, le dirigeant avait également renoncé, lors de sa démission, à un plan de rémunération en actions d’une valeur de quelque 189 millions de dollars.' },
+          "url": "https://www.lefigaro.fr/secteur/high-tech/jensen-huang-accepte-de-reduire-son-salaire-a-1-dollar-symbolique-par-an-chez-nvidia-20261209",
+          "titre": "Jensen Huang accepte de réduire son salaire à 1 dollar symbolique par an chez Nvidia",
+          "extrait": "Réintégré à la tête du géant américain des puces le 23 novembre, le dirigeant avait également renoncé, lors de sa démission, à un plan de rémunération en actions d’une valeur de quelque 189 millions de dollars."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/internet/nvidia/jensen-huang-reduit-son-salaire-a-1-dollar-par-an-apres-son-retour-chez-nvidia_8322774.html#xtor=RSS-3-[lestitres]", titre: 'Jensen Huang réduit son salaire à 1 dollar par an après son retour chez Nvidia', extrait: 'Le patrimoine de Jensen Huang, au cœur d\'une affaire d\'adultère et d\'espionnage et récemment réintégré à l\'entreprise, est évalué à 116 milliards de dollars par le site du magazine Forbes, ce qui en fait la 16e fortune mondiale.' },
+          "url": "https://www.franceinfo.fr/internet/nvidia/jensen-huang-reduit-son-salaire-a-1-dollar-par-an-apres-son-retour-chez-nvidia_8322774.html#xtor=RSS-3-[lestitres]",
+          "titre": "Jensen Huang réduit son salaire à 1 dollar par an après son retour chez Nvidia",
+          "extrait": "Le patrimoine de Jensen Huang, au cœur d'une affaire d'adultère et d'espionnage et récemment réintégré à l'entreprise, est évalué à 116 milliards de dollars par le site du magazine Forbes, ce qui en fait la 16e fortune mondiale."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss", titre: 'Nvidia cuts Jensen Huang\'s pay to $1 and warns of potential fines after alleged China spy scandal', extrait: 'Huang\'s conduct has led to several investigations into Nvidia\'s operations.' }
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+          "titre": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "extrait": "Huang's conduct has led to several investigations into Nvidia's operations."
+        }
       ]
     },
     {
@@ -158,13 +221,22 @@ window.SCOOP_DAYS['2026-12-10'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/10/le-groupe-tf1-ouvre-des-negociations-exclusives-pour-racheter-m6-quatre-ans-apres-une-premiere-tentative-de-rapprochement-avortee_6819856_3234.html", titre: 'Le groupe TF1 ouvre des négociations exclusives pour racheter M6, quatre ans après une première tentative de rapprochement avortée', extrait: 'Le projet d’acquisition vise à créer un géant français du streaming gratuit d’ici à 2028. « Il n’existe aucune certitude quant à la réalisation d’une opération, ni quant à ses conditions », prévient toutefois le groupe TF1.' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/10/le-groupe-tf1-ouvre-des-negociations-exclusives-pour-racheter-m6-quatre-ans-apres-une-premiere-tentative-de-rapprochement-avortee_6819856_3234.html",
+          "titre": "Le groupe TF1 ouvre des négociations exclusives pour racheter M6, quatre ans après une première tentative de rapprochement avortée",
+          "extrait": "Le projet d’acquisition vise à créer un géant français du streaming gratuit d’ici à 2028. « Il n’existe aucune certitude quant à la réalisation d’une opération, ni quant à ses conditions », prévient toutefois le groupe TF1."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/medias/le-groupe-tf1-lance-un-projet-d-acquisition-de-m6-quatre-ans-apres-une-premiere-tentative-avortee-de-rapprochement-20261209", titre: 'Le groupe TF1 lance un projet d’acquisition de M6, quatre ans après une première tentative avortée de rapprochement', extrait: 'L’opération vise à créer un géant français de l’audiovisuel et du streaming gratuit, dont le chiffre d’affaires dépasserait 3,5 milliards d’euros.' },
+          "url": "https://www.lefigaro.fr/medias/le-groupe-tf1-lance-un-projet-d-acquisition-de-m6-quatre-ans-apres-une-premiere-tentative-avortee-de-rapprochement-20261209",
+          "titre": "Le groupe TF1 lance un projet d’acquisition de M6, quatre ans après une première tentative avortée de rapprochement",
+          "extrait": "L’opération vise à créer un géant français de l’audiovisuel et du streaming gratuit, dont le chiffre d’affaires dépasserait 3,5 milliards d’euros."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/arts-stars/medias/4269018-20261210-tf1-relance-projet-rachat-m6-quatre-ans-apres-echec-fusion?at_medium=display&at_campaign=149", titre: 'TF1 relance le projet de rachat de M6 quatre ans après l’échec de la fusion', extrait: 'Quatre ans après l’abandon de leur premier projet de fusion, TF1 et M6 pourraient se rapprocher en 2028. Bouygues contrôlerait le nouvel ensemble avec 45 % du capital et RTL Group en détiendrait 15 %' }
+          "url": "https://www.20minutes.fr/arts-stars/medias/4269018-20261210-tf1-relance-projet-rachat-m6-quatre-ans-apres-echec-fusion?at_medium=display&at_campaign=149",
+          "titre": "TF1 relance le projet de rachat de M6 quatre ans après l’échec de la fusion",
+          "extrait": "Quatre ans après l’abandon de leur premier projet de fusion, TF1 et M6 pourraient se rapprocher en 2028. Bouygues contrôlerait le nouvel ensemble avec 45 % du capital et RTL Group en détiendrait 15 %"
+        }
       ]
     },
     {
@@ -176,16 +248,28 @@ window.SCOOP_DAYS['2026-12-10'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/10/colombie-le-president-abelardo-de-la-espriella-denonce-un-attentat-dirige-contre-son-helicoptere-qui-a-fait-un-mort_6819949_3210.html", titre: 'Colombie : après une attaque qui a fait un mort, le président Abelardo de la Espriella dénonce un « attentat » contre sa personne', extrait: 'L’explosion s’est produite à Pasto, dans le département de Nariño, près de la frontière avec l’Equateur, où sévissent plusieurs groupes armés. Le chef de l’Etat, en visite dans cette région du sud-ouest du pays en proie à la violence, estim...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/10/colombie-le-president-abelardo-de-la-espriella-denonce-un-attentat-dirige-contre-son-helicoptere-qui-a-fait-un-mort_6819949_3210.html",
+          "titre": "Colombie : après une attaque qui a fait un mort, le président Abelardo de la Espriella dénonce un « attentat » contre sa personne",
+          "extrait": "L’explosion s’est produite à Pasto, dans le département de Nariño, près de la frontière avec l’Equateur, où sévissent plusieurs groupes armés. Le chef de l’Etat, en visite dans cette région du sud-ouest du pays en proie à la violence, estim..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261209-le-pr%C3%A9sident-colombien-d%C3%A9nonce-un-attentat-meurtrier-contre-son-h%C3%A9licopt%C3%A8re", titre: 'Le président colombien dénonce un attentat meurtrier contre son hélicoptère', extrait: 'Un drone s\'est abattu sur une maison près de la zone d\'atterrissage de l\'hélicoptère du président colombien, mercredi près de la frontière avec l\'Équateur, où sévissent plusieurs groupes armés. Abelardo de la Espriella dénonce un "attentat ...' },
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261209-le-pr%C3%A9sident-colombien-d%C3%A9nonce-un-attentat-meurtrier-contre-son-h%C3%A9licopt%C3%A8re",
+          "titre": "Le président colombien dénonce un attentat meurtrier contre son hélicoptère",
+          "extrait": "Un drone s'est abattu sur une maison près de la zone d'atterrissage de l'hélicoptère du président colombien, mercredi près de la frontière avec l'Équateur, où sévissent plusieurs groupes armés. Abelardo de la Espriella dénonce un \"attentat ..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261210-colombie-le-pr%C3%A9sident-d%C3%A9nonce-un-attentat-terroriste-apr%C3%A8s-une-attaque-contre-son-h%C3%A9licopt%C3%A8re", titre: 'Colombie: le président dénonce un «attentat terroriste» après une attaque contre son hélicoptère', extrait: 'Le président colombien Abelardo de la Espriella a échappé mercredi 9 décembre à une attaque au drone visant son hélicoptère à Pasto, dans le sud-ouest du pays. L\'engin explosif s\'est écrasé sur une maison voisine, tuant une femme et blessan...' },
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261210-colombie-le-pr%C3%A9sident-d%C3%A9nonce-un-attentat-terroriste-apr%C3%A8s-une-attaque-contre-son-h%C3%A9licopt%C3%A8re",
+          "titre": "Colombie: le président dénonce un «attentat terroriste» après une attaque contre son hélicoptère",
+          "extrait": "Le président colombien Abelardo de la Espriella a échappé mercredi 9 décembre à une attaque au drone visant son hélicoptère à Pasto, dans le sud-ouest du pays. L'engin explosif s'est écrasé sur une maison voisine, tuant une femme et blessan..."
+        },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack", titre: 'Colombia president says his helicopter targeted in drone attack', extrait: 'One woman killed in incident that Abelardo de la Espriella called a ‘terrorist attack’ in the city of Pasto Colombia’s president, Abelardo de la Espriella, claimed on Wednesday that his helicopter had been the target of a drone attack that ...' }
+          "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+          "titre": "Colombia president says his helicopter targeted in drone attack",
+          "extrait": "One woman killed in incident that Abelardo de la Espriella called a ‘terrorist attack’ in the city of Pasto Colombia’s president, Abelardo de la Espriella, claimed on Wednesday that his helicopter had been the target of a drone attack that ..."
+        }
       ]
     },
     {
@@ -197,19 +281,34 @@ window.SCOOP_DAYS['2026-12-10'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261209-liban-l-%C3%A9tat-peut-il-tenir-t%C3%AAte-au-hezbollah", titre: 'Liban : l\'État peut-il tenir tête au Hezbollah ?', extrait: 'La tension reste forte au Liban. Des partisans du Hezbollah bloquent plusieurs axes routiers, notamment l’accès à l’aéroport de Beyrouth. L’armée a rouvert certaines routes. Ce bras de fer avec le gouvernement intervient après le renvoi en ...' },
+          "url": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261209-liban-l-%C3%A9tat-peut-il-tenir-t%C3%AAte-au-hezbollah",
+          "titre": "Liban : l'État peut-il tenir tête au Hezbollah ?",
+          "extrait": "La tension reste forte au Liban. Des partisans du Hezbollah bloquent plusieurs axes routiers, notamment l’accès à l’aéroport de Beyrouth. L’armée a rouvert certaines routes. Ce bras de fer avec le gouvernement intervient après le renvoi en ..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261210-liban-en-poursuivant-sa-mobilisation-dans-la-rue-le-hezbollah-prend-un-pari-risqu%C3%A9", titre: 'Liban: en poursuivant sa mobilisation dans la rue, le Hezbollah prend un pari risqué', extrait: 'Le mouvement de protestation lancé par le Hezbollah après la décision du gouvernement de renvoyer devant la Cour de justice l\'affaire de la saisie de 500 kg d\'explosifs qui lui étaient destinés ne faiblit pas. Depuis le 1er décembre, le par...' },
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261210-liban-en-poursuivant-sa-mobilisation-dans-la-rue-le-hezbollah-prend-un-pari-risqu%C3%A9",
+          "titre": "Liban: en poursuivant sa mobilisation dans la rue, le Hezbollah prend un pari risqué",
+          "extrait": "Le mouvement de protestation lancé par le Hezbollah après la décision du gouvernement de renvoyer devant la Cour de justice l'affaire de la saisie de 500 kg d'explosifs qui lui étaient destinés ne faiblit pas. Depuis le 1er décembre, le par..."
+        },
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/politique-au-liban-le-bras-de-fer-entre-le-hezbollah-et-l-etat-se-durcit_294114", titre: 'Au Liban, le bras de fer entre le Hezbollah et l’État se durcit', extrait: 'Pour le neuvième jour consécutif, les manifestations orchestrées par le “parti de Dieu” se poursuivent au Liban, marquées par des blocages de routes, des pneus enflammés et des tensions avec les forces de l’ordre. L’enjeu de cette nouvelle ...' },
+          "url": "https://www.courrierinternational.com/article/politique-au-liban-le-bras-de-fer-entre-le-hezbollah-et-l-etat-se-durcit_294114",
+          "titre": "Au Liban, le bras de fer entre le Hezbollah et l’État se durcit",
+          "extrait": "Pour le neuvième jour consécutif, les manifestations orchestrées par le “parti de Dieu” se poursuivent au Liban, marquées par des blocages de routes, des pneus enflammés et des tensions avec les forces de l’ordre. L’enjeu de cette nouvelle ..."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html", titre: 'Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government', extrait: 'The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country.' },
+          "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+          "titre": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
+          "extrait": "The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss", titre: 'Hezbollah supporters clash with riot police on ninth day of protests', extrait: 'Hezbollah supporters clashed overnight with riot police near Beirut\'s Grand Serail, the official HQ of Lebanon\'s PM.' }
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
+          "titre": "Hezbollah supporters clash with riot police on ninth day of protests",
+          "extrait": "Hezbollah supporters clashed overnight with riot police near Beirut's Grand Serail, the official HQ of Lebanon's PM."
+        }
       ]
     },
     {
@@ -221,13 +320,22 @@ window.SCOOP_DAYS['2026-12-10'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/10/a-son-proces-pour-atteinte-a-la-vie-privee-kamel-daoud-defend-le-droit-de-l-ecrivain-a-puiser-dans-la-realite_6820147_3224.html", titre: 'A son procès pour atteinte à la vie privée, Kamel Daoud défend le droit de l’écrivain « à puiser dans la réalité »', extrait: 'L’auteur, couronné du prix Goncourt en 2024 pour son roman « Houris », est poursuivi par une jeune femme algérienne, Saâda Arbane, qui s’est reconnue dans le personnage principal et dénonce le pillage de sa vie. Le romancier comparaissait a...' },
+          "url": "https://www.lemonde.fr/societe/article/2026/12/10/a-son-proces-pour-atteinte-a-la-vie-privee-kamel-daoud-defend-le-droit-de-l-ecrivain-a-puiser-dans-la-realite_6820147_3224.html",
+          "titre": "A son procès pour atteinte à la vie privée, Kamel Daoud défend le droit de l’écrivain « à puiser dans la réalité »",
+          "extrait": "L’auteur, couronné du prix Goncourt en 2024 pour son roman « Houris », est poursuivi par une jeune femme algérienne, Saâda Arbane, qui s’est reconnue dans le personnage principal et dénonce le pillage de sa vie. Le romancier comparaissait a..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/societe/police-justice/au-proces-de-kamel-daoud-la-question-du-pillage-de-lintime-sous-brume-geopolitique-20261209_OBLUJYXYMBAHBCN75JFUX3EIWE/", titre: 'Au procès de Kamel Daoud, la question du pillage de l’intime sous brume géopolitique', extrait: 'Accusé d’avoir volé l’histoire d’une Oranaise rescapée de la «décennie noire» pour écrire son roman «Houris», prix Goncourt 2024, l’écrivain franco-algérien s’est défendu ce mercredi 9 décembre devant la chambre de la presse du tribunal de ...' },
+          "url": "https://www.liberation.fr/societe/police-justice/au-proces-de-kamel-daoud-la-question-du-pillage-de-lintime-sous-brume-geopolitique-20261209_OBLUJYXYMBAHBCN75JFUX3EIWE/",
+          "titre": "Au procès de Kamel Daoud, la question du pillage de l’intime sous brume géopolitique",
+          "extrait": "Accusé d’avoir volé l’histoire d’une Oranaise rescapée de la «décennie noire» pour écrire son roman «Houris», prix Goncourt 2024, l’écrivain franco-algérien s’est défendu ce mercredi 9 décembre devant la chambre de la presse du tribunal de ..."
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/france/091226/affaire-kamel-daoud-au-tribunal-de-paris-la-bataille-des-recits", titre: 'Affaire Kamel Daoud: au tribunal de Paris, la bataille des récits', extrait: 'Une audience civile s’est tenue mercredi 9 décembre dans l’affaire qui oppose l’écrivain à Saâda Arbane, jeune femme algérienne, rescapée d’un attentat, qui accuse Kamel Daoud d’avoir volé son histoire pour son roman «Houris»"."' }
+          "url": "https://www.mediapart.fr/journal/france/091226/affaire-kamel-daoud-au-tribunal-de-paris-la-bataille-des-recits",
+          "titre": "Affaire Kamel Daoud: au tribunal de Paris, la bataille des récits",
+          "extrait": "Une audience civile s’est tenue mercredi 9 décembre dans l’affaire qui oppose l’écrivain à Saâda Arbane, jeune femme algérienne, rescapée d’un attentat, qui accuse Kamel Daoud d’avoir volé son histoire pour son roman «Houris»\".\""
+        }
       ]
     },
     {
@@ -244,6 +352,69 @@ window.SCOOP_DAYS['2026-12-10'] = {
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/sciences/l-annee-2027-sera-tres-probablement-la-plus-chaude-jamais-enregistree-selon-l-agence-meteorologique-britannique"
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Poutine : « Nous ne planifions pas une attaque en Europe », mais la Russie renforcera Kaliningrad",
+      "sujet": "Le président russe tient sa conférence de presse annuelle de fin d'année",
+      "text": "Lors de sa traditionnelle conférence de presse de fin d'année, un marathon télévisé, **Vladimir Poutine** a affirmé que la Russie ne planifiait pas d'attaque en Europe, tout en annonçant le renforcement de la présence militaire russe à **Kaliningrad**. Cette exclave russe, située entre la **Pologne** et la **Lituanie**, borde des pays de l'Otan, qui y ont mené ces derniers mois plusieurs exercices militaires.",
+      "why": "Révise ce qu'est une exclave (territoire séparé du reste du pays) et le contexte des tensions entre la Russie et l'Otan sur le flanc est de l'Europe.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-annonce-que-la-russie-va-renforcer-sa-presence-militaire-a-kaliningrad-un-territoire-russe-entre-la-pologne-et-la-lituanie_8323251.html"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261210-en-direct-ukraine-russie-conference-annuelle-vladimir-poutine-zelensky"
+        },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-guerre-en-ukraine-vladimir-poutine-tient-jeudi-sa-traditionnelle-grande-conference-de-fin-d-annee-suivez-les-dernieres-informations_6818765_3210.html"
+        }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Ginette Kolinka, rescapée d'Auschwitz et passeuse de mémoire, est morte à 101 ans",
+      "sujet": "Une grande figure du témoignage sur la Shoah s'est éteinte",
+      "text": "**Ginette Kolinka**, née le 4 février 1925 à Paris, est morte mercredi 9 décembre à l'âge de **101 ans**. Rescapée du camp nazi d'**Auschwitz-Birkenau**, elle avait consacré les dernières décennies de sa vie à témoigner de la **Shoah** et à lutter contre l'antisémitisme. Le monde politique et associatif salue une « infatigable passeuse de mémoire ».",
+      "why": "Révise le rôle des témoins dans la transmission de la mémoire de la Shoah et la notion de « passeur de mémoire », souvent employée dans les articles d'hommage.",
+      "sources": [
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261209-rescap%C3%A9e-d-auschwitz-et-passeuse-de-m%C3%A9moire-ginette-kolinka-est-morte-%C3%A0-101-ans"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/antisemitisme/elle-etait-la-conscience-d-un-siecle-apres-la-mort-de-ginette-kolinka-le-monde-politique-et-associatif-salue-une-infatigable-passeuse-de-memoire_8322405.html"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/sciences/histoire/une-grande-voix-de-la-memoire-de-la-shoah-seteint-pluie-dhommages-apres-la-mort-de-ginette-kolinka-20261210_XAWI35XOCRHXVFPIKYVFKYGHJE/"
+        }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Gaz : le prix de référence augmentera de 3,9 % en janvier",
+      "sujet": "La Commission de régulation de l'énergie annonce le nouveau prix repère",
+      "text": "Le **prix de référence du gaz** augmentera de **3,9 %** au 1er janvier, pour atteindre **214,37 euros le mégawattheure** TTC, annonce la **Commission de régulation de l'énergie** (CRE). Cela représente en moyenne environ **12 euros TTC** de plus sur la facture des quelque **6 millions de ménages** dont l'offre est indexée sur ce prix.",
+      "why": "Révise le rôle de la CRE, autorité qui calcule chaque mois ce prix repère, et la notion d'offre indexée, dont le tarif varie avec ce prix de référence.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/10/gaz-le-prix-de-reference-augmentera-de-3-9-en-janvier_6820300_3244.html"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/le-prix-de-reference-du-gaz-augmentera-de-3-9-en-janvier-une-hausse-de-plus-de-56-sur-un-an_8323161.html"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/economie/le-prix-de-reference-du-gaz-va-encore-augmenter-en-janvier-de-39-20261210_LYICQBCXOZAD5LLT3B6ILQ3I2Q/"
         }
       ]
     }
@@ -861,6 +1032,98 @@ window.SCOOP_DAYS['2026-12-10'] = {
             "Aucune invention"
           ]
         }
+      ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel territoire russe Vladimir Poutine veut-il mieux défendre ?",
+          "c": [
+            "Kaliningrad",
+            "La Crimée",
+            "La Tchétchénie",
+            "Mourmansk"
+          ],
+          "a": 0,
+          "x": "franceinfo, France 24 : la Russie va renforcer sa présence militaire à Kaliningrad."
+        },
+        {
+          "t": "qcm",
+          "q": "Entre quels deux pays se situe Kaliningrad ?",
+          "c": [
+            "La Pologne et la Lituanie",
+            "La Finlande et l'Estonie",
+            "La Lettonie et la Biélorussie",
+            "L'Allemagne et la Pologne"
+          ],
+          "a": 0,
+          "x": "franceinfo : l'exclave russe se trouve entre la Pologne et la Lituanie."
+        },
+        {
+          "t": "vf",
+          "q": "Vladimir Poutine a affirmé que la Russie planifiait une attaque en Europe.",
+          "a": false,
+          "x": "Le Monde, 20 Minutes : il affirme au contraire « Nous ne planifions pas une attaque en Europe »."
+        },
+        {
+          "t": "qcm",
+          "q": "À quel âge Ginette Kolinka est-elle morte ?",
+          "c": [
+            "101 ans",
+            "95 ans",
+            "89 ans",
+            "110 ans"
+          ],
+          "a": 0,
+          "x": "RFI, 20 Minutes : elle est morte à 101 ans, le 9 décembre."
+        },
+        {
+          "t": "input",
+          "q": "De quel camp nazi Ginette Kolinka était-elle rescapée ?",
+          "a": [
+            "Auschwitz",
+            "Auschwitz-Birkenau"
+          ],
+          "x": "RFI : rescapée d'Auschwitz, elle a témoigné de la Shoah."
+        },
+        {
+          "t": "qcm",
+          "q": "De combien le prix de référence du gaz augmentera-t-il en janvier ?",
+          "c": [
+            "3,9 %",
+            "39 %",
+            "0,39 %",
+            "12 %"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo : +3,9 %, soit 214,37 euros le MWh TTC."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Faits :\n\nLa Commission de régulation de l'énergie annonce que le prix de référence du gaz augmentera de 3,9 % au 1er janvier, à 214,37 euros le MWh TTC. Environ 6 millions de ménages ayant une offre indexée sont concernés, pour une hausse moyenne d'environ 12 euros TTC sur la facture.\n\n**Écris** un chapô de 2 phrases maximum.",
+          "model": "Le prix de référence du gaz va augmenter de 3,9 % au 1er janvier, à 214,37 euros le mégawattheure, annonce la CRE. Environ 6 millions de ménages à offre indexée verront leur facture grimper d'environ 12 euros en moyenne.",
+          "crit": [
+            "Deux phrases maximum",
+            "Le chiffre de 3,9 % et la date du 1er janvier figurent",
+            "Les ménages concernés (offre indexée) sont mentionnés",
+            "Aucune invention"
+          ]
+        }
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "at": "11:00",
+      "stories": [
+        10,
+        11,
+        12
       ]
     }
   ]
