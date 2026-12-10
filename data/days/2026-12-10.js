@@ -459,6 +459,81 @@ window.SCOOP_DAYS['2026-12-10'] = {
           "url": "https://www.lefigaro.fr/actualite-france/aujourd-hui-on-a-peur-de-deposer-nos-enfants-a-l-ecole-a-paris-un-animateur-periscolaire-suspendu-pour-soupcons-d-abus-sexuels-a-l-ecole-sarrette-20261210"
         }
       ]
+    },
+    {
+      "tag": "Société",
+      "title": "Sans-domicile : l'Insee en recense 343 000 en France, plus du double en treize ans",
+      "sujet": "Une étude de l'Insee chiffre les personnes sans domicile",
+      "text": "L'**Insee** publie une vaste enquête, la première depuis 15 ans : au moins **343 000 personnes** étaient sans domicile personnel au printemps 2025, qu'elles vivent à la rue ou en hébergement d'urgence. Leur nombre a **plus que doublé en treize ans**. Près d'un tiers sont des **mineurs**, et environ **40 000** vivent à la rue, selon 20 Minutes.",
+      "why": "Une enquête statistique donne un ordre de grandeur, pas un chiffre exact : précise toujours la source (ici l'Insee), la date de l'enquête et ce que le chiffre englobe (rue + hébergement d'urgence).",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/pauvrete/age-sexe-situation-familiale-qui-sont-les-343-000-personnes-sans-domicile-fixe-dans-l-hexagone_8323389.html"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261210-france-343000-personnes-sans-domicile-en-2025-dont-pr%C3%A8s-d-un-tiers-de-mineurs-selon-l-insee"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/economie/social/en-france-le-nombre-de-personnes-sans-domicile-a-plus-que-double-en-treize-ans-20261210_VBIKZWTJENHFZHPMJWTWARULG4/"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/societe/4269163-20261210-davantage-enfants-familles-immigres-nombre-personnes-domicile-double-france"
+        }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Le magazine Time désigne Dario Amodei, patron d'Anthropic, « personnalité de l'année »",
+      "sujet": "Un magazine américain distingue le patron d'une entreprise d'intelligence artificielle",
+      "text": "Le magazine américain **Time** a décerné jeudi son titre de « **personnalité de l'année** » à **Dario Amodei**, patron d'**Anthropic**. Son rédacteur en chef le présente comme l'« artisan » d'un « moment vertigineux », celui de la hausse rapide des capacités de l'**intelligence artificielle** en 2026. Radio-Canada précise qu'il fait partie des huit « architectes de l'IA » ainsi distingués.",
+      "why": "Les médias citent ici un jugement du magazine Time : attribue-le toujours (« selon Time ») au lieu de le présenter comme un fait.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/10/dario-amodei-patron-d-anthropic-nomme-personnalite-de-l-annee-par-le-magazine-time_6820343_3210.html"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261210-la-personnalit%C3%A9-de-l-ann%C3%A9e-est-le-patron-d-anthropic-dario-amodei"
+        },
+        {
+          "name": "Courrier international",
+          "url": "https://www.courrierinternational.com/une/une-du-jour-dario-amodei-patron-d-anthropic-designe-personnalite-de-l-annee-par-le-magazine-time_294465"
+        },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2306346/dario-amodei-anthropic-personnalite-annee-time-magazine"
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Nobel de la paix : Navi Pillay dénonce à Oslo les attaques contre la justice internationale",
+      "sujet": "La juriste sud-africaine reçoit son prix Nobel de la paix",
+      "text": "La juriste sud-africaine **Navi Pillay**, 85 ans, a reçu jeudi à **Oslo** le **prix Nobel de la paix 2026**. Ancienne haute-commissaire de l'ONU aux droits de l'homme et ancienne juge à la **Cour pénale internationale** (CPI), elle a dénoncé des attaques « honteuses » contre la justice internationale : les sanctions américaines et les mandats d'arrêt émis par la Russie contre des responsables de la CPI. Elle a aussi dit que la fin de l'apartheid lui avait appris que le changement était possible.",
+      "why": "Quand tu cites un discours, utilise les guillemets pour les mots exacts (« honteuses ») et rapporte le reste au style indirect, en nommant qui est visé.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/10/la-prix-nobel-de-la-paix-navanethem-pillay-fustige-les-attaques-honteuses-des-grandes-puissances-contre-la-justice-internationale_6820334_3210.html"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/monde/20261210-nobel-de-la-paix-navi-pillay-d%C3%A9nonce-les-attaques-honteuses-des-grandes-puissances-contre-la-cpi"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-navi-pillay-nobel-peace-prize"
+        }
+      ]
     }
   ],
   "shorts": [
@@ -1220,6 +1295,73 @@ window.SCOOP_DAYS['2026-12-10'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Combien de personnes sans domicile l'Insee recense-t-il en France au printemps 2025 (au moins) ?",
+          "c": [
+            "343 000",
+            "34 300",
+            "3 430 000",
+            "143 000"
+          ],
+          "a": 0,
+          "x": "franceinfo, RFI, Libération : au moins 343 000 personnes."
+        },
+        {
+          "t": "vf",
+          "q": "Selon Libération, le nombre de personnes sans domicile a plus que doublé en treize ans.",
+          "a": true,
+          "x": "Libération, 20 Minutes : le nombre a doublé."
+        },
+        {
+          "t": "qcm",
+          "q": "Quel magazine a désigné Dario Amodei « personnalité de l'année » ?",
+          "c": [
+            "Time",
+            "Forbes",
+            "The Economist",
+            "Newsweek"
+          ],
+          "a": 0,
+          "x": "Le Monde, France 24, Courrier international : le magazine Time."
+        },
+        {
+          "t": "qcm",
+          "q": "Dans quelle ville Navi Pillay a-t-elle reçu son prix Nobel de la paix ?",
+          "c": [
+            "Oslo",
+            "Stockholm",
+            "Genève",
+            "La Haye"
+          ],
+          "a": 0,
+          "x": "RFI : en recevant son prix jeudi à Oslo."
+        },
+        {
+          "t": "vf",
+          "q": "Navi Pillay a critiqué les sanctions américaines contre des responsables de la Cour pénale internationale.",
+          "a": true,
+          "x": "RFI, The New York Times : sanctions américaines et mandats d'arrêt russes."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Faits :\n\nL'Insee a publié jeudi une enquête, la première depuis 15 ans : au moins 343 000 personnes étaient sans domicile personnel en France au printemps 2025, rue et hébergement d'urgence compris. Leur nombre a plus que doublé en treize ans. Près d'un tiers sont des mineurs.\n\n**Écris** un chapô de 2 phrases maximum.",
+          "model": "L'Insee a recensé au moins 343 000 personnes sans domicile personnel en France au printemps 2025, dans la rue ou en hébergement d'urgence, soit plus du double qu'il y a treize ans. Près d'un tiers sont des mineurs.",
+          "crit": [
+            "Deux phrases maximum",
+            "Le chiffre de 343 000 et l'Insee figurent",
+            "Le doublement en treize ans apparaît",
+            "Aucune invention"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1236,6 +1378,14 @@ window.SCOOP_DAYS['2026-12-10'] = {
       "stories": [
         13,
         14
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        15,
+        16,
+        17
       ]
     }
   ]
