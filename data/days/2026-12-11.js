@@ -337,11 +337,51 @@ window.SCOOP_DAYS['2026-12-11'] = {
           "name": "franceinfo",
           "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/cinq-personnes-sont-mortes-dans-une-frappe-russe-sur-un-taxi-collectif-dans-le-sud-de-l-ukraine_8325111.html#xtor=RSS-3-[lestitres]", titre: 'Cinq personnes sont mortes dans une frappe russe sur un taxi collectif dans le sud de l\'Ukraine', extrait: '"Les Russes ont délibérément et cyniquement visé des transports en commun en pleine journée", a dénoncé le gouverneur de la région.' }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Ukraine : deux frappes russes sur des transports publics font au moins 25 morts à Zaporijia",
+      "sujet": "Deux frappes russes meurtrières dans le sud-est de l'Ukraine, au lendemain de la conférence de presse de Poutine",
+      "text": "Au moins **25 civils** ont été tués vendredi 11 décembre à **Zaporijia** (sud-est de l'Ukraine) dans **deux frappes russes** sur des transports publics, selon *RFI* et *France 24*. La frappe sur un **bus municipal** a fait au moins **20 morts** et **onze blessés**, selon *franceinfo* et *Le Monde* ; celle sur un **taxi collectif** a fait cinq morts. Le gouverneur de la région a dénoncé « une frappe cruelle, purement terroriste, contre la population civile ».",
+      "why": "Le bilan de **25 morts** cumule les deux frappes : un bus municipal (au moins 20 morts) et un taxi collectif (5 morts). Les médias parlent de civils visés dans des transports publics.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-a-zaporijia-une-frappe-russe-contre-un-autobus-fait-vingt-morts_6818765_3210.html", titre: 'EN DIRECT, guerre en Ukraine : à Zaporijia, une frappe russe contre un autobus fait au moins 20 morts', extrait: 'L’attaque a aussi fait onze blessés. Des images diffusées sur les réseaux sociaux montrent un autobus municipal lourdement endommagé, immobilisé sur un pont équipé de filets de protection antidrones. Dans cette ville du sud-est de l’Ukraine...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-20-morts-dans-une-frappe-russe-sur-un-bus-dans-le-sud-de-l-ukraine_8325324.html#xtor=RSS-3-[lestitres]", titre: 'Une frappe russe sur un bus dans le sud de l\'Ukraine fait moins 20 morts, 5 personnes tués dans une attaque contre un taxi collectif', extrait: 'Le gouverneur de la région de Zaporijjia a dénoncé "une frappe cruelle, purement terroriste, contre la population civile" après l\'attaque qui a visé un bus municipal, et a aussi fait onze blessés.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-en-ukraine-deux-frappes-russes-meurtri%C3%A8res-visent-des-transports-publics", titre: 'En Ukraine, deux frappes russes meurtrières visent des transports publics', extrait: 'Au moins 25 personnes ont été tuées à Zaporijjia dans deux frappes russes ayant touché des transports publics. Ces attaques figurent parmi les plus meurtrières enregistrées récemment en Ukraine et ont fait de nombreux blessés. Les précision...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261211-ukraine-une-frappe-russe-%C3%A0-zaporijjia-fait-plus-d-une-vingtaine-de-morts", titre: 'Ukraine: une frappe russe à Zaporijjia fait plus d\'une vingtaine de morts', extrait: 'Au moins 25 civils ont été tués vendredi 11 décembre dans deux frappes russes sur des transports publics à Zaporijjia, dans le sud de l\'Ukraine, tandis qu\'à Kiev, quatre militaires dont trois hauts gradés ont péri dans une « attaque terrori...' }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis et un an d'inéligibilité",
+      "sujet": "Un élu LFI sanctionné pour la divulgation de documents privés volés à un chef d'entreprise",
+      "text": "Le député **La France insoumise** de Marseille **Sébastien Delogu** a été condamné vendredi 11 décembre par le **tribunal correctionnel de Marseille** à **deux ans de prison avec sursis** et **un an d'inéligibilité**, sans exécution immédiate. Il était poursuivi pour avoir **divulgué des documents privés** sur un chef d'entreprise, dérobés lors d'un conflit social. Selon *Le Monde*, le tribunal estime qu'il a « **trahi** » sa fonction de parlementaire.",
+      "why": "Une peine d'inéligibilité **sans exécution immédiate** (ou provisoire) ne s'applique pas tout de suite : elle ne prend effet qu'une fois la condamnation devenue définitive, notamment après un éventuel appel.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/11/le-depute-lfi-sebastien-delogu-condamne-pour-avoir-divulgue-des-documents-prives-derobes-a-un-chef-d-entreprise_6820716_823448.html", titre: 'Le député LFI Sébastien Delogu condamné pour avoir divulgué des documents privés dérobés à un chef d’entreprise', extrait: 'Deux ans de prison avec sursis et un an d’inéligibilité sans exécution immédiate ont été prononcés contre l’élu « insoumis ». Le tribunal correctionnel de Marseille estime qu’il a « trahi » sa fonction de parlementaire.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/justice-proces/le-depute-lfi-sebastien-delogu-condamne-a-deux-ans-de-prison-avec-sursis-et-une-ineligibilite-d-un-an-sans-execution-immediate_8325264.html#xtor=RSS-3-[lestitres]", titre: 'Le député La France insoumise Sébastien Delogu condamné à deux ans de prison avec sursis et une inéligibilité d\'un an sans exécution immédiate', extrait: 'L\'élu de Marseille était accusé d\'avoir divulgué des documents privés sur un chef d\'entreprise, qui avaient été volés lors d\'un conflit social. Il "s\'est montré indigne, a sali sa fonction" de parlementaire, avait fustigé la procureure lors...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/marseille/marseille-le-depute-lfi-sebastien-delogu-condamne-a-un-an-d-ineligibilite-20261211", titre: 'Marseille : le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis et un an d’inéligibilité', extrait: 'Le député des quartiers nord de Marseille était poursuivi pour avoir divulgué des documents privés, dérobés à un chef d’entreprise lors d’un conflit social. Une peine d’inéligibilité d’un an sans exécution provisoire a été prononcée à son e...' }
+      ]
     }
   ],
   "updates": [
     { "at": "11:00", "stories": [10, 11] },
-    { "at": "14:00", "stories": [12, 13, 14] }
+    { "at": "14:00", "stories": [12, 13, 14] },
+    { "at": "18:00", "stories": [15, 16] }
   ],
   "shorts": [
     {
@@ -1178,6 +1218,108 @@ window.SCOOP_DAYS['2026-12-11'] = {
             "Les deux motions de censure rejetées apparaissent",
             "Sébastien Lecornu est nommé",
             "Le second 49.3 apparaît"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Combien de civils ont été tués à Zaporijia dans les deux frappes russes sur des transports publics ?",
+          "c": [
+            "Au moins 25",
+            "Au moins 5",
+            "Au moins 100",
+            "Au moins 12"
+          ],
+          "a": 0,
+          "x": "RFI et France 24 : au moins 25 civils tués dans deux frappes.",
+          "qv": [
+            "Quel bilan RFI donne-t-il des deux frappes russes sur Zaporijia vendredi ?",
+            "Combien de personnes sont mortes dans les deux frappes visant des transports publics à Zaporijia ?",
+            "Quel est le bilan cumulé des frappes russes de vendredi 11 décembre à Zaporijia ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quels transports publics ont été visés par les frappes russes à Zaporijia ?",
+          "c": [
+            "Un bus municipal et un taxi collectif",
+            "Un train et un métro",
+            "Deux avions",
+            "Un tramway et un ferry"
+          ],
+          "a": 0,
+          "x": "franceinfo et France 24 : un bus municipal et un taxi collectif.",
+          "qv": [
+            "Quelles cibles les deux frappes de Zaporijia ont-elles touchées ?",
+            "Quels véhicules ont été frappés vendredi à Zaporijia ?",
+            "Sur quels transports en commun les frappes russes de Zaporijia ont-elles porté ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Le tribunal correctionnel de Marseille a condamné Sébastien Delogu à deux ans de prison avec sursis.",
+          "a": true,
+          "x": "Le Monde, franceinfo et Le Figaro : deux ans de prison avec sursis.",
+          "vv": [
+            {
+              "q": "Sébastien Delogu a été condamné à deux ans de prison ferme.",
+              "a": false,
+              "x": "La peine est de deux ans avec sursis."
+            },
+            {
+              "q": "Sébastien Delogu a été condamné à dix ans d'inéligibilité.",
+              "a": false,
+              "x": "L'inéligibilité prononcée est d'un an."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle durée d'inéligibilité a été prononcée contre Sébastien Delogu ?",
+          "c": [
+            "Un an",
+            "Cinq ans",
+            "Six mois",
+            "Dix ans"
+          ],
+          "a": 0,
+          "x": "Le Monde et franceinfo : un an d'inéligibilité, sans exécution immédiate.",
+          "qv": [
+            "Pendant combien de temps le député LFI est-il déclaré inéligible ?",
+            "Quelle peine d'inéligibilité vise Sébastien Delogu ?",
+            "Combien d'années d'inéligibilité le tribunal a-t-il prononcées contre le député de Marseille ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Dans quelle ville le tribunal correctionnel a-t-il condamné Sébastien Delogu ?",
+          "a": [
+            "Marseille"
+          ],
+          "x": "Le Monde et Le Figaro : le tribunal correctionnel de Marseille.",
+          "qv": [
+            "Quel tribunal correctionnel a rendu le jugement contre Sébastien Delogu : celui de quelle ville ?",
+            "Dans quelle ville siège le tribunal qui a condamné le député LFI ?",
+            "De quelle ville le député Sébastien Delogu est-il élu et jugé ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🎯 Attaque",
+          "src": "Dépêche :\n\nAu moins 25 civils ont été tués vendredi à Zaporijia, dans le sud-est de l'Ukraine, dans deux frappes russes : l'une sur un bus municipal (au moins 20 morts), l'autre sur un taxi collectif (cinq morts). Le gouverneur régional a dénoncé « une frappe purement terroriste contre la population civile ».\n\n**Rédige** une attaque de 200 signes maximum.",
+          "max": 200,
+          "model": "Au moins 25 civils ont été tués vendredi à Zaporijia dans deux frappes russes : l'une a visé un bus municipal, l'autre un taxi collectif, selon les autorités ukrainiennes.",
+          "crit": [
+            "200 signes maximum",
+            "Zaporijia est nommée",
+            "Le bilan d'au moins 25 morts apparaît",
+            "Le bus et le taxi collectif apparaissent"
           ]
         }
       ]
