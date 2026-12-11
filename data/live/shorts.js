@@ -1,14 +1,22 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-10T08:04:20.787Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-11T02:20:07.250Z' }, /*DATA*/{
  "date": "2026-12-10",
  "videos": [
   {
    "id": "GPySVbqjNLI",
    "source": "franceinfo",
    "title": "Budget : le RN ne votera pas de motion de censure",
-   "published": "2026-12-09T18:14:02+00:00",
+   "published": null,
    "story": 0,
    "curated": true
+  },
+  {
+   "id": "9PyK-62xCNI",
+   "source": "Le Parisien",
+   "title": "Des messages antisémites sur les comptes Facebook de Mélenchon",
+   "published": "2026-12-10T10:15:56+00:00",
+   "story": 1,
+   "curated": false
   },
   {
    "id": "wDQTrTeVpVY",
@@ -19,18 +27,18 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-10T08:04:20.787Z' }, /*DAT
    "curated": true
   },
   {
-   "id": "rDNscB31FDY",
+   "id": "7ZhRP-cOISA",
    "source": "euronews",
-   "title": "Un PDG lié à Megaspeed inculpé pour détournement de puces Nvidia vers la Chine",
-   "published": "2026-12-09T07:52:48+00:00",
-   "story": 4,
+   "title": "Colombie : après l'attaque au drone contre le président, les autorités accusent la guérilla des FARC",
+   "published": "2026-12-10T18:20:03+00:00",
+   "story": 6,
    "curated": false
   },
   {
    "id": "Zusv1boEkXg",
    "source": "France 24",
-   "title": "Le Liban rouvre des routes bloquées par les partisans du Hezbollah •",
-   "published": "2026-12-09T12:33:26+00:00",
+   "title": "Le Liban rouvre des routes bloquées par les partisans du Hezbollah",
+   "published": null,
    "story": 7,
    "curated": true
   },
@@ -43,282 +51,274 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-10T08:04:20.787Z' }, /*DAT
    "curated": true
   },
   {
-   "id": "IP3xpQ3MP7c",
-   "source": "franceinfo",
-   "title": "Quelles recherches ont marqué l'année 2026 ?",
-   "published": "2026-12-10T08:01:35+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "yzOZ5Xeffcg",
-   "source": "Le Figaro",
-   "title": "Au moins 20 tonnes de plastique par minute entrent dans l'océan",
-   "published": "2026-12-10T07:51:59+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "bLxTXp6NzuM",
-   "source": "euronews",
-   "title": "Royaume-Uni: nouveau plan national contre les cyberattaques liées à l'IA et à l'Iran",
-   "published": "2026-12-10T07:49:48+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "L8cuaXZTxp8",
-   "source": "franceinfo",
-   "title": "Calais, deux salariés jugés pour harc*lement",
-   "published": "2026-12-10T07:21:47+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "CRGR6zrHVF0",
-   "source": "Brut",
-   "title": "Aux États-Unis, elle croise un puma sur le chemin de l’école sans s’en rendre compte.",
-   "published": "2026-12-10T07:01:32+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "GLzW0GBij38",
-   "source": "France Inter",
-   "title": "Ginette Kolinka : \"À Auschwitz, cette robe m'a sauvé la vie\"",
-   "published": "2026-12-10T06:48:45+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "oUHh-gTOXbM",
-   "source": "euronews",
-   "title": "L'UE accentue la pression sur les pays réticents à reprendre leurs migrants",
-   "published": "2026-12-10T06:44:08+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "o1cEjlU5nbU",
+   "id": "Jmydb1-61VI",
    "source": "TV5MONDE Info",
-   "title": "Environnement : Non, le lac Tchad ne disparaît pas !",
-   "published": "2026-12-10T06:00:31+00:00",
-   "story": null,
+   "title": "Russie : la conférence de presse XXL de Vladimir Poutine",
+   "published": "2026-12-10T16:57:21+00:00",
+   "story": 10,
    "curated": false
   },
   {
-   "id": "vgNGMIT3XDQ",
+   "id": "SsUwKiQHJdU",
    "source": "France Inter",
-   "title": "Le programme économique de David Lisnard convainc-t-il Roland Lescure ?",
-   "published": "2026-12-10T06:00:06+00:00",
-   "story": null,
+   "title": "Haïm Korsia : \"Il n’y aura jamais du silence autour de Ginette Kolinka.\"",
+   "published": "2026-12-10T21:00:03+00:00",
+   "story": 11,
    "curated": false
   },
   {
-   "id": "3d_eNXgmVsI",
+   "id": "gJY7CPztOd0",
    "source": "franceinfo",
-   "title": "La Kuma Academy à Taïwan",
-   "published": "2026-12-10T05:00:59+00:00",
-   "story": null,
+   "title": "Comment j'ai pu poser mes questions à Poutine",
+   "published": "2026-12-10T20:17:27+00:00",
+   "story": 13,
    "curated": false
   },
   {
-   "id": "Llqk22M8wLU",
+   "id": "mZwpPtu1528",
    "source": "TF1 INFO",
-   "title": "Charente-Maritime : cette ville n’a plus de feux tricolores !",
-   "published": "2026-12-10T05:00:41+00:00",
+   "title": "EXCLUSIF : \"Je n'arrivais pas à m'arrêter de trembler\" : l'alpiniste miraculé témoigne",
+   "published": "2026-12-10T22:19:00+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "jIVeNP0Haz4",
-   "source": "franceinfo",
-   "title": "10 000 $ cachés dans des sacs-poubelle",
-   "published": "2026-12-09T22:00:44+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "tXHaEu8K8FI",
+   "id": "IZaDIqltn5Y",
    "source": "France Inter",
-   "title": "Sylvie Vartan raconte son départ déchirant de Bulgarie",
-   "published": "2026-12-09T21:00:20+00:00",
+   "title": "Préférence nationale : le RN veut passer par l'article 11 pour changer la Constitution",
+   "published": "2026-12-10T22:00:28+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "JyjUEDykw6E",
-   "source": "Le Parisien",
-   "title": "Orelsan entre sur scène survolté à l’Accor Arena",
-   "published": "2026-12-09T20:44:18+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "08-OoLUyBOs",
-   "source": "France Inter",
-   "title": "Le passé d'ouvrier de Bernard Lavilliers",
-   "published": "2026-12-09T20:30:23+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "aJZa5MTenHo",
-   "source": "franceinfo",
-   "title": "Tentative d'évasion d'un chef de gang, dans une clinique en Bolivie",
-   "published": "2026-12-09T20:01:53+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "6MAGVl1gh8w",
-   "source": "AFP",
-   "title": "Bangkok : Pokémon ouvre sa plus grande boutique hors du Japon",
-   "published": "2026-12-09T20:01:10+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "wzW7COUuS84",
-   "source": "TF1 INFO",
-   "title": "Les zones d’ombre autour de la m*rt de Margaux Tinel",
-   "published": "2026-12-09T20:00:40+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "3-xjSUgbD-Y",
-   "source": "France Inter",
-   "title": "Les influenceurs cathos sont-ils sous influence ?",
-   "published": "2026-12-09T20:00:34+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "qFldPayvkQ4",
-   "source": "franceinfo",
-   "title": "La robe de Lady Diana vendue",
-   "published": "2026-12-09T19:41:32+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "YjtYVvTit9w",
-   "source": "TF1 INFO",
-   "title": "Argenteuil : un ascenseur chute de 19 étages, deux techniciens entre la vie et la mort",
-   "published": "2026-12-09T19:36:58+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "zqtuKEWKqhM",
-   "source": "Le Parisien",
-   "title": "Le passe Navigo annuel franchit la barre des 1000 euros",
-   "published": "2026-12-09T19:27:59+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "d01LjJUNrgE",
+   "id": "9qmxGLyBwRw",
    "source": "Brut",
-   "title": "Où est passé l'ancien dictateur Bacher Al-Assad ? Canelle récap dans le 20h.",
-   "published": "2026-12-09T19:16:45+00:00",
+   "title": "Des lumières de Noël réalisées à partir de dessins d’enfants dans les rues de Prague.",
+   "published": "2026-12-10T21:32:21+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "JMj83SXJcRY",
-   "source": "euronews",
-   "title": "La Belgique bloque la construction d'un nouveau centre de données de Google",
-   "published": "2026-12-09T19:12:01+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "IllGtrU0Vog",
-   "source": "Libération",
-   "title": "Immigration : la droite rattrape l'extrême droite ?",
-   "published": "2026-12-09T19:06:25+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "LBBEEJ8gp9E",
-   "source": "TF1 INFO",
-   "title": "Aéroport de Roissy : quand les secours doivent gérer une situation urgente sur le tarmac !",
-   "published": "2026-12-09T19:00:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "BcUyOYpmrak",
+   "id": "ZJYVj26f5V0",
    "source": "France Inter",
-   "title": "Les plus gros ratages d'Adèle Exarchopoulos",
-   "published": "2026-12-09T19:00:36+00:00",
+   "title": "Léa Issert et ses débuts en église",
+   "published": "2026-12-10T21:30:00+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "s2RkJjVs6oQ",
-   "source": "TV5MONDE Info",
-   "title": "Gangs en Haïti, ces civils comme boucliers humains",
-   "published": "2026-12-09T19:00:07+00:00",
+   "id": "id9laRjpAtA",
+   "source": "franceinfo",
+   "title": "Stop au pipi de chien",
+   "published": "2026-12-10T21:00:57+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "Vr1wuMdtuLE",
+   "id": "sxZsiCnZ214",
+   "source": "Le Parisien",
+   "title": "Javier Milei, la source d'inspiration de Lisnard",
+   "published": "2026-12-10T20:45:34+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "h2wX1sHFIzg",
+   "source": "France Inter",
+   "title": "Jwles : “Pour moi, le hip-hop c'est être soi-même”",
+   "published": "2026-12-10T20:30:06+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "-3oovAiBZ4c",
+   "source": "France Inter",
+   "title": "IA ou pas IA dans la musique ? Réponse de Yamê et Phazz",
+   "published": "2026-12-10T20:00:09+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "2lkttbwmK6A",
+   "source": "France Inter",
+   "title": "Littérature jeunesse pour lutter contre les stéréotypes racistes ?",
+   "published": "2026-12-10T19:30:19+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "xNW0fpCzXf8",
    "source": "Brut",
-   "title": "Le sexe “brutal” serait de plus en plus banalisé chez les 20-30 ans, mais pas toujours consenti.",
-   "published": "2026-12-09T18:31:39+00:00",
+   "title": "De nombreuses villes françaises dénoncent des vols et des dégradations de leurs décorations de Noël.",
+   "published": "2026-12-10T19:25:57+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "z1MG5PR0ZT8",
-   "source": "France Inter",
-   "title": "Baisse du budget des campagnes de prévention : \"On est à côté de la plaque\"",
-   "published": "2026-12-09T18:15:37+00:00",
+   "id": "5CnTNtLLmXs",
+   "source": "franceinfo",
+   "title": "Des distributions de cadeaux pour les plus pauvres",
+   "published": "2026-12-10T19:01:24+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "By4LDIwnfXo",
-   "source": "euronews",
-   "title": "Arabie saoudite : une frappe des Houthis sur la Kingdom Tower de Riyad fait 13 blessés",
-   "published": "2026-12-09T18:04:38+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "9umUVyFSClQ",
+   "id": "OHWiboB6qBU",
    "source": "TF1 INFO",
-   "title": "Gironde : 19 chevaux évacués en urgence d'un refuge associatif accusé de maltraitance",
-   "published": "2026-12-09T17:50:14+00:00",
+   "title": "La mise en garde bluffante de notre journaliste sur les dangers des deepfakes",
+   "published": "2026-12-10T19:00:50+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "m_Nf_jgCNcI",
+   "id": "6CX3IJ6ViEY",
    "source": "France 24",
-   "title": "Afrique : Le continent concentre 95% des décès liés au paludisme",
-   "published": "2026-12-09T17:48:26+00:00",
-   "story": null,
-   "curated": true
-  },
-  {
-   "id": "A6ew8y8z1mA",
-   "source": "Le Figaro",
-   "title": "Emmanuel Macron a annoncé la construction de 8 réacteurs nucléaires supplémentaires",
-   "published": "2026-12-09T17:48:10+00:00",
+   "title": "Dangote annonce 68 milliards de dollars d'investissement en Afrique d'ici 2030",
+   "published": "2026-12-10T18:44:55+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "XMKmqR87-Ug",
+   "id": "T24dMllcOY8",
+   "source": "euronews",
+   "title": "Kosovo : la vice-Première ministre plaide pour l’UE et la reconnaissance mutuelle avec la Serbie",
+   "published": "2026-12-10T18:34:58+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Hxyxw6jTDic",
+   "source": "TF1 INFO",
+   "title": "Entraînements du Rafale : dans le Finistère, ces riverains sont à bout à cause des nuisances sonores",
+   "published": "2026-12-10T18:10:47+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "wMNGIY1ZELA",
+   "source": "franceinfo",
+   "title": "Une développeuse transforme les corvées en missions GTA",
+   "published": "2026-12-10T18:00:45+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "NBC19XGrgeo",
    "source": "Brut",
-   "title": "En Italie, les enfants pourraient recevoir 100 € chaque année sur leur compte en banque.",
-   "published": "2026-12-09T17:46:54+00:00",
+   "title": "Un violeur écrit une lettre à son ancienne victime",
+   "published": "2026-12-10T17:31:49+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "WN0u7zkn5Jo",
+   "source": "France Inter",
+   "title": "Les arbres choisis par les chimpanzés pour leurs nids sont antimoustiques",
+   "published": "2026-12-10T17:30:10+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ibz_-Bjx1Dw",
+   "source": "RFI",
+   "title": "Foot : pourquoi la Ligue 1 française rapporte moins que les autres championnats européens ? #foot",
+   "published": "2026-12-10T17:30:01+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "BviDg8M6_cs",
+   "source": "Le Monde",
+   "title": "A Gaza, les intempéries dont les répercutions continuent de faire des victimes",
+   "published": "2026-12-10T17:25:40+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "--iS8pmkYwE",
+   "source": "HugoDécrypte",
+   "title": "Le compte TikTok de V2 à l’origine du 17/10 vient d’être bloqué après un signalement de la police",
+   "published": "2026-12-10T17:07:27+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "FRWzgpSr_v8",
+   "source": "AFP",
+   "title": "Etienne Jarrier, chef d'orchestre des luttes sociales",
+   "published": "2026-12-10T17:02:18+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "RdQMJ1G-3OI",
+   "source": "franceinfo",
+   "title": "Un ado t*é par balles à Saint-Nazaire",
+   "published": "2026-12-10T17:01:13+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "qAJ7Sr6rGV8",
+   "source": "France Inter",
+   "title": "Etienne Daho : \"J’aime l’idée qu’on peut recommencer, qu’on peut rénover sa vie\"",
+   "published": "2026-12-10T17:00:12+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "KfUroWs0T0M",
+   "source": "Libération",
+   "title": "Le Relay de Gare de Lyon bloqué en musique",
+   "published": "2026-12-10T16:59:39+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Bfsqxxmpow8",
+   "source": "franceinfo",
+   "title": "Piratages, faut-il ouvrir deux comptes bancaires ?",
+   "published": "2026-12-10T16:56:19+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "uRGemZqzvqI",
+   "source": "Brut",
+   "title": "10 000 $ cachés dans l'un de ces 1000 sacs-poubelle.",
+   "published": "2026-12-10T16:46:52+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Szs5IjUxbAM",
+   "source": "France Inter",
+   "title": "Suppression de l'abattement fiscal des retraités : \"une erreur\" de dépôt de l'amendement",
+   "published": "2026-12-10T16:45:22+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "0GfCcPv3DJs",
+   "source": "France 24",
+   "title": "800 kilomètres à pied pour dire stop au racisme",
+   "published": "2026-12-10T16:30:04+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "iVCWryYR5FA",
+   "source": "euronews",
+   "title": "La Bulgarie et le Danemark bloquent le nouveau paquet de sanctions de l'UE contre la Russie",
+   "published": "2026-12-10T16:21:57+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "oIupPqzEOzo",
+   "source": "TF1 INFO",
+   "title": "Incendie en Isère : qui en veut à ce restaurant de viande ?",
+   "published": "2026-12-10T16:07:52+00:00",
    "story": null,
    "curated": false
   }
