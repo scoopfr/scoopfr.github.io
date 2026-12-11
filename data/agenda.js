@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2026-12-10T09:10:00+01:00",
-  "from": "2026-12-10",
-  "to": "2026-12-17",
+  "updated": "2026-12-11T08:50:00+01:00",
+  "from": "2026-12-11",
+  "to": "2026-12-18",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -25,7 +25,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "bdx-2026-marche-noel",
         "date": "2026-11-30",
-        "fin": "2026-12-17",
+        "fin": "2026-12-18",
         "heure": "11:00",
         "titre": "Marché de Noël",
         "lieu": "Place des Quinconces (tous les jours, 11 h - 21 h, jusqu'au 27 décembre)",
@@ -38,17 +38,17 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "bdx-2026-12-10-gilets-jaunes",
-        "date": "2026-12-10",
-        "heure": "12:00",
-        "titre": "Rassemblement des gilets jaunes",
-        "lieu": "Place de la Victoire",
-        "type": "manifestation",
-        "note": "Annonce relayée par une seule plateforme d'agenda militant : à confirmer.",
+        "id": "bdx-2026-12-11-mccandless",
+        "date": "2026-12-11",
+        "heure": "18:00",
+        "titre": "Conférence de David McCandless (Information is Beautiful), semaine des droits numériques de Bordeaux Métropole",
+        "lieu": "Le Garage Moderne",
+        "type": "conference",
+        "note": "Semaine de rencontres et de débats sur les droits numériques du 7 au 12 décembre.",
         "sources": [
           {
-            "name": "Oazis (Mobilisation gilets jaunes)",
-            "url": "https://oazis.app/en/event/manifestation-jeudi-10-decembre-2026-a-bordeaux-gilets"
+            "name": "French Tech Bordeaux",
+            "url": "https://www.frenchtechbordeaux.com/nos-actualites/droits-numeriques-bordeaux-metropole-organise-une-semaine-de-rencontres-et-de-debats-du-7-au-12-decembre-2026"
           }
         ]
       },
@@ -70,40 +70,23 @@ window.SCOOP_AGENDA = {
             "url": "https://www.bordeaux.fr/les-seances-du-conseil-municipal"
           }
         ]
-      }
-    ],
-    "Paris": [
+      },
       {
-        "id": "par-2026-12-10-assos",
-        "date": "2026-12-10",
-        "heure": "19:00",
-        "titre": "Assemblée des salariés du secteur associatif face à l'austérité",
-        "lieu": "Bourse du travail, 3 rue du Château-d'Eau (10e)",
+        "id": "bdx-2026-12-17-ia-meriadeck",
+        "date": "2026-12-17",
+        "heure": "14:00",
+        "titre": "Discussion « Les Illectroniques anonymes » sur l'intelligence artificielle",
+        "lieu": "Bibliothèque Mériadeck",
         "type": "conference",
         "sources": [
           {
-            "name": "Paris Évous",
-            "url": "https://paris.evous.fr/citoyen/manifestations/"
+            "name": "Oazis (agenda Bordeaux)",
+            "url": "https://oazis.app/en/whats-on/bordeaux/december-2026"
           }
         ]
-      },
-      {
-        "id": "par-2026-12-10-cgt-senat",
-        "date": "2026-12-10",
-        "titre": "Action de la CGT au Sénat pour la nationalisation d'ArcelorMittal",
-        "lieu": "Sénat, jardin du Luxembourg (horaire et lieu précis non annoncés)",
-        "type": "manifestation",
-        "sources": [
-          {
-            "name": "Paris Évous",
-            "url": "https://paris.evous.fr/citoyen/manifestations/"
-          },
-          {
-            "name": "Actu Alt Plus",
-            "url": "https://www.actu-alt-plus.com/idees-solutions/manifestation-a-venir-en-france-dates-decembre-2026/45976/"
-          }
-        ]
-      },
+      }
+    ],
+    "Paris": [
       {
         "id": "par-2026-12-12-cnews",
         "date": "2026-12-12",
@@ -128,6 +111,10 @@ window.SCOOP_AGENDA = {
           {
             "name": "Actu Alt Plus",
             "url": "https://www.actu-alt-plus.com/idees-solutions/itineraire-manif-paris-ou-trouver-parcours/45971/"
+          },
+          {
+            "name": "Ma vigilance (agenda des grèves)",
+            "url": "https://mavigilance.fr/agenda/"
           }
         ]
       },
@@ -142,6 +129,47 @@ window.SCOOP_AGENDA = {
           {
             "name": "Ligue de football professionnel",
             "url": "https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
+          }
+        ]
+      },
+      {
+        "id": "par-2026-12-13-greve-ligne-l",
+        "date": "2026-12-13",
+        "titre": "Appel à la grève des cheminots sur la ligne L du Transilien",
+        "lieu": "Ligne L (Saint-Lazare, Versailles, Cergy)",
+        "type": "greve",
+        "note": "Horaires et ampleur des perturbations non précisés.",
+        "sources": [
+          {
+            "name": "Ma vigilance (agenda des grèves)",
+            "url": "https://mavigilance.fr/agenda/"
+          }
+        ]
+      },
+      {
+        "id": "par-2026-12-14-iboda-aphp",
+        "date": "2026-12-14",
+        "titre": "Action unitaire des infirmiers de bloc opératoire de l'AP-HP",
+        "lieu": "Lieu pas encore confirmé",
+        "type": "manifestation",
+        "sources": [
+          {
+            "name": "Ma vigilance (agenda des grèves)",
+            "url": "https://mavigilance.fr/agenda/"
+          }
+        ]
+      },
+      {
+        "id": "par-2026-12-15-greve-dasco",
+        "date": "2026-12-15",
+        "titre": "Grève des agents de la DASCO (affaires scolaires) le jour de l'ouverture du Conseil de Paris",
+        "lieu": "Lieu pas encore confirmé",
+        "type": "greve",
+        "note": "Appel du SUPAP-FSU, selon Ma vigilance.",
+        "sources": [
+          {
+            "name": "Ma vigilance (agenda des grèves)",
+            "url": "https://mavigilance.fr/agenda/"
           }
         ]
       },
@@ -162,6 +190,20 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
+        "id": "par-2026-12-15-logement",
+        "date": "2026-12-15",
+        "heure": "18:00",
+        "titre": "Mobilisation du Collectif des associations pour le logement",
+        "lieu": "Au bord du canal Saint-Martin",
+        "type": "solidarite",
+        "sources": [
+          {
+            "name": "Collectif des associations pour le logement",
+            "url": "https://www.collectif-associations-logement.org/2026/11/27/kit-de-mobilisation-15-decembre-2026/"
+          }
+        ]
+      },
+      {
         "id": "par-2026-12-17-greve-adp",
         "date": "2026-12-17",
         "fin": "2026-12-20",
@@ -173,6 +215,10 @@ window.SCOOP_AGENDA = {
           {
             "name": "Économie Matin",
             "url": "https://www.economiematin.fr/greve-air-france-transavia-adp-noel-2026"
+          },
+          {
+            "name": "Ma vigilance (agenda des grèves)",
+            "url": "https://mavigilance.fr/agenda/"
           }
         ]
       },
@@ -188,6 +234,24 @@ window.SCOOP_AGENDA = {
           {
             "name": "Économie Matin",
             "url": "https://www.economiematin.fr/greve-air-france-transavia-adp-noel-2026"
+          },
+          {
+            "name": "Ma vigilance (agenda des grèves)",
+            "url": "https://mavigilance.fr/agenda/"
+          }
+        ]
+      },
+      {
+        "id": "par-2026-12-18-migrants",
+        "date": "2026-12-18",
+        "titre": "Journée internationale des migrants : la CGT appelle à manifester pour les titres de séjour",
+        "lieu": "Lieu pas encore confirmé",
+        "type": "manifestation",
+        "note": "Appel national ; lieux et horaires non précisés.",
+        "sources": [
+          {
+            "name": "Ma vigilance (agenda des grèves)",
+            "url": "https://mavigilance.fr/agenda/"
           }
         ]
       }
@@ -196,7 +260,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "lil-2026-marche-noel",
         "date": "2026-11-18",
-        "fin": "2026-12-17",
+        "fin": "2026-12-18",
         "titre": "Marché de Noël",
         "lieu": "Place Rihour (jusqu'au 30 décembre, entrée libre)",
         "type": "culture",
@@ -213,25 +277,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "lil-2026-12-08-forum-libertes",
-        "date": "2026-12-08",
-        "fin": "2026-12-10",
-        "titre": "Forum des libertés de la LDH : médias et liberté d'informer",
-        "lieu": "Trois lieux à Lille (programme sur la page d'inscription)",
-        "type": "conference",
-        "note": "Tables rondes « Être journaliste » (8 décembre) et sur l'audiovisuel public (9 décembre), temps fort grand public le 10.",
-        "sources": [
-          {
-            "name": "LDH Lille (HelloAsso)",
-            "url": "https://www.helloasso.com/associations/ligue-des-droits-de-l-homme-section-de-lille/evenements/forum-des-libertes-2026"
-          },
-          {
-            "name": "Manifs.fr",
-            "url": "https://www.manifs.fr/"
-          }
-        ]
-      },
-      {
         "id": "lil-2026-12-11-conseil-mel",
         "date": "2026-12-11",
         "heure": "17:00",
@@ -244,13 +289,27 @@ window.SCOOP_AGENDA = {
             "url": "https://lillemetropole.fr/sites/default/files/2026-06/2026_CALENDRIER%20INSTITUTIONNEL%20MEL%202Sem%202026.pdf"
           }
         ]
+      },
+      {
+        "id": "lil-2026-12-15-logement",
+        "date": "2026-12-15",
+        "heure": "17:00",
+        "titre": "Rassemblement pour un accès effectif à l'hébergement et au logement",
+        "lieu": "Place de la République",
+        "type": "solidarite",
+        "sources": [
+          {
+            "name": "Démosphère Lille",
+            "url": "https://lille.demosphere.net/rv/11828"
+          }
+        ]
       }
     ],
     "Lyon": [
       {
         "id": "lyo-2026-12-09-greve-metropole",
         "date": "2026-12-09",
-        "fin": "2026-12-17",
+        "fin": "2026-12-18",
         "titre": "Préavis de grève à la Métropole de Lyon",
         "lieu": "Services de la Métropole (services touchés à confirmer)",
         "type": "greve",
@@ -273,6 +332,10 @@ window.SCOOP_AGENDA = {
           {
             "name": "Lyon Évous",
             "url": "https://lyon.evous.fr/citoyen/manifestations-a-lyon-greves-et-rassemblements/"
+          },
+          {
+            "name": "Collectif 69 Palestine (agenda de décembre)",
+            "url": "https://collectif69palestine.fr/2026/11/agenda-decembre-2026/"
           }
         ]
       },
@@ -280,13 +343,17 @@ window.SCOOP_AGENDA = {
         "id": "lyo-2026-12-12-palestine",
         "date": "2026-12-12",
         "heure": "15:00",
-        "titre": "Rassemblement de soutien à la Palestine (Collectif 69)",
+        "titre": "Rassemblement « Stop génocide » (soutien à la Palestine)",
         "lieu": "Lieu pas encore confirmé",
         "type": "manifestation",
         "sources": [
           {
             "name": "Lyon Évous",
             "url": "https://lyon.evous.fr/citoyen/manifestations-a-lyon-greves-et-rassemblements/"
+          },
+          {
+            "name": "Collectif 69 Palestine (agenda de décembre)",
+            "url": "https://collectif69palestine.fr/2026/11/agenda-decembre-2026/"
           }
         ]
       },
@@ -303,13 +370,94 @@ window.SCOOP_AGENDA = {
             "url": "https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
           }
         ]
+      },
+      {
+        "id": "lyo-2026-12-14-tribunal",
+        "date": "2026-12-14",
+        "heure": "12:30",
+        "titre": "Rassemblement de soutien devant le tribunal pour le procès d'un militant pro-palestinien",
+        "lieu": "Tribunal, rue Servient (3e)",
+        "type": "manifestation",
+        "note": "Appel de StopRepression et du Collectif 69 Palestine.",
+        "sources": [
+          {
+            "name": "Collectif 69 Palestine (agenda de décembre)",
+            "url": "https://collectif69palestine.fr/2026/11/agenda-decembre-2026/"
+          }
+        ]
+      },
+      {
+        "id": "lyo-2026-12-15-vescovi",
+        "date": "2026-12-15",
+        "titre": "Conférence de Thomas Vescovi (AFPS)",
+        "lieu": "Bourse du travail, salle de conférence (1er étage)",
+        "type": "conference",
+        "note": "Horaire non indiqué.",
+        "sources": [
+          {
+            "name": "Collectif 69 Palestine (agenda de décembre)",
+            "url": "https://collectif69palestine.fr/2026/11/agenda-decembre-2026/"
+          }
+        ]
+      },
+      {
+        "id": "lyo-2026-12-18-femmes-en-noir",
+        "date": "2026-12-18",
+        "heure": "17:00",
+        "titre": "Veille silencieuse des Femmes en noir (Palestine)",
+        "lieu": "Perron de l'Hôtel de Ville, place des Terreaux",
+        "type": "manifestation",
+        "sources": [
+          {
+            "name": "Collectif 69 Palestine (agenda de décembre)",
+            "url": "https://collectif69palestine.fr/2026/11/agenda-decembre-2026/"
+          }
+        ]
+      },
+      {
+        "id": "lyo-2026-12-18-migrants",
+        "date": "2026-12-18",
+        "heure": "18:00",
+        "titre": "Manifestation pour le droit des étrangers (journée internationale des migrants)",
+        "lieu": "Place Bellecour",
+        "type": "manifestation",
+        "note": "Appel du collectif Réfugiés migrants 69.",
+        "sources": [
+          {
+            "name": "Collectif 69 Palestine (agenda de décembre)",
+            "url": "https://collectif69palestine.fr/2026/11/agenda-decembre-2026/"
+          },
+          {
+            "name": "Ma vigilance (agenda des grèves)",
+            "url": "https://mavigilance.fr/agenda/"
+          }
+        ]
       }
     ],
     "Marseille": [
       {
+        "id": "mrs-2026-proces-rue-aubagne",
+        "date": "2026-11-02",
+        "fin": "2026-12-18",
+        "titre": "Procès en appel des effondrements de la rue d'Aubagne : réquisitoire puis plaidoiries de la défense",
+        "lieu": "Tribunal de Marseille",
+        "type": "institution",
+        "note": "Réquisitoire annoncé le 11 décembre, plaidoiries de la défense la semaine suivante ; procès prévu jusqu'au 19 décembre, décision attendue plus tard.",
+        "sources": [
+          {
+            "name": "Boursorama (AFP)",
+            "url": "https://www.boursorama.com/immobilier/actualites/marseille-l-heure-du-requisitoire-au-proces-des-effondrements-de-la-rue-d-aubagne-b911f376336fc501f507d98ffe57d070"
+          },
+          {
+            "name": "Maritima",
+            "url": "https://maritima.fr/actualites/justice/marseille/9588/effondrements-de-la-rue-daubagne-a-marseille-proces-en-appel-du-2-novembre-au-19-decembre-2026"
+          }
+        ]
+      },
+      {
         "id": "mrs-2026-foire-santons",
         "date": "2026-11-14",
-        "fin": "2026-12-17",
+        "fin": "2026-12-18",
         "titre": "Foire aux santons",
         "lieu": "Quai du Port, Vieux-Port (jusqu'au 3 janvier, entrée libre)",
         "type": "culture",
@@ -327,7 +475,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "mrs-2026-marche-noel",
         "date": "2026-11-28",
-        "fin": "2026-12-17",
+        "fin": "2026-12-18",
         "titre": "Marché de Noël",
         "lieu": "Quai de la Fraternité, Vieux-Port (jusqu'au 3 janvier, entrée libre)",
         "type": "culture",
@@ -339,6 +487,33 @@ window.SCOOP_AGENDA = {
           {
             "name": "Fréquence Sud",
             "url": "https://www.frequence-sud.fr/art-24100-les_festivites_de_noel_a_marseille_marseille"
+          }
+        ]
+      },
+      {
+        "id": "mrs-2026-12-11-sncf",
+        "date": "2026-12-11",
+        "fin": "2026-12-14",
+        "titre": "Mouvement social local à la SNCF : trains perturbés sur Marseille-Avignon-Port-Bou",
+        "lieu": "Ligne Marseille-Avignon-Port-Bou",
+        "type": "greve",
+        "sources": [
+          {
+            "name": "Ma vigilance (agenda des grèves)",
+            "url": "https://mavigilance.fr/agenda/"
+          }
+        ]
+      },
+      {
+        "id": "mrs-2026-12-12-noel-quartiers",
+        "date": "2026-12-12",
+        "titre": "Animations de Noël gratuites dans le centre-ville",
+        "lieu": "Place Castellane, parvis de l'Opéra, place de Rome, cours Saint-Louis",
+        "type": "culture",
+        "sources": [
+          {
+            "name": "Maritima",
+            "url": "https://maritima.fr/actualites/loisirs/marseille/16948/noel-2026-a-marseille-feu-dartifice-spectacle-de-drones-marche-et-animations-gratuites-dans-les-quartiers-le-programme-complet"
           }
         ]
       },
@@ -358,26 +533,13 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "mrs-2026-12-12-noel-quartiers",
-        "date": "2026-12-12",
-        "titre": "Animations de Noël gratuites dans le centre-ville",
-        "lieu": "Place Castellane, parvis de l'Opéra, place de Rome, cours Saint-Louis",
-        "type": "culture",
-        "sources": [
-          {
-            "name": "Maritima",
-            "url": "https://maritima.fr/actualites/loisirs/marseille/16948/noel-2026-a-marseille-feu-dartifice-spectacle-de-drones-marche-et-animations-gratuites-dans-les-quartiers-le-programme-complet"
-          }
-        ]
-      },
-      {
         "id": "mrs-2026-12-16-greve-rtm",
         "date": "2026-12-16",
         "fin": "2026-12-17",
         "titre": "RTM : l'appel à la grève des 16 et 17 décembre est reporté, le préavis reste déposé",
         "lieu": "Réseau de la RTM (métro, tram, bus)",
         "type": "greve",
-        "note": "L'intersyndicale (CGT, CFDT, CFE-CGC, FO) a reporté son appel le 9 décembre après des négociations sur la situation financière de la RTM ; selon FO, « le préavis de grève reste pour l'heure maintenu ».",
+        "note": "L'intersyndicale (CGT, CFDT, CFE-CGC, FO) a reporté son appel le 9 décembre après des négociations sur la situation financière de la RTM ; selon FO, « le préavis de grève reste pour l'heure maintenu ». L'agenda Ma vigilance mentionne encore la grève des 16 et 17 décembre : vérifier la veille.",
         "sources": [
           {
             "name": "Marsactu (report de l'appel)",
@@ -386,6 +548,10 @@ window.SCOOP_AGENDA = {
           {
             "name": "Marsactu (appel initial)",
             "url": "https://marsactu.fr/bref/une-intersyndicale-de-la-rtm-lance-un-appel-a-la-greve-le-16-et-17-decembre/"
+          },
+          {
+            "name": "Ma vigilance (agenda des grèves)",
+            "url": "https://mavigilance.fr/agenda/"
           }
         ]
       }
@@ -394,7 +560,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "tls-2026-marche-noel",
         "date": "2026-11-26",
-        "fin": "2026-12-17",
+        "fin": "2026-12-18",
         "titre": "Marché de Noël",
         "lieu": "Place du Capitole, square Charles-de-Gaulle, allées Jean-Jaurès (jusqu'au 27 décembre)",
         "type": "culture",
@@ -410,31 +576,45 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "tls-2026-12-10-palestine",
-        "date": "2026-12-10",
-        "heure": "18:30",
-        "titre": "Déambulation pour la Palestine",
-        "lieu": "Départ du métro Saint-Michel Marcel-Langer, Grande-Rue Saint-Michel",
-        "type": "manifestation",
-        "note": "Annonce du comité de soutien Palestine 31, relayée par Démosphère Toulouse.",
+        "id": "tls-2026-12-11-sncf",
+        "date": "2026-12-11",
+        "fin": "2026-12-14",
+        "titre": "Mouvement social local à la SNCF : trains perturbés sur Toulouse-Narbonne",
+        "lieu": "Ligne Toulouse-Narbonne",
+        "type": "greve",
         "sources": [
           {
-            "name": "Actu Alt Plus",
-            "url": "https://www.actu-alt-plus.com/idees-solutions/prochaine-manifestation-toulouse-decembre-2026/46816/"
+            "name": "Ma vigilance (agenda des grèves)",
+            "url": "https://mavigilance.fr/agenda/"
           }
         ]
       },
       {
-        "id": "tls-2026-12-10-geologie",
-        "date": "2026-12-10",
-        "heure": "18:30",
-        "titre": "Conférence « Géologie de la couleur : des saphirs du Louvre aux roches du Colorado »",
-        "lieu": "Muséum de Toulouse",
-        "type": "conference",
+        "id": "tls-2026-12-12-cnews",
+        "date": "2026-12-12",
+        "heure": "18:00",
+        "titre": "Manifestation « Débranchons CNews »",
+        "lieu": "Place Jeanne-d'Arc",
+        "type": "manifestation",
+        "note": "Déclinaison toulousaine de la journée nationale contre CNews.",
         "sources": [
           {
-            "name": "Toulouse Métropole",
-            "url": "https://metropole.toulouse.fr/agenda/geologie-de-la-couleur-des-saphirs-du-louvre-aux-roches-du-colorado"
+            "name": "Oazis (agenda Toulouse)",
+            "url": "https://oazis.app/en/whats-on/toulouse/december-2026"
+          }
+        ]
+      },
+      {
+        "id": "tls-2026-12-14-reunion-quartier",
+        "date": "2026-12-14",
+        "heure": "19:00",
+        "titre": "Réunion publique de quartier Bonhoure-Guilleméry-Château de l'Hers-Limayrac-Côte Pavée",
+        "lieu": "Salle des fêtes de Limayrac",
+        "type": "institution",
+        "sources": [
+          {
+            "name": "Oazis (agenda Toulouse)",
+            "url": "https://oazis.app/en/whats-on/toulouse/december-2026"
           }
         ]
       }
