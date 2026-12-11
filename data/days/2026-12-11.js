@@ -275,10 +275,73 @@ window.SCOOP_DAYS['2026-12-11'] = {
           "name": "The New York Times",
           "url": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html", titre: 'Twin Drone Attacks in Colombia Signal Growing Targeting of Cities', extrait: 'Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.' }
       ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Budget de la Sécu : la gauche échoue à renverser Lecornu, qui engage un second 49.3",
+      "sujet": "Le gouvernement maintenu, un nouveau recours à l'article 49.3",
+      "text": "L'Assemblée nationale a **rejeté** vendredi 11 décembre les **deux motions de censure** déposées par la gauche (communistes, « insoumis », écologistes et socialistes) contre le gouvernement de **Sébastien Lecornu**, après le recours au **49.3** sur la première partie du budget de la Sécurité sociale. Le **Rassemblement national** s'est abstenu de les voter. Dans la foulée, le Premier ministre a déclenché un **second 49.3**, sur la seconde partie du **PLFSS**, qui peut à son tour provoquer une nouvelle motion de censure. La députée insoumise **Mathilde Panot** a dénoncé un RN qui « sauve encore Macron et Lecornu ».",
+      "why": "Le **49.3** permet au gouvernement de faire adopter un texte sans vote, sauf si les députés le renversent par une **motion de censure**. Le RN, en s'abstenant, permet au gouvernement de rester en place.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-budget-2027-rejet-des-premieres-motions-de-censure-nouveau-49-3-ce-qu-il-faut-savoir-du-marathon-budgetaire-vendredi-a-13-heures_6819389_823448.html", titre: 'EN DIRECT, budget 2027 : rejet des premières motions de censure, nouveau 49.3... Ce qu’il faut savoir du marathon budgétaire vendredi à la mi journée', extrait: 'Sébastien Lecornu déclenche un deuxième 49.3, sur la seconde partie du PLFSS, après le rejet des deux motions de censure déposées par les communistes, les « insoumis », les écologistes et les socialistes. Sous réserve qu’une nouvelle motion...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/le-gouvernement-lecornu-surmonte-deux-premieres-motions-de-censure-sur-le-budget-de-la-securite-sociale-l-examen-se-poursuit_8324778.html#xtor=RSS-3-[lestitres]", titre: 'Le gouvernement Lecornu surmonte deux premières motions de censure sur le budget de la Sécurité sociale, l\'examen se poursuit', extrait: 'L\'Assemblée nationale n\'a pas adopté les deux motions de censure de la gauche examinées vendredi matin dans le cadre de l\'examen de la première partie du PLFSS 2027.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/budget-2027-les-deux-premieres-motions-de-censure-rejetees-le-gouvernement-lecornu-maintenu-20261211_3TEDNRKBQBDQTDMFSGXOKGPZWI/", titre: 'Budget 2027 : les deux premières motions de censure rejetées, le gouvernement Lecornu maintenu', extrait: 'Les textes déposés par les socialistes et par les insoumis, alliés aux communistes et aux écologistes, n’ont pas été votés par une majorité de députés, ce vendredi 11 décembre. Le RN s’est abstenu de les voter.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/budget-de-la-securite-sociale-le-gouvernement-repousse-une-premiere-motion-de-censure-a-l-assemblee-20261211", titre: 'Budget de la Sécurité sociale : le gouvernement échappe aux deux premières motions de censure à l’Assemblée', extrait: 'Ce vendredi matin, les textes déposés par La France insoumise et le Parti socialiste visant à renverser le gouvernement sur son projet de budget de la Sécu ont été largement repoussés. Le premier ministre a dans la foulée annoncé un nouveau...' }
+      ]
+    },
+    {
+      "tag": "Europe",
+      "title": "L'UE relève les taxes sur le tabac et les étend au vapotage et aux sachets de nicotine",
+      "sujet": "Une réforme de la fiscalité européenne du tabac et du vapotage",
+      "text": "Les **ministres des Finances** des États membres de l'**Union européenne**, réunis à Bruxelles vendredi 11 décembre, ont approuvé une **modernisation** des règles européennes sur la **fiscalité du tabac**. Les taxes sur le tabac sont relevées et s'étendent au **vapotage** et aux **sachets de nicotine** à partir de **juillet 2028**. La dernière législation européenne en la matière datait de **2011**.",
+      "why": "Les règles de 2011 ne prévoyaient pas les **nouveaux produits nicotiniques** comme le vapotage. La réforme met à jour un texte vieux de quinze ans et fixe les mêmes règles de taxation dans toute l'UE.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/11/l-union-europeenne-releve-les-taxes-sur-le-tabac-et-en-instaure-sur-le-vapotage-et-d-autres-produits-nicotiniques-a-partir-de-juillet-2028_6820705_3224.html", titre: 'L’UE relève les taxes sur le tabac et en instaure sur le vapotage et d’autres produits nicotiniques, à partir de juillet 2028', extrait: 'Les ministres des finances de l’Union européenne ont approuvé, vendredi, la modernisation des règles européennes sur la fiscalité du tabac, en y incluant les nouveaux produits nicotiniques. La dernière législation avait été adoptée en 2011.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/societes/le-vapotage-et-les-sachets-de-nicotine-seront-taxes-dans-toute-l-union-europeenne-a-partir-de-juillet-2028-20261211"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/sante/addictions/tabac/la-taxation-sur-le-tabac-bientot-etendue-au-vapotage-et-aux-sachets-de-nicotine-dans-toute-lunion-europeenne-bd6a5d6c-f552-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'La taxation sur le tabac bientôt étendue au vapotage et aux sachets de nicotine dans toute l’Union européenne', extrait: 'Les pays de l’Union européenne se sont entendus ce vendredi 11 décembre pour relever les taxes sur le tabac et pour les étendre au vapotage et aux sachets de nicotine à compter de juillet 2028. La quantité de tabac autorisée à transporter d...' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Guerre en Ukraine : une voiture explose à Kiev, le parquet ouvre une enquête pour « acte terroriste »",
+      "sujet": "Une explosion meurtrière dans la capitale au lendemain de la conférence de presse de Poutine",
+      "text": "Une **voiture piégée** a explosé vendredi 11 décembre à **Kiev**, faisant **au moins quatre morts** selon *Le Monde* (au moins cinq selon l'AFP reprise par *Le Figaro*). Le parquet ouvre une enquête pour « **acte terroriste** », confiée au **service de sécurité d'Ukraine (SBU)**. L'attaque a lieu au lendemain de la conférence de presse annuelle de **Vladimir Poutine**. Dans le sud du pays, une frappe russe sur un taxi collectif a fait cinq morts, selon *franceinfo*.",
+      "why": "Le **SBU** est le service de sécurité d'Ukraine. En qualifiant l'explosion d'« **acte terroriste** », le parquet la traite comme une attaque délibérée.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-a-kiev-l-explosion-d-une-voiture-fait-au-moins-quatre-morts_6818765_3210.html", titre: 'EN DIRECT, guerre en Ukraine : quatre morts dans l’explosion d’une voiture à Kiev ; le parquet ouvre une enquête pour « acte terroriste »', extrait: 'Les investigations ont été confiées au service de sécurité d’Ukraine (SBU). L’armée ukrainienne a démenti les informations circulant sur les réseaux sociaux selon lesquelles Vitali Demediouk, récemment nommé commandant de la 56ᵉ brigade ind...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-au-moins-5-morts-dans-l-explosion-d-une-voiture-a-kiev-20261211"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/monde/ukraine/4269301-20261211-direct-guerre-ukraine-russie-frappe-kiev-juste-apres-grand-discours-poutine?at_medium=display&at_campaign=149", titre: 'EN DIRECT Guerre en Ukraine : Cinq morts et plusieurs blessés dans une frappe russe sur un taxi collectif...', extrait: 'Suivez avec nous les informations de ce vendredi 11 décembre sur le conflit russo-ukrainien' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/cinq-personnes-sont-mortes-dans-une-frappe-russe-sur-un-taxi-collectif-dans-le-sud-de-l-ukraine_8325111.html#xtor=RSS-3-[lestitres]", titre: 'Cinq personnes sont mortes dans une frappe russe sur un taxi collectif dans le sud de l\'Ukraine', extrait: '"Les Russes ont délibérément et cyniquement visé des transports en commun en pleine journée", a dénoncé le gouverneur de la région.' }
+      ]
     }
   ],
   "updates": [
-    { "at": "11:00", "stories": [10, 11] }
+    { "at": "11:00", "stories": [10, 11] },
+    { "at": "14:00", "stories": [12, 13, 14] }
   ],
   "shorts": [
     {
@@ -991,6 +1054,130 @@ window.SCOOP_DAYS['2026-12-11'] = {
             "Ginette Kolinka est nommée",
             "L'âge ou la qualité de rescapée apparaît",
             "L'hommage national et Emmanuel Macron apparaissent"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Combien de motions de censure de la gauche l'Assemblée a-t-elle rejetées vendredi 11 décembre ?",
+          "c": [
+            "2 motions",
+            "1 motion",
+            "3 motions",
+            "7 motions"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo et Libération : 2 motions de censure ont été rejetées.",
+          "qv": [
+            "Quel nombre de motions de censure déposées par la gauche l'Assemblée a-t-elle repoussées vendredi ?",
+            "Vendredi 11 décembre, combien de motions de censure contre le gouvernement Lecornu ont été rejetées ?",
+            "Combien de motions de censure de la gauche le gouvernement a-t-il surmontées vendredi ?",
+            "Combien de motions contre le gouvernement de Sébastien Lecornu l'Assemblée a-t-elle rejetées ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Que fait Sébastien Lecornu juste après le rejet des motions de censure ?",
+          "c": [
+            "Il déclenche un second 49.3 sur la seconde partie du PLFSS",
+            "Il démissionne",
+            "Il dissout l'Assemblée nationale",
+            "Il retire le budget de la Sécurité sociale"
+          ],
+          "a": 0,
+          "x": "Le Monde et RFI : un second 49.3 est engagé sur la seconde partie du PLFSS.",
+          "qv": [
+            "Quelle décision le Premier ministre prend-il dans la foulée du rejet des motions ?",
+            "Quel article de la Constitution Sébastien Lecornu active-t-il à nouveau vendredi ?",
+            "Que déclenche le Premier ministre après avoir surmonté les deux motions de censure ?",
+            "Sur quelle partie du budget de la Sécu le gouvernement engage-t-il un second 49.3 ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Le Rassemblement national s'est abstenu de voter les motions de censure de la gauche.",
+          "a": true,
+          "x": "Libération : le RN s'est abstenu de les voter.",
+          "vv": [
+            {
+              "q": "Le Rassemblement national a voté les motions de censure de la gauche.",
+              "a": false,
+              "x": "Le RN s'est abstenu, et les motions ont été rejetées."
+            },
+            {
+              "q": "Le gouvernement Lecornu a été renversé vendredi 11 décembre.",
+              "a": false,
+              "x": "Les deux motions de censure ont été rejetées : le gouvernement est maintenu."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "À partir de quand les taxes sur le tabac s'étendront-elles au vapotage dans toute l'UE ?",
+          "c": [
+            "Juillet 2028",
+            "Janvier 2027",
+            "Juillet 2026",
+            "Janvier 2030"
+          ],
+          "a": 0,
+          "x": "Le Monde, Le Figaro et Ouest-France : à partir de juillet 2028.",
+          "qv": [
+            "À quelle date la taxation du vapotage et des sachets de nicotine entrera-t-elle en vigueur dans l'UE ?",
+            "Quand les nouvelles taxes européennes sur le vapotage s'appliqueront-elles ?",
+            "Dans l'UE, à partir de quand les sachets de nicotine seront-ils taxés ?",
+            "Pour quelle échéance la réforme de la fiscalité du tabac approuvée vendredi est-elle prévue ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "En quelle année a été adoptée la dernière législation européenne sur la fiscalité du tabac avant cette réforme ?",
+          "a": [
+            "2011"
+          ],
+          "x": "Le Monde : la dernière législation avait été adoptée en 2011.",
+          "qv": [
+            "Quelle année date la précédente législation européenne sur la fiscalité du tabac ?",
+            "De quelle année datent les règles européennes sur la taxation du tabac que la réforme modernise ?",
+            "En quelle année les règles européennes de taxation du tabac ont-elles été fixées pour la dernière fois ?",
+            "Quelle est l'année de la dernière législation européenne en matière de taxation du tabac ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel service est chargé de l'enquête sur l'explosion de la voiture à Kiev ?",
+          "c": [
+            "Le SBU",
+            "Europol",
+            "Le FSB",
+            "La CIA"
+          ],
+          "a": 0,
+          "x": "Le Monde : les investigations sont confiées au service de sécurité d'Ukraine (SBU).",
+          "qv": [
+            "À quel service les investigations sur l'explosion à Kiev ont-elles été confiées ?",
+            "Qui mène l'enquête ouverte pour « acte terroriste » après l'explosion de Kiev ?",
+            "Quel organisme ukrainien enquête sur la voiture piégée qui a explosé à Kiev ?",
+            "Quel service de sécurité reprend l'enquête après l'explosion d'une voiture à Kiev ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🎯 Attaque",
+          "src": "Dépêche :\n\nL'Assemblée nationale a rejeté vendredi les deux motions de censure déposées par la gauche contre le gouvernement de Sébastien Lecornu, le RN s'étant abstenu. Dans la foulée, le Premier ministre a engagé un second 49.3 sur la seconde partie du budget de la Sécurité sociale.\n\n**Rédige** une attaque de 200 signes maximum.",
+          "max": 200,
+          "model": "L'Assemblée a rejeté vendredi deux motions de censure de la gauche, le RN s'abstenant. Sébastien Lecornu a aussitôt engagé un second 49.3 sur le budget de la Sécu.",
+          "crit": [
+            "200 signes maximum",
+            "Les deux motions de censure rejetées apparaissent",
+            "Sébastien Lecornu est nommé",
+            "Le second 49.3 apparaît"
           ]
         }
       ]
