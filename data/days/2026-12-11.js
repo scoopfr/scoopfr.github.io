@@ -376,12 +376,75 @@ window.SCOOP_DAYS['2026-12-11'] = {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/marseille/marseille-le-depute-lfi-sebastien-delogu-condamne-a-un-an-d-ineligibilite-20261211", titre: 'Marseille : le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis et un an d’inéligibilité', extrait: 'Le député des quartiers nord de Marseille était poursuivi pour avoir divulgué des documents privés, dérobés à un chef d’entreprise lors d’un conflit social. Une peine d’inéligibilité d’un an sans exécution provisoire a été prononcée à son e...' }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Ukraine : Trump annonce que Poutine accepte deux trêves pour les fêtes de fin d'année et un échange de prisonniers",
+      "sujet": "Des cessez-le-feu temporaires annoncés après un échange entre Trump et Poutine",
+      "text": "**Donald Trump** affirme que **Vladimir Poutine** a accepté **deux trêves** en Ukraine pendant les fêtes : l'une autour du **Nouvel An**, l'autre autour du **Noël orthodoxe** (du 6 au 8 janvier selon *Le Monde* et *Libération*). Le Kremlin confirme, selon *Ouest-France*. Un **échange de prisonniers** permettrait à plus de **3 400 personnes** de rentrer chez elles, selon *Euronews*. D'après *Libération*, **Volodymyr Zelensky** se dit « prêt » à accepter et Washington a aussi demandé une pause les 24, 25 et 26 décembre.",
+      "why": "Un **cessez-le-feu** est un arrêt temporaire des combats décidé par les belligérants. Ici, il ne dure que quelques jours et ne met pas fin à la guerre.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-donald-trump-affirme-que-vladimir-poutine-a-accepte-des-cessez-le-feu-pour-les-fetes_6818765_3210.html", titre: 'EN DIRECT, guerre en Ukraine : Donald Trump affirme que Vladimir Poutine a accepté des cessez-le-feu pour les fêtes', extrait: 'Deux trêves dans les combats en Ukraine auraient lieu « du 31 décembre au 2 janvier, puis du 6 au 8 janvier, chaque cessez-le-feu commençant une minute après minuit », a écrit le président américain sur Truth Social. Emmanuel Macron a affir...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/europe/vladimir-poutine-propose-deux-treves-pendant-les-fetes-de-fin-dannee-volodymyr-zelensky-pret-a-accepter-20261211_SKCJLDICY5AGHBQACPYUTNVMTM/", titre: 'Vladimir Poutine propose deux courtes trêves pendant les fêtes de fin d’année, Volodymyr Zelensky «prêt» à accepter', extrait: 'Le président russe a proposé ce vendredi deux périodes de cessez-le-feu en Ukraine, l’une du 31 décembre au 2 janvier et l’autre du 6 janvier au 8 janvier. Washington a également demandé une pause les 24, 25 et 26 décembre.' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/11/trump-annonce-que-poutine-accepte-deux-treves-en-ukraine-pendant-les-fetes-et-un-echange-d", titre: 'Trump annonce que Poutine accepte deux trêves en Ukraine pendant les fêtes et un échange de prisonniers', extrait: 'Le président américain a affirmé que les trêves temporaires couvriront le Nouvel An et Noël orthodoxe, et qu\'un échange de prisonniers permettra à plus de 3 400 personnes de rentrer chez elles.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html#xtor=RSS-3-[lestitres]", titre: 'La Russie propose deux périodes de cessez-le-feu en Ukraine pour les fêtes de fin d\'année, et un important échange de prisonniers', extrait: 'Le président américain Donald Trump a assuré que Vladimir Poutine avait accepté une trêve le 31 décembre et le 1er janvier, et une autre les 6 et 7 janvier, dates du Noël orthodoxe. Une autre trêve autour du 25 décembre est aussi envisagée.' }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Coupe du monde féminine 2027 : les Bleues tombent avec l'Islande, la Jamaïque et le Cameroun",
+      "sujet": "Un tirage au sort jugé clément pour les Bleues avant la compétition de 2027",
+      "text": "Lors du **tirage au sort** organisé vendredi 11 décembre à **Rio de Janeiro**, l'**équipe de France féminine** a hérité de l'**Islande**, de la **Jamaïque** et du **Cameroun** au premier tour de la **Coupe du monde 2027**, selon *Le Monde* et *franceinfo*. Les Bleues, dans le **groupe F**, seront favorites. La compétition se déroulera **au Brésil du 24 juin au 25 juillet 2027**, selon *franceinfo*. Les joueuses sont entraînées par **Laurent Bonadei**, précise *France 24*.",
+      "why": "Au **premier tour** d'une Coupe du monde, les équipes sont réparties en **groupes** : on y joue un match contre chaque adversaire. Les Bleues étaient en **chapeau 1** (têtes de série), donc protégées des plus grosses équipes.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/11/coupe-du-monde-2027-un-groupe-abordable-pour-les-bleues-qui-affronteront-l-islande-la-jamaique-et-le-cameroun_6820769_3242.html", titre: 'Coupe du monde 2027 : un groupe abordable pour les Bleues, qui affronteront l’Islande, la Jamaïque et le Cameroun', extrait: 'L’équipe de France féminine de football, qui ne parvient pas à dépasser les quarts de finale depuis plusieurs éditions, a été fixée sur son sort, vendredi 11 décembre, à Rio de Janeiro. Elles seront les favorites du groupe F du Mondial, qui...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sports/foot/equipe-de-france/l-equipe-de-france-herite-de-l-islande-la-jamaique-et-le-cameroun-lors-de-la-coupe-du-monde-feminine-2027_8325594.html#xtor=RSS-3-[lestitres]", titre: 'L’équipe de France hérite de l\'Islande, la Jamaïque et le Cameroun lors de la Coupe du monde féminine 2027', extrait: 'Le tirage au sort a réservé un programme clément aux Bleues pour la compétition planétaire du 24 juin au 25 juillet 2027 au Brésil.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/sports/20261211-mondial-2027-islande-jamaique-cameroun-football-feminin-bleues-bresil"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/sports/20261211-mondial-f%C3%A9minin-2027-la-france-affrontera-l-islande-la-jama%C3%AFque-et-le-cameroun-selon-le-tirage-au-sort", titre: 'Mondial féminin 2027: la France affrontera l\'Islande, la Jamaïque et le Cameroun selon le tirage au sort', extrait: 'Le tirage au sort de la phase de groupes de la Coupe du monde féminine 2027 a lieu ce vendredi 11 décembre à Rio de Janeiro, au Brésil. Placée dans le chapeau 1, l’Équipe de France était assurée d’éviter les cadors comme l’Espagne (tenante ...' }
+      ]
+    },
+    {
+      "tag": "Culture",
+      "title": "« La Grande Vague » d'Hokusai vendue 2,7 millions d'euros aux enchères à Paris",
+      "sujet": "Un record mondial pour une estampe japonaise vendue aux enchères",
+      "text": "Une estampe de **« La Grande Vague »**, œuvre du Japonais **Hokusai**, a été vendue **2,7 millions d'euros** aux enchères à l'**hôtel Drouot** à Paris, a annoncé la maison de vente vendredi 11 décembre. Elle était estimée **entre 500 000 et 600 000 euros**, selon *Le Monde*. C'est un **record mondial** pour une estampe japonaise vendue aux enchères, selon *Le Figaro* (dépêche AFP). L'identité de l'acquéreur n'a pas été dévoilée.",
+      "why": "Une **estampe** est une image imprimée à partir d'une planche gravée, ce qui permet d'en tirer plusieurs exemplaires. Le prix final a été **près de cinq fois supérieur** à l'estimation haute.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/11/la-celebre-estampe-la-grande-vague-de-hokusai-vendue-2-7-millions-d-euros-aux-encheres-a-paris_6820772_3246.html", titre: 'La célèbre estampe « La Grande Vague » de Hokusai vendue 2,7 millions d’euros aux enchères à Paris', extrait: 'L’estampe, qui est devenue l’une des images les plus emblématiques et célèbres de l’histoire de l’art, était estimée entre 500 000 et 600 000 euros.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/estampe-grande-vague-27-millions-d-euros"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/culture/arts/la-celebre-grande-vague-dhokusai-vendue-2-7-millions-deuros-aux-encheres-6e384474-f594-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'La célèbre « Grande Vague » d’Hokusai vendue 2,7 millions d’euros aux enchères', extrait: '« La Grande Vague » du Japonais Hokusai a été vendue à 2,7 millions d’euros aux enchères, a annoncé l’hôtel Drouot, vendredi 11 décembre.' }
+      ]
     }
   ],
   "updates": [
     { "at": "11:00", "stories": [10, 11] },
     { "at": "14:00", "stories": [12, 13, 14] },
-    { "at": "18:00", "stories": [15, 16] }
+    { "at": "18:00", "stories": [15, 16] },
+    { "at": "21:00", "stories": [17, 18, 19] }
   ],
   "shorts": [
     {
@@ -1320,6 +1383,108 @@ window.SCOOP_DAYS['2026-12-11'] = {
             "Zaporijia est nommée",
             "Le bilan d'au moins 25 morts apparaît",
             "Le bus et le taxi collectif apparaissent"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Autour de quelles fêtes les trêves annoncées par Donald Trump sont-elles prévues ?",
+          "c": [
+            "Le jour de l'An et le Noël orthodoxe",
+            "L'Assomption et la Toussaint",
+            "Pâques et la Pentecôte",
+            "Le Ramadan et l'Aïd"
+          ],
+          "a": 0,
+          "x": "Le Monde et Libération : une trêve autour du jour de l'An, une autre autour du Noël orthodoxe.",
+          "qv": [
+            "Quelles fêtes les cessez-le-feu annoncés vendredi en Ukraine encadrent-ils ?",
+            "Pour quelles occasions Poutine a-t-il accepté des trêves, selon Trump ?",
+            "Quelles périodes de fêtes les deux trêves concernent-elles ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Qui se dit « prêt » à accepter les trêves proposées, selon Libération ?",
+          "c": [
+            "Volodymyr Zelensky",
+            "Emmanuel Macron",
+            "Xi Jinping",
+            "Benyamin Nétanyahou"
+          ],
+          "a": 0,
+          "x": "Libération : Volodymyr Zelensky se dit « prêt » à accepter les trêves.",
+          "qv": [
+            "Quel dirigeant se déclare prêt à accepter les cessez-le-feu des fêtes ?",
+            "Selon Libération, qui est prêt à accepter les deux trêves ?",
+            "Quel président ukrainien réagit favorablement aux trêves annoncées ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Les Bleues affronteront l'Islande, la Jamaïque et le Cameroun au premier tour de la Coupe du monde féminine 2027.",
+          "a": true,
+          "x": "Le Monde et franceinfo : le groupe F des Bleues.",
+          "vv": [
+            {
+              "q": "Les Bleues affronteront l'Espagne au premier tour du Mondial 2027.",
+              "a": false,
+              "x": "Leurs adversaires sont l'Islande, la Jamaïque et le Cameroun."
+            },
+            {
+              "q": "Le tirage au sort du Mondial féminin 2027 a eu lieu à Paris.",
+              "a": false,
+              "x": "Il a eu lieu à Rio de Janeiro, au Brésil."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Dans quelle ville a eu lieu le tirage au sort de la Coupe du monde féminine 2027 ?",
+          "c": [
+            "Rio de Janeiro",
+            "Paris",
+            "Tokyo",
+            "Montréal"
+          ],
+          "a": 0,
+          "x": "Le Monde : le tirage au sort a eu lieu vendredi 11 décembre à Rio de Janeiro.",
+          "qv": [
+            "Où le tirage au sort du Mondial féminin 2027 s'est-il déroulé vendredi ?",
+            "Quelle ville a accueilli le tirage au sort des groupes du Mondial 2027 ?",
+            "Dans quelle ville les Bleues ont-elles découvert leurs adversaires ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel artiste japonais est l'auteur de « La Grande Vague », vendue 2,7 millions d'euros aux enchères ?",
+          "a": [
+            "Hokusai"
+          ],
+          "x": "Le Monde, Le Figaro et Ouest-France : l'estampe est d'Hokusai.",
+          "qv": [
+            "Qui a réalisé l'estampe « La Grande Vague » vendue vendredi à Paris ?",
+            "Quel est le nom de l'artiste de « La Grande Vague » ?",
+            "Quel Japonais a créé l'estampe adjugée 2,7 millions d'euros à Drouot ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🎯 Attaque",
+          "src": "Dépêche :\n\nUne estampe de « La Grande Vague » du Japonais Hokusai a été vendue 2,7 millions d'euros aux enchères à l'hôtel Drouot, à Paris, vendredi 11 décembre. Estimée entre 500 000 et 600 000 euros, elle établit un record mondial pour une estampe japonaise vendue aux enchères. L'acquéreur n'a pas été dévoilé.\n\n**Rédige** une attaque de 200 signes maximum.",
+          "max": 200,
+          "model": "Une estampe de « La Grande Vague » d'Hokusai a été vendue 2,7 millions d'euros à Drouot, à Paris : un record mondial pour une estampe japonaise aux enchères.",
+          "crit": [
+            "200 signes maximum",
+            "Hokusai et « La Grande Vague » sont nommés",
+            "Le prix de 2,7 millions d'euros apparaît",
+            "Drouot ou le record est mentionné"
           ]
         }
       ]
