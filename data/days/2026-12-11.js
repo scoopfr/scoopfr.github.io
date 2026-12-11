@@ -233,7 +233,52 @@ window.SCOOP_DAYS['2026-12-11'] = {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss", titre: 'Who is Time Person of The Year Dario Amodei?', extrait: 'It comes as advances made by AI are triggering increased concerns about the technology.' }
       ]
+    },
+    {
+      "tag": "Société",
+      "title": "Ginette Kolinka, rescapée d'Auschwitz, morte à 101 ans : un hommage national présidé par Emmanuel Macron",
+      "sujet": "La disparition d'une grande figure de la mémoire de la Shoah",
+      "text": "**Ginette Kolinka**, l'une des dernières rescapées du camp d'extermination d'**Auschwitz-Birkenau**, est morte mercredi 9 décembre à l'âge de **101 ans**. Née à Paris en 1925 dans une famille juive, elle avait été déportée en 1944, à 19 ans. Vendredi, l'Élysée a annoncé qu'**Emmanuel Macron** présidera la semaine prochaine une cérémonie d'**hommage national**. Passeuse de mémoire infatigable, elle se rendait régulièrement dans les écoles pour partager son histoire et lutter contre l'oubli et la haine.",
+      "why": "Un **hommage national** est une cérémonie officielle organisée par l'État pour saluer une personnalité ou un événement qui compte pour la nation. La disparition des derniers témoins pose la question de la transmission de la mémoire de la Shoah aux jeunes générations.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron-va-presider-une-ceremonie-d-hommage-national-a-ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah_8324679.html", titre: 'Emmanuel Macron va présider une cérémonie d\'hommage national à Ginette Kolinka, rescapée d\'Auschwitz devenue passeuse de la mémoire de la Shoah', extrait: 'Ginette Kolinka, morte mercredi à l\'âge de 101 ans, se rendait régulièrement dans les écoles françaises pour partager son histoire et lutter contre l\'oubli et la haine.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/france/20261211-emmanuel-macron-hommage-national-ginette-kolinka-infatigable-passeuse-m%C3%A9moire", titre: 'Emmanuel Macron annonce un hommage national pour Ginette Kolinka, infatigable passeuse de mémoire', extrait: 'Emmanuel Macron présidera la semaine prochaine une cérémonie d\'hommage national à Ginette Kolinka, l\'une des dernières rescapées du camp d\'extermination d\'Auschwitz-Birkenau, morte mercredi à l\'âge de 101 ans.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/sciences/histoire/mort-de-ginette-kolinka-survivante-dauschwitz-lelysee-annonce-une-ceremonie-dhommage-national-presidee-par-macron-20261211_HFBIT3PX35AK3IAGIG6GK7LGSY/", titre: 'Mort de Ginette Kolinka, survivante d’Auschwitz : l’Elysée annonce une cérémonie d’hommage national présidée par Macron', extrait: 'La présidence de la République a annoncé tôt vendredi 11 décembre la tenue d’une cérémonie, la semaine prochaine, pour commémorer la mémoire de la centenaire, disparue mercredi 9 décembre.' },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/11/mort-de-ginette-kolinka-emmanuel-macron-va-presider-une-ceremonie-d-hommage-national_6820672_823448.html", titre: 'Mort de Ginette Kolinka : Emmanuel Macron va présider une cérémonie d’hommage national la semaine prochaine', extrait: 'Ginette Kolinka, née à Paris en 1925 dans une famille juive et déportée en 1944 à l’âge de 19 ans, était devenue une inlassable passeuse de mémoire de l’enfer d’Auschwitz.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Colombie : le président De la Espriella annonce 20 dissidents des FARC tués dans une frappe, au lendemain d'une attaque au drone",
+      "sujet": "Une riposte militaire après une attaque visant l'hélicoptère présidentiel",
+      "text": "Le président colombien **Abelardo de la Espriella** a déclaré que son hélicoptère avait été visé mercredi par une **attaque au drone** près de la ville de Pasto, qu'il a qualifiée d'« attaque terroriste ». Il l'attribue à des dissidents de l'ex-guérilla des **FARC**. Le gouvernement a ensuite annoncé qu'une **frappe aérienne** avait tué **20 dissidents des FARC** dans un camp. Selon *Le Monde*, quatre personnes ont été arrêtées après l'attaque. Le *New York Times* note que les drones explosifs, longtemps cantonnés aux zones rurales, menacent de plus en plus les villes.",
+      "why": "Les **FARC** étaient la principale guérilla colombienne ; elles ont signé un accord de paix en 2016, mais des **dissidents** ont repris les armes. Cette escalade pose la question de la sécurité des civils et de la réponse de l'État face aux groupes armés.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp", titre: 'Colombian president says 20 Farc dissidents killed in airstrike on camp', extrait: 'Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter Colombian president Abelardo de la Espriella said a “devastating” government airstrike has killed 20 Farc dissidents who w...' },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike", titre: 'Colombia’s president declares 20 FARC rebels killed in gang camp strike', extrait: 'President Abelardo De La Espriella has overseen a clampdown on rebel groups and drug gangs since taking power.' },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/11/en-colombie-quatre-personnes-arretees-apres-l-attaque-au-drone-visant-le-president-abelardo-de-la-espriella_6820576_3210.html", titre: 'En Colombie, quatre personnes arrêtées après l’attaque au drone visant le président Abelardo de la Espriella', extrait: 'Le chef d’Etat a attribué cette tentative d’attentat, qui s’est déroulée mercredi près de la frontière équatorienne et qui a fait deux morts, à des factions dissidentes de l’ex-guérilla des FARC.' },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html", titre: 'Twin Drone Attacks in Colombia Signal Growing Targeting of Cities', extrait: 'Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.' }
+      ]
     }
+  ],
+  "updates": [
+    { "at": "11:00", "stories": [10, 11] }
   ],
   "shorts": [
     {
@@ -839,6 +884,113 @@ window.SCOOP_DAYS['2026-12-11'] = {
             "Time et Dario Amodei sont nommés",
             "Anthropic ou l'IA apparaît",
             "Aucune invention"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel âge avait Ginette Kolinka à sa mort ?",
+          "c": [
+            "101 ans",
+            "91 ans",
+            "85 ans",
+            "110 ans"
+          ],
+          "a": 0,
+          "x": "franceinfo et France 24 : elle est morte mercredi à 101 ans.",
+          "qv": [
+            "À quel âge est morte Ginette Kolinka, rescapée d'Auschwitz ?",
+            "Quel âge la rescapée d'Auschwitz Ginette Kolinka avait-elle atteint ?",
+            "Ginette Kolinka est morte mercredi : à quel âge ?",
+            "Quel âge avait la passeuse de mémoire Ginette Kolinka à son décès ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Qui présidera la cérémonie d'hommage national à Ginette Kolinka ?",
+          "c": [
+            "Emmanuel Macron",
+            "Sébastien Lecornu",
+            "Le président du Sénat",
+            "Le maire de Paris"
+          ],
+          "a": 0,
+          "x": "L'Élysée a annoncé qu'Emmanuel Macron présidera la cérémonie la semaine prochaine.",
+          "qv": [
+            "Quelle personnalité présidera l'hommage national rendu à la rescapée d'Auschwitz ?",
+            "Qui présidera la cérémonie en mémoire de Ginette Kolinka ?",
+            "À qui revient la présidence de l'hommage national à Ginette Kolinka ?",
+            "Quel responsable politique présidera l'hommage à la rescapée d'Auschwitz ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Ginette Kolinka a été déportée en 1944 à l'âge de 19 ans.",
+          "a": true,
+          "x": "Le Monde : née à Paris en 1925, elle a été déportée en 1944, à 19 ans.",
+          "vv": [
+            {
+              "q": "Ginette Kolinka a été déportée en 1954.",
+              "a": false,
+              "x": "Elle a été déportée en 1944, à 19 ans."
+            },
+            {
+              "q": "Ginette Kolinka est née à Paris en 1925.",
+              "a": true,
+              "x": "Le Monde : née à Paris en 1925 dans une famille juive."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Qui est le président de la Colombie qui affirme avoir été visé par une attaque au drone ?",
+          "c": [
+            "Abelardo de la Espriella",
+            "Gustavo Petro",
+            "Álvaro Uribe",
+            "Iván Duque"
+          ],
+          "a": 0,
+          "x": "The Guardian et Le Monde : Abelardo de la Espriella.",
+          "qv": [
+            "Quel président colombien dit que son hélicoptère a été visé par un drone ?",
+            "Quel chef d'État dénonce une « attaque terroriste » à Pasto ?",
+            "Comment s'appelle le président colombien visé mercredi par une attaque au drone ?",
+            "Quel dirigeant a annoncé la frappe qui a tué 20 dissidents des FARC ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Combien de dissidents des FARC la frappe aérienne a-t-elle tués, selon le gouvernement colombien ?",
+          "a": [
+            "20",
+            "vingt"
+          ],
+          "x": "The Guardian et Al Jazeera : 20 dissidents des FARC tués dans un camp.",
+          "qv": [
+            "Selon le président colombien, combien de dissidents des FARC ont été tués dans la frappe ?",
+            "Quel est le nombre de dissidents des FARC tués dans le camp visé par la frappe ?",
+            "Combien de rebelles des FARC le gouvernement dit-il avoir tués ?",
+            "Quel bilan le président De la Espriella annonce-t-il pour la frappe sur le camp ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🎯 Attaque",
+          "src": "Dépêche :\n\nGinette Kolinka, l'une des dernières rescapées du camp d'Auschwitz-Birkenau, est morte mercredi à 101 ans. L'Élysée a annoncé qu'Emmanuel Macron présidera la semaine prochaine une cérémonie d'hommage national. Elle témoignait régulièrement dans les écoles.\n\n**Rédige** une attaque de 200 signes maximum.",
+          "max": 200,
+          "model": "Ginette Kolinka, rescapée d'Auschwitz, est morte à 101 ans. Emmanuel Macron présidera la semaine prochaine un hommage national à cette passeuse de mémoire.",
+          "crit": [
+            "200 signes maximum",
+            "Ginette Kolinka est nommée",
+            "L'âge ou la qualité de rescapée apparaît",
+            "L'hommage national et Emmanuel Macron apparaissent"
           ]
         }
       ]
