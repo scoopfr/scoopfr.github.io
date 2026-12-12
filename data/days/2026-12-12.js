@@ -386,6 +386,49 @@ window.SCOOP_DAYS['2026-12-12'] = {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o", titre: 'Belgium\'s prime minister resigns after failed budget negotiations', extrait: 'Bart De Wever quits after months of failed negotiations over the country\'s budget.' }
       ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Bercy de nouveau visé : la direction générale du Trésor victime d'une cyberattaque",
+      "sujet": "Les cyberattaques contre les services de l'État",
+      "text": "Le ministère de l'Économie a annoncé samedi 12 décembre que la **direction générale du Trésor** était à son tour victime d'une **cyberattaque**. Plusieurs services de son système informatique ont été **mis hors ligne** de manière préventive, pendant la durée des investigations. Le même jour, les médias rappellent que la **CNIL** avait mis en demeure jeudi la direction générale des finances publiques pour « de nombreux manquements », après **deux intrusions** cet été qui ont conduit à un vol de données.",
+      "why": "Les administrations détiennent des données sensibles : après une intrusion, la **CNIL**, autorité chargée de la protection des données personnelles, peut les **mettre en demeure** de corriger leurs failles.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/12/la-direction-generale-du-tresor-a-son-tour-visee-par-une-cyberattaque-annonce-le-ministere-de-l-economie_6821192_4408996.html", titre: 'La direction générale du Trésor à son tour visée par une cyberattaque, annonce le ministère de l’économie', extrait: 'Jeudi, la Commission nationale de l’informatique et des libertés avait mis en demeure la direction générale des finances publiques pour « de nombreux manquements », après deux intrusions cet été qui ont conduit au vol des données de près de...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-economie-de-nouveau-victime-d-une-cyberattaque-cette-fois-a-la-direction-generale-du-tresor_8326923.html#xtor=RSS-3-[lestitres]", titre: 'Le ministère de l\'Economie de nouveau victime d\'une cyberattaque, cette fois à la direction générale du Trésor', extrait: 'Ce nouvel incident survient dans un contexte délicat pour les systèmes informatiques du ministère de Bercy.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/piratage-en-serie-a-bercy-apres-le-fisc-la-direction-generale-du-tresor-a-son-tour-victime-d-une-cyberattaque-20261212", titre: 'Piratages en série à Bercy : après le Fisc, la direction générale du Trésor à son tour victime d’une cyberattaque', extrait: '«Des services» du système informatique de la direction du Trésor ont été «mis hors ligne de manière préventive pour la durée des investigations».' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/economie/economie-numerique/bercy-de-nouveau-victime-dune-cyberattaque-apres-un-vol-de-donnees-massif-cet-ete-20261212_5WH2IPLJXRBQ5EM2EMGK4FDIWE/", titre: 'Bercy de nouveau victime d’une cyberattaque, après un vol de données massif cet été', extrait: 'Le ministère de l’Economie et des Finances a fait état ce samedi d’une nouvelle cyberattaque visant cette fois la direction générale du Trésor, dont plusieurs services ont été mis «hors ligne» de manière préventive.' }
+      ]
+    },
+    {
+      "tag": "Médias",
+      "title": "Paris : plusieurs milliers de manifestants demandent de « débrancher » CNews",
+      "sujet": "La mobilisation contre la chaîne de Vincent Bolloré",
+      "text": "Plusieurs milliers de personnes ont manifesté samedi 12 décembre à **Paris** et dans d'autres villes de France pour réclamer le retrait de la fréquence TNT de **CNews**, la chaîne de **Vincent Bolloré**. Les manifestants, réunis autour du collectif « **C Mort** », demandent à l'**Arcom** de « débrancher » la chaîne. Cette journée est le point d'orgue d'une **semaine d'actions** contre « l'empire Bolloré ».",
+      "why": "En France, c'est l'**Arcom**, le régulateur de l'audiovisuel, qui attribue les fréquences de la **TNT** et peut décider de les retirer. Les manifestants s'adressent donc à elle.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/12/manifestation-contre-cnews-a-paris-plusieurs-milliers-de-personnes-demandent-a-l-arcom-de-debrancher-la-chaine-de-vincent-bollore_6821135_823449.html", titre: 'Manifestation contre CNews : à Paris, plusieurs milliers de personnes demandent à l’Arcom de « débrancher » la chaîne de Vincent Bolloré', extrait: 'Les organisateurs, réunis au sein d’une coalition baptisée « CMort », appelaient à une manifestation « solennelle, pour honorer les victimes du racisme, mais également festive ». CNews a vu l’hostilité à son égard redoubler depuis l’attenta...' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/medias/des-manifestations-pour-debrancher-cnews-point-dorgue-ce-samedi-dune-semaine-dactions-contre-lempire-bollore-51d6aa64-f639-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Des manifestations pour « débrancher CNews : point d’orgue, ce samedi, d’une semaine d’actions contre « l’empire Bolloré »', extrait: 'À l’appel du collectif « C Mort », plusieurs milliers de manifestants ont battu le pavé ce samedi, pour réclamer le retrait de la fréquence TNT de CNews. Le pic d’une semaine contre « l’empire » du milliardaire Vincent Bolloré, qui s’étend ...' },
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/france/121226/paris-une-manifestation-pour-debrancher-l-empire-bollore", titre: 'À Paris, une manifestation pour «débrancher» l’empire Bolloré', extrait: 'Au terme d’une semaine de mobilisations contre l’influence grandissante de Vincent Bolloré, des manifestants et des manifestantes se sont rassemblés samedi 12 décembre dans plusieurs villes et notamment à Paris. Parmi elles et eux, des prof...' },
+        {
+          "name": "Le Temps (Suisse)",
+          "url": "https://www.letemps.ch/monde/france/paris-centre-nevralgique-de-manifestations-reclamant-de-debrancher-la-chaine-cnews"
+        }
+      ]
     }
   ],
   "memo": [
@@ -1147,6 +1190,74 @@ window.SCOOP_DAYS['2026-12-12'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle direction de Bercy a annoncé samedi 12 décembre une cyberattaque ?",
+          "c": [
+            "La direction générale du Trésor",
+            "La direction générale des douanes",
+            "L'Insee",
+            "La Cour des comptes"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo, Le Figaro : la direction générale du Trésor."
+        },
+        {
+          "t": "vf",
+          "q": "Des services de la direction du Trésor ont été mis hors ligne de manière préventive.",
+          "a": true,
+          "x": "Le Figaro et Libération : services mis « hors ligne » pendant les investigations."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle autorité avait mis en demeure la direction générale des finances publiques jeudi ?",
+          "c": [
+            "La CNIL",
+            "L'Arcom",
+            "L'ANSSI",
+            "La Cour des comptes"
+          ],
+          "a": 0,
+          "x": "Le Monde : la CNIL a relevé « de nombreux manquements »."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle autorité les manifestants du 12 décembre veulent-ils voir retirer la fréquence de CNews ?",
+          "c": [
+            "L'Arcom",
+            "La CNIL",
+            "Le Conseil constitutionnel",
+            "L'Autorité de la concurrence"
+          ],
+          "a": 0,
+          "x": "Le Monde et Ouest-France : ils demandent à l'Arcom de « débrancher » la chaîne."
+        },
+        {
+          "t": "vf",
+          "q": "La manifestation contre CNews a réuni quelques dizaines de personnes à Paris.",
+          "a": false,
+          "x": "Le Monde, Mediapart, Le Temps : plusieurs milliers de personnes."
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nPlusieurs milliers de personnes ont manifesté samedi 12 décembre à Paris et dans d'autres villes pour demander à l'Arcom de retirer la fréquence TNT de CNews, la chaîne de Vincent Bolloré. C'est le point d'orgue d'une semaine d'actions contre « l'empire Bolloré ».\n\n**Rédige** un titre de 80 signes maximum.",
+          "max": 80,
+          "model": "Paris : des milliers de manifestants demandent de « débrancher » CNews",
+          "crit": [
+            "80 signes maximum",
+            "CNews et Paris (ou la manifestation) sont nommés",
+            "La demande à l'Arcom est mentionnée",
+            "Aucun chiffre inventé"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [],
@@ -1162,6 +1273,13 @@ window.SCOOP_DAYS['2026-12-12'] = {
       "at": "18:00",
       "stories": [
         11
+      ]
+    },
+    {
+      "at": "21:00",
+      "stories": [
+        12,
+        13
       ]
     }
   ]
