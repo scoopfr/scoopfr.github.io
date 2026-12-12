@@ -365,6 +365,27 @@ window.SCOOP_DAYS['2026-12-12'] = {
           "name": "The New York Times",
           "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html", titre: 'Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know', extrait: 'Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.' }
       ]
+    },
+    {
+      "tag": "Europe",
+      "title": "Belgique : le Premier ministre Bart De Wever démissionne, faute d'accord sur le budget",
+      "sujet": "La chute d'un gouvernement de coalition",
+      "text": "Le Premier ministre belge, le conservateur flamand **Bart De Wever**, a présenté samedi 12 décembre sa démission au roi **Philippe**, qui l'a acceptée. Après plusieurs mois de négociations, les cinq partis de sa coalition, au pouvoir depuis **février 2025**, n'ont pas réussi à s'entendre sur le **budget**. Il avait déjà tenté de démissionner début novembre, mais le roi avait refusé. La Belgique se retrouve avec un **gouvernement démissionnaire**.",
+      "why": "Dans un **régime parlementaire**, un gouvernement tombe quand sa majorité ne parvient plus à s'entendre sur l'essentiel, ici le **budget**. Le chef de l'État, ici le roi, accepte ou refuse la démission.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/belgique-le-premier-ministre-conservateur-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire_6821174_3210.html", titre: 'Belgique : le premier ministre conservateur, Bart De Wever, démissionne, sur fond de crise budgétaire', extrait: 'Face aux divergences profondes sur l’équilibre entre recettes et dépenses, le dirigeant flamand avait présenté une première fois sa démission au roi Philippe début novembre. Mais le souverain l’avait refusée.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html", titre: 'En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l\'échec de discussions budgétaires, plongeant le pays dans la crise', extrait: 'Le conservateur flamand avait déjà tenté de démissionner début novembre, face à l\'impossibilité de trouver un accord sur le budget avec les cinq partis de sa coalition.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261212-crise-budg%C3%A9taire-en-belgique-le-roi-philippe-a-accept%C3%A9-la-d%C3%A9mission-du-gouvernement-de-wever", titre: 'Crise budgétaire en Belgique: le roi Philippe a accepté la démission du gouvernement De Wever', extrait: 'La Belgique se retrouve avec un gouvernement démissionnaire. Le Premier ministre Bart De Wever a jeté l\'éponge, samedi 12 décembre, après plusieurs mois de négociations budgétaires infructueuses au sein de sa coalition, une démission accept...' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o", titre: 'Belgium\'s prime minister resigns after failed budget negotiations', extrait: 'Bart De Wever quits after months of failed negotiations over the country\'s budget.' }
+      ]
     }
   ],
   "memo": [
@@ -999,6 +1020,133 @@ window.SCOOP_DAYS['2026-12-12'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel Premier ministre a démissionné samedi 12 décembre en Belgique ?",
+          "c": [
+            "Bart De Wever",
+            "Alexander De Croo",
+            "Charles Michel",
+            "Guy Verhofstadt"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo, RFI : Bart De Wever.",
+          "qv": [
+            "Qui dirigeait le gouvernement belge avant sa démission acceptée par le roi ?",
+            "Quel dirigeant conservateur flamand a quitté la tête du gouvernement belge ?",
+            "Quel chef de gouvernement a jeté l'éponge samedi en Belgique ?",
+            "À Bruxelles, qui a présenté sa démission au roi Philippe ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Le roi Philippe a accepté la démission de Bart De Wever.",
+          "a": true,
+          "x": "franceinfo, RFI, Le Figaro : le roi a accepté la démission.",
+          "vv": [
+            {
+              "q": "Bart De Wever avait déjà tenté de démissionner début novembre.",
+              "a": true,
+              "x": "Le Monde et Libération : une première démission présentée début novembre."
+            },
+            {
+              "q": "Le roi avait accepté dès novembre la première démission de Bart De Wever.",
+              "a": false,
+              "x": "Le Monde : le souverain l'avait refusée."
+            },
+            {
+              "q": "La coalition belge réunissait cinq partis.",
+              "a": true,
+              "x": "franceinfo : une coalition de cinq partis."
+            },
+            {
+              "q": "La démission de Bart De Wever est due à un scandale judiciaire.",
+              "a": false,
+              "x": "Elle fait suite à l'échec des négociations budgétaires."
+            }
+          ]
+        },
+        {
+        "t": "input",
+        "q": "Quel roi a accepté la démission du Premier ministre belge ?",
+        "a": [
+          "Philippe",
+          "le roi Philippe"
+        ],
+        "x": "franceinfo, RFI, Le Figaro : le roi Philippe.",
+        "qv": [
+          "Quel souverain belge a accepté le départ de Bart De Wever ?",
+          "Comment s'appelle le roi des Belges qui a accepté la démission ?",
+          "Qui, au palais royal, a validé la démission du chef du gouvernement belge ?",
+          "Le roi qui avait refusé la démission début novembre se prénomme comment ?"
+        ]
+      },
+      {
+          "t": "qcm",
+          "q": "Depuis quand la coalition de Bart De Wever dirigeait-elle la Belgique ?",
+          "c": [
+            "Février 2025",
+            "Novembre 2025",
+            "Janvier 2024",
+            "Juin 2024"
+          ],
+          "a": 0,
+          "x": "Le Figaro et Le Temps : depuis février 2025.",
+          "qv": [
+            "À quelle date le gouvernement De Wever avait-il pris ses fonctions ?",
+            "Le gouvernement qui vient de tomber était en place depuis quand ?",
+            "Depuis quel mois cette coalition gouvernait-elle la Belgique ?",
+            "Bart De Wever est Premier ministre depuis quelle date ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "La Belgique se retrouve avec un gouvernement démissionnaire.",
+          "a": true,
+          "x": "RFI et Ouest-France : un gouvernement démissionnaire.",
+          "vv": [
+            {
+              "q": "Bart De Wever est un dirigeant conservateur flamand.",
+              "a": true,
+              "x": "Le Monde et France 24 : conservateur flamand."
+            },
+            {
+              "q": "La démission a été annoncée un samedi.",
+              "a": true,
+              "x": "France 24 : samedi 12 décembre."
+            },
+            {
+              "q": "Le roi Philippe a refusé la démission du gouvernement samedi.",
+              "a": false,
+              "x": "Il l'a acceptée."
+            },
+            {
+              "q": "Le gouvernement belge est tombé à cause d'un vote de défiance au Parlement.",
+              "a": false,
+              "x": "Les médias évoquent un désaccord interne à la coalition sur le budget."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe Premier ministre belge, le conservateur flamand Bart De Wever, a démissionné samedi 12 décembre, et le roi Philippe a accepté. Après plusieurs mois de négociations, les cinq partis de sa coalition n'ont pas réussi à s'entendre sur le budget.\n\n**Rédige** un titre de 80 signes maximum.",
+          "max": 80,
+          "model": "Belgique : le Premier ministre De Wever démissionne, faute d'accord sur le budget",
+          "crit": [
+            "80 signes maximum",
+            "La Belgique ou Bart De Wever est nommé",
+            "La cause (le budget) est mentionnée",
+            "Aucun chiffre inventé"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [],
@@ -1008,6 +1156,12 @@ window.SCOOP_DAYS['2026-12-12'] = {
       "stories": [
         9,
         10
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        11
       ]
     }
   ]
