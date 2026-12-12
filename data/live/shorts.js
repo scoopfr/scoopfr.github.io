@@ -1,324 +1,324 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-11T21:42:52.465Z' }, /*DATA*/{
- "date": "2026-12-11",
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-12T20:25:12.094Z' }, /*DATA*/{
+ "date": "2026-12-12",
  "videos": [
   {
-   "id": "2qRKqZ-dhCE",
-   "source": "Le Monde",
-   "title": "Gadi Eisenkot devient premier ministre d’Israël après avoir été officiellement investi",
-   "published": "2026-12-10T22:04:09+00:00",
-   "story": 0,
-   "curated": true
-  },
-  {
-   "id": "Z0ZW-ZiJZkA",
-   "source": "Le Parisien",
-   "title": "Présidentielle : comment expliquer le phénomène David Lisnard",
-   "published": "2026-12-10T11:04:49+00:00",
-   "story": 1,
-   "curated": true
-  },
-  {
-   "id": "Jmydb1-61VI",
-   "source": "TV5MONDE Info",
-   "title": "Russie : la conférence de presse XXL de Vladimir Poutine",
-   "published": "2026-12-10T16:57:21+00:00",
-   "story": 3,
-   "curated": true
+   "id": "RnF50L2mabg",
+   "source": "Libération",
+   "title": "Israël : le nouveau Premier ministre Gadi Eisenkot ouvre la voie à une nouvelle ère",
+   "published": "2026-12-11T16:01:18+00:00",
+   "story": 4,
+   "curated": false
   },
   {
    "id": "XRj3WH4a6-M",
    "source": "AFP",
    "title": "L’homme qui a giflé Bolloré va déposer plainte contre lui",
    "published": "2026-12-11T16:34:18+00:00",
-   "story": 7,
+   "story": 6,
    "curated": false
   },
   {
-   "id": "UQHMrqiiFjg",
-   "source": "TF1 INFO",
-   "title": "L'arrivée d'Emmanuel Macron à Fort-de-France",
-   "published": "2026-12-11T18:39:45+00:00",
+   "id": "lzZUYPL-pT8",
+   "source": "TV5MONDE Info",
+   "title": "Serbie: onze morts et 1772 blessés après l'explosion d'une usine indique un nouveau bilan provisoire",
+   "published": "2026-12-12T18:43:05+00:00",
+   "story": 9,
+   "curated": false
+  },
+  {
+   "id": "nSj_itENjRI",
+   "source": "Le Monde",
+   "title": "Narendra Modi est au Canada pour sceller le rapprochement des deux pays",
+   "published": "2026-12-12T11:39:51+00:00",
    "story": 10,
    "curated": false
   },
   {
-   "id": "7ZhRP-cOISA",
-   "source": "euronews",
-   "title": "Colombie : après l'attaque au drone contre le président, les autorités accusent la guérilla des FARC",
-   "published": "2026-12-10T18:20:03+00:00",
+   "id": "nLfOQIOQpCU",
+   "source": "franceinfo",
+   "title": "Belgique : le Premier ministre conservateur démissionne",
+   "published": "2026-12-12T16:30:34+00:00",
    "story": 11,
    "curated": false
   },
   {
-   "id": "cYpqc0MvA2M",
-   "source": "euronews",
-   "title": "Ukraine : des frappes russes à Odessa et Dnipro font 2 morts et 10 blessés",
-   "published": "2026-12-11T13:24:44+00:00",
-   "story": 15,
-   "curated": false
-  },
-  {
-   "id": "av_7uqpJU1Q",
-   "source": "France Inter",
-   "title": "Rockstar connaissait très bien Justice avec la BO de GTA 6",
-   "published": "2026-12-11T19:30:02+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "LwPvr8Yplj4",
-   "source": "franceinfo",
-   "title": "Leçon de fléchettes avec le numéro 1 français",
-   "published": "2026-12-11T19:01:51+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "d-6_tqbDtX0",
-   "source": "Brut",
-   "title": "On a demandé à François Damiens comment il prépare ses caméras cachées.",
-   "published": "2026-12-11T19:00:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "jpnC1Bs3Zkg",
-   "source": "HugoDécrypte",
-   "title": "Ces décoration de Noël ont été réalisées à partir de dessins d’enfants",
-   "published": "2026-12-11T19:00:24+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "APbFVQQaLpQ",
+   "id": "U1bKU8V1cQw",
    "source": "TF1 INFO",
-   "title": "🐾 États-Unis : deux chiens policiers prêtent serment avec leurs empreintes",
-   "published": "2026-12-11T19:00:11+00:00",
+   "title": "Route Nationale 2027 : Fabien Roussel nous entraîne sur ses terres du Nord !",
+   "published": "2026-12-12T20:00:27+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "tE0s9Rhc7o4",
-   "source": "France Culture",
-   "title": "Loi 1901, une histoire des associations en France",
-   "published": "2026-12-11T19:00:09+00:00",
+   "id": "uzZAcDMvdEw",
+   "source": "franceinfo",
+   "title": "Jean-Luc Mélenchon reçoit un accueil chaleureux aux Antilles",
+   "published": "2026-12-12T20:00:01+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "gC6bdWZbLN8",
-   "source": "France 24",
-   "title": "Israël : Quel avenir politique pour Benjamin Netanyahu ?",
-   "published": "2026-12-11T18:42:04+00:00",
+   "id": "CZZkslW8E8Q",
+   "source": "franceinfo",
+   "title": "Leïla Bekhti dans Le monde d'Élodie",
+   "published": "2026-12-12T19:01:58+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "_zKbqvXKWrQ",
-   "source": "HugoDécrypte",
-   "title": "L’interprète de Lucia dans GTA VI remporte le prix de la performance dans un jeu vidéo",
-   "published": "2026-12-11T18:20:28+00:00",
+   "id": "xHtRnn7zeGM",
+   "source": "France Inter",
+   "title": "IA ou pas IA dans la musique ? Réponse de Yamê et Phazz",
+   "published": "2026-12-12T19:00:37+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "dLO-GVOwGSY",
-   "source": "HugoDécrypte",
-   "title": "Cet homme a réussi à prendre + de 245 fois l’avion sans payer pendant 4 ans",
-   "published": "2026-12-11T18:06:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "0rve94ApHeQ",
+   "id": "2B95qbXV6CA",
    "source": "euronews",
-   "title": "Des élus américains contre la taxe sur les géants du numérique de l'UE",
-   "published": "2026-12-11T18:05:12+00:00",
+   "title": "Russie-Ukraine : l'UE soutient la perspective de deux courtes trêves pour Noël et le Nouvel An",
+   "published": "2026-12-12T18:22:56+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "kLV4CLjDFLk",
-   "source": "Brut",
-   "title": "MrBeast a privatisé le Colisée de Rome pour une vidéo et ça fait polémique en Italie",
-   "published": "2026-12-11T18:02:05+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "1_ICdj29GIY",
-   "source": "franceinfo",
-   "title": "Édouard Philippe voit-il filer sa campagne ?",
-   "published": "2026-12-11T18:00:33+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "5BnoK885dcg",
-   "source": "RFI",
-   "title": "Le Cambodge au défi de l'arnaque en ligne #scam #arnaque #cambodge",
-   "published": "2026-12-11T17:30:19+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "7Q-Mcm5gSOw",
+   "id": "_U3ERfndljs",
    "source": "France Inter",
-   "title": "Peut-on être amis sans avoir aucun goût en commun ?",
-   "published": "2026-12-11T17:30:13+00:00",
+   "title": "Le duo Cocanha et son folklore engagé et rugissant",
+   "published": "2026-12-12T18:15:31+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "e94qLXLyteg",
-   "source": "France 24",
-   "title": "Soudan : Une église médiévale révèle un pan méconnu de l’histoire du pays",
-   "published": "2026-12-11T17:24:55+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ayNNgFhw2x0",
-   "source": "France 24",
-   "title": "Punch, le petit singe qui avait marqué les réseaux sociaux, est mort",
-   "published": "2026-12-11T17:10:23+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "z_ylJMzF8Pc",
-   "source": "franceinfo",
-   "title": "Ces pancartes des mobilisations lycéennes entrent au musée",
-   "published": "2026-12-11T17:01:20+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "u0U-F2hO3ZY",
+   "id": "5wXlxygPHBw",
    "source": "TF1 INFO",
-   "title": "Lumineux et même clignotant : voici le nouveau passage piétons",
-   "published": "2026-12-11T17:00:19+00:00",
+   "title": "Paris : un bébé de 7 mois oublié pendant plusieurs heures dans une crèche, sa famille dépose plainte",
+   "published": "2026-12-12T18:04:57+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "auI0o3mcGvM",
-   "source": "France Inter",
-   "title": "Pourquoi le comédien Jean-Baptiste Darosey monte sur scène en hommage à sa mère",
-   "published": "2026-12-11T17:00:10+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "fJXLfg-zkl0",
-   "source": "France Culture",
-   "title": "Est-on en train d'oublier les droits humains ?",
-   "published": "2026-12-11T17:00:01+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Z9Ch09nb7Nk",
-   "source": "France Inter",
-   "title": "Assemblée de 150 citoyens tirés au sort : \"Il serait temps que les politiques écoutent le peuple\"",
-   "published": "2026-12-11T16:45:15+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "i-GIwlOxmGk",
+   "id": "YZ2-1FmzzXs",
    "source": "Brut",
-   "title": "Les mots forts du père de Valentin tué à Nîme à coups de couteau",
-   "published": "2026-12-11T16:34:57+00:00",
+   "title": "Les 31 candidates du concours Miss France 2027.",
+   "published": "2026-12-12T18:00:48+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "_XbF4ZNG-GY",
-   "source": "franceinfo",
-   "title": "Attenta terr0riste au cœur de Kiev",
-   "published": "2026-12-11T16:30:52+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "u8ilXXR8L2M",
+   "id": "wySy5achMXs",
    "source": "Le Parisien",
-   "title": "Ces batteries collées sont impossibles à réparer",
-   "published": "2026-12-11T16:20:16+00:00",
+   "title": "Ce ministre démissionne sur la chorégraphie culte de « Love Actually »",
+   "published": "2026-12-12T17:59:27+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "q4S-tI63ufk",
+   "id": "6HansHTKgkg",
    "source": "TF1 INFO",
-   "title": "Ils gagnent 30 à 70 euros par mois en ouvrant un relais colis chez eux !",
-   "published": "2026-12-11T16:00:35+00:00",
+   "title": "L'arrivée de Natacha Polony à son premier meeting dans le 12e arrondissement de Paris",
+   "published": "2026-12-12T17:52:22+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "ikVUHE_TUJY",
-   "source": "TV5MONDE Info",
-   "title": "Afrique : les meilleurs conseils d'Abena pour voyager",
-   "published": "2026-12-11T16:00:22+00:00",
+   "id": "VBkHcesFblU",
+   "source": "France Inter",
+   "title": "Adèle Castillon se compare aux autres artistes dont elle est fan",
+   "published": "2026-12-12T17:30:10+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "famKiBM2j28",
-   "source": "Libération",
-   "title": "Marine Le Pen ne veut pas respecter la constitution.",
-   "published": "2026-12-11T15:39:52+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "CrGODY2D8rM",
+   "id": "ZnMOtT1rBOc",
    "source": "franceinfo",
-   "title": "Les sommets enneigés du pic Tiantan, en Chine",
-   "published": "2026-12-11T15:30:53+00:00",
+   "title": "Des hommes arrêtés pour trafic de mousse végétale",
+   "published": "2026-12-12T17:05:16+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "unCL3OE5AF8",
-   "source": "euronews",
-   "title": "Une médecin pointe les risques de consulter l'IA pour sa santé",
-   "published": "2026-12-11T15:13:00+00:00",
+   "id": "OEbLLfz-hGs",
+   "source": "France Inter",
+   "title": "Faut-il supprimer le 49.3 ? \"Non, c'est une arme indispensable\", répond Gilles Finchelstein",
+   "published": "2026-12-12T17:00:09+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "kCIGiwmdyb4",
-   "source": "franceinfo",
-   "title": "Un nouveau traitement pour la migraine",
-   "published": "2026-12-11T15:01:12+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "-6PQoJYN0wU",
-   "source": "TF1 INFO",
-   "title": "➡️💻 Objets volés : vous pouvez les retrouver en ligne !",
-   "published": "2026-12-11T15:00:20+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ReQFTFeab5c",
-   "source": "France Culture",
-   "title": "💬 \"Une association est nécessairement politique\", rappelle le sociologue Julien Talpin",
-   "published": "2026-12-11T15:00:17+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "HRSBupTv9vs",
+   "id": "OT5OBemBdjk",
    "source": "RFI",
-   "title": "RDC - Ebola : la suspension des primes américaines menace-t-elle la riposte ? #rdc #ebola #kinshasa",
-   "published": "2026-12-11T14:39:37+00:00",
+   "title": "Mansplaining : même sa fromagère y a eu droit !",
+   "published": "2026-12-12T17:00:00+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "NjDJtasP-9k",
+   "source": "Brut",
+   "title": "Il a enquêté pendant dix ans sur Nicolas Sarkozy",
+   "published": "2026-12-12T16:01:41+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "PwKAeHi7Y_c",
+   "source": "TF1 INFO",
+   "title": "Explosion en Serbie : des destructions sur plusieurs kilomètres, l'état d'urgence déclaré",
+   "published": "2026-12-12T15:27:21+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "gKA2cM0LntQ",
+   "source": "franceinfo",
+   "title": "Le super-pouvoir du cachalot à la tête tordue",
+   "published": "2026-12-12T15:01:25+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "36IVd5uE44A",
+   "source": "HugoDécrypte",
+   "title": "Une maison inspirée du film « Là-Haut » s’est envolée en Californie, portée par des ballons d’hélium",
+   "published": "2026-12-12T14:42:09+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "2Wj0_oJdeVY",
+   "source": "TF1 INFO",
+   "title": "Marine Le Pen est arrivée à Mayotte : première étape d'un déplacement de campagne en outre-mer",
+   "published": "2026-12-12T14:34:22+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "PMVudMzzZUA",
+   "source": "Le Parisien",
+   "title": "Son manteau bloqué dans les portes d'un train en marche, elle frôle la mort",
+   "published": "2026-12-12T14:23:01+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "GclUufg4EHM",
+   "source": "France Culture",
+   "title": "Banquets du Canon français : \"Beaucoup de jeunes ruraux ne se reconnaissent pas là-dedans\"",
+   "published": "2026-12-12T14:00:20+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "_GfJpOiJu4s",
+   "source": "franceinfo",
+   "title": "Périscolaire : les raisons d'un scandale",
+   "published": "2026-12-12T13:55:58+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ymVKlyF0Rww",
+   "source": "TV5MONDE Info",
+   "title": "Burkina Faso : une démonstration de force du pouvoir militaire",
+   "published": "2026-12-12T13:16:01+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "rVxwrHWhgws",
+   "source": "franceinfo",
+   "title": "États-Unis : une fusillade fait un mort aux abords d'une mosquée",
+   "published": "2026-12-12T13:00:55+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "08vgS3-kEVg",
+   "source": "France Inter",
+   "title": "Les débuts difficiles de Léa Issert",
+   "published": "2026-12-12T11:30:24+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "WcCr0N_CEe4",
+   "source": "TV5MONDE Info",
+   "title": "Cameroun : au coeur de la course Ngondo",
+   "published": "2026-12-12T11:09:01+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "gK3USCWv-CQ",
+   "source": "franceinfo",
+   "title": "Hervé Novelli, invité du 8.30 franceinfo",
+   "published": "2026-12-12T11:03:12+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "YnzGPr7GLYw",
+   "source": "Libération",
+   "title": "Mort de Ginette Kolinka, inlassable mémoire des camps",
+   "published": "2026-12-12T11:00:35+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "TzrsT_wr_pY",
+   "source": "France Inter",
+   "title": "Pourquoi il a fallu créer Orsay : \"Le XIXe ne se réduit pas à l'impressionnisme\"",
+   "published": "2026-12-12T11:00:27+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "-VT1qPn7yV4",
+   "source": "TF1 INFO",
+   "title": "Fausses disputes entre Harry et Meghan : notre équipe des Vérificateurs a enquêté 🔎",
+   "published": "2026-12-12T11:00:00+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "vmktxM_SWYY",
+   "source": "franceinfo",
+   "title": "Le jackpot de l'EuroMillions a été remporté en France",
+   "published": "2026-12-12T10:19:35+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "y8T11C_gRrc",
+   "source": "franceinfo",
+   "title": "Le fiasco de la tentative de réintroduction des aras de Spix au Brésil",
+   "published": "2026-12-12T09:01:30+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "nwRMqFIGO1k",
+   "source": "TF1 INFO",
+   "title": "L'émotion de Jean Reno et Darius Rochebin",
+   "published": "2026-12-12T09:00:34+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "sbKg5Uv6v6w",
+   "source": "AFP",
+   "title": "Sophie Adenot, prête à remettre un pied dans l'espace",
+   "published": "2026-12-12T08:01:41+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "vYmAowkimVU",
+   "source": "TF1 INFO",
+   "title": "🐎 En Chine, ce centre commercial XXL abrite un poney club… sur son toit !",
+   "published": "2026-12-12T08:00:22+00:00",
    "story": null,
    "curated": false
   }
