@@ -1,0 +1,742 @@
+/* Scoop — édition du 2026-12-12 (actualité du vendredi 11 décembre 2026) */
+window.SCOOP_DAYS = window.SCOOP_DAYS || {};
+window.SCOOP_DAYS['2026-12-12'] = {
+  "date": "2026-12-12",
+  "title": "Trêves de fête en Ukraine, Lecornu échappe à la censure, shutdown évité aux États-Unis",
+  "intro": "Donald Trump annonce deux courtes trêves de fête en Ukraine, tandis que le gouvernement Lecornu survit à deux motions de censure grâce au RN. Voici les infos de la veille à maîtriser.",
+  "word": {
+    "term": "Enquête préliminaire",
+    "def": "Phase d'enquête menée par le parquet, sans mise en examen ni juge d'instruction, pour vérifier si des faits justifient des poursuites. Les personnes entendues, comme **Bally Bagayoko** par le Parquet national financier, sont présumées innocentes."
+  },
+  "glossary": [
+    {
+      "term": "Parquet national financier",
+      "def": "Parquet spécialisé dans les atteintes graves à la probité et les fraudes fiscales complexes. Il poursuit notamment la corruption et le détournement de fonds publics.",
+      "cat": "Justice",
+      "aliases": [
+        "Parquet national financier",
+        "PNF"
+      ]
+    },
+    {
+      "term": "Concussion",
+      "def": "Délit commis par un agent public qui perçoit ou exonère indûment des sommes. Il fait partie des atteintes à la probité.",
+      "cat": "Justice",
+      "aliases": [
+        "Concussion"
+      ]
+    },
+    {
+      "term": "Amnistie",
+      "def": "Mesure légale qui efface le caractère délictueux de certains faits. Elle diffère de la grâce, qui dispense seulement d'exécuter une peine.",
+      "cat": "Justice",
+      "aliases": [
+        "Amnistie",
+        "amnistié"
+      ]
+    }
+  ],
+  "tagColors": {
+    "Politique": "#3A86FF",
+    "Climat": "#2B9348",
+    "Monde": "#0FA3B1",
+    "Économie": "#F4A261",
+    "Médias": "#E63946",
+    "Justice": "#8E44AD",
+    "Europe": "#4361EE",
+    "Société": "#D6336C",
+    "Sciences": "#7B2CBF",
+    "Culture": "#E76F51"
+  },
+  "stories": [
+    {
+      "tag": "Monde",
+      "title": "Ukraine : Trump annonce deux trêves de fête acceptées par Poutine, Zelensky les soutient",
+      "sujet": "Une annonce de cessez-le-feu temporaire sur le front ukrainien",
+      "text": "Après un entretien téléphonique avec **Vladimir Poutine** vendredi 11 décembre, **Donald Trump** a annoncé deux courtes trêves en Ukraine : l'une les **31 décembre et 1er janvier** (Nouvel An), l'autre les **6 et 7 janvier** (Noël orthodoxe). Il a aussi annoncé un échange de **3 404 prisonniers**. Le président ukrainien **Volodymyr Zelensky** soutient le projet, y voyant « une chance pour arrêter la guerre ». Le Monde juge ces trêves « aux contours incertains », et 20 Minutes note que de féroces attaques russes ont eu lieu le même jour.",
+      "why": "Un **cessez-le-feu** suspend les combats sans y mettre fin : il ne vaut pas accord de paix. Ici, la trêve est annoncée par un médiateur (les États-Unis) et dépend de l'acceptation des deux belligérants, ce qui explique les doutes sur sa portée.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html#xtor=RSS-3-[lestitres]", titre: 'Volodymyr Zelensky soutient le projet de cessez-le-feu pour les fêtes de fin d\'année proposé par les Etats-Unis et accepté par la Russie', extrait: 'Le président américain Donald Trump a assuré en début de soirée que Vladimir Poutine avait accepté une trêve le 31 décembre et le 1er janvier, et une autre les 6 et 7 janvier, dates du Noël orthodoxe. Une autre trêve autour du 25 décembre e...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump", titre: 'Ukraine : Vladimir Poutine accepte deux trêves pour les fêtes, selon Donald Trump', extrait: 'Après un entretien téléphonique avec son homologue russe vendredi 11 décembre, Donald Trump a annoncé deux courtes trêves en Ukraine, au Nouvel An et au Noël orthodoxe, ainsi qu\'un échange de 3 404 prisonniers. Une troisième trêve, autour d...' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261211-chance-pour-arreter-la-guerre-zelensky-soutient-projet-cessez-le-feu-de-trump-ukraine-russie", titre: '"Une chance pour arrêter la guerre" : Zelensky soutient le projet de cessez-le-feu pour les fêtes', extrait: 'Le président ukrainien, Volodymyr Zelensky, a déclaré, vendredi, soutenir la proposition de cessez-le-feu formulée par Donald Trump pour les fêtes. Plus tôt, le président américain s\'était entretenu avec son homologue russe, Vladimir Poutin...' },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/donald-trump-se-felicite-du-merveilleux-cadeau-de-vladimir-poutine-une-treve-de-quelques-jours-en-ukraine-aux-contours-incertains_6821041_3210.html", titre: 'Donald Trump se félicite du « merveilleux cadeau » de Vladimir Poutine : une trêve de quelques jours en Ukraine aux contours incertains', extrait: 'Après un échange téléphonique avec son homologue russe, le président américain a annoncé, vendredi, deux cessez-le-feu entre Moscou et Kiev.' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/11/trump-annonce-que-poutine-accepte-deux-treves-en-ukraine-pendant-les-fetes-et-un-echange-d", titre: 'Trump annonce que Poutine accepte deux trêves en Ukraine pendant les fêtes et un échange de prisonniers', extrait: 'Le président américain a affirmé que les trêves temporaires couvriront le Nouvel An et Noël orthodoxe, et qu\'un échange de prisonniers permettra à plus de 3 400 personnes de rentrer chez elles.' }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Budget : Lecornu échappe à deux motions de censure grâce au RN",
+      "sujet": "Le gouvernement face à deux motions de censure sur le budget",
+      "text": "Vendredi 11 décembre, les deux motions de censure déposées à l'Assemblée nationale par les oppositions de gauche ont échoué à faire chuter le gouvernement de **Sébastien Lecornu**. Mardi, le Premier ministre avait déclenché l'**article 49.3** de la Constitution sur le budget de la Sécurité sociale. Le **Rassemblement national** a jugé qu'un compromis proposé par le gouvernement sur l'**abattement fiscal des retraités** suffisait pour ne pas censurer, « la perspective d'une crise financière » étant écartée. De nouvelles motions de censure doivent être débattues la semaine prochaine.",
+      "why": "Une motion de censure doit réunir la **majorité absolue** des députés (289 sur 577) pour faire tomber le gouvernement. La gauche seule n'atteint pas ce seuil : l'attitude du RN, qui ne vote pas la censure, est donc décisive.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-sebastien-lecornu-evite-la-censure-et-continue-son-pas-de-deux-avec-le-rn_6821038_823448.html", titre: 'Budget 2027 : Sébastien Lecornu évite la censure et continue son pas de deux avec le RN', extrait: 'Les deux motions déposées à l’Assemblée nationale par les oppositions de gauche ont échoué, vendredi, à faire chuter le gouvernement. Mardi, le premier ministre avait déclenché l’article 49.3 de la Constitution sur le premier volet du proje...' },
+        {
+          "name": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/vu-de-l-etranger-lecornu-survit-a-deux-motions-de-censure-grace-a-la-bouee-de-sauvetage-tendue-par-le-rn_294914", titre: 'Lecornu survit à deux motions de censure grâce à “la bouée de sauvetage” tendue par le RN', extrait: 'Le Premier ministre avait engagé la responsabilité de son gouvernement en recourant à l’article 49.3 de la Constitution sur le budget de la Sécurité sociale. Grâce “à la bienveillance du Rassemblement national”, commente la presse étrangère...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/moyen-orient/en-direct-examens-des-motions-de-censure-et-nouveaux-493-suivez-la-journee-chargee-du-gouvernement-lecornu-20261211_LJXKNDFWTJH6FD2D6LNAKVAXPM/", titre: 'Budget : le risque de censure s’éloigne, Sébastien Lecornu estime que la «crise financière» aussi', extrait: 'Le RN a jugé ce vendredi 11 décembre en fin de journée qu’un compromis proposé par le gouvernement sur l’abattement fiscal des retraités pouvait suffire à ne pas censurer l’exécutif à laisser passer son budget 2027.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/politique/4269205-20261211-direct-presidentielle-2027-pourvoi-cassation-pen-examine-4-mars-lisnard-veut-antidote-extremes?at_medium=display&at_campaign=149", titre: 'Présidentielle 2027 : Le RN va encore s\'abstenir de censurer Lecornu, « la perspective d\'une crise financière écartée »', extrait: 'Annonces, petites phrases, programmes… Revivez avec nous les informations de ce vendredi 11 décembre concernant la campagne présidentielle et les débats mouvementés sur le budget 2027' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "États-Unis : le Sénat adopte un budget provisoire et évite le « shutdown » avant Noël",
+      "sujet": "Le budget fédéral américain à quelques heures d'une échéance",
+      "text": "Vendredi soir, le **Sénat américain** a adopté par **82 voix contre 14** un budget provisoire, à quelques heures de l'échéance de minuit. Le texte, déjà voté par la Chambre des représentants, doit encore être **promulgué par Donald Trump** pour écarter officiellement la paralysie de l'État fédéral à l'approche des fêtes. Les démocrates n'ont pas obtenu de restrictions sur le financement militaire de la guerre contre l'Iran.",
+      "why": "Le **shutdown** est la paralysie de l'administration fédérale américaine quand le Congrès ne vote pas les crédits à temps. Un budget provisoire (« stopgap ») gagne du temps sans régler le fond du budget.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/aux-etats-unis-le-shutdown-evite-de-justesse-avant-noel-avec-l-adoption-au-senat-d-un-budget-provisoire_6820972_3210.html", titre: 'Aux Etats-Unis, le shutdown évité de justesse avant Noël avec l’adoption au Sénat d’un budget provisoire', extrait: 'Le texte, adopté par 82 voix contre 14, vendredi, doit encore être promulgué par Donald Trump, pour officiellement écarter le spectre d’une paralysie budgétaire à l’approche des fêtes de fin d’année.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261212-%C3%A9tats-unis-le-congr%C3%A8s-adopte-un-budget-et-%C3%A9vite-la-paralysie-de-l-%C3%A9tat-f%C3%A9d%C3%A9ral-avant-no%C3%ABl", titre: 'États-Unis: le Congrès adopte un budget et évite la paralysie de l\'État fédéral avant Noël', extrait: 'Les États-Unis ont évité de justesse vendredi 11 décembre une paralysie de l\'État fédéral avant Noël grâce à l\'adoption au Sénat d\'un texte budgétaire, à quelques heures seulement de l\'échéance de minuit.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/etats-unis-le-congres-adopte-un-budget-et-evite-un-shutdown-20261212", titre: 'États-Unis : le Congrès adopte un budget et évite un «shutdown»', extrait: 'Les sénateurs américains ont adopté vendredi soir une résolution budgétaire, évitant la paralysie de l’État fédéral à quelques heures de l’échéance.' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss", titre: 'Senate passes funding bill to avert US government shutdown', extrait: 'The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.' },
+        {
+          "name": "France 24 English",
+          "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown", titre: 'US Senate passes stopgap funding bill to avert Christmas shutdown', extrait: 'The Republican-led ⁠US Senate passed legislation late Friday to avert a holiday-season government shutdown just hours before a midnight deadline. While Democrats failed to include restrictions on military funding for the Iran war, the bill,...' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Milwaukee : un tireur de 19 ans attaque un centre islamique, une personne tuée",
+      "sujet": "Une fusillade dans un lieu de culte aux États-Unis",
+      "text": "Vendredi 11 décembre, un tireur de **19 ans** a ouvert le feu devant le centre islamique de **Milwaukee** (Wisconsin), tuant une personne et en blessant une autre. Il portait une **croix gammée** sur son gilet pare-balles et a été abattu par un individu armé présent sur place (un témoin selon franceinfo, un agent de sécurité selon 20 Minutes). La police a parlé d'une **attaque ciblée contre la communauté musulmane**. Le FBI est intervenu.",
+      "why": "Qualifier une attaque de **ciblée** (ici contre une communauté) oriente l'enquête vers un motif haineux. Les médias divergent sur le statut de la personne qui a abattu le tireur : le journaliste signale cette différence plutôt que de trancher.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/usa/fusillades-aux-etats-unis/aux-etats-unis-un-tireur-a-vise-un-centre-islamique-faisant-un-mort-et-un-blesse-a-milwaukee-avant-d-etre-abattu-par-un-temoin_8325993.html#xtor=RSS-3-[lestitres]", titre: 'Aux Etats-Unis, un tireur a visé un centre islamique faisant un mort et un blessé, à Milwaukee, avant d\'être abattu par un témoin', extrait: 'Agé de 19 ans, le tireur arborait une croix gammée sur son gilet pare-balles, a déclaré le chef de la police locale, lors d\'une conférence de presse.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261211-%C3%A9tats-unis-un-tireur-fait-plusieurs-victimes-dans-un-centre-islamique-%C3%A0-milwaukee", titre: 'États-Unis: un tireur fait plusieurs victimes dans un centre islamique à Milwaukee', extrait: 'Le tireur qui a ouvert le feu vendredi 11 décembre dans un centre islamique de Milwaukee, dans le nord des États-Unis, a tué une personne et en a blessé une autre avant d\'être abattu par un témoin, a annoncé la police. Le tireur, âgé de 19 ...' },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/etats-unis-deux-morts-et-un-blesse-dans-une-fusillade-au-centre-islamique-de-milwaukee_6820807_3210.html", titre: 'Etats-Unis : un tireur a fait un mort et un blessé au centre islamique de Milwaukee', extrait: 'L’assaillant, qui portait une croix gammée sur son gilet pare-balles, a visé, vendredi, selon la police et les témoins, la communauté musulmane. Il a été abattu par un individu armé qui assistait à la scène.' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss", titre: 'One person killed in \'targeted attack on Muslim community\' at Milwaukee mosque', extrait: 'The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.' },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss", titre: 'Police: Milwaukee shooting a ‘targeted attack on Muslim community’', extrait: 'A gunman killed one person at a mosque in Milwaukee in what police described as a targeted attack on Muslims.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Israël : Eisenkot, première journée au pouvoir, l'ambassadeur aux États-Unis démissionne",
+      "sujet": "Les débuts du nouveau pouvoir en Israël",
+      "text": "Pour sa première journée complète à la tête du gouvernement israélien, **Gadi Eisenkot** a promis d'augmenter la taille de l'armée et de renforcer les réservistes, et a rencontré **Benyamin Nétanyahou**, désormais chef de l'opposition. L'ambassadeur d'Israël aux États-Unis, **Yechiel Leiter**, proche de Nétanyahou, a démissionné. Donald Trump a félicité Eisenkot et l'a invité à la Maison Blanche, tandis que Nétanyahou promet de continuer le combat. À Gaza, les Palestiniens restent prudents ; le président **Mahmoud Abbas** se dit prêt à coopérer.",
+      "why": "Un changement de Premier ministre entraîne souvent celui des **ambassadeurs de confiance** : Leiter reconnaît lui-même la nécessité d'un homme de confiance à un poste aussi sensible. Pour Israël, il s'agit aussi de redorer son image auprès des pays occidentaux.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/l-ambassadeur-d-israel-aux-etats-unis-demissionne-apres-l-arrivee-du-nouveau-premier-ministre-gadi-eisenkot_6820906_3210.html", titre: 'L’ambassadeur d’Israël aux Etats-Unis démissionne après l’arrivée du nouveau premier ministre Gadi Eisenkot', extrait: 'Yechiel Leiter, proche de Benyamin Nétanyahou, a déclaré à son successeur « comprendre la nécessité de disposer d’un homme de confiance à un poste aussi sensible », alors que son pays tente de redorer son image auprès des pays occidentaux.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261212-isra%C3%ABl-%C3%A0-gaza-les-palestiniens-prudents-apr%C3%A8s-l-arriv%C3%A9e-au-pouvoir-de-gadi-eisenkot", titre: 'Israël: à Gaza, les Palestiniens prudents après l\'arrivée au pouvoir de Gadi Eisenkot', extrait: 'Le nouveau Premier ministre israélien Gadi Eisenkot a réussi à évincer Benyamin Netanyahu. À travers le monde, beaucoup de pays expriment un certain soulagement. Côté palestinien, le président Mahmoud Abbas se dit prêt à coopérer avec le go...' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss", titre: 'Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on', extrait: 'The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.' },
+        {
+          "name": "France 24 English",
+          "url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office", titre: 'Israel\'s Eisenkot vows to boost military, meets Netanyahu on first day in office', extrait: 'Israel\'s new Prime ​Minister Gadi Eisenkot vowed to boost the size of the military and expand reservist ranks on his first full day in office on Friday. Eisenkot also met his predecessor Benjamin Netanyahu, now head of the opposition.' }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Antilles : Macron reconnaît « pas à la hauteur » et renforce la lutte contre le narcotrafic",
+      "sujet": "Un déplacement présidentiel en outre-mer sur la sécurité",
+      "text": "Vendredi 11 décembre en **Martinique**, **Emmanuel Macron** a reconnu les insuffisances de son action (« pas à la hauteur »), à cinq mois de son départ de l'Élysée. Il a annoncé un renforcement des moyens de lutte contre le **narcotrafic** aux Antilles, devenues un point de transit privilégié du trafic de drogue. « Nous ne lâcherons rien et nous l'emporterons », a-t-il affirmé.",
+      "why": "Le **narcotrafic** est un enjeu de sécurité qui touche l'outre-mer, sur la route des drogues vers l'Europe. Pour un chef de l'État en fin de mandat, reconnaître ses insuffisances est un exercice rare, à noter dans une revue de presse politique.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://la1ere.franceinfo.fr/guadeloupe/nous-l-emporterons-macron-annonce-de-nouveaux-moyens-contre-le-narcotrafic-aux-antilles-1766603.html#xtor=RSS-3-[lestitres]", titre: '"Nous l\'emporterons" : Emmanuel Macron annonce de nouveaux moyens pour lutter contre le narcotrafic aux Antilles', extrait: '"Nous ne lâcherons rien et nous l\'emporterons" : Emmanuel Macron a annoncé vendredi depuis la Martinique un renforcement des moyens de lutte contre le narcotrafic dans les Antilles, devenues un point de transit privilégié entre l\'Amérique d...' },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/politique/pas-a-la-hauteur-aux-antilles-emmanuel-macron-fait-son-mea-culpa-20261212"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/11/outre-mer-macron-fait-ses-adieux-melenchon-et-le-pen-a-la-conquete-des-voix", titre: 'Outre-mer : Emmanuel Macron fait ses adieux, Jean-Luc Mélenchon et Marine Le Pen à la conquête des voix', extrait: 'Emmanuel Macron se rend aux Antilles pour une tournée-bilan. Jean-Luc Mélenchon et Marine Le Pen convoitent quant à eux un électorat ultramarin qui pourrait faire la différence en 2027. Le leader insoumis se rend en Martinique et en Guadelo...' }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Guinée : Vincent Bolloré et Alpha Condé comparaîtront le 22 mars pour corruption",
+      "sujet": "Un homme d'affaires français et un ex-chef d'État convoqués par une justice africaine",
+      "text": "Le milliardaire français **Vincent Bolloré** et l'ex-président guinéen **Alpha Condé** comparaîtront le **22 mars** devant la justice guinéenne. Le parquet de la **Cour de répression des infractions économiques et financières**, juridiction anticorruption, poursuit les deux hommes pour « **corruption et blanchiment** » dans une affaire liée au port de Conakry, avec une attribution remontant à 2011. Il voit un lien entre le « soutien financier et matériel » du milliardaire à l'ex-président et cette attribution.",
+      "why": "Une personne **poursuivie** reste présumée innocente jusqu'à une condamnation définitive. La compétence d'une juridiction spécialisée (ici anticorruption) montre que l'affaire relève de la délinquance économique et financière.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/11/vincent-bollore-et-alpha-conde-comparaitront-le-22-mars-en-guinee-pour-corruption-autour-du-port-de-conakry_6820735_3212.html", titre: 'Vincent Bolloré et Alpha Condé comparaîtront le 22 mars, en Guinée, pour corruption autour du port de Conakry', extrait: 'Le parquet de la Cour de répression des infractions économiques et financières, juridiction anticorruption guinéenne, voit un lien entre le « soutien financier et matériel » du milliardaire français à l’ex-président guinéen et l’attribution...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/afrique/20261211-guin%C3%A9e-vincent-bollor%C3%A9-et-alpha-cond%C3%A9-convoqu%C3%A9s-le-22-mars-par-la-justice-guin%C3%A9enne", titre: 'Guinée: Vincent Bolloré et Alpha Condé convoqués le 22 mars par la justice', extrait: 'L\'homme d\'affaires français Vincent Bolloré et l\'ex-président guinéen Alpha Condé sont convoqués le 22 mars par la justice guinéenne. Ils sont poursuivis pour « corruption et blanchiment » dans une affaire liée à l\'attribution en 2011 du te...' }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Saint-Denis : le maire Bally Bagayoko entendu sur son emploi à la RATP",
+      "sujet": "Un maire auditionné dans une enquête financière",
+      "text": "Le maire LFI de Saint-Denis, **Bally Bagayoko**, a été entendu vendredi 11 décembre par les enquêteurs dans le cadre d'une **enquête préliminaire** du **Parquet national financier** (PNF), ouverte en août pour « détournement de fonds publics, recel et **concussion** ». L'enquête porte sur son emploi à la **RATP**. Selon 20 Minutes, il avait lui-même demandé à être entendu.",
+      "why": "Une **audition** dans une enquête préliminaire n'est pas une mise en examen : la personne est présumée innocente. Le Parquet national financier est compétent pour les atteintes graves à la probité.",
+      "sources": [
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/le-maire-de-saint-denis-bally-bagayoko-auditionne-dans-une-enquete-sur-son-emploi-a-la-ratp-20261211", titre: 'Le maire LFI de Saint-Denis, Bally Bagayoko, auditionné dans une enquête sur son emploi à la RATP', extrait: 'Bally Bagayoko est entendu depuis vendredi matin par les enquêteurs dans le cadre d’une enquête préliminaire du parquet national financier (PNF).' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/police-justice/bally-bagayoko-entendu-par-la-justice-sur-son-emploi-a-la-ratp-20261211_KYZAIJTPFZDH5FOJ3JDJA5UFXY/", titre: 'Bally Bagayoko entendu par la justice sur son emploi à la RATP', extrait: 'Le maire de Saint-Denis a été auditionné ce vendredi 11 décembre dans le cadre d’une enquête du Parquet national financier, ouverte en août pour «détournement de fonds publics, recel et concussion».' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/justice/4269513-20261211-saint-denis-bally-bagayoko-entendu-enquete-parquet-financier-emploi-ratp?at_medium=display&at_campaign=149", titre: 'Saint-Denis : Bally Bagayoko entendu dans l’enquête du parquet financier sur son emploi à la RATP', extrait: 'Le Parquet national financier enquête depuis août sur les conditions d’emploi de Bally Bagayoko à la RATP. Le maire de Saint-Denis, qui avait demandé à être entendu, a répondu à une convocation ce vendredi' }
+      ]
+    },
+    {
+      "tag": "Europe",
+      "title": "Espagne : Carles Puigdemont rentre en Catalogne après neuf ans d'exil",
+      "sujet": "Le retour d'un exilé politique dans une région d'Espagne",
+      "text": "L'indépendantiste catalan **Carles Puigdemont**, exilé en **Belgique** depuis neuf ans, rentre en Espagne le **12 décembre 2026**, après avoir été définitivement blanchi par la justice espagnole. Il était poursuivi pour la tentative avortée de sécession de la Catalogne en **2017**, et bénéficie d'une **amnistie**. Il annonçait ce retour depuis le 25 novembre. RFI y voit un possible « changement de cycle » pour l'indépendantisme catalan.",
+      "why": "Une **amnistie** efface les faits reprochés, à la différence de la grâce, qui dispense d'exécuter une peine. Elle est ici au cœur du retour d'un leader indépendantiste.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/carles-puigdemont-le-retour-en-catalogne-d-un-independantiste-en-quete-de-revanche_6821118_4500055.html", titre: 'Carles Puigdemont, le retour en Catalogne d’un indépendantiste en quête de revanche', extrait: 'Définitivement amnistié par la justice, le leader indépendantiste, qui était poursuivi pour sa tentative avortée de sécession de la catalogne en 2017, revient en Espagne. Il compte bien reprendre le combat alors que son parti a obtenu un pi...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261212-espagne-le-retour-de-puigdemont-peut-marquer-un-changement-de-cycle-pour-l-ind%C3%A9pendantisme-catalan", titre: 'Espagne: «Le retour de Puigdemont peut marquer un changement de cycle pour l\'indépendantisme catalan»', extrait: 'L’indépendantiste catalan Carles Puigdemont, exilé en Belgique depuis neuf ans, a annoncé, mercredi 25 novembre, qu’il rentrerait en Espagne ce 12 décembre 2026, après avoir été définitivement blanchi par la justice espagnole pour son rôle ...' }
+      ]
+    }
+  ],
+  "memo": [
+    "Trêves en Ukraine : 31 décembre-1er janvier et 6-7 janvier ; échange de 3 404 prisonniers.",
+    "Lecornu : deux motions de censure rejetées vendredi 11 décembre ; 49.3 déclenché mardi.",
+    "Sénat américain : budget provisoire adopté par 82 voix contre 14.",
+    "Bolloré et Condé comparaîtront le 22 mars en Guinée.",
+    "Puigdemont rentre en Espagne le 12 décembre après neuf ans d'exil."
+  ],
+  "lessons": [
+    {
+      "title": "Le quiz de la une",
+      "icon": "☕",
+      "desc": "France",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel article de la Constitution Sébastien Lecornu a-t-il déclenché mardi sur le budget de la Sécurité sociale ?",
+          "c": [
+            "L'article 49.3",
+            "L'article 16",
+            "L'article 89",
+            "L'article 12"
+          ],
+          "a": 0,
+          "x": "Le Monde et Courrier international : le Premier ministre a recouru à l'article 49.3.",
+          "qv": [
+            "Quel recours constitutionnel le Premier ministre a-t-il utilisé mardi sur le budget ?",
+            "Sur quel article de la Constitution repose l'engagement de responsabilité du gouvernement Lecornu ?",
+            "Mardi, quel article le chef du gouvernement a-t-il actionné pour faire passer le texte sur la Sécurité sociale ?",
+            "Quel article, souvent cité pour faire adopter un budget sans vote, a été utilisé par Lecornu ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi le gouvernement Lecornu survit-il aux deux motions de censure ?",
+          "c": [
+            "Le RN ne vote pas la censure et la gauche seule n'atteint pas la majorité absolue",
+            "Le Sénat a rejeté les deux motions",
+            "Le président a dissous l'Assemblée nationale",
+            "Les auteurs ont retiré leurs motions"
+          ],
+          "a": 0,
+          "x": "Le Monde et Libération : les motions de gauche ont échoué, le RN ne les ayant pas votées ; il faut 289 voix sur 577.",
+          "qv": [
+            "Qu'est-ce qui explique l'échec des motions de censure déposées par la gauche ?",
+            "Pourquoi la gauche seule ne peut-elle pas faire tomber le gouvernement ?",
+            "Quelle attitude du Rassemblement national sauve le Premier ministre vendredi ?",
+            "Pourquoi la perspective d'une crise financière est-elle jugée écartée par le RN ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Les deux motions de censure ont été déposées par les oppositions de gauche.",
+          "a": true,
+          "x": "Le Monde : ce sont les oppositions de gauche qui ont déposé les deux motions.",
+          "vv": [
+            {
+              "q": "Les motions examinées vendredi ont été déposées par le Rassemblement national.",
+              "a": false,
+              "x": "Elles viennent des oppositions de gauche ; le RN a choisi de ne pas censurer."
+            },
+            {
+              "q": "Lecornu avait déclenché l'article 49.3 mardi.",
+              "a": true,
+              "x": "Le Monde : c'est mardi qu'il a utilisé le 49.3."
+            },
+            {
+              "q": "Le 49.3 a été déclenché vendredi, le jour du vote des motions.",
+              "a": false,
+              "x": "Mardi, pas vendredi : les motions ont été examinées vendredi."
+            },
+            {
+              "q": "De nouvelles motions de censure doivent être débattues la semaine prochaine.",
+              "a": true,
+              "x": "franceinfo : de nouvelles motions sont attendues la semaine prochaine."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi le RN a-t-il renoncé à censurer : sur quel point le gouvernement a-t-il fait un compromis ?",
+          "c": [
+            "L'abattement fiscal des retraités",
+            "La hausse du Smic",
+            "La suppression de l'impôt sur la fortune",
+            "Le gel des loyers"
+          ],
+          "a": 0,
+          "x": "Libération : le RN juge qu'un compromis sur l'abattement fiscal des retraités suffit.",
+          "qv": [
+            "Sur quel sujet fiscal le gouvernement a-t-il fait un geste envers le RN ?",
+            "Quel dispositif visant les retraités était au cœur du compromis ?",
+            "Libération : le RN renonce à censurer grâce à un accord sur quel avantage fiscal ?",
+            "Quelle catégorie de contribuables bénéficie du compromis qui évite la censure ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi Macron annonce-t-il un renforcement de la lutte contre le narcotrafic aux Antilles ?",
+          "c": [
+            "Elles sont devenues un point de transit privilégié du trafic de drogue",
+            "Elles ont voté contre le budget",
+            "Elles sont les premières victimes d'un cyclone",
+            "Elles ont demandé l'indépendance"
+          ],
+          "a": 0,
+          "x": "franceinfo : les Antilles sont un point de transit privilégié du trafic de drogue.",
+          "qv": [
+            "Qu'est-ce qui justifie les nouveaux moyens annoncés en Martinique contre le trafic ?",
+            "Quel enjeu explique l'annonce de Macron vendredi aux Antilles ?",
+            "Pourquoi les Antilles sont-elles au cœur de la lutte contre la drogue ?",
+            "Quelle raison motive le renforcement annoncé des moyens contre le narcotrafic ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "En Martinique, Macron a reconnu que son action n'avait pas été « à la hauteur ».",
+          "a": true,
+          "x": "AFP via Le Figaro : le chef de l'État a fait son mea culpa.",
+          "vv": [
+            {
+              "q": "Macron a refusé tout bilan critique de son action aux Antilles.",
+              "a": false,
+              "x": "Il a reconnu les insuffisances de son action."
+            },
+            {
+              "q": "Macron s'exprimait à cinq mois de son départ de l'Élysée.",
+              "a": true,
+              "x": "AFP : à cinq mois de son départ."
+            },
+            {
+              "q": "Les Antilles sont un point de transit du trafic de drogue.",
+              "a": true,
+              "x": "franceinfo : elles sont devenues un point de transit privilégié."
+            },
+            {
+              "q": "Macron a annoncé une réduction des moyens contre le narcotrafic.",
+              "a": false,
+              "x": "Il a annoncé un renforcement des moyens."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel parquet enquête sur l'emploi de Bally Bagayoko à la RATP ?",
+          "a": [
+            "Parquet national financier",
+            "PNF"
+          ],
+          "x": "Le Figaro, Libération, 20 Minutes : enquête du Parquet national financier.",
+          "qv": [
+            "Quelle institution judiciaire a ouvert en août l'enquête visant le maire de Saint-Denis ?",
+            "Qui mène l'enquête préliminaire sur l'emploi du maire de Saint-Denis à la RATP ?",
+            "Le maire de Saint-Denis a été entendu dans l'enquête de quel parquet ?",
+            "Quel parquet spécialisé, dit « PNF », a auditionné Bagayoko ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🎯 Attaque",
+          "src": "Dépêche :\n\nVendredi 11 décembre, les deux motions de censure déposées par les oppositions de gauche ont échoué à renverser le gouvernement de Sébastien Lecornu. Le Rassemblement national a jugé qu'un compromis sur l'abattement fiscal des retraités suffisait pour ne pas censurer. De nouvelles motions seront débattues la semaine prochaine.\n\n**Rédige** une attaque de 200 signes maximum.",
+          "max": 200,
+          "model": "Le gouvernement Lecornu échappe à la censure : le RN n'a pas voté les deux motions de la gauche, satisfait d'un compromis sur l'abattement fiscal des retraités.",
+          "crit": [
+            "200 signes maximum",
+            "Le gouvernement Lecornu et l'échec des motions sont cités",
+            "Le rôle du RN apparaît",
+            "Le compromis sur les retraités est mentionné"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Le tour du monde",
+      "icon": "🌍",
+      "desc": "International et Europe",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelles sont les dates des deux trêves annoncées par Donald Trump en Ukraine ?",
+          "c": [
+            "31 décembre-1er janvier et 6-7 janvier",
+            "24-25 décembre et 1er-2 janvier",
+            "10-11 décembre et 31 décembre",
+            "6-7 janvier et 14-15 janvier"
+          ],
+          "a": 0,
+          "x": "franceinfo et RFI : Nouvel An et Noël orthodoxe.",
+          "qv": [
+            "Quelles fêtes les deux trêves en Ukraine couvrent-elles ?",
+            "Quand tombe la trêve du Noël orthodoxe annoncée par Trump ?",
+            "À quelles dates le Nouvel An sera-t-il couvert par la trêve annoncée ?",
+            "Quelles périodes précises les deux cessez-le-feu de fin d'année concernent-ils ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Combien de prisonniers doivent être échangés selon Donald Trump ?",
+          "a": [
+            "3 404",
+            "3404"
+          ],
+          "x": "RFI et Euronews : un échange de 3 404 prisonniers.",
+          "qv": [
+            "Quel est le nombre de prisonniers concernés par l'échange annoncé après l'appel Trump-Poutine ?",
+            "Combien de personnes doivent rentrer chez elles grâce à l'échange de prisonniers ?",
+            "Quel chiffre a donné Trump pour l'échange de prisonniers entre Moscou et Kiev ?",
+            "Après l'entretien du 11 décembre, combien de prisonniers seront échangés ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi les trêves annoncées sont-elles jugées « aux contours incertains » ?",
+          "c": [
+            "Elles dépendent de l'acceptation des deux camps et de féroces attaques russes ont eu lieu le même jour",
+            "Elles ont déjà été signées par l'ONU",
+            "Elles ont été refusées par Zelensky",
+            "Elles durent plusieurs mois"
+          ],
+          "a": 0,
+          "x": "Le Monde et 20 Minutes : trêves de quelques jours, attaques russes le même jour.",
+          "qv": [
+            "Pourquoi Le Monde parle-t-il de trêve aux contours incertains ?",
+            "Qu'est-ce qui entretient le doute sur la portée du cessez-le-feu ?",
+            "Quel contraste nourrit le scepticisme sur ces trêves ?",
+            "Pourquoi ces trêves ne valent-elles pas accord de paix ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi le shutdown américain a-t-il été évité vendredi ?",
+          "c": [
+            "Le Sénat a adopté un budget provisoire avant l'échéance de minuit",
+            "Trump a dissous le Congrès",
+            "Les démocrates ont obtenu des restrictions sur le financement militaire",
+            "La Cour suprême a validé le budget"
+          ],
+          "a": 0,
+          "x": "Le Monde, RFI et BBC : adoption d'un budget provisoire par le Sénat.",
+          "qv": [
+            "Qu'est-ce qui a permis d'éviter la paralysie de l'État fédéral avant Noël ?",
+            "Quel vote a écarté le shutdown à quelques heures de la date limite ?",
+            "Pourquoi le Congrès a-t-il évité la fermeture de l'administration fédérale ?",
+            "Quelle décision a empêché le shutdown de minuit ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel symbole portait sur son gilet le tireur de Milwaukee ?",
+          "c": [
+            "Une croix gammée",
+            "Un drapeau américain",
+            "Un croissant",
+            "Une étoile"
+          ],
+          "a": 0,
+          "x": "franceinfo, BBC : croix gammée sur le gilet pare-balles.",
+          "qv": [
+            "Qu'arborait sur son gilet pare-balles l'assaillant du centre islamique ?",
+            "Quel emblème le tireur de 19 ans portait-il ?",
+            "Quel signe, révélateur d'un motif haineux, figurait sur l'équipement du tireur ?",
+            "Quel symbole la police a-t-elle relevé sur le tireur de Milwaukee ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi la police a-t-elle qualifié la fusillade d'attaque ciblée ?",
+          "c": [
+            "Elle visait la communauté musulmane",
+            "Elle visait un commissariat",
+            "Elle visait des élus",
+            "Elle visait une école"
+          ],
+          "a": 0,
+          "x": "BBC et Al Jazeera : « targeted attack on Muslim community ».",
+          "qv": [
+            "Qui la police dit-elle visé par la fusillade de Milwaukee ?",
+            "Quel motif la police retient-elle en parlant d'attaque ciblée ?",
+            "Quel est l'enjeu de l'expression « attaque ciblée » ici ?",
+            "Contre quelle communauté l'attaque de Milwaukee est-elle dirigée selon la police ?"
+          ]
+        },
+        {
+          "t": "match",
+          "q": "Associe chaque personnalité à sa situation",
+          "pairs": [
+            [
+              "Yechiel Leiter",
+              "Ambassadeur d'Israël aux États-Unis démissionnaire"
+            ],
+            [
+              "Benyamin Nétanyahou",
+              "Chef de l'opposition israélienne"
+            ],
+            [
+              "Mahmoud Abbas",
+              "Président palestinien prêt à coopérer"
+            ],
+            [
+              "Carles Puigdemont",
+              "Exilé en Belgique depuis neuf ans"
+            ]
+          ],
+          "x": "Le Monde, RFI, France 24 English."
+        },
+        {
+          "t": "vf",
+          "q": "Carles Puigdemont rentre en Espagne le 12 décembre après neuf ans d'exil en Belgique.",
+          "a": true,
+          "x": "RFI : exilé en Belgique depuis neuf ans, retour le 12 décembre 2026.",
+          "vv": [
+            {
+              "q": "Puigdemont rentre en Espagne après trois ans d'exil.",
+              "a": false,
+              "x": "Neuf ans d'exil, selon RFI."
+            },
+            {
+              "q": "Puigdemont bénéficie d'une amnistie pour la tentative de sécession de 2017.",
+              "a": true,
+              "x": "Le Monde : définitivement amnistié."
+            },
+            {
+              "q": "Puigdemont était exilé au Portugal.",
+              "a": false,
+              "x": "En Belgique."
+            },
+            {
+              "q": "La tentative de sécession de la Catalogne date de 2017.",
+              "a": true,
+              "x": "Le Monde : la tentative avortée de 2017."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "✍️ Résumé",
+          "src": "Dépêche :\n\nAprès un entretien téléphonique avec Vladimir Poutine, Donald Trump a annoncé vendredi 11 décembre deux courtes trêves en Ukraine, les 31 décembre-1er janvier et 6-7 janvier, ainsi qu'un échange de 3 404 prisonniers. Volodymyr Zelensky soutient le projet.\n\n**Résume** cette dépêche en deux phrases.",
+          "max": 260,
+          "model": "Donald Trump a annoncé deux trêves de fête en Ukraine (31 décembre-1er janvier et 6-7 janvier), acceptées par Poutine. Un échange de 3 404 prisonniers est prévu, et Zelensky soutient le projet.",
+          "crit": [
+            "Deux phrases",
+            "Les deux trêves sont citées",
+            "L'échange de prisonniers apparaît",
+            "Zelensky soutient le projet"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Médias & atelier",
+      "icon": "🎙️",
+      "desc": "Atelier",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Comment appelle-t-on la paralysie de l'État fédéral américain faute de budget ?",
+          "c": [
+            "Le shutdown",
+            "Le filibuster",
+            "Le recall",
+            "L'impeachment"
+          ],
+          "a": 0,
+          "x": "Le Monde, RFI : le shutdown est évité de justesse.",
+          "qv": [
+            "Quel terme désigne la paralysie budgétaire de l'administration américaine ?",
+            "Quel mot anglais les médias emploient-ils pour la fermeture de l'État fédéral ?",
+            "Comment les journalistes nomment-ils le risque de paralysie avant Noël ?",
+            "Quel anglicisme désigne l'arrêt des services fédéraux faute de crédits ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Vincent Bolloré et Alpha Condé sont poursuivis pour « corruption et blanchiment ».",
+          "a": true,
+          "x": "RFI : poursuivis pour corruption et blanchiment.",
+          "vv": [
+            {
+              "q": "Bolloré et Condé comparaîtront le 22 mars.",
+              "a": true,
+              "x": "Le Monde et RFI : le 22 mars."
+            },
+            {
+              "q": "Bolloré et Condé comparaîtront le 22 avril.",
+              "a": false,
+              "x": "Le 22 mars."
+            },
+            {
+              "q": "L'affaire jugée en Guinée concerne le port de Conakry.",
+              "a": true,
+              "x": "Le Monde : l'attribution liée au port de Conakry."
+            },
+            {
+              "q": "L'affaire est jugée par une juridiction française.",
+              "a": false,
+              "x": "C'est la justice guinéenne."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi l'affaire Bolloré-Condé relève-t-elle de la Cour de répression des infractions économiques et financières ?",
+          "c": [
+            "C'est une juridiction anticorruption et les faits visent corruption et blanchiment",
+            "Elle juge les crimes de guerre",
+            "Elle est compétente pour les élections",
+            "Elle juge les mineurs"
+          ],
+          "a": 0,
+          "x": "Le Monde : juridiction anticorruption guinéenne.",
+          "qv": [
+            "Pourquoi Bolloré et Condé sont-ils renvoyés devant une juridiction anticorruption ?",
+            "Qu'est-ce qui explique la compétence de la cour qui poursuit Bolloré et Condé ?",
+            "Quelle raison justifie que la justice guinéenne spécialisée traite l'affaire du port ?",
+            "Pourquoi une cour des infractions économiques et financières juge-t-elle l'affaire de Conakry ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Bally Bagayoko a été condamné par la justice pour son emploi à la RATP.",
+          "a": false,
+          "x": "Il a seulement été entendu : une audition dans une enquête préliminaire n'est pas une condamnation.",
+          "vv": [
+            {
+              "q": "Bally Bagayoko est maire de Saint-Denis.",
+              "a": true,
+              "x": "Le Figaro, Libération."
+            },
+            {
+              "q": "Bagayoko a été entendu à sa demande, selon 20 Minutes.",
+              "a": true,
+              "x": "Il avait demandé à être entendu."
+            },
+            {
+              "q": "L'enquête du PNF a été ouverte en janvier.",
+              "a": false,
+              "x": "En août."
+            },
+            {
+              "q": "L'enquête porte sur l'emploi de Bagayoko à la SNCF.",
+              "a": false,
+              "x": "À la RATP."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel statut a désormais Benyamin Nétanyahou en Israël ?",
+          "a": [
+            "Chef de l'opposition",
+            "chef de l’opposition",
+            "opposition"
+          ],
+          "x": "France 24 English : Nétanyahou est désormais chef de l'opposition.",
+          "qv": [
+            "Quelle fonction occupe Nétanyahou depuis l'arrivée d'Eisenkot ?",
+            "Comment est désigné le prédécesseur d'Eisenkot après leur rencontre ?",
+            "À quel poste politique l'ancien Premier ministre israélien est-il passé ?",
+            "Quel rôle l'ancien dirigeant israélien exerce-t-il à la Knesset ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Par combien de voix le Sénat américain a-t-il adopté le budget provisoire ?",
+          "c": [
+            "82 voix contre 14",
+            "52 contre 48",
+            "60 contre 40",
+            "90 contre 10"
+          ],
+          "a": 0,
+          "x": "Le Monde : 82 voix contre 14.",
+          "qv": [
+            "Quel est le score du vote du Sénat américain sur le budget provisoire ?",
+            "Combien de sénateurs ont voté pour le texte (contre 14) ?",
+            "Quelle majorité a dégagé le vote du budget provisoire ?",
+            "Le budget provisoire a été adopté avec quel résultat au Sénat ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe maire LFI de Saint-Denis, Bally Bagayoko, a été entendu vendredi 11 décembre par les enquêteurs du Parquet national financier, dans une enquête préliminaire ouverte en août pour détournement de fonds publics, recel et concussion, sur son emploi à la RATP.\n\n**Rédige** un titre de 80 signes maximum.",
+          "max": 80,
+          "model": "Saint-Denis : le maire Bagayoko entendu sur son emploi à la RATP",
+          "crit": [
+            "80 signes maximum",
+            "Bagayoko ou le maire de Saint-Denis est nommé",
+            "La RATP ou l'enquête est citée",
+            "Aucune affirmation de culpabilité"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🎯 Attaque",
+          "src": "Dépêche :\n\nL'indépendantiste catalan Carles Puigdemont, exilé en Belgique depuis neuf ans, rentre en Espagne le 12 décembre, après avoir été définitivement amnistié pour la tentative de sécession de 2017.\n\n**Rédige** une attaque de 200 signes maximum.",
+          "max": 200,
+          "model": "Neuf ans après la tentative de sécession de 2017, Carles Puigdemont, amnistié, rentre en Catalogne ce samedi 12 décembre.",
+          "crit": [
+            "200 signes maximum",
+            "Puigdemont est nommé",
+            "La durée d'exil ou la date du retour apparaît",
+            "L'amnistie est citée"
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": []
+};
