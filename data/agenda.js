@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2026-12-11T08:50:00+01:00",
-  "from": "2026-12-11",
-  "to": "2026-12-18",
+  "updated": "2026-12-12T08:50:00+01:00",
+  "from": "2026-12-12",
+  "to": "2026-12-19",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -25,7 +25,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "bdx-2026-marche-noel",
         "date": "2026-11-30",
-        "fin": "2026-12-18",
+        "fin": "2026-12-19",
         "heure": "11:00",
         "titre": "Marché de Noël",
         "lieu": "Place des Quinconces (tous les jours, 11 h - 21 h, jusqu'au 27 décembre)",
@@ -34,21 +34,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Ville de Bordeaux",
             "url": "https://www.bordeaux.fr/agenda/marche-de-noel-de-bordeaux"
-          }
-        ]
-      },
-      {
-        "id": "bdx-2026-12-11-mccandless",
-        "date": "2026-12-11",
-        "heure": "18:00",
-        "titre": "Conférence de David McCandless (Information is Beautiful), semaine des droits numériques de Bordeaux Métropole",
-        "lieu": "Le Garage Moderne",
-        "type": "conference",
-        "note": "Semaine de rencontres et de débats sur les droits numériques du 7 au 12 décembre.",
-        "sources": [
-          {
-            "name": "French Tech Bordeaux",
-            "url": "https://www.frenchtechbordeaux.com/nos-actualites/droits-numeriques-bordeaux-metropole-organise-une-semaine-de-rencontres-et-de-debats-du-7-au-12-decembre-2026"
           }
         ]
       },
@@ -82,6 +67,20 @@ window.SCOOP_AGENDA = {
           {
             "name": "Oazis (agenda Bordeaux)",
             "url": "https://oazis.app/en/whats-on/bordeaux/december-2026"
+          }
+        ]
+      },
+      {
+        "id": "bdx-2026-12-19-gilets-jaunes",
+        "date": "2026-12-19",
+        "titre": "Rassemblement des gilets jaunes",
+        "lieu": "Port de Bordeaux (bassins à flot)",
+        "type": "manifestation",
+        "note": "Horaire non indiqué.",
+        "sources": [
+          {
+            "name": "Oazis (agenda Bordeaux)",
+            "url": "https://oazis.app/en/event/rassemblement-samedi-19-decembre-2026-a-bordeaux-gilets-bordeaux-2026-12-19"
           }
         ]
       }
@@ -260,7 +259,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "lil-2026-marche-noel",
         "date": "2026-11-18",
-        "fin": "2026-12-18",
+        "fin": "2026-12-19",
         "titre": "Marché de Noël",
         "lieu": "Place Rihour (jusqu'au 30 décembre, entrée libre)",
         "type": "culture",
@@ -273,20 +272,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "JDS Lille",
             "url": "https://www.jds.fr/lille/manifestations/marche-de-noel/marche-de-noel-de-lille-180131_A"
-          }
-        ]
-      },
-      {
-        "id": "lil-2026-12-11-conseil-mel",
-        "date": "2026-12-11",
-        "heure": "17:00",
-        "titre": "Conseil de la Métropole européenne de Lille (dernière séance de l'année)",
-        "lieu": "Siège de la MEL, salle du Conseil",
-        "type": "institution",
-        "sources": [
-          {
-            "name": "Métropole européenne de Lille (calendrier institutionnel)",
-            "url": "https://lillemetropole.fr/sites/default/files/2026-06/2026_CALENDRIER%20INSTITUTIONNEL%20MEL%202Sem%202026.pdf"
           }
         ]
       },
@@ -309,7 +294,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "lyo-2026-12-09-greve-metropole",
         "date": "2026-12-09",
-        "fin": "2026-12-18",
+        "fin": "2026-12-19",
         "titre": "Préavis de grève à la Métropole de Lyon",
         "lieu": "Services de la Métropole (services touchés à confirmer)",
         "type": "greve",
@@ -318,24 +303,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Lyon Évous",
             "url": "https://lyon.evous.fr/citoyen/manifestations-a-lyon-greves-et-rassemblements/"
-          }
-        ]
-      },
-      {
-        "id": "lyo-2026-12-11-femmes-en-noir",
-        "date": "2026-12-11",
-        "heure": "17:00",
-        "titre": "Veille silencieuse des Femmes en noir (Palestine)",
-        "lieu": "Perron de l'Hôtel de Ville, place des Terreaux",
-        "type": "manifestation",
-        "sources": [
-          {
-            "name": "Lyon Évous",
-            "url": "https://lyon.evous.fr/citoyen/manifestations-a-lyon-greves-et-rassemblements/"
-          },
-          {
-            "name": "Collectif 69 Palestine (agenda de décembre)",
-            "url": "https://collectif69palestine.fr/2026/11/agenda-decembre-2026/"
           }
         ]
       },
@@ -432,13 +399,27 @@ window.SCOOP_AGENDA = {
             "url": "https://mavigilance.fr/agenda/"
           }
         ]
+      },
+      {
+        "id": "lyo-2026-12-19-gilets-jaunes",
+        "date": "2026-12-19",
+        "titre": "Rassemblement des gilets jaunes",
+        "lieu": "Rond-point au croisement de la Grande Rue de la Guillotière et de la rue du Docteur-Crestin",
+        "type": "manifestation",
+        "note": "Horaire non indiqué.",
+        "sources": [
+          {
+            "name": "Oazis (agenda Lyon)",
+            "url": "https://oazis.app/es/evento/rassemblement-samedi-19-decembre-2026-a-lyon-gilets-jaunes"
+          }
+        ]
       }
     ],
     "Marseille": [
       {
         "id": "mrs-2026-proces-rue-aubagne",
         "date": "2026-11-02",
-        "fin": "2026-12-18",
+        "fin": "2026-12-19",
         "titre": "Procès en appel des effondrements de la rue d'Aubagne : réquisitoire puis plaidoiries de la défense",
         "lieu": "Tribunal de Marseille",
         "type": "institution",
@@ -457,7 +438,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "mrs-2026-foire-santons",
         "date": "2026-11-14",
-        "fin": "2026-12-18",
+        "fin": "2026-12-19",
         "titre": "Foire aux santons",
         "lieu": "Quai du Port, Vieux-Port (jusqu'au 3 janvier, entrée libre)",
         "type": "culture",
@@ -475,7 +456,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "mrs-2026-marche-noel",
         "date": "2026-11-28",
-        "fin": "2026-12-18",
+        "fin": "2026-12-19",
         "titre": "Marché de Noël",
         "lieu": "Quai de la Fraternité, Vieux-Port (jusqu'au 3 janvier, entrée libre)",
         "type": "culture",
@@ -560,7 +541,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "tls-2026-marche-noel",
         "date": "2026-11-26",
-        "fin": "2026-12-18",
+        "fin": "2026-12-19",
         "titre": "Marché de Noël",
         "lieu": "Place du Capitole, square Charles-de-Gaulle, allées Jean-Jaurès (jusqu'au 27 décembre)",
         "type": "culture",
