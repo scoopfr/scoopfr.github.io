@@ -58,19 +58,34 @@ window.SCOOP_DAYS['2026-12-12'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html#xtor=RSS-3-[lestitres]", titre: 'Volodymyr Zelensky soutient le projet de cessez-le-feu pour les fêtes de fin d\'année proposé par les Etats-Unis et accepté par la Russie', extrait: 'Le président américain Donald Trump a assuré en début de soirée que Vladimir Poutine avait accepté une trêve le 31 décembre et le 1er janvier, et une autre les 6 et 7 janvier, dates du Noël orthodoxe. Une autre trêve autour du 25 décembre e...' },
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html#xtor=RSS-3-[lestitres]",
+          "titre": "Volodymyr Zelensky soutient le projet de cessez-le-feu pour les fêtes de fin d'année proposé par les Etats-Unis et accepté par la Russie",
+          "extrait": "Le président américain Donald Trump a assuré en début de soirée que Vladimir Poutine avait accepté une trêve le 31 décembre et le 1er janvier, et une autre les 6 et 7 janvier, dates du Noël orthodoxe. Une autre trêve autour du 25 décembre e..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump", titre: 'Ukraine : Vladimir Poutine accepte deux trêves pour les fêtes, selon Donald Trump', extrait: 'Après un entretien téléphonique avec son homologue russe vendredi 11 décembre, Donald Trump a annoncé deux courtes trêves en Ukraine, au Nouvel An et au Noël orthodoxe, ainsi qu\'un échange de 3 404 prisonniers. Une troisième trêve, autour d...' },
+          "url": "https://www.rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump",
+          "titre": "Ukraine : Vladimir Poutine accepte deux trêves pour les fêtes, selon Donald Trump",
+          "extrait": "Après un entretien téléphonique avec son homologue russe vendredi 11 décembre, Donald Trump a annoncé deux courtes trêves en Ukraine, au Nouvel An et au Noël orthodoxe, ainsi qu'un échange de 3 404 prisonniers. Une troisième trêve, autour d..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261211-chance-pour-arreter-la-guerre-zelensky-soutient-projet-cessez-le-feu-de-trump-ukraine-russie", titre: '"Une chance pour arrêter la guerre" : Zelensky soutient le projet de cessez-le-feu pour les fêtes', extrait: 'Le président ukrainien, Volodymyr Zelensky, a déclaré, vendredi, soutenir la proposition de cessez-le-feu formulée par Donald Trump pour les fêtes. Plus tôt, le président américain s\'était entretenu avec son homologue russe, Vladimir Poutin...' },
+          "url": "https://www.france24.com/fr/europe/20261211-chance-pour-arreter-la-guerre-zelensky-soutient-projet-cessez-le-feu-de-trump-ukraine-russie",
+          "titre": "\"Une chance pour arrêter la guerre\" : Zelensky soutient le projet de cessez-le-feu pour les fêtes",
+          "extrait": "Le président ukrainien, Volodymyr Zelensky, a déclaré, vendredi, soutenir la proposition de cessez-le-feu formulée par Donald Trump pour les fêtes. Plus tôt, le président américain s'était entretenu avec son homologue russe, Vladimir Poutin..."
+        },
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/12/donald-trump-se-felicite-du-merveilleux-cadeau-de-vladimir-poutine-une-treve-de-quelques-jours-en-ukraine-aux-contours-incertains_6821041_3210.html", titre: 'Donald Trump se félicite du « merveilleux cadeau » de Vladimir Poutine : une trêve de quelques jours en Ukraine aux contours incertains', extrait: 'Après un échange téléphonique avec son homologue russe, le président américain a annoncé, vendredi, deux cessez-le-feu entre Moscou et Kiev.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/donald-trump-se-felicite-du-merveilleux-cadeau-de-vladimir-poutine-une-treve-de-quelques-jours-en-ukraine-aux-contours-incertains_6821041_3210.html",
+          "titre": "Donald Trump se félicite du « merveilleux cadeau » de Vladimir Poutine : une trêve de quelques jours en Ukraine aux contours incertains",
+          "extrait": "Après un échange téléphonique avec son homologue russe, le président américain a annoncé, vendredi, deux cessez-le-feu entre Moscou et Kiev."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/11/trump-annonce-que-poutine-accepte-deux-treves-en-ukraine-pendant-les-fetes-et-un-echange-d", titre: 'Trump annonce que Poutine accepte deux trêves en Ukraine pendant les fêtes et un échange de prisonniers', extrait: 'Le président américain a affirmé que les trêves temporaires couvriront le Nouvel An et Noël orthodoxe, et qu\'un échange de prisonniers permettra à plus de 3 400 personnes de rentrer chez elles.' }
+          "url": "https://fr.euronews.com/2026/12/11/trump-annonce-que-poutine-accepte-deux-treves-en-ukraine-pendant-les-fetes-et-un-echange-d",
+          "titre": "Trump annonce que Poutine accepte deux trêves en Ukraine pendant les fêtes et un échange de prisonniers",
+          "extrait": "Le président américain a affirmé que les trêves temporaires couvriront le Nouvel An et Noël orthodoxe, et qu'un échange de prisonniers permettra à plus de 3 400 personnes de rentrer chez elles."
+        }
       ]
     },
     {
@@ -82,16 +97,28 @@ window.SCOOP_DAYS['2026-12-12'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-sebastien-lecornu-evite-la-censure-et-continue-son-pas-de-deux-avec-le-rn_6821038_823448.html", titre: 'Budget 2027 : Sébastien Lecornu évite la censure et continue son pas de deux avec le RN', extrait: 'Les deux motions déposées à l’Assemblée nationale par les oppositions de gauche ont échoué, vendredi, à faire chuter le gouvernement. Mardi, le premier ministre avait déclenché l’article 49.3 de la Constitution sur le premier volet du proje...' },
+          "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-sebastien-lecornu-evite-la-censure-et-continue-son-pas-de-deux-avec-le-rn_6821038_823448.html",
+          "titre": "Budget 2027 : Sébastien Lecornu évite la censure et continue son pas de deux avec le RN",
+          "extrait": "Les deux motions déposées à l’Assemblée nationale par les oppositions de gauche ont échoué, vendredi, à faire chuter le gouvernement. Mardi, le premier ministre avait déclenché l’article 49.3 de la Constitution sur le premier volet du proje..."
+        },
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/vu-de-l-etranger-lecornu-survit-a-deux-motions-de-censure-grace-a-la-bouee-de-sauvetage-tendue-par-le-rn_294914", titre: 'Lecornu survit à deux motions de censure grâce à “la bouée de sauvetage” tendue par le RN', extrait: 'Le Premier ministre avait engagé la responsabilité de son gouvernement en recourant à l’article 49.3 de la Constitution sur le budget de la Sécurité sociale. Grâce “à la bienveillance du Rassemblement national”, commente la presse étrangère...' },
+          "url": "https://www.courrierinternational.com/article/vu-de-l-etranger-lecornu-survit-a-deux-motions-de-censure-grace-a-la-bouee-de-sauvetage-tendue-par-le-rn_294914",
+          "titre": "Lecornu survit à deux motions de censure grâce à “la bouée de sauvetage” tendue par le RN",
+          "extrait": "Le Premier ministre avait engagé la responsabilité de son gouvernement en recourant à l’article 49.3 de la Constitution sur le budget de la Sécurité sociale. Grâce “à la bienveillance du Rassemblement national”, commente la presse étrangère..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/moyen-orient/en-direct-examens-des-motions-de-censure-et-nouveaux-493-suivez-la-journee-chargee-du-gouvernement-lecornu-20261211_LJXKNDFWTJH6FD2D6LNAKVAXPM/", titre: 'Budget : le risque de censure s’éloigne, Sébastien Lecornu estime que la «crise financière» aussi', extrait: 'Le RN a jugé ce vendredi 11 décembre en fin de journée qu’un compromis proposé par le gouvernement sur l’abattement fiscal des retraités pouvait suffire à ne pas censurer l’exécutif à laisser passer son budget 2027.' },
+          "url": "https://www.liberation.fr/international/moyen-orient/en-direct-examens-des-motions-de-censure-et-nouveaux-493-suivez-la-journee-chargee-du-gouvernement-lecornu-20261211_LJXKNDFWTJH6FD2D6LNAKVAXPM/",
+          "titre": "Budget : le risque de censure s’éloigne, Sébastien Lecornu estime que la «crise financière» aussi",
+          "extrait": "Le RN a jugé ce vendredi 11 décembre en fin de journée qu’un compromis proposé par le gouvernement sur l’abattement fiscal des retraités pouvait suffire à ne pas censurer l’exécutif à laisser passer son budget 2027."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/politique/4269205-20261211-direct-presidentielle-2027-pourvoi-cassation-pen-examine-4-mars-lisnard-veut-antidote-extremes?at_medium=display&at_campaign=149", titre: 'Présidentielle 2027 : Le RN va encore s\'abstenir de censurer Lecornu, « la perspective d\'une crise financière écartée »', extrait: 'Annonces, petites phrases, programmes… Revivez avec nous les informations de ce vendredi 11 décembre concernant la campagne présidentielle et les débats mouvementés sur le budget 2027' }
+          "url": "https://www.20minutes.fr/politique/4269205-20261211-direct-presidentielle-2027-pourvoi-cassation-pen-examine-4-mars-lisnard-veut-antidote-extremes?at_medium=display&at_campaign=149",
+          "titre": "Présidentielle 2027 : Le RN va encore s'abstenir de censurer Lecornu, « la perspective d'une crise financière écartée »",
+          "extrait": "Annonces, petites phrases, programmes… Revivez avec nous les informations de ce vendredi 11 décembre concernant la campagne présidentielle et les débats mouvementés sur le budget 2027"
+        }
       ]
     },
     {
@@ -103,19 +130,34 @@ window.SCOOP_DAYS['2026-12-12'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/12/aux-etats-unis-le-shutdown-evite-de-justesse-avant-noel-avec-l-adoption-au-senat-d-un-budget-provisoire_6820972_3210.html", titre: 'Aux Etats-Unis, le shutdown évité de justesse avant Noël avec l’adoption au Sénat d’un budget provisoire', extrait: 'Le texte, adopté par 82 voix contre 14, vendredi, doit encore être promulgué par Donald Trump, pour officiellement écarter le spectre d’une paralysie budgétaire à l’approche des fêtes de fin d’année.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/aux-etats-unis-le-shutdown-evite-de-justesse-avant-noel-avec-l-adoption-au-senat-d-un-budget-provisoire_6820972_3210.html",
+          "titre": "Aux Etats-Unis, le shutdown évité de justesse avant Noël avec l’adoption au Sénat d’un budget provisoire",
+          "extrait": "Le texte, adopté par 82 voix contre 14, vendredi, doit encore être promulgué par Donald Trump, pour officiellement écarter le spectre d’une paralysie budgétaire à l’approche des fêtes de fin d’année."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261212-%C3%A9tats-unis-le-congr%C3%A8s-adopte-un-budget-et-%C3%A9vite-la-paralysie-de-l-%C3%A9tat-f%C3%A9d%C3%A9ral-avant-no%C3%ABl", titre: 'États-Unis: le Congrès adopte un budget et évite la paralysie de l\'État fédéral avant Noël', extrait: 'Les États-Unis ont évité de justesse vendredi 11 décembre une paralysie de l\'État fédéral avant Noël grâce à l\'adoption au Sénat d\'un texte budgétaire, à quelques heures seulement de l\'échéance de minuit.' },
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261212-%C3%A9tats-unis-le-congr%C3%A8s-adopte-un-budget-et-%C3%A9vite-la-paralysie-de-l-%C3%A9tat-f%C3%A9d%C3%A9ral-avant-no%C3%ABl",
+          "titre": "États-Unis: le Congrès adopte un budget et évite la paralysie de l'État fédéral avant Noël",
+          "extrait": "Les États-Unis ont évité de justesse vendredi 11 décembre une paralysie de l'État fédéral avant Noël grâce à l'adoption au Sénat d'un texte budgétaire, à quelques heures seulement de l'échéance de minuit."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/etats-unis-le-congres-adopte-un-budget-et-evite-un-shutdown-20261212", titre: 'États-Unis : le Congrès adopte un budget et évite un «shutdown»', extrait: 'Les sénateurs américains ont adopté vendredi soir une résolution budgétaire, évitant la paralysie de l’État fédéral à quelques heures de l’échéance.' },
+          "url": "https://www.lefigaro.fr/international/etats-unis-le-congres-adopte-un-budget-et-evite-un-shutdown-20261212",
+          "titre": "États-Unis : le Congrès adopte un budget et évite un «shutdown»",
+          "extrait": "Les sénateurs américains ont adopté vendredi soir une résolution budgétaire, évitant la paralysie de l’État fédéral à quelques heures de l’échéance."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss", titre: 'Senate passes funding bill to avert US government shutdown', extrait: 'The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.' },
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "titre": "Senate passes funding bill to avert US government shutdown",
+          "extrait": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump."
+        },
         {
           "name": "France 24 English",
-          "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown", titre: 'US Senate passes stopgap funding bill to avert Christmas shutdown', extrait: 'The Republican-led ⁠US Senate passed legislation late Friday to avert a holiday-season government shutdown just hours before a midnight deadline. While Democrats failed to include restrictions on military funding for the Iran war, the bill,...' }
+          "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown",
+          "titre": "US Senate passes stopgap funding bill to avert Christmas shutdown",
+          "extrait": "The Republican-led ⁠US Senate passed legislation late Friday to avert a holiday-season government shutdown just hours before a midnight deadline. While Democrats failed to include restrictions on military funding for the Iran war, the bill,..."
+        }
       ]
     },
     {
@@ -127,19 +169,34 @@ window.SCOOP_DAYS['2026-12-12'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/usa/fusillades-aux-etats-unis/aux-etats-unis-un-tireur-a-vise-un-centre-islamique-faisant-un-mort-et-un-blesse-a-milwaukee-avant-d-etre-abattu-par-un-temoin_8325993.html#xtor=RSS-3-[lestitres]", titre: 'Aux Etats-Unis, un tireur a visé un centre islamique faisant un mort et un blessé, à Milwaukee, avant d\'être abattu par un témoin', extrait: 'Agé de 19 ans, le tireur arborait une croix gammée sur son gilet pare-balles, a déclaré le chef de la police locale, lors d\'une conférence de presse.' },
+          "url": "https://www.franceinfo.fr/monde/usa/fusillades-aux-etats-unis/aux-etats-unis-un-tireur-a-vise-un-centre-islamique-faisant-un-mort-et-un-blesse-a-milwaukee-avant-d-etre-abattu-par-un-temoin_8325993.html#xtor=RSS-3-[lestitres]",
+          "titre": "Aux Etats-Unis, un tireur a visé un centre islamique faisant un mort et un blessé, à Milwaukee, avant d'être abattu par un témoin",
+          "extrait": "Agé de 19 ans, le tireur arborait une croix gammée sur son gilet pare-balles, a déclaré le chef de la police locale, lors d'une conférence de presse."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261211-%C3%A9tats-unis-un-tireur-fait-plusieurs-victimes-dans-un-centre-islamique-%C3%A0-milwaukee", titre: 'États-Unis: un tireur fait plusieurs victimes dans un centre islamique à Milwaukee', extrait: 'Le tireur qui a ouvert le feu vendredi 11 décembre dans un centre islamique de Milwaukee, dans le nord des États-Unis, a tué une personne et en a blessé une autre avant d\'être abattu par un témoin, a annoncé la police. Le tireur, âgé de 19 ...' },
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261211-%C3%A9tats-unis-un-tireur-fait-plusieurs-victimes-dans-un-centre-islamique-%C3%A0-milwaukee",
+          "titre": "États-Unis: un tireur fait plusieurs victimes dans un centre islamique à Milwaukee",
+          "extrait": "Le tireur qui a ouvert le feu vendredi 11 décembre dans un centre islamique de Milwaukee, dans le nord des États-Unis, a tué une personne et en a blessé une autre avant d'être abattu par un témoin, a annoncé la police. Le tireur, âgé de 19 ..."
+        },
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/12/etats-unis-deux-morts-et-un-blesse-dans-une-fusillade-au-centre-islamique-de-milwaukee_6820807_3210.html", titre: 'Etats-Unis : un tireur a fait un mort et un blessé au centre islamique de Milwaukee', extrait: 'L’assaillant, qui portait une croix gammée sur son gilet pare-balles, a visé, vendredi, selon la police et les témoins, la communauté musulmane. Il a été abattu par un individu armé qui assistait à la scène.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/etats-unis-deux-morts-et-un-blesse-dans-une-fusillade-au-centre-islamique-de-milwaukee_6820807_3210.html",
+          "titre": "Etats-Unis : un tireur a fait un mort et un blessé au centre islamique de Milwaukee",
+          "extrait": "L’assaillant, qui portait une croix gammée sur son gilet pare-balles, a visé, vendredi, selon la police et les témoins, la communauté musulmane. Il a été abattu par un individu armé qui assistait à la scène."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss", titre: 'One person killed in \'targeted attack on Muslim community\' at Milwaukee mosque', extrait: 'The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.' },
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+          "titre": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "extrait": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss", titre: 'Police: Milwaukee shooting a ‘targeted attack on Muslim community’', extrait: 'A gunman killed one person at a mosque in Milwaukee in what police described as a targeted attack on Muslims.' }
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
+          "titre": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
+          "extrait": "A gunman killed one person at a mosque in Milwaukee in what police described as a targeted attack on Muslims."
+        }
       ]
     },
     {
@@ -151,16 +208,28 @@ window.SCOOP_DAYS['2026-12-12'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/12/l-ambassadeur-d-israel-aux-etats-unis-demissionne-apres-l-arrivee-du-nouveau-premier-ministre-gadi-eisenkot_6820906_3210.html", titre: 'L’ambassadeur d’Israël aux Etats-Unis démissionne après l’arrivée du nouveau premier ministre Gadi Eisenkot', extrait: 'Yechiel Leiter, proche de Benyamin Nétanyahou, a déclaré à son successeur « comprendre la nécessité de disposer d’un homme de confiance à un poste aussi sensible », alors que son pays tente de redorer son image auprès des pays occidentaux.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/l-ambassadeur-d-israel-aux-etats-unis-demissionne-apres-l-arrivee-du-nouveau-premier-ministre-gadi-eisenkot_6820906_3210.html",
+          "titre": "L’ambassadeur d’Israël aux Etats-Unis démissionne après l’arrivée du nouveau premier ministre Gadi Eisenkot",
+          "extrait": "Yechiel Leiter, proche de Benyamin Nétanyahou, a déclaré à son successeur « comprendre la nécessité de disposer d’un homme de confiance à un poste aussi sensible », alors que son pays tente de redorer son image auprès des pays occidentaux."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261212-isra%C3%ABl-%C3%A0-gaza-les-palestiniens-prudents-apr%C3%A8s-l-arriv%C3%A9e-au-pouvoir-de-gadi-eisenkot", titre: 'Israël: à Gaza, les Palestiniens prudents après l\'arrivée au pouvoir de Gadi Eisenkot', extrait: 'Le nouveau Premier ministre israélien Gadi Eisenkot a réussi à évincer Benyamin Netanyahu. À travers le monde, beaucoup de pays expriment un certain soulagement. Côté palestinien, le président Mahmoud Abbas se dit prêt à coopérer avec le go...' },
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261212-isra%C3%ABl-%C3%A0-gaza-les-palestiniens-prudents-apr%C3%A8s-l-arriv%C3%A9e-au-pouvoir-de-gadi-eisenkot",
+          "titre": "Israël: à Gaza, les Palestiniens prudents après l'arrivée au pouvoir de Gadi Eisenkot",
+          "extrait": "Le nouveau Premier ministre israélien Gadi Eisenkot a réussi à évincer Benyamin Netanyahu. À travers le monde, beaucoup de pays expriment un certain soulagement. Côté palestinien, le président Mahmoud Abbas se dit prêt à coopérer avec le go..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss", titre: 'Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on', extrait: 'The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.' },
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "titre": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+          "extrait": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu."
+        },
         {
           "name": "France 24 English",
-          "url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office", titre: 'Israel\'s Eisenkot vows to boost military, meets Netanyahu on first day in office', extrait: 'Israel\'s new Prime ​Minister Gadi Eisenkot vowed to boost the size of the military and expand reservist ranks on his first full day in office on Friday. Eisenkot also met his predecessor Benjamin Netanyahu, now head of the opposition.' }
+          "url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
+          "titre": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
+          "extrait": "Israel's new Prime ​Minister Gadi Eisenkot vowed to boost the size of the military and expand reservist ranks on his first full day in office on Friday. Eisenkot also met his predecessor Benjamin Netanyahu, now head of the opposition."
+        }
       ]
     },
     {
@@ -172,14 +241,20 @@ window.SCOOP_DAYS['2026-12-12'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://la1ere.franceinfo.fr/guadeloupe/nous-l-emporterons-macron-annonce-de-nouveaux-moyens-contre-le-narcotrafic-aux-antilles-1766603.html#xtor=RSS-3-[lestitres]", titre: '"Nous l\'emporterons" : Emmanuel Macron annonce de nouveaux moyens pour lutter contre le narcotrafic aux Antilles', extrait: '"Nous ne lâcherons rien et nous l\'emporterons" : Emmanuel Macron a annoncé vendredi depuis la Martinique un renforcement des moyens de lutte contre le narcotrafic dans les Antilles, devenues un point de transit privilégié entre l\'Amérique d...' },
+          "url": "https://la1ere.franceinfo.fr/guadeloupe/nous-l-emporterons-macron-annonce-de-nouveaux-moyens-contre-le-narcotrafic-aux-antilles-1766603.html#xtor=RSS-3-[lestitres]",
+          "titre": "\"Nous l'emporterons\" : Emmanuel Macron annonce de nouveaux moyens pour lutter contre le narcotrafic aux Antilles",
+          "extrait": "\"Nous ne lâcherons rien et nous l'emporterons\" : Emmanuel Macron a annoncé vendredi depuis la Martinique un renforcement des moyens de lutte contre le narcotrafic dans les Antilles, devenues un point de transit privilégié entre l'Amérique d..."
+        },
         {
           "name": "AFP (via Le Figaro)",
           "url": "https://www.lefigaro.fr/politique/pas-a-la-hauteur-aux-antilles-emmanuel-macron-fait-son-mea-culpa-20261212"
         },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/11/outre-mer-macron-fait-ses-adieux-melenchon-et-le-pen-a-la-conquete-des-voix", titre: 'Outre-mer : Emmanuel Macron fait ses adieux, Jean-Luc Mélenchon et Marine Le Pen à la conquête des voix', extrait: 'Emmanuel Macron se rend aux Antilles pour une tournée-bilan. Jean-Luc Mélenchon et Marine Le Pen convoitent quant à eux un électorat ultramarin qui pourrait faire la différence en 2027. Le leader insoumis se rend en Martinique et en Guadelo...' }
+          "url": "https://fr.euronews.com/2026/12/11/outre-mer-macron-fait-ses-adieux-melenchon-et-le-pen-a-la-conquete-des-voix",
+          "titre": "Outre-mer : Emmanuel Macron fait ses adieux, Jean-Luc Mélenchon et Marine Le Pen à la conquête des voix",
+          "extrait": "Emmanuel Macron se rend aux Antilles pour une tournée-bilan. Jean-Luc Mélenchon et Marine Le Pen convoitent quant à eux un électorat ultramarin qui pourrait faire la différence en 2027. Le leader insoumis se rend en Martinique et en Guadelo..."
+        }
       ]
     },
     {
@@ -191,10 +266,16 @@ window.SCOOP_DAYS['2026-12-12'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/11/vincent-bollore-et-alpha-conde-comparaitront-le-22-mars-en-guinee-pour-corruption-autour-du-port-de-conakry_6820735_3212.html", titre: 'Vincent Bolloré et Alpha Condé comparaîtront le 22 mars, en Guinée, pour corruption autour du port de Conakry', extrait: 'Le parquet de la Cour de répression des infractions économiques et financières, juridiction anticorruption guinéenne, voit un lien entre le « soutien financier et matériel » du milliardaire français à l’ex-président guinéen et l’attribution...' },
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/11/vincent-bollore-et-alpha-conde-comparaitront-le-22-mars-en-guinee-pour-corruption-autour-du-port-de-conakry_6820735_3212.html",
+          "titre": "Vincent Bolloré et Alpha Condé comparaîtront le 22 mars, en Guinée, pour corruption autour du port de Conakry",
+          "extrait": "Le parquet de la Cour de répression des infractions économiques et financières, juridiction anticorruption guinéenne, voit un lien entre le « soutien financier et matériel » du milliardaire français à l’ex-président guinéen et l’attribution..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/afrique/20261211-guin%C3%A9e-vincent-bollor%C3%A9-et-alpha-cond%C3%A9-convoqu%C3%A9s-le-22-mars-par-la-justice-guin%C3%A9enne", titre: 'Guinée: Vincent Bolloré et Alpha Condé convoqués le 22 mars par la justice', extrait: 'L\'homme d\'affaires français Vincent Bolloré et l\'ex-président guinéen Alpha Condé sont convoqués le 22 mars par la justice guinéenne. Ils sont poursuivis pour « corruption et blanchiment » dans une affaire liée à l\'attribution en 2011 du te...' }
+          "url": "https://www.rfi.fr/fr/afrique/20261211-guin%C3%A9e-vincent-bollor%C3%A9-et-alpha-cond%C3%A9-convoqu%C3%A9s-le-22-mars-par-la-justice-guin%C3%A9enne",
+          "titre": "Guinée: Vincent Bolloré et Alpha Condé convoqués le 22 mars par la justice",
+          "extrait": "L'homme d'affaires français Vincent Bolloré et l'ex-président guinéen Alpha Condé sont convoqués le 22 mars par la justice guinéenne. Ils sont poursuivis pour « corruption et blanchiment » dans une affaire liée à l'attribution en 2011 du te..."
+        }
       ]
     },
     {
@@ -206,13 +287,22 @@ window.SCOOP_DAYS['2026-12-12'] = {
       "sources": [
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/le-maire-de-saint-denis-bally-bagayoko-auditionne-dans-une-enquete-sur-son-emploi-a-la-ratp-20261211", titre: 'Le maire LFI de Saint-Denis, Bally Bagayoko, auditionné dans une enquête sur son emploi à la RATP', extrait: 'Bally Bagayoko est entendu depuis vendredi matin par les enquêteurs dans le cadre d’une enquête préliminaire du parquet national financier (PNF).' },
+          "url": "https://www.lefigaro.fr/actualite-france/le-maire-de-saint-denis-bally-bagayoko-auditionne-dans-une-enquete-sur-son-emploi-a-la-ratp-20261211",
+          "titre": "Le maire LFI de Saint-Denis, Bally Bagayoko, auditionné dans une enquête sur son emploi à la RATP",
+          "extrait": "Bally Bagayoko est entendu depuis vendredi matin par les enquêteurs dans le cadre d’une enquête préliminaire du parquet national financier (PNF)."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/societe/police-justice/bally-bagayoko-entendu-par-la-justice-sur-son-emploi-a-la-ratp-20261211_KYZAIJTPFZDH5FOJ3JDJA5UFXY/", titre: 'Bally Bagayoko entendu par la justice sur son emploi à la RATP', extrait: 'Le maire de Saint-Denis a été auditionné ce vendredi 11 décembre dans le cadre d’une enquête du Parquet national financier, ouverte en août pour «détournement de fonds publics, recel et concussion».' },
+          "url": "https://www.liberation.fr/societe/police-justice/bally-bagayoko-entendu-par-la-justice-sur-son-emploi-a-la-ratp-20261211_KYZAIJTPFZDH5FOJ3JDJA5UFXY/",
+          "titre": "Bally Bagayoko entendu par la justice sur son emploi à la RATP",
+          "extrait": "Le maire de Saint-Denis a été auditionné ce vendredi 11 décembre dans le cadre d’une enquête du Parquet national financier, ouverte en août pour «détournement de fonds publics, recel et concussion»."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/justice/4269513-20261211-saint-denis-bally-bagayoko-entendu-enquete-parquet-financier-emploi-ratp?at_medium=display&at_campaign=149", titre: 'Saint-Denis : Bally Bagayoko entendu dans l’enquête du parquet financier sur son emploi à la RATP', extrait: 'Le Parquet national financier enquête depuis août sur les conditions d’emploi de Bally Bagayoko à la RATP. Le maire de Saint-Denis, qui avait demandé à être entendu, a répondu à une convocation ce vendredi' }
+          "url": "https://www.20minutes.fr/justice/4269513-20261211-saint-denis-bally-bagayoko-entendu-enquete-parquet-financier-emploi-ratp?at_medium=display&at_campaign=149",
+          "titre": "Saint-Denis : Bally Bagayoko entendu dans l’enquête du parquet financier sur son emploi à la RATP",
+          "extrait": "Le Parquet national financier enquête depuis août sur les conditions d’emploi de Bally Bagayoko à la RATP. Le maire de Saint-Denis, qui avait demandé à être entendu, a répondu à une convocation ce vendredi"
+        }
       ]
     },
     {
@@ -224,10 +314,56 @@ window.SCOOP_DAYS['2026-12-12'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/carles-puigdemont-le-retour-en-catalogne-d-un-independantiste-en-quete-de-revanche_6821118_4500055.html", titre: 'Carles Puigdemont, le retour en Catalogne d’un indépendantiste en quête de revanche', extrait: 'Définitivement amnistié par la justice, le leader indépendantiste, qui était poursuivi pour sa tentative avortée de sécession de la catalogne en 2017, revient en Espagne. Il compte bien reprendre le combat alors que son parti a obtenu un pi...' },
+          "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/carles-puigdemont-le-retour-en-catalogne-d-un-independantiste-en-quete-de-revanche_6821118_4500055.html",
+          "titre": "Carles Puigdemont, le retour en Catalogne d’un indépendantiste en quête de revanche",
+          "extrait": "Définitivement amnistié par la justice, le leader indépendantiste, qui était poursuivi pour sa tentative avortée de sécession de la catalogne en 2017, revient en Espagne. Il compte bien reprendre le combat alors que son parti a obtenu un pi..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261212-espagne-le-retour-de-puigdemont-peut-marquer-un-changement-de-cycle-pour-l-ind%C3%A9pendantisme-catalan", titre: 'Espagne: «Le retour de Puigdemont peut marquer un changement de cycle pour l\'indépendantisme catalan»', extrait: 'L’indépendantiste catalan Carles Puigdemont, exilé en Belgique depuis neuf ans, a annoncé, mercredi 25 novembre, qu’il rentrerait en Espagne ce 12 décembre 2026, après avoir été définitivement blanchi par la justice espagnole pour son rôle ...' }
+          "url": "https://www.rfi.fr/fr/europe/20261212-espagne-le-retour-de-puigdemont-peut-marquer-un-changement-de-cycle-pour-l-ind%C3%A9pendantisme-catalan",
+          "titre": "Espagne: «Le retour de Puigdemont peut marquer un changement de cycle pour l'indépendantisme catalan»",
+          "extrait": "L’indépendantiste catalan Carles Puigdemont, exilé en Belgique depuis neuf ans, a annoncé, mercredi 25 novembre, qu’il rentrerait en Espagne ce 12 décembre 2026, après avoir été définitivement blanchi par la justice espagnole pour son rôle ..."
+        }
+      ]
+    },
+    {
+      "tag": "Europe",
+      "title": "Serbie : de violentes explosions dans une usine d'explosifs près de Belgrade font des morts et environ 700 blessés",
+      "sujet": "Une catastrophe industrielle près d'une capitale européenne",
+      "text": "Dans la nuit de vendredi à samedi, une série de fortes déflagrations a touché l'usine d'explosifs **Prva Iskra**, située à une trentaine de kilomètres au sud-ouest de **Belgrade**, en **Serbie**. Les secours font état de **plusieurs morts** et d'environ **700 blessés**. L'institut de sismologie a enregistré une secousse de **magnitude 2,8** et les autorités ont ordonné l'**évacuation** des habitants du secteur. La présidente de la Commission européenne **Ursula von der Leyen** a assuré que l'Union européenne est prête à apporter « toute l'aide nécessaire ». Le bilan reste provisoire.",
+      "why": "Un **bilan provisoire** évolue au fil des heures : les chiffres de morts et de blessés varient selon les sources (certaines évoquent d'abord 300 blessés admis aux urgences, d'autres 700). Le journaliste attribue chaque chiffre à ses auteurs et le met à jour.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/en-serbie-environ-300-blesses-admis-aux-urgences-a-belgrade-apres-des-deflagrations-dans-une-usine-d-explosifs_6821137_3210.html", titre: 'En Serbie, des déflagrations survenues dans une usine d’explosifs font plusieurs morts et 700 blessés', extrait: 'L’institut national de sismologie a enregistré une secousse de magnitude 2,8 à une trentaine de kilomètres au sud-ouest de la capitale, où se trouve l’usine Prva Iskra. Les autorités ont ordonné l’évacuation des habitants du secteur.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]", titre: 'Explosions dans une usine en Serbie : l\'Union européenne est prête à apporter "toute l\'aide nécessaire", promet Ursula von der Leyen', extrait: 'Une série de déflagrations a eu lieu dans une usine d\'explosifs, à proximité de Belgrade, dans la nuit de vendredi à samedi. Un bilan fait état de plusieurs morts et de 700 blessés.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261212-serbie-explosions-usine-explosifs-environ-300-bless%C3%A9s-belgrade"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261212-serbie-plusieurs-fortes-explosions-entendues-pr%C3%A8s-d-une-usine-d-explosifs", titre: 'Serbie: fortes déflagrations dans une usine d\'explosifs, «environ 700 blessés et des morts»', extrait: 'Ce samedi 12 décembre au matin, plusieurs fortes explosions ont été entendues à proximité d\'une usine d\'explosifs située à une trentaine de kilomètres au sud-ouest de la capitale serbe, ont indiqué des médias locaux. Environ 700 blessés ont...' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Canada–Inde : Mark Carney reçoit Narendra Modi pour sceller la réconciliation",
+      "sujet": "Le rapprochement de deux pays après une crise diplomatique",
+      "text": "Le Premier ministre indien **Narendra Modi**, arrivé vendredi à **Toronto**, rencontre samedi son homologue canadien **Mark Carney**. Les deux dirigeants doivent signer un **accord de libre-échange** au terme de plusieurs mois de négociations. Les relations s'étaient dégradées en **2023**, quand Ottawa avait accusé New Delhi d'avoir orchestré à Vancouver le meurtre d'un séparatiste sikh. Modi parle d'« un nouveau chapitre » des relations entre les deux pays.",
+      "why": "Un **accord de libre-échange** supprime ou réduit les droits de douane entre pays signataires. Il scelle ici un rapprochement politique, après une brouille diplomatique de plusieurs années.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/mark-carney-recoit-narendra-modi-pour-parachever-la-reconciliation-entre-le-canada-et-l-inde-apres-une-grave-crise-diplomatique_6821132_3210.html", titre: 'Mark Carney reçoit Narendra Modi pour parachever la réconciliation entre le Canada et l’Inde après une grave crise diplomatique', extrait: 'Les deux dirigeants doivent signer un accord de libre-échange au terme de mois de négociations. Les relations s’étaient détériorées en 2023 lorsque Ottawa avait accusé New Delhi d’avoir orchestré le meurtre à Vancouver d’un séparatiste sikh...' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/narendra-modi-to-meet-carney-on-saturday", titre: 'Narendra Modi to meet Carney on Saturday', extrait: 'Indian Prime Minister Narendra Modi has hailed a new chapter in relations with Canada, following years of diplomatic tensions. Modi arrived in Toronto on Friday, where he and Canadian Prime Minister Mark Carney are expected to finalise a ne...' },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html", titre: 'Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know', extrait: 'Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.' }
       ]
     }
   ],
@@ -736,7 +872,143 @@ window.SCOOP_DAYS['2026-12-12'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Comment s'appelle l'usine d'explosifs touchée par les déflagrations près de Belgrade ?",
+          "c": [
+            "Prva Iskra",
+            "Zastava",
+            "Galenika",
+            "Krusik"
+          ],
+          "a": 0,
+          "x": "Le Monde, Le Figaro, Euronews : l'usine Prva Iskra.",
+          "qv": [
+            "Quel est le nom de l'usine d'armement dévastée près de la capitale serbe ?",
+            "Quelle usine serbe a explosé dans la nuit de vendredi à samedi ?",
+            "Près de Belgrade, quelle usine d'explosifs est au cœur du drame ?",
+            "Les explosions de samedi ont frappé quelle usine ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Les secours font état d'environ 700 blessés après les explosions en Serbie.",
+          "a": true,
+          "x": "RFI, France 24, Le Temps : environ 700 blessés et des morts.",
+          "vv": [
+            {
+              "q": "Les explosions en Serbie ont eu lieu dans la nuit de vendredi à samedi.",
+              "a": true,
+              "x": "France 24 et RFI : dans la nuit de vendredi à samedi."
+            },
+            {
+              "q": "Les autorités serbes ont refusé d'évacuer les habitants du secteur.",
+              "a": false,
+              "x": "Le Monde : les autorités ont ordonné l'évacuation."
+            },
+            {
+              "q": "L'usine se trouve à une trentaine de kilomètres au sud-ouest de Belgrade.",
+              "a": true,
+              "x": "RFI : à une trentaine de kilomètres au sud-ouest de la capitale."
+            },
+            {
+              "q": "Le bilan des explosions est définitif.",
+              "a": false,
+              "x": "Les médias parlent de bilan provisoire : les chiffres évoluent."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quelle responsable européenne a promis « toute l'aide nécessaire » à la Serbie ?",
+          "a": [
+            "Ursula von der Leyen",
+            "von der Leyen"
+          ],
+          "x": "franceinfo et Le Figaro : Ursula von der Leyen.",
+          "qv": [
+            "Qui, à la tête de la Commission européenne, a offert l'aide de l'UE à la Serbie ?",
+            "Quelle présidente de la Commission a réagi à l'explosion en Serbie ?",
+            "Qui a assuré que l'UE était prête à aider après les explosions près de Belgrade ?",
+            "Le nom de la présidente de la Commission européenne qui promet son aide à Belgrade ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Dans quelle ville Narendra Modi est-il arrivé vendredi pour rencontrer Mark Carney ?",
+          "c": [
+            "Toronto",
+            "Ottawa",
+            "Vancouver",
+            "Montréal"
+          ],
+          "a": 0,
+          "x": "France 24 : Modi est arrivé à Toronto vendredi.",
+          "qv": [
+            "Où le Premier ministre indien a-t-il atterri vendredi ?",
+            "Quelle ville canadienne accueille Narendra Modi ?",
+            "Modi est arrivé au Canada dans quelle ville ?",
+            "Quelle ville a accueilli le Premier ministre indien vendredi ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Le Canada et l'Inde doivent signer un accord de libre-échange.",
+          "a": true,
+          "x": "Le Monde : les deux dirigeants doivent signer un accord de libre-échange.",
+          "vv": [
+            {
+              "q": "Les relations canado-indiennes s'étaient détériorées en 2023.",
+              "a": true,
+              "x": "Le Monde : crise ouverte en 2023."
+            },
+            {
+              "q": "La crise de 2023 portait sur le meurtre d'un séparatiste sikh à Vancouver.",
+              "a": true,
+              "x": "Le Monde : Ottawa accusait New Delhi d'avoir orchestré ce meurtre."
+            },
+            {
+              "q": "L'accord entre le Canada et l'Inde est signé depuis 2023.",
+              "a": false,
+              "x": "Il doit être signé à l'issue de la rencontre de samedi."
+            },
+            {
+              "q": "Mark Carney est le Premier ministre de l'Inde.",
+              "a": false,
+              "x": "Il est Premier ministre du Canada ; Modi dirige l'Inde."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nDes explosions ont frappé dans la nuit de vendredi à samedi l'usine d'explosifs Prva Iskra, à une trentaine de kilomètres de Belgrade, en Serbie. Les secours font état de plusieurs morts et d'environ 700 blessés ; les habitants du secteur ont été évacués.\n\n**Rédige** un titre de 80 signes maximum.",
+          "max": 80,
+          "model": "Serbie : explosions dans une usine près de Belgrade, des morts et 700 blessés",
+          "crit": [
+            "80 signes maximum",
+            "La Serbie ou Belgrade est nommée",
+            "Morts et blessés sont mentionnés",
+            "Aucun chiffre inventé"
+          ]
+        }
+      ]
     }
   ],
-  "shorts": []
+  "shorts": [],
+  "updates": [
+    {
+      "at": "11:00",
+      "stories": [
+        9,
+        10
+      ]
+    }
+  ]
 };
