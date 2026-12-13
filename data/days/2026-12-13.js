@@ -19,7 +19,7 @@ window.SCOOP_DAYS['2026-12-13'] = {
     "Europe": "#4361EE",
     "Société": "#D6336C",
     "Sciences": "#7B2CBF",
-    "Culture": "#E76F51",
+    "Culture": "#E76F51"
   },
   "stories": [
     {
@@ -427,16 +427,28 @@ window.SCOOP_DAYS['2026-12-13'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/13/le-pape-leon-xiv-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-laurent-ulrich-archeveque-de-paris_6821375_3210.html", titre: 'Le pape, Léon XIV, annonce la création de sept nouveaux cardinaux, dont Laurent Ulrich, archevêque de Paris', extrait: 'Sept personnalités issues de divers continents rejoindront le Collège cardinalice, lors d’un consistoire qui se tiendra du 22 au 25 février 2027 au Vatican.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/13/le-pape-leon-xiv-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-laurent-ulrich-archeveque-de-paris_6821375_3210.html",
+          "titre": "Le pape, Léon XIV, annonce la création de sept nouveaux cardinaux, dont Laurent Ulrich, archevêque de Paris",
+          "extrait": "Sept personnalités issues de divers continents rejoindront le Collège cardinalice, lors d’un consistoire qui se tiendra du 22 au 25 février 2027 au Vatican."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261213-archev%C3%AAque-paris-laurent-ulrich-parmi-sept-nouveaux-cardinaux-pape-leon-xiv-eglise-catholique", titre: 'L\'archevêque de Paris Laurent Ulrich parmi les sept nouveaux cardinaux du pape', extrait: 'Le pape Léon XIV a annoncé dimanche la création de sept nouveaux cardinaux, dont l\'archevêque de Paris, Laurent Ulrich. La cérémonie se tiendra le 22 février au Vatican. Parmi les autres nominations figurent celles des archevêques de New Yo...' },
+          "url": "https://www.france24.com/fr/europe/20261213-archev%C3%AAque-paris-laurent-ulrich-parmi-sept-nouveaux-cardinaux-pape-leon-xiv-eglise-catholique",
+          "titre": "L'archevêque de Paris Laurent Ulrich parmi les sept nouveaux cardinaux du pape",
+          "extrait": "Le pape Léon XIV a annoncé dimanche la création de sept nouveaux cardinaux, dont l'archevêque de Paris, Laurent Ulrich. La cérémonie se tiendra le 22 février au Vatican. Parmi les autres nominations figurent celles des archevêques de New Yo..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/flash-actu/leon-xiv-annonce-l-imminente-creation-de-sept-nouveaux-cardinaux-dont-l-actuel-archeveque-de-paris-laurent-ulrich-20261213", titre: 'Léon XIV annonce l’imminente création de sept nouveaux cardinaux, dont l’actuel archevêque de Paris Laurent Ulrich', extrait: 'Les cardinaux occupent, après le pape, le rang le plus élevé au sein de l’Église catholique.' },
+          "url": "https://www.lefigaro.fr/flash-actu/leon-xiv-annonce-l-imminente-creation-de-sept-nouveaux-cardinaux-dont-l-actuel-archeveque-de-paris-laurent-ulrich-20261213",
+          "titre": "Léon XIV annonce l’imminente création de sept nouveaux cardinaux, dont l’actuel archevêque de Paris Laurent Ulrich",
+          "extrait": "Les cardinaux occupent, après le pape, le rang le plus élevé au sein de l’Église catholique."
+        },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/societe/religions/pape-leon-xiv/le-pape-leon-xiv-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-laurent-ulrich-archeveque-de-paris-29e48556-f6ef-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Le pape Léon XIV annonce la création de sept nouveaux cardinaux, dont Laurent Ulrich, archevêque de Paris', extrait: 'Le pape Léon XIV a annoncé ce dimanche 13 décembre la création de sept nouveaux membres du Collège des cardinaux.' }
+          "url": "https://www.ouest-france.fr/societe/religions/pape-leon-xiv/le-pape-leon-xiv-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-laurent-ulrich-archeveque-de-paris-29e48556-f6ef-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Le pape Léon XIV annonce la création de sept nouveaux cardinaux, dont Laurent Ulrich, archevêque de Paris",
+          "extrait": "Le pape Léon XIV a annoncé ce dimanche 13 décembre la création de sept nouveaux membres du Collège des cardinaux."
+        }
       ]
     },
     {
@@ -448,10 +460,16 @@ window.SCOOP_DAYS['2026-12-13'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/13/l-etat-accorde-un-pret-de-quatre-millions-d-euros-a-duralex_6821374_3234.html", titre: 'L’Etat accorde un prêt de quatre millions d’euros à Duralex', extrait: 'Après le cinquième placement de la verrerie en redressement judiciaire en une vingtaine d’années, le tribunal de commerce d’Orléans a validé en octobre le projet de Cédric Meston, qui la reprend via sa holding Tomé.' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/13/l-etat-accorde-un-pret-de-quatre-millions-d-euros-a-duralex_6821374_3234.html",
+          "titre": "L’Etat accorde un prêt de quatre millions d’euros à Duralex",
+          "extrait": "Après le cinquième placement de la verrerie en redressement judiciaire en une vingtaine d’années, le tribunal de commerce d’Orléans a validé en octobre le projet de Cédric Meston, qui la reprend via sa holding Tomé."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/economie/l-etat-va-accorder-un-pret-de-quatre-millions-d-euros-a-l-entreprise-duralex_8327625.html", titre: 'L\'Etat va accorder un prêt de quatre millions d\'euros à l\'entreprise Duralex', extrait: 'Cette somme sera accordée par Bpifrance à la société qui fabrique dans l\'Hexagone les verres iconiques et qui a trouvé un nouveau repreneur en octobre.' },
+          "url": "https://www.franceinfo.fr/economie/l-etat-va-accorder-un-pret-de-quatre-millions-d-euros-a-l-entreprise-duralex_8327625.html",
+          "titre": "L'Etat va accorder un prêt de quatre millions d'euros à l'entreprise Duralex",
+          "extrait": "Cette somme sera accordée par Bpifrance à la société qui fabrique dans l'Hexagone les verres iconiques et qui a trouvé un nouveau repreneur en octobre."
+        },
         {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/societes/l-etat-vole-au-secours-de-duralex-avec-un-pret-de-quatre-millions-d-euros-20261213"
@@ -467,14 +485,20 @@ window.SCOOP_DAYS['2026-12-13'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/13/mont-saint-michel-la-reforme-de-la-gouvernance-de-l-abbaye-et-des-remparts-formalisee-par-decret_6821369_3234.html", titre: 'Mont-Saint-Michel : la réforme de la gouvernance de l’abbaye et des remparts formalisée par décret', extrait: 'Après plusieurs années de gestion bicéphale, l’abbaye et les remparts, jusqu’ici du ressort du Centre des monuments nationaux, passent sous la responsabilité de l’établissement public du Mont-Saint-Michel, qui était auparavant chargé unique...' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/13/mont-saint-michel-la-reforme-de-la-gouvernance-de-l-abbaye-et-des-remparts-formalisee-par-decret_6821369_3234.html",
+          "titre": "Mont-Saint-Michel : la réforme de la gouvernance de l’abbaye et des remparts formalisée par décret",
+          "extrait": "Après plusieurs années de gestion bicéphale, l’abbaye et les remparts, jusqu’ici du ressort du Centre des monuments nationaux, passent sous la responsabilité de l’établissement public du Mont-Saint-Michel, qui était auparavant chargé unique..."
+        },
         {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/conjoncture/mont-saint-michel-les-dessous-d-une-reforme-qui-bouscule-la-gestion-du-joyau-normand-20261213"
         },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/culture/patrimoine/mont-saint-michel/gestion-du-mont-saint-michel-un-decret-confirme-que-le-centre-des-monuments-nationaux-perd-la-gestion-de-labbaye-9ca00664-f6e1-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Mont-Saint-Michel : un décret confirme que le Centre des monuments nationaux perd la gestion de l’abbaye au profit de l’Établissement public', extrait: 'Un décret publié au Journal officiel, ce dimanche 13 décembre 2026, officialise le transfert de la gestion de l’abbaye et des remparts du Mont-Saint-Michel à l’Établissement public du Mont-Saint-Michel (EPMSM).' }
+          "url": "https://www.ouest-france.fr/culture/patrimoine/mont-saint-michel/gestion-du-mont-saint-michel-un-decret-confirme-que-le-centre-des-monuments-nationaux-perd-la-gestion-de-labbaye-9ca00664-f6e1-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Mont-Saint-Michel : un décret confirme que le Centre des monuments nationaux perd la gestion de l’abbaye au profit de l’Établissement public",
+          "extrait": "Un décret publié au Journal officiel, ce dimanche 13 décembre 2026, officialise le transfert de la gestion de l’abbaye et des remparts du Mont-Saint-Michel à l’Établissement public du Mont-Saint-Michel (EPMSM)."
+        }
       ]
     },
     {
@@ -486,16 +510,52 @@ window.SCOOP_DAYS['2026-12-13'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-marine-le-pen-improvise-un-meeting-a-mayotte-tandis-que-david-lisnard-s-apprete-a-faire-son-premier-grand-discours-a-lyon_6821351_823448.html", titre: 'EN DIRECT, présidentielle 2027 | David Lisnard redit sa volonté de sortir « carcan rigide des 35 heures » et de supprimer 450 000 postes dans la fonction publique en cinq ans', extrait: 'Le candidat libéral du parti Nouvelle Energie a pris la parole dimanche après-midi à Lyon devant près de 15 000 personnes. Jean-Luc Mélenchon poursuit son déplacement aux Antilles et Marine Le Pen à Mayotte, où elle a improvisé un meeting.' },
+          "url": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-marine-le-pen-improvise-un-meeting-a-mayotte-tandis-que-david-lisnard-s-apprete-a-faire-son-premier-grand-discours-a-lyon_6821351_823448.html",
+          "titre": "EN DIRECT, présidentielle 2027 | David Lisnard redit sa volonté de sortir « carcan rigide des 35 heures » et de supprimer 450 000 postes dans la fonction publique en cinq ans",
+          "extrait": "Le candidat libéral du parti Nouvelle Energie a pris la parole dimanche après-midi à Lyon devant près de 15 000 personnes. Jean-Luc Mélenchon poursuit son déplacement aux Antilles et Marine Le Pen à Mayotte, où elle a improvisé un meeting."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html", titre: 'Présidentielle 2027 : David Lisnard promet de sortir "du carcan rigide des 35 heures", lors de son premier grand meeting de campagne à Lyon', extrait: 'Entre 10 000 et 15 000 personnes ont répondu à l\'appel du maire de Cannes, selon son entourage, à plus de quatre mois de l\'élection présidentielle.' },
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html",
+          "titre": "Présidentielle 2027 : David Lisnard promet de sortir \"du carcan rigide des 35 heures\", lors de son premier grand meeting de campagne à Lyon",
+          "extrait": "Entre 10 000 et 15 000 personnes ont répondu à l'appel du maire de Cannes, selon son entourage, à plus de quatre mois de l'élection présidentielle."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/politique/il-peut-gagner-a-l-eurexpo-de-lyon-les-sympathisants-impatients-d-accueillir-david-lisnard-20261213", titre: '«Ils ne m’ont pas vu venir» : à Lyon, David Lisnard s’affiche en candidat antisystème et se glisse dans le costume présidentiel', extrait: 'REPORTAGE - Devant 15.000 militants (revendiqués) dimanche, le patron de Nouvelle Énergie a salué l’émergence d’une «vague» et promet de s’engager contre le «fatalisme».' },
+          "url": "https://www.lefigaro.fr/politique/il-peut-gagner-a-l-eurexpo-de-lyon-les-sympathisants-impatients-d-accueillir-david-lisnard-20261213",
+          "titre": "«Ils ne m’ont pas vu venir» : à Lyon, David Lisnard s’affiche en candidat antisystème et se glisse dans le costume présidentiel",
+          "extrait": "REPORTAGE - Devant 15.000 militants (revendiqués) dimanche, le patron de Nouvelle Énergie a salué l’émergence d’une «vague» et promet de s’engager contre le «fatalisme»."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/", titre: 'EN DIRECT – Présidentielle 2027 : David Lisnard promet de sortir «du carcan rigide des 35 heures qui brident la création de richesses»', extrait: 'En meeting à Lyon ce dimanche 13 décembre, le candidat libéral se positionne comme une alternative à un éventuel second tour opposant la cheffe de file de l’extrême droite Marine Le Pen au tribun de la gauche radicale Jean-Luc Mélenchon.' }
+          "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+          "titre": "EN DIRECT – Présidentielle 2027 : David Lisnard promet de sortir «du carcan rigide des 35 heures qui brident la création de richesses»",
+          "extrait": "En meeting à Lyon ce dimanche 13 décembre, le candidat libéral se positionne comme une alternative à un éventuel second tour opposant la cheffe de file de l’extrême droite Marine Le Pen au tribun de la gauche radicale Jean-Luc Mélenchon."
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261213-replay-premier-meeting-de-david-lisnard-un-vent-d-espoir-se-l%C3%A8ve",
+          "titre": "REPLAY - Premier meeting de David Lisnard : \"Un vent d'espoir se lève\"",
+          "ajout": "21:00"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/politique/4269664-20261213-presidentielle-2027-rallume-flamme-lyon-david-lisnard-reussi-demonstration-force",
+          "titre": "Présidentielle 2027 : « Il rallume la flamme… » A Lyon, David Lisnard a-t-il réussi sa « démonstration de force ? »",
+          "ajout": "21:00"
+        },
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/politique/131226/au-meeting-de-david-lisnard-les-clins-d-oeil-l-extreme-droite-concurrencent-les-outrances-liberales",
+          "titre": "Au meeting de David Lisnard, les clins d’œil à l’extrême droite concurrencent les outrances libérales",
+          "ajout": "21:00"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/13/quelle-est-belle-lenergie-de-la-france-reelle-david-lisnard-reunit-15-000-personnes-a-lyon",
+          "titre": "« Qu'elle est belle l'énergie de la France réelle » : David Lisnard réunit 15 000 personnes à Lyon",
+          "ajout": "21:00"
+        }
       ]
     },
     {
@@ -507,13 +567,22 @@ window.SCOOP_DAYS['2026-12-13'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/13/mouvement-lyceen-la-prefecture-de-police-de-paris-interdit-tout-rassemblement-pres-de-16-etablissements-de-la-capitale-la-semaine-prochaine_6821393_3224.html", titre: 'Mouvement lycéen : la Préfecture de police de Paris interdit tout rassemblement près de 16 établissements de la capitale la semaine prochaine', extrait: 'Le syndicat étudiant Unef a annoncé « qu’en solidarité avec les lycéens, les étudiants contesteront cette ultime décision liberticide qui vise à mater une fois de plus la colère qui perdure ».' },
+          "url": "https://www.lemonde.fr/societe/article/2026/12/13/mouvement-lyceen-la-prefecture-de-police-de-paris-interdit-tout-rassemblement-pres-de-16-etablissements-de-la-capitale-la-semaine-prochaine_6821393_3224.html",
+          "titre": "Mouvement lycéen : la Préfecture de police de Paris interdit tout rassemblement près de 16 établissements de la capitale la semaine prochaine",
+          "extrait": "Le syndicat étudiant Unef a annoncé « qu’en solidarité avec les lycéens, les étudiants contesteront cette ultime décision liberticide qui vise à mater une fois de plus la colère qui perdure »."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/societe/education/mouvement-lyceen-la-prefecture-de-police-de-paris-interdit-les-rassemblements-pres-de-16-lycees-jusquaux-vacances-de-noel-20261213_AGQZTEZ7LJGBPIQA6I2XH5YJ2I/", titre: 'Mouvement lycéen : la préfecture de police de Paris interdit les rassemblements près de 16 lycées jusqu’aux vacances de Noël', extrait: 'L’interdiction concerne «la présence et la circulation [des personnes] participant à des cortèges, défilés et rassemblements» sur «l’emprise extérieure des établissements donnant sur la voie publique» et sur «la voirie publique adjacente à ...' },
+          "url": "https://www.liberation.fr/societe/education/mouvement-lyceen-la-prefecture-de-police-de-paris-interdit-les-rassemblements-pres-de-16-lycees-jusquaux-vacances-de-noel-20261213_AGQZTEZ7LJGBPIQA6I2XH5YJ2I/",
+          "titre": "Mouvement lycéen : la préfecture de police de Paris interdit les rassemblements près de 16 lycées jusqu’aux vacances de Noël",
+          "extrait": "L’interdiction concerne «la présence et la circulation [des personnes] participant à des cortèges, défilés et rassemblements» sur «l’emprise extérieure des établissements donnant sur la voie publique» et sur «la voirie publique adjacente à ..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/faits_divers/faits-divers-paris/4269696-20261213-mobilisation-lyceenne-prefecture-police-paris-interdit-tout-rassemblement-non-declare-pres-16-lycees", titre: 'Mobilisation lycéenne : La préfecture de police de Paris interdit tout rassemblement non déclaré près de 16 lycées', extrait: 'La préfecture de police de Paris a interdit tout rassemblement non déclaré à proximité de seize établissements scolaires pour la dernière semaine avant les vacances de fin d’année' },
+          "url": "https://www.20minutes.fr/faits_divers/faits-divers-paris/4269696-20261213-mobilisation-lyceenne-prefecture-police-paris-interdit-tout-rassemblement-non-declare-pres-16-lycees",
+          "titre": "Mobilisation lycéenne : La préfecture de police de Paris interdit tout rassemblement non déclaré près de 16 lycées",
+          "extrait": "La préfecture de police de Paris a interdit tout rassemblement non déclaré à proximité de seize établissements scolaires pour la dernière semaine avant les vacances de fin d’année"
+        },
         {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/actualite-france/paris-la-prefecture-de-police-interdit-tout-rassemblement-non-declare-a-proximite-de-16-lycees-de-la-capitale-20261213"
@@ -529,16 +598,92 @@ window.SCOOP_DAYS['2026-12-13'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/13/l-acteur-lee-majors-qui-incarnait-le-heros-bionique-de-la-serie-l-homme-qui-valait-3-milliards-est-mort_6821387_3382.html", titre: 'L’acteur Lee Majors, qui incarnait le héros bionique de la série « L’homme qui valait 3 milliards », est mort', extrait: 'Cette série a marqué l’histoire de la télévision avec sa centaine d’épisodes produits de 1973 à 1978. Dans les années 1980, « L’homme qui tombe à pic », une autre série au succès international, lui vaut une étoile sur Hollywood Boulevard. I...' },
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/13/l-acteur-lee-majors-qui-incarnait-le-heros-bionique-de-la-serie-l-homme-qui-valait-3-milliards-est-mort_6821387_3382.html",
+          "titre": "L’acteur Lee Majors, qui incarnait le héros bionique de la série « L’homme qui valait 3 milliards », est mort",
+          "extrait": "Cette série a marqué l’histoire de la télévision avec sa centaine d’épisodes produits de 1973 à 1978. Dans les années 1980, « L’homme qui tombe à pic », une autre série au succès international, lui vaut une étoile sur Hollywood Boulevard. I..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html", titre: 'L\'acteur américain Lee Majors, connu pour la série "L\'homme qui valait trois milliards", est mort à l\'âge de 87 ans', extrait: 'La star hollywoodienne était aussi connue pour son rôle dans la série "L\'homme qui tombe à pic", adapté au cinéma en 2024 avec Ryan Gosling.' },
+          "url": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html",
+          "titre": "L'acteur américain Lee Majors, connu pour la série \"L'homme qui valait trois milliards\", est mort à l'âge de 87 ans",
+          "extrait": "La star hollywoodienne était aussi connue pour son rôle dans la série \"L'homme qui tombe à pic\", adapté au cinéma en 2024 avec Ryan Gosling."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/culture/20261213-l-acteur-am%C3%A9ricain-lee-majors-star-de-l-homme-qui-valait-trois-milliards-est-mort-%C3%A0-87-ans", titre: 'L\'acteur américain Lee Majors, star de «L\'Homme qui valait trois milliards», est mort à 87 ans', extrait: 'L\'acteur américain Lee Majors, star des séries télévisées L\'Homme qui valait trois milliards et L\'Homme qui tombe à pic dans les années 1970 et 1980, est mort à l\'âge de 87 ans, rapportent dimanche 13 décembre des médias américains.' },
+          "url": "https://www.rfi.fr/fr/culture/20261213-l-acteur-am%C3%A9ricain-lee-majors-star-de-l-homme-qui-valait-trois-milliards-est-mort-%C3%A0-87-ans",
+          "titre": "L'acteur américain Lee Majors, star de «L'Homme qui valait trois milliards», est mort à 87 ans",
+          "extrait": "L'acteur américain Lee Majors, star des séries télévisées L'Homme qui valait trois milliards et L'Homme qui tombe à pic dans les années 1970 et 1980, est mort à l'âge de 87 ans, rapportent dimanche 13 décembre des médias américains."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/culture/series/lee-majors-lhomme-qui-valait-trois-milliards-est-mort-a-87-ans-20261213_DFHLZECW4NEFHLBLOWHBEBTVU4/", titre: 'Lee Majors, «l’Homme qui valait trois milliards», est mort à 87 ans', extrait: 'Célèbre pour avoir incarné Steve Austin, le comédien américain qui était aussi «l’Homme qui tombe à pic» s’est éteint «paisiblement» samedi 12 décembre, a annoncé son épouse dans le magazine «People».' }
+          "url": "https://www.liberation.fr/culture/series/lee-majors-lhomme-qui-valait-trois-milliards-est-mort-a-87-ans-20261213_DFHLZECW4NEFHLBLOWHBEBTVU4/",
+          "titre": "Lee Majors, «l’Homme qui valait trois milliards», est mort à 87 ans",
+          "extrait": "Célèbre pour avoir incarné Steve Austin, le comédien américain qui était aussi «l’Homme qui tombe à pic» s’est éteint «paisiblement» samedi 12 décembre, a annoncé son épouse dans le magazine «People»."
+        },
+        {
+          "name": "Le Temps (Suisse)",
+          "url": "https://www.letemps.ch/culture/ecrans/star-de-la-serie-l-homme-qui-valait-trois-milliards-l-acteur-americain-lee-majors-est-mort-a-87-ans",
+          "titre": "Star de la série «L'Homme qui valait trois milliards», l'acteur américain Lee Majors est mort à 87 ans",
+          "ajout": "21:00"
+        }
+      ]
+    },
+    {
+      "tag": "Europe",
+      "title": "Serbie : le bilan de l'explosion de l'usine passe à 14 morts, la cause reste inconnue",
+      "sujet": "Un bilan qui s'alourdit après une catastrophe industrielle près de Belgrade",
+      "text": "Au lendemain de l'explosion de l'usine **Prva Iskra**, à **Baric** (une trentaine de kilomètres au sud de Belgrade), de nouveaux corps ont été découverts : le bilan passe à **14 morts**, avec près de **1 800 blessés**. La Serbie a entamé dimanche 13 décembre **trois jours de deuil national**. L'usine fabrique des explosifs à usages militaire et civil. Selon les autorités, il est impossible à ce stade « de dire avec certitude s'il s'agit d'un acte de sabotage, d'un accident isolé ou encore d'une erreur humaine ». Dans ce bourg d'environ 6 000 habitants, la solidarité s'organise pour les sinistrés.",
+      "why": "Un **bilan** évolue d'heure en heure : le journaliste date chaque chiffre (« au moins 13 morts », puis 14) et cite sa source. Tant que l'enquête n'a pas conclu, on écrit « cause inexpliquée » plutôt que d'avancer une hypothèse comme un fait.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-14-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html",
+          "titre": "Explosion dans une usine en Serbie : le bilan passe à 14 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil national"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/europe/serbie/explosion-dans-une-usine-en-serbie-le-bilan-grimpe-a-14-morts-le-pays-en-deuil-national-pendant-trois-jours-a73879de-f728-11f1-a42a-9e0dd52ecb90",
+          "titre": "Explosion dans une usine en Serbie : le bilan grimpe à 14 morts, le pays en deuil national pendant trois jours"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261213-serbie-apr%C3%A8s-l-explosion-de-l-usine-prva-iskra-le-pays-se-mobilise-pour-les-sinistr%C3%A9s",
+          "titre": "Serbie: après l'explosion de l'usine Prva Iskra, le pays se mobilise pour les sinistrés"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-c-etait-comme-un-film-d-horreur-en-serbie-la-solidarite-s-organise-dans-les-villes-voisines-de-l-usine-soufflee-par-une-explosion_8141603.html",
+          "titre": "« C'était comme un film d'horreur » : en Serbie, la solidarité s'organise dans les villes voisines de l'usine soufflée par une explosion"
+        },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2307026/bilan-explosion-serbie-victimes",
+          "titre": "La Serbie en deuil après l’explosion encore inexpliquée qui a fait 13 morts"
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Israël : le nouveau chef de la diplomatie, Yaïr Lapid, reconnaît une « tragédie humaine » à Gaza",
+      "sujet": "Un changement de ton de la diplomatie israélienne sous le gouvernement Eisenkot",
+      "text": "Nommé ministre des Affaires étrangères par le nouveau gouvernement du Premier ministre **Gadi Eisenkot** (installé jeudi 10 décembre), **Yaïr Lapid** a rompu avec la ligne de son prédécesseur **Gideon Sa'ar** lors d'une passation de pouvoir tendue. Il a reconnu que les souffrances des habitants de Gaza constituent « une **tragédie humaine** » et a accusé le précédent gouvernement d'avoir provoqué « la plus grave crise diplomatique de l'histoire d'Israël ». Il a aussi annoncé le retour des ambassadeurs d'Israël en **Irlande** et en **Espagne**, deux pays hostiles à la politique de Benyamin Nétanyahou, et la fin de la « politique de la chaise vide ».",
+      "why": "Un **changement de ton** diplomatique est un fait politique à part entière : le journaliste compare les mots du nouveau ministre à ceux de son prédécesseur et cite ses phrases entre guillemets, sans les interpréter à sa place.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/13/les-souffrances-des-habitants-de-gaza-constituent-une-tragedie-humaine-le-virage-diplomatique-du-gouvernement-eisenkot_6821416_3210.html",
+          "titre": "« Les souffrances des habitants de Gaza constituent une tragédie humaine » : le virage diplomatique du gouvernement Eisenkot"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/monde/20261213-isra%C3%ABl-le-nouveau-chef-de-la-diplomatie-annonce-un-changement-de-cap-et-d%C3%A9nonce-la-trag%C3%A9die-humaine-%C3%A0-gaza",
+          "titre": "Israël: le nouveau chef de la diplomatie annonce un changement de cap et dénonce la «tragédie humaine» à Gaza"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/changement-de-ton-de-la-diplomatie-israelienne-qui-reconnait-la-tragedie-humaine-a-gaza-20261213",
+          "titre": "Changement de ton de la diplomatie israélienne, qui reconnaît la «tragédie humaine» à Gaza"
+        }
       ]
     }
   ],
@@ -1372,6 +1517,94 @@ window.SCOOP_DAYS['2026-12-13'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "À quel nombre de morts le bilan de l'explosion de l'usine serbe est-il passé dimanche ?",
+          "c": [
+            "14",
+            "11",
+            "20",
+            "7"
+          ],
+          "a": 0,
+          "x": "Le Monde, Ouest-France : le bilan passe à 14 morts.",
+          "qv": [
+            "Quel est le nouveau bilan de l'explosion en Serbie ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Les autorités serbes ont établi que l'explosion de l'usine est un acte de sabotage.",
+          "a": false,
+          "x": "Le Monde : impossible « de dire avec certitude » si c'est un sabotage, un accident ou une erreur humaine.",
+          "vv": [
+            {
+              "q": "La Serbie a décrété trois jours de deuil national.",
+              "a": true,
+              "x": "Le Monde, Ouest-France, franceinfo."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Comment s'appelle l'usine d'explosifs touchée près de Belgrade ?",
+          "a": [
+            "Prva Iskra",
+            "prva iskra"
+          ],
+          "x": "RFI : l'usine Prva Iskra, à Baric.",
+          "qv": [
+            "Quel est le nom de l'usine ravagée par l'explosion à Baric ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Qui est le nouveau ministre israélien des Affaires étrangères ?",
+          "c": [
+            "Yaïr Lapid",
+            "Gideon Sa'ar",
+            "Gadi Eisenkot",
+            "Benyamin Nétanyahou"
+          ],
+          "a": 0,
+          "x": "Le Monde, RFI, Le Figaro : Yaïr Lapid.",
+          "qv": [
+            "Quel responsable a succédé à Gideon Sa'ar à la tête de la diplomatie israélienne ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Yaïr Lapid a annoncé le retour des ambassadeurs d'Israël en Irlande et en Espagne.",
+          "a": true,
+          "x": "Le Monde : retour des ambassadeurs en Irlande et en Espagne.",
+          "vv": [
+            {
+              "q": "Yaïr Lapid reconnaît que la situation des habitants de Gaza est une « tragédie humaine ».",
+              "a": true,
+              "x": "Le Monde, RFI, Le Figaro."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "✍️ Titre",
+          "src": "Dépêche :\n\nAu lendemain de l'explosion de l'usine d'explosifs Prva Iskra, à Baric près de Belgrade, de nouveaux corps ont été découverts : le bilan passe à 14 morts. La Serbie a entamé trois jours de deuil national. La cause de l'explosion n'est pas établie.\n\n**Rédige** un titre de 90 signes maximum.",
+          "max": 90,
+          "model": "Explosion en Serbie : le bilan monte à 14 morts, trois jours de deuil national",
+          "crit": [
+            "90 signes maximum",
+            "La Serbie est citée",
+            "Le bilan de 14 morts apparaît",
+            "Un verbe d'action ou de constat"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1396,6 +1629,13 @@ window.SCOOP_DAYS['2026-12-13'] = {
         15,
         16,
         17
+      ]
+    },
+    {
+      "at": "21:00",
+      "stories": [
+        18,
+        19
       ]
     }
   ],
