@@ -476,6 +476,70 @@ window.SCOOP_DAYS['2026-12-13'] = {
           "name": "Ouest-France",
           "url": "https://www.ouest-france.fr/culture/patrimoine/mont-saint-michel/gestion-du-mont-saint-michel-un-decret-confirme-que-le-centre-des-monuments-nationaux-perd-la-gestion-de-labbaye-9ca00664-f6e1-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Mont-Saint-Michel : un décret confirme que le Centre des monuments nationaux perd la gestion de l’abbaye au profit de l’Établissement public', extrait: 'Un décret publié au Journal officiel, ce dimanche 13 décembre 2026, officialise le transfert de la gestion de l’abbaye et des remparts du Mont-Saint-Michel à l’Établissement public du Mont-Saint-Michel (EPMSM).' }
       ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Présidentielle 2027 : David Lisnard tient son premier grand meeting à Lyon",
+      "sujet": "Le candidat de Nouvelle Énergie mobilise devant plusieurs milliers de personnes",
+      "text": "Dimanche 13 décembre, le maire de Cannes **David Lisnard**, candidat du parti **Nouvelle Énergie**, a tenu son premier grand meeting de campagne à **Lyon**, devant 10 000 à 15 000 personnes selon son entourage. Il a redit sa volonté de sortir du « carcan rigide des **35 heures** » et de supprimer **450 000 postes** dans la fonction publique en cinq ans.",
+      "why": "Un **meeting** est une réunion publique où un candidat présente son programme à ses sympathisants. Les chiffres de participation sont ici donnés par le camp du candidat, donc à manier avec prudence.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-marine-le-pen-improvise-un-meeting-a-mayotte-tandis-que-david-lisnard-s-apprete-a-faire-son-premier-grand-discours-a-lyon_6821351_823448.html", titre: 'EN DIRECT, présidentielle 2027 | David Lisnard redit sa volonté de sortir « carcan rigide des 35 heures » et de supprimer 450 000 postes dans la fonction publique en cinq ans', extrait: 'Le candidat libéral du parti Nouvelle Energie a pris la parole dimanche après-midi à Lyon devant près de 15 000 personnes. Jean-Luc Mélenchon poursuit son déplacement aux Antilles et Marine Le Pen à Mayotte, où elle a improvisé un meeting.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html", titre: 'Présidentielle 2027 : David Lisnard promet de sortir "du carcan rigide des 35 heures", lors de son premier grand meeting de campagne à Lyon', extrait: 'Entre 10 000 et 15 000 personnes ont répondu à l\'appel du maire de Cannes, selon son entourage, à plus de quatre mois de l\'élection présidentielle.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/politique/il-peut-gagner-a-l-eurexpo-de-lyon-les-sympathisants-impatients-d-accueillir-david-lisnard-20261213", titre: '«Ils ne m’ont pas vu venir» : à Lyon, David Lisnard s’affiche en candidat antisystème et se glisse dans le costume présidentiel', extrait: 'REPORTAGE - Devant 15.000 militants (revendiqués) dimanche, le patron de Nouvelle Énergie a salué l’émergence d’une «vague» et promet de s’engager contre le «fatalisme».' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/", titre: 'EN DIRECT – Présidentielle 2027 : David Lisnard promet de sortir «du carcan rigide des 35 heures qui brident la création de richesses»', extrait: 'En meeting à Lyon ce dimanche 13 décembre, le candidat libéral se positionne comme une alternative à un éventuel second tour opposant la cheffe de file de l’extrême droite Marine Le Pen au tribun de la gauche radicale Jean-Luc Mélenchon.' }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Mouvement lycéen : la préfecture de police interdit les rassemblements près de 16 lycées parisiens",
+      "sujet": "Une interdiction jusqu'aux vacances de Noël face à la persistance de la mobilisation",
+      "text": "La **préfecture de police de Paris** interdit tout rassemblement non déclaré aux abords de **16 lycées** de la capitale, jusqu'aux vacances de Noël, face à la persistance du **mouvement lycéen**. Le syndicat étudiant **Unef** annonce que les étudiants contesteront cette décision « en solidarité avec les lycéens ».",
+      "why": "Le **droit de manifester** est encadré : un rassemblement doit être déclaré à la préfecture, qui peut l'interdire pour des raisons d'ordre public.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/13/mouvement-lyceen-la-prefecture-de-police-de-paris-interdit-tout-rassemblement-pres-de-16-etablissements-de-la-capitale-la-semaine-prochaine_6821393_3224.html", titre: 'Mouvement lycéen : la Préfecture de police de Paris interdit tout rassemblement près de 16 établissements de la capitale la semaine prochaine', extrait: 'Le syndicat étudiant Unef a annoncé « qu’en solidarité avec les lycéens, les étudiants contesteront cette ultime décision liberticide qui vise à mater une fois de plus la colère qui perdure ».' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/education/mouvement-lyceen-la-prefecture-de-police-de-paris-interdit-les-rassemblements-pres-de-16-lycees-jusquaux-vacances-de-noel-20261213_AGQZTEZ7LJGBPIQA6I2XH5YJ2I/", titre: 'Mouvement lycéen : la préfecture de police de Paris interdit les rassemblements près de 16 lycées jusqu’aux vacances de Noël', extrait: 'L’interdiction concerne «la présence et la circulation [des personnes] participant à des cortèges, défilés et rassemblements» sur «l’emprise extérieure des établissements donnant sur la voie publique» et sur «la voirie publique adjacente à ...' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/faits_divers/faits-divers-paris/4269696-20261213-mobilisation-lyceenne-prefecture-police-paris-interdit-tout-rassemblement-non-declare-pres-16-lycees", titre: 'Mobilisation lycéenne : La préfecture de police de Paris interdit tout rassemblement non déclaré près de 16 lycées', extrait: 'La préfecture de police de Paris a interdit tout rassemblement non déclaré à proximité de seize établissements scolaires pour la dernière semaine avant les vacances de fin d’année' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/paris-la-prefecture-de-police-interdit-tout-rassemblement-non-declare-a-proximite-de-16-lycees-de-la-capitale-20261213"
+        }
+      ]
+    },
+    {
+      "tag": "Culture",
+      "title": "L'acteur Lee Majors, héros de « L'Homme qui valait trois milliards », est mort à 87 ans",
+      "sujet": "Disparition d'une star des séries télévisées des années 1970 et 1980",
+      "text": "L'acteur américain **Lee Majors** est mort à 87 ans, a annoncé son épouse au magazine **People**. Il s'est éteint « paisiblement » samedi 12 décembre. Il avait incarné **Steve Austin** dans « L'Homme qui valait trois milliards » (1973-1978), puis joué dans « L'Homme qui tombe à pic », adapté au cinéma en 2024 avec Ryan Gosling.",
+      "why": "Une **nécrologie** (ou « disparition » en presse) retrace la carrière d'une personnalité décédée : c'est un genre journalistique à part entière, qui exige des faits vérifiés.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/13/l-acteur-lee-majors-qui-incarnait-le-heros-bionique-de-la-serie-l-homme-qui-valait-3-milliards-est-mort_6821387_3382.html", titre: 'L’acteur Lee Majors, qui incarnait le héros bionique de la série « L’homme qui valait 3 milliards », est mort', extrait: 'Cette série a marqué l’histoire de la télévision avec sa centaine d’épisodes produits de 1973 à 1978. Dans les années 1980, « L’homme qui tombe à pic », une autre série au succès international, lui vaut une étoile sur Hollywood Boulevard. I...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lee-majors-connu-pour-la-serie-l-homme-qui-valait-trois-milliards-est-mort-a-l-age-de-87-ans_8327769.html", titre: 'L\'acteur américain Lee Majors, connu pour la série "L\'homme qui valait trois milliards", est mort à l\'âge de 87 ans', extrait: 'La star hollywoodienne était aussi connue pour son rôle dans la série "L\'homme qui tombe à pic", adapté au cinéma en 2024 avec Ryan Gosling.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/culture/20261213-l-acteur-am%C3%A9ricain-lee-majors-star-de-l-homme-qui-valait-trois-milliards-est-mort-%C3%A0-87-ans", titre: 'L\'acteur américain Lee Majors, star de «L\'Homme qui valait trois milliards», est mort à 87 ans', extrait: 'L\'acteur américain Lee Majors, star des séries télévisées L\'Homme qui valait trois milliards et L\'Homme qui tombe à pic dans les années 1970 et 1980, est mort à l\'âge de 87 ans, rapportent dimanche 13 décembre des médias américains.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/culture/series/lee-majors-lhomme-qui-valait-trois-milliards-est-mort-a-87-ans-20261213_DFHLZECW4NEFHLBLOWHBEBTVU4/", titre: 'Lee Majors, «l’Homme qui valait trois milliards», est mort à 87 ans', extrait: 'Célèbre pour avoir incarné Steve Austin, le comédien américain qui était aussi «l’Homme qui tombe à pic» s’est éteint «paisiblement» samedi 12 décembre, a annoncé son épouse dans le magazine «People».' }
+      ]
     }
   ],
   "memo": [
@@ -1204,6 +1268,110 @@ window.SCOOP_DAYS['2026-12-13'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Dans quelle ville David Lisnard a-t-il tenu son premier grand meeting ?",
+          "c": [
+            "Lyon",
+            "Marseille",
+            "Lille",
+            "Bordeaux"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo : meeting à Lyon.",
+          "qv": [
+            "Où le candidat de Nouvelle Énergie a-t-il rassemblé ses partisans ce dimanche ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Combien de postes dans la fonction publique David Lisnard veut-il supprimer en cinq ans ?",
+          "a": [
+            "450 000",
+            "450000",
+            "450 000 postes"
+          ],
+          "x": "Le Monde : supprimer 450 000 postes en cinq ans.",
+          "qv": [
+            "Quel nombre de postes de fonctionnaires le candidat veut-il supprimer ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "La préfecture de police de Paris interdit les rassemblements non déclarés près de 16 lycées.",
+          "a": true,
+          "x": "Le Monde, Libération, 20 Minutes : 16 lycées.",
+          "vv": [
+            {
+              "q": "L'interdiction vaut jusqu'aux vacances de Noël.",
+              "a": true,
+              "x": "Libération, Le Figaro : jusqu'aux vacances de Noël."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel syndicat annonce qu'il contestera l'interdiction visant les lycées ?",
+          "c": [
+            "L'Unef",
+            "La CGT",
+            "Le Snes",
+            "La CFDT"
+          ],
+          "a": 0,
+          "x": "Le Monde : l'Unef parle de décision « liberticide ».",
+          "qv": [
+            "Quelle organisation étudiante s'oppose à l'interdiction ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Dans quelle série Lee Majors incarnait-il Steve Austin ?",
+          "c": [
+            "L'Homme qui valait trois milliards",
+            "Starsky et Hutch",
+            "Magnum",
+            "Dallas"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo, RFI.",
+          "qv": [
+            "Quelle série a rendu célèbre l'acteur décédé ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Lee Majors est mort à l'âge de 87 ans.",
+          "a": true,
+          "x": "Libération, RFI, 20 Minutes.",
+          "vv": [
+            {
+              "q": "Son décès a été annoncé par son épouse au magazine People.",
+              "a": true,
+              "x": "Libération, 20 Minutes."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "✍️ Titre",
+          "src": "Dépêche :\n\nL'acteur américain Lee Majors, héros de la série « L'Homme qui valait trois milliards », est mort à 87 ans. Son décès, survenu samedi 12 décembre, a été annoncé par son épouse au magazine People.\n\n**Rédige** un titre de 90 signes maximum.",
+          "max": 90,
+          "model": "Mort de Lee Majors, héros de « L'Homme qui valait trois milliards », à 87 ans",
+          "crit": [
+            "90 signes maximum",
+            "Lee Majors est cité",
+            "L'âge de 87 ans apparaît",
+            "Un verbe d'action ou de constat"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1220,6 +1388,14 @@ window.SCOOP_DAYS['2026-12-13'] = {
         12,
         13,
         14
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        15,
+        16,
+        17
       ]
     }
   ],
