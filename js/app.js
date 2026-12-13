@@ -947,7 +947,7 @@
     </details></nav>`;
   };
 
-  async function viewDay(date) {
+  async function viewDay(date, only) {
     // sans date : le fil des 24 dernières heures ; avec une date : l'édition complète de ce jour (archives)
     if (!date) {
       const tl = timeline(24), cur = CURRENT && DAYS[CURRENT];
@@ -967,6 +967,11 @@
     }
     const day = await getDay(date);
     if (!day) return `<div class="empty"><div class="big">🕳️</div><h2>Édition introuvable</h2><p class="muted">Pas d'édition pour le ${esc(date)}.</p><p style="margin-top:16px"><a class="btn ghost" href="#/archive">Voir les archives</a></p></div>`;
+    // lien vers UNE info (recherche, accueil, chronologie…) : elle seule, déjà dépliée
+    const one = /^story-\d+$/.test(only || '') ? +only.slice(6) : -1;
+    if (day.stories[one]) return searchBar() + `<div class="kicker">Édition du ${esc(frDate(date, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }))}</div>
+      <div class="stories solo">${storyCard(day, day.stories[one], one)}</div>
+      <p class="act-sub"><a class="btn small ghost" href="#/day/${esc(date)}">Voir toutes les infos de ce jour</a></p>`;
     const items = day.stories.map((s, i) => ({ day, s, i, ts: storyTs(day, i) })).sort((a, b) => b.ts - a.ts || a.i - b.i);
     return searchBar() + `<div class="kicker">Édition du ${esc(frDate(date, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }))}</div>
       <h1 class="act-title">${esc(day.title)}</h1>
@@ -1120,7 +1125,7 @@
     const el = $('#view');
     let html;
     switch (view) {
-      case 'day': html = await viewDay(arg); break;
+      case 'day': html = await viewDay(arg, arg2); break;
       case 'learn': html = viewLearn(arg, arg2); break;
       case 'archive': html = viewArchive(); break;
       case 'profile': html = viewProfile(); break;
@@ -1131,8 +1136,9 @@
     window.__scoopReady = true;
     refreshInstall();
     if (view === 'profile') { bindProfile(); EXT.profile.forEach(([, b]) => { try { b(); } catch (e) { /* module */ } }); }
-    const anchor = view === 'day' && arg && arg2 && /^story-\d+$/.test(arg2) ? document.getElementById('s-' + arg + '-' + arg2.slice(6)) : null;
-    if (anchor) setTimeout(() => anchor.scrollIntoView({ block: 'start' }), 60); else window.scrollTo(0, 0);
+    const solo = $('.stories.solo [data-story-toggle]', el);
+    if (solo) solo.click();   // dépliée et comptée comme lue
+    window.scrollTo(0, 0);
   }
   window.addEventListener('hashchange', route);
   document.addEventListener('submit', e => {   // barre de recherche du haut
