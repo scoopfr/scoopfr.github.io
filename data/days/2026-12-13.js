@@ -19,7 +19,7 @@ window.SCOOP_DAYS['2026-12-13'] = {
     "Europe": "#4361EE",
     "Société": "#D6336C",
     "Sciences": "#7B2CBF",
-    "Culture": "#E76F51"
+    "Culture": "#E76F51",
   },
   "stories": [
     {
@@ -31,20 +31,32 @@ window.SCOOP_DAYS['2026-12-13'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/13/israel-manifestations-rivales-a-tel-aviv-entre-partisans-de-gadi-eisenkot-et-de-benyamin-netanyahou_6821341_3210.html", titre: 'Israël : manifestations rivales à Tel-Aviv entre partisans de Gadi Eisenkot et de Benyamin Nétanyahou', extrait: 'Dans la soirée, les partisans du nouveau premier ministre, Gadi Eisenkot, se sont réunis par milliers sur la place des Otages, tandis que ceux de son prédécesseur se rassemblaient rue Kaplan, à quelques pâtés de maisons de là.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/13/israel-manifestations-rivales-a-tel-aviv-entre-partisans-de-gadi-eisenkot-et-de-benyamin-netanyahou_6821341_3210.html",
+          "titre": "Israël : manifestations rivales à Tel-Aviv entre partisans de Gadi Eisenkot et de Benyamin Nétanyahou",
+          "extrait": "Dans la soirée, les partisans du nouveau premier ministre, Gadi Eisenkot, se sont réunis par milliers sur la place des Otages, tandis que ceux de son prédécesseur se rassemblaient rue Kaplan, à quelques pâtés de maisons de là."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261212-isra%C3%ABl-des-milliers-de-partisans-de-netanyahu-manifestent-contre-le-nouveau-gouvernement-%C3%A0-tel-aviv", titre: 'Israël: des milliers de partisans de Netanyahu manifestent contre le nouveau gouvernement à Tel-Aviv', extrait: 'Quelques jours après l\'investiture du gouvernement de Gadi Eisenkot, des milliers de manifestants de droite se sont rassemblés, samedi 12 décembre au soir, à Tel-Aviv, à l\'appel de Benyamin Netanyahu. La mobilisation, organisée au carrefour...' },
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261212-isra%C3%ABl-des-milliers-de-partisans-de-netanyahu-manifestent-contre-le-nouveau-gouvernement-%C3%A0-tel-aviv",
+          "titre": "Israël: des milliers de partisans de Netanyahu manifestent contre le nouveau gouvernement à Tel-Aviv",
+          "extrait": "Quelques jours après l'investiture du gouvernement de Gadi Eisenkot, des milliers de manifestants de droite se sont rassemblés, samedi 12 décembre au soir, à Tel-Aviv, à l'appel de Benyamin Netanyahu. La mobilisation, organisée au carrefour..."
+        },
         {
           "name": "AFP (via Le Figaro)",
           "url": "https://www.lefigaro.fr/international/benyamin-netanyahou-exhorte-les-israeliens-a-faire-entendre-leur-voix-contre-le-nouveau-gouvernement-20261212"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss", titre: 'Protests in Israel as Netanyahu rallies supporters against Eisenkot', extrait: 'Thousands of Israelis took to the streets of Tel Aviv to protest Gadi Eisenkot’s government.' },
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss",
+          "titre": "Protests in Israel as Netanyahu rallies supporters against Eisenkot",
+          "extrait": "Thousands of Israelis took to the streets of Tel Aviv to protest Gadi Eisenkot’s government."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html", titre: 'Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.', extrait: 'Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?' }
+          "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+          "titre": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
+          "extrait": "Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?"
+        }
       ]
     },
     {
@@ -56,19 +68,34 @@ window.SCOOP_DAYS['2026-12-13'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/12/de-retour-en-catalogne-l-independantiste-carles-puigdemont-est-confronte-a-un-avenir-sombre_6821200_3210.html", titre: 'De retour en Catalogne, l’indépendantiste Carles Puigdemont est confronté à un avenir sombre', extrait: 'Rentré d’exil samedi 12 décembre, l’artisan de la proclamation d’indépendance unilatérale de 2017 trouve un paysage sociologique et politique très différent de celui qu’il avait laissé, avec un nouveau parti d’extrême droite catalan qui men...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/de-retour-en-catalogne-l-independantiste-carles-puigdemont-est-confronte-a-un-avenir-sombre_6821200_3210.html",
+          "titre": "De retour en Catalogne, l’indépendantiste Carles Puigdemont est confronté à un avenir sombre",
+          "extrait": "Rentré d’exil samedi 12 décembre, l’artisan de la proclamation d’indépendance unilatérale de 2017 trouve un paysage sociologique et politique très différent de celui qu’il avait laissé, avec un nouveau parti d’extrême droite catalan qui men..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261212-espagne-le-retour-de-puigdemont-en-catalogne-ravive-les-espoirs-du-mouvement-ind%C3%A9pendantiste", titre: 'Espagne: le retour de Puigdemont en Catalogne ravive les espoirs du mouvement indépendantiste', extrait: 'Quelque 8 000 personnes ont accueilli Carles Puigdemont, samedi 12 décembre, à Barcelone, après neuf ans d\'exil en Belgique. Si l\'ancien président catalan entend relancer le mouvement indépendantiste, celui-ci n\'est plus majoritaire et rest...' },
+          "url": "https://www.rfi.fr/fr/europe/20261212-espagne-le-retour-de-puigdemont-en-catalogne-ravive-les-espoirs-du-mouvement-ind%C3%A9pendantiste",
+          "titre": "Espagne: le retour de Puigdemont en Catalogne ravive les espoirs du mouvement indépendantiste",
+          "extrait": "Quelque 8 000 personnes ont accueilli Carles Puigdemont, samedi 12 décembre, à Barcelone, après neuf ans d'exil en Belgique. Si l'ancien président catalan entend relancer le mouvement indépendantiste, celui-ci n'est plus majoritaire et rest..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-de-retour-en-espagne-puigdemont-appelle-%C3%A0-relancer-le-mouvement-ind%C3%A9pendantiste-catalan", titre: 'De retour en Espagne, Puigdemont appelle à relancer le mouvement indépendantiste catalan', extrait: 'L\'indépendantiste catalan Carles Puigdemont, de retour samedi 12 décembre en Espagne, a appelé à relancer le mouvement séparatiste, neuf ans après son départ précipité à la suite de la tentative avortée de sécession de la Catalogne.' },
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-de-retour-en-espagne-puigdemont-appelle-%C3%A0-relancer-le-mouvement-ind%C3%A9pendantiste-catalan",
+          "titre": "De retour en Espagne, Puigdemont appelle à relancer le mouvement indépendantiste catalan",
+          "extrait": "L'indépendantiste catalan Carles Puigdemont, de retour samedi 12 décembre en Espagne, a appelé à relancer le mouvement séparatiste, neuf ans après son départ précipité à la suite de la tentative avortée de sécession de la Catalogne."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/12/lindependantiste-catalan-puigdemont-de-retour-en-espagne-apres-neuf-ans-dexil", titre: 'Catalogne : Carles Puigdemont, de retour d\'exil, promet de relancer le mouvement indépendantiste', extrait: 'Le dirigeant indépendantiste catalan Carles Puigdemont a renouvelé samedi son appel à la création d\'un État catalan indépendant, quelques heures après son retour d\'un exil de neuf ans, consécutif à une tentative avortée de sécession.' },
+          "url": "https://fr.euronews.com/2026/12/12/lindependantiste-catalan-puigdemont-de-retour-en-espagne-apres-neuf-ans-dexil",
+          "titre": "Catalogne : Carles Puigdemont, de retour d'exil, promet de relancer le mouvement indépendantiste",
+          "extrait": "Le dirigeant indépendantiste catalan Carles Puigdemont a renouvelé samedi son appel à la création d'un État catalan indépendant, quelques heures après son retour d'un exil de neuf ans, consécutif à une tentative avortée de sécession."
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/international/121226/apres-neuf-ans-d-exil-l-independantiste-catalan-carles-puigdemont-est-rentre-en-espagne", titre: 'Après neuf ans d’exil, l’indépendantiste catalan Carles Puigdemont est rentré en Espagne', extrait: 'Carles Puigdemont avait quitté le pays à la suite de la tentative avortée de sécession de la Catalogne. Son retour a lieu à quelques semaines de l’arrivée attendue de la droite au pouvoir à Madrid.' }
+          "url": "https://www.mediapart.fr/journal/international/121226/apres-neuf-ans-d-exil-l-independantiste-catalan-carles-puigdemont-est-rentre-en-espagne",
+          "titre": "Après neuf ans d’exil, l’indépendantiste catalan Carles Puigdemont est rentré en Espagne",
+          "extrait": "Carles Puigdemont avait quitté le pays à la suite de la tentative avortée de sécession de la Catalogne. Son retour a lieu à quelques semaines de l’arrivée attendue de la droite au pouvoir à Madrid."
+        }
       ]
     },
     {
@@ -80,16 +107,28 @@ window.SCOOP_DAYS['2026-12-13'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-extreme-droite-en-saxe-anhalt_8326947.html#xtor=RSS-3-[lestitres]", titre: 'En Allemagne, des dizaines de milliers de personnes manifestent contre l\'arrivée au pouvoir de l\'extrême droite en Saxe-Anhalt', extrait: 'Ulrich Siegmund a pris la tête de la région allemande mardi, après avoir remporté les élections avec l\'AfD en septembre.' },
+          "url": "https://www.franceinfo.fr/monde/europe/allemagne/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-extreme-droite-en-saxe-anhalt_8326947.html#xtor=RSS-3-[lestitres]",
+          "titre": "En Allemagne, des dizaines de milliers de personnes manifestent contre l'arrivée au pouvoir de l'extrême droite en Saxe-Anhalt",
+          "extrait": "Ulrich Siegmund a pris la tête de la région allemande mardi, après avoir remporté les élections avec l'AfD en septembre."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261213-allemagne-des-manifestations-dans-plus-de-40-villes-contre-l-accession-au-pouvoir-de-l-afd-en-saxe-anhalt", titre: 'Allemagne: des manifestations dans plus de 40 villes contre l\'accession au pouvoir de l\'AfD en Saxe-Anhalt', extrait: 'Hambourg, Berlin, Munich, Düsseldorf, Leipzig...: des dizaines de milliers d\'Allemands sont descendus dans les rues des grandes villes allemandes, ce samedi 12 décembre, pour dire leur opposition à l\'accession du parti d\'extrême droite au p...' },
+          "url": "https://www.rfi.fr/fr/europe/20261213-allemagne-des-manifestations-dans-plus-de-40-villes-contre-l-accession-au-pouvoir-de-l-afd-en-saxe-anhalt",
+          "titre": "Allemagne: des manifestations dans plus de 40 villes contre l'accession au pouvoir de l'AfD en Saxe-Anhalt",
+          "extrait": "Hambourg, Berlin, Munich, Düsseldorf, Leipzig...: des dizaines de milliers d'Allemands sont descendus dans les rues des grandes villes allemandes, ce samedi 12 décembre, pour dire leur opposition à l'accession du parti d'extrême droite au p..."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/12/en-allemagne-des-manifestations-dans-plus-de-40-villes-contre-lafd", titre: 'En Allemagne, des manifestations dans plus de 40 villes contre l\'AfD', extrait: 'Après l\'élection du premier ministre-président d\'extrême droite dans un Land allemand, la contestation prend de l\'ampleur.' },
+          "url": "https://fr.euronews.com/2026/12/12/en-allemagne-des-manifestations-dans-plus-de-40-villes-contre-lafd",
+          "titre": "En Allemagne, des manifestations dans plus de 40 villes contre l'AfD",
+          "extrait": "Après l'élection du premier ministre-président d'extrême droite dans un Land allemand, la contestation prend de l'ampleur."
+        },
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/10/allemagne-l-afd-a-peine-au-pouvoir-en-saxe-anhalt-attaque-l-audiovisuel-public_6820378_3210.html", titre: 'Allemagne : l’AfD, à peine au pouvoir en Saxe-Anhalt, attaque l’audiovisuel public', extrait: 'Deux jours après son investiture à la tête du Land d’ex-RDA, le dirigeant AfD Ulrich Siegmund a annoncé que son groupe au parlement régional avait déposé une motion prévoyant la résiliation des contrats avec les médias publics, conformément...' }
+          "url": "https://www.lemonde.fr/international/article/2026/12/10/allemagne-l-afd-a-peine-au-pouvoir-en-saxe-anhalt-attaque-l-audiovisuel-public_6820378_3210.html",
+          "titre": "Allemagne : l’AfD, à peine au pouvoir en Saxe-Anhalt, attaque l’audiovisuel public",
+          "extrait": "Deux jours après son investiture à la tête du Land d’ex-RDA, le dirigeant AfD Ulrich Siegmund a annoncé que son groupe au parlement régional avait déposé une motion prévoyant la résiliation des contrats avec les médias publics, conformément..."
+        }
       ]
     },
     {
@@ -101,10 +140,16 @@ window.SCOOP_DAYS['2026-12-13'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/12/manifestation-contre-cnews-a-paris-plusieurs-milliers-de-personnes-demandent-a-l-arcom-de-debrancher-la-chaine-de-vincent-bollore_6821135_823449.html", titre: 'Manifestation contre CNews : à Paris, plusieurs milliers de personnes demandent à l’Arcom de « débrancher » la chaîne de Vincent Bolloré', extrait: 'Les organisateurs, réunis au sein d’une coalition baptisée « CMort », appelaient à une manifestation « solennelle, pour honorer les victimes du racisme, mais également festive ». CNews a vu l’hostilité à son égard redoubler depuis l’attenta...' },
+          "url": "https://www.lemonde.fr/politique/article/2026/12/12/manifestation-contre-cnews-a-paris-plusieurs-milliers-de-personnes-demandent-a-l-arcom-de-debrancher-la-chaine-de-vincent-bollore_6821135_823449.html",
+          "titre": "Manifestation contre CNews : à Paris, plusieurs milliers de personnes demandent à l’Arcom de « débrancher » la chaîne de Vincent Bolloré",
+          "extrait": "Les organisateurs, réunis au sein d’une coalition baptisée « CMort », appelaient à une manifestation « solennelle, pour honorer les victimes du racisme, mais également festive ». CNews a vu l’hostilité à son égard redoubler depuis l’attenta..."
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/france/121226/paris-une-manifestation-pour-debrancher-l-empire-bollore", titre: 'À Paris, une manifestation pour «débrancher» l’empire Bolloré', extrait: 'Au terme d’une semaine de mobilisations contre l’influence grandissante de Vincent Bolloré, des manifestants et des manifestantes se sont rassemblés samedi 12 décembre dans plusieurs villes et notamment à Paris. Parmi elles et eux, des prof...' },
+          "url": "https://www.mediapart.fr/journal/france/121226/paris-une-manifestation-pour-debrancher-l-empire-bollore",
+          "titre": "À Paris, une manifestation pour «débrancher» l’empire Bolloré",
+          "extrait": "Au terme d’une semaine de mobilisations contre l’influence grandissante de Vincent Bolloré, des manifestants et des manifestantes se sont rassemblés samedi 12 décembre dans plusieurs villes et notamment à Paris. Parmi elles et eux, des prof..."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/france/paris-centre-nevralgique-de-manifestations-reclamant-de-debrancher-la-chaine-cnews"
@@ -120,16 +165,28 @@ window.SCOOP_DAYS['2026-12-13'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html", titre: 'Ce que l’on sait des violentes déflagrations survenues dans une usine d’explosifs près de Belgrade, en Serbie, qui a fait 11 morts et 1 600 blessés', extrait: 'Une « énorme explosion » et une « série de détonations extrêmement puissantes » ont eu lieu, dans la nuit de samedi à dimanche, dans l’usine Prva Iskra. La Serbie a décrété un deuil national de trois jours.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html",
+          "titre": "Ce que l’on sait des violentes déflagrations survenues dans une usine d’explosifs près de Belgrade, en Serbie, qui a fait 11 morts et 1 600 blessés",
+          "extrait": "Une « énorme explosion » et une « série de détonations extrêmement puissantes » ont eu lieu, dans la nuit de samedi à dimanche, dans l’usine Prva Iskra. La Serbie a décrété un deuil national de trois jours."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261212-serbie-que-sait-on-de-prva-iskra-l-usine-d-explosifs-d%C3%A9vast%C3%A9e-par-une-explosion", titre: 'Serbie: que sait-on de Prva Iskra, l\'usine d\'explosifs dévastée par une explosion?', extrait: 'L\'usine d\'explosifs Prva Iskra, située à Baric, près de Belgrade, a été ravagée par une puissante explosion dans la nuit du vendredi 11 au samedi 12 décembre. Selon un nouveau bilan provisoire des autorités serbes, la catastrophe a fait au ...' },
+          "url": "https://www.rfi.fr/fr/europe/20261212-serbie-que-sait-on-de-prva-iskra-l-usine-d-explosifs-d%C3%A9vast%C3%A9e-par-une-explosion",
+          "titre": "Serbie: que sait-on de Prva Iskra, l'usine d'explosifs dévastée par une explosion?",
+          "extrait": "L'usine d'explosifs Prva Iskra, située à Baric, près de Belgrade, a été ravagée par une puissante explosion dans la nuit du vendredi 11 au samedi 12 décembre. Selon un nouveau bilan provisoire des autorités serbes, la catastrophe a fait au ..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss", titre: 'Blast at Serbia explosives factory kills 11 and injures more than 1,700', extrait: 'The country\'s Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.' },
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+          "titre": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "extrait": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2306881/serbie-explosion-usine-belgrade-incendie", titre: 'Serbie : 11 morts et 1800 blessés après une déflagration dans une usine d’explosifs', extrait: '« Nous n’excluons pas la possibilité d’un sabotage », a déclaré le ministre de la Défense serbe.' }
+          "url": "https://ici.radio-canada.ca/article/info/2306881/serbie-explosion-usine-belgrade-incendie",
+          "titre": "Serbie : 11 morts et 1800 blessés après une déflagration dans une usine d’explosifs",
+          "extrait": "« Nous n’excluons pas la possibilité d’un sabotage », a déclaré le ministre de la Défense serbe."
+        }
       ]
     },
     {
@@ -141,22 +198,40 @@ window.SCOOP_DAYS['2026-12-13'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html#xtor=RSS-3-[lestitres]", titre: 'En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l\'échec de discussions budgétaires, plongeant le pays dans la crise', extrait: 'Le conservateur flamand avait déjà tenté de démissionner début novembre, face à l\'impossibilité de trouver un accord sur le budget avec les cinq partis de sa coalition.' },
+          "url": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html#xtor=RSS-3-[lestitres]",
+          "titre": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise",
+          "extrait": "Le conservateur flamand avait déjà tenté de démissionner début novembre, face à l'impossibilité de trouver un accord sur le budget avec les cinq partis de sa coalition."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/europe/en-belgique-le-premier-ministre-nationaliste-demissionne-sur-fond-de-crise-budgetaire-20261212_VBSQM6P7ZFEX5JEJPXTLPR52GY/", titre: 'En Belgique, le Premier ministre nationaliste démissionne sur fond de crise budgétaire', extrait: 'Le roi Philippe a accepté ce samedi 12 décembre le départ de Bart De Wever, qui a échoué à trouver un compromis avec sa coalition. Il avait déjà tenté de quitter ses fonctions en novembre, mais le souverain avait refusé.' },
+          "url": "https://www.liberation.fr/international/europe/en-belgique-le-premier-ministre-nationaliste-demissionne-sur-fond-de-crise-budgetaire-20261212_VBSQM6P7ZFEX5JEJPXTLPR52GY/",
+          "titre": "En Belgique, le Premier ministre nationaliste démissionne sur fond de crise budgétaire",
+          "extrait": "Le roi Philippe a accepté ce samedi 12 décembre le départ de Bart De Wever, qui a échoué à trouver un compromis avec sa coalition. Il avait déjà tenté de quitter ses fonctions en novembre, mais le souverain avait refusé."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/12/belgique-le-premier-ministre-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire", titre: 'Belgique : le Premier ministre Bart De Wever démissionne sur fond de crise budgétaire', extrait: 'Déjà confronté à l\'échec des négociations budgétaires, Bart De Wever avait proposé de démissionner, mais le roi Philippe avait refusé. Le Premier ministre s\'était alors donné jusqu\'à la fin de l\'année pour trouver un accord avec ses partena...' },
+          "url": "https://fr.euronews.com/2026/12/12/belgique-le-premier-ministre-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire",
+          "titre": "Belgique : le Premier ministre Bart De Wever démissionne sur fond de crise budgétaire",
+          "extrait": "Déjà confronté à l'échec des négociations budgétaires, Bart De Wever avait proposé de démissionner, mais le roi Philippe avait refusé. Le Premier ministre s'était alors donné jusqu'à la fin de l'année pour trouver un accord avec ses partena..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss", titre: 'Belgium\'s prime minister resigns after failed budget negotiations', extrait: 'Bart De Wever quits after months of failed negotiations over the country\'s budget.' },
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+          "titre": "Belgium's prime minister resigns after failed budget negotiations",
+          "extrait": "Bart De Wever quits after months of failed negotiations over the country's budget."
+        },
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/politique-le-gouvernement-belge-de-bart-de-wever-tombe-faute-d-accord-sur-le-budget_295056", titre: 'Le gouvernement belge de Bart De Wever tombe, faute d’accord sur le budget', extrait: 'Le Premier ministre belge s’est rendu chez le roi ce 12 décembre pour présenter sa démission. Au bout de trois mois de tractations, il conclut à un échec : son gouvernement de coalition n’est pas parvenu à s’accorder sur un budget.' },
+          "url": "https://www.courrierinternational.com/article/politique-le-gouvernement-belge-de-bart-de-wever-tombe-faute-d-accord-sur-le-budget_295056",
+          "titre": "Le gouvernement belge de Bart De Wever tombe, faute d’accord sur le budget",
+          "extrait": "Le Premier ministre belge s’est rendu chez le roi ce 12 décembre pour présenter sa démission. Au bout de trois mois de tractations, il conclut à un échec : son gouvernement de coalition n’est pas parvenu à s’accorder sur un budget."
+        },
         {
           "name": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail", titre: 'Belgium government collapses, PM resigns after budget talks fail', extrait: '⁠Belgian Prime Minister Bart De Wever has resigned, the Royal Palace announced Saturday, amid disagreements within his five-party coalition government over next year’s budget. Belgium is one of the most indebted countries in the European Un...' }
+          "url": "https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail",
+          "titre": "Belgium government collapses, PM resigns after budget talks fail",
+          "extrait": "⁠Belgian Prime Minister Bart De Wever has resigned, the Royal Palace announced Saturday, amid disagreements within his five-party coalition government over next year’s budget. Belgium is one of the most indebted countries in the European Un..."
+        }
       ]
     },
     {
@@ -168,16 +243,28 @@ window.SCOOP_DAYS['2026-12-13'] = {
       "sources": [
         {
           "name": "AFP (via Le Figaro)",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-david-lisnard-en-embuscade-derriere-jean-luc-melenchon-pour-se-qualifier-au-second-tour-selon-un-sondage-20261212", titre: 'Présidentielle 2027 : David Lisnard en embuscade derrière Jean-Luc Mélenchon pour se qualifier au second tour, selon un sondage', extrait: 'Dans le match pour la seconde place, Jean-Luc Mélenchon est menacé par la progression de David Lisnard qui le devance même dans un cas de figure, selon le dernier sondage Elabe pour BFMTV et La Tribune Dimanche.' },
+          "url": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-david-lisnard-en-embuscade-derriere-jean-luc-melenchon-pour-se-qualifier-au-second-tour-selon-un-sondage-20261212",
+          "titre": "Présidentielle 2027 : David Lisnard en embuscade derrière Jean-Luc Mélenchon pour se qualifier au second tour, selon un sondage",
+          "extrait": "Dans le match pour la seconde place, Jean-Luc Mélenchon est menacé par la progression de David Lisnard qui le devance même dans un cas de figure, selon le dernier sondage Elabe pour BFMTV et La Tribune Dimanche."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/politique/4269643-20261213-presidentielle-2027-lisnard-toujours-seul-tenir-tete-pen-second-tour-selon-sondage?at_medium=display&at_campaign=149", titre: 'Présidentielle 2027 : Lisnard toujours seul à tenir tête à Le Pen au second tour, selon un sondage', extrait: 'Selon un sondage Elabe, Jean-Luc Mélenchon et David Lisnard se disputent la deuxième place au premier tour, mais Raphaël Glucksmann reste en embuscade' },
+          "url": "https://www.20minutes.fr/politique/4269643-20261213-presidentielle-2027-lisnard-toujours-seul-tenir-tete-pen-second-tour-selon-sondage?at_medium=display&at_campaign=149",
+          "titre": "Présidentielle 2027 : Lisnard toujours seul à tenir tête à Le Pen au second tour, selon un sondage",
+          "extrait": "Selon un sondage Elabe, Jean-Luc Mélenchon et David Lisnard se disputent la deuxième place au premier tour, mais Raphaël Glucksmann reste en embuscade"
+        },
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-les-ecologistes-dans-l-attente-des-resultats-de-la-consultation-sur-le-ralliement-a-jean-luc-melenchon_6821269_823448.html", titre: 'Présidentielle 2027 : Les Ecologistes dans l’attente des résultats de leur consultation sur le ralliement à Jean-Luc Mélenchon', extrait: 'Depuis jeudi matin, quelque 12 000 adhérents étaient appelés à se prononcer sur une alliance avec LFI pour les élections à venir, y compris les législatives. Le vote se tient sur fond de révélations de « Mediapart » sur six messages antisém...' },
+          "url": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-les-ecologistes-dans-l-attente-des-resultats-de-la-consultation-sur-le-ralliement-a-jean-luc-melenchon_6821269_823448.html",
+          "titre": "Présidentielle 2027 : Les Ecologistes dans l’attente des résultats de leur consultation sur le ralliement à Jean-Luc Mélenchon",
+          "extrait": "Depuis jeudi matin, quelque 12 000 adhérents étaient appelés à se prononcer sur une alliance avec LFI pour les élections à venir, y compris les législatives. Le vote se tient sur fond de révélations de « Mediapart » sur six messages antisém..."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html", titre: 'From the French Riviera, the Mayor of Cannes Shakes Up France’s Election', extrait: 'David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.' }
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
+          "titre": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
+          "extrait": "David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right."
+        }
       ]
     },
     {
@@ -189,16 +276,28 @@ window.SCOOP_DAYS['2026-12-13'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-vladimir-poutine-participera-au-sommet-du-g20-par-visioconference-selon-donald-trump_6821338_3210.html", titre: 'EN DIRECT, guerre en Ukraine : Vladimir Poutine participera au sommet du G20 par visioconférence, selon Donald Trump', extrait: 'Le président américain a précisé que son homologue ukrainien, Volodymyr Zelensky, ne serait pas invité, car « il n’est pas membre du G20 ». Il a ajouté lui avoir dit au téléphone de « conclu(re) enfin un accord » avec Vladimir Poutine, qui ...' },
+          "url": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-vladimir-poutine-participera-au-sommet-du-g20-par-visioconference-selon-donald-trump_6821338_3210.html",
+          "titre": "EN DIRECT, guerre en Ukraine : Vladimir Poutine participera au sommet du G20 par visioconférence, selon Donald Trump",
+          "extrait": "Le président américain a précisé que son homologue ukrainien, Volodymyr Zelensky, ne serait pas invité, car « il n’est pas membre du G20 ». Il a ajouté lui avoir dit au téléphone de « conclu(re) enfin un accord » avec Vladimir Poutine, qui ..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/les-dirigeants-du-g20-arrivent-a-miami-poutine-attendu-en-visioconference-20261213", titre: 'Les dirigeants du G20 arrivent à Miami, Poutine attendu en visioconférence', extrait: 'Malgré la défaite cuisante imposée à son parti lors des élections de mi-mandat, le président américain espère impressionner ses homologues lors du sommet qui réunira lundi et mardi les 20 plus grandes puissances mondiales.' },
+          "url": "https://www.lefigaro.fr/international/les-dirigeants-du-g20-arrivent-a-miami-poutine-attendu-en-visioconference-20261213",
+          "titre": "Les dirigeants du G20 arrivent à Miami, Poutine attendu en visioconférence",
+          "extrait": "Malgré la défaite cuisante imposée à son parti lors des élections de mi-mandat, le président américain espère impressionner ses homologues lors du sommet qui réunira lundi et mardi les 20 plus grandes puissances mondiales."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html", titre: 'Trump and Putin Announce Holiday Cease-Fire in Ukraine War', extrait: 'The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting.' },
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+          "titre": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+          "extrait": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss", titre: 'Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires', extrait: 'Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.' }
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "titre": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "extrait": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals."
+        }
       ]
     },
     {
@@ -210,10 +309,16 @@ window.SCOOP_DAYS['2026-12-13'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html", titre: 'Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure', extrait: 'Tous les ministères seront concernés, a précisé le ministre au « Parisien », « à l’exception de ceux qui ont connu des crises structurelles cette année », à l’instar de l’enseignement supérieur, l’éducation nationale, et l’agriculture.' },
+          "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html",
+          "titre": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
+          "extrait": "Tous les ministères seront concernés, a précisé le ministre au « Parisien », « à l’exception de ceux qui ont connu des crises structurelles cette année », à l’instar de l’enseignement supérieur, l’éducation nationale, et l’agriculture."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/economie/budget/l-effort-supplementaire-de-4-milliards-d-euros-pour-le-budget-2027-reposera-pour-plus-de-la-moitie-sur-l-etat-et-ses-operateurs_8327028.html#xtor=RSS-3-[lestitres]", titre: 'L\'effort supplémentaire de 4 milliards d\'euros pour le budget 2027 reposera, pour "plus de la moitié" sur l\'Etat et ses opérateurs', extrait: 'Sébastien Lecornu avait annoncé ces coupes supplémentaires dans la semaine, afin de tenir l\'objectif de déficit public à 5 % du PIB.' }
+          "url": "https://www.franceinfo.fr/economie/budget/l-effort-supplementaire-de-4-milliards-d-euros-pour-le-budget-2027-reposera-pour-plus-de-la-moitie-sur-l-etat-et-ses-operateurs_8327028.html#xtor=RSS-3-[lestitres]",
+          "titre": "L'effort supplémentaire de 4 milliards d'euros pour le budget 2027 reposera, pour \"plus de la moitié\" sur l'Etat et ses opérateurs",
+          "extrait": "Sébastien Lecornu avait annoncé ces coupes supplémentaires dans la semaine, afin de tenir l'objectif de déficit public à 5 % du PIB."
+        }
       ]
     },
     {
@@ -225,10 +330,16 @@ window.SCOOP_DAYS['2026-12-13'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html", titre: 'Le Canada et l’Inde signent un accord de libre-échange « historique »', extrait: 'Cet accord commercial doit plus que doubler les échanges entre les deux pays et raviver leurs relations diplomatiques, qui s’étaient abîmées en 2023 à la suite d’un incident en lien avec la communauté sikh, très implantée au Canada.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html",
+          "titre": "Le Canada et l’Inde signent un accord de libre-échange « historique »",
+          "extrait": "Cet accord commercial doit plus que doubler les échanges entre les deux pays et raviver leurs relations diplomatiques, qui s’étaient abîmées en 2023 à la suite d’un incident en lien avec la communauté sikh, très implantée au Canada."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2307007/inde-canada-accord-libre-echange", titre: 'Le Canada et l’Inde concluent un accord de libre-échange', extrait: 'L\'accord permettra de réduire ou d\'éliminer les droits de douane sur 95 % des échanges.' }
+          "url": "https://ici.radio-canada.ca/article/info/2307007/inde-canada-accord-libre-echange",
+          "titre": "Le Canada et l’Inde concluent un accord de libre-échange",
+          "extrait": "L'accord permettra de réduire ou d'éliminer les droits de douane sur 95 % des échanges."
+        }
       ]
     },
     {
@@ -240,20 +351,32 @@ window.SCOOP_DAYS['2026-12-13'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-les-militants-des-ecologistes-choisissent-de-soutenir-jean-luc-melenchon-avec-67-des-voix_6821351_823448.html", titre: 'EN DIRECT, présidentielle 2027 : les militants des Ecologistes choisissent de soutenir Jean-Luc Mélenchon, avec 67 % des voix', extrait: 'Les adhérents écologistes ont approuvé ce dimanche l’accord de coalition signé avec LFI, à l’issue d’un vote qui atteint une participation de 75 %.' },
+          "url": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-les-militants-des-ecologistes-choisissent-de-soutenir-jean-luc-melenchon-avec-67-des-voix_6821351_823448.html",
+          "titre": "EN DIRECT, présidentielle 2027 : les militants des Ecologistes choisissent de soutenir Jean-Luc Mélenchon, avec 67 % des voix",
+          "extrait": "Les adhérents écologistes ont approuvé ce dimanche l’accord de coalition signé avec LFI, à l’issue d’un vote qui atteint une participation de 75 %."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html", titre: 'Présidentielle 2027 : "Je quitte la course à l\'Elysée", acte Marine Tondelier après le vote des militants des Ecologistes pour le ralliement à Jean-Luc Mélenchon', extrait: 'Marine Tondelier s\'était elle-même prononcée pour le retrait de sa candidature autonome, avant le résultat de la consultation des militants de son parti, qui ont approuvé l\'accord de coalition avec La France insoumise, selon le résultat ann...' },
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html",
+          "titre": "Présidentielle 2027 : \"Je quitte la course à l'Elysée\", acte Marine Tondelier après le vote des militants des Ecologistes pour le ralliement à Jean-Luc Mélenchon",
+          "extrait": "Marine Tondelier s'était elle-même prononcée pour le retrait de sa candidature autonome, avant le résultat de la consultation des militants de son parti, qui ont approuvé l'accord de coalition avec La France insoumise, selon le résultat ann..."
+        },
         {
           "name": "France 24",
           "url": "https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier"
         },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon", titre: 'Présidentielle en France: les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature', extrait: 'Les militants Écologistes, qui votaient du jeudi 10 au dimanche 13 décembre, ont décidé à 67% de se rallier à la candidature de Jean-Luc Mélenchon, entraînant le désistement de leur candidate Marine Tondelier, ont-ils annoncé lors d\'une con...' },
+          "url": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon",
+          "titre": "Présidentielle en France: les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
+          "extrait": "Les militants Écologistes, qui votaient du jeudi 10 au dimanche 13 décembre, ont décidé à 67% de se rallier à la candidature de Jean-Luc Mélenchon, entraînant le désistement de leur candidate Marine Tondelier, ont-ils annoncé lors d'une con..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/politique/presidentielle-2027-les-militants-ecologistes-valident-lalliance-avec-jean-luc-melenchon-20261213_Q7TN3WRIZNEH5GG5JO3YB2NVPQ/", titre: 'Présidentielle 2027 : les militants écologistes valident l’alliance avec Jean-Luc Mélenchon', extrait: 'Sans surprise, les adhérents du parti dirigé par Marine Tondelier ont voté pour l’accord de coalition avec les insoumis à 67 % de voix, a annoncé le mouvement sur ses réseaux sociaux ce dimanche 13 décembre.' }
+          "url": "https://www.liberation.fr/politique/presidentielle-2027-les-militants-ecologistes-valident-lalliance-avec-jean-luc-melenchon-20261213_Q7TN3WRIZNEH5GG5JO3YB2NVPQ/",
+          "titre": "Présidentielle 2027 : les militants écologistes valident l’alliance avec Jean-Luc Mélenchon",
+          "extrait": "Sans surprise, les adhérents du parti dirigé par Marine Tondelier ont voté pour l’accord de coalition avec les insoumis à 67 % de voix, a annoncé le mouvement sur ses réseaux sociaux ce dimanche 13 décembre."
+        }
       ]
     },
     {
@@ -265,19 +388,93 @@ window.SCOOP_DAYS['2026-12-13'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/13/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-est-couronnee-a-19-ans_6821335_3246.html", titre: 'Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, est couronnée à 19 ans', extrait: 'L’étudiante en langues, qui a été désignée, samedi à l’Arena Futuroscope de Poitiers, par un vote combinant jury et téléspectateurs de TF1, succède à la Tahitienne Hinaupoko Devèze. Pour la première fois, une candidate mariée et mère de fam...' },
+          "url": "https://www.lemonde.fr/culture/article/2026/12/13/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-est-couronnee-a-19-ans_6821335_3246.html",
+          "titre": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, est couronnée à 19 ans",
+          "extrait": "L’étudiante en langues, qui a été désignée, samedi à l’Arena Futuroscope de Poitiers, par un vote combinant jury et téléspectateurs de TF1, succède à la Tahitienne Hinaupoko Devèze. Pour la première fois, une candidate mariée et mère de fam..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html", titre: 'Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027 à 19 ans', extrait: 'Elle est la cinquième Miss du département à être couronnée lors des 12 dernières éditions du concours, après Ève Gilles, Maëva Coucke, Iris Mittenaere et Camille Cerf.' },
+          "url": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html",
+          "titre": "Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027 à 19 ans",
+          "extrait": "Elle est la cinquième Miss du département à être couronnée lors des 12 dernières éditions du concours, après Ève Gilles, Maëva Coucke, Iris Mittenaere et Camille Cerf."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/france/20261213-miss-france-2027-shana-mendes-offre-une-cinqui%C3%A8me-couronne-au-nord-pas-de-calais", titre: 'Miss France 2027 : Shana Mendes offre une cinquième couronne au Nord-Pas-de-Calais', extrait: 'Shana Mendes, 19 ans, a été élue Miss France 2027 dans la nuit de samedi à dimanche, parmi 31 candidates réunies à l\'Arena Futuroscope, près de Poitiers. Elle devient la cinquième Miss du Nord-Pas-de-Calais à être couronnée lors des 12 dern...' },
+          "url": "https://www.france24.com/fr/france/20261213-miss-france-2027-shana-mendes-offre-une-cinqui%C3%A8me-couronne-au-nord-pas-de-calais",
+          "titre": "Miss France 2027 : Shana Mendes offre une cinquième couronne au Nord-Pas-de-Calais",
+          "extrait": "Shana Mendes, 19 ans, a été élue Miss France 2027 dans la nuit de samedi à dimanche, parmi 31 candidates réunies à l'Arena Futuroscope, près de Poitiers. Elle devient la cinquième Miss du Nord-Pas-de-Calais à être couronnée lors des 12 dern..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/lifestyle/beaute/miss-france-2027-shana-mendes-elue-a-19-ans-apres-un-concours-sans-asperites-et-toujours-controverse-20261213_D3RV3ARJYJCIHEKZWB6HUHR4VA/", titre: 'Miss France 2027 : Shana Mendes élue à 19 ans, après un concours sans aspérités et toujours controversé', extrait: 'L’étudiante en langues du Nord-Pas-de-Calais a promis de s’engager pour «les personnes handicapées et isolées» après son élection dans la nuit de samedi à dimanche lors de l’émission diffusée par TF1.' },
+          "url": "https://www.liberation.fr/lifestyle/beaute/miss-france-2027-shana-mendes-elue-a-19-ans-apres-un-concours-sans-asperites-et-toujours-controverse-20261213_D3RV3ARJYJCIHEKZWB6HUHR4VA/",
+          "titre": "Miss France 2027 : Shana Mendes élue à 19 ans, après un concours sans aspérités et toujours controversé",
+          "extrait": "L’étudiante en langues du Nord-Pas-de-Calais a promis de s’engager pour «les personnes handicapées et isolées» après son élection dans la nuit de samedi à dimanche lors de l’émission diffusée par TF1."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/arts-stars/television/miss_france/4269645-20261213-portugal-equitation-shana-mendes-nouvelle-miss-france?at_medium=display&at_campaign=149", titre: 'Portugal, équitation… Qui est Shana Mendes la nouvelle Miss France ?', extrait: 'À 19 ans, Shana Mendes a été élue Miss France 2027. Miss Nord-Pas-de-Calais succède ainsi – et pour un an – à Hinaupoko Devèze' }
+          "url": "https://www.20minutes.fr/arts-stars/television/miss_france/4269645-20261213-portugal-equitation-shana-mendes-nouvelle-miss-france?at_medium=display&at_campaign=149",
+          "titre": "Portugal, équitation… Qui est Shana Mendes la nouvelle Miss France ?",
+          "extrait": "À 19 ans, Shana Mendes a été élue Miss France 2027. Miss Nord-Pas-de-Calais succède ainsi – et pour un an – à Hinaupoko Devèze"
+        }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Léon XIV annonce sept nouveaux cardinaux, dont l'archevêque de Paris Laurent Ulrich",
+      "sujet": "Le pape étoffe le Collège cardinalice, avec un archevêque français",
+      "text": "Le pape **Léon XIV** a annoncé dimanche la création de **sept nouveaux cardinaux**, dont l'archevêque de Paris, **Laurent Ulrich**. Ils viendront de divers continents et rejoindront le Collège cardinalice lors d'un **consistoire**, au Vatican, prévu du **22 au 25 février 2027**.",
+      "why": "Les **cardinaux** occupent, après le pape, le rang le plus élevé de l'Église catholique. Le consistoire est la réunion au cours de laquelle ils sont créés.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/13/le-pape-leon-xiv-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-laurent-ulrich-archeveque-de-paris_6821375_3210.html", titre: 'Le pape, Léon XIV, annonce la création de sept nouveaux cardinaux, dont Laurent Ulrich, archevêque de Paris', extrait: 'Sept personnalités issues de divers continents rejoindront le Collège cardinalice, lors d’un consistoire qui se tiendra du 22 au 25 février 2027 au Vatican.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261213-archev%C3%AAque-paris-laurent-ulrich-parmi-sept-nouveaux-cardinaux-pape-leon-xiv-eglise-catholique", titre: 'L\'archevêque de Paris Laurent Ulrich parmi les sept nouveaux cardinaux du pape', extrait: 'Le pape Léon XIV a annoncé dimanche la création de sept nouveaux cardinaux, dont l\'archevêque de Paris, Laurent Ulrich. La cérémonie se tiendra le 22 février au Vatican. Parmi les autres nominations figurent celles des archevêques de New Yo...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/flash-actu/leon-xiv-annonce-l-imminente-creation-de-sept-nouveaux-cardinaux-dont-l-actuel-archeveque-de-paris-laurent-ulrich-20261213", titre: 'Léon XIV annonce l’imminente création de sept nouveaux cardinaux, dont l’actuel archevêque de Paris Laurent Ulrich', extrait: 'Les cardinaux occupent, après le pape, le rang le plus élevé au sein de l’Église catholique.' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/societe/religions/pape-leon-xiv/le-pape-leon-xiv-annonce-la-creation-de-sept-nouveaux-cardinaux-dont-laurent-ulrich-archeveque-de-paris-29e48556-f6ef-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Le pape Léon XIV annonce la création de sept nouveaux cardinaux, dont Laurent Ulrich, archevêque de Paris', extrait: 'Le pape Léon XIV a annoncé ce dimanche 13 décembre la création de sept nouveaux membres du Collège des cardinaux.' }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "L'État accorde un prêt de quatre millions d'euros à Duralex",
+      "sujet": "Un coup de pouce public pour la verrerie reprise après son redressement judiciaire",
+      "text": "L'**État** va accorder un **prêt de 4 millions d'euros** à **Duralex**, via **Bpifrance**. Selon Le Figaro, ce soutien entre dans un plan de financement de **16 millions d'euros**, dont 6 millions d'argent public. La verrerie, placée pour la cinquième fois en redressement judiciaire en une vingtaine d'années, a été reprise en octobre par **Cédric Meston** (holding Tomé), projet validé par le tribunal de commerce d'Orléans.",
+      "why": "Le **redressement judiciaire** est une procédure qui permet à une entreprise en difficulté de continuer son activité sous contrôle du tribunal, le temps de trouver un repreneur ou un plan de sauvetage.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/13/l-etat-accorde-un-pret-de-quatre-millions-d-euros-a-duralex_6821374_3234.html", titre: 'L’Etat accorde un prêt de quatre millions d’euros à Duralex', extrait: 'Après le cinquième placement de la verrerie en redressement judiciaire en une vingtaine d’années, le tribunal de commerce d’Orléans a validé en octobre le projet de Cédric Meston, qui la reprend via sa holding Tomé.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/l-etat-va-accorder-un-pret-de-quatre-millions-d-euros-a-l-entreprise-duralex_8327625.html", titre: 'L\'Etat va accorder un prêt de quatre millions d\'euros à l\'entreprise Duralex', extrait: 'Cette somme sera accordée par Bpifrance à la société qui fabrique dans l\'Hexagone les verres iconiques et qui a trouvé un nouveau repreneur en octobre.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/societes/l-etat-vole-au-secours-de-duralex-avec-un-pret-de-quatre-millions-d-euros-20261213"
+        }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Mont-Saint-Michel : un décret transfère la gestion de l'abbaye à l'établissement public local",
+      "sujet": "Fin de la gestion partagée du site normand",
+      "text": "Un **décret** publié au Journal officiel le 13 décembre officialise le transfert de la gestion de l'**abbaye** et des **remparts** du Mont-Saint-Michel à l'**Établissement public du Mont-Saint-Michel** (EPMSM). Ils relevaient jusqu'ici du **Centre des monuments nationaux**, l'établissement public n'étant auparavant chargé que des abords : après plusieurs années de gestion bicéphale, un seul organisme gère désormais le site.",
+      "why": "Un **décret** est un texte pris par le pouvoir exécutif et publié au **Journal officiel** : il sert ici à officialiser une réforme de gouvernance.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/13/mont-saint-michel-la-reforme-de-la-gouvernance-de-l-abbaye-et-des-remparts-formalisee-par-decret_6821369_3234.html", titre: 'Mont-Saint-Michel : la réforme de la gouvernance de l’abbaye et des remparts formalisée par décret', extrait: 'Après plusieurs années de gestion bicéphale, l’abbaye et les remparts, jusqu’ici du ressort du Centre des monuments nationaux, passent sous la responsabilité de l’établissement public du Mont-Saint-Michel, qui était auparavant chargé unique...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/mont-saint-michel-les-dessous-d-une-reforme-qui-bouscule-la-gestion-du-joyau-normand-20261213"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/culture/patrimoine/mont-saint-michel/gestion-du-mont-saint-michel-un-decret-confirme-que-le-centre-des-monuments-nationaux-perd-la-gestion-de-labbaye-9ca00664-f6e1-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Mont-Saint-Michel : un décret confirme que le Centre des monuments nationaux perd la gestion de l’abbaye au profit de l’Établissement public', extrait: 'Un décret publié au Journal officiel, ce dimanche 13 décembre 2026, officialise le transfert de la gestion de l’abbaye et des remparts du Mont-Saint-Michel à l’Établissement public du Mont-Saint-Michel (EPMSM).' }
       ]
     }
   ],
@@ -914,8 +1111,117 @@ window.SCOOP_DAYS['2026-12-13'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Combien de nouveaux cardinaux Léon XIV a-t-il annoncés ?",
+          "c": [
+            "Sept",
+            "Trois",
+            "Douze",
+            "Vingt"
+          ],
+          "a": 0,
+          "x": "Le Monde, France 24 : sept nouveaux cardinaux.",
+          "qv": [
+            "Quel nombre de membres rejoindra le Collège cardinalice ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel archevêque français figure parmi les nouveaux cardinaux ?",
+          "a": [
+            "Laurent Ulrich",
+            "Ulrich"
+          ],
+          "x": "Le Monde, France 24 : Laurent Ulrich, archevêque de Paris.",
+          "qv": [
+            "Quel est le nom de l'archevêque de Paris nommé cardinal ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel organisme apporte le prêt de 4 millions d'euros à Duralex ?",
+          "c": [
+            "Bpifrance",
+            "La Banque de France",
+            "La Caisse des dépôts",
+            "Le Trésor européen"
+          ],
+          "a": 0,
+          "x": "franceinfo : la somme sera accordée par Bpifrance.",
+          "qv": [
+            "Par quel organisme transite le prêt de l'État à la verrerie ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Duralex a été placée pour la cinquième fois en redressement judiciaire en une vingtaine d'années.",
+          "a": true,
+          "x": "Le Monde : cinquième placement en redressement judiciaire en une vingtaine d'années.",
+          "vv": [
+            {
+              "q": "Duralex a été reprise en octobre par la holding Tomé de Cédric Meston.",
+              "a": true,
+              "x": "Le Monde : le tribunal de commerce d'Orléans a validé son projet en octobre."
+            },
+            {
+              "q": "Le tribunal de commerce de Lyon a validé la reprise de Duralex.",
+              "a": false,
+              "x": "Le Monde : c'est le tribunal de commerce d'Orléans."
+            }
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Un décret transfère la gestion de l'abbaye du Mont-Saint-Michel au Centre des monuments nationaux.",
+          "a": false,
+          "x": "Ouest-France : le Centre des monuments nationaux perd la gestion de l'abbaye, au profit de l'Établissement public du Mont-Saint-Michel.",
+          "vv": [
+            {
+              "q": "L'abbaye et les remparts passent sous la responsabilité de l'Établissement public du Mont-Saint-Michel.",
+              "a": true,
+              "x": "Le Monde, Le Figaro, Ouest-France."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "✍️ Titre",
+          "src": "Dépêche :\n\nLe pape Léon XIV a annoncé la création de sept nouveaux cardinaux, dont l'archevêque de Paris, Laurent Ulrich. Ils seront créés lors d'un consistoire au Vatican, du 22 au 25 février 2027.\n\n**Rédige** un titre de 90 signes maximum.",
+          "max": 90,
+          "model": "Léon XIV crée sept cardinaux, dont l'archevêque de Paris Laurent Ulrich",
+          "crit": [
+            "90 signes maximum",
+            "Léon XIV et Laurent Ulrich sont cités",
+            "Le nombre de sept cardinaux apparaît",
+            "Un verbe d'action au présent"
+          ]
+        }
+      ]
     }
   ],
-  "updates": [{ "at": "11:00", "stories": [10, 11] }],
+  "updates": [
+    {
+      "at": "11:00",
+      "stories": [
+        10,
+        11
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        12,
+        13,
+        14
+      ]
+    }
+  ],
   "shorts": []
 };
