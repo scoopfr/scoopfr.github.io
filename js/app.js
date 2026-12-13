@@ -1873,7 +1873,9 @@
   // « Législatives en Espagne » était relié à tort à « Abrego Garcia quitte le pays pour l'Espagne ».
   const VID_ALIAS = { ukrainien: 'ukraine', ukrainienne: 'ukraine', ukrainiens: 'ukraine', ukrainiennes: 'ukraine', russe: 'russie', russes: 'russie', libyen: 'libye', libyens: 'libye', israelien: 'israel', israelienne: 'israel', americain: 'etats', americaine: 'etats', americains: 'etats', bateaux: 'navires', navire: 'navires', liberation: 'liberes', libere: 'liberes', liberee: 'liberes', liberees: 'liberes', espagnol: 'espagne', espagnole: 'espagne', espagnols: 'espagne' };
   // mots trop courants pour prouver que deux titres parlent du même fait (« Miss France » n'est pas « la France entre en récession »)
-  const VID_STOP = new Set('deux trois quatre cinq sept huit neuf premier premiere premiers premieres dernier derniere derniers annee annees jour jours fois mois semaine heures personnes'.split(' '));
+  // les mots d'élection non plus : « Marine Le Pen » + « présidentielle » + « campagne » ne disent pas de quel fait on parle
+  // (« Si je perds, ce sera ma dernière campagne » suivait le résumé sur sa visite à Meloni)
+  const VID_STOP = new Set('deux trois quatre cinq sept huit neuf premier premiere premiers premieres dernier derniere derniers annee annees jour jours fois mois semaine heures personnes presidentielle presidentielles campagne election elections sera'.split(' '));
   const VID_GENERIC = new Set('france francais francaise francaises europe europeen europeenne europeens paris monde etats'.split(' '));
   const vidTok = s => {
     const t = new Set([...feedTok(s)].map(w => VID_ALIAS[w] || w).filter(w => !VID_STOP.has(w)));

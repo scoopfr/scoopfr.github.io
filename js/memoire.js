@@ -190,9 +190,13 @@
     const first = (plain(s.text).match(/^.*?[.!?](?=\s|$)/) || [plain(s.text)])[0].slice(0, 230);
     if (items.length < 3) {   // quelles rédactions ont couvert l'info (une seule bonne réponse : les autres viennent d'autres infos du jour)
       const mine = (s.sources || []).map(x => x && x.name).filter(Boolean), mineN = new Set(mine.map(n => n.toLowerCase()));
-      const others = shuffle([...new Set(day.stories.flatMap((x, j) => j === i ? [] : (x.sources || []).map(y => y && y.name)).filter(n => n && !mineN.has(n.toLowerCase()) && !first.includes(n)))]).slice(0, 3);
-      const good = shuffle(mine.filter(n => !first.includes(n)))[0];
-      if (good && others.length === 3) {
+      const others = shuffle([...new Set(day.stories.flatMap((x, j) => j === i ? [] : (x.sources || []).map(y => y && y.name)).filter(n => n && !mineN.has(n.toLowerCase())))]).slice(0, 3);
+      const good = shuffle(mine)[0];
+      // pas de question si la phrase citée nomme une rédaction (« franceinfo : « … » » des éditions de secours) :
+      // la réponse serait affichée, ou une autre rédaction serait comptée juste à sa place
+      const low = first.toLowerCase();
+      const named = /^[^«]{2,60} : «/.test(first) || day.stories.some(x => (x.sources || []).some(y => y && y.name && y.name.toLowerCase().split(/\s*\(via\s+|\)/).some(n => n && low.includes(n))));
+      if (good && !named && others.length === 3) {
         const ch = shuffle([good, ...others]);
         items.push({ ex: { t: 'qcm', q: `Quelle rédaction a publié cette info ? « ${first} »`, c: ch, a: ch.indexOf(good), x: `Cette info est recoupée par ${mine.join(', ')}.` }, id: `auto:${date}:${i}:src` });
       }

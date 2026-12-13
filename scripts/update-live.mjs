@@ -129,7 +129,8 @@ async function main() {
   // titre (et sujet) de l'info seulement, pas son texte : sinon une vidéo sur les législatives espagnoles
   // était reliée à « Abrego Garcia quitte les États-Unis pour l'Espagne ». Les sigles (CAN, RSF, BYD…) comptent.
   // mots trop courants pour prouver un même sujet (« Miss France » ≠ « la France entre en récession »), comme dans l'app
-  const VSTOP = new Set('deux trois quatre cinq sept huit neuf premier premiere premiers premieres dernier derniere derniers annee annees jour jours fois mois semaine heures personnes'.split(' '));
+  // les mots d'élection non plus (« Marine Le Pen » + « présidentielle » + « campagne » ne désignent pas un fait précis)
+  const VSTOP = new Set('deux trois quatre cinq sept huit neuf premier premiere premiers premieres dernier derniere derniers annee annees jour jours fois mois semaine heures personnes presidentielle presidentielles campagne election elections sera'.split(' '));
   const GENERIC = new Set('france francais francaise francaises europe europeen europeenne europeens paris monde etats'.split(' '));
   const keyTok = s => { const t = new Set([...tokens(s)].filter(w => !VSTOP.has(w))); (String(s || '').match(/\b[A-Z]{3}\b/g) || []).forEach(a => t.add(a.toLowerCase())); return t; };
   const storyTok = ed.stories.map(s => keyTok(`${s.title} ${s.sujet || ''}`));
