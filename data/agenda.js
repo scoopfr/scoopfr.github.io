@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2026-12-12T08:50:00+01:00",
-  "from": "2026-12-12",
-  "to": "2026-12-19",
+  "updated": "2026-12-13T09:05:00+01:00",
+  "from": "2026-12-13",
+  "to": "2026-12-20",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -25,7 +25,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "bdx-2026-marche-noel",
         "date": "2026-11-30",
-        "fin": "2026-12-19",
+        "fin": "2026-12-20",
         "heure": "11:00",
         "titre": "Marché de Noël",
         "lieu": "Place des Quinconces (tous les jours, 11 h - 21 h, jusqu'au 27 décembre)",
@@ -86,51 +86,6 @@ window.SCOOP_AGENDA = {
       }
     ],
     "Paris": [
-      {
-        "id": "par-2026-12-12-cnews",
-        "date": "2026-12-12",
-        "heure": "14:00",
-        "titre": "Marche nationale « Débranchons CNews »",
-        "lieu": "Esplanade des Invalides (parcours pas encore publié)",
-        "type": "manifestation",
-        "note": "Près de 80 organisations (Attac, NousToutes, SNJ-CGT…) demandent à l'Arcom de retirer son canal TNT à CNews.",
-        "sources": [
-          {
-            "name": "Désarmer Bolloré (organisateurs)",
-            "url": "https://desarmerbollore.net/news/cnews-cmort/appel-a-manifester-contre-cnews-le-12-12"
-          },
-          {
-            "name": "Politis",
-            "url": "https://www.politis.fr/articles/2026/11/12-decembre-une-marche-nationale-contre-cnews/"
-          },
-          {
-            "name": "Paris Évous",
-            "url": "https://paris.evous.fr/citoyen/manifestations/"
-          },
-          {
-            "name": "Actu Alt Plus",
-            "url": "https://www.actu-alt-plus.com/idees-solutions/itineraire-manif-paris-ou-trouver-parcours/45971/"
-          },
-          {
-            "name": "Ma vigilance (agenda des grèves)",
-            "url": "https://mavigilance.fr/agenda/"
-          }
-        ]
-      },
-      {
-        "id": "par-2026-12-12-psg-pfc",
-        "date": "2026-12-12",
-        "heure": "17:15",
-        "titre": "Ligue 1 : PSG - Paris FC (14e journée), le derby parisien",
-        "lieu": "Parc des Princes",
-        "type": "sport",
-        "sources": [
-          {
-            "name": "Ligue de football professionnel",
-            "url": "https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
-          }
-        ]
-      },
       {
         "id": "par-2026-12-13-greve-ligne-l",
         "date": "2026-12-13",
@@ -259,7 +214,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "lil-2026-marche-noel",
         "date": "2026-11-18",
-        "fin": "2026-12-19",
+        "fin": "2026-12-20",
         "titre": "Marché de Noël",
         "lieu": "Place Rihour (jusqu'au 30 décembre, entrée libre)",
         "type": "culture",
@@ -294,7 +249,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "lyo-2026-12-09-greve-metropole",
         "date": "2026-12-09",
-        "fin": "2026-12-19",
+        "fin": "2026-12-20",
         "titre": "Préavis de grève à la Métropole de Lyon",
         "lieu": "Services de la Métropole (services touchés à confirmer)",
         "type": "greve",
@@ -303,24 +258,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Lyon Évous",
             "url": "https://lyon.evous.fr/citoyen/manifestations-a-lyon-greves-et-rassemblements/"
-          }
-        ]
-      },
-      {
-        "id": "lyo-2026-12-12-palestine",
-        "date": "2026-12-12",
-        "heure": "15:00",
-        "titre": "Rassemblement « Stop génocide » (soutien à la Palestine)",
-        "lieu": "Lieu pas encore confirmé",
-        "type": "manifestation",
-        "sources": [
-          {
-            "name": "Lyon Évous",
-            "url": "https://lyon.evous.fr/citoyen/manifestations-a-lyon-greves-et-rassemblements/"
-          },
-          {
-            "name": "Collectif 69 Palestine (agenda de décembre)",
-            "url": "https://collectif69palestine.fr/2026/11/agenda-decembre-2026/"
           }
         ]
       },
@@ -438,7 +375,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "mrs-2026-foire-santons",
         "date": "2026-11-14",
-        "fin": "2026-12-19",
+        "fin": "2026-12-20",
         "titre": "Foire aux santons",
         "lieu": "Quai du Port, Vieux-Port (jusqu'au 3 janvier, entrée libre)",
         "type": "culture",
@@ -456,7 +393,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "mrs-2026-marche-noel",
         "date": "2026-11-28",
-        "fin": "2026-12-19",
+        "fin": "2026-12-20",
         "titre": "Marché de Noël",
         "lieu": "Quai de la Fraternité, Vieux-Port (jusqu'au 3 janvier, entrée libre)",
         "type": "culture",
@@ -482,34 +419,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Ma vigilance (agenda des grèves)",
             "url": "https://mavigilance.fr/agenda/"
-          }
-        ]
-      },
-      {
-        "id": "mrs-2026-12-12-noel-quartiers",
-        "date": "2026-12-12",
-        "titre": "Animations de Noël gratuites dans le centre-ville",
-        "lieu": "Place Castellane, parvis de l'Opéra, place de Rome, cours Saint-Louis",
-        "type": "culture",
-        "sources": [
-          {
-            "name": "Maritima",
-            "url": "https://maritima.fr/actualites/loisirs/marseille/16948/noel-2026-a-marseille-feu-dartifice-spectacle-de-drones-marche-et-animations-gratuites-dans-les-quartiers-le-programme-complet"
-          }
-        ]
-      },
-      {
-        "id": "mrs-2026-12-12-cnews",
-        "date": "2026-12-12",
-        "heure": "10:00",
-        "titre": "Rassemblement « Débranchons CNews »",
-        "lieu": "Belle de Mai (lieu exact à confirmer)",
-        "type": "manifestation",
-        "note": "Rendez-vous marseillais de la journée nationale contre CNews, selon la liste des organisateurs.",
-        "sources": [
-          {
-            "name": "Désarmer Bolloré (organisateurs)",
-            "url": "https://desarmerbollore.net/news/cnews-cmort/appel-a-manifester-contre-cnews-le-12-12"
           }
         ]
       },
@@ -541,7 +450,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "tls-2026-marche-noel",
         "date": "2026-11-26",
-        "fin": "2026-12-19",
+        "fin": "2026-12-20",
         "titre": "Marché de Noël",
         "lieu": "Place du Capitole, square Charles-de-Gaulle, allées Jean-Jaurès (jusqu'au 27 décembre)",
         "type": "culture",
@@ -571,21 +480,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "tls-2026-12-12-cnews",
-        "date": "2026-12-12",
-        "heure": "18:00",
-        "titre": "Manifestation « Débranchons CNews »",
-        "lieu": "Place Jeanne-d'Arc",
-        "type": "manifestation",
-        "note": "Déclinaison toulousaine de la journée nationale contre CNews.",
-        "sources": [
-          {
-            "name": "Oazis (agenda Toulouse)",
-            "url": "https://oazis.app/en/whats-on/toulouse/december-2026"
-          }
-        ]
-      },
-      {
         "id": "tls-2026-12-14-reunion-quartier",
         "date": "2026-12-14",
         "heure": "19:00",
@@ -596,6 +490,49 @@ window.SCOOP_AGENDA = {
           {
             "name": "Oazis (agenda Toulouse)",
             "url": "https://oazis.app/en/whats-on/toulouse/december-2026"
+          }
+        ]
+      },
+      {
+        "id": "tls-2026-12-16-reunion-quartier-roseraie",
+        "date": "2026-12-16",
+        "heure": "19:00",
+        "titre": "Réunion publique de quartier Jolimont-Soupetard-Roseraie-Gloire-Gramont-Amouroux",
+        "lieu": "Salle polyvalente de la MTS Roseraie, 8 bis avenue du Parc",
+        "type": "institution",
+        "sources": [
+          {
+            "name": "Toulouse Métropole (agenda)",
+            "url": "https://metropole.toulouse.fr/agenda/reunion-publique-de-quartier-jolimont-soupetard-roseraie-gloire-gramont-amouroux"
+          }
+        ]
+      },
+      {
+        "id": "tls-2026-12-18-farandole-lucioles",
+        "date": "2026-12-18",
+        "heure": "16:30",
+        "titre": "Farandole des lucioles (fête de quartier gratuite)",
+        "lieu": "Jardin Serveyrolles, 12 rue Charles-Garnier",
+        "type": "culture",
+        "sources": [
+          {
+            "name": "Toulouse Métropole (agenda)",
+            "url": "https://metropole.toulouse.fr/agenda/farandole-des-lucioles-1"
+          }
+        ]
+      },
+      {
+        "id": "tls-2026-12-19-parades-noel",
+        "date": "2026-12-19",
+        "heure": "18:00",
+        "titre": "Parades des vacances de Noël : quatre déambulations gratuites dans le centre-ville",
+        "lieu": "Départs place de l'Estrapade, place Arnaud-Bernard, parvis du Castelet et place de la Charte-des-libertés-communales",
+        "type": "culture",
+        "note": "De 18 h à 19 h 45 selon les parcours ; arrivées place Saint-Sernin, rue d'Alsace-Lorraine, place Saint-Étienne.",
+        "sources": [
+          {
+            "name": "Toulouse Métropole (agenda)",
+            "url": "https://metropole.toulouse.fr/agenda/parades-des-vacances-de-noel"
           }
         ]
       }
