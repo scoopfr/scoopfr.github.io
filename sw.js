@@ -1,7 +1,7 @@
 /* Scoop — service worker : appli installable + hors ligne
    - éditions (data/days/*) : réseau d'abord (pour avoir l'actu fraîche), cache en secours
    - reste de l'appli : réseau d'abord aussi, cache en secours hors ligne */
-const VERSION = 'scoop-v83';
+const VERSION = 'scoop-v84';
 importScripts('./js/alertes-core.js');   // choix des rappels (partagé avec l'appli)
 const STATE_CACHE = 'scoop-alert-state';   // état des rappels envoyé par l'appli (survit aux mises à jour du cache principal)
 const STATE_URL = new URL('alert-state', self.registration.scope).href;
@@ -11,7 +11,13 @@ const SHELL = [
 ];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  // le style et le code de la version sont gardés AVANT qu'elle remplace l'ancienne : sinon une requête ratée
+  // juste après une mise à jour laissait la page sans mise en forme
+  e.waitUntil(caches.open(VERSION).then(async c => {
+    await c.addAll(SHELL);
+    const html = await (await fetch('./index.html', { cache: 'no-cache' })).text();
+    await c.addAll([...html.matchAll(/(?:href|src)="((?:css|js|data)\/[^"]+\?v=\d+)"/g)].map(m => m[1]));
+  }).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {
