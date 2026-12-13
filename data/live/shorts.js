@@ -1,21 +1,13 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-12T20:25:12.094Z' }, /*DATA*/{
- "date": "2026-12-12",
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-13T08:59:12.548Z' }, /*DATA*/{
+ "date": "2026-12-13",
  "videos": [
   {
    "id": "RnF50L2mabg",
    "source": "Libération",
    "title": "Israël : le nouveau Premier ministre Gadi Eisenkot ouvre la voie à une nouvelle ère",
    "published": "2026-12-11T16:01:18+00:00",
-   "story": 4,
-   "curated": false
-  },
-  {
-   "id": "XRj3WH4a6-M",
-   "source": "AFP",
-   "title": "L’homme qui a giflé Bolloré va déposer plainte contre lui",
-   "published": "2026-12-11T16:34:18+00:00",
-   "story": 6,
+   "story": 0,
    "curated": false
   },
   {
@@ -23,15 +15,7 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-12T20:25:12.094Z' }, /*DAT
    "source": "TV5MONDE Info",
    "title": "Serbie: onze morts et 1772 blessés après l'explosion d'une usine indique un nouveau bilan provisoire",
    "published": "2026-12-12T18:43:05+00:00",
-   "story": 9,
-   "curated": false
-  },
-  {
-   "id": "nSj_itENjRI",
-   "source": "Le Monde",
-   "title": "Narendra Modi est au Canada pour sceller le rapprochement des deux pays",
-   "published": "2026-12-12T11:39:51+00:00",
-   "story": 10,
+   "story": 4,
    "curated": false
   },
   {
@@ -39,7 +23,111 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-12T20:25:12.094Z' }, /*DAT
    "source": "franceinfo",
    "title": "Belgique : le Premier ministre conservateur démissionne",
    "published": "2026-12-12T16:30:34+00:00",
-   "story": 11,
+   "story": 5,
+   "curated": false
+  },
+  {
+   "id": "uMyFOcBomqc",
+   "source": "LCI",
+   "title": "Shana Mendes, 19 ans, sacrée Miss France 2027 : ses premiers mots sur LCI !",
+   "published": "2026-12-13T08:45:14+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "0oOeLVrflR4",
+   "source": "TF1 INFO",
+   "title": "Les folles anecdotes de Jean Reno avec Robert De Niro",
+   "published": "2026-12-13T08:00:30+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "__C_jbXFKeM",
+   "source": "France Inter",
+   "title": "En Israël, le mémorial Yad Vashem fait l'objet de récupération politique",
+   "published": "2026-12-13T08:00:03+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "zvzdIjgfeAM",
+   "source": "TF1 INFO",
+   "title": "Emmanuel Macron accueilli en musique par un bain de foule à Marie-Galante",
+   "published": "2026-12-13T07:52:15+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "YOSGU-MHS8I",
+   "source": "euronews",
+   "title": "Russie-Ukraine : l'UE soutient la perspective de deux courtes trêves pour Noël et le Nouvel An",
+   "published": "2026-12-13T07:32:36+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "MRbi1JOnkuA",
+   "source": "franceinfo",
+   "title": "Air France embauche de plus en plus de mécaniciennes",
+   "published": "2026-12-13T07:01:22+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "oZ1WyKb33s8",
+   "source": "TV5MONDE Info",
+   "title": "🇷🇺 🌍 Mercenariat : la riposte de l'Afrique à la Russie",
+   "published": "2026-12-13T06:00:21+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ExtW5_LClLU",
+   "source": "France Culture",
+   "title": "Yves Citton alerte sur la concentration du pouvoir médiatique et le contrôle de l’information",
+   "published": "2026-12-13T06:00:20+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "2D_EieBON_U",
+   "source": "franceinfo",
+   "title": "30 ans de Mars Attacks!, un film anti-Trump ?",
+   "published": "2026-12-13T05:01:08+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "mGx7mBIfdZI",
+   "source": "France Inter",
+   "title": "Léon Marchand et David Lisnard sont-ils la même personne ?",
+   "published": "2026-12-12T21:30:32+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "2yFf-skKjAo",
+   "source": "franceinfo",
+   "title": "Isabelle Autissier : comment protéger la planète ?",
+   "published": "2026-12-12T21:01:52+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "P9RO1c_N5FA",
+   "source": "Brut",
+   "title": "On a demandé à François Damiens sa technique pour quitter une soirée.",
+   "published": "2026-12-12T21:00:36+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "2uXbt9Eg7b4",
+   "source": "France Inter",
+   "title": "Pourquoi les jeunes diplômés ont du mal à entrer dans le monde du travail",
+   "published": "2026-12-12T20:30:27+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -75,14 +163,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-12T20:25:12.094Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "2B95qbXV6CA",
-   "source": "euronews",
-   "title": "Russie-Ukraine : l'UE soutient la perspective de deux courtes trêves pour Noël et le Nouvel An",
-   "published": "2026-12-12T18:22:56+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
    "id": "_U3ERfndljs",
    "source": "France Inter",
    "title": "Le duo Cocanha et son folklore engagé et rugissant",
@@ -95,14 +175,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-12T20:25:12.094Z' }, /*DAT
    "source": "TF1 INFO",
    "title": "Paris : un bébé de 7 mois oublié pendant plusieurs heures dans une crèche, sa famille dépose plainte",
    "published": "2026-12-12T18:04:57+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "YZ2-1FmzzXs",
-   "source": "Brut",
-   "title": "Les 31 candidates du concours Miss France 2027.",
-   "published": "2026-12-12T18:00:48+00:00",
    "story": null,
    "curated": false
   },
@@ -159,14 +231,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-12T20:25:12.094Z' }, /*DAT
    "source": "Brut",
    "title": "Il a enquêté pendant dix ans sur Nicolas Sarkozy",
    "published": "2026-12-12T16:01:41+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "PwKAeHi7Y_c",
-   "source": "TF1 INFO",
-   "title": "Explosion en Serbie : des destructions sur plusieurs kilomètres, l'état d'urgence déclaré",
-   "published": "2026-12-12T15:27:21+00:00",
    "story": null,
    "curated": false
   },
@@ -235,6 +299,14 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-12T20:25:12.094Z' }, /*DAT
    "curated": false
   },
   {
+   "id": "nSj_itENjRI",
+   "source": "Le Monde",
+   "title": "Narendra Modi est au Canada pour sceller le rapprochement des deux pays",
+   "published": "2026-12-12T11:39:51+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
    "id": "08vgS3-kEVg",
    "source": "France Inter",
    "title": "Les débuts difficiles de Léa Issert",
@@ -247,78 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-12T20:25:12.094Z' }, /*DAT
    "source": "TV5MONDE Info",
    "title": "Cameroun : au coeur de la course Ngondo",
    "published": "2026-12-12T11:09:01+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "gK3USCWv-CQ",
-   "source": "franceinfo",
-   "title": "Hervé Novelli, invité du 8.30 franceinfo",
-   "published": "2026-12-12T11:03:12+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "YnzGPr7GLYw",
-   "source": "Libération",
-   "title": "Mort de Ginette Kolinka, inlassable mémoire des camps",
-   "published": "2026-12-12T11:00:35+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "TzrsT_wr_pY",
-   "source": "France Inter",
-   "title": "Pourquoi il a fallu créer Orsay : \"Le XIXe ne se réduit pas à l'impressionnisme\"",
-   "published": "2026-12-12T11:00:27+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "-VT1qPn7yV4",
-   "source": "TF1 INFO",
-   "title": "Fausses disputes entre Harry et Meghan : notre équipe des Vérificateurs a enquêté 🔎",
-   "published": "2026-12-12T11:00:00+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "vmktxM_SWYY",
-   "source": "franceinfo",
-   "title": "Le jackpot de l'EuroMillions a été remporté en France",
-   "published": "2026-12-12T10:19:35+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "y8T11C_gRrc",
-   "source": "franceinfo",
-   "title": "Le fiasco de la tentative de réintroduction des aras de Spix au Brésil",
-   "published": "2026-12-12T09:01:30+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "nwRMqFIGO1k",
-   "source": "TF1 INFO",
-   "title": "L'émotion de Jean Reno et Darius Rochebin",
-   "published": "2026-12-12T09:00:34+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "sbKg5Uv6v6w",
-   "source": "AFP",
-   "title": "Sophie Adenot, prête à remettre un pied dans l'espace",
-   "published": "2026-12-12T08:01:41+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "vYmAowkimVU",
-   "source": "TF1 INFO",
-   "title": "🐎 En Chine, ce centre commercial XXL abrite un poney club… sur son toit !",
-   "published": "2026-12-12T08:00:22+00:00",
    "story": null,
    "curated": false
   }
