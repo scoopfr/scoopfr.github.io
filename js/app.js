@@ -336,30 +336,77 @@
     if (Array.isArray(s.sources) && s.sources.length) return s.sources.filter(x => x && x.name);
     return String(s.source || '').split(',').map(n => n.trim()).filter(Boolean).map((name, i) => ({ name, url: i === 0 ? s.link : '' }));
   }
-  // Dossier : les épisodes d'une même actu (data/dossiers.js), remplis à l'ouverture seulement
-  const dossierOf = (date, i) => (window.SCOOP_DOSSIERS || []).find(d => d.infos.includes(`${date}:${i}`));
+  // ---------- Dossiers : les infos d'un même sujet (data/dossiers.js) ----------
+  const DOSSIERS = () => window.SCOOP_DOSSIERS || [];
+  const dossierOf = (date, i) => DOSSIERS().find(d => d.infos.length > 1 && d.infos.includes(`${date}:${i}`));
+  const storyHref = ref => { const [date, i] = ref.split(':'); return `#/day/${date}/story-${i}`; };
+  async function episodes(d) {   // du plus ancien au plus récent
+    const eps = await Promise.all(d.infos.map(async ref => { const [date, i] = ref.split(':'); const day = await getDay(date); return day && day.stories[+i] ? { ref, date, i: +i, day, s: day.stories[+i] } : null; }));
+    return eps.filter(Boolean).sort((a, b) => a.date.localeCompare(b.date) || storyTs(a.day, a.i) - storyTs(b.day, b.i));
+  }
   function dossierBlock(date, i) {
     const d = dossierOf(date, i);
-    return d && d.infos.length > 1 ? `<details class="dossier" data-dossier="${esc(d.id)}"><summary>🗂️ Le fil de cette actu · ${d.infos.length} infos</summary><div class="dossier-list"></div></details>` : '';
+    return d ? `<p class="dossier-link"><a href="${storyHref(`${date}:${i}`)}">🗂️ Dossier « ${esc(d.titre)} » · ${d.infos.length} infos · voir la frise ›</a></p>` : '';
   }
-  async function fillDossier(el) {
-    const d = (window.SCOOP_DOSSIERS || []).find(x => x.id === el.dataset.dossier), box = $('.dossier-list', el);
-    if (!d || el.dataset.filled) return;
-    el.dataset.filled = '1'; box.innerHTML = '<p class="muted">Chargement…</p>';
-    const eps = (await Promise.all(d.infos.map(async ref => { const [date, i] = ref.split(':'); const day = await getDay(date); return day && day.stories[+i] ? { date, s: day.stories[+i] } : null; }))).filter(Boolean)
-      .sort((a, b) => a.date.localeCompare(b.date));
-    const seen = new Set();   // une rédaction est « nouvelle » la première fois qu'elle rejoint le dossier
-    const html = eps.map((e, k) => {
-      const list = storySources(e.s), neu = list.filter(x => !seen.has(x.name)).map(x => x.name);
-      list.forEach(x => seen.add(x.name));
-      return `<div class="dossier-ep"><b>${esc(frDate(e.date, { day: 'numeric', month: 'long' }))} · ${esc(e.s.title)}</b>
-        <p>${rich(e.s.text)}</p>
-        <p class="dossier-src">${list.map(x => x.url && /^https?:\/\//.test(x.url) ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)} ↗</a>` : `<span>${esc(x.name)}</span>`).join(' · ')}</p>
-        ${k && neu.length ? `<p class="dossier-new">➕ Nouvelles sources : ${esc(neu.join(', '))}</p>` : ''}</div>`;
-    });
-    box.innerHTML = `<p class="muted">${seen.size} rédactions au total, du plus récent au plus ancien.</p>` + html.reverse().join('');
+  // Frise en haut d'une info : on la fait glisser (ou on glisse le doigt sur l'info) pour passer à la suivante
+  async function friseBlock(date, i) {
+    const d = dossierOf(date, i); if (!d) return { top: '', bottom: '' };
+    const eps = await episodes(d), k = eps.findIndex(e => e.ref === `${date}:${i}`); if (k < 0 || eps.length < 2) return { top: '', bottom: '' };
+    const before = new Set(); eps.slice(0, k).forEach(e => storySources(e.s).forEach(x => before.add(x.name)));
+    const neu = k ? storySources(eps[k].s).map(x => x.name).filter(n => !before.has(n)) : [];
+    const top = `<div class="frise-wrap" data-frise="${esc(d.id)}">
+      <div class="frise-head"><b>🗂️ ${esc(d.titre)}</b><span>${k + 1} / ${eps.length}</span></div>
+      <div class="frise">${eps.map((e, n) => `<button class="frise-item ${n === k ? 'on' : ''}" data-ep="${esc(e.ref)}" ${n === k ? 'aria-current="true"' : ''}><time>${esc(frDate(e.date, { day: 'numeric', month: 'short' }))}</time><span>${esc(e.s.title)}</span></button>`).join('')}</div>
+      <div class="frise-nav"><button data-ep="${k ? esc(eps[k - 1].ref) : ''}" ${k ? '' : 'disabled'}>‹ Avant</button><button data-ep="${k < eps.length - 1 ? esc(eps[k + 1].ref) : ''}" ${k < eps.length - 1 ? '' : 'disabled'}>Après ›</button></div>
+    </div>`;
+    const bottom = `${neu.length ? `<p class="dossier-new">➕ Nouvelles sources dans ce dossier : ${esc(neu.join(', '))}</p>` : ''}
+      <p class="act-sub"><button class="btn small blue" data-start="sujet:${esc(d.id)}">🧠 Me tester sur ce dossier</button> <a class="btn small ghost" href="#/dossiers">Tous les dossiers</a></p>`;
+    return { top, bottom };
   }
-  document.addEventListener('toggle', e => { if (e.target.matches && e.target.matches('details.dossier') && e.target.open) fillDossier(e.target); }, true);
+  // on remplace l'adresse : « retour » ramène à la recherche ou à la liste, pas à chaque info feuilletée
+  function goEpisode(ref) { if (!ref) return; history.replaceState(null, '', storyHref(ref)); route(); }
+  function bindFrise(el) {
+    const wrap = $('.frise-wrap', el); if (!wrap) return;
+    const bar = $('#topbar'); wrap.style.top = bar && bar.offsetHeight ? bar.offsetHeight + 'px' : '0px';
+    const rail = $('.frise', wrap), on = $('.frise-item.on', wrap);
+    const mid = c => c.offsetLeft + c.offsetWidth / 2;
+    rail.scrollLeft = mid(on) - rail.clientWidth / 2;
+    let touched = false, held = false, timer = 0;
+    const settle = () => {
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        if (!touched || held || !rail.isConnected) return;
+        const c = rail.scrollLeft + rail.clientWidth / 2;
+        const near = $$('.frise-item', rail).reduce((a, b) => Math.abs(mid(b) - c) < Math.abs(mid(a) - c) ? b : a);
+        if (near !== on) goEpisode(near.dataset.ep);
+      }, 250);
+    };
+    rail.addEventListener('touchstart', () => { touched = held = true; }, { passive: true });
+    ['touchend', 'touchcancel'].forEach(n => rail.addEventListener(n, () => { held = false; settle(); }, { passive: true }));
+    rail.addEventListener('wheel', () => { touched = true; }, { passive: true });
+    rail.addEventListener('scroll', settle, { passive: true });
+    wrap.addEventListener('click', e => { const b = e.target.closest('[data-ep]'); if (b) goEpisode(b.dataset.ep); });
+  }
+  // glisser le doigt sur l'info : vers la gauche = la suite, vers la droite = l'épisode précédent
+  let swipe = null;
+  document.addEventListener('touchstart', e => {
+    const ok = e.touches.length === 1 && $('.frise-wrap') && e.target.closest && e.target.closest('.stories.solo') && !e.target.closest('input, .frise-wrap');
+    swipe = ok ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null;
+  }, { passive: true });
+  document.addEventListener('touchend', e => {
+    if (!swipe) return;
+    const dx = e.changedTouches[0].clientX - swipe.x, dy = e.changedTouches[0].clientY - swipe.y; swipe = null;
+    if (Math.abs(dx) < 60 || Math.abs(dx) < 1.6 * Math.abs(dy)) return;
+    const b = $$('.frise-nav button')[dx < 0 ? 1 : 0]; if (b && !b.disabled) goEpisode(b.dataset.ep);
+  }, { passive: true });
+  async function viewDossiers() {
+    const list = (await Promise.all(DOSSIERS().filter(d => d.infos.length > 1).map(async d => ({ d, eps: await episodes(d) })))).filter(x => x.eps.length > 1)
+      .sort((a, b) => b.eps[b.eps.length - 1].date.localeCompare(a.eps[a.eps.length - 1].date) || b.eps.length - a.eps.length);
+    const day = x => frDate(x.date, { day: 'numeric', month: 'short' });
+    return searchBar() + `<div class="kicker">Actu</div><h1 class="act-title">Les dossiers</h1>
+      <p class="muted act-sub">${list.length} sujets à suivre et à préparer pour l'oral · le plus récemment mis à jour en haut</p>
+      <div class="list">${list.map(({ d, eps }) => { const last = eps[eps.length - 1]; return `<a class="card dossier-card" href="${storyHref(last.ref)}"><b>🗂️ ${esc(d.titre)}</b><small>${eps.length} infos · du ${esc(day(eps[0]))} au ${esc(day(last))}</small><span>${esc(last.s.title)}</span></a>`; }).join('')}</div>`;
+  }
   function sourcesBlock(s, date, idx) {
     const list = storySources(s), ok = list.length >= 2, prim = primarySources(s, date, idx);
     return `<div class="story-foot">
@@ -572,6 +619,7 @@
     html += recoBlock(day);
 
     // 2) LES QUIZ : les entraînements à faire maintenant, en cartes bien visibles
+    html += DOSSIERS_LINK;
     html += `<div class="sec-head"><h2>🧠 Les quiz</h2><a href="#/learn">Tous ›</a></div>${trainGrid(['daily', 'quick', 'mem', 'rappel'])}`;
 
     // 3) quêtes du jour (discrètes), puis l'accès aux autres parties, chacune avec ce qu'on y fait
@@ -922,7 +970,7 @@
     return `<article class="story s-card ${rd ? 'read' : ''}" id="s-${date}-${i}" data-s="${sKey(date, i)}" style="--tag:${col}">
       <header class="s-head"><span class="tag">${esc(s.tag)}</span>${readBadge(day, i)}<span class="s-ago">${esc(agoTs(storyTs(day, i)))}</span>${favBtn(date, i)}</header>
       ${storyImage(date, i)}
-      <h3>${esc(s.title)}</h3>
+      <h3><a class="s-link" href="#/day/${esc(date)}/story-${i}">${esc(s.title)}</a></h3>
       <div class="s-body"><p class="s-text">${linkTerms(rich(s.text))}</p>
         <div class="s-more">${s.why ? `<div class="why"><b>💡 Bon à savoir :</b> ${linkTerms(rich(s.why))}</div>` : ''}${sourcesBlock(s, date, i)}<p class="report-row">${reportLink(s.title, `Édition du ${date}, info n° ${i + 1} : « ${s.title} »`)}</p></div></div>
       <div class="s-actions"><button class="s-toggle" data-story-toggle>Lire la suite ↓</button><button class="s-quick" data-start="story:${esc(date)}:${i}">🧠 Me tester</button></div>
@@ -947,6 +995,7 @@
     </details></nav>`;
   };
 
+  const DOSSIERS_LINK = '<a class="card dossier-card" href="#/dossiers"><b>🗂️ Les dossiers</b><small>Chaque sujet avec sa frise chronologique, pour comprendre et préparer l\'oral</small></a>';
   async function viewDay(date, only) {
     // sans date : le fil des 24 dernières heures ; avec une date : l'édition complète de ce jour (archives)
     if (!date) {
@@ -958,6 +1007,7 @@
       const unread = tl.filter(x => !isRead(x.day.date, x.i)).length;
       return searchBar() + `<div class="kicker">Actu</div><h1 class="act-title">Les dernières 24 heures</h1>
         <p class="muted act-sub">${tl.length} info${tl.length > 1 ? 's' : ''}${unread ? ` · <b>${unread} à lire</b>` : ' · tout est lu'} · la plus récente en haut · <a href="#archives" data-scroll="archives">archives</a></p>
+        ${DOSSIERS_LINK}
         ${tocChips(tl)}
         ${EXT.actu.map(f => { try { return f() || ''; } catch (e) { return ''; } }).join('')}
         <div class="stories">${tl.map(({ day, s, i }) => storyCard(day, s, i)).join('')}</div>
@@ -969,9 +1019,12 @@
     if (!day) return `<div class="empty"><div class="big">🕳️</div><h2>Édition introuvable</h2><p class="muted">Pas d'édition pour le ${esc(date)}.</p><p style="margin-top:16px"><a class="btn ghost" href="#/archive">Voir les archives</a></p></div>`;
     // lien vers UNE info (recherche, accueil, chronologie…) : elle seule, déjà dépliée
     const one = /^story-\d+$/.test(only || '') ? +only.slice(6) : -1;
-    if (day.stories[one]) return searchBar() + `<div class="kicker">Édition du ${esc(frDate(date, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }))}</div>
-      <div class="stories solo">${storyCard(day, day.stories[one], one)}</div>
+    if (day.stories[one]) {
+      const f = await friseBlock(date, one);
+      return (f.top || searchBar()) + `<div class="kicker">Édition du ${esc(frDate(date, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }))}</div>
+      <div class="stories solo">${storyCard(day, day.stories[one], one)}</div>${f.bottom}
       <p class="act-sub"><a class="btn small ghost" href="#/day/${esc(date)}">Voir toutes les infos de ce jour</a></p>`;
+    }
     const items = day.stories.map((s, i) => ({ day, s, i, ts: storyTs(day, i) })).sort((a, b) => b.ts - a.ts || a.i - b.i);
     return searchBar() + `<div class="kicker">Édition du ${esc(frDate(date, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }))}</div>
       <h1 class="act-title">${esc(day.title)}</h1>
@@ -1113,7 +1166,7 @@
       if (key && lessonFromKey(key)) startLesson(key);
       return;
     }
-    const navKey = view === 'archive' ? 'day' : view;
+    const navKey = view === 'archive' || view === 'dossiers' ? 'day' : view;
     $$('.nav-link').forEach(a => a.classList.toggle('active', a.dataset.nav === navKey));
     if (view === 'feed') {
       // le fil s'ouvre par-dessus l'accueil ; le bouton « retour » du téléphone le referme
@@ -1128,6 +1181,7 @@
       case 'day': html = await viewDay(arg, arg2); break;
       case 'learn': html = viewLearn(arg, arg2); break;
       case 'archive': html = viewArchive(); break;
+      case 'dossiers': html = await viewDossiers(); break;
       case 'profile': html = viewProfile(); break;
       default: html = EXT.routes[view] ? await EXT.routes[view](arg, arg2) : viewHome();
     }
@@ -1138,6 +1192,7 @@
     if (view === 'profile') { bindProfile(); EXT.profile.forEach(([, b]) => { try { b(); } catch (e) { /* module */ } }); }
     const solo = $('.stories.solo [data-story-toggle]', el);
     if (solo) solo.click();   // dépliée et comptée comme lue
+    bindFrise(el);
     window.scrollTo(0, 0);
   }
   window.addEventListener('hashchange', route);

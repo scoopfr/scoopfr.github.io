@@ -92,33 +92,14 @@
   });
 
   // ============================================================ 2. SUJETS DE FOND
-  const STOP = new Set('dans pour avec sans sous chez apres avant cette leur leurs plus moins entre contre vers selon depuis encore deja alors aussi tres tous toute toutes elle elles nous vous sont etre fait faire ainsi mais donc comme quand nouveau nouvelle nouveaux nouvelles premier premiere deux trois apres lundi mardi mercredi jeudi vendredi samedi dimanche janvier fevrier mars avril juin juillet aout septembre octobre novembre decembre annee annees france francais francaise monde pays president presidente gouvernement ministre cour cours appel proces justice tribunal juge juges jugement condamne condamnee paris guerre milliards millions euros dollars affaire'.split(' '));   // mots de procédure ou trop larges : « cour d'appel de Paris » reliait Depardieu et Sarkozy
-  const toks = t => new Set(norm(t).split(' ').filter(w => w.length >= 4 && !STOP.has(w) && !/^\d+$/.test(w)));
-  const propers = t => { const out = new Set(); String(t || '').split(/\s+/).slice(1).forEach(w => { if (/^[A-ZÉÈÀÂÎÔÛÇ][\p{L}’'-]{2,}/u.test(w)) norm(w).split(' ').forEach(x => { if (x.length >= 4 && !STOP.has(x)) out.add(x); }); }); return out; };
   let FOND = null;
+  // les mêmes dossiers que dans l'Actu (data/dossiers.js) : classés par sujet, sur toutes les éditions
   async function computeFond() {
-    const days = await ctx.loadDays(14);
-    const items = [];
-    days.forEach(day => day.stories.forEach((s, i) => items.push({ day, s, i, date: day.date, t: toks(`${s.title} ${s.sujet || ''}`), p: propers(`${s.title} ${s.sujet || ''}`) })));
-    const df = {}; items.forEach(x => x.t.forEach(w => { df[w] = (df[w] || 0) + 1; }));
-    const rare = Math.max(4, Math.round(items.length * 0.06));
-    const par = items.map((_, k) => k), find = k => (par[k] === k ? k : (par[k] = find(par[k])));
-    for (let a = 0; a < items.length; a++) for (let b = a + 1; b < items.length; b++) {
-      if (items[a].date === items[b].date) continue;
-      let n = 0, np = 0;
-      items[a].t.forEach(w => { if (items[b].t.has(w) && df[w] <= rare) { n++; if (items[a].p.has(w) && items[b].p.has(w)) np++; } });
-      if ((n >= 2 && np >= 1) || np >= 2) par[find(a)] = find(b);
-    }
-    const groups = {};
-    items.forEach((x, k) => { (groups[find(k)] = groups[find(k)] || []).push(x); });
-    FOND = Object.values(groups).filter(g => new Set(g.map(x => x.date)).size >= 2)
-      .map(g => {
-        g.sort((a, b) => a.date.localeCompare(b.date) || a.i - b.i);
-        const cnt = {}; g.forEach(x => x.p.forEach(w => { cnt[w] = (cnt[w] || 0) + 1; }));
-        const id = `${g[0].date}-${g[0].i}`;
-        return { id, items: g, last: g[g.length - 1], first: g[0], keys: Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]).slice(0, 6), tag: g[g.length - 1].s.tag };
-      })
-      .sort((a, b) => b.last.date.localeCompare(a.last.date) || b.items.length - a.items.length);
+    const days = await ctx.loadDays(Infinity), by = Object.fromEntries(days.map(d => [d.date, d]));
+    FOND = (window.SCOOP_DOSSIERS || []).map(d => {
+      const items = d.infos.map(ref => { const [date, i] = ref.split(':'), day = by[date]; return day && day.stories[+i] ? { day, s: day.stories[+i], i: +i, date } : null; }).filter(Boolean);
+      return items.length < 2 ? null : { id: d.id, titre: d.titre, items, first: items[0], last: items[items.length - 1], tag: items[items.length - 1].s.tag };
+    }).filter(Boolean).sort((a, b) => b.items.length - a.items.length || b.last.date.localeCompare(a.last.date));
     return FOND;
   }
   // acteurs : noms propres (2 à 3 mots à majuscule) cités au moins deux fois dans le sujet
@@ -129,7 +110,7 @@
     g.items.forEach(x => (plain(x.s.text).match(NAME_RX) || []).forEach(n => { if (!BADN.test(n)) c[n] = (c[n] || 0) + 1; }));
     return Object.keys(c).filter(n => c[n] >= 2).sort((a, b) => c[b] - c[a]).slice(0, 8);
   }
-  const subjName = g => g.last.s.title;   // le titre (explicite) de la dernière info, pas le « sujet » volontairement flou des quiz
+  const subjName = g => g.titre;
   function fondCard(g) {
     const a = actors(g), d1 = frDate(g.first.date, { day: 'numeric', month: 'long' }), d2 = frDate(g.last.date, { day: 'numeric', month: 'long' });
     return `<details class="card pp-fond"><summary><span class="tag">${esc(g.tag)}</span><b>${esc(subjName(g))}</b><small>${g.items.length} infos · du ${esc(d1)} au ${esc(d2)}</small></summary>
@@ -144,27 +125,12 @@
         <li>Quelle suite attendre, et que faudra-t-il surveiller ?</li>
         <li>Comment les médias ont-ils traité ce sujet ? Quelle source primaire consulter ?</li></ul>
       <p class="pp-note"><b>Trame de réponse :</b> le dernier fait daté → l'origine (le ${esc(d1)}) → deux acteurs et leurs positions → l'enjeu et la suite. Tout se trouve dans les infos ci-dessus.</p>
-      <div class="pp-plan"><button class="pp-do" data-start="fond:${esc(g.id)}">🧠 Me tester sur ce sujet</button></div></details>`;
+      <div class="pp-plan"><button class="pp-do" data-start="sujet:${esc(g.id)}">🧠 Me tester sur ce sujet</button></div></details>`;
   }
   ctx.addPrepaTab('fond', '🗂️', 'Grands sujets', () => {
     setTimeout(async () => { const el = $('#pp-fond'); if (!el) return; const list = FOND || await computeFond(); el.innerHTML = list.length ? list.slice(0, 15).map(fondCard).join('') : '<p class="muted">Pas encore assez d\'éditions pour suivre un sujet sur plusieurs jours.</p>'; }, 0);
-    return `<div class="card an-intro"><h3>🗂️ Les grands sujets du moment</h3><p>À l'oral, le jury ne demande pas un chiffre du jour : il te fait parler d'un <b>sujet qui dure</b>. Ici, les infos des 14 derniers jours sont regroupées par sujet, avec la chronologie, les acteurs et les questions qu'un jury pourrait poser. Tout vient des éditions vérifiées.</p></div><div id="pp-fond"><p class="muted">Je regroupe les infos…</p></div>`;
+    return `<div class="card an-intro"><h3>🗂️ Les grands sujets du moment</h3><p>À l'oral, le jury ne demande pas un chiffre du jour : il te fait parler d'un <b>sujet qui dure</b>. Ici, toutes les infos depuis le 24 novembre sont rangées par sujet, avec la chronologie, les acteurs et les questions qu'un jury pourrait poser. Tout vient des éditions vérifiées.</p></div><div id="pp-fond"><p class="muted">Je regroupe les infos…</p></div>`;
   }, 'concours');
-  ctx.addLesson('fond', (key, id) => {
-    const g = (FOND || []).find(x => x.id === id); if (!g) return null;
-    const ks = new Set(g.keys), dates = new Set(g.items.map(x => x.date)), items = [];
-    dates.forEach(date => {
-      const day = ctx.DAYS[date]; if (!day) return;
-      day.lessons.forEach((l, li) => l.exercises.forEach((ex, ei) => {
-        if (!((ex.t === 'qcm' && ex.c.length <= 4) || ex.t === 'vf' || ex.t === 'input')) return;
-        const t = toks(`${ex.q} ${ex.t === 'qcm' ? ex.c[ex.a] : ''} ${ex.x || ''}`); let n = 0; t.forEach(w => { if (ks.has(w)) n++; });
-        if (n >= 1 && g.items.some(x => x.date === date && [...toks(`${x.s.title} ${x.s.text}`)].filter(w => t.has(w)).length >= 2)) items.push({ ex, id: `day:${date}:${li}:${ei}` });
-      }));
-    });
-    if (!items.length) return null;
-    const pick = shuffle(items).slice(0, 10);
-    return { key, mode: 'drill', title: subjName(g).slice(0, 46), color: '#7B61FF', context: 'Grand sujet du moment', exercises: pick.map(p => p.ex), ids: pick.map(p => p.id) };
-  });
 
   // ============================================================ 4. ÉPREUVE BLANCHE DE LA SEMAINE
   const weekId = () => { const d = parseYmd(TODAY), w = (d.getDay() + 6) % 7; return ymd(new Date(d.getFullYear(), d.getMonth(), d.getDate() - w)); };

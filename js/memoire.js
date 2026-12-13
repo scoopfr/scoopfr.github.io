@@ -218,6 +218,24 @@
       ctx: pick.map(p => ({ kind: 'story', label: /^day:/.test(p.id) ? hint : '', tag: s.tag, n: i, date: day.date })) };
   });
 
+  // Quiz d'un dossier : les questions des leçons qui portent sur les infos de ce sujet, tous jours confondus
+  ctx.addLesson('sujet', (key, id) => {
+    const d = (window.SCOOP_DOSSIERS || []).find(x => x.id === id); if (!d) return null;
+    const refs = new Set(d.infos), items = [];
+    [...new Set(d.infos.map(r => r.split(':')[0]))].forEach(date => {
+      const day = ctx.DAYS[date], map = exMap(date); if (!day) return;
+      day.lessons.forEach((l, li) => l.exercises.forEach((ex, ei) => {
+        const qid = `day:${date}:${li}:${ei}`;
+        if (refs.has(`${date}:${map.get(qid)}`) && ((ex.t === 'qcm' && ex.c.length <= 4) || ex.t === 'vf' || ex.t === 'input')) items.push({ ex, id: qid, date });
+      }));
+    });
+    if (!items.length) return null;
+    const used = p => (ctx.usedUp && ctx.usedUp(p.ex, p.id) ? 1 : 0);
+    const pick = shuffle(items).sort((a, b) => used(a) - used(b)).slice(0, 10).sort((a, b) => a.date.localeCompare(b.date));   // dans l'ordre des faits
+    return { key, mode: 'drill', title: d.titre.length > 46 ? d.titre.slice(0, 44) + '…' : d.titre, color: '#2BA84A', context: 'Tester ce dossier',
+      exercises: pick.map(p => p.ex), ids: pick.map(p => p.id), ctx: pick.map(p => ({ kind: 'recap', label: `Le ${frDate(p.date, { day: 'numeric', month: 'long' })}`, tag: '' })) };
+  });
+
   // =========================================================== SÉANCE « NOMS, DATES, CHIFFRES »
   ctx.addLesson('mem', key => {
     const due = Object.values(mem().cards).filter(c => c.due <= TODAY);
