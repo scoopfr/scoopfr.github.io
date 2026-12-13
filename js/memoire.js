@@ -83,7 +83,7 @@
     const m = mem(); let added = 0;
     cardsOf(day).forEach(c => { if (!m.cards[c.id]) { m.cards[c.id] = { ...c, box: 0, due: TODAY, n: 0, ok: 0 }; added++; } });
     const ids = Object.keys(m.cards);
-    if (ids.length > 600) ids.sort((a, b) => (m.cards[b].box - m.cards[a].box) || m.cards[a].d.localeCompare(m.cards[b].d)).slice(0, ids.length - 600).forEach(id => delete m.cards[id]);
+    if (ids.length > 4000) ids.sort((a, b) => (m.cards[b].box - m.cards[a].box) || m.cards[a].d.localeCompare(m.cards[b].d)).slice(0, ids.length - 4000).forEach(id => delete m.cards[id]);
     if (added) dirty = true;
   }
 
@@ -262,10 +262,10 @@
     return n ? { k: 'mem', o: 3, hot: true, ico: '🧩', title: 'Noms, dates et chiffres', sub: `${Math.min(n, 10)} questions à réviser · 2 min`, start: 'mem' }
       : { k: 'mem', o: 3, ico: '🧩', title: 'Noms, dates et chiffres', sub: 'Tout est à jour · reviens demain', href: '#/memoire' };
   });
-  ctx.addTrainItem(() => prevQs.length ? { k: 'rappel', o: 4, ico: '🔁', title: 'Questions des jours précédents', sub: '8 questions sur l\'actu des derniers jours', start: 'rappel' } : null);
+  ctx.addTrainItem(() => prevQs.length ? { k: 'rappel', o: 4, ico: '🔁', title: 'Questions des jours précédents', sub: '8 questions sur toutes les actus depuis le 24 novembre', start: 'rappel' } : null);
 
   ctx.onReady(async () => {
-    const days = await ctx.loadDays(60);
+    const days = await ctx.loadDays(Infinity);   // toutes les éditions depuis le 24 novembre 2026
     days.slice().reverse().forEach(absorb);
     prevQs = [];
     days.filter(d => d.date < (ctx.CURRENT || TODAY)).forEach(d => d.lessons.forEach((l, li) => l.exercises.forEach((ex, ei) => {

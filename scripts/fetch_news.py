@@ -45,6 +45,20 @@ FEEDS = [
     ("The New York Times", "https://rss.nytimes.com/services/xml/rss/nyt/World.xml", "en"),
     ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml", "en"),
     ("France 24 English", "https://www.france24.com/en/rss", "en"),
+    # Ajoutées le 13/12/2026 pour recouper davantage (moins de titres par flux : voir PER_EXTRA)
+    ("L'Humanité", "https://www.humanite.fr/feed", "fr"),
+    ("Le Parisien", "https://feeds.leparisien.fr/leparisien/rss", "fr"),
+    ("BFMTV", "https://www.bfmtv.com/rss/news-24-7/", "fr"),
+    ("HuffPost", "https://www.huffingtonpost.fr/feeds/index.xml", "fr"),
+    ("La Tribune", "https://www.latribune.fr/feed.xml", "fr"),
+    ("Public Sénat", "https://www.publicsenat.fr/feed", "fr"),
+    ("LCP", "https://lcp.fr/rss.xml", "fr"),
+    ("TV5Monde", "https://information.tv5monde.com/rss.xml", "fr"),
+    ("RTS (Suisse)", "https://www.rts.ch/info/?format=rss/news", "fr"),
+    ("RTBF (Belgique)", "https://rss.rtbf.be/article/rss/highlight_rtbf_info.xml", "fr"),
+    ("Le Devoir (Québec)", "https://www.ledevoir.com/rss/manchettes.xml", "fr"),
+    ("NPR", "https://feeds.npr.org/1004/rss.xml", "en"),
+    ("El País English", "https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada", "en"),
 ]
 # Flux de SOURCES PRIMAIRES (publications officielles). Ils ne servent pas au recoupement entre médias :
 # ils alimentent la partie 3 de news-today.txt, pour renseigner le champ `primary` des infos.
@@ -58,6 +72,8 @@ OFFICIAL_FEEDS = [
 ]
 PER_OFFICIAL = 15
 PER_FEED = 12
+PER_EXTRA = 8   # flux ajoutés : assez pour recouper, sans alourdir la lecture par la routine
+EXTRA = {"L'Humanité", "Le Parisien", "BFMTV", "HuffPost", "La Tribune", "Public Sénat", "LCP", "TV5Monde", "RTS (Suisse)", "RTBF (Belgique)", "Le Devoir (Québec)", "NPR", "El País English"}
 UA = "Mozilla/5.0 (compatible; ScoopNewsBot/1.0)"
 OUT = pathlib.Path(__file__).with_name("news-today.txt")
 
@@ -143,7 +159,7 @@ def main():
                     desc = desc[:240] + "..."
                 all_items.append((name, title, desc, link, date))
                 n += 1
-                if n >= PER_FEED:
+                if n >= (PER_EXTRA if name in EXTRA else PER_FEED):
                     break
             report.append(f"{name} : {n} titres")
         except Exception as e:  # un flux en panne ne bloque pas les autres
@@ -151,27 +167,15 @@ def main():
 
     # --- Recoupement : regroupe les titres de médias DIFFÉRENTS qui partagent >= 2 mots-clés
     toks = [norm_tokens(t) for _, t, _, _, _ in all_items]
-    parent = list(range(len(all_items)))
-
-    def find(i):
-        while parent[i] != i:
-            parent[i] = parent[parent[i]]
-            i = parent[i]
-        return i
-
     def base(src):  # "Le Monde International" et "Le Monde" = même rédaction
         return src.split(" (")[0].replace(" International", "").replace(" Économie", "").replace(" Médias", "").replace(" Culture", "").replace(" Flash", "").replace(" English", "")
 
-    for i in range(len(all_items)):
-        for j in range(i + 1, len(all_items)):
-            if base(all_items[i][0]) == base(all_items[j][0]):
-                continue
-            if len(toks[i] & toks[j]) >= 2:
-                parent[find(i)] = find(j)
-
+    # Chaque titre rejoint le groupe dont le PREMIER titre lui ressemble le plus : sans enchaînement
+    # (A proche de B, B proche de C…), qui mêlait des sujets sans rapport quand les flux sont nombreux.
     groups = {}
     for i in range(len(all_items)):
-        groups.setdefault(find(i), []).append(i)
+        score, lead = max(((len(toks[i] & toks[k]), k) for k in groups), default=(0, None))
+        groups.setdefault(lead if score >= 2 else i, []).append(i)
     clusters = []
     for idx in groups.values():
         medias = {base(all_items[i][0]) for i in idx}

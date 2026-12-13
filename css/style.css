@@ -1266,3 +1266,11 @@ body.in-welcome { overflow: hidden; }
 .cc-jpo-mini { font-size: 13px; color: var(--ink-2); margin-top: 4px; }
 .cc-jpo-det { margin-top: 10px; } .cc-jpo-det > b { display: block; margin-bottom: 6px; font-size: 14px; }
 @media (max-width: 420px) { .cc-jpo { grid-template-columns: 1fr; gap: 4px; } }
+
+/* dossier d'une actu */
+.dossier{margin-top:12px}
+.dossier summary{cursor:pointer;font-weight:700}
+.dossier-ep{border-left:3px solid var(--tag,#E63946);padding:2px 0 2px 12px;margin:14px 0}
+.dossier-ep p{margin:6px 0}
+.dossier-src{font-size:13px}
+.dossier-new{font-size:13px;font-weight:700}

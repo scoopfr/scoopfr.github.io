@@ -40,16 +40,24 @@ def parse_clusters(text):
     return clusters
 
 
+def media(name):
+    """Nom de rédaction comparable (« AFP (via Le Figaro) » = flux « Le Figaro Flash »)."""
+    if "AFP" in name:
+        return "AFP"
+    return re.sub(r" \(.*?\)| International| Économie| Médias| Culture| English", "", name)
+
+
 def parse_stories(js):
     m = re.search(r"\n  stories: \[(.*?)\n  \],?\n  [a-zA-Z]+:", js, re.S)
     region = m.group(1) if m else js
     stories = []
-    for chunk in re.split(r"\n\s*tag:", region)[1:]:
-        strings = re.findall(r"(?:title|text|why):\s*(\"(?:[^\"\\]|\\.)*\"|'(?:[^'\\]|\\.)*')", chunk)
+    for chunk in re.split(r"\n\s*[\"']?tag[\"']?:", region)[1:]:
+        strings = re.findall(r"(?:title|text|why)[\"']?:\s*(\"(?:[^\"\\]|\\.)*\"|'(?:[^'\\]|\\.)*')", chunk)
         toks = set()
         for s in strings:
             toks |= norm_tokens(s)
-        stories.append({"toks": toks, "urls": set(re.findall(r"https?://[^'\"\s]+", chunk))})
+        names = re.findall(r"name[\"']?:\s*(?:'((?:[^'\\]|\\.)*)'|\"([^\"]*)\")", chunk)
+        stories.append({"toks": toks, "medias": {media((a or b).replace("\\", "")) for a, b in names}, "urls": set(re.findall(r"https?://[^'\"\s]+", chunk))})
     return stories
 
 
@@ -101,10 +109,16 @@ def main():
         if lines and lines[0] == date:   # mémoire remise à zéro chaque jour
             seen = set(lines[1:])
 
-    candidates = []
+    candidates, extras = [], []
     for c in parse_clusters(NEWS.read_text(encoding="utf-8")):
         if any(u in used_urls for u in c["links"]):
-            continue                                   # déjà cité dans une info
+            # info déjà publiée : d'autres rédactions en parlent-elles maintenant ? (sources à ajouter)
+            i = next(k for k, s in enumerate(stories) if s["urls"] & set(c["links"]))
+            new = [(src, t, u) for (src, t), u in zip(c["titles"], c["links"])
+                   if u not in used_urls and u not in seen and media(src) not in stories[i]["medias"] and len(norm_tokens(t) & stories[i]["toks"]) >= 3]
+            if new and len(extras) < 4:
+                extras.append((i, new))
+            continue
         if c["links"] and sum(u in seen for u in c["links"]) * 2 >= len(c["links"]):
             continue                                   # déjà proposé plus tôt dans la journée
         core = core_tokens(c)
@@ -115,7 +129,7 @@ def main():
         if len(candidates) >= MAX_CANDIDATES:
             break
 
-    if not candidates:
+    if not candidates and not extras:
         OUT.write_text("RIEN DE NOUVEAU\n", encoding="utf-8")
         signal_passage(date)
         print("RIEN DE NOUVEAU")
@@ -123,10 +137,12 @@ def main():
     OUT.write_text(
         f"Sujets recoupés NOUVEAUX depuis l'édition {date} (pré-tri automatique : vérifie que les titres\n"
         "d'un groupe parlent bien du même fait, et écarte les faits divers sans portée générale).\n\n"
-        + "\n\n".join(c["block"] for c in candidates) + "\n", encoding="utf-8")
-    seen |= {u for c in candidates for u in c["links"]}
+        + "\n\n".join(c["block"] for c in candidates) + "\n"
+        + "".join(f"\n[SOURCES EN PLUS] info n° {i} (rang dans stories)\n" + "".join(f"    - ({src}) {t}\n        {u}\n" for src, t, u in new) for i, new in extras),
+        encoding="utf-8")
+    seen |= {u for c in candidates for u in c["links"]} | {u for _, new in extras for _, _, u in new}
     SEEN.write_text(date + "\n" + "\n".join(sorted(seen)) + "\n", encoding="utf-8")
-    print(f"{len(candidates)} SUJET(S) CANDIDAT(S) -> {OUT}")
+    print(f"{len(candidates)} SUJET(S) CANDIDAT(S), {len(extras)} INFO(S) AVEC DE NOUVELLES SOURCES -> {OUT}")
 
 
 if __name__ == "__main__":

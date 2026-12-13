@@ -137,7 +137,9 @@
   async function getDay(date) {
     if (!date || !DATE_RE.test(date)) return null;
     if (DAYS[date]) return DAYS[date];
-    try { await loadScript(`data/days/${date}.js?t=${Date.now()}`); } catch (e) { return null; }
+    // les éditions anciennes ne changent presque jamais : sans ?t=, le navigateur les revalide au lieu de tout retélécharger
+    const fresh = INDEX.findIndex(d => d.date === date) < 3;
+    try { await loadScript(`data/days/${date}.js${fresh ? `?t=${Date.now()}` : ''}`); } catch (e) { return null; }
     const d = (window.SCOOP_DAYS || {})[date];
     if (d) { (d.stories || []).forEach(s => { s.tag = rubrique(s); }); d.tagColors = Object.assign({}, TAG_COLOR, d.tagColors || {}); DAYS[date] = d; }
     return d || null;
@@ -334,13 +336,38 @@
     if (Array.isArray(s.sources) && s.sources.length) return s.sources.filter(x => x && x.name);
     return String(s.source || '').split(',').map(n => n.trim()).filter(Boolean).map((name, i) => ({ name, url: i === 0 ? s.link : '' }));
   }
+  // Dossier : les épisodes d'une même actu (data/dossiers.js), remplis à l'ouverture seulement
+  const dossierOf = (date, i) => (window.SCOOP_DOSSIERS || []).find(d => d.infos.includes(`${date}:${i}`));
+  function dossierBlock(date, i) {
+    const d = dossierOf(date, i);
+    return d && d.infos.length > 1 ? `<details class="dossier" data-dossier="${esc(d.id)}"><summary>🗂️ Le fil de cette actu · ${d.infos.length} infos</summary><div class="dossier-list"></div></details>` : '';
+  }
+  async function fillDossier(el) {
+    const d = (window.SCOOP_DOSSIERS || []).find(x => x.id === el.dataset.dossier), box = $('.dossier-list', el);
+    if (!d || el.dataset.filled) return;
+    el.dataset.filled = '1'; box.innerHTML = '<p class="muted">Chargement…</p>';
+    const eps = (await Promise.all(d.infos.map(async ref => { const [date, i] = ref.split(':'); const day = await getDay(date); return day && day.stories[+i] ? { date, s: day.stories[+i] } : null; }))).filter(Boolean)
+      .sort((a, b) => a.date.localeCompare(b.date));
+    const seen = new Set();   // une rédaction est « nouvelle » la première fois qu'elle rejoint le dossier
+    const html = eps.map((e, k) => {
+      const list = storySources(e.s), neu = list.filter(x => !seen.has(x.name)).map(x => x.name);
+      list.forEach(x => seen.add(x.name));
+      return `<div class="dossier-ep"><b>${esc(frDate(e.date, { day: 'numeric', month: 'long' }))} · ${esc(e.s.title)}</b>
+        <p>${rich(e.s.text)}</p>
+        <p class="dossier-src">${list.map(x => x.url && /^https?:\/\//.test(x.url) ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)} ↗</a>` : `<span>${esc(x.name)}</span>`).join(' · ')}</p>
+        ${k && neu.length ? `<p class="dossier-new">➕ Nouvelles sources : ${esc(neu.join(', '))}</p>` : ''}</div>`;
+    });
+    box.innerHTML = `<p class="muted">${seen.size} rédactions au total, du plus récent au plus ancien.</p>` + html.reverse().join('');
+  }
+  document.addEventListener('toggle', e => { if (e.target.matches && e.target.matches('details.dossier') && e.target.open) fillDossier(e.target); }, true);
   function sourcesBlock(s, date, idx) {
     const list = storySources(s), ok = list.length >= 2, prim = primarySources(s, date, idx);
     return `<div class="story-foot">
       <span class="verif ${ok ? 'ok' : ''}">${ok ? `✓ Recoupé par ${list.length} sources` : 'Source unique'}</span>
       ${prim.length ? '<span class="verif prim-ok">📜 Source primaire</span>' : ''}
       ${list.map(x => x.url && /^https?:\/\//.test(x.url) ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)} ↗</a>` : `<span>${esc(x.name)}</span>`).join('')}
-    </div>${primaryBlock(s, prim, date, idx)}`;
+      ${list.some(x => x.ajout) ? `<span class="dossier-new">➕ Ajouté dans la journée : ${list.filter(x => x.ajout).map(x => `${esc(x.name)} (${fmtHour(x.ajout)})`).join(', ')}</span>` : ''}
+    </div>${primaryBlock(s, prim, date, idx)}${dossierBlock(date, idx)}`;
   }
   // Dossier d'un atelier d'écriture : la consigne d'un côté, la matière de l'autre (la dépêche, puis l'article
   // de chaque rédaction qui a couvert l'info : son titre, son chapeau, le lien). Jamais le titre de l'info en tête :
@@ -2485,7 +2512,7 @@
     addTrainItem(fn) { EXT.train.push(fn); },       // carte d'entraînement : fn() → { k, o, ico, title, sub, start|href, hot } ou null        // propose « la prochaine action » de l'accueil
     get INDEX() { return INDEX; }, DAYS, getDay, get CURRENT() { return CURRENT; },
     // charge les n dernières éditions (recherche, mémoire, rappels)
-    async loadDays(n = 14) { const out = []; for (const d of INDEX.slice(0, n)) { const day = await getDay(d.date); if (day) out.push(day); } return out; }
+    async loadDays(n = 14) { return (await Promise.all(INDEX.slice(0, n).map(d => getDay(d.date)))).filter(Boolean); }
   };
   (window.SCOOP_MODULES || []).forEach(m => { try { m(ctx); } catch (e) { console.error('Module Scoop :', e); } });
 

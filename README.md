@@ -172,6 +172,9 @@ Le projet est préparé mais n'est pas publié : les comptes développeur sont p
 - Une question fabriquée par l'app qui cite un texte d'édition de secours (« franceinfo : « … » ») ne doit pas demander quelle rédaction l'a publié : la phrase est déjà attribuée.
 - Fil vidéo : un nom de personnalité et des mots d'élection (« présidentielle », « campagne ») ne prouvent pas qu'une vidéo parle de la même info.
 
+- Sources ajoutées le 13/12/2026 : la routine cloud n'y accède que si leurs domaines sont autorisés dans son environnement (humanite.fr, feeds.leparisien.fr, bfmtv.com, huffingtonpost.fr, latribune.fr, publicsenat.fr, lcp.fr, information.tv5monde.com, rts.ch, rss.rtbf.be, ledevoir.com, feeds.npr.org, feeds.elpais.com). Un flux bloqué ne gêne pas les autres ; le secours GitHub Actions les lit tous.
+- Dossiers (`data/dossiers.js`) : ils relient les infos d'une même actu depuis le 24/11 ; le secours sans IA ne les remplit pas, la routine suivante rattrape.
+
 ### Où on en est (01/12/2026, v73)
 
 **Fait récemment :**
