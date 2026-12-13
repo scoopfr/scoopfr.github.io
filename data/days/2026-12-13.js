@@ -168,8 +168,7 @@ window.SCOOP_DAYS['2026-12-13'] = {
       "sources": [
         {
           "name": "AFP (via Le Figaro)",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-david-lisnard-en-embuscade-derriere-jean-luc-melenchon-pour-se-qualifier-au-second-tour-selon-un-sondage-20261212"
-        },
+          "url": "https://www.lefigaro.fr/elections/presidentielles/sondages/presidentielle-2027-david-lisnard-en-embuscade-derriere-jean-luc-melenchon-pour-se-qualifier-au-second-tour-selon-un-sondage-20261212", titre: 'Présidentielle 2027 : David Lisnard en embuscade derrière Jean-Luc Mélenchon pour se qualifier au second tour, selon un sondage', extrait: 'Dans le match pour la seconde place, Jean-Luc Mélenchon est menacé par la progression de David Lisnard qui le devance même dans un cas de figure, selon le dernier sondage Elabe pour BFMTV et La Tribune Dimanche.' },
         {
           "name": "20 Minutes",
           "url": "https://www.20minutes.fr/politique/4269643-20261213-presidentielle-2027-lisnard-toujours-seul-tenir-tete-pen-second-tour-selon-sondage?at_medium=display&at_campaign=149", titre: 'Présidentielle 2027 : Lisnard toujours seul à tenir tête à Le Pen au second tour, selon un sondage', extrait: 'Selon un sondage Elabe, Jean-Luc Mélenchon et David Lisnard se disputent la deuxième place au premier tour, mais Raphaël Glucksmann reste en embuscade' },
@@ -230,6 +229,55 @@ window.SCOOP_DAYS['2026-12-13'] = {
         {
           "name": "Radio-Canada",
           "url": "https://ici.radio-canada.ca/article/info/2307007/inde-canada-accord-libre-echange", titre: 'Le Canada et l’Inde concluent un accord de libre-échange', extrait: 'L\'accord permettra de réduire ou d\'éliminer les droits de douane sur 95 % des échanges.' }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Présidentielle 2027 : les Écologistes votent à 67 % pour le ralliement à Mélenchon, Tondelier se retire",
+      "sujet": "Les militants écologistes valident l'accord de coalition avec La France insoumise",
+      "text": "Les adhérents des **Écologistes**, qui votaient de jeudi 10 à dimanche 13 décembre, ont approuvé à **67 %** l'accord de coalition signé avec **La France insoumise**, avec une participation de **75 %**. Ce résultat entraîne le désistement de leur candidate **Marine Tondelier**, qui a annoncé : « Je quitte la course à l'Élysée ». Le parti soutient désormais la candidature de **Jean-Luc Mélenchon** à la présidentielle 2027.",
+      "why": "Une **coalition** est un accord entre plusieurs partis pour s'allier, ici pour la présidentielle et les législatives. Le **désistement** d'un candidat signifie qu'il retire sa candidature au profit d'un autre.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-les-militants-des-ecologistes-choisissent-de-soutenir-jean-luc-melenchon-avec-67-des-voix_6821351_823448.html", titre: 'EN DIRECT, présidentielle 2027 : les militants des Ecologistes choisissent de soutenir Jean-Luc Mélenchon, avec 67 % des voix', extrait: 'Les adhérents écologistes ont approuvé ce dimanche l’accord de coalition signé avec LFI, à l’issue d’un vote qui atteint une participation de 75 %.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html", titre: 'Présidentielle 2027 : "Je quitte la course à l\'Elysée", acte Marine Tondelier après le vote des militants des Ecologistes pour le ralliement à Jean-Luc Mélenchon', extrait: 'Marine Tondelier s\'était elle-même prononcée pour le retrait de sa candidature autonome, avant le résultat de la consultation des militants de son parti, qui ont approuvé l\'accord de coalition avec La France insoumise, selon le résultat ann...' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon", titre: 'Présidentielle en France: les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature', extrait: 'Les militants Écologistes, qui votaient du jeudi 10 au dimanche 13 décembre, ont décidé à 67% de se rallier à la candidature de Jean-Luc Mélenchon, entraînant le désistement de leur candidate Marine Tondelier, ont-ils annoncé lors d\'une con...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/presidentielle-2027-les-militants-ecologistes-valident-lalliance-avec-jean-luc-melenchon-20261213_Q7TN3WRIZNEH5GG5JO3YB2NVPQ/", titre: 'Présidentielle 2027 : les militants écologistes valident l’alliance avec Jean-Luc Mélenchon', extrait: 'Sans surprise, les adhérents du parti dirigé par Marine Tondelier ont voté pour l’accord de coalition avec les insoumis à 67 % de voix, a annoncé le mouvement sur ses réseaux sociaux ce dimanche 13 décembre.' }
+      ]
+    },
+    {
+      "tag": "Culture",
+      "title": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, est couronnée à 19 ans",
+      "sujet": "Une étudiante en langues de 19 ans remporte la 97e élection de Miss France",
+      "text": "**Shana Mendes**, 19 ans, étudiante en langues, a été élue **Miss France 2027** dans la nuit de samedi à dimanche à l'**Arena Futuroscope**, près de Poitiers, parmi **31 candidates**. Désignée par un vote combinant jury et téléspectateurs de TF1, elle succède à la Tahitienne **Hinaupoko Devèze**. Elle est la **cinquième Miss du Nord-Pas-de-Calais** couronnée lors des 12 dernières éditions.",
+      "why": "L'élection de Miss France associe un **jury** et le **vote du public** : c'est un format de télé-crochet télévisé, diffusé par TF1.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/13/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-est-couronnee-a-19-ans_6821335_3246.html", titre: 'Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, est couronnée à 19 ans', extrait: 'L’étudiante en langues, qui a été désignée, samedi à l’Arena Futuroscope de Poitiers, par un vote combinant jury et téléspectateurs de TF1, succède à la Tahitienne Hinaupoko Devèze. Pour la première fois, une candidate mariée et mère de fam...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/culture/tv/miss-france/shana-mendes-miss-nord-pas-de-calais-devient-miss-france-2027-a-19-ans_8327370.html", titre: 'Shana Mendes, Miss Nord-Pas-de-Calais, devient Miss France 2027 à 19 ans', extrait: 'Elle est la cinquième Miss du département à être couronnée lors des 12 dernières éditions du concours, après Ève Gilles, Maëva Coucke, Iris Mittenaere et Camille Cerf.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/france/20261213-miss-france-2027-shana-mendes-offre-une-cinqui%C3%A8me-couronne-au-nord-pas-de-calais", titre: 'Miss France 2027 : Shana Mendes offre une cinquième couronne au Nord-Pas-de-Calais', extrait: 'Shana Mendes, 19 ans, a été élue Miss France 2027 dans la nuit de samedi à dimanche, parmi 31 candidates réunies à l\'Arena Futuroscope, près de Poitiers. Elle devient la cinquième Miss du Nord-Pas-de-Calais à être couronnée lors des 12 dern...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/lifestyle/beaute/miss-france-2027-shana-mendes-elue-a-19-ans-apres-un-concours-sans-asperites-et-toujours-controverse-20261213_D3RV3ARJYJCIHEKZWB6HUHR4VA/", titre: 'Miss France 2027 : Shana Mendes élue à 19 ans, après un concours sans aspérités et toujours controversé', extrait: 'L’étudiante en langues du Nord-Pas-de-Calais a promis de s’engager pour «les personnes handicapées et isolées» après son élection dans la nuit de samedi à dimanche lors de l’émission diffusée par TF1.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/arts-stars/television/miss_france/4269645-20261213-portugal-equitation-shana-mendes-nouvelle-miss-france?at_medium=display&at_campaign=149", titre: 'Portugal, équitation… Qui est Shana Mendes la nouvelle Miss France ?', extrait: 'À 19 ans, Shana Mendes a été élue Miss France 2027. Miss Nord-Pas-de-Calais succède ainsi – et pour un an – à Hinaupoko Devèze' }
       ]
     }
   ],
@@ -766,7 +814,108 @@ window.SCOOP_DAYS['2026-12-13'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel score a obtenu le oui au vote des militants écologistes sur l'accord avec LFI ?",
+          "c": [
+            "67 %",
+            "51 %",
+            "75 %",
+            "82 %"
+          ],
+          "a": 0,
+          "x": "Le Monde, RFI : les militants ont approuvé l'accord à 67 %. (75 % est la participation.)",
+          "qv": [
+            "Quelle proportion des suffrages exprimés a validé le ralliement à Mélenchon ?",
+            "Avec quel pourcentage les adhérents écologistes ont-ils approuvé l'accord ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Marine Tondelier a annoncé quitter la course à l'Élysée après le vote des militants.",
+          "a": true,
+          "x": "franceinfo : « Je quitte la course à l'Élysée », acte Marine Tondelier.",
+          "vv": [
+            {
+              "q": "Le vote des militants écologistes entraîne le désistement de Marine Tondelier.",
+              "a": true,
+              "x": "RFI : le ralliement entraîne le désistement de leur candidate."
+            },
+            {
+              "q": "Les militants écologistes ont rejeté l'accord avec La France insoumise.",
+              "a": false,
+              "x": "Ils l'ont approuvé à 67 %."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel candidat les Écologistes soutiennent-ils désormais pour la présidentielle 2027 ?",
+          "a": [
+            "Jean-Luc Mélenchon",
+            "Mélenchon"
+          ],
+          "x": "Le Monde : les militants choisissent de soutenir Jean-Luc Mélenchon.",
+          "qv": [
+            "Au profit de quel candidat Marine Tondelier se désiste-t-elle ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle candidate a été élue Miss France 2027 ?",
+          "c": [
+            "Shana Mendes",
+            "Hinaupoko Devèze",
+            "Ève Gilles",
+            "Camille Cerf"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo : Shana Mendes, Miss Nord-Pas-de-Calais, a 19 ans.",
+          "qv": [
+            "Qui a succédé à Hinaupoko Devèze comme Miss France ?",
+            "Quelle Miss régionale a été couronnée à Poitiers ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Shana Mendes est la cinquième Miss du Nord-Pas-de-Calais couronnée lors des 12 dernières éditions.",
+          "a": true,
+          "x": "franceinfo, France 24 : cinquième Miss du Nord-Pas-de-Calais en 12 éditions.",
+          "vv": [
+            {
+              "q": "La cérémonie s'est tenue à l'Arena Futuroscope, près de Poitiers.",
+              "a": true,
+              "x": "Le Monde, France 24."
+            },
+            {
+              "q": "Trente candidates seulement étaient en lice.",
+              "a": false,
+              "x": "France 24 : 31 candidates."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "✍️ Titre",
+          "src": "Dépêche :\n\nLes militants des Écologistes ont approuvé à 67 % l'accord de coalition avec La France insoumise. Marine Tondelier se désiste et quitte la course à l'Élysée. Le parti soutient Jean-Luc Mélenchon.\n\n**Rédige** un titre de 90 signes maximum.",
+          "max": 90,
+          "model": "Les Écologistes se rallient à Mélenchon à 67 %, Tondelier quitte la course",
+          "crit": [
+            "90 signes maximum",
+            "Les Écologistes et Mélenchon sont cités",
+            "Le score de 67 % ou le retrait de Tondelier apparaît",
+            "Un verbe d'action au présent"
+          ]
+        }
+      ]
     }
   ],
+  "updates": [{ "at": "11:00", "stories": [10, 11] }],
   "shorts": []
 };
