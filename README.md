@@ -34,7 +34,7 @@ Pour entrer dans une école de journalisme (CFJ, ESJ Lille, IPJ, CELSA…), il f
 - **Sur iPhone** : ouvre le lien dans Safari, puis touche Partager et « Sur l'écran d'accueil ».
 - **Sur ordinateur** : il suffit d'ouvrir le lien.
 
-L'appli marche aussi sans connexion. La progression est enregistrée **sur l'appareil**, sans compte. Pour la changer d'appareil, va dans Profil, puis Exporter et Importer.
+Une synchronisation entre appareils (code secret, données chiffrées) est prête : elle s'active en créant un projet Supabase gratuit, en exécutant `scripts/sync.sql` et en remplissant `data/sync-config.js`. L'appli marche aussi sans connexion. La progression est enregistrée **sur l'appareil**, sans compte. Pour la changer d'appareil, va dans Profil, puis Exporter et Importer.
 
 ### Qui écrit l'actu chaque jour ?
 

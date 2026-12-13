@@ -1138,10 +1138,10 @@
     };
     $('#b-import').onchange = e => {
       const f = e.target.files[0]; if (!f) return;
-      f.text().then(t => { const o = JSON.parse(t); if (typeof o.xp !== 'number') throw new Error(); S = merge(clone(DEFAULT), o); save(); applyTheme(); route(); })
+      f.text().then(t => { const o = JSON.parse(t); if (typeof o.xp !== 'number') throw new Error(); S = merge(clone(DEFAULT), o); save(); window.dispatchEvent(new Event('scoop:import')); applyTheme(); route(); })
         .catch(() => alert("Ce fichier n'est pas une sauvegarde Scoop valide."));
     };
-    $('#b-reset').onclick = () => { if (confirm('Effacer toute ta progression ? Cette action est définitive.')) { S = clone(DEFAULT); save(); applyTheme(); route(); } };
+    $('#b-reset').onclick = () => { if (confirm('Effacer toute ta progression ? Cette action est définitive.')) { window.dispatchEvent(new Event('scoop:reset')); S = clone(DEFAULT); save(); applyTheme(); route(); } };
   }
 
   // ---------- Routeur ----------

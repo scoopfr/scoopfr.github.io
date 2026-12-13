@@ -1286,3 +1286,6 @@ body.in-welcome { overflow: hidden; }
 .frise-nav{display:flex;justify-content:space-between;margin-top:6px}
 .frise-nav button{font:inherit;font-size:13px;font-weight:700;color:inherit;background:none;border:0;cursor:pointer;padding:4px 2px}
 .frise-nav button:disabled{opacity:.3;cursor:default}
+
+.sync-code{font:800 18px/1.4 ui-monospace,monospace;letter-spacing:.04em;margin:6px 0 12px;word-break:break-all;user-select:all}
+#sync-box input{flex:1;min-width:0}
