@@ -1289,3 +1289,10 @@ body.in-welcome { overflow: hidden; }
 
 .sync-code{font:800 18px/1.4 ui-monospace,monospace;letter-spacing:.04em;margin:6px 0 12px;word-break:break-all;user-select:all}
 #sync-box input{flex:1;min-width:0}
+
+/* compte */
+.acc-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.acc-form{display:flex;flex-direction:column;gap:10px}
+.acc-form label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:700}
+.acc-form input{font:inherit;font-weight:500;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.acc-msg:empty{display:none}

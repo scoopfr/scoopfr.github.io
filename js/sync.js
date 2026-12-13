@@ -1,7 +1,8 @@
 /* =========================================================
-   Scoop — Synchronisation de la progression entre appareils (ordinateur, téléphone…)
-   - Un « code de synchronisation » secret remplace le compte : ni e-mail, ni mot de passe.
-   - La progression est CHIFFRÉE sur l'appareil avant l'envoi (la clé vient du code) : le serveur ne peut pas la lire.
+   Scoop — Comptes : chacun retrouve sa progression sur tous ses appareils
+   - Pseudo + mot de passe, sans e-mail. Le mot de passe ne quitte JAMAIS l'appareil : on en tire une clé secrète
+     (PBKDF2) qui désigne et chiffre la progression. Le serveur ne peut ni la lire ni retrouver un mot de passe
+     (donc pas de « mot de passe oublié » : la progression reste sur les appareils connectés).
    - Fusion à trois (dernière version commune, cet appareil, le serveur) : ce qui est fait de chaque côté s'additionne.
    - Serveur : Supabase (data/sync-config.js + scripts/sync.sql). Sans configuration, rien ne s'affiche.
    Les réglages propres à un appareil (thème, son, mode éco, rappels, statistiques) et la clé d'IA ne sont jamais envoyés.
@@ -11,15 +12,18 @@
   const { $, esc } = ctx;
   const CFG = () => window.SCOOP_SYNC || {};
   const ready = () => !!(CFG().url && CFG().key && window.crypto && crypto.subtle);
-  const CODE_KEY = 'scoop.sync.code', BASE_KEY = 'scoop.sync.base', AT_KEY = 'scoop.sync.at', DRAFT = 'scoop.draft.';
+  const CODE_KEY = 'scoop.sync.code', USER_KEY = 'scoop.sync.user', BASE_KEY = 'scoop.sync.base', AT_KEY = 'scoop.sync.at', DRAFT = 'scoop.draft.';
   const get = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
   const set = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) { /* stockage plein ou bloqué */ } };
 
-  // ---------- code ----------
-  const ABC = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';   // 32 signes sans I, O, 0, 1 : 20 signes = 100 bits
-  const newCode = () => [...crypto.getRandomValues(new Uint8Array(20))].map(b => ABC[b & 31]).join('');
-  const cleanCode = s => { const c = String(s || '').toUpperCase().replace(/[^A-Z0-9]/g, ''); return c.length === 20 && [...c].every(x => ABC.includes(x)) ? c : ''; };
-  const pretty = c => c.match(/.{1,5}/g).join('-');
+  // ---------- identifiants ----------
+  const PSEUDO_RX = /^[a-z0-9._-]{3,24}$/;
+  const cleanPseudo = s => String(s || '').trim().toLowerCase();
+  async function secretOf(pseudo, password) {   // lent exprès : deviner un mot de passe coûte cher
+    const k = await crypto.subtle.importKey('raw', new TextEncoder().encode(password.normalize('NFC')), 'PBKDF2', false, ['deriveBits']);
+    const bits = await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: new TextEncoder().encode('scoop:' + pseudo), iterations: 600000 }, k, 256);
+    return [...new Uint8Array(bits)].map(b => b.toString(16).padStart(2, '0')).join('');
+  }
 
   // ---------- chiffrement ----------
   const enc = new TextEncoder(), dec = new TextDecoder();
@@ -163,63 +167,83 @@
   document.addEventListener('visibilitychange', () => { if (get(CODE_KEY)) sync(); });   // en quittant comme en revenant
   window.addEventListener('online', () => sync());
   // « Réinitialiser » n'efface que cet appareil : on le détache pour ne pas vider la copie des autres
-  window.addEventListener('scoop:reset', () => { set(CODE_KEY, null); set(BASE_KEY, null); set(AT_KEY, null); });
+  const forget = () => [CODE_KEY, USER_KEY, BASE_KEY, AT_KEY].forEach(k => set(k, null));
+  window.addEventListener('scoop:reset', forget);
   window.addEventListener('scoop:import', () => set(BASE_KEY, null));
   ctx.onReady(() => { sync(); });
 
-  async function link(code) {   // rejoindre une progression existante avec son code
-    if (!await pull(code)) throw new Error('Code inconnu : vérifie-le sur ton autre appareil.');
-    set(CODE_KEY, code); set(BASE_KEY, null);
+  // ---------- compte ----------
+  async function register(pseudo, password) {
+    const secret = await secretOf(pseudo, password), doc = localDoc();   // la progression de cet appareil devient celle du compte
+    const res = await rpc('scoop_register', { p_pseudo: pseudo, p_id: await rowId(secret), p_data: await seal(secret, doc) });
+    if (res !== 'ok') throw new Error('Ce pseudo est déjà pris : choisis-en un autre, ou connecte-toi.');
+    set(CODE_KEY, secret); set(USER_KEY, pseudo); set(BASE_KEY, JSON.stringify(doc)); set(AT_KEY, String(Date.now()));
+  }
+  async function login(pseudo, password) {
+    const secret = await secretOf(pseudo, password);
+    if (!await pull(secret)) throw new Error('Pseudo ou mot de passe incorrect.');
+    set(CODE_KEY, secret); set(USER_KEY, pseudo); set(BASE_KEY, null);
     await sync();
     if (lastError) throw new Error(lastError);
   }
+  // se déconnecter vide l'appareil : la personne suivante ne récupère pas la progression d'une autre
+  async function logout() {
+    await sync();
+    const saved = !lastError && navigator.onLine && !changed();
+    const msg = saved ? 'Te déconnecter ? Ta progression est enregistrée dans ton compte ; elle sera retirée de cet appareil.'
+      : '⚠️ Les derniers changements ne sont PAS encore enregistrés dans ton compte. Te déconnecter quand même et les perdre ?';
+    if (!confirm(msg)) return;
+    forget();
+    try { ['scoop.v1', 'scoop.ai', ...Object.keys(localStorage).filter(k => k.startsWith(DRAFT))].forEach(k => localStorage.removeItem(k)); } catch (e) { /* ignore */ }
+    location.hash = '#/profile'; location.reload();
+  }
 
   // ---------- écran (Profil) ----------
+  let mode = 'register';
   function inner() {
-    const code = get(CODE_KEY), at = +get(AT_KEY);
-    if (!code) return `<p class="muted" style="font-size:14px;margin-bottom:12px">Retrouve la même progression sur ton ordinateur et ton téléphone. Pas d'e-mail ni de mot de passe : un code secret, et tes données sont chiffrées.</p>
-      <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn small blue" data-sync="on">Activer sur cet appareil</button></div>
-      <p class="muted" style="font-size:14px;margin:14px 0 6px">Déjà activée ailleurs ? Colle le code de l'autre appareil :</p>
-      <div class="form-row"><input data-sync-code placeholder="XXXXX-XXXXX-XXXXX-XXXXX" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Code de synchronisation"><button class="btn small ghost" data-sync="join">Relier</button></div>`;
-    return `<p style="font-size:14px;margin-bottom:6px">✅ Synchronisation active${at ? ` · dernière à ${new Date(at).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })}` : ''}</p>
-      <p class="muted" style="font-size:14px">Ton code (garde-le en lieu sûr : qui l'a peut lire et modifier ta progression) :</p>
-      <p class="sync-code">${esc(pretty(code))}</p>
-      <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn small blue" data-sync="copy">Copier le lien pour l'autre appareil</button><button class="btn small ghost" data-sync="now">Synchroniser maintenant</button><button class="btn small danger" data-sync="off">Arrêter sur cet appareil</button></div>`;
+    const user = get(USER_KEY), at = +get(AT_KEY);
+    if (user && get(CODE_KEY)) return `<p style="font-size:15px;margin-bottom:6px">👤 Connecté·e : <b>${esc(user)}</b></p>
+      <p class="muted" style="font-size:14px;margin-bottom:12px">Ta progression te suit sur tous les appareils où tu te connectes${at ? ` · enregistrée à ${new Date(at).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })}` : ''}.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn small blue" data-sync="now">Synchroniser maintenant</button><button class="btn small ghost" data-sync="out">Se déconnecter</button></div>`;
+    const reg = mode === 'register';
+    return `<div class="acc-tabs"><button class="btn small ${reg ? 'blue' : 'ghost'}" data-sync="tab-register">Créer un compte</button><button class="btn small ${reg ? 'ghost' : 'blue'}" data-sync="tab-login">Se connecter</button></div>
+      <form class="acc-form" data-account>
+        <label>Pseudo<input name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="24" required placeholder="3 à 24 lettres ou chiffres"></label>
+        <label>Mot de passe<input name="password" type="password" autocomplete="${reg ? 'new-password' : 'current-password'}" required placeholder="${reg ? '8 caractères au moins' : ''}"></label>
+        ${reg ? '<label>Mot de passe, encore une fois<input name="confirm" type="password" autocomplete="new-password" required></label>' : ''}
+        <button class="btn primary" type="submit">${reg ? 'Créer mon compte' : 'Me connecter'}</button>
+      </form>
+      ${reg ? '<p class="muted" style="font-size:13px;margin-top:10px">Pas d\'e-mail demandé, et ta progression est chiffrée. En contrepartie, un mot de passe oublié ne peut pas être récupéré : note-le.</p>' : ''}`;
   }
   function paint(msg) {
     const el = $('#sync-box'); if (!el) return;
-    if (document.activeElement && el.contains(document.activeElement) && document.activeElement.tagName === 'INPUT') return;
-    el.innerHTML = inner() + `<p class="muted" style="font-size:13px;margin-top:10px" role="status">${esc(msg || lastError)}</p>`;
+    if (msg === undefined && el.contains(document.activeElement) && document.activeElement.tagName === 'INPUT') return;
+    el.innerHTML = inner() + `<p class="muted acc-msg" style="font-size:14px;margin-top:10px" role="status">${esc(msg || lastError)}</p>`;
   }
-  const block = () => ready() ? `<h2 class="section-title" style="font-size:22px">📱💻 Synchroniser mes appareils</h2><div class="card" id="sync-box">${inner()}</div>` : '';
-  ctx.addProfileTop(block);
+  const say = m => { const s = $('#sync-box [role=status]'); if (s) s.textContent = m; };
+  const block = () => ready() ? `<h2 class="section-title" style="font-size:22px">👤 Mon compte</h2><div class="card" id="sync-box">${inner()}<p class="muted acc-msg" role="status"></p></div>` : '';
+  ctx.setAccountBlock(block);
+  ctx.addHomeBlock(() => ready() && !get(USER_KEY) ? '<a class="card dossier-card" href="#/profile"><b>👤 Créer un compte ou se connecter</b><small>Pour retrouver ta progression sur ton téléphone et ton ordinateur</small></a>' : '');
+  document.addEventListener('submit', async e => {
+    const f = e.target.closest && e.target.closest('[data-account]'); if (!f) return;
+    e.preventDefault();
+    const pseudo = cleanPseudo(f.username.value), password = f.password.value, btn = f.querySelector('[type=submit]');
+    if (!PSEUDO_RX.test(pseudo)) return say('Pseudo : 3 à 24 caractères, lettres sans accent, chiffres, point, tiret.');
+    if (mode === 'register' && password.length < 8) return say('Mot de passe : au moins 8 caractères.');
+    if (mode === 'register' && f.confirm.value !== password) return say('Les deux mots de passe ne sont pas identiques.');
+    btn.disabled = true; say('Un instant…');
+    try {
+      await (mode === 'register' ? register : login)(pseudo, password);
+      paint(mode === 'register' ? '✅ Compte créé. Connecte-toi avec le même pseudo sur ton autre appareil.' : '✅ Connecté·e : ta progression est là.');
+      ctx.renderChrome();
+    } catch (err) { btn.disabled = false; say(/^serveur|fetch/i.test(err.message) ? 'Le serveur ne répond pas. Vérifie ta connexion et réessaie.' : err.message); }
+  });
   document.addEventListener('click', async e => {
     const b = e.target.closest && e.target.closest('[data-sync]'); if (!b) return;
     const act = b.dataset.sync;
-    if (act === 'on') { set(CODE_KEY, newCode()); set(BASE_KEY, null); paint('Envoi…'); await sync(); paint(); }
-    else if (act === 'now') { paint('Synchronisation…'); await sync(); paint(); }
-    else if (act === 'off') { if (confirm('Arrêter la synchronisation sur cet appareil ? Ta progression reste ici et sur les autres appareils.')) { set(CODE_KEY, null); set(BASE_KEY, null); set(AT_KEY, null); paint(); } }
-    else if (act === 'copy') {
-      const url = `${location.origin}${location.pathname}#/sync/${get(CODE_KEY)}`;
-      try { await navigator.clipboard.writeText(url); paint('Lien copié : envoie-le-toi, puis ouvre-le sur l\'autre appareil. Ne le partage avec personne.'); } catch (err) { paint('Copie impossible : recopie le code à la main.'); }
-    } else if (act === 'join') {
-      const code = cleanCode($('[data-sync-code]').value);
-      if (!code) { $('#sync-box [role=status]').textContent = 'Ce code est incomplet : 20 lettres et chiffres.'; return; }
-      b.disabled = true; b.blur();
-      try { await link(code); paint('Appareils reliés : ta progression est réunie.'); ctx.renderChrome(); } catch (err) { b.disabled = false; $('#sync-box [role=status]').textContent = err.message; }
-    }
+    if (act === 'tab-register' || act === 'tab-login') { mode = act.slice(4); paint(''); }
+    else if (act === 'now') { say('Synchronisation…'); await sync(); paint(''); }
+    else if (act === 'out') await logout();
   });
-  // lien « #/sync/CODE » ouvert sur le second appareil
-  ctx.addRoute('sync', async arg => {
-    const code = cleanCode(arg);
-    history.replaceState(null, '', '#/sync');   // le code ne reste pas dans l'adresse
-    if (!arg) return `<div class="empty"><p><a class="btn primary" href="#/profile">Voir la synchronisation</a></p></div>`;
-    let msg = 'Ce lien de synchronisation n\'est pas valide.';
-    if (code && ready() && confirm('Relier cet appareil à ta progression Scoop ? Les deux seront réunies.')) {
-      try { await link(code); msg = '✅ Appareils reliés : ta progression est réunie.'; } catch (err) { msg = err.message; }
-    } else if (code) msg = 'Appareil non relié.';
-    ctx.renderChrome();
-    return `<div class="empty"><div class="big">📱💻</div><h2>${esc(msg)}</h2><p style="margin-top:16px"><a class="btn primary" href="#/home">Continuer</a> <a class="btn ghost" href="#/profile">Voir la synchronisation</a></p></div>`;
-  });
-  window.__scoopSync = { merge, sync, link };   // pour les tests
+  window.__scoopSync = { merge, sync, register, login };   // pour les tests
 });

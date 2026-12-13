@@ -1081,6 +1081,7 @@
       <h1 style="font-size:34px;margin:8px 0 4px">${esc(S.settings.name || 'Futur·e journaliste')}</h1>
       <p class="muted">${esc(lv.name)} · niveau ${lv.n} · ${S.xp} XP</p>
       <p style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap"><a class="btn small ghost" href="#/archive">❤️ Mes coups de cœur${S.saved.length ? ` (${S.saved.length})` : ''}</a><a class="btn small ghost" href="#/learn/prepa">🎯 Ma prépa</a></p>
+      ${EXT.account ? EXT.account() : ''}
 
       <div class="grid2" style="margin-top:20px">
         <div class="card"><div class="big-num">🔥 ${streakNow()}</div><div class="muted" style="font-size:13px">jours d'affilée (record : ${S.best})</div></div>
@@ -2564,6 +2565,7 @@
     addHomeBlock(fn) { EXT.home.push(fn); },        // bloc HTML ajouté sur l'accueil
     addActuBlock(fn) { EXT.actu.push(fn); },        // bloc HTML ajouté en haut de l'Actu (sous le sommaire)
     addProfileTop(fn) { EXT.profileTop.push(fn); }, // bloc HTML en haut du Profil (avant les réglages)
+    setAccountBlock(fn) { EXT.account = fn; },     // carte du compte, tout en haut du Profil
     onAnswer(fn) { EXT.onAnswer.push(fn); },
     setGlossLinker(fn) { EXT.gloss = fn; },
     setStoryBar(fn) { EXT.storyBar = fn; },         // ligne « me tester » affichée sous chaque info
