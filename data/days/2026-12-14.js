@@ -327,6 +327,60 @@ window.SCOOP_DAYS['2026-12-14'] = {
           "url": "https://www.ouest-france.fr/monde/iran/cyberattaques-contre-des-refrigerateurs-lue-impose-des-sanctions-a-liran-42b851f8-f7b6-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Cyberattaques contre des réfrigérateurs : l’UE impose des sanctions à l’Iran', extrait: 'L’Union européenne a imposé, lundi 14 décembre, avoir imposé des sanctions à trois individus et une entité en Iran, après une vague de cyberattaques ayant visé des systèmes de réfrigération, notamment en France.' }
       ]
     }
+    ,{
+      "tag": "Économie",
+      "title": "La BCE dévoile les futurs billets en euros : des fleuves et des oiseaux",
+      "sujet": "Un changement de graphisme de la monnaie unique après consultation des Européens",
+      "text": "La **Banque centrale européenne** a dévoilé lundi 14 décembre le thème des futurs **billets en euros** : des **fleuves et des oiseaux**, qui rompent avec plus de vingt ans de tradition graphique de la monnaie unique. Le thème l'a emporté « clairement » lors d'une **consultation** à laquelle plus de **10 millions d'Européens** ont participé cet été. Les nouvelles coupures doivent arriver dans les portefeuilles autour de **2030**.",
+      "why": "Une institution européenne qui consulte les citoyens sur un symbole commun : on retient l'auteur de l'annonce (la BCE), le thème choisi et le calendrier.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/votre-argent/des-oiseaux-des-fleuves-et-des-institutions-europeennes-decouvrez-les-futurs-billets-en-euros-qui-seront-mis-en-circulation-au-debut-des-annees-2030_8329029.html#xtor=RSS-3-[lestitres]", titre: 'Des oiseaux, des fleuves et des institutions européennes... Découvrez les futurs billets en euros qui seront mis en circulation au début des années 2030', extrait: 'Ces nouvelles coupures ont été choisies par la Banque centrale européenne au terme notamment d\'une consultation à laquelle plus de 10 millions d\'Européens ont participé cet été.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/des-fleuves-et-des-oiseaux-decouvrez-les-visages-des-prochains-billets-en-euros-devoiles-ce-lundi-par-la-bce-20261214", titre: '«Des fleuves et des oiseaux» : découvrez les prochains billets en euros, dévoilés ce lundi par la BCE', extrait: 'Après une consultation durant laquelle des millions d’Européens se sont exprimés, c’est finalement le thème des fleuves et des oiseaux qui l’a emporté «clairement», en recevant «le plus de retours positifs», de loin, a salué la patronne de ...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/economie/illustres-par-des-personnalites-ou-par-des-paysages-les-futurs-billets-en-euros-ce-lundi-par-la-banque-centrale-europeenne-20261214_M5YQKOBAZBET3NOKN7TO6OD6LU/", titre: 'Oiseaux et institutions : les nouveaux billets en euros ont été révélés par la BCE', extrait: 'Rendus publics ce 14 décembre, les futurs billets sont censés être plus proches des Européens, plus difficiles à contrefaire et fabriqués avec des matériaux plus durables. Arrivée dans les portefeuilles autour de 2030.' }
+      ]
+    }
+    ,{
+      "tag": "Médias",
+      "title": "CNews écope de 650 000 euros d'amendes de l'Arcom",
+      "sujet": "Une sanction record du régulateur de l'audiovisuel contre une chaîne d'information",
+      "text": "L'**Arcom**, le régulateur de l'audiovisuel, a publié lundi 14 décembre trois décisions contre **CNews** : **deux amendes** d'un total de **650 000 euros** et l'obligation de **lire un communiqué à l'antenne** faisant état de ses manquements. La chaîne est sanctionnée pour son traitement de l'information et pour avoir failli à son obligation de **maîtrise de l'antenne**, après plusieurs séquences en 2025 et 2026.",
+      "why": "L'Arcom contrôle le pluralisme et la maîtrise de l'antenne des chaînes : on retient qui sanctionne, le montant total et la sanction complémentaire (le communiqué).",
+      "sources": [
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/medias/gaza-saint-denis-ukraine-cnews-ecope-de-plusieurs-sanctions-de-l-arcom-20261214", titre: 'Gaza, Saint-Denis, Ukraine… CNews écope de deux amendes records d’un montant total de 650 000 euros', extrait: 'La chaîne est sanctionnée pour son traitement de l’information et pour avoir failli à son obligation de maîtrise de l’antenne. Elle devra aussi lire à l’antenne un communiqué faisant état de ses manquements. La chaîne a annoncé immédiatemen...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/economie/medias/bagayoko-fedorova-gaza-larcom-inflige-a-cnews-trois-sanctions-pour-650-000-euros-damendes-cumulees-20261214_KABDF44ZMFGGVJBUF47N373DW4/", titre: 'Bagayoko, Fedorova, Gaza : l’Arcom inflige à CNews trois sanctions pour 650 000 euros d’amendes cumulées', extrait: 'Le régulateur de l’audiovisuel a publié ce lundi 14 décembre trois décisions concernant la chaîne de Vincent Bolloré, imposant deux sanctions pécuniaires et la lecture d’un communiqué à l’antenne.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/arts-stars/medias/4270013-20261214-cnews-total-650-000-euros-arcom-inflige-deux-amendes-records-chaine?at_medium=display&at_campaign=149", titre: 'CNews : Un total de 650.000 euros… L’Arcom inflige deux amendes records à la chaîne', extrait: 'La chaîne devra aussi lire un communiqué à l’antenne, après plusieurs séquences en 2025 et 2026, dont certaines avec la chroniqueuse pro-russe Xenia Fedorova' }
+      ]
+    }
+    ,{
+      "tag": "Politique",
+      "title": "Les Écologistes approuvent l'accord avec LFI et soutiennent Mélenchon pour 2027",
+      "sujet": "Une alliance de gauche scellée par un vote des militants avant la présidentielle",
+      "text": "Les militants des **Écologistes** ont approuvé dimanche 13 décembre, par un **large vote**, l'accord d'alliance avec **La France insoumise** en vue de la **présidentielle de 2027** et soutiennent **Jean-Luc Mélenchon**. Lundi, la patronne des Écologistes, **Marine Tondelier**, a estimé qu'il n'y avait « plus le droit à l'erreur » sur l'**antisémitisme** et attend de lui des « mots forts, justes et sincères ». Mélenchon a répondu que « l'erreur est humaine ».",
+      "why": "Un vote interne engage un parti dans une alliance : on retient qui a voté, ce qui a été approuvé et la condition posée par Marine Tondelier.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/video/20261214-french-greens-back-france-unbowed-m%C3%A9lenchon-for-president", titre: 'French Greens back France Unbowed Mélenchon for president', extrait: 'France\'s Greens on Sunday threw their support behind hard-left presidential candidate Jean-Luc Mélenchon, boosting his chances of reaching the run-off in the 2027 election. Mélenchon and his party swiftly welcomed the announcement. "This de...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/il-ny-a-plus-le-droit-a-lerreur-sur-lantisemitisme-lance-marine-tondelier-a-jean-luc-melenchon-20261214_F4UIVHJ6WVAZLD2JC3Z33KLFDA/", titre: '«Il n’y a plus le droit à l’erreur» sur l’antisémitisme, lance Marine Tondelier à Jean-Luc Mélenchon', extrait: 'Au lendemain du large vote des adhérents du parti écologiste en faveur de l’accord de coalition avec les insoumis, la cheffe des verts a appelé son homologue à avoir des «mots forts, justes et sincères» sur l’antisémitisme. «L’erreur est hu...' },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/frances-greens-back-melenchon-can-they-reshape-the-2027-presidential-race?traffic_source=rss", titre: 'France’s Greens back Mélenchon: Can they reshape the 2027 presidential race?', extrait: 'The Greens\' decision to back Mélenchon is not going to be a game-changer, analysts say.' }
+      ]
+    }
   ],
   "memo": [
     "David Lisnard revendique **15 000 personnes** à l'Eurexpo de Lyon, un chiffre donné par son entourage.",
@@ -1035,11 +1089,122 @@ window.SCOOP_DAYS['2026-12-14'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel thème a été choisi pour les futurs billets en euros ?",
+          "c": [
+            "Des fleuves et des oiseaux",
+            "Des monuments célèbres",
+            "Des personnalités européennes",
+            "Des ponts et des fenêtres"
+          ],
+          "a": 0,
+          "x": "franceinfo, Le Figaro : fleuves et oiseaux.",
+          "qv": [
+            "Que représenteront les prochains billets en euros ?",
+            "Quel thème la BCE retient-elle pour la nouvelle série de billets ?",
+            "Quels motifs ornent les futures coupures de la monnaie unique ?",
+            "Quel thème l'a emporté lors de la consultation sur les billets ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Combien d'Européens ont participé à la consultation sur les nouveaux billets ?",
+          "c": [
+            "Plus de 10 millions",
+            "Environ 100 000",
+            "Plus d'un million",
+            "Moins de 50 000"
+          ],
+          "a": 0,
+          "x": "franceinfo : plus de 10 millions d'Européens.",
+          "qv": [
+            "Quelle est la participation à la consultation de la BCE ?",
+            "Combien de personnes ont donné leur avis sur les billets ?",
+            "Plus de combien d'Européens ont été consultés par la BCE ?",
+            "Quel ordre de grandeur pour la consultation sur les futurs billets ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel montant total d'amendes l'Arcom inflige-t-elle à CNews ?",
+          "c": [
+            "650 000 euros",
+            "65 000 euros",
+            "6,5 millions d'euros",
+            "1 million d'euros"
+          ],
+          "a": 0,
+          "x": "Le Figaro, Libération, 20 Minutes : 650 000 euros.",
+          "qv": [
+            "De combien s'élèvent les deux amendes contre CNews au total ?",
+            "Quelle somme cumulée l'Arcom réclame-t-elle à CNews ?",
+            "Quel est le total des sanctions pécuniaires visant CNews ?",
+            "Combien CNews devra-t-elle payer au total ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "L'Arcom oblige aussi CNews à lire un communiqué à l'antenne.",
+          "a": true,
+          "x": "Le Figaro, 20 Minutes : la chaîne devra lire un communiqué sur ses manquements.",
+          "vv": [
+            {
+              "q": "CNews devra lire à l'antenne un communiqué faisant état de ses manquements.",
+              "a": true,
+              "x": "Le Figaro : lecture d'un communiqué imposée."
+            },
+            {
+              "q": "L'Arcom ne prononce que des amendes contre CNews, sans autre sanction.",
+              "a": false,
+              "x": "Libération : deux sanctions pécuniaires et la lecture d'un communiqué."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Que demande Marine Tondelier à Jean-Luc Mélenchon ?",
+          "c": [
+            "Des mots forts, justes et sincères sur l'antisémitisme",
+            "De se retirer de la présidentielle",
+            "De rompre l'accord avec les Écologistes",
+            "De quitter La France insoumise"
+          ],
+          "a": 0,
+          "x": "Libération : « mots forts, justes et sincères » sur l'antisémitisme.",
+          "qv": [
+            "Sur quel sujet Marine Tondelier met-elle en garde Mélenchon ?",
+            "Quelle exigence la cheffe des Écologistes formule-t-elle lundi ?",
+            "Que réclame la patronne des Verts à Jean-Luc Mélenchon ?",
+            "Quel thème Marine Tondelier évoque-t-elle après le vote des militants ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nL'Arcom a publié lundi 14 décembre trois décisions contre CNews : deux amendes d'un total de 650 000 euros et la lecture d'un communiqué à l'antenne.\n\n**Rédige** un titre de 80 signes maximum.",
+          "max": 80,
+          "model": "L'Arcom inflige 650 000 euros d'amendes à CNews",
+          "crit": [
+            "80 signes maximum",
+            "L'Arcom et CNews figurent",
+            "Le montant de 650 000 euros est cité",
+            "Le titre reste factuel"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
     {"at": "11:00", "stories": [10, 11]},
-    {"at": "14:00", "stories": [12, 13]}
+    {"at": "14:00", "stories": [12, 13]},
+    {"at": "18:00", "stories": [14, 15, 16]}
   ],
   "shorts": [
     {
