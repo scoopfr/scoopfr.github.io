@@ -380,6 +380,69 @@ window.SCOOP_DAYS['2026-12-14'] = {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/14/frances-greens-back-melenchon-can-they-reshape-the-2027-presidential-race?traffic_source=rss", titre: 'France’s Greens back Mélenchon: Can they reshape the 2027 presidential race?', extrait: 'The Greens\' decision to back Mélenchon is not going to be a game-changer, analysts say.' }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Mort du cacique Raoni, grande figure de la défense de l'Amazonie",
+      "sujet": "Une icône mondiale de la lutte contre la déforestation et pour les peuples autochtones disparaît",
+      "text": "Le cacique **Raoni Metuktire**, chef du peuple **Kayapo** et figure mondiale de la défense de l'**Amazonie** et des peuples autochtones, est mort **lundi 14 décembre 2026** à **94 ans**, dans le **Mato Grosso**, au Brésil. Il souffrait d'un **cancer** de l'appareil digestif, selon Le Figaro. Reconnaissable à son grand **plateau labial**, il avait sillonné le monde pour alerter sur la **déforestation** et les menaces pesant sur les terres indigènes. Son petit-fils, **Roiti Metuktire**, a annoncé sa mort.",
+      "why": "Un décès de personnalité se traite en donnant l'identité, l'âge, la cause, le lieu et ce qui a fait sa notoriété : ici le combat pour l'Amazonie.",
+      "sources": [
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261214-br%C3%A9sil-d%C3%A9c%C3%A8s-du-chef-indig%C3%A8ne-raoni-d%C3%A9fenseur-embl%C3%A9matique-de-l-amazonie", titre: 'Brésil: décès du chef indigène Raoni, icône mondiale de la lutte pour la défense de l\'Amazonie', extrait: 'Depuis ses terres du Xingu, en Amazonie brésilienne, le grand cacique Kayapo, devenu une icône mondiale de la lutte pour la défense de l\'Amazonie, s\'est éteint le 14 décembre 2026 à 94 ans. Son petit-fils, Roiti Metuktire, l\'a annoncé à l\'A...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/bresil-deces-du-chef-indigene-raoni-defenseur-emblematique-de-l-amazonie-20261214", titre: 'Brésil : le chef indigène Raoni, défenseur emblématique de l’Amazonie, est mort à 94 ans', extrait: 'Figure mondiale de la défense de l’Amazonie et des peuples autochtones, le chef kayapo souffrait d’un cancer de l’appareil digestif.' },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/14/raoni-figure-de-proue-de-la-lutte-pour-la-preservation-de-l-amazonie-et-de-ses-communautes-indigenes-est-mort_6821618_3382.html", titre: 'Raoni, figure de proue de la lutte pour la préservation de l’Amazonie et de ses communautés indigènes, est mort', extrait: 'Le cacique indigène kayapo Raoni Metuktire, porte-parole des populations natives du Brésil dont le combat l’a amené à côtoyer les plus grands de ce monde, est mort lundi 14 décembre dans le Mato Grosso.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/ameriques/amazonie/le-cacique-raoni-celebre-defenseur-de-l-amazonie-et-des-peuples-autochtones-est-mort-a-l-age-de-94-ans_8062043.html", titre: 'Le cacique Raoni, célèbre défenseur de l\'Amazonie et des peuples autochtones, est mort à l\'âge de 94 ans', extrait: 'Reconnaissable à son grand plateau labial, le chef du peuple Kayapo a consacré sa vie à sensibiliser le monde à la déforestation et aux menaces qui pèsent sur les terres et les peuples indigènes.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "G20 de Miami : Poutine s'exprime en visio, les Européens lui demandent de cesser la guerre",
+      "sujet": "La guerre en Ukraine et les sanctions dominent les échanges de la première journée",
+      "text": "À l'ouverture du **G20** de Miami, lundi 14 décembre, **Vladimir Poutine** s'est exprimé en **visioconférence**, tandis que **Sergueï Lavrov** représentait la Russie. Il a refusé de qualifier l'offensive russe en Ukraine d'**invasion** et a dénoncé les **sanctions**. **Emmanuel Macron** l'a appelé à « mettre fin à la guerre » s'il veut la levée des sanctions, **Giorgia Meloni** à « venir enfin à la table des négociations » et **Ursula von der Leyen** a dénoncé un membre du G20 qui « fait obstacle à la paix ». **Volodymyr Zelensky** n'avait pas été invité.",
+      "why": "Un sommet se couvre par les prises de parole : on retient qui a dit quoi, et la place de l'Ukraine, absente de la table.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/14/en-direct-guerre-en-ukraine-giorgia-meloni-appelle-vladimir-poutine-a-venir-enfin-a-la-table-des-negociations_6821338_3210.html", titre: 'EN DIRECT, guerre en Ukraine : Giorgia Meloni appelle Vladimir Poutine à « venir enfin à la table des négociations »', extrait: 'La guerre en Ukraine est au centre des attentions, lundi, à l’ouverture du sommet du G20 à Miami. Si Volodymyr Zelensky n’a pas été invité, Vladimir Poutine s’est exprimé en visioconférence et est représenté par Sergueï Lavrov.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/g20/direct-sommet-du-g20-en-floride-la-russie-et-l-ukraine-veulent-parvenir-a-un-accord-declare-donald-trump_8329059.html", titre: 'Sommet du G20 en Floride : Emmanuel Macron appelle Vladimir Poutine à mettre fin à la guerre en Ukraine s\'il veut la levée des sanctions contre son pays', extrait: 'Le président de la République s\'est exprimé lundi lors du premier jour du sommet à Miami, alors que Kiev a dénoncé les "mensonges" du chef d\'Etat russe après son discours très commenté en visioconférence.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261214-direct-sommet-du-g20-aux-%C3%A9tats-unis-donald-trump-re%C3%A7oit-en-floride-les-dirigeants-mondiaux-sur-fond-de-multiples-tensions", titre: 'DIRECT - Sommet du G20: les dirigeants européens exhortent Vladimir Poutine à mettre fin à la guerre en Ukraine', extrait: 'Le président étatsunien Donald Trump accueille, lundi 14 et mardi 15 décembre, le sommet du G20 à Doral, l\'un de ses complexes de golf situé près de Miami. Le sommet suscite des tensions avant même son ouverture, notamment en raison de l\'ab...' },
+        {
+          "name": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/diplomatie-au-g20-les-europeens-laissent-vladimir-poutine-derouler-un-discours-tapageur_295422", titre: 'Au G20, les Européens laissent Vladimir Poutine dérouler un discours tapageur', extrait: 'Prenant la parole en visioconférence à l’occasion de l’ouverture du G20 aux États-Unis, lundi 14 décembre, Vladimir Poutine a refusé de considérer l’offensive russe en Ukraine comme une invasion et a dénoncé les sanctions visant son pays. D...' }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Hommage à Ginette Kolinka : sa famille s'oppose à la présence du RN",
+      "sujet": "La cérémonie nationale aux Invalides, jeudi, est déjà source de polémique",
+      "text": "La famille de **Ginette Kolinka**, rescapée d'**Auschwitz** décédée à **101 ans**, s'oppose à la présence de représentants du **Rassemblement national** à l'**hommage national** présidé par **Emmanuel Macron** jeudi 17 décembre aux **Invalides**. Elle envisage de ne pas s'y rendre si des élus du RN sont présents, mais le parti **maintient sa participation**. Sa belle-fille, Hélène Kolinka, a déclaré que « l'extrême droite, elle ne voulait pas en entendre parler ».",
+      "why": "Une polémique autour d'une cérémonie se raconte avec les deux positions : la demande de la famille et la réponse du parti concerné.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/14/hommage-a-ginette-kolinka-la-famille-s-oppose-a-la-presence-de-representants-du-rassemblement-national_6821612_823448.html", titre: 'Hommage à Ginette Kolinka : la famille s’oppose « à la présence de représentants du Rassemblement national »', extrait: '« Jusqu’à son dernier souffle, elle ne parlait pas politique, mais l’extrême droite, elle ne voulait pas en entendre parler », a déclaré sa belle-fille, Hélène Kolinka, épouse du fils de Ginette Kolinka, Richard Kolinka.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/politique/la-famille-de-ginette-kolinka-s-oppose-a-la-presence-de-representants-du-rn-lors-de-l-hommage-national-preside-par-emmanuel-macron_8329149.html", titre: 'La famille de Ginette Kolinka envisage de ne pas se rendre à l\'hommage national si des représentants du RN sont présents, le parti d\'extrême droite maintient sa participation', extrait: 'La famille de cette rescapée d\'Auschwitz, inlassable passeuse de mémoire de l\'enfer des camps nazis, s\'oppose à la présence d\'élus du Rassemblement national lors de cette cérémonie présidée par Emmanuel Macron, jeudi aux Invalides.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/les-proches-de-ginette-kolinka-sopposent-a-la-venue-du-rn-a-lhommage-national-20261214_HOJDL5QZSJBONAPFJB2M2N6BEQ/", titre: 'Hommage national à Ginette Kolinka : le RN s’impose, les proches de la survivante d’Auschwitz envisagent de ne pas venir', extrait: 'La république française rendra hommage le 17 décembre à cette survivante de la Shoah, qui avait régulièrement témoigné de son rejet de l’extrême droite. Ses représentants n’ont pour le moment pas prévu d’annuler.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/societe/4270054-20261214-hommage-national-ginette-kolinka-famille-oppose-presence-rn-jeudi", titre: 'Hommage national à Ginette Kolinka : Sa famille s’oppose à la présence du RN jeudi', extrait: 'La famille de Ginette Kolinka, rescapée d’Auschwitz et décédée à 101 ans, mercredi dernier, s’oppose à la présence du RN lors de l’hommage national qui lui sera rendu jeudi aux Invalides' }
+      ]
     }
   ],
   "memo": [
@@ -1199,12 +1262,123 @@ window.SCOOP_DAYS['2026-12-14'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "À quel âge le cacique Raoni est-il mort ?",
+          "c": [
+            "94 ans",
+            "84 ans",
+            "101 ans",
+            "79 ans"
+          ],
+          "a": 0,
+          "x": "RFI, Le Figaro : mort à 94 ans.",
+          "qv": [
+            "Quel âge avait Raoni à son décès ?",
+            "Raoni Metuktire est mort à quel âge ?",
+            "Quel âge le chef kayapo avait-il lundi ?",
+            "À combien d'années s'est éteint le cacique ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "De quel peuple Raoni était-il le chef ?",
+          "c": [
+            "Les Kayapo",
+            "Les Yanomami",
+            "Les Guarani",
+            "Les Mapuche"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo : cacique du peuple kayapo.",
+          "qv": [
+            "Quel peuple indigène le cacique Raoni dirigeait-il ?",
+            "Raoni était cacique de quel peuple ?",
+            "À quel peuple appartenait le chef Raoni ?",
+            "Quel peuple amazonien est celui de Raoni ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Qui s'est exprimé en visioconférence à l'ouverture du G20 de Miami ?",
+          "c": [
+            "Vladimir Poutine",
+            "Volodymyr Zelensky",
+            "Xi Jinping",
+            "Sergueï Lavrov"
+          ],
+          "a": 0,
+          "x": "Le Monde, RFI : Poutine en visioconférence, Lavrov sur place.",
+          "qv": [
+            "Quel dirigeant a participé au G20 à distance ?",
+            "Qui a pris la parole en visio lors du G20 ?",
+            "Quel chef d'État s'est adressé au G20 par visioconférence ?",
+            "Quel dirigeant n'était pas présent physiquement au G20 ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Que demande Emmanuel Macron à Vladimir Poutine au G20 ?",
+          "c": [
+            "Mettre fin à la guerre s'il veut la levée des sanctions",
+            "Quitter le G20",
+            "Rencontrer Volodymyr Zelensky à Miami",
+            "Renforcer les sanctions"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo : « mettre fin à la guerre » pour la levée des sanctions.",
+          "qv": [
+            "Quelle condition Macron pose-t-il à la levée des sanctions ?",
+            "Que réclame le président français à Poutine ?",
+            "Que doit faire Poutine selon Macron pour obtenir la levée des sanctions ?",
+            "Quel appel Emmanuel Macron lance-t-il à Poutine ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "La famille de Ginette Kolinka souhaite la présence du RN à l'hommage national.",
+          "a": false,
+          "x": "Le Monde, franceinfo : la famille s'y oppose.",
+          "vv": [
+            {
+              "q": "La famille de Ginette Kolinka s'oppose à la présence du RN à l'hommage national.",
+              "a": true,
+              "x": "Le Monde : opposition de la famille."
+            },
+            {
+              "q": "Le RN renonce à participer à l'hommage national à Ginette Kolinka.",
+              "a": false,
+              "x": "franceinfo : le parti maintient sa participation."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe cacique Raoni Metuktire, chef du peuple kayapo et défenseur de l'Amazonie, est mort lundi 14 décembre à 94 ans dans le Mato Grosso, au Brésil. Il souffrait d'un cancer.\n\n**Rédige** un titre de 80 signes maximum.",
+          "max": 80,
+          "model": "Mort de Raoni, défenseur de l'Amazonie, à 94 ans",
+          "crit": [
+            "80 signes maximum",
+            "Raoni figure dans le titre",
+            "L'âge ou la date du décès est cité",
+            "Le titre reste factuel"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
     {"at": "11:00", "stories": [10, 11]},
     {"at": "14:00", "stories": [12, 13]},
-    {"at": "18:00", "stories": [14, 15, 16]}
+    {"at": "18:00", "stories": [14, 15, 16]},
+    {"at": "21:00", "stories": [17, 18, 19]}
   ],
   "shorts": [
     {
