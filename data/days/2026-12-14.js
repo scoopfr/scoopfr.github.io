@@ -1,0 +1,752 @@
+/* Scoop — édition du 2026-12-14 (actualité du dimanche 13 décembre 2026) */
+window.SCOOP_DAYS = window.SCOOP_DAYS || {};
+window.SCOOP_DAYS['2026-12-14'] = {
+  "date": "2026-12-14",
+  "title": "Lisnard à Lyon, séisme en Chine, G20 chez Trump, Lecornu face aux censures",
+  "intro": "Un premier grand meeting pour David Lisnard, un séisme meurtrier dans le nord-ouest de la Chine et un G20 organisé chez Donald Trump ouvrent la semaine, tandis que Sébastien Lecornu affronte quatre motions de censure. Voici les infos de la veille à maîtriser.",
+  "word": {
+    "term": "Motion de censure",
+    "def": "La **motion de censure** est le moyen par lequel l'Assemblée nationale peut renverser le gouvernement. Elle doit être adoptée à la majorité absolue des députés. Quand le gouvernement utilise l'**article 49.3**, le texte est considéré comme adopté, sauf si une motion de censure est votée."
+  },
+  "glossary": [
+    {
+      "term": "École hors contrat",
+      "def": "Établissement privé d'enseignement qui n'a pas signé de contrat avec l'État : il ne reçoit pas de financement public, mais reste soumis à des contrôles.",
+      "cat": "Société",
+      "aliases": [
+        "école hors contrat",
+        "hors contrat"
+      ]
+    },
+    {
+      "term": "Marronnier",
+      "def": "Sujet prévisible que les rédactions traitent chaque année à date fixe, comme un anniversaire ou un événement récurrent.",
+      "cat": "Métier",
+      "aliases": [
+        "marronnier",
+        "marronniers"
+      ]
+    },
+    {
+      "term": "Conflits d'intérêts",
+      "def": "Situation dans laquelle une personne qui exerce une responsabilité publique ou une mission a un intérêt privé susceptible d'influencer sa décision.",
+      "cat": "Institutions",
+      "aliases": [
+        "conflit d'intérêts",
+        "conflits d'intérêts"
+      ]
+    }
+  ],
+  "tagColors": {
+    "Politique": "#3A86FF",
+    "Climat": "#2B9348",
+    "Monde": "#0FA3B1",
+    "Économie": "#F4A261",
+    "Médias": "#E63946",
+    "Justice": "#8E44AD",
+    "Europe": "#4361EE",
+    "Société": "#D6336C",
+    "Sciences": "#7B2CBF",
+    "Culture": "#E76F51"
+  },
+  "stories": [
+    {
+      "tag": "Politique",
+      "title": "Lisnard réunit 15 000 personnes à Lyon pour son premier grand meeting",
+      "sujet": "Le premier grand rassemblement de campagne d'un candidat libéral à la présidentielle",
+      "text": "Le candidat de Nouvelle Énergie, **David Lisnard**, maire de Cannes, a tenu dimanche 13 décembre son premier grand meeting de campagne à l'**Eurexpo de Lyon**. Il revendique **15 000 personnes**, un chiffre donné par son entourage. Il y a fustigé la bureaucratie et visé Jean-Luc Mélenchon et l'extrême gauche. Libération le juge toujours flou sur son programme, et Mediapart relève des clins d'œil à l'extrême droite. Lundi, Mélenchon lui a adressé un « 0/20 ».",
+      "why": "Un meeting sert à tester la mobilisation d'un candidat. Le nombre de participants est ici **revendiqué** par son équipe et non vérifié de façon indépendante : il faut toujours en citer l'origine (« selon son entourage »).",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/14/presidentielle-2027-a-lyon-la-vague-david-lisnard-a-deferle-avec-un-discours-de-droite-affirme_6821502_823448.html", titre: 'Présidentielle 2027 : à Lyon, la « vague » David Lisnard a déferlé avec un discours de droite affirmé', extrait: 'Pour son premier grand meeting, le candidat libéral a réuni 15 000 personnes, dimanche, dans la capitale des Gaules. Une démonstration de force. Sur le fond, l’homme de l’automne a déroulé ses classiques, fustigeant la bureaucratie, prônant...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/elections/reportage-on-vient-voir-l-homme-providentiel-au-meeting-de-david-lisnard-a-lyon-l-espoir-retrouve-des-electeurs-de-droite_8327466.html#xtor=RSS-3-[lestitres]", titre: '"On vient voir l\'homme providentiel" : au meeting de David Lisnard à Lyon, l\'espoir retrouvé des électeurs de droite', extrait: 'Le candidat de Nouvelle Energie a tenu un grand meeting de campagne à Lyon. Une démonstration de force avec près de 15 000 spectateurs revendiqués par l\'entourage du maire de Cannes. Franceinfo est allé à la rencontre de ses supporters.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-%C3%A0-lyon-david-lisnard-teste-sa-popularit%C3%A9-et-cible-l-extr%C3%AAme-gauche", titre: 'Présidentielle en France: à Lyon, David Lisnard teste sa popularité et cible Jean-Luc Mélenchon', extrait: 'David Lisnard a organisé à Lyon, dimanche 13 décembre, son premier grand meeting de campagne devant 15 000 personnes. Un rassemblement XXL dont le candidat de la droite libérale a voulu faire un moment fort de sa campagne : le point de dépa...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/a-lyon-lisnard-reussit-sa-demonstration-de-force-et-chasse-a-droite-toute-20261213_NV26K7EDTFACDA3NSTL6ILTPO4/", titre: 'A Lyon, Lisnard réussit sa démonstration de force et chasse à droite toute', extrait: 'Le candidat Nouvelle Energie a réuni 15 000 personnes, selon son équipe, pour son premier meeting de campagne. Toujours flou sur son programme, il a usé son filon de candidat antisystème et livré un bingo de la droite dure, dénonçant «la vi...' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/politique/4269856-20261214-direct-presidentielle-2027-melenchon-adresse-0-20-lisnard?at_medium=display&at_campaign=149", titre: 'EN DIRECT Présidentielle 2027 : Mélenchon adresse un « 0/20 » à Lisnard…', extrait: 'Suivez les informations de la campagne présidentielle 2027 en ce lundi 14 décembre' },
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/politique/131226/au-meeting-de-david-lisnard-les-clins-d-oeil-l-extreme-droite-concurrencent-les-outrances-liberales", titre: 'Au meeting de David Lisnard, les clins d’œil à l’extrême droite concurrencent les outrances libérales', extrait: 'Lors de son rassemblement à Lyon dimanche, le candidat Nouvelle Énergie a vanté le «pays réel», multiplié les poncifs libéraux et contesté l’engagement néonazi de Quentin Deranque, devant près de 15 000 personnes. Au premier rang se trouvai...' }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Budget 2027 : Lecornu face à quatre motions de censure de la gauche",
+      "sujet": "Le chef du gouvernement soumis à plusieurs votes de défiance après le recours à une procédure d'exception",
+      "text": "Lundi 14 décembre, le Premier ministre **Sébastien Lecornu** doit affronter **quatre motions de censure** déposées par la gauche à l'Assemblée nationale. Deux d'entre elles, déposées en réponse à l'utilisation de l'**article 49.3** sur le volet « recettes » du budget de la Sécurité sociale, sont examinées dès 9 heures. Les députés socialistes, menés par **Boris Vallaud**, assument leur texte, même si on leur reproche de donner une occasion au RN, donc à l'extrême droite, de faire chuter le gouvernement.",
+      "why": "Avec l'article 49.3, le gouvernement engage sa responsabilité sur un texte, qui est adopté sans vote sauf si une **motion de censure** est votée. Celle-ci doit réunir la majorité absolue des députés pour renverser le gouvernement : d'où le risque d'une alliance de circonstance entre la gauche et l'extrême droite.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-sebastien-lecornu-doit-affronter-quatre-motions-de-censure-de-la-gauche-lundi_8328189.html#xtor=RSS-3-[lestitres]", titre: 'Budget 2027 : Sébastien Lecornu doit affronter quatre motions de censure de la gauche lundi', extrait: 'Deux motions de la gauche, déposées en réponse à l\'utilisation de l\'article 49.3 sur le volet "recettes" du budget de la Sécurité sociale, seront examinées dès 9 heures à l\'Assemblée nationale.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/budget-2027-accuses-de-fournir-une-arme-au-rn-avec-leur-motion-de-censure-les-deputes-ps-droits-dans-leurs-bottes-20261214_NN26DGMDMNF4JIOBBQI55PKT54/", titre: 'Budget 2027 : accusés de fournir une arme au RN avec leur motion de censure, les députés PS droits dans leurs bottes', extrait: 'Les élus socialistes ont déposé un texte qui sera examiné lundi 14 décembre, après l’utilisation du 49.3. Critiquées pour donner une occasion à l’extrême droite de faire chuter Sébastien Lecornu, les troupes de Boris Vallaud assument.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "G20 : Trump reçoit les grandes puissances dans ses golfs de Floride",
+      "sujet": "Un sommet international organisé dans des propriétés privées de son hôte",
+      "text": "Le **G20** se tient lundi 14 et mardi 15 décembre au golf de **Doral**, près de Miami, en Floride, propriété de **Donald Trump**, qui reçoit aussi ses invités à dîner à **Mar-a-Lago**. Xi Jinping, Lula et Emmanuel Macron sont présents, tandis que **Vladimir Poutine** participera par **visioconférence** et que le président ukrainien **Volodymyr Zelensky** n'a pas été invité. Macron dit avoir insisté auprès de Trump sur le « soutien » à Kiev. Au menu : la guerre en Ukraine, la régulation de l'intelligence artificielle et la trêve commerciale entre la Chine et les États-Unis. Courrier international évoque un « mélange des genres » et des **conflits d'intérêts**.",
+      "why": "Le G20 réunit les vingt plus grandes puissances mondiales, et le pays hôte donne le ton du sommet. The Guardian rappelle que l'ancien Premier ministre canadien Paul Martin, mort à 88 ans, fut le moteur de la création de ce rendez-vous.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/g20/guerre-en-ukraine-regulation-de-l-ia-treve-commerciale-entre-la-chine-et-les-etats-unis-quels-seront-les-sujets-abordes-lors-du-g20-qui-demarre-lundi-en-floride_8327454.html#xtor=RSS-3-[lestitres]", titre: 'Guerre en Ukraine, régulation de l\'IA, trêve commerciale entre la Chine et les Etats-Unis... Quels seront les sujets abordés lors du G20, qui démarre lundi en Floride ?', extrait: 'Le président américain, Donald Trump, accueille cette réunion des vingt plus grandes puissances mondiales dans son golf de Doral, en Floride, pour des discussions sur les grands enjeux du moment, lundi et mardi.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-le-sommet-du-g20-s-ouvre-%C3%A0-miami-sous-haute-s%C3%A9curit%C3%A9-la-maison-blanche-temp%C3%A8re-les-attentes", titre: 'Le sommet du G20 s\'ouvre à Miami sous haute sécurité, la Maison Blanche tempère les attentes', extrait: 'Donald Trump accueille à partir de lundi le sommet du G20, en présence notamment de Xi Jinping, Lula ou encore Emmanuel Macron. Le président russe Vladimir Poutine, lui, participera par visioconférence, tandis que son homologue ukrainien Vo...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/macron-dit-avoir-insiste-aupres-de-trump-sur-le-soutien-a-l-ukraine-a-la-veille-du-g20-20261214", titre: 'Guerre en Ukraine : Emmanuel Macron affirme avoir insisté auprès de Donald Trump sur le «soutien» à Kiev à la veille du G20', extrait: 'Parmi les autres priorités évoquées par le président français figurent «la résorption des déséquilibres macroéconomiques globaux et la régulation de l’intelligence artificielle, dans la continuité de l’agenda» du G7 organisé en juin par la ...' },
+        {
+          "name": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/etats-unis-un-melange-des-genres-donald-trump-accueille-le-g20-sur-son-golf-prive_295221", titre: '“Un mélange des genres” : Donald Trump accueille le G20 sur son golf privé', extrait: 'À l’occasion du sommet du G20, le président américain s’apprête à accueillir des dirigeants du monde entier sur son golf de Doral ainsi qu’à sa résidence de Mar-a-Lago, en Floride. Certains y voient des conflits d’intérêts. D’autres avant t...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261214-sommet-du-g20-aux-%C3%A9tats-unis-donald-trump-accueille-chez-lui-les-grandes-puissances-et-leur-impose-ses-r%C3%A8gles", titre: 'Sommet du G20 aux États-Unis: Donald Trump accueille chez lui les grandes puissances et leur impose ses règles', extrait: 'Donald Trump accueille, lundi 14 et mardi 15 décembre, les représentants des principales puissances mondiales pour un sommet du G20 à Doral, l\'un de ses golfs situé près de Miami. Tous seront également conviés à un dîner dans sa résidence d...' },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88", titre: 'Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88', extrait: 'Martin was driving force behind creation of international leaders’ summit and Canada’s Liberal prime minister from 2003-06 The former Canadian prime minister Paul Martin, one of the key figures in the creation of the G20, has died at the ag...' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Un séisme de magnitude 5,8 fait au moins 61 morts dans le nord-ouest de la Chine",
+      "sujet": "Une catastrophe naturelle meurtrière dans une province chinoise en plein hiver",
+      "text": "Un séisme de magnitude 5,8 a frappé tôt lundi 14 décembre la province du **Gansu**, dans le nord-ouest de la Chine. Selon un bilan provisoire des médias d'État, il a fait au moins **61 morts** et une centaine de blessés. La **neige** et le **froid** compliquent les secours, et une quarantaine de personnes seraient prisonnières des décombres. Le président **Xi Jinping**, aux États-Unis pour le G20, a ordonné que « tout soit mis en œuvre » pour secourir les victimes. The Guardian avance une magnitude de 5,4 : les médias divergent sur ce point.",
+      "why": "Un **bilan provisoire** évolue dans les heures qui suivent : Al Jazeera annonçait d'abord 39 morts, avant que le chiffre atteigne 61. Le réflexe journalistique est de dater le bilan, d'en citer la source (ici les médias d'État) et de signaler les divergences entre rédactions.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/14/un-seisme-de-magnitude-5-8-fait-au-moins-39-morts-dans-le-nord-ouest-de-la-chine_6821500_3210.html", titre: 'Un séisme de magnitude 5,8 fait 61 morts et une centaine de blessés dans le nord-ouest de la Chine', extrait: 'Le tremblement de terre, qui s’est produit dans la province du Gansu, tôt lundi, a aussi fait une centaine de blessés. Le président Xi Jinping a donné l’ordre que « tout soit mis en œuvre » pour porter secours aux personnes affectées par la...' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261214-chine-seisme-tremblement-de-terre-5-8-morts-blesses-gansu", titre: 'Un séisme de 5,8 fait des dizaines de morts dans le nord-ouest de la Chine', extrait: 'Un tremblement de terre est survenu lundi à l\'aube dans le nord-ouest de la Chine, faisant au moins 61 morts et des dizaines de blessés. Le président Xi Jinping, actuellement aux États-Unis pour le G20, a ordonné que "tout soit mis en œuvre...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/chine-un-seisme-fait-61-morts-dans-le-nord-ouest-du-pays-les-secours-compliques-par-la-neige-et-le-froid-20261214", titre: 'Chine : un séisme fait 61 morts dans le nord-ouest du pays, les secours compliqués par la neige et le froid', extrait: 'Les autorités sanitaires ont dépêché en urgence des centaines de secouristes, assistés par 26 chiens, ont dit les médias d’État. Elles ont réquisitionné des spécialistes en soins intensifs, médecine d’urgence et neurochirurgie.' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/14/chine-au-moins-61-morts-dans-un-seisme-de-magnitude-58-au-gansu-dans-le-nord-ouest-du-pays", titre: 'Chine : au moins 61 morts dans un séisme de magnitude 5,8 au Gansu, dans le nord-ouest du pays', extrait: 'Les responsables locaux avertissent que de fortes répliques pourraient se poursuivre dans les heures à venir et appellent les habitants des zones touchées à faire preuve de prudence et à suivre les consignes officielles.' },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2307191/seisme-morts-chine-gansu", titre: 'Un séisme fait au moins 61 morts dans le nord-ouest de la Chine', extrait: 'Une quarantaine de personnes sont prisonnières des décombres dans le Gansu.' },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures", titre: 'China earthquake death toll rises to 61 as rescuers race to find survivors in sub-zero temperatures', extrait: 'The 5.4 magnitude quake in Gansu province also injured about 90 people, with dozens reportedly still trapped The death toll from an earthquake that struck north-west China early on Monday has risen to 61 with about 90 people injured, state ...' },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss", titre: 'Earthquake in northwest China kills at least 39', extrait: 'The quake in Gansu kills 37 in the province and two more in the neighbouring region of Ningxia, state media report.' }
+      ]
+    },
+    {
+      "tag": "Europe",
+      "title": "Serbie : l'explosion d'une usine d'explosifs fait 14 morts à Barič",
+      "sujet": "Une catastrophe industrielle dans un village proche de la capitale",
+      "text": "Dans la nuit du 11 au 12 décembre, une série d'explosions a détruit une grande partie du village de **Barič**, près de **Belgrade**, aux abords d'une usine fabriquant des explosifs à usage militaire et civil. Le dernier bilan est de **14 morts** et de plus de 1 700 blessés selon la BBC, avec des milliers de personnes déplacées. Le pays est en **deuil national** pendant trois jours. L'enquête officielle évoque trois pistes : une panne technique, une erreur humaine ou un sabotage.",
+      "why": "Il faut distinguer ce qui est établi (le lieu, le bilan) de ce qui reste une hypothèse (la cause) : les autorités mettent en garde contre les spéculations. Mediapart rappelle le poids de l'industrie d'armement en Serbie.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-14-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html", titre: 'Explosion dans une usine en Serbie : le bilan passe à 14 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil national', extrait: 'L’usine est spécialisée dans la fabrication d’explosifs à usages militaire et civil. Il est impossible à ce stade « de dire avec certitude s’il s’agit d’un acte de sabotage, d’un accident isolé ou encore d’une erreur humaine », selon les au...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/europe/en-serbie-la-stupeur-apres-lexplosion-devastatrice-dune-usine-de-munitions-que-fait-cet-endroit-au-milieu-dune-zone-industrielle-20261213_ENKARLGSZRFYNOI255HHJBQ77A/", titre: 'En Serbie, la stupeur après l’explosion dévastatrice d’une usine : «Cette nuit-là fait remonter des souvenirs enfouis»', extrait: 'La catastrophe, qui s’est déroulée dans la nuit du vendredi 11 au samedi 12 décembre, a détruit une large partie du village de Baric, proche de Belgrade. Les habitants, qui ont parfois connu la guerre, commencent à revenir et s’interrogent ...' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss", titre: 'Serbia explosion death toll rises to 14 as thousands still displaced', extrait: 'The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/13/serbie-a-baric-les-habitants-face-a-un-paysage-de-desolation", titre: 'Serbie : à Barič, les habitants face à un paysage de désolation', extrait: 'Au lendemain des explosions meurtrières dans une usine d\'explosifs en Serbie, les habitants de Barič font le bilan des dégâts. Alors que des milliers de personnes ont été évacuées, les autorités s\'organisent pour reloger les familles sinist...' },
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/international/131226/en-serbie-la-catastrophe-de-baric-rappelle-l-emprise-de-la-production-d-armes-sur-le-pays", titre: 'En Serbie, la catastrophe de Barič rappelle l’emprise de la production d’armes sur le pays', extrait: 'La grave série d’explosions dans une usine d’armement au sud de Belgrade dans la nuit du 11 au 12 décembre jette une lumière crue sur l’importance de cette industrie dans le pays. Des armes serbes se retrouvent régulièrement entre les mains...' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Israël : l'UE se dit « prête à relancer » ses relations avec le gouvernement Eisenkot",
+      "sujet": "Un responsable européen tend la main à un nouveau chef de gouvernement",
+      "text": "La présidente de la Commission européenne, **Ursula von der Leyen**, s'est entretenue dimanche avec le nouveau Premier ministre israélien, **Gadi Eisenkot**. Elle affirme que l'Union européenne est « prête à relancer » ses relations avec Israël. Selon le New York Times, Eisenkot s'est mis au travail en promettant de réparer les divisions internes du pays, alors que des milliers de personnes ont manifesté durant la nuit contre son gouvernement.",
+      "why": "La **Commission européenne** est l'exécutif de l'Union : elle propose les textes et porte la voix de l'UE dans ses relations extérieures. Un changement de gouvernement chez un partenaire est l'occasion de rouvrir le dialogue.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-est-prete-a-relancer-les-relations-avec-israel-apres-l-arrivee-au-pouvoir-de-gadi-einsekot-affirme-ursula-von-der-leyen_8327928.html#xtor=RSS-3-[lestitres]", titre: 'L\'Union européenne est "prête à relancer" les relations avec Israël après l\'arrivée au pouvoir de Gadi Eisenkot, affirme Ursula von der Leyen', extrait: 'La présidente de la Commission européenne s\'est entretenue dimanche avec le nouveau Premier ministre israélien.' },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html", titre: 'Eisenkot Gets to Work in Israel Even as Protests Erupt', extrait: 'The new prime minister has vowed to repair the country’s internal divisions, but thousands turned out overnight to denounce his government.' }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Affaire de Riaumont : six religieux jugés pour violences sur mineurs",
+      "sujet": "Un procès s'ouvre dans le Nord de la France autour d'un établissement d'enseignement",
+      "text": "Six religieux de la communauté traditionaliste de **Riaumont**, à Liévin (Pas-de-Calais), sont jugés les **14 et 15 décembre** devant le **tribunal correctionnel de Béthune**. Ils sont poursuivis pour des violences sur des pensionnaires mineurs de leur école **hors contrat**, des faits commis de 2007 à 2019 selon Libération. Le Monde évoque « un demi-siècle de violences » sur des enfants « sans recours ».",
+      "why": "Le tribunal correctionnel juge les délits, et les prévenus restent présumés innocents jusqu'à la décision. Une école **hors contrat** n'a pas de contrat avec l'État, ce qui pose la question de son contrôle.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/13/affaire-riaumont-l-ombre-d-un-demi-siecle-de-violences-sur-des-enfants-sans-recours-rejetes-de-tous_6821418_3224.html", titre: 'Affaire de Riaumont : l’ombre d’« un demi-siècle de violences » sur des enfants « sans recours, rejetés de tous »', extrait: 'Six religieux de la communauté traditionaliste qui accueillait des enfants et des adolescents seront jugés les 14 et 15 décembre devant le tribunal correctionnel de Béthune pour des faits de violences sur les pensionnaires mineurs.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/police-justice/dans-le-pas-de-calais-six-moines-de-la-communaute-traditionaliste-de-riaumont-en-proces-pour-violences-sur-mineurs-20261214_LKZSDQKS7FCS7I26FLOUR5J65I/", titre: 'Dans le Pas-de-Calais, six moines de la communauté traditionaliste de Riaumont en procès pour violences sur mineurs', extrait: 'Les religieux de cette communauté intégriste de Liévin sont jugés au tribunal de Béthune, ces lundi 14 et mardi 15 décembre, pour des maltraitances commises de 2007 à 2019 sur des élèves de leur école hors contrat.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Un an après Bondi Beach, l'Australie promet d'« éradiquer » l'antisémitisme",
+      "sujet": "Un pays commémore une attaque meurtrière survenue il y a un an",
+      "text": "Un an après l'attaque contre une célébration de **Hanoukka** à **Bondi Beach**, à Sydney, qui a fait **16 morts**, l'Australie rend hommage aux victimes, drapeaux en berne. Le Premier ministre par intérim a déclaré que le pays devait « éradiquer » (« stamp out ») l'antisémitisme. La BBC et le New York Times décrivent une Australie encore divisée, qui peine à retrouver l'unité espérée. Le New York Times raconte aussi l'année de Chaya Dadon, 15 ans, qui avait couru secourir de jeunes enfants.",
+      "why": "Les dates anniversaires sont des **marronniers** : des sujets prévisibles que les rédactions traitent chaque année. Le défi est d'y apporter un angle nouveau, ici le bilan d'une année de convalescence collective.",
+      "sources": [
+        {
+          "name": "France 24 English",
+          "url": "https://www.france24.com/en/asia-pacific/20261213-australia-antisemitism-deadly-bondi-beach-shooting", titre: 'Australia vows to ‘stamp out’ antisemitism a year after deadly Bondi Beach shooting', extrait: 'Australia must “stamp out” antisemitism, the acting prime minister said on Monday, a year after gunmen opened fire at a Hanukkah celebration at Sydney’s Bondi Beach, killing 16 people. Flags flew at half-mast as rescuers gathered there at d...' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss", titre: 'A year on from Bondi shooting, a divided Australia looks for hope', extrait: 'Australia\'s image of itself - a harmonious, safe nation - remains shattered by the tragedy.' },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html", titre: 'A Year After Bondi Massacre, Australia Struggles for Unity', extrait: 'Many had called for the country to emerge more unified after the deadly mass shooting. Those efforts remain very much a work in progress.' }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Nîmes : une marche non autorisée après le meurtre de Valentin",
+      "sujet": "Un rassemblement controversé organisé après la mort d'un jeune homme",
+      "text": "Après la mort de **Valentin**, tué de deux coups de couteau le **6 décembre**, une marche non autorisée, à l'appel de groupes d'ultradroite, a rassemblé dimanche **plusieurs centaines de personnes** à Nîmes (près de 500 selon Mediapart). Elle s'est achevée à l'endroit où le jeune homme est mort. La famille s'y opposait, et la préfecture du Gard a déploré que la marche n'ait pas été déclarée. Mediapart y relève un salut nazi et des slogans xénophobes.",
+      "why": "En France, une manifestation sur la voie publique doit être **déclarée** à l'autorité, la préfecture. Les chiffres de participation varient selon les médias (« plusieurs centaines » ou « près de 500 ») : on les cite avec leur source.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/13/meurtre-de-valentin-a-nimes-une-marche-non-autorisee-a-l-appel-de-plusieurs-groupes-d-ultradroite-rassemble-plusieurs-centaines-de-personnes_6821407_3224.html", titre: 'Meurtre de Valentin à Nîmes : une marche non autorisée, à l’appel de groupes d’ultradroite, rassemble plusieurs centaines de personnes', extrait: 'La marche, à laquelle s’est opposée la famille de Valentin, s’est achevée dimanche en fin d’après-midi à l’endroit où est mort le jeune homme. La marche n’avait pas fait l’objet d’une déclaration, a déploré la préfecture du Gard.' },
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/france/131226/nimes-la-fachosphere-se-reunit-pour-instrumentaliser-le-meurtre-de-valentin", titre: 'À Nîmes, la fachosphère se réunit pour instrumentaliser le meurtre de Valentin', extrait: 'Après la mort de Valentin, tué de deux coups de couteau le 6 décembre dernier, près de 500 personnes se sont rassemblées dans le centre-ville de Nîmes à l’appel de plusieurs groupuscules fascistes. Salut nazi, slogans xénophobes, appels à l...' }
+      ]
+    },
+    {
+      "tag": "Culture",
+      "title": "Miss France 2027 : Shana Mendes, 19 ans, succède à Hinaupoko Devèze",
+      "sujet": "Un concours télévisé annuel désigne sa nouvelle lauréate",
+      "text": "**Shana Mendes**, Miss Nord-Pas-de-Calais, étudiante en langues de 19 ans, a été couronnée samedi 12 décembre Miss France 2027 à l'**Arena Futuroscope**, près de Poitiers, lors de la **97e élection**. Elle a été désignée parmi 31 candidates par un vote combinant jury et téléspectateurs de **TF1**. Elle succède à la Tahitienne Hinaupoko Devèze.",
+      "why": "Un fait culturel de masse : un rendez-vous télévisé annuel de TF1 dont le mode de désignation, un jury associé au vote du public, est à connaître.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/13/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-est-couronnee-a-19-ans_6821335_3246.html", titre: 'Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, est couronnée à 19 ans', extrait: 'L’étudiante en langues, qui a été désignée, samedi à l’Arena Futuroscope de Poitiers, par un vote combinant jury et téléspectateurs de TF1, succède à la Tahitienne Hinaupoko Devèze. Pour la première fois, une candidate mariée et mère de fam...' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/diaporama/diaporama-4269618-miss-france-2027-plus-belles-images-ceremonie-tableaux-dingos?at_medium=display&at_campaign=149", titre: 'Miss France 2027 : Les plus belles images de la cérémonie (et ses tableaux de dingos !)', extrait: 'La 97e élection de Miss France se déroulait ce samedi soir à l’Arena Futuroscope, près de Poitiers. Trente-et-une candidates étaient en lice pour succéder à Hinaupoko Devèze, et le show a été au rendez-vous' }
+      ]
+    }
+  ],
+  "memo": [
+    "David Lisnard revendique **15 000 personnes** à l'Eurexpo de Lyon, un chiffre donné par son entourage.",
+    "Sébastien Lecornu affronte **quatre motions de censure** de la gauche lundi ; deux répondent à l'**article 49.3** sur le budget de la Sécurité sociale.",
+    "Le **G20** se tient les 14 et 15 décembre à Doral (Floride) : Poutine par visioconférence, Zelensky non invité.",
+    "Séisme au Gansu (Chine) : au moins **61 morts**, bilan provisoire, magnitude 5,8 (5,4 selon The Guardian).",
+    "Serbie : l'explosion de l'usine de Barič fait **14 morts** et trois jours de deuil national."
+  ],
+  "lessons": [
+    {
+      "title": "Le quiz de la une",
+      "icon": "☕",
+      "desc": "France",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Dans quelle ville David Lisnard a-t-il tenu son premier grand meeting de campagne ?",
+          "c": [
+            "À Lyon",
+            "À Marseille",
+            "À Paris",
+            "À Bordeaux"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo : le meeting s'est tenu dimanche 13 décembre à l'Eurexpo de Lyon.",
+          "qv": [
+            "Dans quelle ville le maire de Cannes a-t-il réuni 15 000 personnes dimanche ?",
+            "Quelle ville a accueilli le premier grand rassemblement du candidat de Nouvelle Énergie ?",
+            "Le candidat libéral a lancé sa campagne devant ses partisans dans quelle métropole ?",
+            "L'Eurexpo, où s'est tenu le meeting du candidat de Nouvelle Énergie, se trouve dans quelle ville ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi écrit-on que le meeting a réuni 15 000 personnes « selon son entourage » ?",
+          "c": [
+            "Le chiffre est revendiqué par l'équipe du candidat, pas vérifié de façon indépendante",
+            "La préfecture a confirmé ce chiffre",
+            "Aucun autre média n'a couvert le meeting",
+            "C'est la capacité maximale de la salle"
+          ],
+          "a": 0,
+          "x": "Le chiffre vient de l'équipe du candidat : on en cite l'origine au lieu de l'écrire comme un fait établi.",
+          "qv": [
+            "Pourquoi faut-il attribuer le chiffre de 15 000 participants à l'entourage du candidat ?",
+            "Que signifie la précision « selon ses soutiens » devant le chiffre d'affluence du meeting de Lyon ?",
+            "Pourquoi un chiffre d'affluence donné par les organisateurs ne s'écrit-il pas comme un fait établi ?",
+            "Quel réflexe journalistique justifie de citer l'origine d'une affluence annoncée ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "David Lisnard est présenté comme le candidat de Nouvelle Énergie et le maire de Cannes.",
+          "a": true,
+          "x": "Le Monde, franceinfo : c'est ainsi que les médias le présentent.",
+          "vv": [
+            {
+              "q": "Lors de son meeting, le candidat a visé Jean-Luc Mélenchon et l'extrême gauche.",
+              "a": true,
+              "x": "RFI : il cible l'extrême gauche et Jean-Luc Mélenchon."
+            },
+            {
+              "q": "David Lisnard est le maire de Marseille.",
+              "a": false,
+              "x": "Il est le maire de Cannes."
+            },
+            {
+              "q": "Libération juge que le candidat a détaillé précisément son programme à Lyon.",
+              "a": false,
+              "x": "Libération le juge « toujours flou » sur son programme."
+            },
+            {
+              "q": "Jean-Luc Mélenchon a adressé un « 0/20 » à David Lisnard.",
+              "a": true,
+              "x": "20 Minutes, lundi : Mélenchon note le candidat « 0/20 »."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Combien de motions de censure de la gauche Sébastien Lecornu doit-il affronter lundi ?",
+          "a": [
+            "quatre",
+            "4"
+          ],
+          "x": "franceinfo : quatre motions de censure de la gauche sont examinées lundi.",
+          "qv": [
+            "Lundi 14 décembre, combien de motions de censure déposées par la gauche attendent le Premier ministre ?",
+            "Le gouvernement Lecornu fait face à combien de motions de censure venues de la gauche ?",
+            "Combien de textes de censure déposés par la gauche l'Assemblée examine-t-elle lundi ?",
+            "Quel est le nombre de motions que les députés de gauche ont déposées contre le Premier ministre ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi deux des motions de censure ont-elles été déposées ?",
+          "c": [
+            "En réponse à l'utilisation du 49.3 sur le volet « recettes » du budget de la Sécurité sociale",
+            "Pour protester contre une réforme des retraites",
+            "Après le rejet du budget de l'État par le Sénat",
+            "À cause d'un conflit au sein du groupe socialiste"
+          ],
+          "a": 0,
+          "x": "franceinfo : ces deux motions répondent à l'usage de l'article 49.3 sur le budget de la Sécu.",
+          "qv": [
+            "Qu'est-ce qui a déclenché le dépôt des deux motions examinées dès 9 heures ?",
+            "Quelle décision du gouvernement les deux premières motions de censure contestent-elles ?",
+            "Quel recours à une procédure d'exception les députés de gauche sanctionnent-ils avec deux de leurs motions ?",
+            "Les deux motions examinées en premier répondent à quel usage de l'article 49.3 ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "On reproche aux députés socialistes de donner une occasion au RN de faire chuter le gouvernement.",
+          "a": true,
+          "x": "Libération : le PS est critiqué pour fournir « une arme au RN » avec sa motion.",
+          "vv": [
+            {
+              "q": "Les socialistes de Boris Vallaud ont renoncé à leur motion face aux critiques.",
+              "a": false,
+              "x": "Libération : les élus PS « assument » leur texte."
+            },
+            {
+              "q": "Les députés PS assument leur motion de censure malgré les critiques.",
+              "a": true,
+              "x": "Libération : ils sont « droits dans leurs bottes »."
+            },
+            {
+              "q": "La motion du PS a été déposée avant l'utilisation du 49.3.",
+              "a": false,
+              "x": "Elle a été déposée après le recours au 49.3."
+            },
+            {
+              "q": "La critique faite au PS est que sa motion pourrait servir l'extrême droite.",
+              "a": true,
+              "x": "C'est le reproche relevé par Libération."
+            }
+          ]
+        },
+        {
+          "t": "match",
+          "q": "Associe chaque élément de l'actu à son lieu ou à son rôle",
+          "pairs": [
+            [
+              "Article 49.3",
+              "Engage la responsabilité du gouvernement sur un texte"
+            ],
+            [
+              "Motion de censure",
+              "Peut renverser le gouvernement à la majorité absolue"
+            ],
+            [
+              "Tribunal correctionnel de Béthune",
+              "Juge six religieux de la communauté de Riaumont"
+            ],
+            [
+              "Eurexpo de Lyon",
+              "Lieu du premier grand meeting de David Lisnard"
+            ]
+          ],
+          "x": "franceinfo, Libération, Le Monde."
+        },
+        {
+          "t": "qcm",
+          "q": "Quel tribunal juge les six religieux de la communauté de Riaumont ?",
+          "c": [
+            "Le tribunal correctionnel de Béthune",
+            "La cour d'assises de Lille",
+            "Le tribunal de police de Liévin",
+            "Le tribunal judiciaire de Paris"
+          ],
+          "a": 0,
+          "x": "Le Monde, Libération : le procès se tient les 14 et 15 décembre à Béthune, pour des violences sur des mineurs.",
+          "qv": [
+            "Devant quelle juridiction les six religieux de Liévin comparaissent-ils les 14 et 15 décembre ?",
+            "Où se tient le procès des religieux de l'école hors contrat poursuivis pour violences sur mineurs ?",
+            "Quelle juridiction, qui juge les délits, examine l'affaire de Riaumont ?",
+            "Dans quelle ville du Pas-de-Calais se tient le procès de Riaumont ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe Premier ministre Sébastien Lecornu doit affronter lundi 14 décembre quatre motions de censure déposées par la gauche à l'Assemblée nationale. Deux d'entre elles répondent à l'usage de l'article 49.3 sur le volet « recettes » du budget de la Sécurité sociale et sont examinées dès 9 heures.\n\n**Rédige** un titre de 80 signes maximum.",
+          "max": 80,
+          "model": "Budget : Lecornu face à quatre motions de censure de la gauche",
+          "crit": [
+            "80 signes maximum",
+            "Le Premier ministre ou Lecornu est cité",
+            "Les quatre motions de censure sont mentionnées",
+            "Le lien avec le budget ou le 49.3 apparaît"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Le tour du monde",
+      "icon": "🌍",
+      "desc": "International et Europe",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Où se tient le sommet du G20 des 14 et 15 décembre ?",
+          "c": [
+            "Au golf de Doral, près de Miami",
+            "À Washington, à la Maison-Blanche",
+            "À New York, au siège de l'ONU",
+            "À Mar-a-Lago, uniquement"
+          ],
+          "a": 0,
+          "x": "franceinfo, RFI : le G20 se tient à Doral, en Floride, et un dîner est organisé à Mar-a-Lago.",
+          "qv": [
+            "Quel golf de Donald Trump accueille les dirigeants du G20 lundi et mardi ?",
+            "Dans quel État américain se déroule le G20 de décembre ?",
+            "Où Trump reçoit-il les vingt plus grandes puissances le 14 et le 15 décembre ?",
+            "Près de quelle ville de Floride se tient le sommet du G20 ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Vladimir Poutine participera au G20 par visioconférence, et Volodymyr Zelensky n'a pas été invité.",
+          "a": true,
+          "x": "France 24, Le Monde : Poutine est en visioconférence et Zelensky n'est pas invité.",
+          "vv": [
+            {
+              "q": "Le président ukrainien est l'un des invités du G20 de Floride.",
+              "a": false,
+              "x": "Il n'a pas été invité à la réunion des dirigeants."
+            },
+            {
+              "q": "Poutine participera au sommet par visioconférence.",
+              "a": true,
+              "x": "France 24 : il participera à distance."
+            },
+            {
+              "q": "Poutine est attendu en personne à Doral.",
+              "a": false,
+              "x": "Il participera par visioconférence."
+            },
+            {
+              "q": "Macron dit avoir insisté auprès de Trump sur le « soutien » à Kiev.",
+              "a": true,
+              "x": "Le Figaro : c'est ce qu'affirme le président français."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi parle-t-on de « mélange des genres » à propos de ce G20 ?",
+          "c": [
+            "Trump reçoit ses invités dans ses propriétés privées, ce qui fait craindre des conflits d'intérêts",
+            "Les dirigeants y parlent plusieurs langues",
+            "Le sommet réunit des chefs d'État et des chefs d'entreprise",
+            "Le sommet mêle football et diplomatie"
+          ],
+          "a": 0,
+          "x": "Courrier international : Trump accueille le G20 sur son golf privé et à Mar-a-Lago ; certains y voient des conflits d'intérêts.",
+          "qv": [
+            "Quelle critique vise le choix du golf de Doral et de Mar-a-Lago pour accueillir le G20 ?",
+            "Que reprochent certains observateurs au président américain qui reçoit le G20 chez lui ?",
+            "Pourquoi l'organisation du G20 dans des résidences de Trump pose-t-elle question ?",
+            "Qu'est-ce que Courrier international pointe en évoquant un « mélange des genres » ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel est le bilan provisoire du séisme au Gansu, selon les médias d'État ?",
+          "a": [
+            "61",
+            "61 morts",
+            "au moins 61"
+          ],
+          "x": "Le Monde, France 24, Le Figaro : au moins 61 morts, selon un bilan provisoire.",
+          "qv": [
+            "Combien de morts le séisme du nord-ouest de la Chine a-t-il fait selon le dernier bilan ?",
+            "Quel nombre de victimes les médias d'État chinois annoncent-ils après le séisme de magnitude 5,8 ?",
+            "Au moins combien de personnes sont mortes lundi dans la province du Gansu ?",
+            "Quel chiffre a remplacé l'annonce initiale de 39 morts dans le bilan du séisme ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quelles pistes l'enquête officielle évoque-t-elle après l'explosion en Serbie ?",
+          "c": [
+            "Une panne technique, une erreur humaine ou un sabotage",
+            "Un attentat revendiqué et un incendie criminel",
+            "La foudre et une fuite de gaz",
+            "Une cyberattaque et un missile"
+          ],
+          "a": 0,
+          "x": "Le Monde : les autorités ne peuvent pas dire « avec certitude » s'il s'agit d'un sabotage, d'un accident ou d'une erreur humaine.",
+          "qv": [
+            "Quelles causes possibles les autorités serbes envisagent-elles pour l'explosion de l'usine de Barič ?",
+            "Que sait-on, à ce stade, de l'origine de l'explosion de l'usine d'explosifs près de Belgrade ?",
+            "Pourquoi les autorités mettent-elles en garde contre les spéculations après l'explosion de Barič ?",
+            "Quelles hypothèses l'enquête serbe examine-t-elle pour expliquer la catastrophe ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Que dit Ursula von der Leyen après son entretien avec le Premier ministre israélien ?",
+          "c": [
+            "Que l'UE est « prête à relancer » ses relations avec Israël",
+            "Que l'UE suspend son accord avec Israël",
+            "Que l'UE exige des élections anticipées",
+            "Que l'UE ferme son bureau à Jérusalem"
+          ],
+          "a": 0,
+          "x": "franceinfo : la présidente de la Commission s'est entretenue dimanche avec Gadi Eisenkot.",
+          "qv": [
+            "Quel message la présidente de la Commission européenne adresse-t-elle au nouveau gouvernement israélien ?",
+            "Qu'affirme Ursula von der Leyen sur les relations entre l'Union européenne et Israël ?",
+            "Avec qui la présidente de la Commission européenne s'est-elle entretenue dimanche, et pour dire quoi ?",
+            "Quelle position l'UE adopte-t-elle envers Israël après l'arrivée de Gadi Eisenkot au pouvoir ?"
+          ]
+        },
+        {
+          "t": "match",
+          "q": "Associe chaque pays à l'actu du jour",
+          "pairs": [
+            [
+              "Chine",
+              "Séisme meurtrier dans la province du Gansu"
+            ],
+            [
+              "Serbie",
+              "Explosion d'une usine d'explosifs à Barič"
+            ],
+            [
+              "Israël",
+              "Gadi Eisenkot reçoit la main tendue de l'UE"
+            ],
+            [
+              "Australie",
+              "Un an après l'attaque de Bondi Beach"
+            ]
+          ],
+          "x": "Le Monde, franceinfo, BBC, France 24."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nUn séisme de magnitude 5,8 a frappé tôt lundi 14 décembre la province du Gansu, dans le nord-ouest de la Chine. Selon un bilan provisoire des médias d'État, il a fait au moins 61 morts et une centaine de blessés. La neige et le froid compliquent les secours, et le président Xi Jinping, aux États-Unis pour le G20, a ordonné que « tout soit mis en œuvre » pour secourir les victimes.\n\n**Rédige** un chapô de 200 signes maximum.",
+          "max": 200,
+          "model": "Un séisme de magnitude 5,8 a fait au moins 61 morts lundi dans le Gansu, en Chine. Neige et froid compliquent les secours, alors que Xi Jinping ordonne de tout mettre en œuvre.",
+          "crit": [
+            "200 signes maximum",
+            "Le bilan (au moins 61 morts) est donné",
+            "Le lieu (Gansu, nord-ouest de la Chine) est précisé",
+            "Un élément sur les secours ou la réaction de Xi Jinping figure"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Médias & atelier",
+      "icon": "🎙️",
+      "desc": "Médias + écriture",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Pourquoi écrit-on « bilan provisoire » dans l'info sur le séisme en Chine ?",
+          "c": [
+            "Le nombre de morts a déjà augmenté (de 39 à 61) et peut encore évoluer",
+            "Le bilan est tenu secret",
+            "Le séisme est terminé depuis une semaine",
+            "Les médias d'État refusent de communiquer"
+          ],
+          "a": 0,
+          "x": "Al Jazeera annonçait 39 morts avant que le chiffre atteigne 61 : un bilan se date et se cite.",
+          "qv": [
+            "Que signifie l'adjectif « provisoire » accolé au bilan du séisme du Gansu ?",
+            "Pourquoi un journaliste date-t-il et source-t-il le bilan d'une catastrophe qui vient de se produire ?",
+            "Pourquoi le chiffre de 39 morts a-t-il été remplacé par celui de 61 ?",
+            "Quel réflexe adopter quand le bilan d'un séisme évolue d'heure en heure ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle magnitude The Guardian avance-t-il pour le séisme, quand la plupart des médias parlent de 5,8 ?",
+          "c": [
+            "5,4",
+            "5,8",
+            "6,1",
+            "4,9"
+          ],
+          "a": 0,
+          "x": "The Guardian parle de 5,4 : devant une divergence, on cite la valeur commune et l'on signale l'écart.",
+          "qv": [
+            "Quel chiffre de magnitude diffère de celui de la majorité des rédactions dans le récit de The Guardian ?",
+            "Quelle valeur The Guardian donne-t-il à la magnitude du séisme du Gansu ?",
+            "Quand les médias divergent sur un chiffre, quelle magnitude propose le quotidien britannique ?",
+            "Quel écart de magnitude faut-il signaler entre The Guardian et Le Monde ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "La marche organisée à Nîmes après la mort de Valentin n'avait pas fait l'objet d'une déclaration.",
+          "a": true,
+          "x": "Le Monde : la préfecture du Gard a déploré l'absence de déclaration.",
+          "vv": [
+            {
+              "q": "La famille de Valentin appelait à participer à la marche.",
+              "a": false,
+              "x": "Le Monde : la famille s'y est opposée."
+            },
+            {
+              "q": "Selon Mediapart, près de 500 personnes se sont rassemblées.",
+              "a": true,
+              "x": "Mediapart parle de près de 500 personnes."
+            },
+            {
+              "q": "La marche a eu lieu le jour de la mort de Valentin, le 6 décembre.",
+              "a": false,
+              "x": "Valentin est mort le 6 décembre ; la marche a eu lieu dimanche 13."
+            },
+            {
+              "q": "La marche a été appelée par des groupes d'ultradroite.",
+              "a": true,
+              "x": "Le Monde et Mediapart le rapportent."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi qualifie-t-on l'anniversaire de l'attaque de Bondi Beach de « marronnier » ?",
+          "c": [
+            "C'est un sujet prévisible que les rédactions traitent chaque année à la même date",
+            "Parce qu'il s'est déroulé sous un marronnier",
+            "C'est un scoop réservé à une seule rédaction",
+            "C'est un sujet que les rédactions évitent"
+          ],
+          "a": 0,
+          "x": "Les dates anniversaires sont des marronniers : le défi est d'y trouver un angle nouveau.",
+          "qv": [
+            "Qu'est-ce qu'un « marronnier » dans le vocabulaire des rédactions ?",
+            "Pourquoi les médias couvrent-ils chaque année l'anniversaire d'une attaque ?",
+            "Quel est le défi des journalistes face à un sujet anniversaire prévisible ?",
+            "Un événement qui revient chaque année à date fixe, que les rédactions traitent d'avance, s'appelle comment ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle chaîne diffuse l'élection Miss France et associe ses téléspectateurs au vote ?",
+          "c": [
+            "TF1",
+            "France 2",
+            "M6",
+            "Canal+"
+          ],
+          "a": 0,
+          "x": "Le Monde : Shana Mendes a été désignée par un vote combinant jury et téléspectateurs de TF1.",
+          "qv": [
+            "Quelle chaîne a diffusé la 97e élection de Miss France, avec vote du public ?",
+            "La nouvelle Miss France a été élue avec les voix du jury et des téléspectateurs de quelle chaîne ?",
+            "Quel diffuseur a retransmis samedi la cérémonie à l'Arena Futuroscope ?",
+            "Dans le mode de désignation de Miss France, de quelle chaîne viennent les votes du public ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🎯 Attaque",
+          "src": "Dépêche :\n\nLe candidat de Nouvelle Énergie, David Lisnard, maire de Cannes, a tenu dimanche 13 décembre son premier grand meeting de campagne à l'Eurexpo de Lyon. Il revendique 15 000 participants, selon son entourage. Il a fustigé la bureaucratie et visé l'extrême gauche.\n\n**Rédige** une attaque de 150 signes maximum qui donne l'essentiel.",
+          "max": 150,
+          "model": "Devant 15 000 personnes selon ses soutiens, David Lisnard a lancé à Lyon sa campagne présidentielle en visant l'extrême gauche.",
+          "crit": [
+            "150 signes maximum",
+            "Le nom du candidat et le lieu (Lyon) figurent",
+            "Le chiffre est attribué à l'entourage ou aux soutiens",
+            "Un fait précis du discours (bureaucratie ou extrême gauche) est cité"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe bilan de l'explosion d'une usine d'explosifs près de Belgrade, survenue dans la nuit du 11 au 12 décembre, est passé à 14 morts. La Serbie entame trois jours de deuil national, et l'enquête évoque une panne technique, une erreur humaine ou un sabotage.\n\n**Rédige** un titre de 70 signes maximum.",
+          "max": 70,
+          "model": "Serbie : l'explosion d'une usine fait 14 morts, trois jours de deuil",
+          "crit": [
+            "70 signes maximum",
+            "La Serbie est citée",
+            "Le bilan de 14 morts apparaît",
+            "Le titre reste factuel, sans affirmer la cause"
+          ]
+        }
+      ]
+    }
+  ],
+  "updates": [],
+  "shorts": [
+    {
+      "id": "o1sT4_JubKg",
+      "source": "France 24",
+      "title": "David Lisnard : à son premier meeting, il fustige la violence \"portée par l'extrême gauche\"",
+      "tag": "Politique",
+      "story": 0
+    }
+  ]
+};
