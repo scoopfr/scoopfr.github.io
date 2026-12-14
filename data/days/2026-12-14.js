@@ -251,6 +251,43 @@ window.SCOOP_DAYS['2026-12-14'] = {
           "url": "https://www.20minutes.fr/diaporama/diaporama-4269618-miss-france-2027-plus-belles-images-ceremonie-tableaux-dingos?at_medium=display&at_campaign=149", titre: 'Miss France 2027 : Les plus belles images de la cérémonie (et ses tableaux de dingos !)', extrait: 'La 97e élection de Miss France se déroulait ce samedi soir à l’Arena Futuroscope, près de Poitiers. Trente-et-une candidates étaient en lice pour succéder à Hinaupoko Devèze, et le show a été au rendez-vous' }
       ]
     }
+,
+    {
+      "tag": "Monde",
+      "title": "Londres accuse la Russie d'une cyberattaque contre son secteur énergétique",
+      "sujet": "Un État en accuse un autre d'une cyberattaque, Moscou dément",
+      "text": "Le Premier ministre britannique **Andy Burnham** a accusé lundi 14 décembre la Russie d'être responsable d'une **cyberattaque** qui a visé le secteur énergétique du Royaume-Uni en **juin**. Il en attribue la responsabilité à une branche du **FSB**, les services secrets russes, et se dit « presque certain » de leur implication. **Moscou dément**. Londres annonce de nouvelles **sanctions** contre les renseignements russes tout en mettant en garde contre toute escalade.",
+      "why": "Une attribution officielle d'une cyberattaque à un État est un acte diplomatique : on distingue l'accusation du gouvernement britannique du démenti de la Russie.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/royaume-uni/le-premier-ministre-britannique-andy-burnham-accuse-la-russie-d-etre-responsable-d-une-cyberattaque-ayant-vise-le-secteur-energetique-en-juin_8328357.html#xtor=RSS-3-[lestitres]", titre: '"Cela montre jusqu\'où le Kremlin est prêt à aller" : le Royaume-Uni accuse la Russie d\'être responsable d\'une cyberattaque ayant visé son secteur énergétique en juin', extrait: 'Le Premier ministre Andy Burnham a accusé une branche du FSB, les services secrets russes, d\'avoir mené cette attaque en juin.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261214-royaume-uni-accuse-russie-cyberattaque-contre-secteur-%C3%A9nerg%C3%A9tique-juin", titre: 'Londres accuse la Russie d\'une cyberattaque contre son secteur énergétique en juin, Moscou dément', extrait: 'Le Royaume-Uni est "presque certain" que la Russie a lancé une cyberattaque contre le secteur énergétique britannique en juin, a affirmé lundi le Premier ministre Andy Burnham. Il a qualifié cet incident de première attaque d’origine étatiq...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261214-le-royaume-uni-accuse-la-russie-d-une-cyberattaque-ayant-vis%C3%A9-son-secteur-%C3%A9nerg%C3%A9tique-en-juin", titre: 'Le Royaume-Uni accuse la Russie d\'une cyberattaque ayant visé son secteur énergétique en juin', extrait: 'Les faits remonteraient au mois de juin. Le Royaume-Uni accuse directement la Russie d\'avoir mené une cyberattaque en prenant pour cible son secteur énergétique. Londres pointe ainsi du doigt les services secrets russes du FSB et annonce de...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/europe/le-royaume-uni-accuse-la-russie-dune-recente-cyberattaque-contre-son-secteur-energetique-20261214_UGEKAVQAORDC5L7DELMULZPF3A/", titre: 'Le Royaume-Uni accuse la Russie d’une récente cyberattaque contre son secteur énergétique', extrait: 'En complément de ces accusations - que le Kremlin a démenties -, le Premier ministre britannique Andy Burnham a présenté de nouvelles sanctions contre les renseignements russes, tout en mettant en garde contre toute escalade avec Moscou.' }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Grève à la SNCF : trois lignes franciliennes perturbées contre l'ouverture à la concurrence",
+      "sujet": "Une grève contre l'arrivée de la concurrence sur des lignes de transport",
+      "text": "Une **grève** contre l'**ouverture à la concurrence** perturbe lundi 14 décembre trois lignes de RER et de trains régionaux en Île-de-France. Selon **SNCF Voyageurs**, il circule **un train par heure** sur la ligne **L**, **un sur trois** sur la ligne **J** et **trois sur quatre** sur le **RER A**. Le Figaro indique que les lignes J et L transportent **600 000 voyageurs par jour**.",
+      "why": "L'ouverture à la concurrence du rail est un sujet récurrent : on retient le motif de la grève et les chiffres de trafic annoncés par la SNCF.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/14/ile-de-france-trois-lignes-de-rer-et-trains-regionaux-perturbees-par-une-greve-contre-la-concurrence_6821535_3234.html", titre: 'Ile-de-France : trois lignes de RER et trains régionaux perturbées par une grève contre la concurrence', extrait: 'Le trafic était conforme, lundi matin, aux annonces du groupe ferroviaire dimanche soir : un train par heure sur la ligne L, un train sur trois sur la ligne J et trois trains sur quatre sur le RER A, selon SNCF Voyageurs.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/sncf-une-greve-monstre-perturbe-les-premiers-jours-de-l-ouverture-a-la-concurrence-de-la-ligne-l-en-ile-de-france-20261214", titre: 'SNCF : une grève monstre perturbe les premiers jours de l’ouverture à la concurrence de la ligne L en Île-de-France', extrait: 'Les lignes J et L, qui transportent 600.000 voyageurs par jour, sont touchées par un mouvement social d’ampleur ce lundi matin. Certaines branches du RER A sont également concernées.' }
+      ]
+    }
   ],
   "memo": [
     "David Lisnard revendique **15 000 personnes** à l'Eurexpo de Lyon, un chiffre donné par son entourage.",
@@ -738,8 +775,122 @@ window.SCOOP_DAYS['2026-12-14'] = {
         }
       ]
     }
+,
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Qui Andy Burnham accuse-t-il d'être derrière la cyberattaque contre le secteur énergétique britannique ?",
+          "c": [
+            "Une branche du FSB, les services secrets russes",
+            "L'armée chinoise",
+            "Un groupe de pirates indépendants",
+            "Les services secrets iraniens"
+          ],
+          "a": 0,
+          "x": "franceinfo, RFI : le Premier ministre accuse une branche du FSB.",
+          "qv": [
+            "Quel service russe le Premier ministre britannique désigne-t-il ?",
+            "Londres attribue l'attaque de juin à quelle organisation ?",
+            "Selon Andy Burnham, quelle branche des renseignements russes est responsable ?",
+            "Quel organisme russe est mis en cause par le Royaume-Uni ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "En quel mois la cyberattaque visant le secteur énergétique britannique a-t-elle eu lieu ?",
+          "a": [
+            "juin"
+          ],
+          "x": "franceinfo, RFI, France 24 : l'attaque date de juin.",
+          "qv": [
+            "Quel mois Londres cite-t-il pour la cyberattaque contre son secteur énergétique ?",
+            "À quel mois remontent les faits reprochés à la Russie ?",
+            "Dans quel mois de l'année a eu lieu l'attaque dont Londres accuse Moscou ?",
+            "Quel est le mois de la cyberattaque évoquée lundi par Andy Burnham ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Moscou reconnaît être à l'origine de la cyberattaque.",
+          "a": false,
+          "x": "France 24, Libération : le Kremlin dément.",
+          "vv": [
+            {
+              "q": "Le Kremlin a démenti les accusations britanniques.",
+              "a": true,
+              "x": "France 24, Libération : Moscou dément."
+            },
+            {
+              "q": "Londres annonce de nouvelles sanctions contre les renseignements russes.",
+              "a": true,
+              "x": "Libération : Andy Burnham a présenté de nouvelles sanctions."
+            },
+            {
+              "q": "Le Royaume-Uni se dit certain à 100 % de l'implication russe.",
+              "a": false,
+              "x": "France 24 : il est « presque certain »."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Combien de trains circulent par heure sur la ligne L lundi, selon SNCF Voyageurs ?",
+          "c": [
+            "Un",
+            "Deux",
+            "Quatre",
+            "Six"
+          ],
+          "a": 0,
+          "x": "Le Monde : un train par heure sur la ligne L.",
+          "qv": [
+            "Quel est le trafic annoncé sur la ligne L lundi matin ?",
+            "Sur la ligne L, combien de trains par heure la SNCF assure-t-elle ?",
+            "Quelle fréquence SNCF Voyageurs annonce-t-il pour la ligne L ?",
+            "Lundi, combien de trains par heure sur la ligne L ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Contre quoi la grève de lundi est-elle dirigée ?",
+          "c": [
+            "L'ouverture à la concurrence",
+            "Une hausse des tarifs",
+            "La réforme des retraites",
+            "La fermeture de gares"
+          ],
+          "a": 0,
+          "x": "Le Monde, Le Figaro : grève contre l'ouverture à la concurrence.",
+          "qv": [
+            "Quel est le motif du mouvement social à la SNCF lundi ?",
+            "Que contestent les grévistes des lignes J et L ?",
+            "Quelle évolution du rail ferroviaire francilien la grève dénonce-t-elle ?",
+            "Pourquoi des trains sont-ils supprimés lundi en Île-de-France ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe Premier ministre britannique Andy Burnham a accusé lundi 14 décembre la Russie d'une cyberattaque contre le secteur énergétique du Royaume-Uni en juin, qu'il attribue à une branche du FSB. Moscou dément.\n\n**Rédige** un titre de 80 signes maximum.",
+          "max": 80,
+          "model": "Londres accuse la Russie d'une cyberattaque contre son secteur énergétique",
+          "crit": [
+            "80 signes maximum",
+            "Londres ou le Royaume-Uni et la Russie figurent",
+            "La cyberattaque et le secteur énergétique sont cités",
+            "Le titre reste factuel, sans affirmer comme prouvé ce que Moscou dément"
+          ]
+        }
+      ]
+    }
   ],
-  "updates": [],
+  "updates": [
+    {"at": "11:00", "stories": [10, 11]}
+  ],
   "shorts": [
     {
       "id": "o1sT4_JubKg",
