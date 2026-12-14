@@ -270,7 +270,10 @@ window.SCOOP_DAYS['2026-12-14'] = {
           "url": "https://www.rfi.fr/fr/europe/20261214-le-royaume-uni-accuse-la-russie-d-une-cyberattaque-ayant-vis%C3%A9-son-secteur-%C3%A9nerg%C3%A9tique-en-juin", titre: 'Le Royaume-Uni accuse la Russie d\'une cyberattaque ayant visé son secteur énergétique en juin', extrait: 'Les faits remonteraient au mois de juin. Le Royaume-Uni accuse directement la Russie d\'avoir mené une cyberattaque en prenant pour cible son secteur énergétique. Londres pointe ainsi du doigt les services secrets russes du FSB et annonce de...' },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/europe/le-royaume-uni-accuse-la-russie-dune-recente-cyberattaque-contre-son-secteur-energetique-20261214_UGEKAVQAORDC5L7DELMULZPF3A/", titre: 'Le Royaume-Uni accuse la Russie d’une récente cyberattaque contre son secteur énergétique', extrait: 'En complément de ces accusations - que le Kremlin a démenties -, le Premier ministre britannique Andy Burnham a présenté de nouvelles sanctions contre les renseignements russes, tout en mettant en garde contre toute escalade avec Moscou.' }
+          "url": "https://www.liberation.fr/international/europe/le-royaume-uni-accuse-la-russie-dune-recente-cyberattaque-contre-son-secteur-energetique-20261214_UGEKAVQAORDC5L7DELMULZPF3A/", titre: 'Le Royaume-Uni accuse la Russie d’une récente cyberattaque contre son secteur énergétique', extrait: 'En complément de ces accusations - que le Kremlin a démenties -, le Premier ministre britannique Andy Burnham a présenté de nouvelles sanctions contre les renseignements russes, tout en mettant en garde contre toute escalade avec Moscou.' },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/14/le-royaume-uni-accuse-la-russie-d-une-cyberattaque-inedite-contre-son-secteur-energetique-menee-en-juin_6821554_3210.html", ajout: '14:00' }
       ]
     },
     {
@@ -286,6 +289,42 @@ window.SCOOP_DAYS['2026-12-14'] = {
         {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/conjoncture/sncf-une-greve-monstre-perturbe-les-premiers-jours-de-l-ouverture-a-la-concurrence-de-la-ligne-l-en-ile-de-france-20261214", titre: 'SNCF : une grève monstre perturbe les premiers jours de l’ouverture à la concurrence de la ligne L en Île-de-France', extrait: 'Les lignes J et L, qui transportent 600.000 voyageurs par jour, sont touchées par un mouvement social d’ampleur ce lundi matin. Certaines branches du RER A sont également concernées.' }
+      ]
+    }
+    ,{
+      "tag": "Société",
+      "title": "Bruxelles laisse la voie libre à la France pour interdire les réseaux sociaux aux moins de 15 ans",
+      "sujet": "L'UE ne s'oppose pas à une loi nationale sur les réseaux sociaux",
+      "text": "La **Commission européenne** laisse lundi 14 décembre la voie libre à la **France** pour interdire les **réseaux sociaux** aux **moins de 15 ans**. En octobre, l'UE avait décidé de **geler pendant au moins un an** l'application de tout projet de loi national visant à interdire ces réseaux aux mineurs, mais ce gel **ne concernait pas la France**. Le gouvernement avait soumis une nouvelle version de son projet en septembre, après la **censure par le Conseil constitutionnel** d'un premier texte.",
+      "why": "Le droit européen encadre ce que les États peuvent décider seuls : on retient le rôle de la Commission, le gel d'octobre et l'exception française.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/la-commission-europeenne-laisse-la-voie-libre-a-la-france-pour-interdire-les-reseaux-sociaux-aux-moins-de-15-ans_8328723.html#xtor=RSS-3-[lestitres]", titre: 'La Commission européenne laisse la voie libre à la France pour interdire les réseaux sociaux aux moins de 15 ans', extrait: 'Le gouvernement avait soumis une nouvelle version de son projet, en septembre, après la censure par le Conseil constitutionnel d\'un texte qui prévoyait l\'interdiction des réseaux sociaux en dessous de 15 ans.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/bruxelles-donne-son-feu-vert-a-la-france-pour-interdire-les-reseaux-sociaux-aux-moins-de-15-ans-20261214", titre: 'Bruxelles donne son feu vert à la France pour interdire les réseaux sociaux aux moins de 15 ans', extrait: 'L’UE avait décidé en octobre de geler pendant au moins un an l’application de tout projet de loi nationale visant à interdire les réseaux sociaux aux mineurs. Mais cette décision ne concernait pas la France.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/familles/bruxelles-laisse-la-voie-libre-a-la-france-pour-interdire-les-reseaux-sociaux-aux-moins-de-15-ans-20261214_Z2AT4EUDGBGC7P2PHOW7ND2VAE/", titre: 'Bruxelles laisse la voie libre à la France pour interdire les réseaux sociaux aux moins de 15 ans', extrait: 'Le gouvernement français a soumis son nouveau projet de loi avant l’annonce par la Commission européenne en octobre du gel pendant au moins un an de l’application de toute mesure nationale.' }
+      ]
+    }
+    ,{
+      "tag": "Monde",
+      "title": "L'UE sanctionne l'Iran après les cyberattaques contre des réfrigérateurs en France",
+      "sujet": "Sanctions européennes après une vague de cyberattaques attribuée à un État",
+      "text": "L'**Union européenne** a annoncé lundi 14 décembre des **sanctions** contre **trois individus** et **une entité** en **Iran**, après une vague de **cyberattaques** qui a visé en octobre des systèmes de **réfrigération** de la grande distribution, notamment en **France**. Les autorités françaises avaient très vite attribué ces attaques à **Téhéran**.",
+      "why": "Des sanctions de l'UE répondent à une attaque attribuée à un État : on retient qui est visé (trois individus, une entité) et le motif.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261214-ue-sanctionne-iran-apr%C3%A8s-cyberattaques-contre-r%C3%A9frig%C3%A9rateurs-france", titre: 'L\'UE sanctionne l\'Iran après les cyberattaques contre des réfrigérateurs en France', extrait: 'Trois individus et une entité en Iran vont être soumis à des sanctions de l\'UE après la vague de cyberattaques contre des systèmes de réfrigération de la grande distribution, notamment en France.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/l-union-europeenne-a-annonce-imposer-des-sanctions-a-l-iran-apres-des-cyberattaques-visant-des-refrigerateurs-en-france-20261214", titre: 'L\'Union européenne a annoncé imposer des sanctions à l\'Iran après des cyberattaques visant des réfrigérateurs en France', extrait: 'Les autorités françaises avaient attribué à l’Iran cette série de cyberattaques, intervenues en octobre.' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/monde/iran/cyberattaques-contre-des-refrigerateurs-lue-impose-des-sanctions-a-liran-42b851f8-f7b6-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Cyberattaques contre des réfrigérateurs : l’UE impose des sanctions à l’Iran', extrait: 'L’Union européenne a imposé, lundi 14 décembre, avoir imposé des sanctions à trois individus et une entité en Iran, après une vague de cyberattaques ayant visé des systèmes de réfrigération, notamment en France.' }
       ]
     }
   ],
@@ -886,10 +925,121 @@ window.SCOOP_DAYS['2026-12-14'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Que décide la Commission européenne lundi à propos de la France ?",
+          "c": [
+            "Elle laisse la voie libre à une interdiction des réseaux sociaux aux moins de 15 ans",
+            "Elle interdit à la France de légiférer sur les réseaux sociaux",
+            "Elle impose l'interdiction dans toute l'UE",
+            "Elle sanctionne la France"
+          ],
+          "a": 0,
+          "x": "franceinfo, Le Figaro, Libération : Bruxelles laisse la voie libre à la France.",
+          "qv": [
+            "Quel feu vert Bruxelles donne-t-elle à la France ?",
+            "Que permet la Commission européenne à la France lundi ?",
+            "Quelle mesure française la Commission ne bloque-t-elle pas ?",
+            "Lundi, qu'annonce Bruxelles sur les réseaux sociaux et les mineurs ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pour combien de temps minimum l'UE avait-elle gelé en octobre les projets de loi nationaux sur les réseaux sociaux ?",
+          "c": [
+            "Au moins un an",
+            "Six mois",
+            "Deux ans",
+            "Un mois"
+          ],
+          "a": 0,
+          "x": "Le Figaro, Libération : gel pendant au moins un an, qui ne concernait pas la France.",
+          "qv": [
+            "Quelle durée minimale pour le gel décidé par l'UE en octobre ?",
+            "Combien de temps l'UE a-t-elle gelé l'application des lois nationales sur les réseaux sociaux ?",
+            "Le gel d'octobre des projets nationaux devait durer combien de temps au moins ?",
+            "Quelle est la durée minimale du gel européen sur les lois visant les mineurs ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Le gel décidé en octobre par l'UE concernait la France.",
+          "a": false,
+          "x": "Le Figaro, 20 Minutes : ce gel ne concernait pas la France.",
+          "vv": [
+            {
+              "q": "La France faisait partie des pays visés par le gel européen d'octobre.",
+              "a": false,
+              "x": "Le Figaro : cette décision ne concernait pas la France."
+            },
+            {
+              "q": "En octobre, l'UE a gelé pendant au moins un an les projets de loi nationaux sur les réseaux sociaux.",
+              "a": true,
+              "x": "Libération, Le Figaro : gel d'au moins un an."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Qui l'Union européenne sanctionne-t-elle lundi après les cyberattaques sur des réfrigérateurs ?",
+          "c": [
+            "Trois individus et une entité en Iran",
+            "Le gouvernement russe",
+            "Deux entreprises chinoises",
+            "Un groupe de pirates français"
+          ],
+          "a": 0,
+          "x": "France 24, Ouest-France : trois individus et une entité en Iran.",
+          "qv": [
+            "Quels sont les visés par les sanctions européennes ?",
+            "Contre qui l'UE prend-elle des sanctions lundi ?",
+            "Quel pays est visé par les sanctions de l'UE après les cyberattaques ?",
+            "Après les attaques sur des systèmes de réfrigération, qui est sanctionné ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quand ont eu lieu les cyberattaques contre les systèmes de réfrigération ?",
+          "c": [
+            "En octobre",
+            "En juin",
+            "En décembre",
+            "En septembre"
+          ],
+          "a": 0,
+          "x": "Le Figaro : attaques intervenues en octobre.",
+          "qv": [
+            "À quelle période les attaques visant des réfrigérateurs sont-elles intervenues ?",
+            "Quel mois pour les cyberattaques attribuées à Téhéran ?",
+            "Les cyberattaques contre la grande distribution datent de quand ?",
+            "En quel mois ont été menées les attaques sur la réfrigération ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLa Commission européenne a laissé lundi 14 décembre la voie libre à la France pour interdire les réseaux sociaux aux moins de 15 ans. Le gel européen décidé en octobre sur les lois nationales ne concernait pas la France.\n\n**Rédige** un titre de 80 signes maximum.",
+          "max": 80,
+          "model": "Bruxelles laisse la France interdire les réseaux sociaux aux moins de 15 ans",
+          "crit": [
+            "80 signes maximum",
+            "Bruxelles ou la Commission européenne et la France figurent",
+            "L'interdiction des réseaux sociaux aux moins de 15 ans est citée",
+            "Le titre reste factuel"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
-    {"at": "11:00", "stories": [10, 11]}
+    {"at": "11:00", "stories": [10, 11]},
+    {"at": "14:00", "stories": [12, 13]}
   ],
   "shorts": [
     {

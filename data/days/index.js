@@ -1,6 +1,6 @@
 /* Scoop — index des éditions (le plus récent en premier). Mis à jour automatiquement. */
 window.SCOOP_DAYS_INDEX = [
-  {"date": "2026-12-14", "title": "Lisnard à Lyon, séisme en Chine, G20 chez Trump, Lecornu face aux censures", "lessons": 4},
+  {"date": "2026-12-14", "title": "Lisnard à Lyon, séisme en Chine, G20 chez Trump, Lecornu face aux censures", "lessons": 5},
   {"date": "2026-12-13", "title": "Eisenkot et Nétanyahou dans la rue, Puigdemont rentre, l'AfD au pouvoir en Saxe-Anhalt", "lessons": 7},
   {"date": "2026-12-12", "title": "Trêves de fête en Ukraine, Lecornu échappe à la censure, shutdown évité aux États-Unis", "lessons": 6},
   {"date": "2026-12-11", "title": "Eisenkot remplace Nétanyahou, Lisnard sur France 2, la gauche tente de censurer Lecornu", "lessons": 7},
