@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2026-12-13T09:05:00+01:00",
-  "from": "2026-12-13",
-  "to": "2026-12-20",
+  "updated": "2026-12-14T09:40:00+01:00",
+  "from": "2026-12-14",
+  "to": "2026-12-21",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -86,20 +86,6 @@ window.SCOOP_AGENDA = {
       }
     ],
     "Paris": [
-      {
-        "id": "par-2026-12-13-greve-ligne-l",
-        "date": "2026-12-13",
-        "titre": "Appel à la grève des cheminots sur la ligne L du Transilien",
-        "lieu": "Ligne L (Saint-Lazare, Versailles, Cergy)",
-        "type": "greve",
-        "note": "Horaires et ampleur des perturbations non précisés.",
-        "sources": [
-          {
-            "name": "Ma vigilance (agenda des grèves)",
-            "url": "https://mavigilance.fr/agenda/"
-          }
-        ]
-      },
       {
         "id": "par-2026-12-14-iboda-aphp",
         "date": "2026-12-14",
@@ -208,6 +194,20 @@ window.SCOOP_AGENDA = {
             "url": "https://mavigilance.fr/agenda/"
           }
         ]
+      },
+      {
+        "id": "par-2026-12-19-mobilisation",
+        "date": "2026-12-19",
+        "titre": "Nouvelle journée de mobilisation des gilets jaunes, avec des organisations étudiantes et lycéennes (premier jour des vacances de Noël)",
+        "lieu": "Lieu pas encore confirmé (rassemblements et blocages annoncés à Paris et en Île-de-France)",
+        "type": "manifestation",
+        "note": "Appel du comité de coordination du mouvement du 17 octobre ; les grandes confédérations syndicales n'appellent pas à la grève générale. Parcours et horaires pas encore annoncés au 10 décembre.",
+        "sources": [
+          {
+            "name": "Sortir à Paris",
+            "url": "https://www.sortiraparis.com/en/news/in-paris/articles/360927-december-19-protest-yellow-vests-and-high-school-students-mobilize-again"
+          }
+        ]
       }
     ],
     "Lille": [
@@ -258,20 +258,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Lyon Évous",
             "url": "https://lyon.evous.fr/citoyen/manifestations-a-lyon-greves-et-rassemblements/"
-          }
-        ]
-      },
-      {
-        "id": "lyo-2026-12-13-ol-om",
-        "date": "2026-12-13",
-        "heure": "20:45",
-        "titre": "Ligue 1 : OL - OM (14e journée)",
-        "lieu": "Groupama Stadium (Décines-Charpieu)",
-        "type": "sport",
-        "sources": [
-          {
-            "name": "Ligue de football professionnel",
-            "url": "https://ligue1.com/fr/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
           }
         ]
       },

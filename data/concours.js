@@ -50,9 +50,9 @@ window.SCOOP_CONCOURS = {
   },
 
   // Aides pour les boursier·ères (chaque ligne a sa source)
-  // Portes ouvertes (JPO) : dates vérifiées le 8 décembre 2026 sur les sites des écoles ou d'universités.
+  // Portes ouvertes (JPO) : dates vérifiées le 14 décembre 2026 sur les sites des écoles ou d'universités.
   // mode : 'sur place' | 'en ligne' | 'hybride' | '' (format non précisé). Vérifié par scripts/check-jpo.js.
-  jpoUpdated: '2026-12-08',
+  jpoUpdated: '2026-12-14',
   jpo: {
     "CELSA": [
       {
