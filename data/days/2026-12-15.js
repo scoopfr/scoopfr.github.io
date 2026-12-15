@@ -258,6 +258,52 @@ window.SCOOP_DAYS['2026-12-15'] = {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador", titre: 'Morocco appoints first ambassador to Israel to deepen ties', extrait: 'Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, th...' }
       ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Hommage à Ginette Kolinka : Marine Le Pen juge qu'il ne peut se faire en « excluant » le RN",
+      "sujet": "Une polémique sur la présence d'un parti à une cérémonie nationale",
+      "text": "**Marine Le Pen** a estimé mardi 15 décembre que l'**hommage national** à **Ginette Kolinka**, rescapée d'**Auschwitz-Birkenau** morte à 101 ans, ne peut pas avoir lieu en « excluant » le **Rassemblement national**. La famille, qui envisage de ne pas assister à la cérémonie prévue jeudi si des représentants du RN y participent, peut selon elle « refuser l'hommage national » si elle y voit « un inconvénient ». Le député RN **Sébastien Chenu** affirme que son parti sera représenté malgré l'opposition de la famille.",
+      "why": "Un **hommage national** est une cérémonie organisée par l'État, ouverte aux représentants des institutions : c'est ce qui nourrit le débat sur la présence d'un parti. Pour un journaliste, il faut attribuer chaque position à son auteur (la famille, Marine Le Pen, Sébastien Chenu) et ne pas trancher à leur place.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/15/l-hommage-national-a-ginette-kolinka-ne-peut-pas-avoir-lieu-en-excluant-le-rn-estime-marine-le-pen_6821803_823448.html", titre: 'L’hommage national à Ginette Kolinka ne peut pas avoir lieu en « excluant » le RN, estime Marine Le Pen', extrait: 'Sa famille, qui envisage de ne pas assister à la cérémonie si le parti d’extrême droite est présent, peut « refuser l’hommage national » si elle y voit « un inconvénient », a affirmé la candidate à l’élection présidentielle.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/politique/front-national/hommage-a-ginette-kolinka-a-chaque-fois-que-la-republique-nous-convoque-nous-repondons-present-affirme-le-depute-rn-sebastien-chenu_8329887.html#xtor=RSS-3-[lestitres]", titre: 'Hommage à Ginette Kolinka : "À chaque fois que la République nous convoque, nous répondons présent", affirme le député RN Sébastien Chenu', extrait: 'Le député du Rassemblement national affirme mardi sur franceinfo que son parti sera représenté lors de l\'hommage national à Ginette Kolinka, malgré l\'opposition de la famille.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/france/20261215-hommage-ginette-kolinka-le-pen-presence-rn-ceremonie-invalides-extreme-droite", titre: 'Hommage à Ginette Kolinka : pour Marine Le Pen, la cérémonie ne peut se faire en "excluant" le RN', extrait: 'Alors que la famille de Ginette Kolinka a exprimé son opposition à la présence du RN lors de l\'hommage national organisé jeudi en mémoire de l\'une des dernières rescapées du camp d\'Auschwitz-Birkenau, décédée à l\'âge de 101 ans, Marine Le P...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/politique/hommage-a-ginette-kolinka-marine-le-pen-estime-que-cette-commemoration-ne-peut-pas-se-faire-en-excluant-le-rn-20261215"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-estime-que-lhommage-a-ginette-kolinka-ne-peut-pas-se-faire-en-excluant-le-rassemblement-national-2205e42c-f868-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Présidentielle 2027. Marine Le Pen estime que l’hommage à Ginette Kolinka ne peut pas se faire en « excluant » le Rassemblement national', extrait: 'Marine Le Pen revendique la participation du Rassemblement national à l’hommage national prévu pour Ginette Kolinka, rescapée d’Auschwitz. La famille de Ginette Kolinka s’oppose à la présence du RN lors de la cérémonie. Marine Le Pen soutie...' }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Pillages du 17 octobre à Paris : près de 230 personnes présentées à la justice",
+      "sujet": "Le bilan judiciaire de violences survenues lors d'une journée de mobilisation",
+      "text": "Près de deux mois après les pillages du 17 octobre à Paris, « près de 230 personnes » ont été présentées à la justice, a indiqué mardi 15 décembre la procureure de Paris, **Laure Beccuau**. La plupart l'ont été dans les jours qui ont suivi les faits, une soixantaine depuis. Les suspects ont été identifiés grâce aux traces de la police technique et scientifique, à la vidéosurveillance, aux données de téléphonie et à des témoignages. Les enquêteurs ont mené lundi 14 décembre un nouveau coup de filet.",
+      "why": "**Présenter à la justice** signifie qu'une personne est déférée devant un magistrat à l'issue de sa garde à vue : ce n'est pas une condamnation. Un journaliste doit donc distinguer suspects, mis en cause et condamnés, et attribuer le chiffre au parquet.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/15/pillages-du-17-octobre-a-paris-pres-de-230-personnes-ont-ete-presentees-a-la-justice-a-ce-stade_6821814_3224.html", titre: 'Pillages du 17 octobre à Paris : « près de 230 personnes » ont été présentées à la justice', extrait: 'Les suspects ont été identifiés à l’aide des traces prélevées par la police technique et scientifique, de la vidéosurveillance, des données de téléphonie et de témoignages, selon la procureure de la République de Paris.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/pillages-du-17-octobre-a-paris-pres-de-230-personnes-ont-ete-presentees-a-la-justice-en-deux-mois-selon-le-parquet_8329950.html#xtor=RSS-3-[lestitres]", titre: 'Pillages du 17 octobre à Paris : "près de 230 personnes" ont été présentées à la justice en deux mois, selon le parquet', extrait: 'Si la plupart ont été déférées dans les jours qui ont suivi les faits, une soixantaine de mis en cause l\'ont été depuis. Les enquêteurs ont entamé lundi un vaste coup de filet dans le cadre de l\'enquête sur ces pillages.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/faits-divers/pillages-du-17-octobre-a-paris-pres-de-230-personnes-deferees-en-deux-mois-a-ce-stade-a-la-justice-20261215", titre: 'Pillages du 17 octobre à Paris : de nouvelles interpellations cette semaine, près de 230 personnes déférées à la justice en deux mois', extrait: 'Près de deux mois après les pillages du 17 octobre à Paris, 200 enquêteurs tentent de retracer et d’identifier les pillards qui ont saccagé la capitale. La procureure Laure Beccuau a précisé ce mardi qu’il s’agissait surtout d’«hommes» et d...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/police-justice/chaos-du-17-octobre-plusieurs-suspects-identifies-par-les-enqueteurs-et-places-en-garde-a-vue-20261214_S2E55U6IPRA3DAD4OJGLQ5MCXA/", titre: 'Chaos du 17 octobre : nouveau coup de filet à Paris, «près de 230 personnes» présentées à la justice en deux mois', extrait: 'Une trentaine d’auteurs présumés de pillages lors de la journée de mobilisation «contre la vie chère» ont été appréhendés par les autorités lundi 14 décembre, annonce France Inter.' }
+      ]
     }
   ],
   "memo": [
@@ -790,7 +836,135 @@ window.SCOOP_DAYS['2026-12-15'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Qui estime que l'hommage à Ginette Kolinka ne peut se faire en « excluant » le RN ?",
+          "c": [
+            "Marine Le Pen",
+            "Sébastien Chenu",
+            "Geneviève Darrieussecq",
+            "Jordan Bardella"
+          ],
+          "a": 0,
+          "x": "Le Monde, France 24, Le Figaro : c'est Marine Le Pen qui l'a déclaré mardi.",
+          "qv": [
+            "Qui revendique la participation du RN à la cérémonie en l'honneur de Ginette Kolinka ?",
+            "Quelle candidate à la présidentielle juge légitime la présence du RN à l'hommage ?",
+            "Qui affirme que la cérémonie ne peut pas exclure le Rassemblement national ?",
+            "Quelle personnalité du RN a pris position mardi sur l'hommage national à la rescapée d'Auschwitz ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "La famille de Ginette Kolinka envisage de ne pas assister à la cérémonie si le RN y est présent.",
+          "a": true,
+          "x": "Le Monde, Libération : la famille envisage de ne pas y assister en cas de présence du RN.",
+          "vv": [
+            {
+              "q": "La famille de Ginette Kolinka demande que le RN soit invité en premier.",
+              "a": false,
+              "x": "Elle s'oppose à la présence du RN."
+            },
+            {
+              "q": "Sébastien Chenu affirme que le RN sera représenté à la cérémonie.",
+              "a": true,
+              "x": "franceinfo : le député RN dit que son parti sera représenté malgré l'opposition de la famille."
+            },
+            {
+              "q": "Le RN a annoncé qu'il boycotterait la cérémonie.",
+              "a": false,
+              "x": "Au contraire, Sébastien Chenu affirme que le parti sera représenté."
+            },
+            {
+              "q": "La cérémonie est prévue jeudi.",
+              "a": true,
+              "x": "Libération, France 24 : l'hommage national a lieu jeudi."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "À quel âge Ginette Kolinka est-elle morte ?",
+          "a": [
+            "101",
+            "101 ans"
+          ],
+          "x": "France 24 : elle est décédée à l'âge de 101 ans.",
+          "qv": [
+            "Quel âge avait la rescapée d'Auschwitz-Birkenau à son décès ?",
+            "Ginette Kolinka est morte à quel âge ?",
+            "Combien d'années avait l'une des dernières rescapées du camp d'Auschwitz ?",
+            "À combien d'années la rescapée est-elle décédée ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Qui a annoncé que « près de 230 personnes » ont été présentées à la justice après les pillages du 17 octobre ?",
+          "c": [
+            "La procureure de Paris",
+            "Le préfet de police",
+            "Le ministre de l'Intérieur",
+            "Le maire de Paris"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo : c'est la procureure de la République de Paris, Laure Beccuau.",
+          "qv": [
+            "Quelle autorité judiciaire a donné le bilan des pillages du 17 octobre ?",
+            "Qui est Laure Beccuau ?",
+            "De quelle institution émane le chiffre de 230 personnes présentées à la justice ?",
+            "Qui a précisé mardi le profil des personnes mises en cause dans les pillages ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Les suspects des pillages ont notamment été identifiés grâce à la vidéosurveillance.",
+          "a": true,
+          "x": "Le Monde : traces de la police technique et scientifique, vidéosurveillance, téléphonie et témoignages.",
+          "vv": [
+            {
+              "q": "Les suspects ont été identifiés uniquement grâce à des témoignages.",
+              "a": false,
+              "x": "Plusieurs moyens ont servi : traces, vidéosurveillance, téléphonie, témoignages."
+            },
+            {
+              "q": "Une soixantaine de mis en cause ont été présentés à la justice après les premiers jours.",
+              "a": true,
+              "x": "franceinfo : une soixantaine l'ont été depuis les jours qui ont suivi les faits."
+            },
+            {
+              "q": "Près de 230 personnes ont déjà été condamnées.",
+              "a": false,
+              "x": "Elles ont été présentées à la justice, ce qui n'est pas une condamnation."
+            },
+            {
+              "q": "Les pillages ont eu lieu à Marseille.",
+              "a": false,
+              "x": "Ils ont eu lieu à Paris, le 17 octobre."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nMarine Le Pen a estimé mardi que l'hommage national à Ginette Kolinka, rescapée d'Auschwitz morte à 101 ans, ne peut pas avoir lieu en excluant le Rassemblement national. La famille envisage de ne pas assister à la cérémonie de jeudi si le parti y est représenté. Le député RN Sébastien Chenu affirme que son parti sera présent.\n\n**Rédige** un chapô de 200 signes maximum.",
+          "max": 200,
+          "model": "Marine Le Pen juge que l'hommage à Ginette Kolinka ne peut exclure le RN, que la famille refuse. Le parti dit qu'il sera présent jeudi.",
+          "crit": [
+            "200 signes maximum",
+            "Marine Le Pen et Ginette Kolinka sont cités",
+            "L'opposition de la famille est mentionnée",
+            "Le chapô reste factuel et attribue les positions"
+          ]
+        }
+      ]
     }
   ],
+  "updates": [{ "at": "11:00", "stories": [10, 11] }],
   "shorts": []
 };

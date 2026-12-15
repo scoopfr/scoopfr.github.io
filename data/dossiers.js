@@ -46,7 +46,7 @@ window.SCOOP_DOSSIERS = [
   {"id": "newyork", "titre": "New York : un cuisinier tué dans le métro", "infos": ["2026-12-07:19", "2026-12-08:4"]},
   {"id": "ligue1", "titre": "Droits TV de la Ligue 1", "infos": ["2026-12-05:8", "2026-12-08:16", "2026-12-09:6"]},
   {"id": "miller", "titre": "La mort de Frank Miller", "infos": ["2026-12-08:15", "2026-12-09:9"]},
-  {"id": "kolinka", "titre": "La mort de Ginette Kolinka", "infos": ["2026-12-09:19", "2026-12-10:11", "2026-12-11:10"]},
+  {"id": "kolinka", "titre": "La mort de Ginette Kolinka", "infos": ["2026-12-09:19", "2026-12-10:11", "2026-12-11:10", "2026-12-15:10"]},
   {"id": "sans-domicile", "titre": "Sans-domicile : les chiffres de l'Insee", "infos": ["2026-12-10:15", "2026-12-11:6"]},
   {"id": "pillay", "titre": "Nobel de la paix : le discours de Navi Pillay", "infos": ["2026-12-10:17", "2026-12-11:8"]},
   {"id": "renseignement", "titre": "Le Canada crée un service de renseignement extérieur", "infos": ["2026-12-10:18", "2026-12-11:4"]},
