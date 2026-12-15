@@ -348,7 +348,9 @@ window.SCOOP_DAYS['2026-12-15'] = {
         {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/international/haiti-pres-de-300-morts-en-neuf-jours-lors-d-une-offensive-des-autorites-contre-les-gangs-selon-l-onu-20261215"
-        }
+        },
+        {"name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour", "ajout": "18:00"},
+        {"name": "Le Temps", "url": "https://www.letemps.ch/monde/ameriques/en-haiti-pres-de-300-morts-en-une-semaine-lors-d-une-offensive-contre-les-gangs-souleve-des-interrogations", "ajout": "18:00"}
       ]
     },
     {
@@ -367,7 +369,49 @@ window.SCOOP_DAYS['2026-12-15'] = {
         },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/economie/automobile/en-approuvant-le-systeme-de-conduite-assistee-de-tesla-leurope-va-faire-un-pas-vers-la-conduite-autonome-1ea1a8a8-f25e-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'En approuvant le système de « conduite assistée » de Tesla, l’Europe fait un pas vers la conduite autonome', extrait: 'La France a donné, ce mardi 15 décembre 2026, son feu vert au système de conduite assistée de Tesla. Cette technologie permet à la voiture de gérer seule sa trajectoire et sa vitesse, mais impose un conducteur vigilant et prêt à intervenir....' }
+          "url": "https://www.ouest-france.fr/economie/automobile/en-approuvant-le-systeme-de-conduite-assistee-de-tesla-leurope-va-faire-un-pas-vers-la-conduite-autonome-1ea1a8a8-f25e-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'En approuvant le système de « conduite assistée » de Tesla, l’Europe fait un pas vers la conduite autonome', extrait: 'La France a donné, ce mardi 15 décembre 2026, son feu vert au système de conduite assistée de Tesla. Cette technologie permet à la voiture de gérer seule sa trajectoire et sa vitesse, mais impose un conducteur vigilant et prêt à intervenir....' },
+        {"name": "France 24", "url": "https://www.france24.com/fr/europe/20261215-voitures-autonomes-l-ue-ouvre-la-voie-au-syst%C3%A8me-de-conduite-assist%C3%A9e-de-tesla", "ajout": "18:00"},
+        {"name": "20 Minutes", "url": "https://www.20minutes.fr/auto/4270225-20261215-automobile-tesla-obtient-feu-vert-deployer-conduite-assistee-ue", "ajout": "18:00"},
+        {"name": "Euronews", "url": "https://fr.euronews.com/2026/12/15/tesla-autorisee-a-deployer-sa-conduite-assistee-dans-les-27-pays-de-lue", "ajout": "18:00"}
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Russie-Ukraine : début du plus grand échange de prisonniers depuis 2022",
+      "sujet": "Un échange de 3 404 prisonniers organisé en deux temps en Biélorussie",
+      "text": "La **Russie** et l'**Ukraine** ont commencé mardi 15 décembre le plus grand échange de prisonniers depuis le début de l'invasion en 2022 : 500 prisonniers de guerre de chaque camp ont été échangés lors d'une première phase en **Biélorussie**. L'opération, qui doit se poursuivre jusqu'à mercredi, doit permettre la libération de 3 404 prisonniers, soit 1 702 de chaque côté, selon Moscou. L'échange avait été convenu lors de pourparlers à Abou Dhabi le mois dernier ; il a été confirmé par **Volodymyr Zelensky**.",
+      "why": "Les échanges de prisonniers sont l'un des derniers domaines de coopération entre Kiev et Moscou. Un chiffre annoncé par l'une des parties se **vérifie auprès de l'autre** : ici, les deux camps confirment les 500 premiers échanges.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-volodymyr-zelensky-a-paris-mercredi-pour-une-reunion-sur-la-defense-antiaerienne_6821338_3210.html", titre: 'EN DIRECT, guerre en Ukraine : la Russie et l’Ukraine lancent l’opération la plus importante d’échange de prisonniers depuis le début de l’invasion russe en 2022', extrait: 'Moscou a annoncé, mardi après-midi, un premier échange de 500 prisonniers de guerre avec Kiev. L’opération, qui a lieu jusqu’à mercredi en Biélorussie, doit permettre la libération de 3 404 prisonniers, soit 1 702 de chaque côté, selon les ...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-plus-grand-echange-de-prisonnier-depuis-le-debut-de-la-guerre-en-ukraine-commence-a-partir-de-mardi_8330403.html", titre: 'Le plus grand échange de prisonniers depuis le début de la guerre en Ukraine a commencé mardi, avec 500 militaires de chaque camp', extrait: 'Kiev et Moscou engagent le plus vaste échange de prisonniers depuis le début du conflit : 1 700 hommes de chaque camp vont rentrer chez eux. Certains sont en captivité depuis des mois ou des années.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261215-la-russie-et-l-ukraine-entament-un-%C3%A9change-de-centaines-de-prisonniers-de-guerre", titre: 'La Russie et l\'Ukraine entament un échange de centaines de prisonniers de guerre', extrait: 'La Russie et l’Ukraine ont échangé, mardi,1 000 prisonniers de guerre, à raison de 500 de chaque côté, selon le ministère russe de la Défense. L\'opération, confirmée quelques heures plus tard par Volodymyr Zelensky et facilitée par les État...' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo", titre: 'Russia and Ukraine begin largest prisoner exchange of the war', extrait: 'The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.' }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Péages : le ministre des Transports dénonce les hausses « délirantes » proposées par Vinci",
+      "sujet": "Un bras de fer entre le gouvernement et le concessionnaire autoroutier autour d'une taxe",
+      "text": "Le ministre des Transports, **Philippe Tabarot**, a dénoncé mardi 15 décembre devant l'**Assemblée nationale** les hausses de péages « délirantes » proposées par **Vinci**. Selon *Le Parisien*, le concessionnaire avait avancé des augmentations de 30 ou 60 %, en réponse au triplement d'une taxe sur le chiffre d'affaires des sociétés concessionnaires prévu dans le budget. Le ministre juge la méthode « profondément indécente ».",
+      "why": "Une taxe votée dans le **budget** peut provoquer une riposte d'une entreprise : ici, la menace d'une hausse des tarifs. Les « 30 ou 60 % » viennent du *Parisien*, repris par *Le Monde* : une information à attribuer.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/15/peages-autoroutiers-philippe-tabarot-ministre-des-transports-denonce-les-hausses-delirantes-proposees-par-vinci_6821860_3234.html", titre: 'Péages autoroutiers : Philippe Tabarot, ministre des transports, dénonce les hausses « délirantes » proposées par Vinci', extrait: 'Selon « Le Parisien », Vinci avait proposé des augmentations de 30 ou 60 %, en réponse au triplement d’une taxe sur le chiffre d’affaires des sociétés concessionnaires.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/de-fausses-menaces-delirantes-on-vous-explique-la-passe-d-armes-entre-vinci-et-le-gouvernement-autour-de-la-hausse-des-tarifs-des-peages_8330163.html", titre: '"De fausses menaces délirantes" : on vous explique la passe d\'armes entre Vinci et le gouvernement autour de la hausse des tarifs des péages', extrait: 'Le concessionnaire autoroutier a menacé d\'augmenter très fortement ses tarifs en réponse à l\'alourdissement d\'une taxe prévue dans le budget.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/economie/transports/autoroutes-le-ministre-des-transports-denonce-la-methode-profondement-indecente-et-les-peages-delirants-voulus-par-vinci-20261215_ZIRJFL7L5VCJJBV3FDBXONA3VQ/", titre: 'Autoroutes : le ministre des Transports dénonce la méthode «profondément indécente» et les péages «délirants» voulus par Vinci', extrait: 'Devant l’Assemblée nationale ce mardi 15 décembre, Philippe Tabarot a dénoncé la proposition de nouvelle grille tarifaire brandie par le groupe sur ses tronçons, en réponse au triplement d’une taxe sur le chiffre d’affaires des concessionna...' }
       ]
     }
   ],
@@ -1186,8 +1230,120 @@ window.SCOOP_DAYS['2026-12-15'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Combien de prisonniers de guerre chaque camp a-t-il échangés lors de la première phase de l'échange russo-ukrainien ?",
+          "c": [
+            "100",
+            "500",
+            "1 702",
+            "3 404"
+          ],
+          "a": 1,
+          "x": "Franceinfo, France 24 : 500 prisonniers de chaque camp ont été échangés mardi.",
+          "qv": [
+            "Quel est le nombre de prisonniers échangés par chaque camp mardi 15 décembre ?",
+            "Combien de militaires chaque camp a-t-il rendus lors de la première phase ?",
+            "Quel chiffre correspond aux échanges de mardi, pour un camp ?",
+            "Lors de la première phase en Biélorussie, combien de prisonniers de chaque côté ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "L'échange de prisonniers entre la Russie et l'Ukraine se déroule en Biélorussie.",
+          "a": true,
+          "x": "Le Monde, BBC News : la première phase a eu lieu en Biélorussie.",
+          "vv": [
+            {
+              "q": "L'opération doit permettre la libération de 3 404 prisonniers au total.",
+              "a": true,
+              "x": "Le Monde : 1 702 de chaque côté, selon Moscou."
+            },
+            {
+              "q": "L'échange a été convenu lors de pourparlers à Abou Dhabi.",
+              "a": true,
+              "x": "BBC News : il avait été convenu lors de pourparlers à Abou Dhabi le mois dernier."
+            },
+            {
+              "q": "L'échange s'achève mardi soir.",
+              "a": false,
+              "x": "Le Monde : l'opération a lieu jusqu'à mercredi."
+            },
+            {
+              "q": "C'est le plus petit échange depuis 2022.",
+              "a": false,
+              "x": "C'est le plus important depuis le début de l'invasion."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Qui a dénoncé devant l'Assemblée nationale les hausses de péages « délirantes » proposées par Vinci ?",
+          "c": [
+            "Philippe Tabarot",
+            "Laurent Nuñez",
+            "Sébastien Lecornu",
+            "Gadi Eisenkot"
+          ],
+          "a": 0,
+          "x": "Le Monde, Libération : le ministre des Transports, Philippe Tabarot.",
+          "qv": [
+            "Quel ministre a qualifié de « délirantes » les hausses proposées par Vinci ?",
+            "Qui, au gouvernement, a critiqué la méthode du concessionnaire mardi ?",
+            "Quel ministre s'est exprimé à l'Assemblée sur les péages ?",
+            "Qui est le ministre des Transports cité dans l'affaire Vinci ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "En réponse à quelle mesure Vinci avait-il proposé des hausses de péages de 30 ou 60 % ?",
+          "c": [
+            "Le triplement d'une taxe sur le chiffre d'affaires des concessionnaires",
+            "La fin des péages gratuits",
+            "Une grève des salariés",
+            "La hausse du prix du carburant"
+          ],
+          "a": 0,
+          "x": "Le Monde : en réponse au triplement d'une taxe sur le chiffre d'affaires des concessionnaires.",
+          "qv": [
+            "Quelle taxe a déclenché la menace de hausses de péages ?",
+            "Pourquoi Vinci a-t-il évoqué des hausses de 30 ou 60 % ?",
+            "Quelle mesure du budget visait les sociétés concessionnaires ?",
+            "Que prévoit le budget qui a provoqué la riposte de Vinci ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Selon quel journal Vinci avait-il proposé des augmentations de 30 ou 60 % ? (un titre de presse)",
+          "a": [
+            "Le Parisien",
+            "le parisien",
+            "Parisien"
+          ],
+          "x": "Le Monde : « Selon Le Parisien », Vinci avait proposé des augmentations de 30 ou 60 %."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nLa Russie et l'Ukraine ont commencé mardi 15 décembre le plus grand échange de prisonniers depuis 2022 : 500 prisonniers de guerre de chaque camp ont été échangés en Biélorussie. L'opération, qui doit durer jusqu'à mercredi, doit libérer 3 404 prisonniers au total, selon Moscou.\n\n**Rédige** un chapô de 200 signes maximum.",
+          "max": 200,
+          "model": "Russie et Ukraine ont commencé mardi le plus grand échange de prisonniers depuis 2022 : 500 de chaque camp en Biélorussie, sur 3 404 prévus d'ici mercredi.",
+          "crit": [
+            "200 signes maximum",
+            "La Russie et l'Ukraine sont citées",
+            "Le chiffre de 500 prisonniers par camp apparaît",
+            "Il précise que c'est le plus grand échange depuis 2022"
+          ]
+        }
+      ]
     }
   ],
-  "updates": [{ "at": "11:00", "stories": [10, 11] }, { "at": "14:00", "stories": [12, 13, 14] }],
+  "updates": [{ "at": "11:00", "stories": [10, 11] }, { "at": "14:00", "stories": [12, 13, 14] }, { "at": "18:00", "stories": [15, 16] }],
   "shorts": []
 };
