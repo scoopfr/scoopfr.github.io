@@ -61,22 +61,40 @@ window.SCOOP_DAYS['2026-12-15'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/15/au-g20-les-europeens-opposent-a-vladimir-poutine-un-bloc-uni-en-soutien-a-l-ukraine_6821770_3210.html", titre: 'Au G20, les Européens opposent à Vladimir Poutine un bloc uni en soutien à l’Ukraine', extrait: 'Réunis à Miami sous la houlette de Donald Trump, les dirigeants des puissances européennes ont réfuté à tour de rôle, lundi, le discours prononcé en visioconférence par le président russe, dans lequel il a tenté de faire porter sur ses vois...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/au-g20-les-europeens-opposent-a-vladimir-poutine-un-bloc-uni-en-soutien-a-l-ukraine_6821770_3210.html",
+          "titre": "Au G20, les Européens opposent à Vladimir Poutine un bloc uni en soutien à l’Ukraine",
+          "extrait": "Réunis à Miami sous la houlette de Donald Trump, les dirigeants des puissances européennes ont réfuté à tour de rôle, lundi, le discours prononcé en visioconférence par le président russe, dans lequel il a tenté de faire porter sur ses vois..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-g20-intransigeance-vladimir-poutine-ukraine-europeens-font-front-donald-trump", titre: 'G20 : face à l\'intransigeance de Vladimir Poutine sur l\'Ukraine, les Européens font front', extrait: 'Invité par Donald Trump à s\'exprimer par visioconférence au sommet du G20 lundi, le président russe Vladimir Poutine a défendu sa guerre en Ukraine en invoquant le droit à l\'autodétermination des russophones et dénoncé les sanctions occiden...' },
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-g20-intransigeance-vladimir-poutine-ukraine-europeens-font-front-donald-trump",
+          "titre": "G20 : face à l'intransigeance de Vladimir Poutine sur l'Ukraine, les Européens font front",
+          "extrait": "Invité par Donald Trump à s'exprimer par visioconférence au sommet du G20 lundi, le président russe Vladimir Poutine a défendu sa guerre en Ukraine en invoquant le droit à l'autodétermination des russophones et dénoncé les sanctions occiden..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261214-direct-sommet-du-g20-aux-%C3%A9tats-unis-donald-trump-re%C3%A7oit-en-floride-les-dirigeants-mondiaux-sur-fond-de-multiples-tensions", titre: 'Sommet du G20: les dirigeants européens exhortent Vladimir Poutine à mettre fin à la guerre en Ukraine', extrait: 'Le président américain Donald Trump accueille, lundi 14 et mardi 15 décembre, le sommet du G20 à Doral, près de Miami, en Floride. La guerre en Ukraine a marqué cette première journée : plusieurs dirigeants européens ont interpellé Vladimir...' },
+          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261214-direct-sommet-du-g20-aux-%C3%A9tats-unis-donald-trump-re%C3%A7oit-en-floride-les-dirigeants-mondiaux-sur-fond-de-multiples-tensions",
+          "titre": "Sommet du G20: les dirigeants européens exhortent Vladimir Poutine à mettre fin à la guerre en Ukraine",
+          "extrait": "Le président américain Donald Trump accueille, lundi 14 et mardi 15 décembre, le sommet du G20 à Doral, près de Miami, en Floride. La guerre en Ukraine a marqué cette première journée : plusieurs dirigeants européens ont interpellé Vladimir..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/europe/au-g20-leurope-fait-front-contre-poutine-apres-son-discours-niant-linvasion-de-lukraine-20261214_D2U7FH4VKVCJREGAAIECM5FVM4/", titre: 'Au G20, l’Europe fait front contre Poutine après son discours niant l’invasion de l’Ukraine', extrait: 'Les pays européens ont fait tourner lundi 14 décembre la première session du G20 présidée par Donald Trump au réquisitoire contre le président russe, après que ce dernier a repris, en visioconférence, les arguments habituels pour justifier ...' },
+          "url": "https://www.liberation.fr/international/europe/au-g20-leurope-fait-front-contre-poutine-apres-son-discours-niant-linvasion-de-lukraine-20261214_D2U7FH4VKVCJREGAAIECM5FVM4/",
+          "titre": "Au G20, l’Europe fait front contre Poutine après son discours niant l’invasion de l’Ukraine",
+          "extrait": "Les pays européens ont fait tourner lundi 14 décembre la première session du G20 présidée par Donald Trump au réquisitoire contre le président russe, après que ce dernier a repris, en visioconférence, les arguments habituels pour justifier ..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss", titre: 'Trump says \'it takes two to tango\' to end war in Ukraine after Putin addresses G20', extrait: 'Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year\'s event.' },
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+          "titre": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+          "extrait": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit", titre: 'Divisions Over War in Ukraine Show as Putin Addresses G20 Summit', extrait: 'President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.' }
+          "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+          "titre": "Divisions Over War in Ukraine Show as Putin Addresses G20 Summit",
+          "extrait": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam."
+        }
       ]
     },
     {
@@ -88,22 +106,40 @@ window.SCOOP_DAYS['2026-12-15'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/14/raoni-figure-de-proue-de-la-lutte-pour-la-preservation-de-l-amazonie-et-de-ses-communautes-indigenes-est-mort_6821618_3382.html", titre: 'Raoni, figure de proue de la lutte pour la préservation de l’Amazonie et de ses communautés indigènes, est mort', extrait: 'Le cacique indigène kayapo Raoni Metuktire, porte-parole des populations natives du Brésil dont le combat l’a amené à côtoyer les plus grands de ce monde, est mort lundi 14 décembre dans le Mato Grosso.' },
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/14/raoni-figure-de-proue-de-la-lutte-pour-la-preservation-de-l-amazonie-et-de-ses-communautes-indigenes-est-mort_6821618_3382.html",
+          "titre": "Raoni, figure de proue de la lutte pour la préservation de l’Amazonie et de ses communautés indigènes, est mort",
+          "extrait": "Le cacique indigène kayapo Raoni Metuktire, porte-parole des populations natives du Brésil dont le combat l’a amené à côtoyer les plus grands de ce monde, est mort lundi 14 décembre dans le Mato Grosso."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/ameriques/amazonie/le-cacique-raoni-celebre-defenseur-de-l-amazonie-et-des-peuples-autochtones-est-mort-a-l-age-de-94-ans_8062043.html#xtor=RSS-3-[lestitres]", titre: 'Le cacique Raoni, célèbre défenseur de l\'Amazonie et des peuples autochtones, est mort à l\'âge de 94 ans', extrait: 'Reconnaissable à son grand plateau labial, le chef du peuple Kayapo a consacré sa vie à sensibiliser le monde à la déforestation et aux menaces qui pèsent sur les terres et les peuples indigènes.' },
+          "url": "https://www.franceinfo.fr/monde/ameriques/amazonie/le-cacique-raoni-celebre-defenseur-de-l-amazonie-et-des-peuples-autochtones-est-mort-a-l-age-de-94-ans_8062043.html#xtor=RSS-3-[lestitres]",
+          "titre": "Le cacique Raoni, célèbre défenseur de l'Amazonie et des peuples autochtones, est mort à l'âge de 94 ans",
+          "extrait": "Reconnaissable à son grand plateau labial, le chef du peuple Kayapo a consacré sa vie à sensibiliser le monde à la déforestation et aux menaces qui pèsent sur les terres et les peuples indigènes."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261214-br%C3%A9sil-d%C3%A9c%C3%A8s-du-chef-indig%C3%A8ne-raoni-d%C3%A9fenseur-embl%C3%A9matique-de-l-amazonie", titre: 'Brésil: décès du chef indigène Raoni, icône mondiale de la lutte pour la défense de l\'Amazonie', extrait: 'Depuis ses terres du Xingu, en Amazonie brésilienne, le grand cacique Kayapo, devenu une icône mondiale de la lutte pour la défense de l\'Amazonie, s\'est éteint le 14 décembre 2026 à 94 ans. Son petit-fils, Roiti Metuktire, l\'a annoncé à l\'A...' },
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261214-br%C3%A9sil-d%C3%A9c%C3%A8s-du-chef-indig%C3%A8ne-raoni-d%C3%A9fenseur-embl%C3%A9matique-de-l-amazonie",
+          "titre": "Brésil: décès du chef indigène Raoni, icône mondiale de la lutte pour la défense de l'Amazonie",
+          "extrait": "Depuis ses terres du Xingu, en Amazonie brésilienne, le grand cacique Kayapo, devenu une icône mondiale de la lutte pour la défense de l'Amazonie, s'est éteint le 14 décembre 2026 à 94 ans. Son petit-fils, Roiti Metuktire, l'a annoncé à l'A..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/amerique/apres-la-mort-de-raoni-lula-et-macron-pleurent-la-mort-dun-geant-de-la-lutte-pour-lenvironnement-et-dun-ami-20261214_2AIF4U6JH5HWVFE5UIVUJ5ZQLY/", titre: 'Après la mort de Raoni, Lula et Macron pleurent la mort d’un «géant» de la lutte pour l’environnement et d’un «ami»', extrait: 'Plusieurs personnalités du Brésil et d’ailleurs ont réagi à la mort du chef du peuple Kaiapo, ce lundi 14 décembre. Il s’était mué au fil des années en protecteur symbolique de ses forêts amazoniennes.' },
+          "url": "https://www.liberation.fr/international/amerique/apres-la-mort-de-raoni-lula-et-macron-pleurent-la-mort-dun-geant-de-la-lutte-pour-lenvironnement-et-dun-ami-20261214_2AIF4U6JH5HWVFE5UIVUJ5ZQLY/",
+          "titre": "Après la mort de Raoni, Lula et Macron pleurent la mort d’un «géant» de la lutte pour l’environnement et d’un «ami»",
+          "extrait": "Plusieurs personnalités du Brésil et d’ailleurs ont réagi à la mort du chef du peuple Kaiapo, ce lundi 14 décembre. Il s’était mué au fil des années en protecteur symbolique de ses forêts amazoniennes."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261214-raoni-la-mort-du-gardien-de-l-amazonie", titre: 'Raoni: la mort du gardien de l\'Amazonie', extrait: 'Raoni s\'est éteint seulement un mois après que le président brésilien a reconnu les droits de sa tribu, les kayapos, sur leurs terres. Raoni avait été révélé au grand public grâce à un documentaire en 1978 sur son combat contre la déforesta...' },
+          "url": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261214-raoni-la-mort-du-gardien-de-l-amazonie",
+          "titre": "Raoni: la mort du gardien de l'Amazonie",
+          "extrait": "Raoni s'est éteint seulement un mois après que le président brésilien a reconnu les droits de sa tribu, les kayapos, sur leurs terres. Raoni avait été révélé au grand public grâce à un documentaire en 1978 sur son combat contre la déforesta..."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/autochtones/2307330/bresil-deces-raoni-chef-autochtone-amazonie", titre: 'Brésil : mort du chef autochtone Raoni, défenseur emblématique de l’Amazonie', extrait: 'Il a sillonné le monde pour plaider la cause de la forêt amazonienne et des communautés traditionnelles.' }
+          "url": "https://ici.radio-canada.ca/article/autochtones/2307330/bresil-deces-raoni-chef-autochtone-amazonie",
+          "titre": "Brésil : mort du chef autochtone Raoni, défenseur emblématique de l’Amazonie",
+          "extrait": "Il a sillonné le monde pour plaider la cause de la forêt amazonienne et des communautés traditionnelles."
+        }
       ]
     },
     {
@@ -115,16 +151,28 @@ window.SCOOP_DAYS['2026-12-15'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/destruction-du-hamas-et-recherche-de-rationalite-la-strategie-pour-gaza-du-nouveau-premier-ministre-d-israel-gadi-eisenkot_8328558.html#xtor=RSS-3-[lestitres]", titre: '"Destruction du Hamas" et recherche de "rationalité" : la stratégie pour Gaza du nouveau Premier ministre d’Israël, Gadi Eisenkot', extrait: 'Le chef du gouvernement israélien a promis de parvenir à son objectif en dix-huit mois, tandis que son ministre des Affaires étrangères a reconnu "la souffrance" des Gazaouis, qu\'il a qualifiée de "tragédie humaine".' },
+          "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/destruction-du-hamas-et-recherche-de-rationalite-la-strategie-pour-gaza-du-nouveau-premier-ministre-d-israel-gadi-eisenkot_8328558.html#xtor=RSS-3-[lestitres]",
+          "titre": "\"Destruction du Hamas\" et recherche de \"rationalité\" : la stratégie pour Gaza du nouveau Premier ministre d’Israël, Gadi Eisenkot",
+          "extrait": "Le chef du gouvernement israélien a promis de parvenir à son objectif en dix-huit mois, tandis que son ministre des Affaires étrangères a reconnu \"la souffrance\" des Gazaouis, qu'il a qualifiée de \"tragédie humaine\"."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261215-isra%C3%ABl-comment-l-attaque-du-7-octobre-imprime-sa-marque-au-gouvernement-eisenkot", titre: 'Israël: comment l\'attaque du 7-Octobre imprime de sa marque la coalition de Gadi Eisenkot', extrait: 'Plus de trois ans après les événements du 7 octobre 2023, Israël va mettre en place une commission d’enquête indépendante. Selon les chiffres, 70% des Israéliens veulent connaître la vérité sur les failles de sécurité qui ont permis l’attaq...' },
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261215-isra%C3%ABl-comment-l-attaque-du-7-octobre-imprime-sa-marque-au-gouvernement-eisenkot",
+          "titre": "Israël: comment l'attaque du 7-Octobre imprime de sa marque la coalition de Gadi Eisenkot",
+          "extrait": "Plus de trois ans après les événements du 7 octobre 2023, Israël va mettre en place une commission d’enquête indépendante. Selon les chiffres, 70% des Israéliens veulent connaître la vérité sur les failles de sécurité qui ont permis l’attaq..."
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/international/141226/les-etats-arabes-n-attendent-pas-grand-chose-du-nouveau-premier-ministre-israelien", titre: 'Les États arabes n’attendent pas grand-chose du nouveau premier ministre israélien', extrait: 'Hormis quelques capitales soulagées du départ de Nétanyahou, les États arabes se montrent circonspects face au gouvernement de Gadi Eisenkot. Tout juste espèrent-ils une politique moins brutale, alors que le ministre des affaires étrangères...' },
+          "url": "https://www.mediapart.fr/journal/international/141226/les-etats-arabes-n-attendent-pas-grand-chose-du-nouveau-premier-ministre-israelien",
+          "titre": "Les États arabes n’attendent pas grand-chose du nouveau premier ministre israélien",
+          "extrait": "Hormis quelques capitales soulagées du départ de Nétanyahou, les États arabes se montrent circonspects face au gouvernement de Gadi Eisenkot. Tout juste espèrent-ils une politique moins brutale, alors que le ministre des affaires étrangères..."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html", titre: 'How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran', extrait: 'The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.' }
+          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+          "titre": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
+          "extrait": "The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say."
+        }
       ]
     },
     {
@@ -136,17 +184,26 @@ window.SCOOP_DAYS['2026-12-15'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/15/venezuela-la-presidente-par-interim-delcy-rodriguez-gracie-1-200-personnes-dont-des-prisonniers-politiques_6821698_3210.html", titre: 'Venezuela : la présidente par intérim Delcy Rodriguez gracie 1 200 personnes, dont des prisonniers politiques', extrait: 'La liste des personnes graciées n’a pas été communiquée mais des militaires en font partie. Environ 300 sont en prison, les autres sont soumis à des mesures de liberté surveillée.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/venezuela-la-presidente-par-interim-delcy-rodriguez-gracie-1-200-personnes-dont-des-prisonniers-politiques_6821698_3210.html",
+          "titre": "Venezuela : la présidente par intérim Delcy Rodriguez gracie 1 200 personnes, dont des prisonniers politiques",
+          "extrait": "La liste des personnes graciées n’a pas été communiquée mais des militaires en font partie. Environ 300 sont en prison, les autres sont soumis à des mesures de liberté surveillée."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-venezuela-grace-1-200-personnes-prisonniers-politiques-delcy-rodriguez", titre: 'Le Venezuela gracie 1 200 personnes, dont des prisonniers politiques', extrait: 'Près d\'un an après la capture de Nicolas Maduro, la présidente par intérim du Venezuela, Delcy Rodriguez, a annoncé lundi la grâce de 1 200 personnes poursuivies ou condamnées pour des actes de violence et de déstabilisation politique.' },
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-venezuela-grace-1-200-personnes-prisonniers-politiques-delcy-rodriguez",
+          "titre": "Le Venezuela gracie 1 200 personnes, dont des prisonniers politiques",
+          "extrait": "Près d'un an après la capture de Nicolas Maduro, la présidente par intérim du Venezuela, Delcy Rodriguez, a annoncé lundi la grâce de 1 200 personnes poursuivies ou condamnées pour des actes de violence et de déstabilisation politique."
+        },
         {
           "name": "AFP (via Le Figaro)",
           "url": "https://www.lefigaro.fr/international/venezuela-la-presidente-par-interim-annonce-la-grace-de-1200-personnes-dont-des-prisonniers-politiques-20261215"
         },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2307438/venezuela-rodriguez-prisonnier-grace", titre: 'Le gouvernement du Venezuela gracie 1200 personnes, dont des prisonniers politiques', extrait: 'Washington faisait pression sur Caracas pour la libération des prisonniers politiques.' },
+          "url": "https://ici.radio-canada.ca/article/info/2307438/venezuela-rodriguez-prisonnier-grace",
+          "titre": "Le gouvernement du Venezuela gracie 1200 personnes, dont des prisonniers politiques",
+          "extrait": "Washington faisait pression sur Caracas pour la libération des prisonniers politiques."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/le-venezuela-gracie-1200-personnes-dont-des-prisonniers-politiques"
@@ -162,10 +219,16 @@ window.SCOOP_DAYS['2026-12-15'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/15/etats-unis-la-justice-rejette-les-poursuites-contre-james-comey-ex-directeur-du-fbi-et-bete-noire-de-donald-trump_6821634_3210.html", titre: 'Etats-Unis : la justice rejette les poursuites contre James Comey, ex-directeur du FBI et bête noire de Donald Trump', extrait: 'Un juge nommé par Donald Trump a estimé que les procureurs n’avaient pas réussi à faire inculper l’ancien fonctionnaire devant un « grand jury » avant l’expiration du délai de dix ans et que l’exécutif ne pouvait pas « sanctionner à sa guis...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/etats-unis-la-justice-rejette-les-poursuites-contre-james-comey-ex-directeur-du-fbi-et-bete-noire-de-donald-trump_6821634_3210.html",
+          "titre": "Etats-Unis : la justice rejette les poursuites contre James Comey, ex-directeur du FBI et bête noire de Donald Trump",
+          "extrait": "Un juge nommé par Donald Trump a estimé que les procureurs n’avaient pas réussi à faire inculper l’ancien fonctionnaire devant un « grand jury » avant l’expiration du délai de dix ans et que l’exécutif ne pouvait pas « sanctionner à sa guis..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-etats-unis-juge-rejette-poursuites-contre-ex-patron-fbi-james-comey", titre: 'Aux États-Unis, un juge rejette des poursuites contre l\'ex-patron du FBI James Comey', extrait: 'Un juge américain a rejeté lundi des poursuites contre l\'ancien patron du FBI James Comey, bête noire de Donald Trump accusé par le ministère de la Justice d\'avoir fait fuiter des informations classées secret défense.' },
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-etats-unis-juge-rejette-poursuites-contre-ex-patron-fbi-james-comey",
+          "titre": "Aux États-Unis, un juge rejette des poursuites contre l'ex-patron du FBI James Comey",
+          "extrait": "Un juge américain a rejeté lundi des poursuites contre l'ancien patron du FBI James Comey, bête noire de Donald Trump accusé par le ministère de la Justice d'avoir fait fuiter des informations classées secret défense."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/un-juge-americain-rejette-les-poursuites-contre-james-comey-ex-directeur-du-fbi"
@@ -181,10 +244,16 @@ window.SCOOP_DAYS['2026-12-15'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-laurent-nunez-recoit-mardi-les-formations-politiques-pour-une-consultation-sur-les-dates-du-scrutin-presidentiel_6821351_823448.html", titre: 'EN DIRECT, présidentielle 2027 : Laurent Nuñez reçoit, mardi, les formations politiques pour une « consultation » sur les dates du scrutin présidentiel', extrait: 'Le premier tour est prévu le 18 avril 2027 et le second tour le 2 mai, au lendemain des défilés très politiques du 1ᵉʳ-Mai. Plusieurs candidats à la présidentielle, mais aussi le président du Sénat, Gérard Larcher, ont appelé à avancer le c...' },
+          "url": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-laurent-nunez-recoit-mardi-les-formations-politiques-pour-une-consultation-sur-les-dates-du-scrutin-presidentiel_6821351_823448.html",
+          "titre": "EN DIRECT, présidentielle 2027 : Laurent Nuñez reçoit, mardi, les formations politiques pour une « consultation » sur les dates du scrutin présidentiel",
+          "extrait": "Le premier tour est prévu le 18 avril 2027 et le second tour le 2 mai, au lendemain des défilés très politiques du 1ᵉʳ-Mai. Plusieurs candidats à la présidentielle, mais aussi le président du Sénat, Gérard Larcher, ont appelé à avancer le c..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/elections/vers-de-nouvelles-dates-pour-la-presidentielle-on-vous-explique-pourquoi-les-partis-recus-ce-mardi-par-laurent-nunez-sont-divises-sur-le-calendrier_8328471.html#xtor=RSS-3-[lestitres]", titre: 'Vers de nouvelles dates pour la présidentielle ? On vous explique pourquoi les partis, reçus ce mardi par Laurent Nuñez, sont divisés sur le calendrier', extrait: 'Le premier tour est actuellement fixé au 18 avril 2027 et le second au 2 mai, le lendemain des traditionnels défilés du 1er-Mai. Plusieurs candidats à l\'élection souhaitent anticiper le scrutin, mais les alternatives sont limitées.' }
+          "url": "https://www.franceinfo.fr/elections/vers-de-nouvelles-dates-pour-la-presidentielle-on-vous-explique-pourquoi-les-partis-recus-ce-mardi-par-laurent-nunez-sont-divises-sur-le-calendrier_8328471.html#xtor=RSS-3-[lestitres]",
+          "titre": "Vers de nouvelles dates pour la présidentielle ? On vous explique pourquoi les partis, reçus ce mardi par Laurent Nuñez, sont divisés sur le calendrier",
+          "extrait": "Le premier tour est actuellement fixé au 18 avril 2027 et le second au 2 mai, le lendemain des traditionnels défilés du 1er-Mai. Plusieurs candidats à l'élection souhaitent anticiper le scrutin, mais les alternatives sont limitées."
+        }
       ]
     },
     {
@@ -196,14 +265,20 @@ window.SCOOP_DAYS['2026-12-15'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/15/le-reseau-2g-disparait-definitivement-en-france-mardi_6821731_3234.html", titre: 'Le réseau 2G disparaît définitivement en France, mardi', extrait: 'Après Orange en octobre, les opérateurs Bouygues Telecom et SFR vont éteindre leurs réseaux 2G. Plusieurs appareils sont concernés comme certains systèmes d’alarme d’ascenseurs, qui fonctionnent comme des téléphones pour joindre un centre d...' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/15/le-reseau-2g-disparait-definitivement-en-france-mardi_6821731_3234.html",
+          "titre": "Le réseau 2G disparaît définitivement en France, mardi",
+          "extrait": "Après Orange en octobre, les opérateurs Bouygues Telecom et SFR vont éteindre leurs réseaux 2G. Plusieurs appareils sont concernés comme certains systèmes d’alarme d’ascenseurs, qui fonctionnent comme des téléphones pour joindre un centre d..."
+        },
         {
           "name": "AFP (via Le Figaro)",
           "url": "https://www.lefigaro.fr/secteur/high-tech/encore-utilise-dans-certains-ascenseurs-le-reseau-mobile-2g-definitivement-eteint-ce-mardi-20261215"
         },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/societe/4270103-20261215-si-ascenseurs-dependent-encore-reseau-2g-eteint-mardi?at_medium=display&at_campaign=149", titre: 'Même si des ascenseurs en dépendent encore, le réseau 2G s’éteint ce mardi', extrait: 'Après Orange, Bouygues Telecom et SFR vont éteindre leurs réseaux 2G alors que des appareils en ont toujours besoin' }
+          "url": "https://www.20minutes.fr/societe/4270103-20261215-si-ascenseurs-dependent-encore-reseau-2g-eteint-mardi?at_medium=display&at_campaign=149",
+          "titre": "Même si des ascenseurs en dépendent encore, le réseau 2G s’éteint ce mardi",
+          "extrait": "Après Orange, Bouygues Telecom et SFR vont éteindre leurs réseaux 2G alors que des appareils en ont toujours besoin"
+        }
       ]
     },
     {
@@ -215,10 +290,16 @@ window.SCOOP_DAYS['2026-12-15'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/14/les-futurs-billets-en-euros-devoiles-des-oiseaux-des-rivieres-et-des-institutions-europeennes_6821625_3234.html", titre: 'Les futurs billets en euros dévoilés : des oiseaux, des rivières et des institutions européennes', extrait: 'Après cinq années de comités et de consultations, la Banque centrale européenne a suivi l’avis du grand public et rejeté l’idée de faire figurer des personnalités sur les nouveaux billets de banque, présentés lundi, qui seront en circulatio...' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/14/les-futurs-billets-en-euros-devoiles-des-oiseaux-des-rivieres-et-des-institutions-europeennes_6821625_3234.html",
+          "titre": "Les futurs billets en euros dévoilés : des oiseaux, des rivières et des institutions européennes",
+          "extrait": "Après cinq années de comités et de consultations, la Banque centrale européenne a suivi l’avis du grand public et rejeté l’idée de faire figurer des personnalités sur les nouveaux billets de banque, présentés lundi, qui seront en circulatio..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/economie/4270047-20261214-euros-nouveaux-billets-devoiles-voici-quoi-ressemblent?at_medium=display&at_campaign=149", titre: 'Euros : Les nouveaux billets dévoilés, voici à quoi ils ressemblent', extrait: 'Les nouveaux billets de la monnaie européenne ont été dévoilés ce lundi par la BCE' }
+          "url": "https://www.20minutes.fr/economie/4270047-20261214-euros-nouveaux-billets-devoiles-voici-quoi-ressemblent?at_medium=display&at_campaign=149",
+          "titre": "Euros : Les nouveaux billets dévoilés, voici à quoi ils ressemblent",
+          "extrait": "Les nouveaux billets de la monnaie européenne ont été dévoilés ce lundi par la BCE"
+        }
       ]
     },
     {
@@ -230,10 +311,16 @@ window.SCOOP_DAYS['2026-12-15'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/15/la-coree-du-nord-veut-accelerer-son-programme-nucleaire-face-aux-menaces-ennemies_6821632_3210.html", titre: 'La Corée du Nord veut accélérer son programme nucléaire face aux menaces ennemies', extrait: 'Dénonçant les pressions de Washington, Séoul et Tokyo, et malgré les sanctions de l’ONU, Pyongyang entend approfondir son développement d’armes nucléaires.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/la-coree-du-nord-veut-accelerer-son-programme-nucleaire-face-aux-menaces-ennemies_6821632_3210.html",
+          "titre": "La Corée du Nord veut accélérer son programme nucléaire face aux menaces ennemies",
+          "extrait": "Dénonçant les pressions de Washington, Séoul et Tokyo, et malgré les sanctions de l’ONU, Pyongyang entend approfondir son développement d’armes nucléaires."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/asie-pacifique/20261214-coree-du-nord-reviser-strategie-defense-nucleaire-accelerer-programme-kim-jong-un", titre: 'La Corée du Nord veut réviser sa stratégie de défense nucléaire et accélérer son programme', extrait: 'En réponse à ce qu\'elle décrit comme des menaces des États-Unis, de la Corée du Sud et du Japon, la Corée du Nord a annoncé mardi qu\'elle comptait réviser sa stratégie de défense nucléaire. La veille, Kim Jong-un a visité une base d\'armes n...' },
+          "url": "https://www.france24.com/fr/asie-pacifique/20261214-coree-du-nord-reviser-strategie-defense-nucleaire-accelerer-programme-kim-jong-un",
+          "titre": "La Corée du Nord veut réviser sa stratégie de défense nucléaire et accélérer son programme",
+          "extrait": "En réponse à ce qu'elle décrit comme des menaces des États-Unis, de la Corée du Sud et du Japon, la Corée du Nord a annoncé mardi qu'elle comptait réviser sa stratégie de défense nucléaire. La veille, Kim Jong-un a visité une base d'armes n..."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/pyongyang-revoit-sa-strategie-de-defense-nucleaire-face-aux-menaces-ennemies"
@@ -253,10 +340,16 @@ window.SCOOP_DAYS['2026-12-15'] = {
         },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/afrique/20261215-pour-la-premi%C3%A8re-fois-de-son-histoire-le-maroc-nomme-une-ambassadrice-en-isra%C3%ABl", titre: 'Pour la première fois de son histoire, le Maroc nomme une ambassadrice en Israël', extrait: 'Le poste sera occupé par Zineb Bentahila, une diplomate de carrière jusqu\'alors en poste à Washington où elle était la numéro deux de l\'ambassade du Maroc aux États-Unis. À travers cette nomination, Rabat et Tel Aviv poursuivent leur rappro...' },
+          "url": "https://www.rfi.fr/fr/afrique/20261215-pour-la-premi%C3%A8re-fois-de-son-histoire-le-maroc-nomme-une-ambassadrice-en-isra%C3%ABl",
+          "titre": "Pour la première fois de son histoire, le Maroc nomme une ambassadrice en Israël",
+          "extrait": "Le poste sera occupé par Zineb Bentahila, une diplomate de carrière jusqu'alors en poste à Washington où elle était la numéro deux de l'ambassade du Maroc aux États-Unis. À travers cette nomination, Rabat et Tel Aviv poursuivent leur rappro..."
+        },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador", titre: 'Morocco appoints first ambassador to Israel to deepen ties', extrait: 'Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, th...' }
+          "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+          "titre": "Morocco appoints first ambassador to Israel to deepen ties",
+          "extrait": "Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, th..."
+        }
       ]
     },
     {
@@ -268,19 +361,34 @@ window.SCOOP_DAYS['2026-12-15'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/15/l-hommage-national-a-ginette-kolinka-ne-peut-pas-avoir-lieu-en-excluant-le-rn-estime-marine-le-pen_6821803_823448.html", titre: 'L’hommage national à Ginette Kolinka ne peut pas avoir lieu en « excluant » le RN, estime Marine Le Pen', extrait: 'Sa famille, qui envisage de ne pas assister à la cérémonie si le parti d’extrême droite est présent, peut « refuser l’hommage national » si elle y voit « un inconvénient », a affirmé la candidate à l’élection présidentielle.' },
+          "url": "https://www.lemonde.fr/politique/article/2026/12/15/l-hommage-national-a-ginette-kolinka-ne-peut-pas-avoir-lieu-en-excluant-le-rn-estime-marine-le-pen_6821803_823448.html",
+          "titre": "L’hommage national à Ginette Kolinka ne peut pas avoir lieu en « excluant » le RN, estime Marine Le Pen",
+          "extrait": "Sa famille, qui envisage de ne pas assister à la cérémonie si le parti d’extrême droite est présent, peut « refuser l’hommage national » si elle y voit « un inconvénient », a affirmé la candidate à l’élection présidentielle."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/politique/front-national/hommage-a-ginette-kolinka-a-chaque-fois-que-la-republique-nous-convoque-nous-repondons-present-affirme-le-depute-rn-sebastien-chenu_8329887.html#xtor=RSS-3-[lestitres]", titre: 'Hommage à Ginette Kolinka : "À chaque fois que la République nous convoque, nous répondons présent", affirme le député RN Sébastien Chenu', extrait: 'Le député du Rassemblement national affirme mardi sur franceinfo que son parti sera représenté lors de l\'hommage national à Ginette Kolinka, malgré l\'opposition de la famille.' },
+          "url": "https://www.franceinfo.fr/politique/front-national/hommage-a-ginette-kolinka-a-chaque-fois-que-la-republique-nous-convoque-nous-repondons-present-affirme-le-depute-rn-sebastien-chenu_8329887.html#xtor=RSS-3-[lestitres]",
+          "titre": "Hommage à Ginette Kolinka : \"À chaque fois que la République nous convoque, nous répondons présent\", affirme le député RN Sébastien Chenu",
+          "extrait": "Le député du Rassemblement national affirme mardi sur franceinfo que son parti sera représenté lors de l'hommage national à Ginette Kolinka, malgré l'opposition de la famille."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/france/20261215-hommage-ginette-kolinka-le-pen-presence-rn-ceremonie-invalides-extreme-droite", titre: 'Hommage à Ginette Kolinka : pour Marine Le Pen, la cérémonie ne peut se faire en "excluant" le RN', extrait: 'Alors que la famille de Ginette Kolinka a exprimé son opposition à la présence du RN lors de l\'hommage national organisé jeudi en mémoire de l\'une des dernières rescapées du camp d\'Auschwitz-Birkenau, décédée à l\'âge de 101 ans, Marine Le P...' },
+          "url": "https://www.france24.com/fr/france/20261215-hommage-ginette-kolinka-le-pen-presence-rn-ceremonie-invalides-extreme-droite",
+          "titre": "Hommage à Ginette Kolinka : pour Marine Le Pen, la cérémonie ne peut se faire en \"excluant\" le RN",
+          "extrait": "Alors que la famille de Ginette Kolinka a exprimé son opposition à la présence du RN lors de l'hommage national organisé jeudi en mémoire de l'une des dernières rescapées du camp d'Auschwitz-Birkenau, décédée à l'âge de 101 ans, Marine Le P..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/politique/hommage-a-ginette-kolinka-marine-le-pen-estime-que-cette-commemoration-ne-peut-pas-se-faire-en-excluant-le-rn-20261215", titre: 'Hommage à Ginette Kolinka : Marine Le Pen estime que cette commémoration ne peut pas se faire en «excluant» le RN', extrait: 'La famille de la rescapée d’Auschwitz-Birkenau envisage de boycotter la cérémonie si des représentants du Rassemblement national y participent. Marine Le Pen estime toutefois leur présence légitime.' },
+          "url": "https://www.lefigaro.fr/politique/hommage-a-ginette-kolinka-marine-le-pen-estime-que-cette-commemoration-ne-peut-pas-se-faire-en-excluant-le-rn-20261215",
+          "titre": "Hommage à Ginette Kolinka : Marine Le Pen estime que cette commémoration ne peut pas se faire en «excluant» le RN",
+          "extrait": "La famille de la rescapée d’Auschwitz-Birkenau envisage de boycotter la cérémonie si des représentants du Rassemblement national y participent. Marine Le Pen estime toutefois leur présence légitime."
+        },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-estime-que-lhommage-a-ginette-kolinka-ne-peut-pas-se-faire-en-excluant-le-rassemblement-national-2205e42c-f868-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Présidentielle 2027. Marine Le Pen estime que l’hommage à Ginette Kolinka ne peut pas se faire en « excluant » le Rassemblement national', extrait: 'Marine Le Pen revendique la participation du Rassemblement national à l’hommage national prévu pour Ginette Kolinka, rescapée d’Auschwitz. La famille de Ginette Kolinka s’oppose à la présence du RN lors de la cérémonie. Marine Le Pen soutie...' },
+          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-estime-que-lhommage-a-ginette-kolinka-ne-peut-pas-se-faire-en-excluant-le-rassemblement-national-2205e42c-f868-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Présidentielle 2027. Marine Le Pen estime que l’hommage à Ginette Kolinka ne peut pas se faire en « excluant » le Rassemblement national",
+          "extrait": "Marine Le Pen revendique la participation du Rassemblement national à l’hommage national prévu pour Ginette Kolinka, rescapée d’Auschwitz. La famille de Ginette Kolinka s’oppose à la présence du RN lors de la cérémonie. Marine Le Pen soutie..."
+        },
         {
           "name": "RFI",
           "url": "https://www.rfi.fr/fr/france/20261215-hommage-national-%C3%A0-ginette-kolinka-le-rn-maintient-sa-participation-malgr%C3%A9-l-opposition-de-la-famille",
@@ -290,6 +398,16 @@ window.SCOOP_DAYS['2026-12-15'] = {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/france/marine-le-pen-estime-normal-que-le-rn-assiste-a-l-hommage-national-a-ginette-kolinka-malgre-l-opposition-de-la-famille",
           "ajout": "14:00"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/elections/obseques-de-ginette-kolinka-le-rn-sinvite-aux-invalides-contre-la-volonte-de-la-famille-20261215_F2ILYT7K5ZAXXDXQNVXLEMBDTU/",
+          "ajout": "21:00"
+        },
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/politique/151226/hommage-ginette-kolinka-l-indecence-du-rn-l-apathie-d-emmanuel-macron",
+          "ajout": "21:00"
         }
       ]
     },
@@ -302,16 +420,28 @@ window.SCOOP_DAYS['2026-12-15'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/15/pillages-du-17-octobre-a-paris-pres-de-230-personnes-ont-ete-presentees-a-la-justice-a-ce-stade_6821814_3224.html", titre: 'Pillages du 17 octobre à Paris : « près de 230 personnes » ont été présentées à la justice', extrait: 'Les suspects ont été identifiés à l’aide des traces prélevées par la police technique et scientifique, de la vidéosurveillance, des données de téléphonie et de témoignages, selon la procureure de la République de Paris.' },
+          "url": "https://www.lemonde.fr/societe/article/2026/12/15/pillages-du-17-octobre-a-paris-pres-de-230-personnes-ont-ete-presentees-a-la-justice-a-ce-stade_6821814_3224.html",
+          "titre": "Pillages du 17 octobre à Paris : « près de 230 personnes » ont été présentées à la justice",
+          "extrait": "Les suspects ont été identifiés à l’aide des traces prélevées par la police technique et scientifique, de la vidéosurveillance, des données de téléphonie et de témoignages, selon la procureure de la République de Paris."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/pillages-du-17-octobre-a-paris-pres-de-230-personnes-ont-ete-presentees-a-la-justice-en-deux-mois-selon-le-parquet_8329950.html#xtor=RSS-3-[lestitres]", titre: 'Pillages du 17 octobre à Paris : "près de 230 personnes" ont été présentées à la justice en deux mois, selon le parquet', extrait: 'Si la plupart ont été déférées dans les jours qui ont suivi les faits, une soixantaine de mis en cause l\'ont été depuis. Les enquêteurs ont entamé lundi un vaste coup de filet dans le cadre de l\'enquête sur ces pillages.' },
+          "url": "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/pillages-du-17-octobre-a-paris-pres-de-230-personnes-ont-ete-presentees-a-la-justice-en-deux-mois-selon-le-parquet_8329950.html#xtor=RSS-3-[lestitres]",
+          "titre": "Pillages du 17 octobre à Paris : \"près de 230 personnes\" ont été présentées à la justice en deux mois, selon le parquet",
+          "extrait": "Si la plupart ont été déférées dans les jours qui ont suivi les faits, une soixantaine de mis en cause l'ont été depuis. Les enquêteurs ont entamé lundi un vaste coup de filet dans le cadre de l'enquête sur ces pillages."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/faits-divers/pillages-du-17-octobre-a-paris-pres-de-230-personnes-deferees-en-deux-mois-a-ce-stade-a-la-justice-20261215", titre: 'Pillages du 17 octobre à Paris : de nouvelles interpellations cette semaine, près de 230 personnes déférées à la justice en deux mois', extrait: 'Près de deux mois après les pillages du 17 octobre à Paris, 200 enquêteurs tentent de retracer et d’identifier les pillards qui ont saccagé la capitale. La procureure Laure Beccuau a précisé ce mardi qu’il s’agissait surtout d’«hommes» et d...' },
+          "url": "https://www.lefigaro.fr/faits-divers/pillages-du-17-octobre-a-paris-pres-de-230-personnes-deferees-en-deux-mois-a-ce-stade-a-la-justice-20261215",
+          "titre": "Pillages du 17 octobre à Paris : de nouvelles interpellations cette semaine, près de 230 personnes déférées à la justice en deux mois",
+          "extrait": "Près de deux mois après les pillages du 17 octobre à Paris, 200 enquêteurs tentent de retracer et d’identifier les pillards qui ont saccagé la capitale. La procureure Laure Beccuau a précisé ce mardi qu’il s’agissait surtout d’«hommes» et d..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/societe/police-justice/chaos-du-17-octobre-plusieurs-suspects-identifies-par-les-enqueteurs-et-places-en-garde-a-vue-20261214_S2E55U6IPRA3DAD4OJGLQ5MCXA/", titre: 'Chaos du 17 octobre : nouveau coup de filet à Paris, «près de 230 personnes» présentées à la justice en deux mois', extrait: 'Une trentaine d’auteurs présumés de pillages lors de la journée de mobilisation «contre la vie chère» ont été appréhendés par les autorités lundi 14 décembre, annonce France Inter.' }
+          "url": "https://www.liberation.fr/societe/police-justice/chaos-du-17-octobre-plusieurs-suspects-identifies-par-les-enqueteurs-et-places-en-garde-a-vue-20261214_S2E55U6IPRA3DAD4OJGLQ5MCXA/",
+          "titre": "Chaos du 17 octobre : nouveau coup de filet à Paris, «près de 230 personnes» présentées à la justice en deux mois",
+          "extrait": "Une trentaine d’auteurs présumés de pillages lors de la journée de mobilisation «contre la vie chère» ont été appréhendés par les autorités lundi 14 décembre, annonce France Inter."
+        }
       ]
     },
     {
@@ -323,13 +453,22 @@ window.SCOOP_DAYS['2026-12-15'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/15/israel-cherche-a-ameliorer-ses-relations-avec-l-ue-et-promet-d-agir-contre-les-colons-en-cisjordanie-occupee-un-phenomene-qui-nous-fait-honte-affirme-yair-lapid_6821834_3210.html", titre: 'Le nouveau gouvernement d’Israël promet d’agir contre les violences des colons en Cisjordanie occupée, « un phénomène qui nous fait honte »', extrait: 'Yaïr Lapid, ministre des affaires étrangères israélien, a dit sa volonté d’améliorer ses relations avec l’UE, premier partenaire commercial du pays, lors d’une visite de la cheffe de la diplomatie européenne, Kaja Kallas.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/israel-cherche-a-ameliorer-ses-relations-avec-l-ue-et-promet-d-agir-contre-les-colons-en-cisjordanie-occupee-un-phenomene-qui-nous-fait-honte-affirme-yair-lapid_6821834_3210.html",
+          "titre": "Le nouveau gouvernement d’Israël promet d’agir contre les violences des colons en Cisjordanie occupée, « un phénomène qui nous fait honte »",
+          "extrait": "Yaïr Lapid, ministre des affaires étrangères israélien, a dit sa volonté d’améliorer ses relations avec l’UE, premier partenaire commercial du pays, lors d’une visite de la cheffe de la diplomatie européenne, Kaja Kallas."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/moyen-orient/20261215-kaja-kallas-en-isra%C3%ABl-pour-relancer-les-relations-entre-l-ue-et-le-gouvernement-post-netanyahu", titre: 'Kaja Kallas en Israël pour relancer les relations entre l\'UE et le gouvernement post-Netanyahu', extrait: 'Le nouveau gouvernement israélien a affirmé, mardi, vouloir améliorer ses relations avec l\'Union européenne (UE), disant qu\'il allait agir contre les violences de colons en Cisjordanie occupée, lors de la visite de sa cheffe de la diplomati...' },
+          "url": "https://www.france24.com/fr/moyen-orient/20261215-kaja-kallas-en-isra%C3%ABl-pour-relancer-les-relations-entre-l-ue-et-le-gouvernement-post-netanyahu",
+          "titre": "Kaja Kallas en Israël pour relancer les relations entre l'UE et le gouvernement post-Netanyahu",
+          "extrait": "Le nouveau gouvernement israélien a affirmé, mardi, vouloir améliorer ses relations avec l'Union européenne (UE), disant qu'il allait agir contre les violences de colons en Cisjordanie occupée, lors de la visite de sa cheffe de la diplomati..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261215-isra%C3%ABl-promet-d-agir-contre-la-violence-des-colons-et-cherche-%C3%A0-am%C3%A9liorer-les-relations-avec-l-ue", titre: 'Israël promet d’agir contre la violence des colons et cherche à améliorer les relations avec l’UE', extrait: 'Alors que la cheffe de la diplomatie européenne Kaja Kallas est en visite en Israël, le nouveau gouvernement israélien a affirmé mardi 15 décembre vouloir améliorer ses relations avec l\'Union européenne. Pour ce faire, son ministre des Affa...' }
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261215-isra%C3%ABl-promet-d-agir-contre-la-violence-des-colons-et-cherche-%C3%A0-am%C3%A9liorer-les-relations-avec-l-ue",
+          "titre": "Israël promet d’agir contre la violence des colons et cherche à améliorer les relations avec l’UE",
+          "extrait": "Alors que la cheffe de la diplomatie européenne Kaja Kallas est en visite en Israël, le nouveau gouvernement israélien a affirmé mardi 15 décembre vouloir améliorer ses relations avec l'Union européenne. Pour ce faire, son ministre des Affa..."
+        }
       ]
     },
     {
@@ -341,16 +480,30 @@ window.SCOOP_DAYS['2026-12-15'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/15/en-haiti-pres-de-300-morts-en-neuf-jours-dans-une-operation-contre-les-gangs-selon-les-nations-unies_6821835_3210.html", titre: 'En Haïti, près de 300 morts en neuf jours dans une opération contre les gangs, selon l’ONU', extrait: 'Le haut-commissaire des Nations unies aux droits de l’homme a demandé l’ouverture d’une enquête sur les faits survenus à Carrefour, vaste commune côtière d’un demi-million d’habitants contrôlée depuis près de trois ans par les groupes armés...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/en-haiti-pres-de-300-morts-en-neuf-jours-dans-une-operation-contre-les-gangs-selon-les-nations-unies_6821835_3210.html",
+          "titre": "En Haïti, près de 300 morts en neuf jours dans une opération contre les gangs, selon l’ONU",
+          "extrait": "Le haut-commissaire des Nations unies aux droits de l’homme a demandé l’ouverture d’une enquête sur les faits survenus à Carrefour, vaste commune côtière d’un demi-million d’habitants contrôlée depuis près de trois ans par les groupes armés..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261215-ha%C3%AFti-l-onu-d%C3%A9nonce-pr%C3%A8s-de-300-morts-en-9-jours-dans-une-op%C3%A9ration-des-autorit%C3%A9s-contre-les-gangs", titre: 'Haïti: l\'ONU dénonce la mort de près de 300 personnes en 9 jours dans une opération contre les gangs', extrait: 'Près de 300 personnes ont été tuées et 150 blessées en Haïti entre le 2 et le 10 décembre dans une vaste offensive des autorités contre les gangs qui contrôlaient une commune près de Port-au-Prince, a rapporté l\'ONU mardi 15 décembre, dans ...' },
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261215-ha%C3%AFti-l-onu-d%C3%A9nonce-pr%C3%A8s-de-300-morts-en-9-jours-dans-une-op%C3%A9ration-des-autorit%C3%A9s-contre-les-gangs",
+          "titre": "Haïti: l'ONU dénonce la mort de près de 300 personnes en 9 jours dans une opération contre les gangs",
+          "extrait": "Près de 300 personnes ont été tuées et 150 blessées en Haïti entre le 2 et le 10 décembre dans une vaste offensive des autorités contre les gangs qui contrôlaient une commune près de Port-au-Prince, a rapporté l'ONU mardi 15 décembre, dans ..."
+        },
         {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/international/haiti-pres-de-300-morts-en-neuf-jours-lors-d-une-offensive-des-autorites-contre-les-gangs-selon-l-onu-20261215"
         },
-        {"name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour", "ajout": "18:00"},
-        {"name": "Le Temps", "url": "https://www.letemps.ch/monde/ameriques/en-haiti-pres-de-300-morts-en-une-semaine-lors-d-une-offensive-contre-les-gangs-souleve-des-interrogations", "ajout": "18:00"}
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
+          "ajout": "18:00"
+        },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/monde/ameriques/en-haiti-pres-de-300-morts-en-une-semaine-lors-d-une-offensive-contre-les-gangs-souleve-des-interrogations",
+          "ajout": "18:00"
+        }
       ]
     },
     {
@@ -362,17 +515,40 @@ window.SCOOP_DAYS['2026-12-15'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/15/l-ue-autorise-le-systeme-de-conduite-assistee-de-tesla_6821828_3234.html", titre: 'L’UE autorise le système de conduite assistée de Tesla', extrait: 'Le constructeur américain a promis que le déploiement du logiciel commencerait dès que la Commission européenne publiera son approbation.' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/15/l-ue-autorise-le-systeme-de-conduite-assistee-de-tesla_6821828_3234.html",
+          "titre": "L’UE autorise le système de conduite assistée de Tesla",
+          "extrait": "Le constructeur américain a promis que le déploiement du logiciel commencerait dès que la Commission européenne publiera son approbation."
+        },
         {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/societes/les-pays-de-l-ue-autorisent-la-conduite-assistee-sur-les-vehicules-tesla-20261215"
         },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/economie/automobile/en-approuvant-le-systeme-de-conduite-assistee-de-tesla-leurope-va-faire-un-pas-vers-la-conduite-autonome-1ea1a8a8-f25e-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'En approuvant le système de « conduite assistée » de Tesla, l’Europe fait un pas vers la conduite autonome', extrait: 'La France a donné, ce mardi 15 décembre 2026, son feu vert au système de conduite assistée de Tesla. Cette technologie permet à la voiture de gérer seule sa trajectoire et sa vitesse, mais impose un conducteur vigilant et prêt à intervenir....' },
-        {"name": "France 24", "url": "https://www.france24.com/fr/europe/20261215-voitures-autonomes-l-ue-ouvre-la-voie-au-syst%C3%A8me-de-conduite-assist%C3%A9e-de-tesla", "ajout": "18:00"},
-        {"name": "20 Minutes", "url": "https://www.20minutes.fr/auto/4270225-20261215-automobile-tesla-obtient-feu-vert-deployer-conduite-assistee-ue", "ajout": "18:00"},
-        {"name": "Euronews", "url": "https://fr.euronews.com/2026/12/15/tesla-autorisee-a-deployer-sa-conduite-assistee-dans-les-27-pays-de-lue", "ajout": "18:00"}
+          "url": "https://www.ouest-france.fr/economie/automobile/en-approuvant-le-systeme-de-conduite-assistee-de-tesla-leurope-va-faire-un-pas-vers-la-conduite-autonome-1ea1a8a8-f25e-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "En approuvant le système de « conduite assistée » de Tesla, l’Europe fait un pas vers la conduite autonome",
+          "extrait": "La France a donné, ce mardi 15 décembre 2026, son feu vert au système de conduite assistée de Tesla. Cette technologie permet à la voiture de gérer seule sa trajectoire et sa vitesse, mais impose un conducteur vigilant et prêt à intervenir...."
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261215-voitures-autonomes-l-ue-ouvre-la-voie-au-syst%C3%A8me-de-conduite-assist%C3%A9e-de-tesla",
+          "ajout": "18:00"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/auto/4270225-20261215-automobile-tesla-obtient-feu-vert-deployer-conduite-assistee-ue",
+          "ajout": "18:00"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/15/tesla-autorisee-a-deployer-sa-conduite-assistee-dans-les-27-pays-de-lue",
+          "ajout": "18:00"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/economie/transports/conduite-assistee-les-vingt-sept-ouvrent-la-voie-a-tesla-pour-deployer-sa-technologie-en-france-et-dans-le-reste-de-leurope-20261215_SY4J5GJUP5HUZKZ6JXRU7AC2E4/",
+          "ajout": "21:00"
+        }
       ]
     },
     {
@@ -384,16 +560,28 @@ window.SCOOP_DAYS['2026-12-15'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-volodymyr-zelensky-a-paris-mercredi-pour-une-reunion-sur-la-defense-antiaerienne_6821338_3210.html", titre: 'EN DIRECT, guerre en Ukraine : la Russie et l’Ukraine lancent l’opération la plus importante d’échange de prisonniers depuis le début de l’invasion russe en 2022', extrait: 'Moscou a annoncé, mardi après-midi, un premier échange de 500 prisonniers de guerre avec Kiev. L’opération, qui a lieu jusqu’à mercredi en Biélorussie, doit permettre la libération de 3 404 prisonniers, soit 1 702 de chaque côté, selon les ...' },
+          "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-volodymyr-zelensky-a-paris-mercredi-pour-une-reunion-sur-la-defense-antiaerienne_6821338_3210.html",
+          "titre": "EN DIRECT, guerre en Ukraine : la Russie et l’Ukraine lancent l’opération la plus importante d’échange de prisonniers depuis le début de l’invasion russe en 2022",
+          "extrait": "Moscou a annoncé, mardi après-midi, un premier échange de 500 prisonniers de guerre avec Kiev. L’opération, qui a lieu jusqu’à mercredi en Biélorussie, doit permettre la libération de 3 404 prisonniers, soit 1 702 de chaque côté, selon les ..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-plus-grand-echange-de-prisonnier-depuis-le-debut-de-la-guerre-en-ukraine-commence-a-partir-de-mardi_8330403.html", titre: 'Le plus grand échange de prisonniers depuis le début de la guerre en Ukraine a commencé mardi, avec 500 militaires de chaque camp', extrait: 'Kiev et Moscou engagent le plus vaste échange de prisonniers depuis le début du conflit : 1 700 hommes de chaque camp vont rentrer chez eux. Certains sont en captivité depuis des mois ou des années.' },
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-plus-grand-echange-de-prisonnier-depuis-le-debut-de-la-guerre-en-ukraine-commence-a-partir-de-mardi_8330403.html",
+          "titre": "Le plus grand échange de prisonniers depuis le début de la guerre en Ukraine a commencé mardi, avec 500 militaires de chaque camp",
+          "extrait": "Kiev et Moscou engagent le plus vaste échange de prisonniers depuis le début du conflit : 1 700 hommes de chaque camp vont rentrer chez eux. Certains sont en captivité depuis des mois ou des années."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261215-la-russie-et-l-ukraine-entament-un-%C3%A9change-de-centaines-de-prisonniers-de-guerre", titre: 'La Russie et l\'Ukraine entament un échange de centaines de prisonniers de guerre', extrait: 'La Russie et l’Ukraine ont échangé, mardi,1 000 prisonniers de guerre, à raison de 500 de chaque côté, selon le ministère russe de la Défense. L\'opération, confirmée quelques heures plus tard par Volodymyr Zelensky et facilitée par les État...' },
+          "url": "https://www.france24.com/fr/europe/20261215-la-russie-et-l-ukraine-entament-un-%C3%A9change-de-centaines-de-prisonniers-de-guerre",
+          "titre": "La Russie et l'Ukraine entament un échange de centaines de prisonniers de guerre",
+          "extrait": "La Russie et l’Ukraine ont échangé, mardi,1 000 prisonniers de guerre, à raison de 500 de chaque côté, selon le ministère russe de la Défense. L'opération, confirmée quelques heures plus tard par Volodymyr Zelensky et facilitée par les État..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo", titre: 'Russia and Ukraine begin largest prisoner exchange of the war', extrait: 'The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.' }
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo",
+          "titre": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "extrait": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
+        }
       ]
     },
     {
@@ -405,13 +593,55 @@ window.SCOOP_DAYS['2026-12-15'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/15/peages-autoroutiers-philippe-tabarot-ministre-des-transports-denonce-les-hausses-delirantes-proposees-par-vinci_6821860_3234.html", titre: 'Péages autoroutiers : Philippe Tabarot, ministre des transports, dénonce les hausses « délirantes » proposées par Vinci', extrait: 'Selon « Le Parisien », Vinci avait proposé des augmentations de 30 ou 60 %, en réponse au triplement d’une taxe sur le chiffre d’affaires des sociétés concessionnaires.' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/15/peages-autoroutiers-philippe-tabarot-ministre-des-transports-denonce-les-hausses-delirantes-proposees-par-vinci_6821860_3234.html",
+          "titre": "Péages autoroutiers : Philippe Tabarot, ministre des transports, dénonce les hausses « délirantes » proposées par Vinci",
+          "extrait": "Selon « Le Parisien », Vinci avait proposé des augmentations de 30 ou 60 %, en réponse au triplement d’une taxe sur le chiffre d’affaires des sociétés concessionnaires."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/economie/budget/de-fausses-menaces-delirantes-on-vous-explique-la-passe-d-armes-entre-vinci-et-le-gouvernement-autour-de-la-hausse-des-tarifs-des-peages_8330163.html", titre: '"De fausses menaces délirantes" : on vous explique la passe d\'armes entre Vinci et le gouvernement autour de la hausse des tarifs des péages', extrait: 'Le concessionnaire autoroutier a menacé d\'augmenter très fortement ses tarifs en réponse à l\'alourdissement d\'une taxe prévue dans le budget.' },
+          "url": "https://www.franceinfo.fr/economie/budget/de-fausses-menaces-delirantes-on-vous-explique-la-passe-d-armes-entre-vinci-et-le-gouvernement-autour-de-la-hausse-des-tarifs-des-peages_8330163.html",
+          "titre": "\"De fausses menaces délirantes\" : on vous explique la passe d'armes entre Vinci et le gouvernement autour de la hausse des tarifs des péages",
+          "extrait": "Le concessionnaire autoroutier a menacé d'augmenter très fortement ses tarifs en réponse à l'alourdissement d'une taxe prévue dans le budget."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/economie/transports/autoroutes-le-ministre-des-transports-denonce-la-methode-profondement-indecente-et-les-peages-delirants-voulus-par-vinci-20261215_ZIRJFL7L5VCJJBV3FDBXONA3VQ/", titre: 'Autoroutes : le ministre des Transports dénonce la méthode «profondément indécente» et les péages «délirants» voulus par Vinci', extrait: 'Devant l’Assemblée nationale ce mardi 15 décembre, Philippe Tabarot a dénoncé la proposition de nouvelle grille tarifaire brandie par le groupe sur ses tronçons, en réponse au triplement d’une taxe sur le chiffre d’affaires des concessionna...' }
+          "url": "https://www.liberation.fr/economie/transports/autoroutes-le-ministre-des-transports-denonce-la-methode-profondement-indecente-et-les-peages-delirants-voulus-par-vinci-20261215_ZIRJFL7L5VCJJBV3FDBXONA3VQ/",
+          "titre": "Autoroutes : le ministre des Transports dénonce la méthode «profondément indécente» et les péages «délirants» voulus par Vinci",
+          "extrait": "Devant l’Assemblée nationale ce mardi 15 décembre, Philippe Tabarot a dénoncé la proposition de nouvelle grille tarifaire brandie par le groupe sur ses tronçons, en réponse au triplement d’une taxe sur le chiffre d’affaires des concessionna..."
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "G20 de Miami : Donald Trump « rejette catégoriquement » toute régulation de l'IA",
+      "sujet": "Le sommet des grandes puissances s'est penché sur l'intelligence artificielle",
+      "text": "Le président américain **Donald Trump** a déclaré mardi 15 décembre, au **G20 de Miami**, qu'il « rejette catégoriquement » toute forme de régulation de l'**intelligence artificielle**. Selon *Radio-Canada*, il estime que cette tâche revient aux leaders en la matière, à savoir les **États-Unis** et la **Chine**. Le président chinois **Xi Jinping** y voit pour sa part des « débouchés » et des « défis ».",
+      "why": "Le **G20** réunit les principales puissances : l'IA y est un enjeu de rivalité entre Washington et Pékin. Un refus de toute régulation mondiale pèse sur les discussions internationales sur l'encadrement de cette technologie.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-donald-trump-dit-rejeter-categoriquement-toute-forme-de-regulation-de-l-ia-xi-jinping-y-voit-des-debouches-et-des-defis_6821562_3210.html", titre: 'EN DIRECT, G20 de Miami : Donald Trump dit « rejeter catégoriquement » toute forme de régulation de l’IA, Xi Jinping y voit des « débouchés » et des « défis »', extrait: 'Le président américain, qui reçoit en Floride 35 dirigeants, des pays membres du G20 et de 15 pays invités, s’est s’adressé à la presse mardi après-midi, avant un dîner avec Xi Jinping. Il a notamment déclaré que la hausse des prix de l’éne...' },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2307567/sommet-g20-trump-rejet-regulation-ia", titre: 'G20 : Donald Trump rejette toute régulation mondiale de l’IA', extrait: 'Il dit que cette tâche revient aux leaders en la matière, à savoir son pays et la Chine.' }
+      ]
+    },
+    {
+      "tag": "Europe",
+      "title": "Allemagne : l'AfD crée un service chargé de la « remigration » en Saxe-Anhalt",
+      "sujet": "Premiers pas du ministre-président d'extrême droite élu le 8 décembre",
+      "text": "Le nouveau ministre-président de Saxe-Anhalt, **Ulrich Siegmund** (AfD), a annoncé mardi 15 décembre la création d'un service chargé de la « **remigration** », dans son premier discours à la tête de la région. Selon *RFI*, c'est la première fois depuis la fondation de l'Allemagne fédérale qu'un extrémiste de droite est élu à la tête d'une région, le 8 décembre 2026.",
+      "why": "La « **remigration** » désigne l'idée d'organiser le retour de personnes issues de l'immigration : une notion très controversée. Cette annonce montre la première mise en œuvre d'un programme d'extrême droite dans une région allemande.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261215-en-allemagne-l-extr%C3%AAme-droite-lance-son-offensive-pour-la-remigration-en-saxe-anhalt", titre: 'En Allemagne, l\'extrême droite lance son offensive pour la "remigration" en Saxe-Anhalt', extrait: 'L\'extrême droite allemande, qui a décroché la semaine passée sa première région, a annoncé mardi la création immédiate en Saxe-Anhalt d\'un service chargé de la "remigration" et d\'autres mesures marquant un tournant radical dans la politique...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261215-allemagne-l-extr%C3%AAme-droite-cr%C3%A9e-un-service-charg%C3%A9-de-la-remigration-en-saxe-anhalt", titre: 'Allemagne: l\'extrême droite crée un service chargé de la «remigration» en Saxe-Anhalt', extrait: 'Pour la première fois depuis la fondation de l’Allemagne fédérale, après la Seconde Guerre mondiale, un extrémiste de droite a été élu à la tête d’une région, le 8 décembre 2026. Ce mardi 15 décembre, Ulrich Siegmund, le nouveau ministre-pr...' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go", titre: 'AfD premier plans office to organise \'remigration\' from eastern German state', extrait: 'Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.' }
       ]
     }
   ],
@@ -1342,8 +1572,107 @@ window.SCOOP_DAYS['2026-12-15'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Qui a déclaré « rejeter catégoriquement » toute régulation de l'IA au G20 de Miami ?",
+          "c": [
+            "Donald Trump",
+            "Xi Jinping",
+            "Vladimir Poutine",
+            "Sergueï Lavrov"
+          ],
+          "a": 0,
+          "x": "Le Monde : Donald Trump dit « rejeter catégoriquement » toute forme de régulation de l'IA.",
+          "qv": [
+            "Quel dirigeant a rejeté toute régulation de l'IA à Miami ?",
+            "Qui s'oppose à toute régulation de l'intelligence artificielle au G20 ?",
+            "Quel président a pris cette position sur l'IA mardi ?",
+            "Qui a tenu ces propos sur l'IA devant la presse à Miami ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Selon Radio-Canada, à qui Donald Trump dit-il que revient la tâche de réguler l'IA ?",
+          "c": [
+            "Aux leaders en la matière : les États-Unis et la Chine",
+            "À l'ONU",
+            "À l'Union européenne",
+            "Aux entreprises seules"
+          ],
+          "a": 0,
+          "x": "Radio-Canada : il dit que cette tâche revient aux leaders en la matière, à savoir son pays et la Chine."
+        },
+        {
+          "t": "vf",
+          "q": "Xi Jinping voit dans l'IA des « débouchés » et des « défis ».",
+          "a": true,
+          "vv": [
+            {
+              "q": "Le G20 de Miami se tient en Floride.",
+              "a": true,
+              "x": "Le Monde : le président américain reçoit en Floride 35 dirigeants."
+            },
+            {
+              "q": "Xi Jinping a rejeté catégoriquement toute régulation de l'IA.",
+              "a": false,
+              "x": "C'est Donald Trump qui a tenu ces propos ; Xi Jinping y voit des « débouchés » et des « défis »."
+            },
+            {
+              "q": "Donald Trump s'est exprimé devant la presse avant un dîner avec Xi Jinping.",
+              "a": true,
+              "x": "Le Monde : il s'est adressé à la presse mardi après-midi, avant un dîner avec Xi Jinping."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel service l'AfD annonce-t-elle en Saxe-Anhalt ?",
+          "c": [
+            "Un service chargé de la « remigration »",
+            "Un service de l'audiovisuel public",
+            "Un service des frontières",
+            "Un service de l'énergie"
+          ],
+          "a": 0,
+          "x": "France 24, RFI et BBC News : création d'un service chargé de la « remigration ».",
+          "qv": [
+            "Quelle structure l'AfD crée-t-elle immédiatement en Saxe-Anhalt ?",
+            "Quelle annonce marque le premier discours d'Ulrich Siegmund ?",
+            "Que prévoit le nouveau ministre-président AfD de Saxe-Anhalt ?",
+            "Quel service nouveau a été annoncé mardi en Saxe-Anhalt ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel est le nom du nouveau ministre-président AfD de Saxe-Anhalt ? (nom de famille)",
+          "a": [
+            "Siegmund",
+            "siegmund"
+          ],
+          "x": "RFI : Ulrich Siegmund, élu à la tête de la région le 8 décembre 2026."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nLe nouveau ministre-président de Saxe-Anhalt, Ulrich Siegmund (AfD), a annoncé mardi 15 décembre la création d'un service chargé de la « remigration », dans son premier discours à la tête de la région. Il a été élu le 8 décembre, une première pour un extrémiste de droite depuis la fondation de l'Allemagne fédérale.\n\n**Rédige** un chapô de 200 signes maximum.",
+          "max": 200,
+          "model": "En Saxe-Anhalt, le ministre-président AfD Ulrich Siegmund annonce un service chargé de la « remigration », une première pour un extrémiste de droite à la tête d'une région.",
+          "crit": [
+            "200 signes maximum",
+            "L'AfD ou Ulrich Siegmund est cité",
+            "Le service chargé de la « remigration » est mentionné",
+            "La Saxe-Anhalt est précisée"
+          ]
+        }
+      ]
     }
   ],
-  "updates": [{ "at": "11:00", "stories": [10, 11] }, { "at": "14:00", "stories": [12, 13, 14] }, { "at": "18:00", "stories": [15, 16] }],
+  "updates": [{ "at":"11:00","stories": [10, 11] },{ "at":"14:00","stories": [12, 13, 14] },{ "at":"18:00","stories": [15, 16] },{ "at":"21:00","stories": [17, 18] }],
   "shorts": []
 };
