@@ -277,11 +277,20 @@ window.SCOOP_DAYS['2026-12-15'] = {
           "url": "https://www.france24.com/fr/france/20261215-hommage-ginette-kolinka-le-pen-presence-rn-ceremonie-invalides-extreme-droite", titre: 'Hommage à Ginette Kolinka : pour Marine Le Pen, la cérémonie ne peut se faire en "excluant" le RN', extrait: 'Alors que la famille de Ginette Kolinka a exprimé son opposition à la présence du RN lors de l\'hommage national organisé jeudi en mémoire de l\'une des dernières rescapées du camp d\'Auschwitz-Birkenau, décédée à l\'âge de 101 ans, Marine Le P...' },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/politique/hommage-a-ginette-kolinka-marine-le-pen-estime-que-cette-commemoration-ne-peut-pas-se-faire-en-excluant-le-rn-20261215"
-        },
+          "url": "https://www.lefigaro.fr/politique/hommage-a-ginette-kolinka-marine-le-pen-estime-que-cette-commemoration-ne-peut-pas-se-faire-en-excluant-le-rn-20261215", titre: 'Hommage à Ginette Kolinka : Marine Le Pen estime que cette commémoration ne peut pas se faire en «excluant» le RN', extrait: 'La famille de la rescapée d’Auschwitz-Birkenau envisage de boycotter la cérémonie si des représentants du Rassemblement national y participent. Marine Le Pen estime toutefois leur présence légitime.' },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-estime-que-lhommage-a-ginette-kolinka-ne-peut-pas-se-faire-en-excluant-le-rassemblement-national-2205e42c-f868-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Présidentielle 2027. Marine Le Pen estime que l’hommage à Ginette Kolinka ne peut pas se faire en « excluant » le Rassemblement national', extrait: 'Marine Le Pen revendique la participation du Rassemblement national à l’hommage national prévu pour Ginette Kolinka, rescapée d’Auschwitz. La famille de Ginette Kolinka s’oppose à la présence du RN lors de la cérémonie. Marine Le Pen soutie...' }
+          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-estime-que-lhommage-a-ginette-kolinka-ne-peut-pas-se-faire-en-excluant-le-rassemblement-national-2205e42c-f868-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Présidentielle 2027. Marine Le Pen estime que l’hommage à Ginette Kolinka ne peut pas se faire en « excluant » le Rassemblement national', extrait: 'Marine Le Pen revendique la participation du Rassemblement national à l’hommage national prévu pour Ginette Kolinka, rescapée d’Auschwitz. La famille de Ginette Kolinka s’oppose à la présence du RN lors de la cérémonie. Marine Le Pen soutie...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261215-hommage-national-%C3%A0-ginette-kolinka-le-rn-maintient-sa-participation-malgr%C3%A9-l-opposition-de-la-famille",
+          "ajout": "14:00"
+        },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/monde/france/marine-le-pen-estime-normal-que-le-rn-assiste-a-l-hommage-national-a-ginette-kolinka-malgre-l-opposition-de-la-famille",
+          "ajout": "14:00"
+        }
       ]
     },
     {
@@ -303,6 +312,62 @@ window.SCOOP_DAYS['2026-12-15'] = {
         {
           "name": "Libération",
           "url": "https://www.liberation.fr/societe/police-justice/chaos-du-17-octobre-plusieurs-suspects-identifies-par-les-enqueteurs-et-places-en-garde-a-vue-20261214_S2E55U6IPRA3DAD4OJGLQ5MCXA/", titre: 'Chaos du 17 octobre : nouveau coup de filet à Paris, «près de 230 personnes» présentées à la justice en deux mois', extrait: 'Une trentaine d’auteurs présumés de pillages lors de la journée de mobilisation «contre la vie chère» ont été appréhendés par les autorités lundi 14 décembre, annonce France Inter.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Israël promet d'agir contre les violences des colons et de rapprocher ses relations avec l'UE",
+      "sujet": "Une visite diplomatique européenne auprès du nouveau gouvernement israélien",
+      "text": "Le nouveau gouvernement israélien a affirmé mardi 15 décembre vouloir **améliorer ses relations avec l'Union européenne**, lors de la visite de la cheffe de la diplomatie européenne, **Kaja Kallas**. Son ministre des Affaires étrangères, **Yaïr Lapid**, a promis d'agir contre les violences de colons en **Cisjordanie occupée**, « un phénomène qui nous fait honte ». Il a rappelé que l'UE est le premier partenaire commercial d'Israël.",
+      "why": "Cette visite est la première grande rencontre entre Bruxelles et le **gouvernement post-Netanyahu**. Les violences de colons en Cisjordanie sont un point de friction avec les Européens : s'engager à agir est un gage donné pour relancer la relation.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/israel-cherche-a-ameliorer-ses-relations-avec-l-ue-et-promet-d-agir-contre-les-colons-en-cisjordanie-occupee-un-phenomene-qui-nous-fait-honte-affirme-yair-lapid_6821834_3210.html", titre: 'Le nouveau gouvernement d’Israël promet d’agir contre les violences des colons en Cisjordanie occupée, « un phénomène qui nous fait honte »', extrait: 'Yaïr Lapid, ministre des affaires étrangères israélien, a dit sa volonté d’améliorer ses relations avec l’UE, premier partenaire commercial du pays, lors d’une visite de la cheffe de la diplomatie européenne, Kaja Kallas.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/moyen-orient/20261215-kaja-kallas-en-isra%C3%ABl-pour-relancer-les-relations-entre-l-ue-et-le-gouvernement-post-netanyahu", titre: 'Kaja Kallas en Israël pour relancer les relations entre l\'UE et le gouvernement post-Netanyahu', extrait: 'Le nouveau gouvernement israélien a affirmé, mardi, vouloir améliorer ses relations avec l\'Union européenne (UE), disant qu\'il allait agir contre les violences de colons en Cisjordanie occupée, lors de la visite de sa cheffe de la diplomati...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261215-isra%C3%ABl-promet-d-agir-contre-la-violence-des-colons-et-cherche-%C3%A0-am%C3%A9liorer-les-relations-avec-l-ue", titre: 'Israël promet d’agir contre la violence des colons et cherche à améliorer les relations avec l’UE', extrait: 'Alors que la cheffe de la diplomatie européenne Kaja Kallas est en visite en Israël, le nouveau gouvernement israélien a affirmé mardi 15 décembre vouloir améliorer ses relations avec l\'Union européenne. Pour ce faire, son ministre des Affa...' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Haïti : près de 300 morts en neuf jours dans une offensive contre les gangs, selon l'ONU",
+      "sujet": "Le bilan d'une opération des forces de sécurité près de Port-au-Prince",
+      "text": "Près de **300 personnes** ont été tuées et 150 blessées entre le 2 et le 10 décembre en **Haïti**, lors d'une vaste offensive des autorités contre les gangs, a rapporté l'**ONU** mardi 15 décembre. L'opération visait **Carrefour**, commune côtière d'un demi-million d'habitants près de Port-au-Prince, contrôlée depuis près de trois ans par des groupes armés. Le haut-commissaire des Nations unies aux droits de l'homme demande l'ouverture d'une enquête, et selon l'ONU le bilan réel pourrait être encore plus lourd.",
+      "why": "Une opération contre des gangs peut elle-même faire des victimes civiles : c'est pourquoi l'ONU réclame une **enquête**. Pour un journaliste, le chiffre est celui de l'ONU, à attribuer, et l'organisation elle-même le juge possiblement sous-évalué.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/en-haiti-pres-de-300-morts-en-neuf-jours-dans-une-operation-contre-les-gangs-selon-les-nations-unies_6821835_3210.html", titre: 'En Haïti, près de 300 morts en neuf jours dans une opération contre les gangs, selon l’ONU', extrait: 'Le haut-commissaire des Nations unies aux droits de l’homme a demandé l’ouverture d’une enquête sur les faits survenus à Carrefour, vaste commune côtière d’un demi-million d’habitants contrôlée depuis près de trois ans par les groupes armés...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261215-ha%C3%AFti-l-onu-d%C3%A9nonce-pr%C3%A8s-de-300-morts-en-9-jours-dans-une-op%C3%A9ration-des-autorit%C3%A9s-contre-les-gangs", titre: 'Haïti: l\'ONU dénonce la mort de près de 300 personnes en 9 jours dans une opération contre les gangs', extrait: 'Près de 300 personnes ont été tuées et 150 blessées en Haïti entre le 2 et le 10 décembre dans une vaste offensive des autorités contre les gangs qui contrôlaient une commune près de Port-au-Prince, a rapporté l\'ONU mardi 15 décembre, dans ...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/haiti-pres-de-300-morts-en-neuf-jours-lors-d-une-offensive-des-autorites-contre-les-gangs-selon-l-onu-20261215"
+        }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Les pays de l'UE autorisent la conduite assistée de Tesla",
+      "sujet": "Une décision européenne sur le logiciel FSD du constructeur américain",
+      "text": "Les pays de l'**Union européenne** ont autorisé mardi 15 décembre le système de **conduite assistée** de **Tesla**, baptisé **FSD**. La France a donné son feu vert. Cette technologie permet à la voiture de gérer seule sa trajectoire et sa vitesse, mais impose un conducteur vigilant et prêt à intervenir. Le constructeur n'attend plus qu'une décision formelle de la **Commission européenne** et a promis de déployer le logiciel dès qu'elle publiera son approbation.",
+      "why": "Une **conduite assistée** n'est pas une conduite autonome : le conducteur reste responsable. L'approbation par les États précède la décision formelle de la Commission, d'où la prudence à avoir sur le calendrier du déploiement.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/15/l-ue-autorise-le-systeme-de-conduite-assistee-de-tesla_6821828_3234.html", titre: 'L’UE autorise le système de conduite assistée de Tesla', extrait: 'Le constructeur américain a promis que le déploiement du logiciel commencerait dès que la Commission européenne publiera son approbation.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/societes/les-pays-de-l-ue-autorisent-la-conduite-assistee-sur-les-vehicules-tesla-20261215"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/economie/automobile/en-approuvant-le-systeme-de-conduite-assistee-de-tesla-leurope-va-faire-un-pas-vers-la-conduite-autonome-1ea1a8a8-f25e-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'En approuvant le système de « conduite assistée » de Tesla, l’Europe fait un pas vers la conduite autonome', extrait: 'La France a donné, ce mardi 15 décembre 2026, son feu vert au système de conduite assistée de Tesla. Cette technologie permet à la voiture de gérer seule sa trajectoire et sa vitesse, mais impose un conducteur vigilant et prêt à intervenir....' }
       ]
     }
   ],
@@ -963,8 +1028,166 @@ window.SCOOP_DAYS['2026-12-15'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Qui a promis d'agir contre les violences des colons en Cisjordanie lors de la visite de Kaja Kallas ?",
+          "c": [
+            "Yaïr Lapid",
+            "Gadi Eisenkot",
+            "Benyamin Netanyahou",
+            "Isaac Herzog"
+          ],
+          "a": 0,
+          "x": "Le Monde, RFI : le ministre israélien des Affaires étrangères, Yaïr Lapid.",
+          "qv": [
+            "Quel ministre israélien a qualifié les violences de colons de « phénomène qui nous fait honte » ?",
+            "Qui dirige la diplomatie du nouveau gouvernement israélien ?",
+            "Quel responsable israélien a reçu la cheffe de la diplomatie européenne ?",
+            "Qui, côté israélien, s'est engagé mardi à agir contre les violences en Cisjordanie occupée ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "L'Union européenne est le premier partenaire commercial d'Israël.",
+          "a": true,
+          "x": "Le Monde : Yaïr Lapid l'a rappelé en voulant améliorer les relations avec l'UE.",
+          "vv": [
+            {
+              "q": "Kaja Kallas dirige la diplomatie de l'Union européenne.",
+              "a": true,
+              "x": "Le Monde, RFI : elle est la cheffe de la diplomatie européenne."
+            },
+            {
+              "q": "Les États-Unis sont le premier partenaire commercial d'Israël selon Yaïr Lapid.",
+              "a": false,
+              "x": "C'est l'Union européenne qui est citée comme premier partenaire commercial."
+            },
+            {
+              "q": "Le gouvernement israélien refuse de s'exprimer sur les violences de colons.",
+              "a": false,
+              "x": "Il promet d'agir contre ces violences."
+            },
+            {
+              "q": "La visite de Kaja Kallas en Israël a eu lieu mardi 15 décembre.",
+              "a": true,
+              "x": "France 24, RFI : le gouvernement a affirmé mardi vouloir améliorer ses relations avec l'UE lors de sa visite."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Selon l'ONU, combien de personnes ont été tuées en neuf jours dans l'offensive contre les gangs en Haïti ?",
+          "c": [
+            "Près de 300",
+            "Environ 50",
+            "Plus de 1 000",
+            "Près de 3 000"
+          ],
+          "a": 0,
+          "x": "Le Monde, RFI, Le Figaro : près de 300 morts et 150 blessés entre le 2 et le 10 décembre.",
+          "qv": [
+            "Quel bilan l'ONU a-t-elle annoncé pour l'opération menée en Haïti du 2 au 10 décembre ?",
+            "Combien de morts l'ONU recense-t-elle dans l'offensive des autorités haïtiennes contre les gangs ?",
+            "Quel ordre de grandeur de morts l'ONU donne-t-elle pour Carrefour ?",
+            "Combien de personnes l'ONU dit-elle avoir été tuées lors de l'opération près de Port-au-Prince ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Le haut-commissaire de l'ONU aux droits de l'homme demande l'ouverture d'une enquête sur l'opération à Carrefour.",
+          "a": true,
+          "x": "Le Monde : il réclame une enquête sur les faits survenus à Carrefour.",
+          "vv": [
+            {
+              "q": "Selon l'ONU, le bilan réel pourrait être encore plus lourd que 300 morts.",
+              "a": true,
+              "x": "Le Figaro : l'ONU juge que le bilan réel pourrait être plus lourd."
+            },
+            {
+              "q": "L'ONU félicite les autorités haïtiennes sans demander d'enquête.",
+              "a": false,
+              "x": "Elle demande l'ouverture d'une enquête."
+            },
+            {
+              "q": "Carrefour est une commune contrôlée par des gangs depuis près de trois ans.",
+              "a": true,
+              "x": "Le Monde : une commune côtière d'un demi-million d'habitants contrôlée depuis près de trois ans par les groupes armés."
+            },
+            {
+              "q": "L'offensive contre les gangs s'est déroulée à Cap-Haïtien, dans le nord du pays.",
+              "a": false,
+              "x": "Elle visait Carrefour, une commune près de Port-au-Prince."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi Tesla ne peut-elle pas encore déployer son système FSD en Europe ?",
+          "c": [
+            "Elle attend la décision formelle de la Commission européenne",
+            "Les pays de l'UE ont refusé le logiciel",
+            "Le logiciel n'est pas encore fabriqué",
+            "La France a opposé son veto"
+          ],
+          "a": 0,
+          "x": "Le Figaro, Le Monde : les pays de l'UE ont autorisé le système, il manque la décision formelle de la Commission.",
+          "qv": [
+            "Quelle étape reste-t-il avant l'activation du FSD de Tesla en Europe ?",
+            "Qu'attend Tesla pour lancer son logiciel de conduite assistée dans l'UE ?",
+            "Quelle institution doit encore publier son approbation pour que Tesla déploie le FSD ?",
+            "Pourquoi le déploiement du FSD ne commence-t-il pas immédiatement malgré l'accord des pays ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Le système de Tesla autorisé en Europe est une conduite assistée qui impose un conducteur vigilant.",
+          "a": true,
+          "x": "Ouest-France : la voiture gère trajectoire et vitesse, mais le conducteur doit rester prêt à intervenir.",
+          "vv": [
+            {
+              "q": "Le système autorisé permet au conducteur de ne plus surveiller la route.",
+              "a": false,
+              "x": "Il impose un conducteur vigilant et prêt à intervenir."
+            },
+            {
+              "q": "La France a donné son feu vert au système de Tesla.",
+              "a": true,
+              "x": "Ouest-France : la France a donné son accord mardi 15 décembre."
+            },
+            {
+              "q": "Le logiciel s'appelle FSD.",
+              "a": true,
+              "x": "Le Figaro : le logiciel est baptisé FSD."
+            },
+            {
+              "q": "La Commission européenne a déjà rejeté le système de Tesla.",
+              "a": false,
+              "x": "Elle doit encore prendre sa décision formelle."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nPrès de 300 personnes ont été tuées et 150 blessées entre le 2 et le 10 décembre en Haïti, lors d'une offensive des autorités contre les gangs à Carrefour, près de Port-au-Prince, a rapporté l'ONU mardi. Le haut-commissaire aux droits de l'homme demande une enquête.\n\n**Rédige** un chapô de 200 signes maximum.",
+          "max": 200,
+          "model": "L'ONU dénonce près de 300 morts en neuf jours lors d'une offensive des autorités haïtiennes contre les gangs à Carrefour, et réclame une enquête.",
+          "crit": [
+            "200 signes maximum",
+            "Le bilan est attribué à l'ONU",
+            "Haïti et Carrefour sont cités",
+            "La demande d'enquête est mentionnée"
+          ]
+        }
+      ]
     }
   ],
-  "updates": [{ "at": "11:00", "stories": [10, 11] }],
+  "updates": [{ "at": "11:00", "stories": [10, 11] }, { "at": "14:00", "stories": [12, 13, 14] }],
   "shorts": []
 };
