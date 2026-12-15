@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2026-12-14T09:40:00+01:00",
-  "from": "2026-12-14",
-  "to": "2026-12-21",
+  "updated": "2026-12-15T09:10:00+01:00",
+  "from": "2026-12-15",
+  "to": "2026-12-22",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -25,7 +25,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "bdx-2026-marche-noel",
         "date": "2026-11-30",
-        "fin": "2026-12-20",
+        "fin": "2026-12-22",
         "heure": "11:00",
         "titre": "Marché de Noël",
         "lieu": "Place des Quinconces (tous les jours, 11 h - 21 h, jusqu'au 27 décembre)",
@@ -34,25 +34,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Ville de Bordeaux",
             "url": "https://www.bordeaux.fr/agenda/marche-de-noel-de-bordeaux"
-          }
-        ]
-      },
-      {
-        "id": "bdx-2026-12-14-conseil-municipal",
-        "date": "2026-12-14",
-        "heure": "10:00",
-        "titre": "Conseil municipal de Bordeaux (dernière séance de l'année)",
-        "lieu": "Hôtel de ville, place Pey-Berland",
-        "type": "institution",
-        "note": "Séance retransmise en direct sur le site de la Ville à partir de 10 h.",
-        "sources": [
-          {
-            "name": "Ville de Bordeaux (agenda)",
-            "url": "https://www.bordeaux.fr/agenda/conseil-municipal"
-          },
-          {
-            "name": "Ville de Bordeaux (séances)",
-            "url": "https://www.bordeaux.fr/les-seances-du-conseil-municipal"
           }
         ]
       },
@@ -87,15 +68,20 @@ window.SCOOP_AGENDA = {
     ],
     "Paris": [
       {
-        "id": "par-2026-12-14-iboda-aphp",
-        "date": "2026-12-14",
-        "titre": "Action unitaire des infirmiers de bloc opératoire de l'AP-HP",
-        "lieu": "Lieu pas encore confirmé",
-        "type": "manifestation",
+        "id": "par-2026-12-15-greve-ligne-l",
+        "date": "2026-12-15",
+        "titre": "Grève sur la ligne L du Transilien (Saint-Lazare) contre l'ouverture à la concurrence",
+        "lieu": "Ligne L (Paris Saint-Lazare - banlieue ouest)",
+        "type": "greve",
+        "note": "La ligne passe le 13 décembre en délégation de service public (SNCF Voyageurs Cœur Ouest Île-de-France). Trafic très réduit les 13 et 14 décembre ; le fil de Sud Radio annonce la ligne encore perturbée mardi. Horaires des trains maintenus publiés la veille à partir de 17 h.",
         "sources": [
           {
-            "name": "Ma vigilance (agenda des grèves)",
-            "url": "https://mavigilance.fr/agenda/"
+            "name": "Sud Radio (fil info du 14 décembre)",
+            "url": "https://www.sudradio.fr/sud-radio/manifestations-du-19-decembre-les-autorites-redoutent-un-regain-de-violence"
+          },
+          {
+            "name": "Économie Matin",
+            "url": "https://www.economiematin.fr/transilien-ligne-l-greve-13-14-decembre-2026-horaires"
           }
         ]
       },
@@ -165,7 +151,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "par-2026-12-17-greve-air-france",
         "date": "2026-12-17",
-        "fin": "2026-12-26",
+        "fin": "2026-12-22",
         "titre": "Grève des personnels navigants d'Air France et Transavia pour les vacances de Noël",
         "lieu": "Vols au départ des aéroports parisiens (perturbations à préciser)",
         "type": "greve",
@@ -201,11 +187,19 @@ window.SCOOP_AGENDA = {
         "titre": "Nouvelle journée de mobilisation des gilets jaunes, avec des organisations étudiantes et lycéennes (premier jour des vacances de Noël)",
         "lieu": "Lieu pas encore confirmé (rassemblements et blocages annoncés à Paris et en Île-de-France)",
         "type": "manifestation",
-        "note": "Appel du comité de coordination du mouvement du 17 octobre ; les grandes confédérations syndicales n'appellent pas à la grève générale. Parcours et horaires pas encore annoncés au 10 décembre.",
+        "note": "Appels nés surtout sur les réseaux sociaux ; la coordination des gilets jaunes annonce un « acte X » (« Noël pour tous et toutes »), dans les centres-villes et sur les ronds-points ; l'Union syndicale Solidaires s'y associe, les grandes confédérations n'appellent pas à la grève générale. Plus de 1 100 actions annoncées en France (blocages de dépôts pétroliers, ports, péages). Parcours et horaires parisiens pas encore annoncés.",
         "sources": [
           {
             "name": "Sortir à Paris",
             "url": "https://www.sortiraparis.com/en/news/in-paris/articles/360927-december-19-protest-yellow-vests-and-high-school-students-mobilize-again"
+          },
+          {
+            "name": "Noovo (AFP)",
+            "url": "https://www.noovo.info/nouvelles/international/article/colere-sociale-nombreux-appels-a-manifester-en-france-le-19-decembre/"
+          },
+          {
+            "name": "Sud Radio",
+            "url": "https://www.sudradio.fr/sud-radio/manifestations-du-19-decembre-les-autorites-redoutent-un-regain-de-violence"
           }
         ]
       }
@@ -214,7 +208,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "lil-2026-marche-noel",
         "date": "2026-11-18",
-        "fin": "2026-12-20",
+        "fin": "2026-12-22",
         "titre": "Marché de Noël",
         "lieu": "Place Rihour (jusqu'au 30 décembre, entrée libre)",
         "type": "culture",
@@ -249,7 +243,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "lyo-2026-12-09-greve-metropole",
         "date": "2026-12-09",
-        "fin": "2026-12-20",
+        "fin": "2026-12-22",
         "titre": "Préavis de grève à la Métropole de Lyon",
         "lieu": "Services de la Métropole (services touchés à confirmer)",
         "type": "greve",
@@ -258,21 +252,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Lyon Évous",
             "url": "https://lyon.evous.fr/citoyen/manifestations-a-lyon-greves-et-rassemblements/"
-          }
-        ]
-      },
-      {
-        "id": "lyo-2026-12-14-tribunal",
-        "date": "2026-12-14",
-        "heure": "12:30",
-        "titre": "Rassemblement de soutien devant le tribunal pour le procès d'un militant pro-palestinien",
-        "lieu": "Tribunal, rue Servient (3e)",
-        "type": "manifestation",
-        "note": "Appel de StopRepression et du Collectif 69 Palestine.",
-        "sources": [
-          {
-            "name": "Collectif 69 Palestine (agenda de décembre)",
-            "url": "https://collectif69palestine.fr/2026/11/agenda-decembre-2026/"
           }
         ]
       },
@@ -361,7 +340,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "mrs-2026-foire-santons",
         "date": "2026-11-14",
-        "fin": "2026-12-20",
+        "fin": "2026-12-22",
         "titre": "Foire aux santons",
         "lieu": "Quai du Port, Vieux-Port (jusqu'au 3 janvier, entrée libre)",
         "type": "culture",
@@ -379,7 +358,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "mrs-2026-marche-noel",
         "date": "2026-11-28",
-        "fin": "2026-12-20",
+        "fin": "2026-12-22",
         "titre": "Marché de Noël",
         "lieu": "Quai de la Fraternité, Vieux-Port (jusqu'au 3 janvier, entrée libre)",
         "type": "culture",
@@ -391,20 +370,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Fréquence Sud",
             "url": "https://www.frequence-sud.fr/art-24100-les_festivites_de_noel_a_marseille_marseille"
-          }
-        ]
-      },
-      {
-        "id": "mrs-2026-12-11-sncf",
-        "date": "2026-12-11",
-        "fin": "2026-12-14",
-        "titre": "Mouvement social local à la SNCF : trains perturbés sur Marseille-Avignon-Port-Bou",
-        "lieu": "Ligne Marseille-Avignon-Port-Bou",
-        "type": "greve",
-        "sources": [
-          {
-            "name": "Ma vigilance (agenda des grèves)",
-            "url": "https://mavigilance.fr/agenda/"
           }
         ]
       },
@@ -436,7 +401,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "tls-2026-marche-noel",
         "date": "2026-11-26",
-        "fin": "2026-12-20",
+        "fin": "2026-12-22",
         "titre": "Marché de Noël",
         "lieu": "Place du Capitole, square Charles-de-Gaulle, allées Jean-Jaurès (jusqu'au 27 décembre)",
         "type": "culture",
@@ -448,34 +413,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Toulouse Métropole",
             "url": "https://metropole.toulouse.fr/actualites/les-marches-et-villages-de-noel-toulouse"
-          }
-        ]
-      },
-      {
-        "id": "tls-2026-12-11-sncf",
-        "date": "2026-12-11",
-        "fin": "2026-12-14",
-        "titre": "Mouvement social local à la SNCF : trains perturbés sur Toulouse-Narbonne",
-        "lieu": "Ligne Toulouse-Narbonne",
-        "type": "greve",
-        "sources": [
-          {
-            "name": "Ma vigilance (agenda des grèves)",
-            "url": "https://mavigilance.fr/agenda/"
-          }
-        ]
-      },
-      {
-        "id": "tls-2026-12-14-reunion-quartier",
-        "date": "2026-12-14",
-        "heure": "19:00",
-        "titre": "Réunion publique de quartier Bonhoure-Guilleméry-Château de l'Hers-Limayrac-Côte Pavée",
-        "lieu": "Salle des fêtes de Limayrac",
-        "type": "institution",
-        "sources": [
-          {
-            "name": "Oazis (agenda Toulouse)",
-            "url": "https://oazis.app/en/whats-on/toulouse/december-2026"
           }
         ]
       },
