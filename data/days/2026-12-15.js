@@ -1,0 +1,796 @@
+/* Scoop — édition du 2026-12-15 (actualité du lundi 14 décembre 2026) */
+window.SCOOP_DAYS = window.SCOOP_DAYS || {};
+window.SCOOP_DAYS['2026-12-15'] = {
+  "date": "2026-12-15",
+  "title": "G20 chez Trump face à Poutine, mort de Raoni, Eisenkot, grâce au Venezuela",
+  "intro": "Les Européens font front contre Vladimir Poutine au G20 de Miami, le monde pleure le cacique Raoni et le Venezuela gracie 1 200 personnes, tandis que la France éteint définitivement la 2G. Voici les infos à maîtriser pour mardi.",
+  "word": {
+    "term": "Droit à l'autodétermination",
+    "def": "Le **droit à l'autodétermination** est le droit d'un peuple à décider librement de son statut politique et de son avenir. Il est reconnu par la Charte des Nations unies, mais certains États l'invoquent pour justifier des opérations militaires : un journaliste doit alors attribuer l'argument à son auteur."
+  },
+  "glossary": [
+    {
+      "term": "Grâce",
+      "def": "Mesure par laquelle l'autorité (chef de l'État, par exemple) supprime ou allège une peine déjà prononcée, sans revenir sur la condamnation.",
+      "cat": "Justice",
+      "aliases": [
+        "grâce",
+        "grâces",
+        "gracie",
+        "gracier"
+      ]
+    },
+    {
+      "term": "Grand jury",
+      "def": "Aux États-Unis, collège de citoyens qui examine les éléments réunis par les procureurs et décide s'il y a lieu d'inculper une personne.",
+      "cat": "Justice",
+      "aliases": [
+        "grand jury",
+        "grands jurys"
+      ]
+    },
+    {
+      "term": "Cacique",
+      "def": "Chef d'une communauté indigène d'Amérique latine.",
+      "cat": "Monde",
+      "aliases": [
+        "cacique",
+        "caciques"
+      ]
+    }
+  ],
+  "tagColors": {
+    "Politique": "#3A86FF",
+    "Climat": "#2B9348",
+    "Monde": "#0FA3B1",
+    "Économie": "#F4A261",
+    "Médias": "#E63946",
+    "Justice": "#8E44AD",
+    "Europe": "#4361EE",
+    "Société": "#D6336C",
+    "Sciences": "#7B2CBF",
+    "Culture": "#E76F51"
+  },
+  "stories": [
+    {
+      "tag": "Monde",
+      "title": "G20 de Miami : face à Poutine, les Européens font front, Trump appelle aussi Zelensky à bouger",
+      "sujet": "Un sommet des grandes économies marqué par un discours à distance sur la guerre en Ukraine",
+      "text": "Le sommet du **G20** se tient lundi 14 et mardi 15 décembre à Doral, près de Miami, sous la présidence de Donald Trump. Vladimir Poutine s'est exprimé par visioconférence : il a défendu sa guerre en invoquant le **droit à l'autodétermination** des russophones, a refusé de parler d'« invasion » et a dénoncé les sanctions occidentales. Les dirigeants européens lui ont répondu tour à tour en l'appelant à mettre fin à la guerre, et Kiev dénonce des « mensonges ». Donald Trump a répliqué qu'« il faut être deux pour danser » (« it takes two to tango ») et qu'« il faut aussi que Zelensky s'y mette ».",
+      "why": "Le **G20** réunit les plus grandes économies du monde. L'hôte, ici Donald Trump, a invité Vladimir Poutine à parler par visioconférence, ce qui a offert aux Européens l'occasion de répondre devant tous. Le **droit à l'autodétermination** est le droit d'un peuple à décider lui-même de son statut politique : Moscou l'invoque pour justifier la guerre, argument que Kiev et les Européens rejettent. Pour un journaliste, la parole d'un dirigeant est une affirmation à attribuer, pas un fait établi.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/au-g20-les-europeens-opposent-a-vladimir-poutine-un-bloc-uni-en-soutien-a-l-ukraine_6821770_3210.html", titre: 'Au G20, les Européens opposent à Vladimir Poutine un bloc uni en soutien à l’Ukraine', extrait: 'Réunis à Miami sous la houlette de Donald Trump, les dirigeants des puissances européennes ont réfuté à tour de rôle, lundi, le discours prononcé en visioconférence par le président russe, dans lequel il a tenté de faire porter sur ses vois...' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-g20-intransigeance-vladimir-poutine-ukraine-europeens-font-front-donald-trump", titre: 'G20 : face à l\'intransigeance de Vladimir Poutine sur l\'Ukraine, les Européens font front', extrait: 'Invité par Donald Trump à s\'exprimer par visioconférence au sommet du G20 lundi, le président russe Vladimir Poutine a défendu sa guerre en Ukraine en invoquant le droit à l\'autodétermination des russophones et dénoncé les sanctions occiden...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261214-direct-sommet-du-g20-aux-%C3%A9tats-unis-donald-trump-re%C3%A7oit-en-floride-les-dirigeants-mondiaux-sur-fond-de-multiples-tensions", titre: 'Sommet du G20: les dirigeants européens exhortent Vladimir Poutine à mettre fin à la guerre en Ukraine', extrait: 'Le président américain Donald Trump accueille, lundi 14 et mardi 15 décembre, le sommet du G20 à Doral, près de Miami, en Floride. La guerre en Ukraine a marqué cette première journée : plusieurs dirigeants européens ont interpellé Vladimir...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/europe/au-g20-leurope-fait-front-contre-poutine-apres-son-discours-niant-linvasion-de-lukraine-20261214_D2U7FH4VKVCJREGAAIECM5FVM4/", titre: 'Au G20, l’Europe fait front contre Poutine après son discours niant l’invasion de l’Ukraine', extrait: 'Les pays européens ont fait tourner lundi 14 décembre la première session du G20 présidée par Donald Trump au réquisitoire contre le président russe, après que ce dernier a repris, en visioconférence, les arguments habituels pour justifier ...' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss", titre: 'Trump says \'it takes two to tango\' to end war in Ukraine after Putin addresses G20', extrait: 'Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year\'s event.' },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit", titre: 'Divisions Over War in Ukraine Show as Putin Addresses G20 Summit', extrait: 'President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Mort du cacique Raoni, icône de la défense de l'Amazonie, à 94 ans",
+      "sujet": "Disparition d'une figure mondiale de la défense des peuples autochtones",
+      "text": "Le **cacique** Raoni Metuktire, chef du peuple kayapo et icône mondiale de la défense de l'Amazonie, est mort lundi 14 décembre dans le Mato Grosso, au Brésil, à l'âge de 94 ans. Son petit-fils, Roiti Metuktire, a annoncé son décès. Reconnaissable à son grand plateau labial, il avait consacré sa vie à sensibiliser le monde à la déforestation et aux menaces pesant sur les peuples indigènes. Il s'est éteint un mois après que le président brésilien a reconnu les droits des Kayapo sur leurs terres. Lula et Emmanuel Macron ont salué un « géant » de la lutte pour l'environnement et un « ami ».",
+      "why": "Raoni incarne le lien entre les droits des peuples autochtones et la protection de la forêt : la déforestation menace à la fois ces peuples et le climat. La reconnaissance des droits d'un peuple sur ses terres est un enjeu central de la politique environnementale brésilienne. Un **cacique** est le chef d'une communauté indigène d'Amérique latine.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/14/raoni-figure-de-proue-de-la-lutte-pour-la-preservation-de-l-amazonie-et-de-ses-communautes-indigenes-est-mort_6821618_3382.html", titre: 'Raoni, figure de proue de la lutte pour la préservation de l’Amazonie et de ses communautés indigènes, est mort', extrait: 'Le cacique indigène kayapo Raoni Metuktire, porte-parole des populations natives du Brésil dont le combat l’a amené à côtoyer les plus grands de ce monde, est mort lundi 14 décembre dans le Mato Grosso.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/ameriques/amazonie/le-cacique-raoni-celebre-defenseur-de-l-amazonie-et-des-peuples-autochtones-est-mort-a-l-age-de-94-ans_8062043.html#xtor=RSS-3-[lestitres]", titre: 'Le cacique Raoni, célèbre défenseur de l\'Amazonie et des peuples autochtones, est mort à l\'âge de 94 ans', extrait: 'Reconnaissable à son grand plateau labial, le chef du peuple Kayapo a consacré sa vie à sensibiliser le monde à la déforestation et aux menaces qui pèsent sur les terres et les peuples indigènes.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261214-br%C3%A9sil-d%C3%A9c%C3%A8s-du-chef-indig%C3%A8ne-raoni-d%C3%A9fenseur-embl%C3%A9matique-de-l-amazonie", titre: 'Brésil: décès du chef indigène Raoni, icône mondiale de la lutte pour la défense de l\'Amazonie', extrait: 'Depuis ses terres du Xingu, en Amazonie brésilienne, le grand cacique Kayapo, devenu une icône mondiale de la lutte pour la défense de l\'Amazonie, s\'est éteint le 14 décembre 2026 à 94 ans. Son petit-fils, Roiti Metuktire, l\'a annoncé à l\'A...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/amerique/apres-la-mort-de-raoni-lula-et-macron-pleurent-la-mort-dun-geant-de-la-lutte-pour-lenvironnement-et-dun-ami-20261214_2AIF4U6JH5HWVFE5UIVUJ5ZQLY/", titre: 'Après la mort de Raoni, Lula et Macron pleurent la mort d’un «géant» de la lutte pour l’environnement et d’un «ami»', extrait: 'Plusieurs personnalités du Brésil et d’ailleurs ont réagi à la mort du chef du peuple Kaiapo, ce lundi 14 décembre. Il s’était mué au fil des années en protecteur symbolique de ses forêts amazoniennes.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261214-raoni-la-mort-du-gardien-de-l-amazonie", titre: 'Raoni: la mort du gardien de l\'Amazonie', extrait: 'Raoni s\'est éteint seulement un mois après que le président brésilien a reconnu les droits de sa tribu, les kayapos, sur leurs terres. Raoni avait été révélé au grand public grâce à un documentaire en 1978 sur son combat contre la déforesta...' },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/autochtones/2307330/bresil-deces-raoni-chef-autochtone-amazonie", titre: 'Brésil : mort du chef autochtone Raoni, défenseur emblématique de l’Amazonie', extrait: 'Il a sillonné le monde pour plaider la cause de la forêt amazonienne et des communautés traditionnelles.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Israël : Gadi Eisenkot promet la « destruction du Hamas » en dix-huit mois",
+      "sujet": "Les premières orientations du nouveau chef du gouvernement israélien",
+      "text": "Le nouveau Premier ministre israélien, **Gadi Eisenkot**, a promis de parvenir à la « destruction du Hamas » en dix-huit mois, selon franceinfo. Son ministre des Affaires étrangères a reconnu « la souffrance » des Gazaouis, qu'il a qualifiée de « tragédie humaine ». Selon RFI, Israël va mettre en place une commission d'enquête indépendante sur l'attaque du 7-Octobre : 70 % des Israéliens veulent connaître la vérité sur les failles de sécurité qui l'ont permise. Le New York Times note qu'il promet toujours d'empêcher un Iran doté de l'arme nucléaire mais s'est montré ouvert à la diplomatie, tandis que des milliers de personnes ont manifesté contre son gouvernement. Mediapart relève que les États arabes n'en attendent pas grand-chose.",
+      "why": "Une **commission d'enquête** indépendante cherche à établir les responsabilités après un événement grave, sans dépendre du pouvoir en place. Un changement de Premier ministre peut modifier le ton et la diplomatie d'un pays, mais ici l'attaque du 7-Octobre continue de marquer la politique de sécurité de la coalition.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/destruction-du-hamas-et-recherche-de-rationalite-la-strategie-pour-gaza-du-nouveau-premier-ministre-d-israel-gadi-eisenkot_8328558.html#xtor=RSS-3-[lestitres]", titre: '"Destruction du Hamas" et recherche de "rationalité" : la stratégie pour Gaza du nouveau Premier ministre d’Israël, Gadi Eisenkot', extrait: 'Le chef du gouvernement israélien a promis de parvenir à son objectif en dix-huit mois, tandis que son ministre des Affaires étrangères a reconnu "la souffrance" des Gazaouis, qu\'il a qualifiée de "tragédie humaine".' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261215-isra%C3%ABl-comment-l-attaque-du-7-octobre-imprime-sa-marque-au-gouvernement-eisenkot", titre: 'Israël: comment l\'attaque du 7-Octobre imprime de sa marque la coalition de Gadi Eisenkot', extrait: 'Plus de trois ans après les événements du 7 octobre 2023, Israël va mettre en place une commission d’enquête indépendante. Selon les chiffres, 70% des Israéliens veulent connaître la vérité sur les failles de sécurité qui ont permis l’attaq...' },
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/international/141226/les-etats-arabes-n-attendent-pas-grand-chose-du-nouveau-premier-ministre-israelien", titre: 'Les États arabes n’attendent pas grand-chose du nouveau premier ministre israélien', extrait: 'Hormis quelques capitales soulagées du départ de Nétanyahou, les États arabes se montrent circonspects face au gouvernement de Gadi Eisenkot. Tout juste espèrent-ils une politique moins brutale, alors que le ministre des affaires étrangères...' },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html", titre: 'How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran', extrait: 'The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Venezuela : Delcy Rodriguez gracie 1 200 personnes, dont des prisonniers politiques",
+      "sujet": "Une mesure de clémence annoncée par la dirigeante d'un pays sud-américain",
+      "text": "La présidente par intérim du Venezuela, **Delcy Rodriguez**, a annoncé lundi 14 décembre la **grâce** de 1 200 personnes, dont des prisonniers politiques, présentée comme « la plus grande grâce de l'histoire ». Environ 300 d'entre elles sont en prison, les autres étant soumises à une liberté surveillée ou à des peines alternatives. La liste des personnes graciées n'a pas été communiquée, et des militaires en font partie. La mesure intervient près d'un an après la capture de Nicolas Maduro, alors que Washington pressait Caracas de libérer les prisonniers politiques.",
+      "why": "La **grâce** est une mesure par laquelle l'autorité supprime ou allège une peine déjà prononcée : elle ne rejuge pas l'affaire. Faute de liste publique, les médias ne peuvent pas vérifier qui est libéré : il faut donc attribuer le chiffre aux autorités vénézuéliennes.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/venezuela-la-presidente-par-interim-delcy-rodriguez-gracie-1-200-personnes-dont-des-prisonniers-politiques_6821698_3210.html", titre: 'Venezuela : la présidente par intérim Delcy Rodriguez gracie 1 200 personnes, dont des prisonniers politiques', extrait: 'La liste des personnes graciées n’a pas été communiquée mais des militaires en font partie. Environ 300 sont en prison, les autres sont soumis à des mesures de liberté surveillée.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-venezuela-grace-1-200-personnes-prisonniers-politiques-delcy-rodriguez", titre: 'Le Venezuela gracie 1 200 personnes, dont des prisonniers politiques', extrait: 'Près d\'un an après la capture de Nicolas Maduro, la présidente par intérim du Venezuela, Delcy Rodriguez, a annoncé lundi la grâce de 1 200 personnes poursuivies ou condamnées pour des actes de violence et de déstabilisation politique.' },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/international/venezuela-la-presidente-par-interim-annonce-la-grace-de-1200-personnes-dont-des-prisonniers-politiques-20261215"
+        },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2307438/venezuela-rodriguez-prisonnier-grace", titre: 'Le gouvernement du Venezuela gracie 1200 personnes, dont des prisonniers politiques', extrait: 'Washington faisait pression sur Caracas pour la libération des prisonniers politiques.' },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/monde/le-venezuela-gracie-1200-personnes-dont-des-prisonniers-politiques"
+        }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "États-Unis : un juge rejette les poursuites contre l'ex-patron du FBI James Comey",
+      "sujet": "Un juge met fin à une procédure pénale visant un ancien haut responsable fédéral",
+      "text": "Un juge fédéral américain a rejeté lundi 14 décembre les poursuites contre **James Comey**, ancien directeur du FBI et bête noire de Donald Trump, accusé par le ministère de la Justice d'avoir fait fuiter des informations classées secret-défense. Le magistrat, nommé par Donald Trump, a estimé que les procureurs n'avaient pas réussi à faire inculper l'ancien fonctionnaire devant un **grand jury** avant l'expiration du délai de dix ans. France 24 y voit un revers de plus pour le président américain.",
+      "why": "Aux États-Unis, un **grand jury** est un collège de citoyens qui décide si les éléments réunis par les procureurs suffisent pour inculper une personne. Un délai de **prescription** (ici dix ans) éteint la possibilité de poursuivre : la décision repose donc sur le respect des délais et de la procédure d'inculpation.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/etats-unis-la-justice-rejette-les-poursuites-contre-james-comey-ex-directeur-du-fbi-et-bete-noire-de-donald-trump_6821634_3210.html", titre: 'Etats-Unis : la justice rejette les poursuites contre James Comey, ex-directeur du FBI et bête noire de Donald Trump', extrait: 'Un juge nommé par Donald Trump a estimé que les procureurs n’avaient pas réussi à faire inculper l’ancien fonctionnaire devant un « grand jury » avant l’expiration du délai de dix ans et que l’exécutif ne pouvait pas « sanctionner à sa guis...' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-etats-unis-juge-rejette-poursuites-contre-ex-patron-fbi-james-comey", titre: 'Aux États-Unis, un juge rejette des poursuites contre l\'ex-patron du FBI James Comey', extrait: 'Un juge américain a rejeté lundi des poursuites contre l\'ancien patron du FBI James Comey, bête noire de Donald Trump accusé par le ministère de la Justice d\'avoir fait fuiter des informations classées secret défense.' },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/monde/un-juge-americain-rejette-les-poursuites-contre-james-comey-ex-directeur-du-fbi"
+        }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Présidentielle 2027 : Laurent Nuñez consulte les partis sur les dates du scrutin",
+      "sujet": "Une consultation des formations politiques sur le calendrier de l'élection présidentielle",
+      "text": "**Laurent Nuñez** reçoit mardi 15 décembre les formations politiques pour une « consultation » sur les dates de la présidentielle de 2027. Le premier tour est actuellement fixé au 18 avril 2027 et le second au 2 mai, au lendemain des défilés très politiques du 1er-Mai. Plusieurs candidats, ainsi que le président du Sénat Gérard Larcher, ont appelé à avancer le calendrier. Selon franceinfo, les partis sont divisés et les alternatives sont limitées.",
+      "why": "La date d'une élection n'est pas neutre : elle pèse sur la campagne et sur l'organisation du débat public. Ici, un second tour le 2 mai tombe au lendemain des défilés du 1er-Mai, ce qui alimente la demande d'avancer le calendrier.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-laurent-nunez-recoit-mardi-les-formations-politiques-pour-une-consultation-sur-les-dates-du-scrutin-presidentiel_6821351_823448.html", titre: 'EN DIRECT, présidentielle 2027 : Laurent Nuñez reçoit, mardi, les formations politiques pour une « consultation » sur les dates du scrutin présidentiel', extrait: 'Le premier tour est prévu le 18 avril 2027 et le second tour le 2 mai, au lendemain des défilés très politiques du 1ᵉʳ-Mai. Plusieurs candidats à la présidentielle, mais aussi le président du Sénat, Gérard Larcher, ont appelé à avancer le c...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/elections/vers-de-nouvelles-dates-pour-la-presidentielle-on-vous-explique-pourquoi-les-partis-recus-ce-mardi-par-laurent-nunez-sont-divises-sur-le-calendrier_8328471.html#xtor=RSS-3-[lestitres]", titre: 'Vers de nouvelles dates pour la présidentielle ? On vous explique pourquoi les partis, reçus ce mardi par Laurent Nuñez, sont divisés sur le calendrier', extrait: 'Le premier tour est actuellement fixé au 18 avril 2027 et le second au 2 mai, le lendemain des traditionnels défilés du 1er-Mai. Plusieurs candidats à l\'élection souhaitent anticiper le scrutin, mais les alternatives sont limitées.' }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Le réseau 2G disparaît définitivement en France, mardi",
+      "sujet": "L'extinction d'une ancienne génération de réseau mobile",
+      "text": "Le réseau mobile **2G** disparaît définitivement en France mardi 15 décembre : après Orange en octobre, Bouygues Telecom et SFR éteignent à leur tour leurs réseaux 2G. Cette technologie était de moins en moins utilisée et énergivore. Plusieurs appareils en dépendent pourtant encore, comme certains systèmes d'alarme d'ascenseurs, qui fonctionnent comme des téléphones pour joindre un centre d'appel.",
+      "why": "Éteindre un ancien réseau a des conséquences concrètes pour des objets connectés que l'on oublie, comme les ascenseurs : c'est un exemple de transition technologique à expliquer au public, en commençant par qui est concerné.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/15/le-reseau-2g-disparait-definitivement-en-france-mardi_6821731_3234.html", titre: 'Le réseau 2G disparaît définitivement en France, mardi', extrait: 'Après Orange en octobre, les opérateurs Bouygues Telecom et SFR vont éteindre leurs réseaux 2G. Plusieurs appareils sont concernés comme certains systèmes d’alarme d’ascenseurs, qui fonctionnent comme des téléphones pour joindre un centre d...' },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/encore-utilise-dans-certains-ascenseurs-le-reseau-mobile-2g-definitivement-eteint-ce-mardi-20261215"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/societe/4270103-20261215-si-ascenseurs-dependent-encore-reseau-2g-eteint-mardi?at_medium=display&at_campaign=149", titre: 'Même si des ascenseurs en dépendent encore, le réseau 2G s’éteint ce mardi', extrait: 'Après Orange, Bouygues Telecom et SFR vont éteindre leurs réseaux 2G alors que des appareils en ont toujours besoin' }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Les futurs billets en euros dévoilés : des oiseaux, des rivières et des institutions européennes",
+      "sujet": "La présentation du design de la future monnaie en papier de la zone euro",
+      "text": "La Banque centrale européenne a dévoilé lundi 14 décembre les futurs billets en euros, après cinq années de comités et de consultations. Elle a suivi l'avis du grand public et rejeté l'idée de faire figurer des personnalités : les billets montreront des oiseaux, des rivières et des institutions européennes.",
+      "why": "La **BCE** émet les billets de la zone euro. Choisir des thèmes neutres plutôt que des personnalités évite de privilégier un pays ou une figure historique, dans une monnaie partagée par de nombreux États.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/14/les-futurs-billets-en-euros-devoiles-des-oiseaux-des-rivieres-et-des-institutions-europeennes_6821625_3234.html", titre: 'Les futurs billets en euros dévoilés : des oiseaux, des rivières et des institutions européennes', extrait: 'Après cinq années de comités et de consultations, la Banque centrale européenne a suivi l’avis du grand public et rejeté l’idée de faire figurer des personnalités sur les nouveaux billets de banque, présentés lundi, qui seront en circulatio...' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/economie/4270047-20261214-euros-nouveaux-billets-devoiles-voici-quoi-ressemblent?at_medium=display&at_campaign=149", titre: 'Euros : Les nouveaux billets dévoilés, voici à quoi ils ressemblent', extrait: 'Les nouveaux billets de la monnaie européenne ont été dévoilés ce lundi par la BCE' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "La Corée du Nord veut réviser sa stratégie de défense nucléaire et accélérer son programme",
+      "sujet": "Une révision annoncée de la doctrine de défense d'un État sous sanctions",
+      "text": "La Corée du Nord a annoncé mardi 15 décembre qu'elle allait réviser sa stratégie de défense nucléaire, en réponse à ce qu'elle décrit comme des menaces des États-Unis, de la Corée du Sud et du Japon. La veille, Kim Jong-un avait appelé à l'« accélération » du programme nucléaire du pays. Pyongyang entend approfondir le développement de ses armes nucléaires malgré les sanctions de l'ONU.",
+      "why": "Pyongyang présente son programme nucléaire comme une réponse à des menaces extérieures. Les **sanctions** de l'ONU visent à freiner ce programme, mais l'annonce montre que la pression n'a pas infléchi la ligne du régime.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/15/la-coree-du-nord-veut-accelerer-son-programme-nucleaire-face-aux-menaces-ennemies_6821632_3210.html", titre: 'La Corée du Nord veut accélérer son programme nucléaire face aux menaces ennemies', extrait: 'Dénonçant les pressions de Washington, Séoul et Tokyo, et malgré les sanctions de l’ONU, Pyongyang entend approfondir son développement d’armes nucléaires.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261214-coree-du-nord-reviser-strategie-defense-nucleaire-accelerer-programme-kim-jong-un", titre: 'La Corée du Nord veut réviser sa stratégie de défense nucléaire et accélérer son programme', extrait: 'En réponse à ce qu\'elle décrit comme des menaces des États-Unis, de la Corée du Sud et du Japon, la Corée du Nord a annoncé mardi qu\'elle comptait réviser sa stratégie de défense nucléaire. La veille, Kim Jong-un a visité une base d\'armes n...' },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/monde/pyongyang-revoit-sa-strategie-de-defense-nucleaire-face-aux-menaces-ennemies"
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Le Maroc nomme Zineb Bentahila ambassadrice en Israël, une première",
+      "sujet": "Une nomination diplomatique entre deux États aux relations normalisées",
+      "text": "Le roi Mohammed VI a nommé lundi 14 décembre **Zineb Bentahila** première ambassadrice du Maroc en Israël, une première dans l'histoire des deux pays. Diplomate de carrière, elle était jusqu'alors la numéro deux de l'ambassade du Maroc aux États-Unis, à Washington. Le chef de la diplomatie israélienne y voit une chance pour « un avenir meilleur ». La nomination intervient des années après l'accord de normalisation des relations entre Rabat et Tel-Aviv, et quelques jours après l'entrée en fonction du nouveau gouvernement israélien, selon The Guardian.",
+      "why": "La **normalisation** des relations diplomatiques passe par l'échange d'ambassadeurs : en nommer un marque une étape de plus dans le rapprochement entre Rabat et Tel-Aviv.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/afrique/20261214-maroc-nomme-zineb-bentahila-ambassadrice-en-israel-premi%C3%A8re"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/afrique/20261215-pour-la-premi%C3%A8re-fois-de-son-histoire-le-maroc-nomme-une-ambassadrice-en-isra%C3%ABl", titre: 'Pour la première fois de son histoire, le Maroc nomme une ambassadrice en Israël', extrait: 'Le poste sera occupé par Zineb Bentahila, une diplomate de carrière jusqu\'alors en poste à Washington où elle était la numéro deux de l\'ambassade du Maroc aux États-Unis. À travers cette nomination, Rabat et Tel Aviv poursuivent leur rappro...' },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador", titre: 'Morocco appoints first ambassador to Israel to deepen ties', extrait: 'Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, th...' }
+      ]
+    }
+  ],
+  "memo": [
+    "G20 des 14 et 15 décembre à Doral, près de Miami : Poutine parle par visioconférence, les Européens font front.",
+    "Raoni, chef kayapo, est mort le 14 décembre à 94 ans dans le Mato Grosso.",
+    "Venezuela : 1 200 personnes graciées, dont environ 300 en prison ; la liste n'est pas publique.",
+    "Présidentielle 2027 : 1er tour le 18 avril, 2nd tour le 2 mai ; consultation des partis mardi 15 décembre.",
+    "Le réseau 2G est éteint définitivement mardi 15 décembre (Bouygues Telecom et SFR, après Orange en octobre)."
+  ],
+  "lessons": [
+    {
+      "title": "Le quiz de la une",
+      "icon": "☕",
+      "desc": "France",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Qui reçoit mardi les formations politiques pour une « consultation » sur les dates de la présidentielle ?",
+          "c": [
+            "Laurent Nuñez",
+            "Sébastien Lecornu",
+            "Gérard Larcher",
+            "Emmanuel Macron"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo : Laurent Nuñez reçoit les partis mardi 15 décembre.",
+          "qv": [
+            "Quelle personnalité consulte les partis le 15 décembre sur le calendrier du scrutin de 2027 ?",
+            "Qui est chargé d'entendre les formations politiques sur les dates de l'élection présidentielle ?",
+            "Les partis sont reçus mardi par qui pour discuter de la date de la présidentielle ?",
+            "À qui les formations politiques exposent-elles leur position sur le calendrier de la présidentielle ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quelle est la date du premier tour de la présidentielle, telle qu'elle est actuellement fixée ?",
+          "a": [
+            "18 avril",
+            "18 avril 2027",
+            "le 18 avril"
+          ],
+          "x": "Le Monde, franceinfo : le premier tour est fixé au 18 avril 2027.",
+          "qv": [
+            "Quel jour le premier tour de la présidentielle de 2027 est-il prévu pour l'instant ?",
+            "À quelle date les Français sont-ils appelés aux urnes pour le premier tour en 2027 ?",
+            "Quelle date de premier tour certains voudraient-ils avancer ?",
+            "Quel est le jour d'avril retenu pour le premier tour de l'élection de 2027 ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi la date du second tour (2 mai) fait-elle débat ?",
+          "c": [
+            "Elle tombe au lendemain des défilés très politiques du 1er-Mai",
+            "Elle coïncide avec un scrutin européen",
+            "Elle dépasse un délai fixé par la Constitution",
+            "Elle tombe pendant les vacances d'été"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo : le second tour est fixé au 2 mai, au lendemain des défilés du 1er-Mai.",
+          "qv": [
+            "Qu'est-ce qui pose question dans la date du 2 mai pour le second tour ?",
+            "Quel événement politique précède d'un jour le second tour prévu le 2 mai ?",
+            "Pourquoi certains candidats veulent-ils déplacer le second tour du 2 mai ?",
+            "Le second tour fixé au 2 mai suit immédiatement quel moment de la vie sociale et politique ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Gérard Larcher fait partie de ceux qui ont appelé à avancer le calendrier de la présidentielle.",
+          "a": true,
+          "x": "Le Monde : plusieurs candidats, mais aussi le président du Sénat Gérard Larcher, ont appelé à avancer le calendrier.",
+          "vv": [
+            {
+              "q": "Seuls des candidats ont demandé d'avancer le calendrier, aucune autre personnalité.",
+              "a": false,
+              "x": "Le Monde : le président du Sénat, Gérard Larcher, l'a aussi demandé."
+            },
+            {
+              "q": "Le second tour de la présidentielle est actuellement fixé au 2 mai.",
+              "a": true,
+              "x": "Le Monde, franceinfo : second tour le 2 mai."
+            },
+            {
+              "q": "Selon franceinfo, les alternatives à la date actuelle sont nombreuses et font consensus.",
+              "a": false,
+              "x": "franceinfo : les alternatives sont limitées et les partis sont divisés."
+            },
+            {
+              "q": "Le président du Sénat s'oppose à tout changement de date.",
+              "a": false,
+              "x": "Le Monde : Gérard Larcher fait partie de ceux qui ont appelé à avancer le calendrier."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel opérateur avait déjà éteint son réseau 2G en octobre ?",
+          "c": [
+            "Orange",
+            "SFR",
+            "Bouygues Telecom",
+            "Free"
+          ],
+          "a": 0,
+          "x": "Le Monde, 20 Minutes : après Orange en octobre, Bouygues Telecom et SFR éteignent leur 2G mardi.",
+          "qv": [
+            "Quel opérateur a ouvert la marche en coupant son réseau 2G dès octobre ?",
+            "Bouygues Telecom et SFR suivent quel opérateur, qui avait éteint la 2G en octobre ?",
+            "Avant le 15 décembre, quel opérateur avait déjà débranché son réseau 2G ?",
+            "Quel opérateur n'est pas concerné par l'extinction de mardi, car il l'a fait en octobre ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi l'extinction de la 2G pose-t-elle problème pour certains ascenseurs ?",
+          "c": [
+            "Leur système d'alarme fonctionne comme un téléphone qui utilise ce réseau pour joindre un centre d'appel",
+            "Leur moteur est alimenté par le réseau mobile",
+            "Ils sont tous construits avant l'an 2000",
+            "Les opérateurs ont cessé de les entretenir"
+          ],
+          "a": 0,
+          "x": "Le Monde : certains systèmes d'alarme d'ascenseurs fonctionnent comme des téléphones pour joindre un centre d'appel.",
+          "qv": [
+            "Pourquoi des ascenseurs dépendent-ils encore du réseau 2G ?",
+            "Qu'est-ce qui rend certains ascenseurs vulnérables à la fin de la 2G ?",
+            "Quel équipement des ascenseurs utilise le réseau 2G ?",
+            "Pourquoi 20 Minutes évoque-t-il les ascenseurs à propos de la fin de la 2G ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Bouygues Telecom et SFR éteignent leurs réseaux 2G mardi 15 décembre.",
+          "a": true,
+          "x": "Le Monde, 20 Minutes : après Orange, Bouygues Telecom et SFR éteignent leurs réseaux 2G.",
+          "vv": [
+            {
+              "q": "Orange est le dernier opérateur à éteindre son réseau 2G.",
+              "a": false,
+              "x": "Orange l'a fait en octobre, avant Bouygues Telecom et SFR."
+            },
+            {
+              "q": "La 2G était de moins en moins utilisée et énergivore.",
+              "a": true,
+              "x": "AFP (via Le Figaro) : technologie de moins en moins utilisée et énergivore."
+            },
+            {
+              "q": "La 2G était de plus en plus utilisée en France.",
+              "a": false,
+              "x": "AFP : elle était de moins en moins utilisée."
+            },
+            {
+              "q": "Aucun appareil ne dépend plus de la 2G.",
+              "a": false,
+              "x": "Plusieurs appareils en dépendent encore, comme des alarmes d'ascenseurs."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi les futurs billets en euros ne montreront-ils pas de personnalités ?",
+          "c": [
+            "La BCE a suivi l'avis du grand public",
+            "Un traité européen l'interdit",
+            "Les États membres n'ont pas trouvé d'accord",
+            "Les personnalités auraient coûté trop cher à imprimer"
+          ],
+          "a": 0,
+          "x": "Le Monde : après cinq années de consultations, la BCE a suivi l'avis du grand public et rejeté l'idée de personnalités.",
+          "qv": [
+            "Pourquoi la BCE a-t-elle écarté l'idée de faire figurer des personnalités sur les billets ?",
+            "Qui a orienté le choix de ne pas représenter de personnalités sur les nouveaux billets ?",
+            "Quelle consultation a pesé sur le choix des thèmes des futurs billets en euros ?",
+            "Que montreront les futurs billets à la place de personnalités ?"
+          ]
+        },
+        {
+          "t": "match",
+          "q": "Associe chaque acteur ou chaque thème à son rôle dans l'actu",
+          "pairs": [
+            [
+              "Laurent Nuñez",
+              "Reçoit les partis sur les dates de la présidentielle"
+            ],
+            [
+              "Orange",
+              "A éteint son réseau 2G dès octobre"
+            ],
+            [
+              "BCE",
+              "A dévoilé les futurs billets en euros"
+            ],
+            [
+              "Gérard Larcher",
+              "Président du Sénat favorable à avancer le calendrier"
+            ]
+          ],
+          "x": "Le Monde, franceinfo, 20 Minutes."
+        },
+        {
+          "t": "write",
+          "q": "🎯 Résumé",
+          "src": "Dépêche :\n\nLe réseau mobile 2G disparaît définitivement en France mardi 15 décembre : après Orange en octobre, Bouygues Telecom et SFR éteignent à leur tour leurs réseaux. Cette technologie était de moins en moins utilisée et énergivore, mais certains appareils, comme des alarmes d'ascenseurs qui servent à joindre un centre d'appel, en dépendent encore.\n\n**Résume** cette dépêche en 2 phrases (300 signes maximum).",
+          "max": 300,
+          "model": "Le réseau 2G s'éteint définitivement mardi, Bouygues Telecom et SFR suivant Orange. Certains appareils, comme des alarmes d'ascenseurs, en dépendaient encore.",
+          "crit": [
+            "2 phrases, 300 signes maximum",
+            "Le réseau 2G et la date de mardi sont cités",
+            "Les opérateurs concernés sont mentionnés",
+            "L'exemple des ascenseurs ou des appareils dépendants apparaît"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Le tour du monde",
+      "icon": "🌍",
+      "desc": "International et Europe",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel argument Vladimir Poutine a-t-il avancé au G20 pour justifier sa guerre ?",
+          "c": [
+            "Le droit à l'autodétermination des russophones",
+            "La défense du territoire russe contre une invasion",
+            "Une décision du Conseil de sécurité de l'ONU",
+            "Un traité signé avec Kiev"
+          ],
+          "a": 0,
+          "x": "France 24 : Poutine invoque le droit à l'autodétermination des russophones et refuse de parler d'« invasion ».",
+          "qv": [
+            "Au G20, sur quel droit Moscou s'appuie-t-il pour défendre son offensive en Ukraine ?",
+            "Quel principe Vladimir Poutine a-t-il invoqué par visioconférence pour justifier la guerre ?",
+            "Pourquoi Poutine a-t-il refusé de parler d'invasion de l'Ukraine ?",
+            "Quel droit des russophones le président russe a-t-il mis en avant devant le G20 ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Que répond Donald Trump aux critiques européennes contre Poutine ?",
+          "c": [
+            "Qu'il faut être deux pour mettre fin à la guerre et que Zelensky doit aussi s'y mettre",
+            "Qu'il rompt les relations avec Moscou",
+            "Qu'il soutient entièrement la position des Européens",
+            "Qu'il refuse de commenter le discours de Poutine"
+          ],
+          "a": 0,
+          "x": "BBC, Le Figaro : « it takes two to tango » et « il faut aussi que Zelensky s'y mette ».",
+          "qv": [
+            "Comment le président américain réplique-t-il aux dirigeants européens après le discours de Poutine ?",
+            "Quelle expression Trump emploie-t-il pour dire que la paix dépend des deux camps ?",
+            "Qui Trump appelle-t-il aussi à agir pour mettre fin à la guerre en Ukraine ?",
+            "Quelle est la position de Trump face au front uni des Européens contre Poutine ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "En combien de mois Gadi Eisenkot promet-il la « destruction du Hamas » ?",
+          "a": [
+            "18",
+            "18 mois",
+            "dix-huit",
+            "dix-huit mois"
+          ],
+          "x": "franceinfo : le Premier ministre promet de parvenir à la destruction du Hamas en dix-huit mois.",
+          "qv": [
+            "Quel délai le nouveau Premier ministre israélien se donne-t-il pour détruire le Hamas ?",
+            "Dans quel délai, en mois, Eisenkot veut-il atteindre son objectif à Gaza ?",
+            "Combien de mois Gadi Eisenkot annonce-t-il pour en finir avec le Hamas ?",
+            "Quelle durée, en mois, est promise pour la destruction du Hamas par le chef du gouvernement ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi Israël met-il en place une commission d'enquête indépendante ?",
+          "c": [
+            "Pour établir la vérité sur les failles de sécurité qui ont permis l'attaque du 7-Octobre",
+            "Pour juger les ministres de l'ancien gouvernement",
+            "Pour négocier la libération d'otages",
+            "Pour organiser de nouvelles élections"
+          ],
+          "a": 0,
+          "x": "RFI : 70 % des Israéliens veulent connaître la vérité sur les failles de sécurité qui ont permis l'attaque.",
+          "qv": [
+            "Quelle attente de l'opinion israélienne justifie une commission d'enquête indépendante ?",
+            "Que doit éclaircir la commission d'enquête annoncée par Israël ?",
+            "Quel événement la commission d'enquête indépendante doit-elle examiner ?",
+            "Quelle part des Israéliens souhaite connaître la vérité sur le 7-Octobre, d'après RFI ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Que devient la majorité des 1 200 personnes graciées au Venezuela, qui ne sont pas en prison ?",
+          "c": [
+            "Elles sont soumises à une liberté surveillée ou à des peines alternatives",
+            "Elles sont expulsées du pays",
+            "Elles sont placées en résidence à l'étranger",
+            "Elles sont libérées sans aucune condition"
+          ],
+          "a": 0,
+          "x": "AFP (via Le Figaro) : environ 300 sont incarcérées, les autres sont en liberté surveillée ou en peines alternatives.",
+          "qv": [
+            "Quel est le sort des graciés vénézuéliens qui n'étaient pas incarcérés ?",
+            "Combien de graciés environ sont en prison, et que vivent les autres ?",
+            "Quelle situation attend les personnes graciées par Delcy Rodriguez qui ne sont pas détenues ?",
+            "Les bénéficiaires de la grâce hors prison sont-ils libres de toute mesure ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi le juge a-t-il rejeté les poursuites contre James Comey ?",
+          "c": [
+            "Les procureurs n'ont pas fait inculper Comey devant un grand jury avant l'expiration du délai de dix ans",
+            "Il a été innocenté par le FBI",
+            "Les informations qu'il a fait fuiter n'étaient pas classées",
+            "Le président américain a gracié Comey"
+          ],
+          "a": 0,
+          "x": "Le Monde, France 24 : le délai de dix ans a expiré sans inculpation devant un grand jury.",
+          "qv": [
+            "Quel motif de procédure a conduit au rejet de l'affaire visant l'ancien directeur du FBI ?",
+            "Qu'ont manqué de faire les procureurs dans le dossier Comey avant la fin du délai ?",
+            "Quel délai a joué un rôle central dans la décision du juge sur l'affaire Comey ?",
+            "Pourquoi l'affaire de fuites reprochée à James Comey ne sera-t-elle pas jugée ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "La Corée du Nord a annoncé qu'elle allait réviser sa stratégie de défense nucléaire.",
+          "a": true,
+          "x": "France 24, Le Temps : Pyongyang revoit sa stratégie de défense nucléaire face à des menaces ennemies.",
+          "vv": [
+            {
+              "q": "Selon Pyongyang, la révision répond à des menaces des États-Unis, de la Corée du Sud et du Japon.",
+              "a": true,
+              "x": "France 24 : ce sont les menaces citées par le régime."
+            },
+            {
+              "q": "La Corée du Nord veut réduire son programme nucléaire.",
+              "a": false,
+              "x": "Kim Jong-un a appelé à l'« accélération » du programme."
+            },
+            {
+              "q": "Kim Jong-un a appelé à l'accélération du programme nucléaire la veille de l'annonce.",
+              "a": true,
+              "x": "Le Temps, France 24 : appel de lundi à l'accélération."
+            },
+            {
+              "q": "La Corée du Nord renonce à son programme nucléaire malgré les sanctions de l'ONU.",
+              "a": false,
+              "x": "Le Monde : elle entend approfondir son développement malgré les sanctions de l'ONU."
+            }
+          ]
+        },
+        {
+          "t": "match",
+          "q": "Associe chaque personnalité à sa fonction",
+          "pairs": [
+            [
+              "Zineb Bentahila",
+              "Première ambassadrice du Maroc en Israël"
+            ],
+            [
+              "Delcy Rodriguez",
+              "Présidente par intérim du Venezuela"
+            ],
+            [
+              "James Comey",
+              "Ancien directeur du FBI"
+            ],
+            [
+              "Gadi Eisenkot",
+              "Premier ministre d'Israël"
+            ]
+          ],
+          "x": "France 24, Le Monde, franceinfo."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Angle",
+          "src": "Dépêche :\n\nLe roi Mohammed VI a nommé lundi Zineb Bentahila première ambassadrice du Maroc en Israël, une première dans l'histoire des deux pays. Diplomate de carrière, elle était jusqu'alors la numéro deux de l'ambassade du Maroc à Washington. Le chef de la diplomatie israélienne y voit une chance pour « un avenir meilleur ».\n\n**Propose** un angle de reportage original sur cette nomination et justifie-le en 2 phrases (300 signes maximum).",
+          "max": 300,
+          "model": "Comment une diplomate de carrière, passée par Washington, va-t-elle donner un visage concret au rapprochement entre Rabat et Tel-Aviv ? Un portrait et un reportage sur la vie quotidienne de l'ambassade.",
+          "crit": [
+            "300 signes maximum",
+            "Un angle précis, pas un simple résumé",
+            "L'intérêt pour le lecteur est justifié",
+            "Aucune information non présente dans la dépêche"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Médias & atelier",
+      "icon": "🎙️",
+      "desc": "Écrire comme un journaliste",
+      "exercises": [
+        {
+          "t": "input",
+          "q": "Quel âge avait Raoni à sa mort ?",
+          "a": [
+            "94",
+            "94 ans"
+          ],
+          "x": "franceinfo, RFI : Raoni est mort à 94 ans.",
+          "qv": [
+            "À quel âge le cacique Raoni s'est-il éteint ?",
+            "Raoni, mort le 14 décembre, avait combien d'années ?",
+            "Quel est l'âge du chef kayapo au moment de son décès ?",
+            "Combien d'années comptait le défenseur de l'Amazonie à sa mort ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Qu'est-ce que le président brésilien a fait un mois avant la mort de Raoni ?",
+          "c": [
+            "Il a reconnu les droits des Kayapo sur leurs terres",
+            "Il a interdit la déforestation dans tout le pays",
+            "Il a reçu Raoni à Brasília",
+            "Il a démissionné"
+          ],
+          "a": 0,
+          "x": "France 24 : Raoni s'est éteint un mois après que le président brésilien a reconnu les droits des Kayapo sur leurs terres.",
+          "qv": [
+            "Quelle décision du président brésilien précède d'un mois la mort du cacique ?",
+            "Pourquoi la mort de Raoni intervient-elle peu après une avancée pour son peuple ?",
+            "Que venait de reconnaître le président brésilien au peuple de Raoni ?",
+            "Quel droit des Kayapo le Brésil avait-il reconnu peu avant le décès de Raoni ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Lula et Emmanuel Macron ont salué Raoni comme un « géant » de la lutte pour l'environnement et un « ami ».",
+          "a": true,
+          "x": "Libération : les deux dirigeants ont rendu hommage à Raoni.",
+          "vv": [
+            {
+              "q": "Raoni était le chef du peuple kayapo.",
+              "a": true,
+              "x": "franceinfo, Le Monde : cacique kayapo."
+            },
+            {
+              "q": "Raoni est mort dans l'État brésilien du Mato Grosso.",
+              "a": true,
+              "x": "Le Monde : mort lundi 14 décembre dans le Mato Grosso."
+            },
+            {
+              "q": "Raoni est mort en 2025 à 99 ans.",
+              "a": false,
+              "x": "Il est mort le 14 décembre 2026, à 94 ans."
+            },
+            {
+              "q": "Seul Lula a réagi à la mort de Raoni.",
+              "a": false,
+              "x": "Libération : Lula et Macron ont tous deux réagi."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Qui a annoncé la mort de Raoni ?",
+          "c": [
+            "Son petit-fils, Roiti Metuktire",
+            "Le président Lula",
+            "Un médecin du Mato Grosso",
+            "Un porte-parole de l'ONU"
+          ],
+          "a": 0,
+          "x": "RFI : son petit-fils Roiti Metuktire a annoncé le décès.",
+          "qv": [
+            "Quel proche du cacique a annoncé son décès ?",
+            "De la part de qui vient l'annonce de la mort du chef kayapo ?",
+            "Roiti Metuktire est quel membre de la famille de Raoni ?",
+            "Quel parent de Raoni a fait connaître sa mort ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Les médias disposent de la liste des personnes graciées au Venezuela.",
+          "a": false,
+          "x": "Le Monde : la liste des personnes graciées n'a pas été communiquée.",
+          "vv": [
+            {
+              "q": "Le chiffre de 1 200 graciés est annoncé par la présidente par intérim.",
+              "a": true,
+              "x": "France 24 : c'est Delcy Rodriguez qui l'annonce."
+            },
+            {
+              "q": "Des militaires figurent parmi les personnes graciées.",
+              "a": true,
+              "x": "Le Monde : des militaires en font partie."
+            },
+            {
+              "q": "La liste complète des graciés a été rendue publique lundi.",
+              "a": false,
+              "x": "Le Temps, Le Monde : la liste n'a pas encore été dévoilée."
+            },
+            {
+              "q": "Tous les graciés étaient en prison.",
+              "a": false,
+              "x": "AFP : environ 300 sont en prison, les autres sont en liberté surveillée ou en peines alternatives."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe cacique Raoni Metuktire, chef du peuple kayapo et icône mondiale de la défense de l'Amazonie, est mort lundi 14 décembre dans le Mato Grosso, au Brésil, à l'âge de 94 ans, a annoncé son petit-fils.\n\n**Rédige** un titre de 80 signes maximum.",
+          "max": 80,
+          "model": "Mort de Raoni, défenseur de l'Amazonie, à 94 ans",
+          "crit": [
+            "80 signes maximum",
+            "Raoni figure dans le titre",
+            "L'âge ou la date du décès est cité",
+            "Le titre reste factuel"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nLa présidente par intérim du Venezuela, Delcy Rodriguez, a annoncé lundi la grâce de 1 200 personnes, dont des prisonniers politiques. Environ 300 d'entre elles sont en prison, les autres sont soumises à une liberté surveillée ou à des peines alternatives. La liste n'a pas été communiquée. La mesure intervient près d'un an après la capture de Nicolas Maduro.\n\n**Rédige** un chapô de 200 signes maximum.",
+          "max": 200,
+          "model": "Delcy Rodriguez a annoncé lundi la grâce de 1 200 personnes, dont des prisonniers politiques. La liste n'a pas été communiquée.",
+          "crit": [
+            "200 signes maximum",
+            "Delcy Rodriguez et le chiffre de 1 200 sont cités",
+            "Les prisonniers politiques sont mentionnés",
+            "Le chapô signale que la liste n'est pas publique"
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": []
+};
