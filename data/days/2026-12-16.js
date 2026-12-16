@@ -113,7 +113,22 @@ window.SCOOP_DAYS['2026-12-16'] = {
           "url": "https://www.rfi.fr/fr/france/20261215-hommage-national-%C3%A0-ginette-kolinka-le-rn-maintient-sa-participation-malgr%C3%A9-l-opposition-de-la-famille", titre: 'Hommage national à Ginette Kolinka: le RN maintient sa participation malgré l\'opposition de la famille', extrait: 'Malgré l\'opposition de la famille de Ginette Kolinka, le Rassemblement national (RN) entend être présent à l\'hommage national organisé jeudi en mémoire de l\'une des dernières rescapées du camp d\'Auschwitz-Birkenau, décédée à l\'âge de 101 an...' },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/", titre: 'EN DIRECT – Hommage à Ginette Kolinka : le RN s’entête, Macron appelle à «l’esprit de décence»', extrait: 'Marine Le Pen a réaffirmé mardi que son parti serait bien présent à la cérémonie nationale pour la rescapée d’Auschwitz-Birkenau. «Les souhaits de la famille devraient conduire chacun à en tirer les conclusions» lui a opposé le chef de l’Et...' }
+          "url": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/", titre: 'EN DIRECT – Hommage à Ginette Kolinka : le RN s’entête, Macron appelle à «l’esprit de décence»', extrait: 'Marine Le Pen a réaffirmé mardi que son parti serait bien présent à la cérémonie nationale pour la rescapée d’Auschwitz-Birkenau. «Les souhaits de la famille devraient conduire chacun à en tirer les conclusions» lui a opposé le chef de l’Et...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/hommage-a-ginette-kolinka-le-grand-rabbin-de-france-invite-le-rn-a-faire-un-pas-de-retrait-20261216",
+          "ajout": "11:00"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/politique/4270359-20261216-hommage-ginette-kolinka-macron-appelle-rn-decence?at_medium=display&at_campaign=149",
+          "ajout": "11:00"
+        },
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/politique/151226/hommage-ginette-kolinka-l-indecence-du-rn-l-apathie-d-emmanuel-macron",
+          "ajout": "11:00"
+        }
       ]
     },
     {
@@ -247,6 +262,73 @@ window.SCOOP_DAYS['2026-12-16'] = {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/cinema/oscars-2027-minotaure-qui-represente-la-france-preselectionne-dans-la-categorie-du-meilleur-film-international-20261216"
         }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Affaire Patrick Bruel : la cour d'appel de Versailles demande d'instruire une plainte pour viol datant de 2000",
+      "sujet": "Une plainte écartée par les juges est relancée par la cour d'appel",
+      "text": "La **cour d'appel de Versailles** a demandé mercredi 16 décembre aux juges d'instruction d'**instruire** une plainte pour viol visant le chanteur **Patrick Bruel**, pour des faits remontant à **mai 2000**. Les juges l'avaient écartée en la jugeant prescrite ; la cour d'appel estime cette décision **« prématurée »** : ils n'ont pas procédé à toutes les vérifications, ni commencé à instruire sur les autres faits, ce qui pourrait faire découvrir des éléments **interruptifs de prescription**.",
+      "why": "La **prescription** fixe un délai au-delà duquel des faits ne peuvent plus être poursuivis ; un **acte interruptif** la fait repartir. Ici, la cour d'appel ne dit pas que le chanteur est coupable : elle demande seulement que les juges vérifient avant de conclure à la prescription.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-patrick-bruel-la-cour-d-appel-de-versailles-demande-l-instruction-des-faits-de-viol-remontant-a-2000_6822173_3224.html", titre: 'Affaire Patrick Bruel : la cour d’appel de Versailles demande l’instruction des faits de viol remontant à 2000', extrait: 'La justice estime que les juges « n’ont pas procédé à toutes les vérifications, ni commencé à instruire sur les autres faits, ce qui pourrait amener à découvrir, éventuellement, des éléments interruptifs de prescription ».' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/culture/musique/patrick-bruel/la-cour-d-appel-de-versailles-juge-premature-le-classement-sans-suite-d-une-plainte-pour-viols-dans-l-affaire-patrick-bruel_8331531.html#xtor=RSS-3-[lestitres]", titre: 'La cour d\'appel de Versailles demande aux juges de réexaminer une plainte visant Patrick Bruel pour des viols datant de mai 2000', extrait: 'Selon la cour d\'appel, les juges n\'ont pas procédé à toutes les vérifications, après le classement sans suite de cette plainte pour viols, visant le chanteur, pour des faits qui remontent à 2000.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/police-justice/affaire-patrick-bruel-la-cour-dappel-de-versailles-demande-aux-juges-dinstruire-des-faits-de-viols-remontant-a-2000-20261216_CLKWJU7JUFCBBKD5KL265CKJW4/", titre: 'Affaire Patrick Bruel : la cour d’appel de Versailles demande aux juges d’instruire des faits de viols remontant à 2000', extrait: 'L’instance judiciaire a estimé «prématurée» une précédente décision des juges d’instruction qui avaient classé pour prescription des accusations visant le chanteur.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/faits-divers/affaire-patrick-bruel-la-justice-va-enqueter-sur-une-accusation-de-viol-datant-de-2000-avant-de-se-prononcer-sur-la-prescription-20261216", titre: 'Affaire Patrick Bruel : la justice va enquêter sur une accusation de viol datant de 2000 avant de se prononcer sur la prescription', extrait: 'Les juges, qui avaient initialement écarté ces faits a priori prescrits, ont finalement décidé de les instruire afin de «procéder à toutes les vérifications». Des éléments pourraient aboutir à la découverte d’actes interruptifs de prescript...' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/justice/4270379-20261216-affaire-patrick-bruel-justice-relance-enquete-plainte-viol-datant-2000?at_medium=display&at_campaign=149", titre: 'Affaire Patrick Bruel : La justice relance l’enquête sur une plainte pour viol datant de mai 2000', extrait: 'La cour d’appel de Versailles a demandé aux juges d’instruction de poursuivre leurs investigations sur cette plainte, initialement écartée car considérée comme prescrite' },
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/france/161226/affaire-bruel-la-cour-d-appel-relance-une-plainte-pour-viol-jugee-prescrite", titre: 'Affaire Bruel: la cour d’appel relance une plainte pour viol jugée prescrite', extrait: 'La cour d’appel de Versailles a donné raison, mercredi 16 décembre, à une plaignante qui contestait la prescription du viol dont elle accuse Patrick Bruel en 2000. Elle estime que la décision des juges d’instruction de constater d’emblée la...' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Ukraine : début du plus grand échange de prisonniers de la guerre, malgré de nouvelles frappes sur Kiev",
+      "sujet": "Un échange record de prisonniers alors que les négociations de paix sont au point mort",
+      "text": "La Russie et l'Ukraine ont commencé mardi 15 décembre le **plus grand échange de prisonniers** de la guerre. Le premier volet a eu lieu en **Biélorussie** ; l'échange avait été décidé lors de pourparlers à **Abou Dhabi** le mois dernier et a été négocié par les **États-Unis**. Plus de **3 000 prisonniers** doivent être échangés sur deux jours. Les négociations de paix sont à l'arrêt et Kiev a de nouveau été visée mardi par des missiles balistiques, selon RFI : au moins **sept morts**.",
+      "why": "Un **échange de prisonniers** est souvent l'un des rares sujets sur lesquels deux belligérants continuent de s'accorder, même quand les négociations de paix sont bloquées. Il se négocie avec un médiateur, ici les États-Unis.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss", titre: 'Russia and Ukraine begin largest prisoner exchange of the war', extrait: 'The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.' },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html", titre: 'Russia and Ukraine Swap Record Number of POWs', extrait: 'The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.' },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss", titre: 'Russia hits Ukraine with deadly attacks as biggest prisoner swap under way', extrait: 'Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261216-ukraine-face-aux-frappes-russes-l-industrie-fait-appel-%C3%A0-la-d%C3%A9fense-antia%C3%A9rienne-priv%C3%A9e", titre: 'Ukraine: face aux frappes russes, l’industrie fait appel à la défense antiaérienne privée', extrait: 'Kiev a encore été visée mardi 15 décembre par une attaque de missiles balistiques, faisant au moins sept morts. En pleine intensification des frappes russes sur son pays, Volodymyr Zelensky assiste mercredi à Paris à une réunion sur un proj...' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Israël : Gadi Eisenkot s'engage à sévir contre les violences racistes visant les citoyens arabes",
+      "sujet": "Le nouveau Premier ministre israélien face à des violences en marge d'une manifestation pro-Nétanyahou",
+      "text": "Le Premier ministre israélien **Gadi Eisenkot** s'est engagé mercredi 16 décembre à sévir contre les **violences racistes** visant les citoyens arabes d'Israël. Mardi soir à **Jérusalem**, en marge d'une manifestation de partisans de **Benyamin Nétanyahou**, des automobilistes israéliens palestiniens ont été pris pour cible. **Quatre suspects** ont été interpellés et la police a annoncé la création d'une **équipe spéciale d'enquête**. Nétanyahou et ses alliés contestent la légitimité du gouvernement d'Eisenkot, qui avait eu besoin des voix de la minorité arabe.",
+      "why": "Les **citoyens arabes d'Israël** sont les descendants des Palestiniens restés dans le pays après sa création en 1948. Leurs voix ont compté pour former la coalition d'Eisenkot, ce qui explique que ses adversaires en fassent un argument politique.",
+      "sources": [
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/israel-gadi-eisenkot-s-engage-a-sevir-contre-les-violences-racistes-visant-les-citoyens-arabes-20261216"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/moyen-orient/israel-gadi-eisenkot-denonce-les-violences-racistes-anti-arabes-lors-des-manifestations-pro-netanyahou-20261216_EA3PAELRXFBUDPPPHMPMA42M3E/", titre: 'Israël : Gadi Eisenkot dénonce les violences racistes anti-arabes lors des manifestations pro-Nétanyahou', extrait: 'Des sympathisants de l’ancien gouvernement d’extrême droite ont ciblé des automobilistes israéliens palestiniens, mardi soir à Jérusalem, lors d’une manifestation à l’appel de l’ancien Premier ministre.' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/16/israel-gadi-eisenkot-promet-de-reprimer-les-violences-racistes-contre-les-arabes", titre: 'Israël : Gadi Eisenkot promet de réprimer les violences racistes contre les Arabes', extrait: 'Netanyahu et ses alliés ont remis en cause la légitimité du gouvernement d\'Eisenkot, car il avait besoin des voix de la minorité arabe, descendants des Palestiniens restés en Israël après sa création en 1948.' }
       ]
     }
   ],
@@ -778,6 +860,99 @@ window.SCOOP_DAYS['2026-12-16'] = {
           ],
           "x": "Info CNews (Le Monde, Mediapart), La Bola Negra (Courrier international), Pretti (Radio-Canada)."
         }
+      ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Pourquoi la cour d'appel de Versailles a-t-elle demandé aux juges d'instruire la plainte visant Patrick Bruel ?",
+          "c": [
+            "Elle juge « prématurée » la décision des juges, qui n'ont pas tout vérifié",
+            "Elle a condamné le chanteur pour viol",
+            "Elle a jugé la plainte irrecevable",
+            "Le chanteur a reconnu les faits"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo, Libération : les juges n'ont pas procédé à toutes les vérifications ; aucune condamnation n'est prononcée."
+        },
+        {
+          "t": "vf",
+          "q": "La cour d'appel de Versailles a déclaré Patrick Bruel coupable de viol.",
+          "a": false,
+          "x": "Le Monde, Libération : elle demande seulement d'instruire des faits avant de se prononcer sur la prescription."
+        },
+        {
+          "t": "input",
+          "q": "Quel mot désigne le délai au-delà duquel des faits ne peuvent plus être poursuivis, invoqué pour classer la plainte visant Patrick Bruel ?",
+          "a": [
+            "prescription",
+            "la prescription"
+          ],
+          "x": "Le Figaro, Libération : les juges avaient classé la plainte pour prescription."
+        },
+        {
+          "t": "qcm",
+          "q": "Où s'est déroulé le premier volet du plus grand échange de prisonniers de la guerre en Ukraine ?",
+          "c": [
+            "En Biélorussie",
+            "À Abou Dhabi",
+            "À Paris",
+            "En Turquie"
+          ],
+          "a": 0,
+          "x": "BBC News : le premier volet a eu lieu en Biélorussie ; l'échange avait été convenu à Abou Dhabi."
+        },
+        {
+          "t": "qcm",
+          "q": "Combien de prisonniers doivent être échangés sur deux jours entre la Russie et l'Ukraine ?",
+          "c": [
+            "Plus de 3 000",
+            "Une centaine",
+            "Environ 500",
+            "Plus de 10 000"
+          ],
+          "a": 0,
+          "x": "The New York Times, Al Jazeera : plus de 3 000 prisonniers, selon un accord négocié par les États-Unis."
+        },
+        {
+          "t": "qcm",
+          "q": "Que se passe-t-il à Jérusalem mardi soir, que Gadi Eisenkot promet de réprimer ?",
+          "c": [
+            "Des violences racistes contre des citoyens arabes, en marge d'une manifestation pro-Nétanyahou",
+            "Un attentat contre la Knesset",
+            "Une grève générale",
+            "Des affrontements entre l'armée et la police"
+          ],
+          "a": 0,
+          "x": "Le Figaro, Libération, Euronews : quatre suspects interpellés et une équipe spéciale d'enquête créée."
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLa cour d'appel de Versailles a demandé mercredi 16 décembre aux juges d'instruction d'instruire une plainte pour viol visant Patrick Bruel, pour des faits remontant à mai 2000. Les juges l'avaient écartée comme prescrite ; la cour d'appel juge cette décision « prématurée ».\n\n**Rédige** un titre de 80 signes maximum.",
+          "max": 80,
+          "model": "Bruel : la cour d'appel relance une plainte pour viol de 2000",
+          "crit": [
+            "80 signes maximum",
+            "Patrick Bruel ou la plainte pour viol figure dans le titre",
+            "Le titre ne dit pas que le chanteur est coupable",
+            "Le titre reste factuel"
+          ]
+        }
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "at": "11:00",
+      "stories": [
+        9,
+        10,
+        11
       ]
     }
   ],
