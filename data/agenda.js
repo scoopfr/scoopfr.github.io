@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2026-12-15T09:10:00+01:00",
-  "from": "2026-12-15",
-  "to": "2026-12-22",
+  "updated": "2026-12-16T09:40:00+01:00",
+  "from": "2026-12-16",
+  "to": "2026-12-23",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -25,7 +25,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "bdx-2026-marche-noel",
         "date": "2026-11-30",
-        "fin": "2026-12-22",
+        "fin": "2026-12-23",
         "heure": "11:00",
         "titre": "Marché de Noël",
         "lieu": "Place des Quinconces (tous les jours, 11 h - 21 h, jusqu'au 27 décembre)",
@@ -52,6 +52,36 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
+        "id": "bdx-2026-12-19-quai-richelieu",
+        "date": "2026-12-19",
+        "heure": "14:30",
+        "titre": "Rassemblement des gilets jaunes (« acte X »)",
+        "lieu": "Quai Richelieu",
+        "type": "manifestation",
+        "note": "Point recensé sur la carte participative des gilets jaunes, que l'agenda Oazis ne vérifie pas : confirmer avant de s'y rendre.",
+        "sources": [
+          {
+            "name": "Oazis (agenda Bordeaux)",
+            "url": "https://oazis.app/en/event/manifestation-samedi-19-decembre-2026-a-bordeaux-gilets-bordeaux-2026-12-19-2"
+          }
+        ]
+      },
+      {
+        "id": "bdx-2026-12-19-victoire",
+        "date": "2026-12-19",
+        "heure": "20:00",
+        "titre": "Rassemblement des gilets jaunes (« acte X »)",
+        "lieu": "Place de la Victoire",
+        "type": "manifestation",
+        "note": "Point recensé sur la carte participative des gilets jaunes, que l'agenda Oazis ne vérifie pas : confirmer avant de s'y rendre.",
+        "sources": [
+          {
+            "name": "Oazis (agenda Bordeaux)",
+            "url": "https://oazis.app/evenements/manifestation-samedi-19-decembre-2026-a-bordeaux-gilets-bordeaux"
+          }
+        ]
+      },
+      {
         "id": "bdx-2026-12-19-gilets-jaunes",
         "date": "2026-12-19",
         "titre": "Rassemblement des gilets jaunes",
@@ -67,38 +97,6 @@ window.SCOOP_AGENDA = {
       }
     ],
     "Paris": [
-      {
-        "id": "par-2026-12-15-greve-ligne-l",
-        "date": "2026-12-15",
-        "titre": "Grève sur la ligne L du Transilien (Saint-Lazare) contre l'ouverture à la concurrence",
-        "lieu": "Ligne L (Paris Saint-Lazare - banlieue ouest)",
-        "type": "greve",
-        "note": "La ligne passe le 13 décembre en délégation de service public (SNCF Voyageurs Cœur Ouest Île-de-France). Trafic très réduit les 13 et 14 décembre ; le fil de Sud Radio annonce la ligne encore perturbée mardi. Horaires des trains maintenus publiés la veille à partir de 17 h.",
-        "sources": [
-          {
-            "name": "Sud Radio (fil info du 14 décembre)",
-            "url": "https://www.sudradio.fr/sud-radio/manifestations-du-19-decembre-les-autorites-redoutent-un-regain-de-violence"
-          },
-          {
-            "name": "Économie Matin",
-            "url": "https://www.economiematin.fr/transilien-ligne-l-greve-13-14-decembre-2026-horaires"
-          }
-        ]
-      },
-      {
-        "id": "par-2026-12-15-greve-dasco",
-        "date": "2026-12-15",
-        "titre": "Grève des agents de la DASCO (affaires scolaires) le jour de l'ouverture du Conseil de Paris",
-        "lieu": "Lieu pas encore confirmé",
-        "type": "greve",
-        "note": "Appel du SUPAP-FSU, selon Ma vigilance.",
-        "sources": [
-          {
-            "name": "Ma vigilance (agenda des grèves)",
-            "url": "https://mavigilance.fr/agenda/"
-          }
-        ]
-      },
       {
         "id": "par-2026-12-15-conseil-paris",
         "date": "2026-12-15",
@@ -116,54 +114,25 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "par-2026-12-15-logement",
-        "date": "2026-12-15",
-        "heure": "18:00",
-        "titre": "Mobilisation du Collectif des associations pour le logement",
-        "lieu": "Au bord du canal Saint-Martin",
-        "type": "solidarite",
-        "sources": [
-          {
-            "name": "Collectif des associations pour le logement",
-            "url": "https://www.collectif-associations-logement.org/2026/11/27/kit-de-mobilisation-15-decembre-2026/"
-          }
-        ]
-      },
-      {
         "id": "par-2026-12-17-greve-adp",
         "date": "2026-12-17",
         "fin": "2026-12-20",
         "titre": "Mobilisation CGT et FO à Aéroports de Paris (Roissy et Orly)",
         "lieu": "Aéroports de Roissy-Charles-de-Gaulle et d'Orly",
         "type": "greve",
-        "note": "Revendications : hausse de l'indemnité de transport domicile-travail et recrutements sur les postes vacants. Horaires et terminaux touchés non précisés.",
+        "note": "Préavis CGT et FO pour tous les salariés du groupe, du jeudi 17 décembre 5 h au dimanche 20 décembre minuit. Revendications : +20 % sur l'indemnité de transport, prime carburant de 1 000 euros, recrutements. Selon Air Journal (13 décembre), aucune annulation de vol annoncée ; les précédentes actions ont surtout allongé les files d'attente. Les pilotes d'Air France (SPAF, SNPL) ont levé leur préavis du 17 au 26 décembre ; Économie Matin indique que les syndicats d'hôtesses et stewards l'ont levé aussi, ce qu'Air Journal ne confirmait pas encore.",
         "sources": [
           {
-            "name": "Économie Matin",
-            "url": "https://www.economiematin.fr/greve-air-france-transavia-adp-noel-2026"
+            "name": "Air Journal",
+            "url": "https://www.air-journal.fr/2026-12-13-air-france-les-pilotes-levent-leur-preavis-de-greve-de-noel-mais-la-menace-persiste-chez-aeroports-de-paris-5280704.html"
           },
           {
-            "name": "Ma vigilance (agenda des grèves)",
-            "url": "https://mavigilance.fr/agenda/"
-          }
-        ]
-      },
-      {
-        "id": "par-2026-12-17-greve-air-france",
-        "date": "2026-12-17",
-        "fin": "2026-12-22",
-        "titre": "Grève des personnels navigants d'Air France et Transavia pour les vacances de Noël",
-        "lieu": "Vols au départ des aéroports parisiens (perturbations à préciser)",
-        "type": "greve",
-        "note": "Préavis des syndicats d'hôtesses et stewards (intersyndicale UNSA PNC-SNPNC FO) et de pilotes (SNPL, SPAF) du 17 au 26 décembre inclus.",
-        "sources": [
-          {
-            "name": "Économie Matin",
-            "url": "https://www.economiematin.fr/greve-air-france-transavia-adp-noel-2026"
+            "name": "Ulysse",
+            "url": "https://ulysse.com/news/une-greve-de-dix-jours-evitee-chez-air-france-mais-le-premier-week-end-des-vacances-reste-sous-tension"
           },
           {
-            "name": "Ma vigilance (agenda des grèves)",
-            "url": "https://mavigilance.fr/agenda/"
+            "name": "Économie Matin (levée du préavis d'Air France)",
+            "url": "https://www.economiematin.fr/air-france-levee-preavis-pilotes-noel-12-decembre-2026"
           }
         ]
       },
@@ -187,7 +156,7 @@ window.SCOOP_AGENDA = {
         "titre": "Nouvelle journée de mobilisation des gilets jaunes, avec des organisations étudiantes et lycéennes (premier jour des vacances de Noël)",
         "lieu": "Lieu pas encore confirmé (rassemblements et blocages annoncés à Paris et en Île-de-France)",
         "type": "manifestation",
-        "note": "Appels nés surtout sur les réseaux sociaux ; la coordination des gilets jaunes annonce un « acte X » (« Noël pour tous et toutes »), dans les centres-villes et sur les ronds-points ; l'Union syndicale Solidaires s'y associe, les grandes confédérations n'appellent pas à la grève générale. Plus de 1 100 actions annoncées en France (blocages de dépôts pétroliers, ports, péages). Parcours et horaires parisiens pas encore annoncés.",
+        "note": "Appels nés surtout sur les réseaux sociaux ; la coordination des gilets jaunes annonce un « acte X » (« Noël pour tous et toutes »), dans les centres-villes et sur les ronds-points ; l'Union syndicale Solidaires s'y associe, les grandes confédérations n'appellent pas à la grève générale. Plus de 1 100 actions annoncées en France (blocages de dépôts pétroliers, ports, péages). Parcours et horaires parisiens pas encore annoncés. Selon Sud Radio (14 décembre), une trentaine de points de rendez-vous sont listés à Paris, avec des blocages annoncés dès 6 h 30 dans le Quartier latin et à la Bastille ; parcours autorisés et fermetures de stations de métro pas encore connus. L'interdiction des rassemblements devant 16 lycées parisiens (14-18 décembre) a été suspendue par la justice selon le fil de Sud Radio du 15 décembre.",
         "sources": [
           {
             "name": "Sortir à Paris",
@@ -200,6 +169,10 @@ window.SCOOP_AGENDA = {
           {
             "name": "Sud Radio",
             "url": "https://www.sudradio.fr/sud-radio/manifestations-du-19-decembre-les-autorites-redoutent-un-regain-de-violence"
+          },
+          {
+            "name": "Sud Radio (14 décembre)",
+            "url": "https://www.sudradio.fr/sud-radio/mobilisations-du-samedi-19-decembre-une-journee-de-tenebres-avant-noel"
           }
         ]
       }
@@ -208,7 +181,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "lil-2026-marche-noel",
         "date": "2026-11-18",
-        "fin": "2026-12-22",
+        "fin": "2026-12-23",
         "titre": "Marché de Noël",
         "lieu": "Place Rihour (jusqu'au 30 décembre, entrée libre)",
         "type": "culture",
@@ -225,16 +198,49 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "lil-2026-12-15-logement",
-        "date": "2026-12-15",
-        "heure": "17:00",
-        "titre": "Rassemblement pour un accès effectif à l'hébergement et au logement",
+        "id": "lil-2026-12-19-republique",
+        "date": "2026-12-19",
+        "heure": "13:30",
+        "titre": "Rassemblement des gilets jaunes (« acte X »)",
         "lieu": "Place de la République",
-        "type": "solidarite",
+        "type": "manifestation",
+        "note": "13 h 30 selon la liste Oazis, « horaire à confirmer » sur la fiche de l'événement. Point recensé sur la carte participative des gilets jaunes, que l'agenda Oazis ne vérifie pas : confirmer avant de s'y rendre.",
         "sources": [
           {
-            "name": "Démosphère Lille",
-            "url": "https://lille.demosphere.net/rv/11828"
+            "name": "Oazis (fiche)",
+            "url": "https://oazis.app/en/event/manifestation-samedi-19-decembre-2026-a-lille-gilets-jaunes-lille-2026-12-19-3"
+          },
+          {
+            "name": "Oazis (agenda engagé Lille)",
+            "url": "https://oazis.app/sorties/lille/engage"
+          }
+        ]
+      },
+      {
+        "id": "lil-2026-12-19-handicap",
+        "date": "2026-12-19",
+        "heure": "14:00",
+        "titre": "« Lille Handicap - Égalité et Dignité » (droits des personnes handicapées)",
+        "lieu": "Palais des Beaux-Arts, salle Valmy",
+        "type": "conference",
+        "sources": [
+          {
+            "name": "Oazis (agenda engagé Lille)",
+            "url": "https://oazis.app/sorties/lille/engage"
+          }
+        ]
+      },
+      {
+        "id": "lil-2026-12-19-grand-place",
+        "date": "2026-12-19",
+        "titre": "Rassemblement des gilets jaunes",
+        "lieu": "Grand-Place (place du Général-de-Gaulle)",
+        "type": "manifestation",
+        "note": "Horaire encore à confirmer. Point recensé sur la carte participative des gilets jaunes, que l'agenda Oazis ne vérifie pas : confirmer avant de s'y rendre.",
+        "sources": [
+          {
+            "name": "Oazis (agenda Lille)",
+            "url": "https://oazis.app/en/event/manifestation-samedi-19-decembre-2026-a-lille-gilets-jaunes-lille-2026-12-19-4"
           }
         ]
       }
@@ -243,7 +249,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "lyo-2026-12-09-greve-metropole",
         "date": "2026-12-09",
-        "fin": "2026-12-22",
+        "fin": "2026-12-23",
         "titre": "Préavis de grève à la Métropole de Lyon",
         "lieu": "Services de la Métropole (services touchés à confirmer)",
         "type": "greve",
@@ -252,20 +258,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Lyon Évous",
             "url": "https://lyon.evous.fr/citoyen/manifestations-a-lyon-greves-et-rassemblements/"
-          }
-        ]
-      },
-      {
-        "id": "lyo-2026-12-15-vescovi",
-        "date": "2026-12-15",
-        "titre": "Conférence de Thomas Vescovi (AFPS)",
-        "lieu": "Bourse du travail, salle de conférence (1er étage)",
-        "type": "conference",
-        "note": "Horaire non indiqué.",
-        "sources": [
-          {
-            "name": "Collectif 69 Palestine (agenda de décembre)",
-            "url": "https://collectif69palestine.fr/2026/11/agenda-decembre-2026/"
           }
         ]
       },
@@ -303,6 +295,20 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
+        "id": "lyo-2026-12-19-blocage-autoroute",
+        "date": "2026-12-19",
+        "heure": "09:00",
+        "titre": "Blocage de l'autoroute annoncé dans le cadre de la mobilisation du 19 décembre",
+        "lieu": "Autoroute non précisée (lieu pas encore confirmé)",
+        "type": "manifestation",
+        "sources": [
+          {
+            "name": "Sud Radio (14 décembre)",
+            "url": "https://www.sudradio.fr/sud-radio/mobilisations-du-samedi-19-decembre-une-journee-de-tenebres-avant-noel"
+          }
+        ]
+      },
+      {
         "id": "lyo-2026-12-19-gilets-jaunes",
         "date": "2026-12-19",
         "titre": "Rassemblement des gilets jaunes",
@@ -325,7 +331,7 @@ window.SCOOP_AGENDA = {
         "titre": "Procès en appel des effondrements de la rue d'Aubagne : réquisitoire puis plaidoiries de la défense",
         "lieu": "Tribunal de Marseille",
         "type": "institution",
-        "note": "Réquisitoire annoncé le 11 décembre, plaidoiries de la défense la semaine suivante ; procès prévu jusqu'au 19 décembre, décision attendue plus tard.",
+        "note": "Le 11 décembre, l'avocat général a requis notamment deux ans ferme contre l'ex-adjoint Julien Ruas et trois ans ferme contre Xavier Cachard ; plaidoiries de la défense cette semaine, fin des débats prévue le 19 décembre, puis la cour fixera la date de sa décision. Stéphane Larue situe le procès devant la cour d'appel d'Aix-en-Provence.",
         "sources": [
           {
             "name": "Boursorama (AFP)",
@@ -334,13 +340,17 @@ window.SCOOP_AGENDA = {
           {
             "name": "Maritima",
             "url": "https://maritima.fr/actualites/justice/marseille/9588/effondrements-de-la-rue-daubagne-a-marseille-proces-en-appel-du-2-novembre-au-19-decembre-2026"
+          },
+          {
+            "name": "Stéphane Larue (11 décembre)",
+            "url": "https://stephanelarue.com/rue-daubagne-le-parquet-general-reclame-deux-ans-ferme-contre-lex-adjoint-julien-ruas/"
           }
         ]
       },
       {
         "id": "mrs-2026-foire-santons",
         "date": "2026-11-14",
-        "fin": "2026-12-22",
+        "fin": "2026-12-23",
         "titre": "Foire aux santons",
         "lieu": "Quai du Port, Vieux-Port (jusqu'au 3 janvier, entrée libre)",
         "type": "culture",
@@ -358,7 +368,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "mrs-2026-marche-noel",
         "date": "2026-11-28",
-        "fin": "2026-12-22",
+        "fin": "2026-12-23",
         "titre": "Marché de Noël",
         "lieu": "Quai de la Fraternité, Vieux-Port (jusqu'au 3 janvier, entrée libre)",
         "type": "culture",
@@ -395,13 +405,75 @@ window.SCOOP_AGENDA = {
             "url": "https://mavigilance.fr/agenda/"
           }
         ]
+      },
+      {
+        "id": "mrs-2026-12-19-vieux-port",
+        "date": "2026-12-19",
+        "heure": "05:30",
+        "titre": "Blocage annoncé par les gilets jaunes",
+        "lieu": "Vieux-Port",
+        "type": "manifestation",
+        "note": "Point recensé sur la carte participative des gilets jaunes, que l'agenda Oazis ne vérifie pas : confirmer avant de s'y rendre.",
+        "sources": [
+          {
+            "name": "Oazis (agenda engagé Marseille)",
+            "url": "https://oazis.app/sorties/marseille/engage"
+          }
+        ]
+      },
+      {
+        "id": "mrs-2026-12-19-prado",
+        "date": "2026-12-19",
+        "heure": "08:00",
+        "titre": "Manifestation des gilets jaunes (journée du 19 décembre)",
+        "lieu": "Avenue du Prado",
+        "type": "manifestation",
+        "note": "Sud Radio annonce la manifestation sans horaire ; 8 h selon la liste Oazis.",
+        "sources": [
+          {
+            "name": "Sud Radio (14 décembre)",
+            "url": "https://www.sudradio.fr/sud-radio/mobilisations-du-samedi-19-decembre-une-journee-de-tenebres-avant-noel"
+          },
+          {
+            "name": "Oazis (agenda engagé Marseille)",
+            "url": "https://oazis.app/sorties/marseille/engage"
+          }
+        ]
+      },
+      {
+        "id": "mrs-2026-12-20-palestine",
+        "date": "2026-12-20",
+        "heure": "14:00",
+        "titre": "Rassemblement de soutien à la Palestine",
+        "lieu": "Porte d'Aix",
+        "type": "manifestation",
+        "sources": [
+          {
+            "name": "Oazis (agenda engagé Marseille)",
+            "url": "https://oazis.app/sorties/marseille/engage"
+          }
+        ]
+      },
+      {
+        "id": "mrs-2026-12-20-porte-aix",
+        "date": "2026-12-20",
+        "titre": "Rassemblement des gilets jaunes",
+        "lieu": "Porte d'Aix",
+        "type": "manifestation",
+        "note": "Horaire à confirmer. Point recensé sur la carte participative des gilets jaunes, que l'agenda Oazis ne vérifie pas : confirmer avant de s'y rendre.",
+        "sources": [
+          {
+            "name": "Oazis (agenda Marseille)",
+            "url": "https://oazis.app/en/event/manifestation-dimanche-20-decembre-2026-a-marseille-gilets"
+          }
+        ]
       }
     ],
     "Toulouse": [
       {
         "id": "tls-2026-marche-noel",
         "date": "2026-11-26",
-        "fin": "2026-12-22",
+        "fin": "2026-12-23",
         "titre": "Marché de Noël",
         "lieu": "Place du Capitole, square Charles-de-Gaulle, allées Jean-Jaurès (jusqu'au 27 décembre)",
         "type": "culture",
@@ -445,6 +517,20 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
+        "id": "tls-2026-12-19-cortege-antiraciste",
+        "date": "2026-12-19",
+        "heure": "14:00",
+        "titre": "« Acte VIII » : cortège antiraciste",
+        "lieu": "Lieu pas encore confirmé",
+        "type": "manifestation",
+        "sources": [
+          {
+            "name": "Oazis (agenda Toulouse)",
+            "url": "https://oazis.app/en/event/toulouse-acte-viii-cortege-antiraciste"
+          }
+        ]
+      },
+      {
         "id": "tls-2026-12-19-parades-noel",
         "date": "2026-12-19",
         "heure": "18:00",
@@ -456,6 +542,34 @@ window.SCOOP_AGENDA = {
           {
             "name": "Toulouse Métropole (agenda)",
             "url": "https://metropole.toulouse.fr/agenda/parades-des-vacances-de-noel"
+          }
+        ]
+      },
+      {
+        "id": "tls-2026-12-19-jean-jaures",
+        "date": "2026-12-19",
+        "titre": "Manifestation des gilets jaunes (journée du 19 décembre)",
+        "lieu": "Métro Jean-Jaurès",
+        "type": "manifestation",
+        "note": "Horaire non indiqué. Point recensé sur la carte participative des gilets jaunes, que l'agenda Oazis ne vérifie pas : confirmer avant de s'y rendre.",
+        "sources": [
+          {
+            "name": "Oazis (agenda Toulouse)",
+            "url": "https://oazis.app/en/event/manifestation-samedi-19-decembre-2026-a-toulouse-gilets"
+          }
+        ]
+      },
+      {
+        "id": "tls-2026-12-19-matabiau",
+        "date": "2026-12-19",
+        "titre": "Rassemblement des gilets jaunes",
+        "lieu": "Gare Toulouse-Matabiau",
+        "type": "manifestation",
+        "note": "Horaire non indiqué. Point recensé sur la carte participative des gilets jaunes, que l'agenda Oazis ne vérifie pas : confirmer avant de s'y rendre.",
+        "sources": [
+          {
+            "name": "Oazis (agenda Toulouse)",
+            "url": "https://oazis.app/en/event/rassemblement-samedi-19-decembre-2026-a-toulouse-gilets-toulouse"
           }
         ]
       }
