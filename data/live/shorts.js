@@ -1,5 +1,5 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-16T15:47:50.749Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-16T22:53:24.414Z' }, /*DATA*/{
  "date": "2026-12-16",
  "videos": [
   {
@@ -19,6 +19,14 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-16T15:47:50.749Z' }, /*DAT
    "curated": true
   },
   {
+   "id": "_FvFBE6cfQQ",
+   "source": "TV5MONDE Info",
+   "title": "Cyberattaques : le Canada menacé renforce sa défense",
+   "published": "2026-12-16T19:00:01+00:00",
+   "story": 6,
+   "curated": false
+  },
+  {
    "id": "m-e8OAquTa4",
    "source": "TV5MONDE Info",
    "title": "Algérie : Imane Khelif de retour sur le ring",
@@ -27,18 +35,18 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-16T15:47:50.749Z' }, /*DAT
    "curated": true
   },
   {
-   "id": "kox0Duplj14",
-   "source": "euronews",
-   "title": "L'Ukraine et la Russie échangent 500 prisonniers de guerre",
-   "published": "2026-12-16T08:30:15+00:00",
+   "id": "3VBWoU9P69E",
+   "source": "HugoDécrypte",
+   "title": "La Russie et l’Ukraine mènent en ce moment le plus important échange de prisonniers depuis 2022",
+   "published": "2026-12-16T18:14:05+00:00",
    "story": 10,
    "curated": false
   },
   {
-   "id": "d_yaIdFS53Q",
+   "id": "CbHXK7Mk73Q",
    "source": "Le Monde",
-   "title": "Emmanuel Macron répond à Donald Trump : « S’il y a un pays qui veut la paix, c’est l’Ukraine » :",
-   "published": "2026-12-16T14:31:53+00:00",
+   "title": "Guerre en Ukraine : tout comprendre au projet de défense antibalistique « Freyja »",
+   "published": "2026-12-16T18:30:54+00:00",
    "story": 12,
    "curated": false
   },
@@ -51,274 +59,266 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-16T15:47:50.749Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "9RlX_CNipQ4",
-   "source": "euronews",
-   "title": "Modi à Bruxelles pour signer un accord de libre-échange UE-Inde",
-   "published": "2026-12-16T15:38:11+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "c-2lCUH2ExI",
-   "source": "Le Figaro",
-   "title": "Un reporter de guerre doit-il choisir son camp ?",
-   "published": "2026-12-16T15:30:06+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "1xq6xpIdsY8",
-   "source": "euronews",
-   "title": "Kyiv sous les missiles russes, l'Ukraine frappe une importante usine militaire en Russie",
-   "published": "2026-12-16T15:25:27+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "bWW-qXLUHl4",
-   "source": "Libération",
-   "title": "Meurtre d’Angela Rostas, femme rom enceinte de sept mois : un engrenage fatal sur fond de racisme",
-   "published": "2026-12-16T15:22:58+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "nYE9MqNJiqE",
-   "source": "Brut",
-   "title": "Une influenceuse publie sur ses réseaux une vidéo du braquage où elle a été séquestrée.",
-   "published": "2026-12-16T15:16:33+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "XzyzlUpaPNY",
+   "id": "wlXQ35cn3pQ",
    "source": "franceinfo",
-   "title": "Harry Potter de retour, malgré les polémiques",
-   "published": "2026-12-16T15:01:24+00:00",
+   "title": "Bolloré : quatre ans de prison requis",
+   "published": "2026-12-16T21:32:51+00:00",
+   "story": 16,
+   "curated": false
+  },
+  {
+   "id": "fSzDrBPawD8",
+   "source": "franceinfo",
+   "title": "Le pourvoi en cassation de Marine Le Pen sera examiné le 4 mars",
+   "published": "2026-12-16T21:55:38+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "1Yr6XRjY2C4",
+   "id": "PD-e8E1lfA8",
    "source": "TF1 INFO",
-   "title": "🎄 Ils transforment leur voiture pour Noël... mais attention au PV !",
-   "published": "2026-12-16T15:00:26+00:00",
+   "title": "Découvrez le jury de la nouvelle saison de #DALS !",
+   "published": "2026-12-16T21:37:37+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "d7P_aOChHfY",
-   "source": "Le Parisien",
-   "title": "Cergy : des sauterelles font annuler des partiels à la fac",
-   "published": "2026-12-16T14:18:26+00:00",
+   "id": "b1zcn-HSrX8",
+   "source": "France Inter",
+   "title": "Qu'est-ce que le tempo parfait selon le compositeur de la musique d'Harry Potter ?",
+   "published": "2026-12-16T21:30:37+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "8ajV-aILBVA",
-   "source": "euronews",
-   "title": "Plus de 20 000 personnes à la Grande 'Ndocciata 2026 d'Agnone, dans le Molise",
-   "published": "2026-12-16T14:10:39+00:00",
+   "id": "MN3loC4QHyQ",
+   "source": "Le Figaro",
+   "title": "Présidentielle : qui a confisqué la campagne, selon Baverez ?",
+   "published": "2026-12-16T21:30:34+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "TvVEkL_osAI",
+   "id": "qEE7nGajP4U",
+   "source": "franceinfo",
+   "title": "l’heure de la réconciliation au Venezuela ?",
+   "published": "2026-12-16T21:00:36+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "cDkAt4lRj9Q",
+   "source": "France Inter",
+   "title": "Sylvie Vartan et Johnny Hallyday ont failli jouer Bonnie et Clyde",
+   "published": "2026-12-16T21:00:01+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "jVz9cQ9mGnk",
+   "source": "Le Figaro",
+   "title": "Vitraux de Notre-Dame voulus par Emmanuel Macron : «C'est juste le fait du prince",
+   "published": "2026-12-16T20:47:24+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "KiRZQEytLpQ",
+   "source": "Brut",
+   "title": "C’est quoi le sujet à Noël dont vous ne voulez absolument pas parler ?",
+   "published": "2026-12-16T20:32:36+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Ba9nAO6qcCg",
+   "source": "Le Figaro",
+   "title": "Budget 2027 : «Un crime contre l’économie», selon Nicolas Baverez",
+   "published": "2026-12-16T20:15:14+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "0JYAwKe1kRs",
+   "source": "franceinfo",
+   "title": "Le vaccin contre le papillomavirus obligatoire pour les 11-14 ans ?",
+   "published": "2026-12-16T20:01:37+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "mFvlP9PBjgU",
+   "source": "France Inter",
+   "title": "Qui était réellement Charles de Gaulle ?",
+   "published": "2026-12-16T20:00:16+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "uaeFakciEQY",
+   "source": "HugoDécrypte",
+   "title": "Ces enfants ont pu terminer leur première course grâce à une joëlette poussée par leurs camarades",
+   "published": "2026-12-16T19:42:25+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "yHYTYznGmHs",
+   "source": "HugoDécrypte",
+   "title": "Cette campagne montre des parents qui répondent à leurs enfants avec des vraies réponses d’IA.",
+   "published": "2026-12-16T19:33:26+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "dVnzpYScjwM",
+   "source": "France Inter",
+   "title": "Nos dirigeants politiques sont-ils fous ? La réponse d'un psychiatre",
+   "published": "2026-12-16T19:30:24+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "g-LVuLzdr00",
+   "source": "Le Figaro",
+   "title": "Pourquoi Patrick Chauvel partait seul à moto au retour du front",
+   "published": "2026-12-16T19:30:23+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "3RgzI83tl_4",
+   "source": "HugoDécrypte",
+   "title": "À 7 ans, il raconte ses 2 mois de détention dans un centre de l’ICE.",
+   "published": "2026-12-16T19:01:17+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "XVRtXCb3PHc",
    "source": "RFI",
-   "title": "Guerre hybride : l'Afrique a-t-elle les moyens de se protéger ?",
-   "published": "2026-12-16T14:07:24+00:00",
+   "title": "Gotland, nouvelle forteresse de l’Otan en mer Baltique #suède #otan #nato",
+   "published": "2026-12-16T19:00:20+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "h4-Kvy5DntA",
-   "source": "euronews",
-   "title": "Avec l'IA, les cyberattaques entrent dans une nouvelle ère",
-   "published": "2026-12-16T14:04:30+00:00",
+   "id": "a6nqUBipztc",
+   "source": "France Inter",
+   "title": "Étienne de Crécy est sur la B.O de GTA VI",
+   "published": "2026-12-16T19:00:01+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "zyllb6G0nUA",
-   "source": "Brut",
-   "title": "Il résout une mystérieuse énigme vieille de 76 ans avec l’IA ?",
-   "published": "2026-12-16T14:01:58+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "3gXrOCDB_MA",
-   "source": "TF1 INFO",
-   "title": "Les conseils de Lily Collins, actrice de \"Emily in Paris\" à Miss France 2027",
-   "published": "2026-12-16T13:50:17+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "4c0OiuPJNK0",
-   "source": "Brut",
-   "title": "Les joueurs de l’Espanyol de Barcelone sont entrés sur le terrain avec des chiens.",
-   "published": "2026-12-16T13:16:31+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Liz2TfHJtJM",
-   "source": "franceinfo",
-   "title": "Manifestations du 19 décembre : les commerçants sur le qui-vive",
-   "published": "2026-12-16T13:01:03+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "wkUDrETVFss",
-   "source": "Brut",
-   "title": "Ces professionnels de l'arbitrage ont été enregistrés en train de critiquer Clément Turpin.",
-   "published": "2026-12-16T12:31:41+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "75u8fdXsUuY",
-   "source": "TF1 INFO",
-   "title": "Une dirigeante australienne fait boire une pinte de bière à un renne et provoque un tollé !",
-   "published": "2026-12-16T12:31:10+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "mvI4387RNaA",
-   "source": "Le Parisien",
-   "title": "25 000 litres de vin rouge déversés en plein port de Valence",
-   "published": "2026-12-16T12:18:41+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "7juoRMixJQA",
-   "source": "TF1 INFO",
-   "title": "États-Unis : un bébé de 4 mois t*é par un raton laveur dans une crèche clandestine",
-   "published": "2026-12-16T12:00:34+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ZmT6CAyipWA",
-   "source": "franceinfo",
-   "title": "Haïm Korsia, grand-rabbin de France",
-   "published": "2026-12-16T11:58:18+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "D2DU9g0TZF4",
-   "source": "euronews",
-   "title": "Les eurodéputés font marche arrière sur l'interdiction des voitures thermiques après 2035",
-   "published": "2026-12-16T11:34:48+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "y8-1tvRPlXI",
-   "source": "Libération",
-   "title": "Faut qu'on se parle : Rokhaya Diallo face à Monique Canto-Sperber",
-   "published": "2026-12-16T11:33:43+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "-UwnP2rK6YE",
-   "source": "euronews",
-   "title": "Trump affirme que Zelensky ne veut pas d'accord de paix, contrairement à Poutine",
-   "published": "2026-12-16T11:31:29+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "VZvnfIpsF5M",
-   "source": "Le Parisien",
-   "title": "Marine Le Pen huée à La Réunion",
-   "published": "2026-12-16T11:30:20+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "zEYLQbxSY34",
-   "source": "Le Figaro",
-   "title": "Ukraine : «On a l’impression d’être un gibier» face aux drones",
-   "published": "2026-12-16T11:30:16+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "nUUWd587cPI",
-   "source": "TV5MONDE Info",
-   "title": "Ukraine-Russie : 500 prisonniers libérés",
-   "published": "2026-12-16T11:30:03+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "uojUX4PQDFo",
+   "id": "VNy_opeJk6c",
    "source": "France 24",
-   "title": "Sénégal : le projet de loi de finance 2027 passe en force",
-   "published": "2026-12-16T11:26:47+00:00",
+   "title": "Somalie : des bijoux en or en garantie pour obtenir un prêt bancaire",
+   "published": "2026-12-16T18:55:37+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "zh5T4NVW1Co",
-   "source": "Brut",
-   "title": "Quand Donald Trump et Lula s'ignorent et ne se serrent pas la main au G20.",
-   "published": "2026-12-16T11:01:35+00:00",
+   "id": "VhTzbd4JKbM",
+   "source": "HugoDécrypte",
+   "title": "À 98 ans, ce Britannique devient la personne la plus âgée au monde de à réaliser 25 pompes d’affilée",
+   "published": "2026-12-16T18:30:11+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "tJYEKn-jq4g",
-   "source": "TF1 INFO",
-   "title": "Elles passent 2 jours et 2 nuits la main collée à une voiture pour tenter de la gagner !",
-   "published": "2026-12-16T11:00:37+00:00",
+   "id": "N8ujn0WOvoI",
+   "source": "France Inter",
+   "title": "Allain Bougrain-Dubourg : \"Mes parents avaient la jeunesse avec eux\" quand ils résistaient",
+   "published": "2026-12-16T18:15:29+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "Cioc5pY9260",
-   "source": "TF1 INFO",
-   "title": "L’hommage de Marine Le Pen aux victimes de l’esclavage perturbé lors d’un dépôt de gerbe",
-   "published": "2026-12-16T10:41:50+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "8jCfh6Ui7Ho",
-   "source": "Le Monde",
-   "title": "Au G20, une photo marquante qui en dit long sur les relations entre la Russie et les Etats-Unis",
-   "published": "2026-12-16T10:30:50+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "SKKyE0c4Q3Y",
+   "id": "lZuRp9EY6Ys",
    "source": "franceinfo",
-   "title": "On a vu Doomsday à 4h du mat'",
-   "published": "2026-12-16T10:08:23+00:00",
+   "title": "Une voiture recouverte de guirlandes lumineuses arrêtée dans l'Oise",
+   "published": "2026-12-16T18:01:14+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "LAHYWglBzsA",
+   "id": "-_8gyKQbLGw",
+   "source": "AFP",
+   "title": "Un G20 marqué par les divisions sur l'Ukraine",
+   "published": "2026-12-16T18:01:07+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "55461Y13YGk",
+   "source": "France 24",
+   "title": "Malawi : la mine de Kangankunde débute sa production",
+   "published": "2026-12-16T17:46:26+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "kUWh_SoU1Sc",
+   "source": "Le Monde",
+   "title": "En colère, les sénateurs LR quittent la séance de questions au gouvernement",
+   "published": "2026-12-16T17:45:49+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "8y4gIl3lsRY",
+   "source": "Le Parisien",
+   "title": "Paris : comment la ligne 7 bis a changé de visage en 24 heures",
+   "published": "2026-12-16T17:37:08+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "A8-4IrUXOn4",
    "source": "TF1 INFO",
-   "title": "😮 Deux fillettes recherchées par la police pour avoir offert... des bonbons !",
-   "published": "2026-12-16T10:08:17+00:00",
+   "title": "Alsace : des zones de silence mises en place dans les marchés de Noël",
+   "published": "2026-12-16T17:32:43+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "qtLC5N2x86o",
-   "source": "Le Figaro",
-   "title": "Apprendre à dire «moi d'abord» n'est pas de l'égocentrisme, c'est une nécessité pour soi",
-   "published": "2026-12-16T09:47:52+00:00",
+   "id": "fm2W_7AboIA",
+   "source": "France 24",
+   "title": "Sénégal : l'ex sélectionneur Pape Thiaw revient sur la finale de la CAN 2025",
+   "published": "2026-12-16T17:26:19+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "bwvxB1ZrJAY",
+   "source": "France 24",
+   "title": "RD Congo : le Rwanda rejette la demande de trêve de Kinshasa dans l'Est",
+   "published": "2026-12-16T17:23:33+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ZpkY4Mhyfn0",
+   "source": "franceinfo",
+   "title": "Les stars d'Emily in Paris entrent au musée Grévin",
+   "published": "2026-12-16T17:20:24+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ZI5D6EamGDw",
+   "source": "France 24",
+   "title": "Ebola en RDC : la mode comme outil de sensibilisation",
+   "published": "2026-12-16T17:19:53+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "qb2yJPRIavQ",
+   "source": "euronews",
+   "title": "Amazonie: les incendies se multiplient au Pará, quasi tous d’origine humaine",
+   "published": "2026-12-16T17:03:41+00:00",
    "story": null,
    "curated": false
   }
