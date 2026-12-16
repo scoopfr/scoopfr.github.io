@@ -71,25 +71,46 @@ window.SCOOP_DAYS['2026-12-16'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-g20-de-miami-intelligence-artificielle-guerre-en-ukraine-soupcons-de-corruption-donald-trump-balaie-de-nombreux-sujets-lors-de-sa-conference-de-presse-de-cloture_6821562_3210.html", titre: 'G20 de Miami : intelligence artificielle, guerre en Ukraine, soupçons de corruption… Donald Trump balaie de nombreux sujets en clôture du sommet', extrait: 'Le communiqué final du G20, surnommé « Déclaration de Doral », du nom de la ville près de Miami où s’est tenu le sommet organisé par Donald Trump, a été signé par la totalité des membres, à l’exception du Brésil. Il est par ailleurs précisé...' },
+          "url": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-g20-de-miami-intelligence-artificielle-guerre-en-ukraine-soupcons-de-corruption-donald-trump-balaie-de-nombreux-sujets-lors-de-sa-conference-de-presse-de-cloture_6821562_3210.html",
+          "titre": "G20 de Miami : intelligence artificielle, guerre en Ukraine, soupçons de corruption… Donald Trump balaie de nombreux sujets en clôture du sommet",
+          "extrait": "Le communiqué final du G20, surnommé « Déclaration de Doral », du nom de la ville près de Miami où s’est tenu le sommet organisé par Donald Trump, a été signé par la totalité des membres, à l’exception du Brésil. Il est par ailleurs précisé..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/g20/le-sommet-du-g20-organise-par-donald-trump-se-termine-sans-un-mot-sur-l-ukraine-dans-la-declaration-finale_8330970.html#xtor=RSS-3-[lestitres]", titre: 'Le sommet du G20 organisé par Donald Trump se termine sans un mot sur l\'Ukraine dans la déclaration finale', extrait: 'La Russie a salué, mardi, le refus opposé par les Etats-Unis face aux tentatives européennes d\'inclure "des passages politisés ou axés sur l\'Ukraine" dans le texte final.' },
+          "url": "https://www.franceinfo.fr/monde/g20/le-sommet-du-g20-organise-par-donald-trump-se-termine-sans-un-mot-sur-l-ukraine-dans-la-declaration-finale_8330970.html#xtor=RSS-3-[lestitres]",
+          "titre": "Le sommet du G20 organisé par Donald Trump se termine sans un mot sur l'Ukraine dans la déclaration finale",
+          "extrait": "La Russie a salué, mardi, le refus opposé par les Etats-Unis face aux tentatives européennes d'inclure \"des passages politisés ou axés sur l'Ukraine\" dans le texte final."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-la-d%C3%A9claration-finale-du-g20-ne-mentionne-pas-la-guerre-en-ukraine", titre: 'La déclaration finale du G20 ne mentionne pas la guerre en Ukraine', extrait: 'Le sommet du G20 organisé près de Miami s’est achevé sur la publication de la "Déclaration de Doral", signée par la quasi-totalité des pays membres. Le texte ne mentionne pas la guerre en Ukraine, pourtant largement présente dans les discus...' },
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-la-d%C3%A9claration-finale-du-g20-ne-mentionne-pas-la-guerre-en-ukraine",
+          "titre": "La déclaration finale du G20 ne mentionne pas la guerre en Ukraine",
+          "extrait": "Le sommet du G20 organisé près de Miami s’est achevé sur la publication de la \"Déclaration de Doral\", signée par la quasi-totalité des pays membres. Le texte ne mentionne pas la guerre en Ukraine, pourtant largement présente dans les discus..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261215-sommet-du-g20-les-dirigeants-se-retrouvent-pour-une-deuxi%C3%A8me-journ%C3%A9e-des-accords-commerciaux-attendus", titre: 'Sommet du G20: Trump estime que Poutine «veut un accord» pour mettre fin à la guerre en Ukraine, contrairement à Zelensky', extrait: 'Le sommet du G20 organisé par Donald Trump à Doral, près de Miami, en Floride, s\'est achevé mardi 15 décembre sur une déclaration finale qui ne mentionne pas la guerre en Ukraine. Le Brésil, seul pays à ne pas avoir signé le document, dénon...' },
+          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261215-sommet-du-g20-les-dirigeants-se-retrouvent-pour-une-deuxi%C3%A8me-journ%C3%A9e-des-accords-commerciaux-attendus",
+          "titre": "Sommet du G20: Trump estime que Poutine «veut un accord» pour mettre fin à la guerre en Ukraine, contrairement à Zelensky",
+          "extrait": "Le sommet du G20 organisé par Donald Trump à Doral, près de Miami, en Floride, s'est achevé mardi 15 décembre sur une déclaration finale qui ne mentionne pas la guerre en Ukraine. Le Brésil, seul pays à ne pas avoir signé le document, dénon..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/sommet-du-g20-emmanuel-macron-regrette-que-la-declaration-du-g20-ne-mentionne-pas-l-ukraine-20261216", titre: 'Sommet du G20 : Emmanuel Macron «regrette» que la déclaration conjointe «ne mentionne pas l\'Ukraine»', extrait: '«Cette guerre est existentielle pour leur sécurité. Je pense qu’il était nécessaire de le mentionner au demeurant», a déclaré le président français lors d’une conférence de presse à Miami.' },
+          "url": "https://www.lefigaro.fr/international/sommet-du-g20-emmanuel-macron-regrette-que-la-declaration-du-g20-ne-mentionne-pas-l-ukraine-20261216",
+          "titre": "Sommet du G20 : Emmanuel Macron «regrette» que la déclaration conjointe «ne mentionne pas l'Ukraine»",
+          "extrait": "«Cette guerre est existentielle pour leur sécurité. Je pense qu’il était nécessaire de le mentionner au demeurant», a déclaré le président français lors d’une conférence de presse à Miami."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss", titre: 'Trump closes G20 summit saying Putin wants a deal, but Zelensky does not', extrait: 'The two-day summit hosted at Trump\'s golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.' },
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "titre": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+          "extrait": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
+        },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/monde/etats-unis/xi-jinping-et-donald-trump-sengagent-a-cooperer-dans-les-puces-electroniques-12273b36-f913-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Xi Jinping et Donald Trump s’engagent à coopérer dans les puces électroniques', extrait: 'À la suite d’un dîner entre les deux présidents, la Chine et les États-Unis se sont entendus pour coopérer dans le secteur des semi-conducteurs au cours des prochaines années.' }
+          "url": "https://www.ouest-france.fr/monde/etats-unis/xi-jinping-et-donald-trump-sengagent-a-cooperer-dans-les-puces-electroniques-12273b36-f913-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Xi Jinping et Donald Trump s’engagent à coopérer dans les puces électroniques",
+          "extrait": "À la suite d’un dîner entre les deux présidents, la Chine et les États-Unis se sont entendus pour coopérer dans le secteur des semi-conducteurs au cours des prochaines années."
+        }
       ]
     },
     {
@@ -101,19 +122,34 @@ window.SCOOP_DAYS['2026-12-16'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/16/l-insistance-du-rn-a-se-rendre-a-l-hommage-a-ginette-kolinka-suscite-l-indignation-et-le-malaise-nier-les-valeurs-vehiculees-par-ce-parti-c-est-insulter-l-histoire-insulter-les-morts_6822141_823448.html", titre: 'L’insistance du RN à se rendre à l’hommage à Ginette Kolinka suscite l’indignation et le malaise : « Nier les valeurs véhiculées par ce parti, c’est insulter l’histoire, insulter les morts »', extrait: 'En dépit de l’opposition de la famille de la survivante d’Auschwitz-Birkenau et de l’aversion qu’éprouvait la défunte pour l’extrême droite, le Rassemblement national persiste à vouloir être représenté lors de la cérémonie qui doit se tenir...' },
+          "url": "https://www.lemonde.fr/politique/article/2026/12/16/l-insistance-du-rn-a-se-rendre-a-l-hommage-a-ginette-kolinka-suscite-l-indignation-et-le-malaise-nier-les-valeurs-vehiculees-par-ce-parti-c-est-insulter-l-histoire-insulter-les-morts_6822141_823448.html",
+          "titre": "L’insistance du RN à se rendre à l’hommage à Ginette Kolinka suscite l’indignation et le malaise : « Nier les valeurs véhiculées par ce parti, c’est insulter l’histoire, insulter les morts »",
+          "extrait": "En dépit de l’opposition de la famille de la survivante d’Auschwitz-Birkenau et de l’aversion qu’éprouvait la défunte pour l’extrême droite, le Rassemblement national persiste à vouloir être représenté lors de la cérémonie qui doit se tenir..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html#xtor=RSS-3-[lestitres]", titre: 'Emmanuel Macron appelle le RN à "tirer les conclusions" de l\'opposition de la famille de Ginette Kolinka à sa présence à l\'hommage national', extrait: '"Les engagements de madame Kolinka, ses déclarations, les souhaits de la famille, devraient conduire chacun à en tirer les conclusions", a insisté le chef de l\'Etat, mardi, en marge du sommet du G20 à Miami.' },
+          "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html#xtor=RSS-3-[lestitres]",
+          "titre": "Emmanuel Macron appelle le RN à \"tirer les conclusions\" de l'opposition de la famille de Ginette Kolinka à sa présence à l'hommage national",
+          "extrait": "\"Les engagements de madame Kolinka, ses déclarations, les souhaits de la famille, devraient conduire chacun à en tirer les conclusions\", a insisté le chef de l'Etat, mardi, en marge du sommet du G20 à Miami."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-malgr%C3%A9-le-refus-de-la-famille-le-rn-maintient-sa-pr%C3%A9sence", titre: 'Hommage à Ginette Kolinka : malgré le refus de la famille, le RN maintient sa présence', extrait: 'Un hommage national sera rendu jeudi 17 décembre aux Invalides à Ginette Kolinka, survivante d’Auschwitz-Birkenau décédée à l’âge de 101 ans. Sa famille s’oppose à la présence de représentants du Rassemblement national, mais le parti a conf...' },
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-malgr%C3%A9-le-refus-de-la-famille-le-rn-maintient-sa-pr%C3%A9sence",
+          "titre": "Hommage à Ginette Kolinka : malgré le refus de la famille, le RN maintient sa présence",
+          "extrait": "Un hommage national sera rendu jeudi 17 décembre aux Invalides à Ginette Kolinka, survivante d’Auschwitz-Birkenau décédée à l’âge de 101 ans. Sa famille s’oppose à la présence de représentants du Rassemblement national, mais le parti a conf..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261215-hommage-national-%C3%A0-ginette-kolinka-le-rn-maintient-sa-participation-malgr%C3%A9-l-opposition-de-la-famille", titre: 'Hommage national à Ginette Kolinka: le RN maintient sa participation malgré l\'opposition de la famille', extrait: 'Malgré l\'opposition de la famille de Ginette Kolinka, le Rassemblement national (RN) entend être présent à l\'hommage national organisé jeudi en mémoire de l\'une des dernières rescapées du camp d\'Auschwitz-Birkenau, décédée à l\'âge de 101 an...' },
+          "url": "https://www.rfi.fr/fr/france/20261215-hommage-national-%C3%A0-ginette-kolinka-le-rn-maintient-sa-participation-malgr%C3%A9-l-opposition-de-la-famille",
+          "titre": "Hommage national à Ginette Kolinka: le RN maintient sa participation malgré l'opposition de la famille",
+          "extrait": "Malgré l'opposition de la famille de Ginette Kolinka, le Rassemblement national (RN) entend être présent à l'hommage national organisé jeudi en mémoire de l'une des dernières rescapées du camp d'Auschwitz-Birkenau, décédée à l'âge de 101 an..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/", titre: 'EN DIRECT – Hommage à Ginette Kolinka : le RN s’entête, Macron appelle à «l’esprit de décence»', extrait: 'Marine Le Pen a réaffirmé mardi que son parti serait bien présent à la cérémonie nationale pour la rescapée d’Auschwitz-Birkenau. «Les souhaits de la famille devraient conduire chacun à en tirer les conclusions» lui a opposé le chef de l’Et...' },
+          "url": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
+          "titre": "EN DIRECT – Hommage à Ginette Kolinka : le RN s’entête, Macron appelle à «l’esprit de décence»",
+          "extrait": "Marine Le Pen a réaffirmé mardi que son parti serait bien présent à la cérémonie nationale pour la rescapée d’Auschwitz-Birkenau. «Les souhaits de la famille devraient conduire chacun à en tirer les conclusions» lui a opposé le chef de l’Et..."
+        },
         {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/actualite-france/hommage-a-ginette-kolinka-le-grand-rabbin-de-france-invite-le-rn-a-faire-un-pas-de-retrait-20261216",
@@ -140,20 +176,32 @@ window.SCOOP_DAYS['2026-12-16'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/16/etats-unis-un-agent-de-la-police-aux-frontieres-inculpe-pour-le-meurtre-d-alex-pretti-en-janvier-a-minneapolis_6822028_3210.html", titre: 'Etats-Unis : un agent de la police aux frontières inculpé pour le meurtre d’Alex Pretti, en janvier, à Minneapolis', extrait: 'La mort de cet infirmier de 37 ans, qui manifestait contre la répression de l’immigration menée par l’administration Trump dans la plus grande ville du Minnesota, ainsi que celle peu de temps avant d’une autre Américaine, Renee Good, avait ...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/16/etats-unis-un-agent-de-la-police-aux-frontieres-inculpe-pour-le-meurtre-d-alex-pretti-en-janvier-a-minneapolis_6822028_3210.html",
+          "titre": "Etats-Unis : un agent de la police aux frontières inculpé pour le meurtre d’Alex Pretti, en janvier, à Minneapolis",
+          "extrait": "La mort de cet infirmier de 37 ans, qui manifestait contre la répression de l’immigration menée par l’administration Trump dans la plus grande ville du Minnesota, ainsi que celle peu de temps avant d’une autre Américaine, Renee Good, avait ..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261216-%C3%A9tats-unis-un-agent-de-l-ice-inculp%C3%A9-pour-le-meurtre-d-alex-pretti-%C3%A0-minneapolis-en-janvier-dernier", titre: 'États-Unis: un agent de l\'ICE inculpé pour le meurtre d\'Alex Pretti à Minneapolis en janvier dernier', extrait: 'Jesus Ochoa, un agent de la police de l\'immigration américaine qui vit au Texas, a été inculpé par le procureur du Minnesota, mardi 15 décembre, pour le meurtre de l\'infirmier de 37 ans tué le 24 janvier dernier lors d\'une manifestation con...' },
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261216-%C3%A9tats-unis-un-agent-de-l-ice-inculp%C3%A9-pour-le-meurtre-d-alex-pretti-%C3%A0-minneapolis-en-janvier-dernier",
+          "titre": "États-Unis: un agent de l'ICE inculpé pour le meurtre d'Alex Pretti à Minneapolis en janvier dernier",
+          "extrait": "Jesus Ochoa, un agent de la police de l'immigration américaine qui vit au Texas, a été inculpé par le procureur du Minnesota, mardi 15 décembre, pour le meurtre de l'infirmier de 37 ans tué le 24 janvier dernier lors d'une manifestation con..."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2307612/alex-pretti-agent", titre: 'Un agent fédéral américain accusé du meurtre au 2e degré d’Alex Pretti', extrait: 'Cet Américain manifestait contre les vastes opérations antimigrants menées à Minneapolis.' },
+          "url": "https://ici.radio-canada.ca/article/info/2307612/alex-pretti-agent",
+          "titre": "Un agent fédéral américain accusé du meurtre au 2e degré d’Alex Pretti",
+          "extrait": "Cet Américain manifestait contre les vastes opérations antimigrants menées à Minneapolis."
+        },
         {
           "name": "Le Temps (Suisse)",
           "url": "https://www.letemps.ch/monde/aux-etats-unis-un-agent-federal-a-ete-inculpe-pour-le-meurtre-d-un-manifestant"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss", titre: 'US Border Patrol agent charged with murder of Alex Pretti', extrait: 'US Border Patrol agent Jesus Ochoa, has been charged with the murder of Alex Pretti, an intensive care nurse shot dead.' }
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/us-border-patrol-agent-charged-with-murder-of-alex-pretti?traffic_source=rss",
+          "titre": "US Border Patrol agent charged with murder of Alex Pretti",
+          "extrait": "US Border Patrol agent Jesus Ochoa, has been charged with the murder of Alex Pretti, an intensive care nurse shot dead."
+        }
       ]
     },
     {
@@ -165,7 +213,10 @@ window.SCOOP_DAYS['2026-12-16'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-cuba-annonce-grace-presidentielle-700-prisonniers", titre: 'Avant Noël, Cuba annonce une grâce présidentielle pour plus de 700 prisonniers', extrait: 'La Havane a annoncé mardi, à l\'occasion des fêtes de Noël, la remise en liberté avant l\'expiration de leur peine de 709 condamnés. Cette troisième vague de grâces de l\'année intervient sous pression de Washington, qui impose un blocus pétro...' },
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-cuba-annonce-grace-presidentielle-700-prisonniers",
+          "titre": "Avant Noël, Cuba annonce une grâce présidentielle pour plus de 700 prisonniers",
+          "extrait": "La Havane a annoncé mardi, à l'occasion des fêtes de Noël, la remise en liberté avant l'expiration de leur peine de 709 condamnés. Cette troisième vague de grâces de l'année intervient sous pression de Washington, qui impose un blocus pétro..."
+        },
         {
           "name": "AFP (via Le Figaro)",
           "url": "https://www.lefigaro.fr/international/cuba-plus-de-700-prisonniers-gracies-a-la-suite-d-un-accord-avec-le-vatican-20261216"
@@ -185,10 +236,16 @@ window.SCOOP_DAYS['2026-12-16'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/15/l-ue-veut-interdire-les-licenciements-par-l-ia-et-consacrer-le-droit-a-la-deconnexion-des-elus-de-gauche-restent-sur-leur-faim_6821886_3234.html", titre: 'L’UE veut interdire les licenciements par l’IA et consacrer le droit à la déconnexion, des élus de gauche restent sur leur faim', extrait: 'La Comission européenne souhaite encadrer le management algorithmique pour que la gestion des ressources humaines reste entre les mains des êtres humains, et, par le même texte, veut consacrer le droit à la déconnexion.' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/15/l-ue-veut-interdire-les-licenciements-par-l-ia-et-consacrer-le-droit-a-la-deconnexion-des-elus-de-gauche-restent-sur-leur-faim_6821886_3234.html",
+          "titre": "L’UE veut interdire les licenciements par l’IA et consacrer le droit à la déconnexion, des élus de gauche restent sur leur faim",
+          "extrait": "La Comission européenne souhaite encadrer le management algorithmique pour que la gestion des ressources humaines reste entre les mains des êtres humains, et, par le même texte, veut consacrer le droit à la déconnexion."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/seul-un-etre-humain-pourra-decider-de-licencier-l-union-europeenne-veut-interdire-les-licenciements-decides-par-intelligence-artificielle_8331306.html#xtor=RSS-3-[lestitres]", titre: '"Seul un être humain pourra décider de licencier" : l\'Union européenne veut interdire les licenciements décidés par intelligence artificielle', extrait: 'Selon la Commission européenne, qui a dévoilé ce projet mardi, 48 millions de travailleurs dans le monde sont soumis à une gestion par algorithme.' }
+          "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/seul-un-etre-humain-pourra-decider-de-licencier-l-union-europeenne-veut-interdire-les-licenciements-decides-par-intelligence-artificielle_8331306.html#xtor=RSS-3-[lestitres]",
+          "titre": "\"Seul un être humain pourra décider de licencier\" : l'Union européenne veut interdire les licenciements décidés par intelligence artificielle",
+          "extrait": "Selon la Commission européenne, qui a dévoilé ce projet mardi, 48 millions de travailleurs dans le monde sont soumis à une gestion par algorithme."
+        }
       ]
     },
     {
@@ -200,10 +257,16 @@ window.SCOOP_DAYS['2026-12-16'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/14/cnews-combien-de-sanctions-l-arcom-a-t-elle-prononcees-contre-la-chaine_6821606_4355770.html", titre: 'CNews : combien de sanctions l’Arcom a-t-elle prononcées contre la chaîne ?', extrait: 'La chaîne d’information en continu du groupe Bolloré a reçu un nombre record de 17 sanctions et rappels à l’ordre en 2026, dont six au plus haut niveau de gravité prévu par le gendarme de l’audiovisuel.' },
+          "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/14/cnews-combien-de-sanctions-l-arcom-a-t-elle-prononcees-contre-la-chaine_6821606_4355770.html",
+          "titre": "CNews : combien de sanctions l’Arcom a-t-elle prononcées contre la chaîne ?",
+          "extrait": "La chaîne d’information en continu du groupe Bolloré a reçu un nombre record de 17 sanctions et rappels à l’ordre en 2026, dont six au plus haut niveau de gravité prévu par le gendarme de l’audiovisuel."
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/economie-et-social/151226/l-arcom-passe-timidement-un-cap-dans-les-sanctions-contre-cnews", titre: 'L’Arcom passe timidement un cap dans les sanctions contre CNews', extrait: 'En prononçant une amende record de 650 000 euros contre CNews et en imposant à la chaîne d’extrême droite de lire un communiqué à l’antenne, le régulateur acte enfin que la réitération des mêmes manquements doit conduire à une plus grande s...' }
+          "url": "https://www.mediapart.fr/journal/economie-et-social/151226/l-arcom-passe-timidement-un-cap-dans-les-sanctions-contre-cnews",
+          "titre": "L’Arcom passe timidement un cap dans les sanctions contre CNews",
+          "extrait": "En prononçant une amende record de 650 000 euros contre CNews et en imposant à la chaîne d’extrême droite de lire un communiqué à l’antenne, le régulateur acte enfin que la réitération des mêmes manquements doit conduire à une plus grande s..."
+        }
       ]
     },
     {
@@ -215,10 +278,16 @@ window.SCOOP_DAYS['2026-12-16'] = {
       "sources": [
         {
           "name": "Le Monde International",
-          "url": "https://www.lemonde.fr/international/article/2026/12/16/argent-liquide-et-plan-familial-face-aux-risques-de-cyberattaques-le-canada-recommande-a-ses-citoyens-de-se-preparer_6822131_3210.html", titre: 'Argent liquide et « plan familial » : face aux risques de cyberattaques, le Canada recommande à ses citoyens de se préparer', extrait: 'En plus d’une liste de conseils à suivre, le gouvernement a publié un nouveau « plan d’action pour renforcer la cyberrésilience du Canada », qui regroupe d’autres initiatives destinées à protéger le pays des attaques informatiques.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/16/argent-liquide-et-plan-familial-face-aux-risques-de-cyberattaques-le-canada-recommande-a-ses-citoyens-de-se-preparer_6822131_3210.html",
+          "titre": "Argent liquide et « plan familial » : face aux risques de cyberattaques, le Canada recommande à ses citoyens de se préparer",
+          "extrait": "En plus d’une liste de conseils à suivre, le gouvernement a publié un nouveau « plan d’action pour renforcer la cyberrésilience du Canada », qui regroupe d’autres initiatives destinées à protéger le pays des attaques informatiques."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2307632/chine-russie-cyberattaque", titre: 'Argent comptant et trousse d’urgence : voici les conseils d’Ottawa en vue de cyberattaques', extrait: 'Le gouvernement a publié son « Plan d\'action pour renforcer la cyberrésilience du Canada ».' }
+          "url": "https://ici.radio-canada.ca/article/info/2307632/chine-russie-cyberattaque",
+          "titre": "Argent comptant et trousse d’urgence : voici les conseils d’Ottawa en vue de cyberattaques",
+          "extrait": "Le gouvernement a publié son « Plan d'action pour renforcer la cyberrésilience du Canada »."
+        }
       ]
     },
     {
@@ -230,13 +299,22 @@ window.SCOOP_DAYS['2026-12-16'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/sports/20261215-boxe-deux-ans-apr%C3%A8s-son-titre-olympique-l-alg%C3%A9rienne-imane-khelif-s-impose-%C3%A0-paris", titre: 'Boxe : deux ans après son titre olympique, l\'Algérienne Imane Khelif s\'impose à Paris', extrait: 'Devant un millier de spectateurs à Paris, mardi, la boxeuse algérienne Imane Khelif a battu la Française Elsa Hemat par arrêt de l\'arbitre à moins d\'une minute de la fin du sixième et dernier round, une décision dénoncée par son adversaire....' },
+          "url": "https://www.france24.com/fr/sports/20261215-boxe-deux-ans-apr%C3%A8s-son-titre-olympique-l-alg%C3%A9rienne-imane-khelif-s-impose-%C3%A0-paris",
+          "titre": "Boxe : deux ans après son titre olympique, l'Algérienne Imane Khelif s'impose à Paris",
+          "extrait": "Devant un millier de spectateurs à Paris, mardi, la boxeuse algérienne Imane Khelif a battu la Française Elsa Hemat par arrêt de l'arbitre à moins d'une minute de la fin du sixième et dernier round, une décision dénoncée par son adversaire...."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/sports/20261215-boxe-l-alg%C3%A9rienne-imane-khe%C2%ADlif-r%C3%A9ussit-son-entr%C3%A9e-dans-le-monde-professionnel", titre: 'Boxe: l\'Algérienne Imane Khe­lif réussit son entrée dans le monde professionnel', extrait: 'La soi­rée « She\'s Back » (« Elle est de retour ») a lieu mar­di 15 décembre 2026 à la Mai­son de la Mutua­li­té, à Paris. La boxeuse algérienne Imane Khe­lif, cham­pionne olym­pique des moins de 66 kilos à Paris en 2024, a effectué ses déb...' },
+          "url": "https://www.rfi.fr/fr/sports/20261215-boxe-l-alg%C3%A9rienne-imane-khe%C2%ADlif-r%C3%A9ussit-son-entr%C3%A9e-dans-le-monde-professionnel",
+          "titre": "Boxe: l'Algérienne Imane Khe­lif réussit son entrée dans le monde professionnel",
+          "extrait": "La soi­rée « She's Back » (« Elle est de retour ») a lieu mar­di 15 décembre 2026 à la Mai­son de la Mutua­li­té, à Paris. La boxeuse algérienne Imane Khe­lif, cham­pionne olym­pique des moins de 66 kilos à Paris en 2024, a effectué ses déb..."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout?traffic_source=rss", titre: 'Algeria’s Olympic champion Imane Khelif wins first professional boxing bout', extrait: 'Imane Khelif defeats Elsa Hemat by technical knockout in the sixth and final two-minute round in Paris.' }
+          "url": "https://www.aljazeera.com/sports/2026/12/16/algerias-olympic-champion-imane-khelif-wins-first-professional-boxing-bout?traffic_source=rss",
+          "titre": "Algeria’s Olympic champion Imane Khelif wins first professional boxing bout",
+          "extrait": "Imane Khelif defeats Elsa Hemat by technical knockout in the sixth and final two-minute round in Paris."
+        }
       ]
     },
     {
@@ -248,16 +326,28 @@ window.SCOOP_DAYS['2026-12-16'] = {
       "sources": [
         {
           "name": "Le Monde Culture",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/15/la-bola-negra-un-recit-choral-tragique-de-l-histoire-queer_6821882_3246.html", titre: '« La bola negra », un récit choral tragique de l’histoire queer', extrait: 'Le nouveau film du duo de cinéastes espagnols Javier Calvo et Javier Ambrossi est une épopée tragique où s’entrecroisent trois récits.' },
+          "url": "https://www.lemonde.fr/culture/article/2026/12/15/la-bola-negra-un-recit-choral-tragique-de-l-histoire-queer_6821882_3246.html",
+          "titre": "« La bola negra », un récit choral tragique de l’histoire queer",
+          "extrait": "Le nouveau film du duo de cinéastes espagnols Javier Calvo et Javier Ambrossi est une épopée tragique où s’entrecroisent trois récits."
+        },
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/vu-d-espagne-la-bola-negra-le-film-qui-reinscrit-l-homosexualite-de-garc-a-lorca-dans-la-memoire-espagnole_292277", titre: '“La Bola negra”, le film qui réinscrit l’homosexualité de García Lorca dans la mémoire espagnole', extrait: 'Le film, qui sort ce 16 décembre en France, est celui qui a fait le plus d’entrées en Espagne en 2026. Les réalisateurs Javier Calvo et Javier Ambrossi y rappellent avec force que le poète et dramaturge, assassiné au début de la guerre civi...' },
+          "url": "https://www.courrierinternational.com/article/vu-d-espagne-la-bola-negra-le-film-qui-reinscrit-l-homosexualite-de-garc-a-lorca-dans-la-memoire-espagnole_292277",
+          "titre": "“La Bola negra”, le film qui réinscrit l’homosexualité de García Lorca dans la mémoire espagnole",
+          "extrait": "Le film, qui sort ce 16 décembre en France, est celui qui a fait le plus d’entrées en Espagne en 2026. Les réalisateurs Javier Calvo et Javier Ambrossi y rappellent avec force que le poète et dramaturge, assassiné au début de la guerre civi..."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/15/le-film-espagnol-la-bola-negra-pre-selectionne-aux-oscars-2027-dans-cinq-categories", titre: 'Le film espagnol \'La bola negra\' pré-sélectionné aux Oscars 2027 dans cinq catégories', extrait: 'La production espagnole franchit le premier écrémage de l\'Académie de Hollywood après avoir égalé le record historique de candidatures aux prix Goya, avec un total de 20 nominations.' },
+          "url": "https://fr.euronews.com/2026/12/15/le-film-espagnol-la-bola-negra-pre-selectionne-aux-oscars-2027-dans-cinq-categories",
+          "titre": "Le film espagnol 'La bola negra' pré-sélectionné aux Oscars 2027 dans cinq catégories",
+          "extrait": "La production espagnole franchit le premier écrémage de l'Académie de Hollywood après avoir égalé le record historique de candidatures aux prix Goya, avec un total de 20 nominations."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/arts-stars/cinema/festival_de_cannes/4269662-20261216-question-politique-historique-bola-negra-revient-siecle-homosexualite-espagne?at_medium=display&at_campaign=149", titre: '« Une question politique et historique »… « La Bola Negra » revient sur un siècle d’homosexualité en Espagne', extrait: 'Didier Roth-Bettoni, auteur de « Queer Cinema » paru aux éditions « La Musardine » évoque ce film flamboyant' },
+          "url": "https://www.20minutes.fr/arts-stars/cinema/festival_de_cannes/4269662-20261216-question-politique-historique-bola-negra-revient-siecle-homosexualite-espagne?at_medium=display&at_campaign=149",
+          "titre": "« Une question politique et historique »… « La Bola Negra » revient sur un siècle d’homosexualité en Espagne",
+          "extrait": "Didier Roth-Bettoni, auteur de « Queer Cinema » paru aux éditions « La Musardine » évoque ce film flamboyant"
+        },
         {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/cinema/oscars-2027-minotaure-qui-represente-la-france-preselectionne-dans-la-categorie-du-meilleur-film-international-20261216"
@@ -273,22 +363,40 @@ window.SCOOP_DAYS['2026-12-16'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-patrick-bruel-la-cour-d-appel-de-versailles-demande-l-instruction-des-faits-de-viol-remontant-a-2000_6822173_3224.html", titre: 'Affaire Patrick Bruel : la cour d’appel de Versailles demande l’instruction des faits de viol remontant à 2000', extrait: 'La justice estime que les juges « n’ont pas procédé à toutes les vérifications, ni commencé à instruire sur les autres faits, ce qui pourrait amener à découvrir, éventuellement, des éléments interruptifs de prescription ».' },
+          "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-patrick-bruel-la-cour-d-appel-de-versailles-demande-l-instruction-des-faits-de-viol-remontant-a-2000_6822173_3224.html",
+          "titre": "Affaire Patrick Bruel : la cour d’appel de Versailles demande l’instruction des faits de viol remontant à 2000",
+          "extrait": "La justice estime que les juges « n’ont pas procédé à toutes les vérifications, ni commencé à instruire sur les autres faits, ce qui pourrait amener à découvrir, éventuellement, des éléments interruptifs de prescription »."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/culture/musique/patrick-bruel/la-cour-d-appel-de-versailles-juge-premature-le-classement-sans-suite-d-une-plainte-pour-viols-dans-l-affaire-patrick-bruel_8331531.html#xtor=RSS-3-[lestitres]", titre: 'La cour d\'appel de Versailles demande aux juges de réexaminer une plainte visant Patrick Bruel pour des viols datant de mai 2000', extrait: 'Selon la cour d\'appel, les juges n\'ont pas procédé à toutes les vérifications, après le classement sans suite de cette plainte pour viols, visant le chanteur, pour des faits qui remontent à 2000.' },
+          "url": "https://www.franceinfo.fr/culture/musique/patrick-bruel/la-cour-d-appel-de-versailles-juge-premature-le-classement-sans-suite-d-une-plainte-pour-viols-dans-l-affaire-patrick-bruel_8331531.html#xtor=RSS-3-[lestitres]",
+          "titre": "La cour d'appel de Versailles demande aux juges de réexaminer une plainte visant Patrick Bruel pour des viols datant de mai 2000",
+          "extrait": "Selon la cour d'appel, les juges n'ont pas procédé à toutes les vérifications, après le classement sans suite de cette plainte pour viols, visant le chanteur, pour des faits qui remontent à 2000."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/societe/police-justice/affaire-patrick-bruel-la-cour-dappel-de-versailles-demande-aux-juges-dinstruire-des-faits-de-viols-remontant-a-2000-20261216_CLKWJU7JUFCBBKD5KL265CKJW4/", titre: 'Affaire Patrick Bruel : la cour d’appel de Versailles demande aux juges d’instruire des faits de viols remontant à 2000', extrait: 'L’instance judiciaire a estimé «prématurée» une précédente décision des juges d’instruction qui avaient classé pour prescription des accusations visant le chanteur.' },
+          "url": "https://www.liberation.fr/societe/police-justice/affaire-patrick-bruel-la-cour-dappel-de-versailles-demande-aux-juges-dinstruire-des-faits-de-viols-remontant-a-2000-20261216_CLKWJU7JUFCBBKD5KL265CKJW4/",
+          "titre": "Affaire Patrick Bruel : la cour d’appel de Versailles demande aux juges d’instruire des faits de viols remontant à 2000",
+          "extrait": "L’instance judiciaire a estimé «prématurée» une précédente décision des juges d’instruction qui avaient classé pour prescription des accusations visant le chanteur."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/faits-divers/affaire-patrick-bruel-la-justice-va-enqueter-sur-une-accusation-de-viol-datant-de-2000-avant-de-se-prononcer-sur-la-prescription-20261216", titre: 'Affaire Patrick Bruel : la justice va enquêter sur une accusation de viol datant de 2000 avant de se prononcer sur la prescription', extrait: 'Les juges, qui avaient initialement écarté ces faits a priori prescrits, ont finalement décidé de les instruire afin de «procéder à toutes les vérifications». Des éléments pourraient aboutir à la découverte d’actes interruptifs de prescript...' },
+          "url": "https://www.lefigaro.fr/faits-divers/affaire-patrick-bruel-la-justice-va-enqueter-sur-une-accusation-de-viol-datant-de-2000-avant-de-se-prononcer-sur-la-prescription-20261216",
+          "titre": "Affaire Patrick Bruel : la justice va enquêter sur une accusation de viol datant de 2000 avant de se prononcer sur la prescription",
+          "extrait": "Les juges, qui avaient initialement écarté ces faits a priori prescrits, ont finalement décidé de les instruire afin de «procéder à toutes les vérifications». Des éléments pourraient aboutir à la découverte d’actes interruptifs de prescript..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/justice/4270379-20261216-affaire-patrick-bruel-justice-relance-enquete-plainte-viol-datant-2000?at_medium=display&at_campaign=149", titre: 'Affaire Patrick Bruel : La justice relance l’enquête sur une plainte pour viol datant de mai 2000', extrait: 'La cour d’appel de Versailles a demandé aux juges d’instruction de poursuivre leurs investigations sur cette plainte, initialement écartée car considérée comme prescrite' },
+          "url": "https://www.20minutes.fr/justice/4270379-20261216-affaire-patrick-bruel-justice-relance-enquete-plainte-viol-datant-2000?at_medium=display&at_campaign=149",
+          "titre": "Affaire Patrick Bruel : La justice relance l’enquête sur une plainte pour viol datant de mai 2000",
+          "extrait": "La cour d’appel de Versailles a demandé aux juges d’instruction de poursuivre leurs investigations sur cette plainte, initialement écartée car considérée comme prescrite"
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/france/161226/affaire-bruel-la-cour-d-appel-relance-une-plainte-pour-viol-jugee-prescrite", titre: 'Affaire Bruel: la cour d’appel relance une plainte pour viol jugée prescrite', extrait: 'La cour d’appel de Versailles a donné raison, mercredi 16 décembre, à une plaignante qui contestait la prescription du viol dont elle accuse Patrick Bruel en 2000. Elle estime que la décision des juges d’instruction de constater d’emblée la...' }
+          "url": "https://www.mediapart.fr/journal/france/161226/affaire-bruel-la-cour-d-appel-relance-une-plainte-pour-viol-jugee-prescrite",
+          "titre": "Affaire Bruel: la cour d’appel relance une plainte pour viol jugée prescrite",
+          "extrait": "La cour d’appel de Versailles a donné raison, mercredi 16 décembre, à une plaignante qui contestait la prescription du viol dont elle accuse Patrick Bruel en 2000. Elle estime que la décision des juges d’instruction de constater d’emblée la..."
+        }
       ]
     },
     {
@@ -300,16 +408,28 @@ window.SCOOP_DAYS['2026-12-16'] = {
       "sources": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss", titre: 'Russia and Ukraine begin largest prisoner exchange of the war', extrait: 'The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.' },
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "titre": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "extrait": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html", titre: 'Russia and Ukraine Swap Record Number of POWs', extrait: 'The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.' },
+          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+          "titre": "Russia and Ukraine Swap Record Number of POWs",
+          "extrait": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss", titre: 'Russia hits Ukraine with deadly attacks as biggest prisoner swap under way', extrait: 'Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days.' },
+          "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
+          "titre": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+          "extrait": "Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261216-ukraine-face-aux-frappes-russes-l-industrie-fait-appel-%C3%A0-la-d%C3%A9fense-antia%C3%A9rienne-priv%C3%A9e", titre: 'Ukraine: face aux frappes russes, l’industrie fait appel à la défense antiaérienne privée', extrait: 'Kiev a encore été visée mardi 15 décembre par une attaque de missiles balistiques, faisant au moins sept morts. En pleine intensification des frappes russes sur son pays, Volodymyr Zelensky assiste mercredi à Paris à une réunion sur un proj...' }
+          "url": "https://www.rfi.fr/fr/europe/20261216-ukraine-face-aux-frappes-russes-l-industrie-fait-appel-%C3%A0-la-d%C3%A9fense-antia%C3%A9rienne-priv%C3%A9e",
+          "titre": "Ukraine: face aux frappes russes, l’industrie fait appel à la défense antiaérienne privée",
+          "extrait": "Kiev a encore été visée mardi 15 décembre par une attaque de missiles balistiques, faisant au moins sept morts. En pleine intensification des frappes russes sur son pays, Volodymyr Zelensky assiste mercredi à Paris à une réunion sur un proj..."
+        }
       ]
     },
     {
@@ -325,10 +445,55 @@ window.SCOOP_DAYS['2026-12-16'] = {
         },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/moyen-orient/israel-gadi-eisenkot-denonce-les-violences-racistes-anti-arabes-lors-des-manifestations-pro-netanyahou-20261216_EA3PAELRXFBUDPPPHMPMA42M3E/", titre: 'Israël : Gadi Eisenkot dénonce les violences racistes anti-arabes lors des manifestations pro-Nétanyahou', extrait: 'Des sympathisants de l’ancien gouvernement d’extrême droite ont ciblé des automobilistes israéliens palestiniens, mardi soir à Jérusalem, lors d’une manifestation à l’appel de l’ancien Premier ministre.' },
+          "url": "https://www.liberation.fr/international/moyen-orient/israel-gadi-eisenkot-denonce-les-violences-racistes-anti-arabes-lors-des-manifestations-pro-netanyahou-20261216_EA3PAELRXFBUDPPPHMPMA42M3E/",
+          "titre": "Israël : Gadi Eisenkot dénonce les violences racistes anti-arabes lors des manifestations pro-Nétanyahou",
+          "extrait": "Des sympathisants de l’ancien gouvernement d’extrême droite ont ciblé des automobilistes israéliens palestiniens, mardi soir à Jérusalem, lors d’une manifestation à l’appel de l’ancien Premier ministre."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/16/israel-gadi-eisenkot-promet-de-reprimer-les-violences-racistes-contre-les-arabes", titre: 'Israël : Gadi Eisenkot promet de réprimer les violences racistes contre les Arabes', extrait: 'Netanyahu et ses alliés ont remis en cause la légitimité du gouvernement d\'Eisenkot, car il avait besoin des voix de la minorité arabe, descendants des Palestiniens restés en Israël après sa création en 1948.' }
+          "url": "https://fr.euronews.com/2026/12/16/israel-gadi-eisenkot-promet-de-reprimer-les-violences-racistes-contre-les-arabes",
+          "titre": "Israël : Gadi Eisenkot promet de réprimer les violences racistes contre les Arabes",
+          "extrait": "Netanyahu et ses alliés ont remis en cause la légitimité du gouvernement d'Eisenkot, car il avait besoin des voix de la minorité arabe, descendants des Palestiniens restés en Israël après sa création en 1948."
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Ukraine : Macron annonce un premier test d'intercepteur antibalistique ukraino-européen « début 2027 »",
+      "sujet": "Un projet de défense antiaérienne européen, alternative au Patriot américain",
+      "text": "Le président ukrainien **Volodymyr Zelensky** a participé mercredi 16 décembre à l'Élysée, à Paris, à une réunion de la « **coalition antibalistique** » accueillie par **Emmanuel Macron**. Elle travaille sur le projet **Freyja**, initié par Kiev, qui vise à mettre au point un système de défense alternatif au système américain **Patriot**. Emmanuel Macron a annoncé que le premier **intercepteur antibalistique** ukraino-européen sera testé dès le « début de 2027 ». Aux côtés de Volodymyr Zelensky, il a aussi déclaré : « Qui respecte les Européens ne peut pas appeler à la capitulation de l'Ukraine ». La réunion intervient en pleine intensification des frappes russes sur l'Ukraine.",
+      "why": "Un **intercepteur antibalistique** est un missile conçu pour détruire en vol les missiles balistiques ennemis. Ici, les Européens veulent se doter d'une alternative au Patriot américain : c'est un enjeu d'**autonomie stratégique**. Pour un journaliste, « annonce » veut dire promesse : le test prévu début 2027 n'a pas encore eu lieu.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-freyja-le-projet-de-systeme-antimissile-sera-au-centre-des-discussions-de-la-coalition-antibalistique-entre-emmanuel-macron-et-volodymyr-zelensky-a-paris_6821338_3210.html", titre: 'EN DIRECT, guerre en Ukraine : « Freyja », le projet de système antimissile, sera au centre des discussions de la « coalition antibalistique » entre Emmanuel Macron et Volodymyr Zelensky à Paris', extrait: 'Le président ukrainien doit participer mercredi à l’Elysée à cette réunion autour de ce projet, initié par Kiev.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html#xtor=RSS-3-[lestitres]", titre: 'Guerre en Ukraine : le premier intercepteur antibalistique ukraino-européen sera testé dès le "début de 2027", annonce Emmanuel Macron', extrait: 'Le président français a accueilli, mercredi, une réunion de la "coalition antibalistique" qui travaille sur le projet Freyja, qui vise à mettre au point un système de défense alternatif au Patriot américain.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/en-direct-guerre-en-ukraine-volodymyr-zelensky-paris-emmanuel-macron-defense-antiaerienne-donald-trump-20261216", titre: 'EN DIRECT - Guerre en Ukraine : le premier intercepteur antibalistique ukraino-européen testé «début 2027», annonce Emmanuel Macron', extrait: 'Le président ukrainien, Volodymyr Zelensky, a assisté ce mercredi à Paris à une réunion sur un projet d’intercepteur de missiles balistiques avec les Européens, en pleine intensification des frappes russes sur son pays.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/monde/ukraine/4270354-20261216-direct-guerre-ukraine-macron-regrette-declaration-finale-g20-mentionne-ukraine?at_medium=display&at_campaign=149", titre: 'EN DIRECT Guerre en Ukraine : « Qui respecte les Européens ne peut pas appeler à la capitulation de l\'Ukraine », clame Macron aux côtés de Zelensky...', extrait: 'Suivez avec nous les informations de ce mercredi 16 décembre 2026 sur le conflit russo-ukrainien' }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Un important narcotrafiquant remis en liberté à cause d'un délai judiciaire dépassé, enquête administrative ouverte",
+      "sujet": "Une erreur de procédure libère un trafiquant de cocaïne condamné",
+      "text": "**Mouez Kattoursi**, 47 ans, présenté comme l'un des plus importants **narcotrafiquants** français, a été remis en liberté le 10 décembre et placé sous **contrôle judiciaire**. La justice a dépassé de **deux jours** le délai légal pour se prononcer sur sa demande de remise en liberté. Selon franceinfo, il avait été condamné à **12 ans de réclusion criminelle** pour trafic de stupéfiants en récidive ; Le Monde le décrit comme un importateur de cocaïne qui irrigue la région parisienne. La **Chancellerie** a annoncé l'ouverture d'une **enquête administrative**.",
+      "why": "La loi impose à la justice des **délais** pour statuer sur une demande de remise en liberté : s'ils ne sont pas respectés, la personne peut être libérée, même si elle est poursuivie ou condamnée pour des faits graves. Une **enquête administrative** vise à établir comment l'erreur s'est produite, pas à rejuger la personne.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/16/un-narcotraficant-de-premier-plan-relache-a-la-suite-d-une-erreur-de-delai-judiciaire_6822160_3224.html", titre: 'L’un des plus gros narcotrafiquants français relâché à la suite d’une erreur des juges, la chancellerie ordonne une enquête', extrait: 'Mouez Kattoursi, considéré comme un importateur de cocaïne qui irrigue la région parisienne, a été remis en liberté le 10 décembre. La justice a dépassé de deux jours le délai légal pour se prononcer sur sa demande de remise en liberté. « U...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/justice/un-important-narcotrafiquant-francais-remis-en-liberte-a-la-suite-d-une-erreur-de-la-justice_8331699.html#xtor=RSS-3-[lestitres]", titre: 'Un des plus importants narcotrafiquants français remis en liberté à la suite d\'une erreur de la justice', extrait: 'Mouez Kattoursi, qui avait été condamné à 12 ans de réclusion criminelle pour trafic de stupéfiants en récidive, a été relâché suite à une erreur judiciaire, a appris franceinfo mercredi.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/faits-divers/prison-de-conde-sur-sarthe-un-important-narcotrafiquant-remis-en-liberte-suite-a-une-erreur-de-delais-judiciaires-20261216", titre: 'Prison de Condé-sur-Sarthe : un important narcotrafiquant remis en liberté à la suite d’une erreur de procédure', extrait: 'Mouez Kattoursi, 47 ans, a été placé sous contrôle judiciaire le 10 décembre après une demande de mise en liberté dont les délais n’ont pas été respectés. La Chancellerie a annoncé l’ouverture d’une enquête administrative.' }
       ]
     }
   ],
@@ -944,6 +1109,83 @@ window.SCOOP_DAYS['2026-12-16'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel est le nom du projet de système antimissile au centre de la réunion de la « coalition antibalistique » à Paris ?",
+          "c": [
+            "Freyja",
+            "Patriot",
+            "Iron Dome",
+            "Aegis"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo : la réunion à l'Élysée porte sur le projet Freyja, initié par Kiev."
+        },
+        {
+          "t": "vf",
+          "q": "Le projet Freyja vise à mettre au point une alternative au système américain Patriot.",
+          "a": true,
+          "x": "franceinfo : un système de défense alternatif au Patriot américain."
+        },
+        {
+          "t": "qcm",
+          "q": "Quand Emmanuel Macron annonce-t-il que le premier intercepteur antibalistique ukraino-européen sera testé ?",
+          "c": [
+            "Dès le début de 2027",
+            "D'ici la fin de 2026",
+            "En 2030",
+            "Il n'a donné aucune date"
+          ],
+          "a": 0,
+          "x": "franceinfo, Le Figaro : test prévu « début 2027 »."
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi le narcotrafiquant Mouez Kattoursi a-t-il été remis en liberté le 10 décembre ?",
+          "c": [
+            "La justice a dépassé de deux jours le délai légal pour statuer sur sa demande",
+            "Il a été acquitté en appel",
+            "Sa peine était terminée",
+            "Il a bénéficié d'une grâce"
+          ],
+          "a": 0,
+          "x": "Le Monde, Le Figaro : erreur de délai judiciaire ; il a été placé sous contrôle judiciaire."
+        },
+        {
+          "t": "input",
+          "q": "Quel type d'enquête la Chancellerie a-t-elle ouvert après cette remise en liberté ? (un mot : l'enquête…)",
+          "a": [
+            "administrative",
+            "enquête administrative"
+          ],
+          "x": "Le Figaro, Le Monde : la Chancellerie a annoncé l'ouverture d'une enquête administrative."
+        },
+        {
+          "t": "vf",
+          "q": "Selon franceinfo, Mouez Kattoursi avait été condamné à 12 ans de réclusion criminelle.",
+          "a": true,
+          "x": "franceinfo : condamné à 12 ans de réclusion criminelle pour trafic de stupéfiants en récidive."
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nMouez Kattoursi, 47 ans, considéré comme l'un des plus importants narcotrafiquants français, a été remis en liberté le 10 décembre et placé sous contrôle judiciaire : la justice a dépassé de deux jours le délai légal pour statuer sur sa demande. La Chancellerie a ouvert une enquête administrative.\n\n**Rédige** un titre de 80 signes maximum.",
+          "max": 80,
+          "model": "Un narcotrafiquant libéré par erreur de délai, enquête ouverte",
+          "crit": [
+            "80 signes maximum",
+            "Le titre cite la remise en liberté d'un narcotrafiquant ou l'erreur de délai",
+            "Le titre reste factuel",
+            "Le titre ne dit pas que la justice est coupable de complaisance"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -953,6 +1195,13 @@ window.SCOOP_DAYS['2026-12-16'] = {
         9,
         10,
         11
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        12,
+        13
       ]
     }
   ],
