@@ -164,6 +164,11 @@ window.SCOOP_DAYS['2026-12-16'] = {
           "name": "Mediapart",
           "url": "https://www.mediapart.fr/journal/politique/151226/hommage-ginette-kolinka-l-indecence-du-rn-l-apathie-d-emmanuel-macron",
           "ajout": "11:00"
+        },
+        {
+          "name": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/vu-de-l-etranger-hommage-national-a-ginette-kolinka-le-rn-s-obstine-et-cela-tourne-a-l-indignite_295947",
+          "ajout": "21:00"
         }
       ]
     },
@@ -514,7 +519,22 @@ window.SCOOP_DAYS['2026-12-16'] = {
           "url": "https://www.rfi.fr/fr/moyen-orient/20261216-syrie-des-membres-de-l-onu-tu%C3%A9s-dans-une-frappe-accidentelle-d-isra%C3%ABl", titre: 'Syrie: deux Casques bleus de l\'ONU tués dans une frappe accidentelle d\'Israël', extrait: 'Israël a annoncé, mercredi 16 décembre, la mort de membres népalais du personnel de l\'ONU dans un tir accidentel de son armée ayant touché une installation des Nations unies dans le sud de la Syrie.' },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no", titre: 'Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says', extrait: 'The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.' }
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no", titre: 'Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says', extrait: 'The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/moyen-orient/syrie-deux-soldats-de-lonu-tues-dans-une-frappe-israelienne-larmee-plaide-laccident-20261216_VWO2E3SDJZDZBOPRE4WKYWWO2Q/",
+          "ajout": "21:00"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/monde/syrie/4270514-20261216-israel-casques-bleus-tues-frappe-accidentelle-regrets-passe-sud-syrie?at_medium=display&at_campaign=149",
+          "ajout": "21:00"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/16/syrie-une-frappe-israelienne-tue-deux-casques-bleus-nepalais-et-fait-12-blesses",
+          "ajout": "21:00"
+        }
       ]
     },
     {
@@ -530,6 +550,50 @@ window.SCOOP_DAYS['2026-12-16'] = {
         {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/conjoncture/croissance-2027-l-economie-francaise-continue-sur-sa-mauvaise-lancee-avant-la-presidentielle-20261216", titre: 'Croissance 2027 : l’économie française continue sur sa mauvaise lancée avant la présidentielle', extrait: 'Plombée par un déficit qui ne redescend pas en dessous de 5 % du PIB, l’économie ne devrait croître que de 0,1 % aux deux premiers trimestres de l’année à venir, selon l’Insee.' }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Procès Bolloré : quatre ans de prison avec sursis requis dans l'affaire des « ports africains »",
+      "sujet": "Le parquet requiert une peine de prison avec sursis contre Vincent Bolloré pour corruption au Togo",
+      "text": "Au procès de l'affaire des « **ports africains** », les procureurs ont requis mercredi 16 décembre **quatre ans de prison avec sursis** contre **Vincent Bolloré**, ainsi que **cinq ans d'interdiction de gérer ou administrer des sociétés** avec **exécution provisoire**, devant le tribunal correctionnel de Paris. L'homme d'affaires est accusé d'avoir obtenu des concessions du **port de Lomé**, entre 2009 et 2011, en échange de prestations de communication politique fournies au président togolais **Faure Gnassingbé**. Il nie les faits ; le procès s'achèvera jeudi.",
+      "why": "Un **réquisitoire** est la demande de peine formulée par le parquet à la fin d'un procès : ce n'est pas le jugement, que le tribunal rendra plus tard. Une peine **avec sursis** n'est pas exécutée tant qu'aucune nouvelle infraction n'est commise, et l'**exécution provisoire** ferait appliquer l'interdiction de gérer sans attendre un éventuel appel.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/16/quatre-ans-de-prison-avec-sursis-requis-contre-vincent-bollore-pour-corruption-au-togo_6822268_3224.html", titre: 'Quatre ans de prison avec sursis requis contre Vincent Bolloré pour corruption au Togo', extrait: 'L’homme d’affaires français, dont le procès s’achèvera jeudi, est accusé d’avoir obtenu des concessions du port de Lomé, entre 2009 et 2011, en échange de la prise en charge de prestations de communication politique fournies au président, F...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/justice/proces-de-vincent-bollore-pour-corruption-quatre-ans-de-prison-avec-sursis-et-cinq-ans-d-interdiction-de-gerer-des-societes-avec-execution-provisoire-requis-contre-le-milliardaire_8332368.html#xtor=RSS-3-[lestitres]", titre: 'Procès de Vincent Bolloré pour corruption : quatre ans de prison avec sursis et cinq ans d\'interdiction de gérer des sociétés avec exécution provisoire requis contre le milliardaire', extrait: 'Dans cette affaire dite des "ports africains", le milliardaire conservateur est soupçonné d\'avoir corrompu le président togolais, Faure Gnassingbé, pour obtenir la gestion du port de la capitale, Lomé.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/soupcons-de-corruption-au-togo-quatre-ans-de-prison-avec-sursis-requis-contre-vincent-bollore-20261216"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/police-justice/quatre-ans-de-prison-avec-sursis-requis-contre-vincent-bollore-lors-de-son-proces-pour-corruption-20261216_JJ5PN62JGFDFBN7A6JO364AUHQ/", titre: 'Quatre ans de prison requis contre Vincent Bolloré pour des faits qui «ont été niés avec une mauvaise foi évidente»', extrait: 'Les procureurs ont également demandé cinq ans d’interdiction de gérer des sociétés avec exécution provisoire, ce mercredi 16 décembre. L’homme d’affaires nie les griefs reprochés. Mais si le jugement suit ces réquisitions, il ne pourra plus...' }
+      ]
+    },
+    {
+      "tag": "Sport",
+      "title": "Football : le PSG conserve la Coupe intercontinentale en battant Mamelodi Sundowns (2-0)",
+      "sujet": "Le PSG remporte sa deuxième Coupe intercontinentale de suite",
+      "text": "Le **Paris Saint-Germain** a battu les Sud-Africains de **Mamelodi Sundowns** (2-0) mercredi 16 décembre à Al Rayyan, au Qatar, en finale de la **Coupe intercontinentale** de la Fifa. **Ferran Torres** a ouvert le score juste avant la pause et le jeune **Quentin Ndjantou** a plié le match. Les Parisiens conservent un trophée qu'ils avaient déjà remporté en 2025 : c'est leur **deuxième Coupe intercontinentale**.",
+      "why": "La **Coupe intercontinentale** de la Fifa oppose les vainqueurs des compétitions continentales de clubs. Dire que le PSG « conserve » le trophée signifie qu'il était tenant du titre. Un journaliste sportif vérifie toujours le score, les buteurs et le lieu avant de parler de « domination ».",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/16/le-psg-remporte-sa-deuxieme-coupe-intercontinentale-et-etoffe-un-peu-plus-sa-collection-de-trophees_6822270_3242.html", titre: 'Le PSG remporte sa deuxième Coupe intercontinentale et étoffe un peu plus sa collection de trophées', extrait: 'Les Parisiens se sont imposés en finale de cette compétition internationale, mercredi, contre le club sud-africain de Mamelodi Sundowns (2-0). Ils conservent un trophée qu’ils avaient déjà remporté en 2025.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sports/foot/le-psg-conserve-la-coupe-intercontinentale-en-dominant-le-club-sud-africain-des-mamelodi-sundowns_8332266.html#xtor=RSS-3-[lestitres]", titre: 'Le PSG conserve la Coupe intercontinentale en enrayant les Sud-Africains des Mamelodi Sundowns', extrait: 'Opposé à une équipe très défensive, le PSG s\'est imposé mercredi à Al Rayyan (2-0) grâce à des buts de Ferran Torres et Quentin Ndjantou.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/sports/20261216-coupe-intercontinentale-le-psg-domine-sans-forcer-les-mamelodi-sundowns-et-remporte-le-titre"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/sports/20261216-face-aux-sud-africains-du-mamelodi-sundowns-le-psg-s-offre-la-coupe-intercontinentale", titre: 'Face aux Sud-Africains du Mamelodi Sundowns, le PSG s\'offre la Coupe intercontinentale', extrait: 'Tenant du titre, le Paris Saint-Germain avait l\'occasion d\'ajouter une deuxième Coupe intercontinentale à son palmarès face aux Sud-Africains du Mamelodi Sundowns mercredi 16 décembre. Les Parisiens se sont imposés 2-0.' }
       ]
     }
   ],
@@ -1236,6 +1300,78 @@ window.SCOOP_DAYS['2026-12-16'] = {
         {"t": "input", "q": "Selon Le Figaro, le déficit ne redescend pas en dessous de quel pourcentage du PIB ? (un chiffre)", "a": ["5", "5 %", "5%"], "x": "Le Figaro : déficit qui ne redescend pas en dessous de 5 % du PIB."},
         {"t": "write", "q": "🏷️ Titre", "src": "Dépêche :\n\nDeux Casques bleus népalais ont été tués mercredi 16 décembre dans le sud de la Syrie par un tir d'artillerie israélien qui a touché une installation de l'ONU. Israël parle d'un tir accidentel et exprime ses regrets.\n\n**Rédige** un titre de 80 signes maximum.", "max": 80, "model": "Deux Casques bleus népalais tués en Syrie par un tir israélien", "crit": ["80 signes maximum", "Le titre cite la mort de Casques bleus en Syrie", "Le titre reste factuel", "Le titre ne présente pas l'accident comme intentionnel"]}
       ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle peine les procureurs ont-ils requise contre Vincent Bolloré ?",
+          "c": [
+            "Quatre ans de prison avec sursis",
+            "Quatre ans de prison ferme",
+            "Deux ans de prison avec sursis",
+            "Une simple amende"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo, Le Figaro, Libération : quatre ans de prison avec sursis requis."
+        },
+        {
+          "t": "vf",
+          "q": "Les procureurs ont aussi requis cinq ans d'interdiction de gérer des sociétés, avec exécution provisoire.",
+          "a": true,
+          "x": "franceinfo, Libération : cinq ans d'interdiction de gérer des sociétés avec exécution provisoire."
+        },
+        {
+          "t": "input",
+          "q": "Concessions de quel port auraient été obtenues en échange de prestations de communication politique ? (un mot)",
+          "a": [
+            "Lomé"
+          ],
+          "x": "Le Monde : concessions du port de Lomé, entre 2009 et 2011."
+        },
+        {
+          "t": "qcm",
+          "q": "Contre quel club sud-africain le PSG a-t-il gagné la finale de la Coupe intercontinentale ?",
+          "c": [
+            "Mamelodi Sundowns",
+            "Orlando Pirates",
+            "Kaizer Chiefs",
+            "Al Ahly"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo, France 24, RFI : victoire 2-0 contre Mamelodi Sundowns."
+        },
+        {
+          "t": "vf",
+          "q": "Le PSG avait déjà remporté la Coupe intercontinentale en 2025.",
+          "a": true,
+          "x": "Le Monde : les Parisiens conservent un trophée déjà remporté en 2025."
+        },
+        {
+          "t": "input",
+          "q": "Quel joueur a ouvert le score juste avant la pause ? (nom de famille)",
+          "a": [
+            "Torres"
+          ],
+          "x": "France 24, franceinfo : Ferran Torres a ouvert le score."
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLes procureurs ont requis mercredi 16 décembre quatre ans de prison avec sursis contre Vincent Bolloré, jugé à Paris pour corruption au Togo, ainsi que cinq ans d'interdiction de gérer des sociétés. L'homme d'affaires nie les faits.\n\n**Rédige** un titre de 80 signes maximum.",
+          "max": 80,
+          "model": "Bolloré : quatre ans de prison avec sursis requis pour corruption",
+          "crit": [
+            "80 signes maximum",
+            "Le titre cite Vincent Bolloré et la peine requise",
+            "Le titre reste factuel",
+            "Le titre présente une réquisition, pas une condamnation"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1259,6 +1395,13 @@ window.SCOOP_DAYS['2026-12-16'] = {
       "stories": [
         14,
         15
+      ]
+    },
+    {
+      "at": "21:00",
+      "stories": [
+        16,
+        17
       ]
     }
   ],

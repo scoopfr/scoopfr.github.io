@@ -42,7 +42,7 @@ window.SCOOP_DOSSIERS = [
   {"id": "visas", "titre": "La France réduit les visas des Russes", "infos": ["2026-12-05:15", "2026-12-06:4"]},
   {"id": "rekodiq", "titre": "Pakistan : l'attaque du site minier de Reko Diq", "infos": ["2026-12-05:13", "2026-12-06:5"]},
   {"id": "ebola", "titre": "Épidémie d'Ebola", "infos": ["2026-11-30:3", "2026-12-06:14", "2026-12-07:13"]},
-  {"id": "bollore", "titre": "Le procès Bolloré des « ports africains »", "infos": ["2026-12-07:3", "2026-12-08:9", "2026-12-11:7", "2026-12-12:6"]},
+  {"id": "bollore", "titre": "Le procès Bolloré des « ports africains »", "infos": ["2026-12-07:3", "2026-12-08:9", "2026-12-11:7", "2026-12-12:6", "2026-12-16:16"]},
   {"id": "newyork", "titre": "New York : un cuisinier tué dans le métro", "infos": ["2026-12-07:19", "2026-12-08:4"]},
   {"id": "ligue1", "titre": "Droits TV de la Ligue 1", "infos": ["2026-12-05:8", "2026-12-08:16", "2026-12-09:6"]},
   {"id": "miller", "titre": "La mort de Frank Miller", "infos": ["2026-12-08:15", "2026-12-09:9"]},
