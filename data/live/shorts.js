@@ -1,324 +1,324 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-14T21:58:31.788Z' }, /*DATA*/{
- "date": "2026-12-14",
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-16T00:55:43.468Z' }, /*DATA*/{
+ "date": "2026-12-15",
  "videos": [
   {
-   "id": "o1sT4_JubKg",
-   "source": "France 24",
-   "title": "David Lisnard : à son premier meeting, il fustige la violence \"portée par l'extrême gauche\"",
-   "published": "2026-12-13T18:27:53+00:00",
+   "id": "4kfaQIVzmN4",
+   "source": "euronews",
+   "title": "Le discours de Poutine au G20 suscite de vives réactions chez les dirigeants européens",
+   "published": "2026-12-15T18:49:28+00:00",
    "story": 0,
-   "curated": true
+   "curated": false
   },
   {
-   "id": "tB_DQ-xm-Lg",
-   "source": "Brut",
-   "title": "Sébastien Lecornu s’exprime avant le vote des motions de censure déposées par la gauche.",
-   "published": "2026-12-14T10:42:41+00:00",
+   "id": "QEqh9MK8DmI",
+   "source": "RFI",
+   "title": "Mort du chef Raoni Metuktire, gardien de l’Amazonie • RFI • #raoni #amazonia #brasil #matogrosso",
+   "published": "2026-12-15T18:30:04+00:00",
    "story": 1,
    "curated": false
   },
   {
-   "id": "q8ArQjhcvXY",
-   "source": "AFP",
-   "title": "Sommet du G20 en Floride",
-   "published": "2026-12-14T15:46:03+00:00",
-   "story": 2,
-   "curated": false
-  },
-  {
-   "id": "qkbiNaH9Oaw",
-   "source": "TV5MONDE Info",
-   "title": "Chine : séisme meurtrier de magnitude 5,8 sur l'échelle de Richter",
-   "published": "2026-12-14T15:49:12+00:00",
-   "story": 3,
-   "curated": false
-  },
-  {
-   "id": "f1WSQDExq2c",
-   "source": "France 24",
-   "title": "Serbie : les images avant et après l'explosion d’une usine d'explosifs",
-   "published": "2026-12-14T11:06:27+00:00",
-   "story": 4,
-   "curated": false
-  },
-  {
-   "id": "wlNxuoxVM2s",
-   "source": "TV5MONDE Info",
-   "title": "Maroc- Israël: réactions à l'élection de Gadi Eisenkot",
-   "published": "2026-12-13T13:01:05+00:00",
-   "story": 5,
-   "curated": false
-  },
-  {
-   "id": "VVxjLwKpyBM",
-   "source": "TF1 INFO",
-   "title": "L'Australie se recueille, un an après la tuerie antisémite de Bondi Beach à Sydney",
-   "published": "2026-12-14T13:51:31+00:00",
-   "story": 7,
-   "curated": false
-  },
-  {
-   "id": "Q2Q1iZG_Q2s",
-   "source": "Le Parisien",
-   "title": "Mort de Lee Majors, « L’Homme qui valait trois milliards »",
-   "published": "2026-12-13T15:10:53+00:00",
-   "story": 8,
-   "curated": false
-  },
-  {
-   "id": "KtSsrv9Da1M",
-   "source": "Le Parisien",
-   "title": "Miss France 2027 : les confidences de Shana Mendes couronnée à 19 ans",
-   "published": "2026-12-13T18:13:03+00:00",
-   "story": 9,
-   "curated": false
-  },
-  {
-   "id": "rv7o7lqFbis",
-   "source": "TF1 INFO",
-   "title": "Les futurs billets en euros dévoilés !",
-   "published": "2026-12-14T21:13:40+00:00",
-   "story": 14,
-   "curated": false
-  },
-  {
-   "id": "ENW0AlZQZik",
+   "id": "C5x3UWxeHig",
    "source": "franceinfo",
-   "title": "La chaîne CNews écope d'une amende de 650 000 euros",
-   "published": "2026-12-14T18:00:26+00:00",
-   "story": 15,
+   "title": "Hommage à Ginette Kolinka : sa famille refuse la présence du RN",
+   "published": "2026-12-15T17:02:25+00:00",
+   "story": 10,
    "curated": false
   },
   {
-   "id": "zKxSMMgOTqs",
-   "source": "France 24",
-   "title": "Accord LFI - Les Écologistes : \"Là, il y a un chemin de victoire\" (Marine Tondelier)",
-   "published": "2026-12-14T15:50:30+00:00",
-   "story": 16,
-   "curated": false
-  },
-  {
-   "id": "ntk21HZig7Y",
-   "source": "franceinfo",
-   "title": "Raoni, défenseur de l'Amazonie et des peuples autochtones, est m0rt",
-   "published": "2026-12-14T19:37:32+00:00",
-   "story": 17,
-   "curated": false
-  },
-  {
-   "id": "Z_S8UaxM8cw",
+   "id": "xmke6j1v_k8",
    "source": "euronews",
-   "title": "Trump accueille le sommet du G20 à Miami, Poutine participera à distance",
-   "published": "2026-12-13T15:59:41+00:00",
-   "story": 18,
+   "title": "Kaja Kallas en Israël pour relancer les relations UE avec le gouvernement post-Netanyahou",
+   "published": "2026-12-15T07:35:55+00:00",
+   "story": 12,
    "curated": false
   },
   {
-   "id": "F4zuXWE8X3c",
+   "id": "TDFCyIiwD6I",
    "source": "franceinfo",
-   "title": "Hommage national à Ginette Kolinka : le RN pas bienvenu",
-   "published": "2026-12-14T18:31:19+00:00",
-   "story": 19,
-   "curated": false
-  },
-  {
-   "id": "z5YQAAGqhnA",
-   "source": "France Inter",
-   "title": "Avant le succès, les soeurs d'\"Aimée Lou\" écrivaient en secret",
-   "published": "2026-12-14T21:30:27+00:00",
+   "title": "Les internautes proposent leurs versions de billets de banque",
+   "published": "2026-12-15T22:00:51+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "LCfTvkbaTdU",
+   "id": "UXiwYggTdU8",
    "source": "Brut",
-   "title": "On a demandé au casting d'Emily in Paris ce qu'ils aiment le moins à Paris.",
-   "published": "2026-12-14T21:26:35+00:00",
+   "title": "Le sénateur démocrate chrétien James Talarico dénonce une forme d'hypocrisie sur l'immigration.",
+   "published": "2026-12-15T21:02:31+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "DgYl9qqk_KQ",
+   "id": "wDBsa6rbDZc",
    "source": "Le Figaro",
-   "title": "David Lisnard utilise-t-il des bots sur les réseaux sociaux ? «Pas plus que les autres",
-   "published": "2026-12-14T20:49:34+00:00",
+   "title": "Fin de vie : «On a dramatiquement besoin de moyens financiers",
+   "published": "2026-12-15T20:47:22+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "z-aeqw7HDQ8",
+   "id": "pVYFFEFN6IE",
+   "source": "Le Parisien",
+   "title": "Quand une salade de homard fait scandale",
+   "published": "2026-12-15T20:30:35+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "5toUg_921WI",
    "source": "euronews",
-   "title": "Touristes russes : le Danemark et l'Italie s'affrontent sur l'interdiction des visas",
-   "published": "2026-12-14T20:15:40+00:00",
+   "title": "Parlement européen : une interprète défend la valeur ajoutée humaine face à l'IA",
+   "published": "2026-12-15T20:07:39+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "ZQMnRfaTAzU",
-   "source": "France Inter",
-   "title": "Repas de famille et politique : \"N'essentialisez pas les gens\"",
-   "published": "2026-12-14T20:00:05+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "X-wFR2fI-U4",
-   "source": "Brut",
-   "title": "Tout un commissariat a démissionné après l'arrestation controversée d'une femme de 70 ans",
-   "published": "2026-12-14T19:46:50+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "yoDHnok0sPU",
-   "source": "France Inter",
-   "title": "Bigflo à Adèle Castillon : \"laisse-moi être ton Pharrel\"",
-   "published": "2026-12-14T19:30:16+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "lghRgdbik90",
-   "source": "Brut",
-   "title": "Des parents parlent à leurs enfants avec des réponses d'IA.",
-   "published": "2026-12-14T19:02:00+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "zhfZLTaT02o",
+   "id": "YHKxMMKvGhs",
    "source": "franceinfo",
-   "title": "Bactéries, polluants chimiques : la face cachée des salles de sport",
-   "published": "2026-12-14T19:01:15+00:00",
+   "title": "Animaux de compagnie : un jour de congé à leur m0rt ?",
+   "published": "2026-12-15T20:01:16+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "_UznZl-w4dU",
+   "id": "3u4fZkTfngg",
    "source": "France Inter",
-   "title": "Socialisation inversée : LFI prépare un livret pour aider les jeunes sympathisants",
-   "published": "2026-12-14T19:00:14+00:00",
+   "title": "Face aux divisions, que reste-t-il de l'esprit du général De Gaulle ?",
+   "published": "2026-12-15T20:00:00+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "VdEKJeAPO0A",
+   "id": "91KeBjudZlQ",
+   "source": "Le Monde",
+   "title": "Soumission chimique : l’échange entre Gisèle Pelicot et Joanne Young",
+   "published": "2026-12-15T19:30:39+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "JE0tye3yqog",
+   "source": "France Inter",
+   "title": "Syndrome de fatigue chronique : se reposer grâce aux autres",
+   "published": "2026-12-15T19:30:17+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "6bULcX6o9R0",
+   "source": "RFI",
+   "title": "Guerre hybride : la guerre qui ne dit pas son nom",
+   "published": "2026-12-15T19:30:04+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "qn5IdqJty2Y",
+   "source": "TF1 INFO",
+   "title": "Découvrez Lucy, l'un des squelettes d'australopithèques les plus connus",
+   "published": "2026-12-15T19:01:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "hFBvMeYJrJY",
+   "source": "franceinfo",
+   "title": "C'est Benjamin... avec Monique pour parler politique",
+   "published": "2026-12-15T19:01:10+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "J33pb55RCuQ",
+   "source": "France Inter",
+   "title": "À la régulière et la sortie d'Avengers Doomsday",
+   "published": "2026-12-15T19:00:19+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "8C14ngtbK0A",
+   "source": "franceinfo",
+   "title": "Fausses vidéos de stars, vraies escroqueries",
+   "published": "2026-12-15T18:57:09+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "cjigTqjcqL4",
+   "source": "Brut",
+   "title": "Un marathon organisé dans un magasin IKEA",
+   "published": "2026-12-15T18:46:31+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "twF8zu0hio4",
+   "source": "franceinfo",
+   "title": "Takata : un accord d'indemnisation avec Stellantis",
+   "published": "2026-12-15T18:02:16+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "QgZ30SoNI9w",
+   "source": "TF1 INFO",
+   "title": "Prix du stationnement au poids : la mesure divise toujours",
+   "published": "2026-12-15T18:00:26+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "KWuQhvma7XM",
+   "source": "TF1 INFO",
+   "title": "📦 À quelques jours de Noël, les points de retrait sont saturés, et les couacs s'enchaînent",
+   "published": "2026-12-15T17:57:48+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "JKlrRLWEprg",
    "source": "Libération",
-   "title": "Harcèlement : de nouveaux témoignages contre Lucas-Maths",
-   "published": "2026-12-14T18:51:46+00:00",
+   "title": "L'arrière boutique radicale du Rassemblement national",
+   "published": "2026-12-15T17:44:12+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "xH3gO2YsABw",
-   "source": "Mediapart",
-   "title": "Enquête : les gueules cassées du mouvement social",
-   "published": "2026-12-14T18:37:31+00:00",
+   "id": "v5qpyTiisaw",
+   "source": "Brut",
+   "title": "Les images des tirs sur les policiers dans les rues de Paris lors d’une tentative de feminicide.",
+   "published": "2026-12-15T17:34:12+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "olXMh35dJKQ",
+   "id": "0rwB3BVNEGs",
+   "source": "TF1 INFO",
+   "title": "Trop de femmes dans l'équipe... 90.000 euros d'amende !",
+   "published": "2026-12-15T17:15:33+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "rxgNJw8BN-E",
+   "source": "AFP",
+   "title": "Marine Le Pen tacle David Lisnard",
+   "published": "2026-12-15T17:00:34+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "vurbQN7kVgU",
+   "source": "Le Monde",
+   "title": "Pourquoi les aliments ultratransformés sont-ils si addictifs ?",
+   "published": "2026-12-15T17:00:31+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "-gTOZ1fDE-0",
+   "source": "AFP",
+   "title": "Royaume-Uni : les teckels fêtent Noël",
+   "published": "2026-12-15T16:30:47+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Ts_meTcRWDc",
+   "source": "franceinfo",
+   "title": "Les dates de l'élection présidentielle pourraient-elles changer ?",
+   "published": "2026-12-15T16:14:38+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "mgvVtLXJ5PE",
    "source": "TV5MONDE Info",
-   "title": "États-Unis : ouverture du sommet du G20",
-   "published": "2026-12-14T18:35:38+00:00",
+   "title": "Guerre au Soudan : \"les civils payent le prix fort\"",
+   "published": "2026-12-15T16:07:54+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "imBtriFgrvU",
-   "source": "France 24",
-   "title": "Sommet du G20 : une photo de famille, sans le ministre russe Sergueï Lavrov",
-   "published": "2026-12-14T18:26:15+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "72pBvnBvQOs",
-   "source": "Le Parisien",
-   "title": "Cinéma : 3 nouvelles salles très design à découvrir à Paris",
-   "published": "2026-12-14T18:02:06+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "0R6EncK0Y5U",
-   "source": "TF1 INFO",
-   "title": "Incendie : un supermarché détruit et des magasins fermés",
-   "published": "2026-12-14T17:44:01+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Ca0kkO1frP8",
-   "source": "Le Parisien",
-   "title": "Les partiels annulés à la fac de Nanterre",
-   "published": "2026-12-14T17:22:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "U59uBDB5v54",
+   "id": "9ZFukqB1sX0",
    "source": "franceinfo",
-   "title": "Jacqueline, 82 ans, reine du tir dans GTA VI",
-   "published": "2026-12-14T17:02:49+00:00",
+   "title": "Incendie spectaculaire dans le port de Hyères",
+   "published": "2026-12-15T15:57:11+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "edPs7_5LUGk",
-   "source": "France 24",
-   "title": "Côte d’Ivoire : les \"maîtres de maison\" gagnent du terrain à Abidjan",
-   "published": "2026-12-14T17:00:52+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "nxj55s8JDLA",
-   "source": "France Inter",
-   "title": "[Édito] \"Produit du système macroniste ou avatar du Rassemblement national ?\"",
-   "published": "2026-12-14T16:45:29+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "lH_voo_JPTI",
+   "id": "wc8lXMwziBQ",
    "source": "Brut",
-   "title": "Le nombre de personnes sans domicile en France a doublé en 15 ans.",
-   "published": "2026-12-14T16:32:37+00:00",
+   "title": "Une élue d’extrême droite australienne a donné de la bière à un renne en Australie.",
+   "published": "2026-12-15T15:48:35+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "GmgKSB07S3s",
+   "id": "ighe0vwK7Nk",
    "source": "franceinfo",
-   "title": "Littérature / IA : des écrivains se mobilisent",
-   "published": "2026-12-14T16:01:55+00:00",
+   "title": "L'arrestation vi0lente d'une femme pousse la police à démissionner",
+   "published": "2026-12-15T15:31:12+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "XQ2nWejVwY0",
+   "id": "DUiQO7rx4bo",
+   "source": "franceinfo",
+   "title": "Les 10 mots qui ont marqué 2026",
+   "published": "2026-12-15T15:01:48+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "38hRrzJZI44",
+   "source": "AFP",
+   "title": "Clap de fin pour \"Emily in Paris\"",
+   "published": "2026-12-15T14:00:38+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "dC7p5aA6Niw",
+   "source": "France 24",
+   "title": "RD Congo : les grands défis du pays au cœur du discours annuel de Tshisekedi",
+   "published": "2026-12-15T13:39:54+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Nb0WEm7J9YY",
+   "source": "franceinfo",
+   "title": "Budget : Sébastien Lecornu en passe de réussir son pari ?",
+   "published": "2026-12-15T13:31:14+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "gZ-HYYpQcPE",
    "source": "TF1 INFO",
-   "title": "M0rt de Kamilya : 30 mois de prison ferme pour le motard",
-   "published": "2026-12-14T15:56:33+00:00",
+   "title": "Les agriculteurs recouvrent leur tracteur de guirlandes !",
+   "published": "2026-12-15T13:16:11+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "pcQaSflJqiQ",
-   "source": "franceinfo",
-   "title": "225 euros pour 4h de stationnement à Paris ?",
-   "published": "2026-12-14T15:55:24+00:00",
+   "id": "6Ab8Fh18Hiw",
+   "source": "TF1 INFO",
+   "title": "1 million d'automobilistes concernés par les airbags Takata défectueux vont être indemnisés",
+   "published": "2026-12-15T13:13:14+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "FvcXeokJZmE",
+   "id": "jGGmReMCJM4",
    "source": "Brut",
-   "title": "Voici ce que l’on sait sur le cambriolage d’une bijouterie à Saint-Genis-Laval, près de Lyon.",
-   "published": "2026-12-14T15:46:33+00:00",
+   "title": "Au G20, Poutine a déploré les sanctions à l’encontre de la Russie, les autres dirigeants ont réagi.",
+   "published": "2026-12-15T13:07:59+00:00",
    "story": null,
    "curated": false
   }
