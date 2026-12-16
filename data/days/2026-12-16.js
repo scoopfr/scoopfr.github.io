@@ -495,6 +495,42 @@ window.SCOOP_DAYS['2026-12-16'] = {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/faits-divers/prison-de-conde-sur-sarthe-un-important-narcotrafiquant-remis-en-liberte-suite-a-une-erreur-de-delais-judiciaires-20261216", titre: 'Prison de Condé-sur-Sarthe : un important narcotrafiquant remis en liberté à la suite d’une erreur de procédure', extrait: 'Mouez Kattoursi, 47 ans, a été placé sous contrôle judiciaire le 10 décembre après une demande de mise en liberté dont les délais n’ont pas été respectés. La Chancellerie a annoncé l’ouverture d’une enquête administrative.' }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Syrie : deux Casques bleus népalais tués par un tir israélien « accidentel »",
+      "sujet": "Un obus israélien frappe une installation de l'ONU dans le sud de la Syrie",
+      "text": "Deux **Casques bleus népalais** ont été tués mercredi 16 décembre dans le sud de la **Syrie** : un tir d'artillerie de l'armée israélienne a touché « par inadvertance » une installation des **Nations unies**. Le chef de l'ONU, **Antonio Guterres**, a confirmé le bilan. Le premier ministre israélien, **Gadi Eisenkot**, a exprimé ses « profonds regrets » et réaffirmé l'engagement d'Israël à garantir la sécurité du personnel de l'ONU ; l'armée promet une **enquête approfondie**. La Syrie a condamné le tir « avec la plus grande fermeté » et dénoncé « une violation flagrante du droit international ».",
+      "why": "Les **Casques bleus** sont des soldats mis à disposition de l'ONU pour surveiller un cessez-le-feu ou protéger des civils : ils ne sont pas des belligérants et leurs installations sont protégées par le droit international. Quand l'armée d'un pays les touche, il parle d'un tir « **accidentel** » ou « **par erreur** » : c'est la version de l'armée, que l'enquête annoncée doit établir.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/16/des-casques-bleus-nepalais-tues-en-syrie-par-un-tir-accidentel-des-forces-israeliennes_6822234_3210.html", titre: 'Deux casques bleus népalais tués en Syrie par un tir accidentel des forces israéliennes', extrait: 'Le premier ministre israélien, Gadi Eisenkot, a exprimé « ses profonds regrets à la suite de cet incident » et a réaffirmé « l’engagement d’Israël à garantir la sûreté et la sécurité du personnel de l’ONU ».' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/syrie/deux-casques-bleus-tues-dans-une-frappe-israelienne-par-erreur-en-syrie-gadi-eisenkot-exprime-de-profonds-regrets_8332254.html#xtor=RSS-3-[lestitres]", titre: 'Deux casques bleus tués dans une frappe israélienne "par erreur" en Syrie, Gadi Eisenkot exprime de "profonds regrets"', extrait: 'La Syrie a condamné ce tir d\'obus "avec la plus grande fermeté" et dénoncé "une violation flagrante du droit international".' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261216-syrie-des-membres-de-l-onu-tu%C3%A9s-dans-une-frappe-accidentelle-d-isra%C3%ABl", titre: 'Syrie: deux Casques bleus de l\'ONU tués dans une frappe accidentelle d\'Israël', extrait: 'Israël a annoncé, mercredi 16 décembre, la mort de membres népalais du personnel de l\'ONU dans un tir accidentel de son armée ayant touché une installation des Nations unies dans le sud de la Syrie.' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no", titre: 'Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says', extrait: 'The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN facility.' }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Insee : pas d'embellie pour l'économie française en 2027, la croissance resterait quasi nulle",
+      "sujet": "L'Insee prévoit une activité atone avant la présidentielle",
+      "text": "Selon l'**Insee**, l'activité de l'économie française progresserait de **0,2 %** au quatrième trimestre 2026, puis de seulement **0,1 %** aux premier et deuxième trimestres 2027. Le Monde cite parmi les facteurs pesant sur la conjoncture les incertitudes liées à la **présidentielle**, la baisse du pouvoir d'achat, la remontée du chômage et le coût de la dette. Selon Le Figaro, le **déficit** ne redescend pas en dessous de **5 % du PIB**.",
+      "why": "L'**Insee** (Institut national de la statistique et des études économiques) publie des **prévisions** de croissance : ce sont des estimations, pas des résultats. La croissance mesure la hausse de la production d'un pays (le **PIB**) d'un trimestre à l'autre ; à +0,1 %, l'économie stagne presque.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/16/pas-d-embellie-en-vue-pour-l-economie-francaise-en-2027-sur-laquelle-devraient-peser-les-incertitudes-liees-a-la-presidentielle-la-baisse-du-pouvoir-d-achat-la-remontee-du-chomage-et-le-cout-de-la-dette_6822231_3234.html", titre: 'Pas d’embellie en vue pour l’économie française en 2027, sur laquelle devraient peser les incertitudes liées à la présidentielle, la baisse du pouvoir d’achat, la remontée du chômage et le coût de la dette', extrait: 'Selon l’Insee, l’activité au quatrième trimestre progressera de 0,2 %, puis de 0,1 % pour les premier et deuxième trimestres 2027.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/croissance-2027-l-economie-francaise-continue-sur-sa-mauvaise-lancee-avant-la-presidentielle-20261216", titre: 'Croissance 2027 : l’économie française continue sur sa mauvaise lancée avant la présidentielle', extrait: 'Plombée par un déficit qui ne redescend pas en dessous de 5 % du PIB, l’économie ne devrait croître que de 0,1 % aux deux premiers trimestres de l’année à venir, selon l’Insee.' }
+      ]
     }
   ],
   "memo": [
@@ -1186,6 +1222,20 @@ window.SCOOP_DAYS['2026-12-16'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {"t": "qcm", "q": "De quel pays étaient les deux Casques bleus tués dans le sud de la Syrie ?", "c": ["Népal", "Inde", "France", "Liban"], "a": 0, "x": "Le Monde, RFI, BBC : deux Casques bleus népalais."},
+        {"t": "vf", "q": "Selon l'armée israélienne, l'obus a touché l'installation de l'ONU « par inadvertance ».", "a": true, "x": "BBC, RFI : tir d'artillerie « inadvertently » sur une installation de l'ONU."},
+        {"t": "input", "q": "Quel est le prénom du premier ministre israélien qui a exprimé ses « profonds regrets » ? (un mot)", "a": ["Gadi"], "x": "Le Monde, franceinfo : Gadi Eisenkot exprime ses « profonds regrets »."},
+        {"t": "qcm", "q": "Selon l'Insee, de combien l'activité progresserait-elle aux premier et deuxième trimestres 2027 ?", "c": ["0,1 %", "0,2 %", "1 %", "2 %"], "a": 0, "x": "Le Monde, Le Figaro : +0,1 % aux deux premiers trimestres 2027, après +0,2 % au quatrième trimestre 2026."},
+        {"t": "vf", "q": "Selon Le Figaro, le déficit public ne redescend pas en dessous de 5 % du PIB.", "a": true, "x": "Le Figaro : déficit qui ne redescend pas en dessous de 5 % du PIB."},
+        {"t": "input", "q": "Selon Le Figaro, le déficit ne redescend pas en dessous de quel pourcentage du PIB ? (un chiffre)", "a": ["5", "5 %", "5%"], "x": "Le Figaro : déficit qui ne redescend pas en dessous de 5 % du PIB."},
+        {"t": "write", "q": "🏷️ Titre", "src": "Dépêche :\n\nDeux Casques bleus népalais ont été tués mercredi 16 décembre dans le sud de la Syrie par un tir d'artillerie israélien qui a touché une installation de l'ONU. Israël parle d'un tir accidentel et exprime ses regrets.\n\n**Rédige** un titre de 80 signes maximum.", "max": 80, "model": "Deux Casques bleus népalais tués en Syrie par un tir israélien", "crit": ["80 signes maximum", "Le titre cite la mort de Casques bleus en Syrie", "Le titre reste factuel", "Le titre ne présente pas l'accident comme intentionnel"]}
+      ]
     }
   ],
   "updates": [
@@ -1202,6 +1252,13 @@ window.SCOOP_DAYS['2026-12-16'] = {
       "stories": [
         12,
         13
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        14,
+        15
       ]
     }
   ],

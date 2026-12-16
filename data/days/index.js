@@ -1,6 +1,6 @@
 /* Scoop — index des éditions (le plus récent en premier). Mis à jour automatiquement. */
 window.SCOOP_DAYS_INDEX = [
-  {"date": "2026-12-16", "title": "G20 de Miami sans mot sur l'Ukraine, Kolinka et le RN, Pretti, Cuba", "lessons": 5},
+  {"date": "2026-12-16", "title": "G20 de Miami sans mot sur l'Ukraine, Kolinka et le RN, Pretti, Cuba", "lessons": 6},
   {"date": "2026-12-15", "title": "G20 chez Trump face à Poutine, mort de Raoni, Eisenkot, grâce au Venezuela", "lessons": 7},
   {"date": "2026-12-14", "title": "Lisnard à Lyon, séisme en Chine, G20 chez Trump, Lecornu face aux censures", "lessons": 6},
   {"date": "2026-12-13", "title": "Eisenkot et Nétanyahou dans la rue, Puigdemont rentre, l'AfD au pouvoir en Saxe-Anhalt", "lessons": 7},
