@@ -337,6 +337,64 @@ window.SCOOP_DAYS['2026-12-17'] = {
           "name": "20 Minutes",
           "url": "https://www.20minutes.fr/monde/ukraine/4270586-20261217-direct-guerre-ukraine-ursula-von-der-leyen-espere-treve-noel-debouche-paix-durable?at_medium=display&at_campaign=149", titre: 'EN DIRECT Guerre en Ukraine : Zelensky critique la « médiation » des Etats-Unis, qui « prend le parti de la Russie »...', extrait: 'Suivez avec nous les informations de ce jeudi 17 décembre 2026 sur le conflit russo-ukrainien' }
       ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Assistants d'eurodéputés du MoDem : François Bayrou relaxé en appel",
+      "sujet": "Une relaxe confirmée pour l'ancien Premier ministre",
+      "text": "La **cour d'appel de Paris** a de nouveau **relaxé** François Bayrou, jeudi, dans l'affaire des **assistants d'eurodéputés du MoDem**. L'ancien Premier ministre, âgé de 75 ans, était accusé d'avoir fait travailler au bénéfice du parti centriste des assistants parlementaires payés par le **Parlement européen**. Le parquet avait requis deux ans d'emprisonnement avec sursis ; Bayrou avait déjà été relaxé en première instance.",
+      "why": "Un **appel** permet de rejuger une affaire : la cour a ici confirmé la **relaxe** prononcée en première instance. Une personne relaxée est reconnue non coupable, le parquet pouvant toutefois former un pourvoi en cassation.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/politique/modem/assistants-parlementaires-du-modem/francois-bayrou-a-nouveau-relaxe-en-appel-dans-l-affaire-des-assistants-parlementaires-d-eurodeputes-du-modem_8333589.html#xtor=RSS-3-[lestitres]", titre: 'François Bayrou à nouveau relaxé en appel dans l\'affaire des assistants parlementaires d\'eurodéputés du MoDem', extrait: 'L\'ancien Premier ministre avait déjà été relaxé en première instance. Il était accusé d\'avoir fait travailler au bénéfice du parti centriste des assistants parlementaires payés par le Parlement européen.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/france/20261217-affaire-des-assistants-d-eurod%C3%A9put%C3%A9s-modem-fran%C3%A7ois-bayrou-%C3%A0-nouveau-relax%C3%A9-en-appel"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/assistants-d-eurodeputes-du-modem-francois-bayrou-a-nouveau-relaxe-en-appel-20261217", titre: 'Assistants d\'eurodéputés du MoDem : François Bayrou à nouveau relaxé en appel', extrait: 'Le leader centriste avait été relaxé en première instance. L’affaire lui avait valu de quitter précipitamment son poste de ministre de la Justice, un mois et quatre jours après sa nomination.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/politique/4270713-20261217-assistants-eurodeputes-modem-bayrou-nouveau-relaxe-appel?at_medium=display&at_campaign=149", titre: 'Assistants d’eurodéputés MoDem : Bayrou à nouveau relaxé en appel', extrait: 'La cour d’appel de Paris a de nouveau relaxé l’ancien Premier ministre ce jeudi dans le dossier des assistants parlementaires européens du MoDem' }
+      ]
+    },
+    {
+      "tag": "Europe",
+      "title": "TikTok : l'UE inflige une amende record de 1,91 milliard d'euros",
+      "sujet": "Une sanction historique contre la « conception addictive » des réseaux",
+      "text": "La **Commission européenne** a infligé à **TikTok** une amende de **1,91 milliard d'euros** pour sa « conception addictive », qui nuit au bien-être physique et mental des utilisateurs, en particulier des mineurs. Selon Euronews, c'est la sanction la plus élevée jamais infligée à une entreprise technologique au titre des règles numériques de l'UE, et elle impose une refonte des fonctions addictives. TikTok se dit en désaccord avec la décision et annonce qu'elle fera appel, selon la BBC.",
+      "why": "Les règles numériques de l'UE permettent à la **Commission** de sanctionner les grandes plateformes. Ici, la sanction vise la conception même du service, et non un contenu précis.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html", titre: 'TikTok : la Commission européenne inflige une amende record de 1,91 milliard d’euros pour sa « conception addictive »', extrait: 'Dans une sanction publiée jeudi, l’exécutif communautaire reproche au réseau social chinois sa « conception addictive » et l’impact néfaste de celle-ci sur « le bien-être physique et mental des utilisateurs, en particulier des mineurs et de...' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/17/lue-inflige-191-milliard-damende-a-tiktok-et-impose-une-refonte-de-ses-fonctions-addictive", titre: 'L’UE inflige 1,91 milliard € d’amende à TikTok et impose une refonte de ses fonctions addictives', extrait: 'Cette amende historique est la plus élevée jamais infligée à une entreprise technologique au titre des règles numériques de l\'UE et adresse un avertissement aux géants du numérique sur l\'impact nuisible de leurs plateformes.' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss", titre: 'TikTok fined €1.9bn and told to stop \'addictive features\'', extrait: 'The social media platform said it strongly disagreed with the decision and would be appealing.' }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Toulouse devient la troisième ville de France, devant Lyon",
+      "sujet": "Un classement des villes qui change pour la première fois depuis plus d'un siècle",
+      "text": "Selon les dernières données de l'**Insee**, publiées jeudi, **Toulouse** compte désormais près de 5 000 habitants de plus que **Lyon** et devient la troisième ville la plus peuplée de France. **Paris** reste largement en tête avec quelque 2,1 millions d'habitants au 1er janvier 2025, devant **Marseille** (891 000). À l'échelle des agglomérations, la métropole lyonnaise conserve toutefois une nette avance, précise Le Figaro.",
+      "why": "Le classement porte sur la **commune**, pas sur l'**agglomération** : les deux comptages donnent des résultats différents, ce qui explique que Lyon garde l'avantage à l'échelle de la métropole.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/france/toulouse-depasse-lyon-et-devient-officiellement-la-troisieme-ville-de-france-selon-l-insee_8333484.html#xtor=RSS-3-[lestitres]", titre: 'Toulouse dépasse Lyon et devient officiellement la troisième ville de France, selon l\'Insee', extrait: 'Paris reste de son côté largement en tête, avec quelque 2,1 millions d\'habitants recensés au 1er janvier 2025. Marseille est deuxième avec 891 000 habitants.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/toulouse-depasse-lyon-et-devient-la-troisieme-ville-la-plus-peuplee-de-france-20261217", titre: 'Toulouse devient la troisième ville la plus peuplée de France, devant Lyon', extrait: 'Selon les dernières données de l’Insee, publiées jeudi, la Ville rose compte désormais près de 5 000 habitants de plus que Lyon. À l’échelle des agglomérations, la métropole lyonnaise conserve toutefois une nette avance.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/societe/4270702-20261217-toulouse-devient-3e-ville-plus-peuplee-france-devant-lyon?at_medium=display&at_campaign=149", titre: 'Toulouse devient la 3e ville la plus peuplée de France, devant Lyon', extrait: 'Portée par une croissance démographique soutenue, la Ville rose dépasse Lyon pour la première fois depuis plus d’un siècle dans le classement des communes les plus peuplées' }
+      ]
     }
   ],
   "memo": [
@@ -1007,10 +1065,115 @@ window.SCOOP_DAYS['2026-12-17'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Que a décidé la cour d'appel de Paris pour François Bayrou dans l'affaire des assistants d'eurodéputés du MoDem ?",
+          "c": [
+            "Elle l'a de nouveau relaxé",
+            "Elle l'a condamné à du sursis",
+            "Elle a renvoyé l'affaire",
+            "Elle a annulé la procédure"
+          ],
+          "a": 0,
+          "x": "franceinfo, France 24 : relaxé en appel, comme en première instance.",
+          "qv": [
+            "Quel verdict la cour d'appel a-t-elle rendu pour l'ancien Premier ministre dans l'affaire des assistants du MoDem ?",
+            "Comment s'est conclu l'appel de François Bayrou ?",
+            "Quelle décision a été prise jeudi à propos de Bayrou par la cour d'appel de Paris ?",
+            "Que devient la relaxe de Bayrou prononcée en première instance ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Combien de milliards d'euros l'amende record infligée à TikTok représente-t-elle (réponse avec deux décimales) ?",
+          "a": ["1,91","1.91"],
+          "x": "Le Monde, Euronews, BBC : 1,91 milliard d'euros.",
+          "qv": ["Quel montant, en milliards d'euros, l'UE réclame-t-elle à TikTok ?","À combien de milliards d'euros se chiffre la sanction contre TikTok ?","Quelle somme en milliards la Commission européenne a-t-elle fixée pour TikTok ?","Combien de milliards TikTok doit-elle payer, selon la décision de jeudi ?"]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel est le montant de l'amende infligée à TikTok par la Commission européenne ?",
+          "c": [
+            "1,91 milliard d'euros",
+            "191 millions d'euros",
+            "19,1 milliards d'euros",
+            "1,9 million d'euros"
+          ],
+          "a": 0,
+          "x": "Le Monde, Euronews, BBC : 1,91 milliard d'euros.",
+          "qv": [
+            "Quelle somme la Commission européenne réclame-t-elle à TikTok ?",
+            "À combien s'élève la sanction record contre TikTok ?",
+            "Quel montant l'UE a-t-elle fixé pour l'amende de TikTok ?",
+            "Quelle amende TikTok doit-elle payer à l'Union européenne ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "La Commission européenne reproche à TikTok sa « conception addictive ».",
+          "a": true,
+          "x": "Le Monde, Euronews : c'est le motif de l'amende.",
+          "vv": [
+            {
+              "q": "TikTok est sanctionnée pour avoir diffusé de fausses informations.",
+              "a": false,
+              "x": "Le motif est la « conception addictive », pas la désinformation."
+            },
+            {
+              "q": "TikTok a indiqué qu'elle ferait appel de la décision.",
+              "a": true,
+              "x": "BBC News : TikTok dit être en désaccord et annonce un appel."
+            },
+            {
+              "q": "L'amende a été infligée par la Cour de justice de l'UE.",
+              "a": false,
+              "x": "C'est la Commission européenne qui l'a prononcée."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle ville dépasse Lyon dans le classement des communes les plus peuplées de France, selon l'Insee ?",
+          "c": [
+            "Toulouse",
+            "Marseille",
+            "Nice",
+            "Nantes"
+          ],
+          "a": 0,
+          "x": "franceinfo, Le Figaro, 20 Minutes : Toulouse devient troisième.",
+          "qv": [
+            "Quelle commune passe devant Lyon selon les données de l'Insee ?",
+            "Quelle ville devient la troisième de France en population ?",
+            "Qui est désormais troisième ville de France derrière Paris et Marseille ?",
+            "Quelle ville a doublé Lyon dans le classement de l'Insee ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLa Commission européenne a infligé jeudi à TikTok une amende de 1,91 milliard d'euros pour sa « conception addictive », qui nuit au bien-être physique et mental des utilisateurs, en particulier des mineurs. C'est la sanction la plus élevée jamais infligée à une entreprise technologique au titre des règles numériques de l'UE. TikTok se dit en désaccord et annonce un appel.\n\nRédigez un titre.",
+          "max": 80,
+          "model": "L'UE inflige 1,91 milliard d'euros d'amende à TikTok",
+          "crit": [
+            "80 signes maximum",
+            "Le montant et TikTok sont cités",
+            "L'UE ou la Commission est citée",
+            "Ton factuel, sans prendre parti"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
-    { "at": "11:00", "stories": [10, 11, 12] }
+    { "at": "11:00", "stories": [10, 11, 12] },
+    { "at": "14:00", "stories": [13, 14, 15] }
   ],
   "shorts": [
     {
