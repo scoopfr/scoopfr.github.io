@@ -1,37 +1,45 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-16T22:53:24.414Z' }, /*DATA*/{
- "date": "2026-12-16",
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-17T11:26:36.464Z' }, /*DATA*/{
+ "date": "2026-12-17",
  "videos": [
   {
-   "id": "t71Mh4qLkEs",
-   "source": "AFP",
-   "title": "Trump défend Poutine au G20",
-   "published": "2026-12-15T09:25:37+00:00",
+   "id": "6MQV6C4H1Zg",
+   "source": "Brut",
+   "title": "Ginette Kolinka : L'importance du devoir de mémoire",
+   "published": "2026-12-17T05:00:56+00:00",
    "story": 0,
    "curated": true
   },
   {
-   "id": "C5x3UWxeHig",
+   "id": "fSzDrBPawD8",
    "source": "franceinfo",
-   "title": "Hommage à Ginette Kolinka : sa famille refuse la présence du RN",
-   "published": null,
+   "title": "Le pourvoi en cassation de Marine Le Pen sera examiné le 4 mars",
+   "published": "2026-12-16T21:55:38+00:00",
    "story": 1,
-   "curated": true
-  },
-  {
-   "id": "_FvFBE6cfQQ",
-   "source": "TV5MONDE Info",
-   "title": "Cyberattaques : le Canada menacé renforce sa défense",
-   "published": "2026-12-16T19:00:01+00:00",
-   "story": 6,
    "curated": false
   },
   {
-   "id": "m-e8OAquTa4",
+   "id": "_856leSN2fI",
+   "source": "franceinfo",
+   "title": "Donald Trump bloque une loi sur la transparence du dossier Epstein",
+   "published": "2026-12-17T09:29:16+00:00",
+   "story": 2,
+   "curated": false
+  },
+  {
+   "id": "eaUJWolFMtI",
+   "source": "euronews",
+   "title": "Israël tue quatre Casques bleus népalais de l’ONU en Syrie dans une frappe qualifiée...",
+   "published": "2026-12-17T11:20:58+00:00",
+   "story": 3,
+   "curated": false
+  },
+  {
+   "id": "nUUWd587cPI",
    "source": "TV5MONDE Info",
-   "title": "Algérie : Imane Khelif de retour sur le ring",
-   "published": "2026-12-15T09:01:55+00:00",
-   "story": 7,
+   "title": "Ukraine-Russie : 500 prisonniers libérés",
+   "published": "2026-12-16T11:30:03+00:00",
+   "story": 5,
    "curated": true
   },
   {
@@ -39,38 +47,142 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-16T22:53:24.414Z' }, /*DAT
    "source": "HugoDécrypte",
    "title": "La Russie et l’Ukraine mènent en ce moment le plus important échange de prisonniers depuis 2022",
    "published": "2026-12-16T18:14:05+00:00",
-   "story": 10,
-   "curated": false
-  },
-  {
-   "id": "CbHXK7Mk73Q",
-   "source": "Le Monde",
-   "title": "Guerre en Ukraine : tout comprendre au projet de défense antibalistique « Freyja »",
-   "published": "2026-12-16T18:30:54+00:00",
    "story": 12,
    "curated": false
   },
   {
-   "id": "tK7fFIwbVnU",
+   "id": "QpTYrAGqgVQ",
+   "source": "France 24",
+   "title": "JOJ Dakar 2026 : des centaines de collaborateurs du COJOJ réclament leurs salaires",
+   "published": "2026-12-17T11:14:26+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "TJOgGCYIxEw",
    "source": "TF1 INFO",
-   "title": "Un des plus gros narcotrafiquants français libéré de prison à cause d'une erreur de... calendrier !",
-   "published": "2026-12-16T13:04:37+00:00",
-   "story": 13,
+   "title": "😮 À 4 ans, cette fillette vit avec un python de 100 kg et 6 mètres de long !",
+   "published": "2026-12-17T10:45:30+00:00",
+   "story": null,
    "curated": false
   },
   {
-   "id": "wlXQ35cn3pQ",
-   "source": "franceinfo",
-   "title": "Bolloré : quatre ans de prison requis",
-   "published": "2026-12-16T21:32:51+00:00",
-   "story": 16,
+   "id": "_NEe-pigRNY",
+   "source": "France Inter",
+   "title": "OTAN : \"Je n’ai jamais cru à l’automaticité de l’engagement de l’arme nucléaire américaine\"",
+   "published": "2026-12-17T10:28:32+00:00",
+   "story": null,
    "curated": false
   },
   {
-   "id": "fSzDrBPawD8",
+   "id": "CCZqQFn7g5A",
+   "source": "TF1 INFO",
+   "title": "Coupe générée par IA : le piège capillaire qui fait craquer les coiffeurs !",
+   "published": "2026-12-17T10:06:44+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "MIxJ1Wly4eo",
    "source": "franceinfo",
-   "title": "Le pourvoi en cassation de Marine Le Pen sera examiné le 4 mars",
-   "published": "2026-12-16T21:55:38+00:00",
+   "title": "L'un des plus importants narcotrafiquants français libéré",
+   "published": "2026-12-17T10:06:25+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "U6m6cQrhm2k",
+   "source": "euronews",
+   "title": "L'Europe fait face à un \"tsunami de cocaïne\", la quantité de drogues non-saisies inquiète",
+   "published": "2026-12-17T09:53:03+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "7sz6c6i2O7k",
+   "source": "franceinfo",
+   "title": "Avengers doomsday : entre excitation et déception",
+   "published": "2026-12-17T09:47:27+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ytK4iUwGoZI",
+   "source": "Le Figaro",
+   "title": "Retraites : quels efforts demander à chaque génération ?",
+   "published": "2026-12-17T09:30:17+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "7m71jtz2iQg",
+   "source": "Brut",
+   "title": "Les mystérieuses fuites des écoutes de Nicolas Sarkozy",
+   "published": "2026-12-17T09:27:15+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "VPetAWkvoeQ",
+   "source": "TV5MONDE Info",
+   "title": "États-Unis : l'armée traque aussi le Père Noël",
+   "published": "2026-12-17T09:01:56+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "vtFS7SPm4Ns",
+   "source": "TF1 INFO",
+   "title": "Sommet du G20 : Recep Tayyip Erdoğan semble somnoler lors d’une séance plénière",
+   "published": "2026-12-17T09:00:05+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "0oEElzB0Trg",
+   "source": "TF1 INFO",
+   "title": "😮 À 98 ans, ce Britannique devient la personne la plus âgée à réussir 25 pompes d'affilée !",
+   "published": "2026-12-17T08:29:13+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "lVQcpRw4Io4",
+   "source": "franceinfo",
+   "title": "L'UEJF colle des affiches sur la façade du siège du RN à Paris",
+   "published": "2026-12-17T08:07:26+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "j5yWECyQEu8",
+   "source": "Le Figaro",
+   "title": "Pourquoi Mélenchon séduit si peu les baby-boomers",
+   "published": "2026-12-17T07:15:21+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "TDnoQDNgiPc",
+   "source": "Le Figaro",
+   "title": "Mort de Jésus : «Les taches de sang présentes sur le linceul de Turin, le suaire d’Oviedo et la",
+   "published": "2026-12-17T06:47:19+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "aq6Lhu63n6M",
+   "source": "TV5MONDE Info",
+   "title": "Guerre au Soudan : les civils frappés par des drones",
+   "published": "2026-12-17T06:00:31+00:00",
+   "story": null,
+   "curated": true
+  },
+  {
+   "id": "WVC7euPeUNU",
+   "source": "franceinfo",
+   "title": "Service PJ : Crans-Montana, un an après, vivre avec",
+   "published": "2026-12-17T05:01:17+00:00",
    "story": null,
    "curated": false
   },
@@ -83,10 +195,10 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-16T22:53:24.414Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "b1zcn-HSrX8",
-   "source": "France Inter",
-   "title": "Qu'est-ce que le tempo parfait selon le compositeur de la musique d'Harry Potter ?",
-   "published": "2026-12-16T21:30:37+00:00",
+   "id": "wlXQ35cn3pQ",
+   "source": "franceinfo",
+   "title": "Bolloré : quatre ans de prison requis",
+   "published": "2026-12-16T21:32:51+00:00",
    "story": null,
    "curated": false
   },
@@ -203,124 +315,12 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-16T22:53:24.414Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "a6nqUBipztc",
-   "source": "France Inter",
-   "title": "Étienne de Crécy est sur la B.O de GTA VI",
+   "id": "_FvFBE6cfQQ",
+   "source": "TV5MONDE Info",
+   "title": "Cyberattaques : le Canada menacé renforce sa défense",
    "published": "2026-12-16T19:00:01+00:00",
    "story": null,
-   "curated": false
-  },
-  {
-   "id": "VNy_opeJk6c",
-   "source": "France 24",
-   "title": "Somalie : des bijoux en or en garantie pour obtenir un prêt bancaire",
-   "published": "2026-12-16T18:55:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "VhTzbd4JKbM",
-   "source": "HugoDécrypte",
-   "title": "À 98 ans, ce Britannique devient la personne la plus âgée au monde de à réaliser 25 pompes d’affilée",
-   "published": "2026-12-16T18:30:11+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "N8ujn0WOvoI",
-   "source": "France Inter",
-   "title": "Allain Bougrain-Dubourg : \"Mes parents avaient la jeunesse avec eux\" quand ils résistaient",
-   "published": "2026-12-16T18:15:29+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "lZuRp9EY6Ys",
-   "source": "franceinfo",
-   "title": "Une voiture recouverte de guirlandes lumineuses arrêtée dans l'Oise",
-   "published": "2026-12-16T18:01:14+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "-_8gyKQbLGw",
-   "source": "AFP",
-   "title": "Un G20 marqué par les divisions sur l'Ukraine",
-   "published": "2026-12-16T18:01:07+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "55461Y13YGk",
-   "source": "France 24",
-   "title": "Malawi : la mine de Kangankunde débute sa production",
-   "published": "2026-12-16T17:46:26+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "kUWh_SoU1Sc",
-   "source": "Le Monde",
-   "title": "En colère, les sénateurs LR quittent la séance de questions au gouvernement",
-   "published": "2026-12-16T17:45:49+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "8y4gIl3lsRY",
-   "source": "Le Parisien",
-   "title": "Paris : comment la ligne 7 bis a changé de visage en 24 heures",
-   "published": "2026-12-16T17:37:08+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "A8-4IrUXOn4",
-   "source": "TF1 INFO",
-   "title": "Alsace : des zones de silence mises en place dans les marchés de Noël",
-   "published": "2026-12-16T17:32:43+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "fm2W_7AboIA",
-   "source": "France 24",
-   "title": "Sénégal : l'ex sélectionneur Pape Thiaw revient sur la finale de la CAN 2025",
-   "published": "2026-12-16T17:26:19+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "bwvxB1ZrJAY",
-   "source": "France 24",
-   "title": "RD Congo : le Rwanda rejette la demande de trêve de Kinshasa dans l'Est",
-   "published": "2026-12-16T17:23:33+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ZpkY4Mhyfn0",
-   "source": "franceinfo",
-   "title": "Les stars d'Emily in Paris entrent au musée Grévin",
-   "published": "2026-12-16T17:20:24+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ZI5D6EamGDw",
-   "source": "France 24",
-   "title": "Ebola en RDC : la mode comme outil de sensibilisation",
-   "published": "2026-12-16T17:19:53+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "qb2yJPRIavQ",
-   "source": "euronews",
-   "title": "Amazonie: les incendies se multiplient au Pará, quasi tous d’origine humaine",
-   "published": "2026-12-16T17:03:41+00:00",
-   "story": null,
-   "curated": false
+   "curated": true
   }
  ]
 }/*FIN*/);
