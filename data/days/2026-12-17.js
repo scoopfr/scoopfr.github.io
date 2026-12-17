@@ -279,6 +279,64 @@ window.SCOOP_DAYS['2026-12-17'] = {
           "name": "franceinfo",
           "url": "https://www.franceinfo.fr/societe/justice/xenia-fedorova-visee-par-une-enquete-pour-non-declaration-d-activites-d-influence-etrangere_8332968.html#xtor=RSS-3-[lestitres]", titre: 'Xenia Fedorova visée par une enquête pour non-déclaration d’activités d’influence étrangère', extrait: 'L\'ancienne chroniqueuse de la chaîne CNews, accusée par le gouvernement de français de relayer la propagande russe, est accusée d\'avoir exercé une activité pour le compte d\'un acteur étranger sans l\'avoir déclarée, apprend franceinfo jeudi.' }
       ]
+    },
+    {
+      "tag": "Europe",
+      "title": "Espagne : le siège de Vox perquisitionné dans une enquête européenne",
+      "sujet": "Une enquête du parquet européen sur un parti d'extrême droite",
+      "text": "Le siège de **Vox**, parti d'extrême droite espagnol, a été perquisitionné jeudi 17 décembre à **Madrid**. Le **parquet européen**, dont le siège est à Luxembourg, enquête sur des soupçons de « fraude au détriment du budget général de l'Union européenne, un détournement de fonds publics et des faits de faux », selon son communiqué relayé par Le Monde et RFI.",
+      "why": "Le **parquet européen** est l'autorité judiciaire de l'Union chargée de poursuivre les atteintes à son budget. Une perquisition est une mesure d'enquête, pas une condamnation : la présomption d'innocence s'applique à Vox.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/17/en-espagne-le-siege-du-parti-d-extreme-droite-vox-perquisitionne-dans-le-cadre-d-une-enquete-sur-un-possible-detournement-de-fonds-de-l-ue_6822522_3210.html", titre: 'Le siège de Vox, parti d’extrême droite espagnol, perquisitionné à Madrid dans le cadre d’une enquête sur un possible détournement de fonds de l’UE', extrait: 'L’enquête porte sur des soupçons de « fraude au détriment du budget général de l’Union européenne, un détournement de fonds publics et des faits de faux », a précisé dans un communiqué le parquet européen.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261217-espagne-le-si%C3%A8ge-du-parti-vox-perquisitionn%C3%A9-dans-une-enqu%C3%AAte-sur-des-soup%C3%A7ons-de-fraude", titre: 'Espagne: le siège du parti Vox perquisitionné dans une enquête sur des soupçons de fraude', extrait: 'En Espagne, une perquisition a été menée jeudi 17 décembre au siège du parti d\'extrême droite Vox à Madrid, dans le cadre d\'une enquête du parquet européen sur des soupçons de détournement de fonds de l\'Union européenne (UE), a annoncé l\'or...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/europe/extreme-droite-des-perquisitions-menees-au-siege-du-parti-vox-a-madrid-20261217_OOKFG5JJNNCR3FBS2AJ555W6M4/", titre: 'Extrême droite : des perquisitions menées au siège du parti Vox à Madrid', extrait: 'Les investigations concernent une enquête sur des soupçons de fraude et de détournement de fonds, a annoncé le Parquet européen ce jeudi 17 décembre.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/espagne-le-siege-de-vox-a-madrid-perquisitionne-dans-une-enquete-sur-des-soupcons-de-fraude-20261217"
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Philippines : le Sénat reconnaît la vice-présidente Sara Duterte coupable",
+      "sujet": "Une destitution qui bouleverse la course à la présidence",
+      "text": "Le **Sénat philippin** a reconnu la vice-présidente **Sara Duterte**, fille de l'ancien président **Rodrigo Duterte**, coupable d'avoir accumulé une fortune inexpliquée, selon The Guardian. Ce vote de destitution met fin à sa candidature à la présidentielle de **2028**. Le New York Times indique qu'elle devrait être écartée de ses fonctions.",
+      "why": "Dans une procédure d'**impeachment**, la Chambre accuse puis le **Sénat** juge, comme dans le système américain. Sara Duterte n'est pas Rodrigo Duterte, jugé par la Cour pénale internationale : il s'agit d'un autre dossier.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid", titre: 'Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid', extrait: 'Thousands of riot police deployed as opposing groups of demonstrators gather for verdict against daughter of Rodrigo Duterte Philippine senators have found vice-president Sara Duterte guilty of accumulating unexplained wealth, in a move tha...' },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html", titre: 'Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote', extrait: 'Ms. Duterte, a scion of a powerful political family, is likely to be ousted after the Philippine Senate convicted her of amassing unexplained wealth.' },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss", titre: 'Philippine Senate votes to impeach VP Sarah Duterte', extrait: 'Fifteen of 20 senators vote to remove Vice President Duterte from office.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Ukraine : Zelensky accuse Trump de « prendre le parti de la Russie »",
+      "sujet": "Une passe d'armes entre Kiev et Washington sur la paix",
+      "text": "Le président ukrainien **Volodymyr Zelensky** a accusé **Donald Trump** de « prendre le parti de la Russie », après des propos du président américain au G20 de Miami selon lesquels l'Ukraine ne voudrait pas d'accord de paix, que Zelensky juge « absurdes » selon la BBC. Il a rencontré jeudi à Bruxelles des dirigeants de l'UE et dit souhaiter la paix en 2027, d'après France 24.",
+      "why": "La **médiation américaine** est au cœur des discussions sur une fin de la guerre. Un journaliste attribue chaque accusation à son auteur : ici, c'est Zelensky qui critique Trump, sans que le fait soit établi par les médias eux-mêmes.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261217-en-direct-la-russie-affirme-avoir-frapp%C3%A9-un-navire-transportant-une-cargaison-militaire-en-mer-noire", titre: 'En direct : Zelensky rencontre les dirigeants de l\'UE après avoir accusé Trump de "prendre le parti de la Russie"', extrait: 'Le président ukrainien Volodmyr Zelensky a déclaré jeudi souhaiter la paix pour 2027, alors qu\'il rencontrait des dirigeants de l\'UE, après avoir accusé le président américain Donald Trump de "prendre le parti de la Russie" dans le cadre de...' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss", titre: 'Trump remark that Ukraine doesn\'t want peace deal \'nonsense\', Zelensky says', extrait: 'The Ukrainian president said Trump\'s remarks at the G20 summit in Miami showed he was "taking Russia\'s side".' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/monde/ukraine/4270586-20261217-direct-guerre-ukraine-ursula-von-der-leyen-espere-treve-noel-debouche-paix-durable?at_medium=display&at_campaign=149", titre: 'EN DIRECT Guerre en Ukraine : Zelensky critique la « médiation » des Etats-Unis, qui « prend le parti de la Russie »...', extrait: 'Suivez avec nous les informations de ce jeudi 17 décembre 2026 sur le conflit russo-ukrainien' }
+      ]
     }
   ],
   "memo": [
@@ -833,7 +891,126 @@ window.SCOOP_DAYS['2026-12-17'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle autorité enquête sur de possibles détournements de fonds de l'UE au siège de Vox ?",
+          "c": [
+            "Le parquet européen",
+            "La Cour des comptes européenne",
+            "Le Parlement européen",
+            "La Cour de justice de l'UE"
+          ],
+          "a": 0,
+          "x": "Le Monde, RFI : c'est le parquet européen qui a mené l'enquête.",
+          "qv": [
+            "Quel organe a annoncé la perquisition au siège de Vox à Madrid ?",
+            "Qui est à l'origine de l'enquête visant le parti espagnol Vox ?",
+            "Quelle institution européenne a lancé les investigations sur Vox ?",
+            "Quelle autorité de l'UE a ordonné la perquisition de jeudi à Madrid ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "La perquisition au siège de Vox a eu lieu à Madrid.",
+          "a": true,
+          "x": "Le Monde, RFI : jeudi 17 décembre à Madrid.",
+          "vv": [
+            {
+              "q": "Le siège de Vox a été perquisitionné à Barcelone.",
+              "a": false,
+              "x": "Il se trouve à Madrid."
+            },
+            {
+              "q": "Le parquet européen a son siège à Luxembourg.",
+              "a": true,
+              "x": "Le Figaro (AFP) le précise."
+            },
+            {
+              "q": "Vox a été condamnée pour fraude.",
+              "a": false,
+              "x": "Il s'agit d'une enquête : la présomption d'innocence s'applique."
+            },
+            {
+              "q": "Vox est un parti d'extrême droite espagnol.",
+              "a": true,
+              "x": "Le Monde, RFI."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "De quoi le Sénat philippin a-t-il reconnu Sara Duterte coupable ?",
+          "c": [
+            "D'avoir accumulé une fortune inexpliquée",
+            "D'avoir organisé un coup d'État",
+            "D'avoir fraudé une élection",
+            "D'avoir menacé un juge"
+          ],
+          "a": 0,
+          "x": "The Guardian : accumulation de richesses inexpliquées.",
+          "qv": [
+            "Quelle accusation a conduit à la destitution de la vice-présidente des Philippines ?",
+            "Pour quel motif Sara Duterte a-t-elle été condamnée par les sénateurs ?",
+            "Que reproche le Sénat philippin à Sara Duterte ?",
+            "Quel grief a été retenu contre la vice-présidente philippine ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle ambition ce vote met-il en péril pour Sara Duterte ?",
+          "c": [
+            "Sa candidature à la présidentielle de 2028",
+            "Sa candidature à la mairie de Manille",
+            "Un poste à l'ONU",
+            "Un mandat de sénatrice"
+          ],
+          "a": 0,
+          "x": "The Guardian : le vote met fin à sa candidature 2028.",
+          "qv": [
+            "Quelle course la destitution de Sara Duterte interrompt-elle ?",
+            "Pour quelle élection Sara Duterte ne pourra-t-elle plus se présenter ?",
+            "Quel projet politique de la vice-présidente est brisé par le verdict ?",
+            "Quelle échéance électorale de 2028 est concernée par le vote du Sénat ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "En quelle année Sara Duterte visait-elle la présidence des Philippines avant sa destitution ?",
+          "a": [
+            "2028"
+          ],
+          "x": "The Guardian : sa candidature à la présidentielle de 2028 est stoppée.",
+          "qv": [
+            "Pour quelle année Sara Duterte préparait-elle sa candidature présidentielle ?",
+            "Quelle année de présidentielle est visée par la candidature interrompue de la vice-présidente philippine ?",
+            "Le verdict du Sénat met fin à sa candidature à l'élection de quelle année ?",
+            "De quelle année date la présidentielle que Sara Duterte ne pourra pas disputer ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe président ukrainien Volodymyr Zelensky a accusé jeudi Donald Trump de « prendre le parti de la Russie », après des propos du président américain au G20 de Miami sur l'absence de volonté de paix de l'Ukraine. Zelensky a rencontré à Bruxelles des dirigeants de l'UE et dit souhaiter la paix en 2027.\n\nÉcrivez un **titre** de 80 signes maximum.",
+          "max": 80,
+          "model": "Zelensky accuse Trump de « prendre le parti de la Russie »",
+          "crit": [
+            "80 signes maximum",
+            "L'accusation est attribuée à Zelensky",
+            "Trump et la Russie sont cités",
+            "Ton factuel, sans prendre parti"
+          ]
+        }
+      ]
     }
+  ],
+  "updates": [
+    { "at": "11:00", "stories": [10, 11, 12] }
   ],
   "shorts": [
     {
