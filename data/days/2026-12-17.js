@@ -395,6 +395,63 @@ window.SCOOP_DAYS['2026-12-17'] = {
           "name": "20 Minutes",
           "url": "https://www.20minutes.fr/societe/4270702-20261217-toulouse-devient-3e-ville-plus-peuplee-france-devant-lyon?at_medium=display&at_campaign=149", titre: 'Toulouse devient la 3e ville la plus peuplée de France, devant Lyon', extrait: 'Portée par une croissance démographique soutenue, la Ville rose dépasse Lyon pour la première fois depuis plus d’un siècle dans le classement des communes les plus peuplées' }
       ]
+    },
+    {
+      "tag": "Médias",
+      "title": "Mort de Serge Moati, journaliste et documentariste, à 80 ans",
+      "sujet": "Disparition d'un observateur de la vie politique française",
+      "text": "Le journaliste et documentariste **Serge Moati** est mort jeudi à **80 ans** des suites d'un **infarctus**, a annoncé sa famille à l'**AFP**. Né à Tunis, écrivain et un temps conseiller de **François Mitterrand**, il était un observateur de longue date de la vie politique française, connu notamment pour son émission de débats **« Ripostes »** sur France 5.",
+      "why": "Une **dépêche d'agence** comme celle de l'**AFP** est reprise par de nombreuses rédactions : c'est pourquoi la même annonce, venue de la famille, se retrouve presque mot pour mot dans plusieurs médias.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/17/le-journaliste-serge-moati-observateur-de-longue-date-de-la-vie-politique-francaise-est-mort_6822586_3382.html", titre: 'Le journaliste Serge Moati, observateur de longue date de la vie politique française, est mort', extrait: 'Sa disparition, survenue jeudi, « des suites d’un infarctus », à Boulogne-Billancourt, a été annoncée par sa famille à l’Agence France-Presse. Il avait 80 ans.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/medias/le-journaliste-et-documentariste-serge-moati-presentateur-de-l-emission-politique-ripostes-est-mort-a-l-age-de-80-ans_8333943.html#xtor=RSS-3-[lestitres]", titre: 'Le journaliste et documentariste Serge Moati, présentateur de l\'émission politique "Ripostes", est mort à l\'âge de 80 ans', extrait: '"La famille de Serge Moati annonce son décès ce matin à l\'hôpital Ambroise-Paré des suites d\'un infarctus", ont déclaré ses proches dans un communiqué transmis à l\'AFP.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/medias/le-journaliste-serge-moati-est-decede-20261217", titre: 'Le journaliste Serge Moati est décédé', extrait: 'Observateur de longue date de la vie politique française, le documentariste s’est éteint jeudi matin à Paris, a annoncé sa famille. Il avait 80 ans.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/arts-stars/medias/4270785-20261217-serge-moati-journaliste-documentariste-proche-mitterrand-decede-80-ans?at_medium=display&at_campaign=149", titre: 'Serge Moati, journaliste, documentariste et proche de Mitterrand, est décédé à 80 ans', extrait: 'Serge Moati était un grand observateur de la vie politique. Il est décédé d’un infarctus, selon sa famille' }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Manifestation du 19 décembre : le parcours République-Nation interdit à Paris",
+      "sujet": "Un dispositif de sécurité massif avant la mobilisation de samedi",
+      "text": "La **préfecture de police de Paris** a interdit le parcours **République-Nation** de la manifestation prévue samedi à l'appel de la **CGT** et d'étudiants, et propose à la place un **rassemblement statique** sur le **cours de Vincennes**. Le ministre de l'Intérieur, **Laurent Nuñez**, évoque des appels « inquiétants » à « tonalité insurrectionnelle » sur les réseaux sociaux et annonce **70 000 policiers et gendarmes** mobilisés dans tout le pays.",
+      "why": "Une **préfecture** peut **interdire** un parcours de manifestation si elle estime que l'ordre public est menacé : elle propose alors souvent une autre forme de rassemblement, ici un **rassemblement statique**.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/17/manifestation-du-19-decembre-a-paris-le-parcours-republique-nation-interdit-la-prefecture-de-police-propose-un-rassemblement-statique_6822543_823449.html", titre: 'Manifestation du 19 décembre : le parcours République-Nation interdit à Paris ; 70 000 policiers et gendarmes mobilisés dans tout le pays', extrait: 'Evoquant des « appels inquiétants », à « tonalité insurrectionnelle », publiés sur les réseaux sociaux, le ministre de l’intérieur, Laurent Nuñez, a fait savoir que les forces de l’ordre seraient « intraitables ».' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/mobilisation-du-19-decembre-le-parcours-republique-nation-interdit-la-prefecture-propose-un-rassemblement-statique-20261217", titre: 'Mobilisation du 19 décembre : le parcours République-Nation interdit, la préfecture propose un rassemblement statique cours de Vincennes', extrait: 'La préfecture de police de Paris a interdit jeudi le trajet République-Nation de la manifestation prévue samedi à l’appel de la CGT et d’étudiants, proposant à la place un rassemblement statique cours de Vincennes.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/societe/4270727-20261217-mobilisation-19-decembre-parcours-interdit-paris-aucune-manifestation-centre-ville-securite-prevue?at_medium=display&at_campaign=149", titre: 'Manifestations du 19 décembre : Policiers, centres-villes, parcours… Le gouvernement met le paquet sur la sécurité', extrait: 'L’Etat prévoit un copieux dispositif de sécurité, notamment à Paris, pour éviter des débordements en ce week-end de manifestations et d’achats de Noël' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Royaume-Uni : Andy Burnham dévoile un plan décennal pour 2036",
+      "sujet": "Un programme de dix ans, du logement social au futur sénat élu",
+      "text": "Cinq mois après son arrivée à Downing Street, le Premier ministre travailliste **Andy Burnham** a présenté jeudi un **plan décennal** pour transformer le Royaume-Uni d'ici **2036** : logement social, transports, eau. Selon Al Jazeera, il prévoit de remplacer la **Chambre des lords** par un **sénat élu** et de transférer du pouvoir de Londres vers les régions. Selon Euronews, il rejette le statu quo post-Brexit et promet de définir, avant les prochaines élections générales, un modèle de **liens plus étroits avec l'UE**.",
+      "why": "La **Chambre des lords** est la chambre haute non élue du Parlement britannique. La remplacer par un **sénat élu** serait un changement institutionnel majeur.",
+      "sources": [
+        {
+          "name": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/politique-avec-son-plan-sur-dix-ans-burnham-trace-une-nouvelle-voie-pour-le-royaume-uni_296175", titre: 'Avec son plan sur dix ans, “Burnham trace une nouvelle voie” pour le Royaume-Uni', extrait: 'Cinq mois après son arrivée à Downing Street, le Premier ministre travailliste a présenté, le jeudi 17 décembre, un plan décennal pour transformer le Royaume-Uni d’ici à 2036. Logement social, transports, eau : Andy Burnham promet de renfor...' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/17/burnham-ouvre-la-porte-a-un-possible-retour-du-royaume-uni-dans-lue-avec-son-plan-decennal", titre: 'Burnham ouvre la porte à un possible retour du Royaume-Uni dans l’UE avec son plan décennal', extrait: 'Le Premier ministre britannique présente un plan sur 10 ans rejetant le statu quo post-Brexit, promettant de définir avant les prochaines élections générales un modèle privilégié pour des liens plus étroits avec l\'Union européenne (UE), tou...' },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss", titre: 'UK’s Burnham announces plan to replace House of Lords with elected senate', extrait: 'Prime Minister Andy Burnham reveals 10-year national plan to shift power from London to regions and communities.' }
+      ]
     }
   ],
   "memo": [
@@ -1169,11 +1226,124 @@ window.SCOOP_DAYS['2026-12-17'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "De quoi Serge Moati est-il mort, selon sa famille ?",
+          "c": [
+            "Un infarctus",
+            "Un accident de la route",
+            "Un cancer",
+            "Une chute"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo, Libération : « des suites d'un infarctus ».",
+          "qv": [
+            "Quelle cause de décès sa famille a-t-elle annoncée pour Serge Moati ?",
+            "Selon ses proches, qu'est-ce qui a provoqué la mort du journaliste Serge Moati ?",
+            "Des suites de quoi Serge Moati est-il décédé ?",
+            "Quelle est la cause de la mort de Serge Moati annoncée à l'AFP ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Serge Moati présentait l'émission de débats « Ripostes ».",
+          "a": true,
+          "x": "franceinfo, Libération : « Ripostes », sur France 5.",
+          "vv": [
+            {
+              "q": "Serge Moati est mort à l'âge de 60 ans.",
+              "a": false,
+              "x": "Il avait 80 ans."
+            },
+            {
+              "q": "Serge Moati a été un temps conseiller de François Mitterrand.",
+              "a": true,
+              "x": "Libération, 20 Minutes : proche de Mitterrand."
+            },
+            {
+              "q": "La mort de Serge Moati a été annoncée par sa famille à l'AFP.",
+              "a": true,
+              "x": "Le Monde, Le Figaro, Ouest-France."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel parcours la préfecture de police a-t-elle interdit pour la manifestation du 19 décembre ?",
+          "c": [
+            "République-Nation",
+            "Bastille-Opéra",
+            "Denfert-Rochereau-Invalides",
+            "Concorde-Madeleine"
+          ],
+          "a": 0,
+          "x": "Le Monde, Le Figaro : le parcours République-Nation est interdit.",
+          "qv": [
+            "Quel trajet de la manifestation de samedi la préfecture de police de Paris a-t-elle refusé ?",
+            "Quel parcours parisien est interdit pour la mobilisation du 19 décembre ?",
+            "Entre quelles places le défilé prévu à Paris est-il interdit ?",
+            "Quel itinéraire proposé par les manifestants a été écarté par la préfecture ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Combien de policiers et de gendarmes sont mobilisés dans tout le pays pour le 19 décembre (en chiffres) ?",
+          "a": [
+            "70 000",
+            "70000"
+          ],
+          "x": "Le Monde : 70 000 policiers et gendarmes mobilisés.",
+          "qv": [
+            "Quel est le nombre de policiers et gendarmes mobilisés dans le pays samedi (en chiffres) ?",
+            "Combien de membres des forces de l'ordre seront déployés en France le 19 décembre ?",
+            "Quel effectif de policiers et gendarmes le ministre de l'Intérieur annonce-t-il ?",
+            "Combien de forces de l'ordre sont mobilisées pour la manifestation de samedi ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Que prévoit Andy Burnham pour la Chambre des lords, selon Al Jazeera ?",
+          "c": [
+            "La remplacer par un sénat élu",
+            "La supprimer sans remplaçant",
+            "Doubler le nombre de ses membres",
+            "La déménager hors de Londres"
+          ],
+          "a": 0,
+          "x": "Al Jazeera : remplacer la Chambre des lords par un sénat élu.",
+          "qv": [
+            "Quelle réforme de la Chambre des lords le Premier ministre britannique annonce-t-il ?",
+            "Par quoi Andy Burnham veut-il remplacer la Chambre des lords ?",
+            "Que devient la Chambre des lords dans le plan décennal de Burnham ?",
+            "Quel changement institutionnel Burnham propose-t-il pour la chambre haute ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLa préfecture de police de Paris a interdit jeudi le parcours République-Nation de la manifestation prévue samedi à l'appel de la CGT et d'étudiants, et propose un rassemblement statique cours de Vincennes. Le ministre de l'Intérieur annonce 70 000 policiers et gendarmes mobilisés dans tout le pays.\n\nRédigez un titre.",
+          "max": 80,
+          "model": "Manifestation du 19 décembre : le parcours République-Nation interdit",
+          "crit": [
+            "80 signes maximum",
+            "La manifestation du 19 décembre est citée",
+            "L'interdiction du parcours ou le dispositif de sécurité est cité",
+            "Ton factuel, sans prendre parti"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
     { "at": "11:00", "stories": [10, 11, 12] },
-    { "at": "14:00", "stories": [13, 14, 15] }
+    { "at": "14:00", "stories": [13, 14, 15] },
+    { "at": "18:00", "stories": [16, 17, 18] }
   ],
   "shorts": [
     {
