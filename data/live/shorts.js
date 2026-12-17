@@ -1,5 +1,5 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-17T17:38:55.361Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-17T21:47:11.566Z' }, /*DATA*/{
  "date": "2026-12-17",
  "videos": [
   {
@@ -11,10 +11,10 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-17T17:38:55.361Z' }, /*DAT
    "curated": true
   },
   {
-   "id": "Dc4rHqsq0PE",
-   "source": "euronews",
-   "title": "États-Unis : le Congrès vote pour passer outre au veto de Trump sur Epstein",
-   "published": "2026-12-17T17:12:09+00:00",
+   "id": "j-V-Yuthkh8",
+   "source": "franceinfo",
+   "title": "Affaire Epstein : le Congrès américain contourne le veto de Donald Trump",
+   "published": "2026-12-17T21:23:22+00:00",
    "story": 2,
    "curated": false
   },
@@ -51,6 +51,182 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-17T17:38:55.361Z' }, /*DAT
    "curated": false
   },
   {
+   "id": "yXcWwjlaaDo",
+   "source": "franceinfo",
+   "title": "Le journaliste et documentariste Serge Moati s'est éteint",
+   "published": "2026-12-17T19:30:36+00:00",
+   "story": 16,
+   "curated": false
+  },
+  {
+   "id": "wg_k39HM_mE",
+   "source": "France Inter",
+   "title": "Quel impact le “coming-out” transphobe de j.K rowling a eu sur les fans d’harry potter ?",
+   "published": "2026-12-17T21:30:36+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "900cL9LFogQ",
+   "source": "franceinfo",
+   "title": "Liban : bras de fer entre l'État et le Hezbollah",
+   "published": "2026-12-17T21:01:02+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "sBr4gCFlHMk",
+   "source": "TF1 INFO",
+   "title": "Shana Mendes, Miss France 2027 : son message à Bruno Mars",
+   "published": "2026-12-17T21:00:29+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "dqwerLXr1Bw",
+   "source": "TF1 INFO",
+   "title": "Alençon : poursuivi par la police, un commando armé provoque un accident grave",
+   "published": "2026-12-17T20:41:50+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "qOce6uwPUoE",
+   "source": "franceinfo",
+   "title": "Refus d'obtempérer à Alençon : sept blessés",
+   "published": "2026-12-17T20:30:53+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "UldR5k2K1e4",
+   "source": "France Inter",
+   "title": "Shoah : \"la portée universelle ne doit s'accompagner d'une déjudaïsation des victimes\"",
+   "published": "2026-12-17T20:30:34+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "-emfeunjL-k",
+   "source": "franceinfo",
+   "title": "ISRAËL : des citoyens arabes pris pour cible",
+   "published": "2026-12-17T20:01:26+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "DPX_WGakY28",
+   "source": "Le Figaro",
+   "title": "Pourquoi Jésus a déconcerté ceux qui attendaient le Messie",
+   "published": "2026-12-17T20:00:32+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "6_Xgzk34Q2w",
+   "source": "TF1 INFO",
+   "title": "Ordures ménagères : les collectes diminuent mais les taxes augmentent !",
+   "published": "2026-12-17T19:53:26+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "BkzcorWO43M",
+   "source": "Brut",
+   "title": "Des députés en viennent aux mains en plein vote sur le Budget au Kosovo.",
+   "published": "2026-12-17T19:46:30+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "bU8-Z2IkDzk",
+   "source": "France Inter",
+   "title": "Super Quinquin, le supermarché participatif",
+   "published": "2026-12-17T19:30:19+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "xJe9Af6uUTo",
+   "source": "franceinfo",
+   "title": "Le revente de données personnelles volées se \"démocratise\"",
+   "published": "2026-12-17T19:02:02+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "t-YJDVCPMvo",
+   "source": "Le Monde",
+   "title": "Pourquoi les produits ultra-transformés sont-ils mauvais pour notre santé ?",
+   "published": "2026-12-17T19:00:35+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "_xYgXuPAFGQ",
+   "source": "France 24",
+   "title": "Tunisie : 16 ans après la Révolution, les problèmes sociaux persistent",
+   "published": "2026-12-17T18:56:23+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "5rQD-yf9LfU",
+   "source": "Le Figaro",
+   "title": "Tableau «Marianne rêve» à l'Assemblée nationale : «Il y a l'appauvrissement formel de la création",
+   "published": "2026-12-17T18:51:21+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "UX29h7rDQBo",
+   "source": "RFI",
+   "title": "Kemi Seba : pots-de-vin présumés ou préparation d’une caution ?",
+   "published": "2026-12-17T18:45:04+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "nOiD1jDRbEA",
+   "source": "Le Parisien",
+   "title": "Une ancienne prison transformée en résidence étudiante",
+   "published": "2026-12-17T18:35:23+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ZmcA6kGsn9U",
+   "source": "Brut",
+   "title": "Voici ce que contient le projet de loi sur l’interdiction des réseaux sociaux aux moins de 15 ans.",
+   "published": "2026-12-17T18:17:08+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "mjQHTgQIYg8",
+   "source": "AFP",
+   "title": "Un \"Super El Niño\" frappe la planète",
+   "published": "2026-12-17T18:02:24+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Fbpb_1zpOLQ",
+   "source": "franceinfo",
+   "title": "Qui veut encore de la Ligue 1 ?",
+   "published": "2026-12-17T18:01:21+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Y0YpoJ2iE5E",
+   "source": "Le Monde",
+   "title": "Pourquoi la présence du RN a suscité l’indignation ?",
+   "published": "2026-12-17T18:00:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
    "id": "S8WeUrX6HL0",
    "source": "franceinfo",
    "title": "Le malaise des élus RN face à la presse",
@@ -75,18 +251,18 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-17T17:38:55.361Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "WuT7FUWqp0U",
-   "source": "TF1 INFO",
-   "title": "Ils ne supportent plus les terrains de padel en face de chez eux !",
-   "published": "2026-12-17T17:22:08+00:00",
+   "id": "C83ja6vlBZ8",
+   "source": "euronews",
+   "title": "Budget de l’UE : pour l’eurodéputé Lukas Mandl, le contenu de l’accord prime sur la rapidité",
+   "published": "2026-12-17T17:23:17+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "wR0J3DgG49s",
-   "source": "France 24",
-   "title": "Série Harry Potter: une première mondiale sans aucun fans ni J.K Rowling",
-   "published": "2026-12-17T17:20:57+00:00",
+   "id": "WuT7FUWqp0U",
+   "source": "TF1 INFO",
+   "title": "Ils ne supportent plus les terrains de padel en face de chez eux !",
+   "published": "2026-12-17T17:22:08+00:00",
    "story": null,
    "curated": false
   },
@@ -143,182 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-17T17:38:55.361Z' }, /*DAT
    "source": "TF1 INFO",
    "title": "Des milliers de foyers privés d'internet à cause d'une énorme bourde sur un chantier de construction",
    "published": "2026-12-17T15:50:47+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "_MPZWo-3ju4",
-   "source": "Le Figaro",
-   "title": "Suaire de Turin : ce qui convainc Jean-Christian Petitfils",
-   "published": "2026-12-17T15:45:30+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "viMpyDk3RUA",
-   "source": "Brut",
-   "title": "Parcoursup ouvre ce jeudi 17 décembre, et voici ce qui change.",
-   "published": "2026-12-17T15:12:36+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "MUBNAsClQYc",
-   "source": "France 24",
-   "title": "RD Congo : les combats dans la Ruzizi perturbent les marchés d’Uvira",
-   "published": "2026-12-17T14:50:59+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Ne_IRPKBXvo",
-   "source": "TF1 INFO",
-   "title": "Des peines plus lourdes pour les mineurs ultra-violents ?",
-   "published": "2026-12-17T14:30:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ebFEVXepzTs",
-   "source": "franceinfo",
-   "title": "Avez-vous déjà vu un sénateur centriste en colère ?",
-   "published": "2026-12-17T14:22:43+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "J6dCTQ037lw",
-   "source": "Le Parisien",
-   "title": "Une influenceuse française soupçonnée de braconnage en Ukraine, une enquête ouverte",
-   "published": "2026-12-17T14:12:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "VkrKbIP5k3c",
-   "source": "TF1 INFO",
-   "title": "Autoroute A9 : 3 m0rts dans une collision provoquée par un véhicule à contresens",
-   "published": "2026-12-17T14:00:13+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "YIZveuTJkHs",
-   "source": "Le Figaro",
-   "title": "Jésus a-t-il existé ? Ce que disent les historiens de l’Antiquité",
-   "published": "2026-12-17T13:45:36+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "n7Xb6lyUELM",
-   "source": "TF1 INFO",
-   "title": "Narcotrafiquant français remis en liberté : la Justice reconnaît un \"dysfonctionnement\"",
-   "published": "2026-12-17T13:24:28+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "lXnk0lRae9c",
-   "source": "France 24",
-   "title": "Mauritanie : la vente de pain se fait rare à Nouakchott",
-   "published": "2026-12-17T13:11:26+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "nSxrA5Z5cTk",
-   "source": "TF1 INFO",
-   "title": "Le Parlement grave dans le marbre l'imprescriptibilité des crimes sexuels sur des mineurs",
-   "published": "2026-12-17T12:32:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "6L1PggKyd7Q",
-   "source": "Le Figaro",
-   "title": "Le Pen ou Mélenchon : que feraient les seniors au second tour ?",
-   "published": "2026-12-17T12:15:02+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Gv2ln6VP80Q",
-   "source": "TF1 INFO",
-   "title": "La police casse leur porte par erreur, ils doivent payer les réparations",
-   "published": "2026-12-17T11:51:57+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "pFDtJbqqB6U",
-   "source": "franceinfo",
-   "title": "E. Macron dénonce ceux qui ont voulu réduire les chambres à gaz à “un point de détail de l’histoire”",
-   "published": "2026-12-17T11:47:28+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "q0K9TvouiAo",
-   "source": "AFP",
-   "title": "Les deux derniers pandas géants quittent la France",
-   "published": "2026-12-17T11:46:30+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "zPhWs581xrg",
-   "source": "franceinfo",
-   "title": "Maman, je suis né dans l'avion",
-   "published": "2026-12-17T11:32:36+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "QpTYrAGqgVQ",
-   "source": "France 24",
-   "title": "JOJ Dakar 2026 : des centaines de collaborateurs du COJOJ réclament leurs salaires",
-   "published": "2026-12-17T11:14:26+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "TJOgGCYIxEw",
-   "source": "TF1 INFO",
-   "title": "😮 À 4 ans, cette fillette vit avec un python de 100 kg et 6 mètres de long !",
-   "published": "2026-12-17T10:45:30+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "_NEe-pigRNY",
-   "source": "France Inter",
-   "title": "OTAN : \"Je n’ai jamais cru à l’automaticité de l’engagement de l’arme nucléaire américaine\"",
-   "published": "2026-12-17T10:28:32+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "CCZqQFn7g5A",
-   "source": "TF1 INFO",
-   "title": "Coupe générée par IA : le piège capillaire qui fait craquer les coiffeurs !",
-   "published": "2026-12-17T10:06:44+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "MIxJ1Wly4eo",
-   "source": "franceinfo",
-   "title": "L'un des plus importants narcotrafiquants français libéré",
-   "published": "2026-12-17T10:06:25+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "U6m6cQrhm2k",
-   "source": "euronews",
-   "title": "L'Europe fait face à un \"tsunami de cocaïne\", la quantité de drogues non-saisies inquiète",
-   "published": "2026-12-17T09:53:03+00:00",
    "story": null,
    "curated": false
   }
