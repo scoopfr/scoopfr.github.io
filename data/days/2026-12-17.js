@@ -1,4 +1,4 @@
-/* Scoop — édition du 2026-12-17 (actualité du mercredi 16 décembre 2026) */
+/* Scoop — édition du 2026-12-17 (mise à jour de secours sans IA) */
 window.SCOOP_DAYS = window.SCOOP_DAYS || {};
 window.SCOOP_DAYS['2026-12-17'] = {
   "date": "2026-12-17",
@@ -83,19 +83,34 @@ window.SCOOP_DAYS['2026-12-17'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/16/hommage-national-a-ginette-kolinka-sa-famille-assistera-a-la-ceremonie-malgre-la-presence-du-rn_6822240_3224.html", titre: 'Hommage national à Ginette Kolinka : sa famille assistera à la cérémonie malgré la présence du RN', extrait: 'Les proches de l’ancienne déportée, qui s’opposaient à la venue du Rassemblement national, avaient envisagé de ne pas assister à la cérémonie, qui sera présidée par Emmanuel Macron jeudi matin, si leur souhait n’était pas respecté.' },
+          "url": "https://www.lemonde.fr/societe/article/2026/12/16/hommage-national-a-ginette-kolinka-sa-famille-assistera-a-la-ceremonie-malgre-la-presence-du-rn_6822240_3224.html",
+          "titre": "Hommage national à Ginette Kolinka : sa famille assistera à la cérémonie malgré la présence du RN",
+          "extrait": "Les proches de l’ancienne déportée, qui s’opposaient à la venue du Rassemblement national, avaient envisagé de ne pas assister à la cérémonie, qui sera présidée par Emmanuel Macron jeudi matin, si leur souhait n’était pas respecté."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261217-hommage-national-%C3%A0-ginette-kolinka-en-france-un-moment-de-recueillement-obscurci-par-le-rn", titre: 'Hommage national à Ginette Kolinka en France: un moment de recueillement obscurci par le RN', extrait: 'Elle était l\'une des dernières rescapées du camp d\'extermination nazi d\'Auschwitz-Birkenau. Ginette Kolinka, décédée le 9 décembre à 101 ans, va recevoir un hommage national de la France ce 17 décembre dans la matinée. Emmanuel Macron prési...' },
+          "url": "https://www.rfi.fr/fr/france/20261217-hommage-national-%C3%A0-ginette-kolinka-en-france-un-moment-de-recueillement-obscurci-par-le-rn",
+          "titre": "Hommage national à Ginette Kolinka en France: un moment de recueillement obscurci par le RN",
+          "extrait": "Elle était l'une des dernières rescapées du camp d'extermination nazi d'Auschwitz-Birkenau. Ginette Kolinka, décédée le 9 décembre à 101 ans, va recevoir un hommage national de la France ce 17 décembre dans la matinée. Emmanuel Macron prési..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/politique/malgre-l-opposition-de-la-famille-pourquoi-le-rn-peut-il-assister-a-l-hommage-national-a-ginette-kolinka-20261216", titre: 'Malgré l’opposition de la famille, pourquoi le RN peut-il assister à l’hommage national à Ginette Kolinka ?', extrait: 'DÉCRYPTAGE - Traditionnellement, le président de la République n’a pas à faire le tri des élus invités et le cadre juridique reste souple, mais les familles jouent un rôle prégnant dans l’organisation des hommages pensés comme ceux de la na...' },
+          "url": "https://www.lefigaro.fr/politique/malgre-l-opposition-de-la-famille-pourquoi-le-rn-peut-il-assister-a-l-hommage-national-a-ginette-kolinka-20261216",
+          "titre": "Malgré l’opposition de la famille, pourquoi le RN peut-il assister à l’hommage national à Ginette Kolinka ?",
+          "extrait": "DÉCRYPTAGE - Traditionnellement, le président de la République n’a pas à faire le tri des élus invités et le cadre juridique reste souple, mais les familles jouent un rôle prégnant dans l’organisation des hommages pensés comme ceux de la na..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/politique/4270419-20261216-hommage-ginette-kolinka-toute-place-pourquoi-rn-maintient-presence-ceremonie?at_medium=display&at_campaign=149", titre: 'Hommage à Ginette Kolinka : « On a toute notre place… » Pourquoi le RN maintient sa présence à la cérémonie', extrait: 'Les proches de Ginette Kolinka, l’une des dernières rescapées du camp d’extermination d’Auschwitz-Birkenau, s’opposent à la présence du RN lors d’une cérémonie d’hommage prévue jeudi' },
+          "url": "https://www.20minutes.fr/politique/4270419-20261216-hommage-ginette-kolinka-toute-place-pourquoi-rn-maintient-presence-ceremonie?at_medium=display&at_campaign=149",
+          "titre": "Hommage à Ginette Kolinka : « On a toute notre place… » Pourquoi le RN maintient sa présence à la cérémonie",
+          "extrait": "Les proches de Ginette Kolinka, l’une des dernières rescapées du camp d’extermination d’Auschwitz-Birkenau, s’opposent à la présence du RN lors d’une cérémonie d’hommage prévue jeudi"
+        },
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/vu-de-l-etranger-hommage-national-a-ginette-kolinka-le-rn-s-obstine-et-cela-tourne-a-l-indignite_295947", titre: 'Hommage national à Ginette Kolinka : le RN s’obstine, et “cela tourne à l’indignité”', extrait: 'Le parti de Marine Le Pen s’entête, malgré les demandes de la famille de la défunte rescapée de la Shoah, à vouloir assister à la cérémonie d’hommage national prévue jeudi 17 décembre aux Invalides. “Ce qui était conçu comme un hommage à un...' }
+          "url": "https://www.courrierinternational.com/article/vu-de-l-etranger-hommage-national-a-ginette-kolinka-le-rn-s-obstine-et-cela-tourne-a-l-indignite_295947",
+          "titre": "Hommage national à Ginette Kolinka : le RN s’obstine, et “cela tourne à l’indignité”",
+          "extrait": "Le parti de Marine Le Pen s’entête, malgré les demandes de la famille de la défunte rescapée de la Shoah, à vouloir assister à la cérémonie d’hommage national prévue jeudi 17 décembre aux Invalides. “Ce qui était conçu comme un hommage à un..."
+        }
       ]
     },
     {
@@ -107,16 +122,28 @@ window.SCOOP_DAYS['2026-12-17'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-de-marine-le-pen-sera-examine-le-4-mars-la-cour-de-cassation-ayant-decide-de-ne-pas-transmettre-de-qpc-au-conseil-constitutionnel_8330304.html#xtor=RSS-3-[lestitres]", titre: 'Affaire des assistants d\'eurodéputés du FN : le pourvoi de Marine Le Pen sera examiné le 4 mars, la Cour de cassation ayant décidé de ne pas transmettre de QPC au Conseil constitutionnel', extrait: 'La plus haute juridiction française a examiné, mercredi, les questions prioritaires de constitutionnalité déposées dans le cadre du recours en cassation de Marine Le Pen, après sa condamnation en appel pour détournement de fonds publics eur...' },
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-de-marine-le-pen-sera-examine-le-4-mars-la-cour-de-cassation-ayant-decide-de-ne-pas-transmettre-de-qpc-au-conseil-constitutionnel_8330304.html#xtor=RSS-3-[lestitres]",
+          "titre": "Affaire des assistants d'eurodéputés du FN : le pourvoi de Marine Le Pen sera examiné le 4 mars, la Cour de cassation ayant décidé de ne pas transmettre de QPC au Conseil constitutionnel",
+          "extrait": "La plus haute juridiction française a examiné, mercredi, les questions prioritaires de constitutionnalité déposées dans le cadre du recours en cassation de Marine Le Pen, après sa condamnation en appel pour détournement de fonds publics eur..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261216-france-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars", titre: 'France: la QPC de Marine Le Pen rejetée, la candidate verra son pourvoi en cassation examiné le 4 mars 2027', extrait: 'La Cour de cassation a refusé, mercredi 16 décembre 2026, de transmettre au Conseil constitutionnel une question prioritaire de constitutionnalité (QPC) que lui avait soumise Marine Le Pen. C\'est un revers pour la candidate d\'extrême droite...' },
+          "url": "https://www.rfi.fr/fr/france/20261216-france-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars",
+          "titre": "France: la QPC de Marine Le Pen rejetée, la candidate verra son pourvoi en cassation examiné le 4 mars 2027",
+          "extrait": "La Cour de cassation a refusé, mercredi 16 décembre 2026, de transmettre au Conseil constitutionnel une question prioritaire de constitutionnalité (QPC) que lui avait soumise Marine Le Pen. C'est un revers pour la candidate d'extrême droite..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/justice/4270472-20261216-marine-pen-encore-revers-judiciaire-candidate-rn-apres-decision-cour-cassation?at_medium=display&at_campaign=149", titre: 'Marine Le Pen : Encore un revers judiciaire pour la candidate RN après la décision de la Cour de cassation', extrait: 'La Cour n’a pas jugé que les questions prioritaires de constitutionnalité (QPC) formulées dans l’affaire des assistants du FN nécessitaient d’être transmises au Conseil constitutionnel. Marine Le Pen sera fixée sur son sort avant la préside...' },
+          "url": "https://www.20minutes.fr/justice/4270472-20261216-marine-pen-encore-revers-judiciaire-candidate-rn-apres-decision-cour-cassation?at_medium=display&at_campaign=149",
+          "titre": "Marine Le Pen : Encore un revers judiciaire pour la candidate RN après la décision de la Cour de cassation",
+          "extrait": "La Cour n’a pas jugé que les questions prioritaires de constitutionnalité (QPC) formulées dans l’affaire des assistants du FN nécessitaient d’être transmises au Conseil constitutionnel. Marine Le Pen sera fixée sur son sort avant la préside..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/la-cour-de-cassation-refuse-de-transmettre-des-qpc-et-maintient-marine-le-pen-sous-pression-judiciaire-20261216", titre: 'La Cour de cassation refuse de transmettre des QPC et maintient Marine Le Pen sous pression judiciaire', extrait: 'DÉCRYPTAGE - En déboutant la leader du Rassemblement national, la Cour fait ressurgir la question de l’exécution provisoire de sa peine d’inéligibilité, à quelques mois du premier tour de l’élection.' }
+          "url": "https://www.lefigaro.fr/actualite-france/la-cour-de-cassation-refuse-de-transmettre-des-qpc-et-maintient-marine-le-pen-sous-pression-judiciaire-20261216",
+          "titre": "La Cour de cassation refuse de transmettre des QPC et maintient Marine Le Pen sous pression judiciaire",
+          "extrait": "DÉCRYPTAGE - En déboutant la leader du Rassemblement national, la Cour fait ressurgir la question de l’exécution provisoire de sa peine d’inéligibilité, à quelques mois du premier tour de l’élection."
+        }
       ]
     },
     {
@@ -128,22 +155,40 @@ window.SCOOP_DAYS['2026-12-17'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html", titre: 'Affaire Epstein : Donald Trump met son veto au dernier moment pour bloquer une loi pour la transparence', extrait: 'Le texte non promulgué était censé donner aux victimes de Jeffrey Epstein, aux magistrats et aux membres du Congrès américain la possibilité de poursuivre le ministère de la justice s’il entravait la publication de tout document, en particu...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html",
+          "titre": "Affaire Epstein : Donald Trump met son veto au dernier moment pour bloquer une loi pour la transparence",
+          "extrait": "Le texte non promulgué était censé donner aux victimes de Jeffrey Epstein, aux magistrats et aux membres du Congrès américain la possibilité de poursuivre le ministère de la justice s’il entravait la publication de tout document, en particu..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/donald-trump-met-son-veto-a-une-loi-contraignant-le-ministere-de-la-justice-a-publier-des-documents-dans-l-affaire-epstein_8332989.html#xtor=RSS-3-[lestitres]", titre: 'Donald Trump met son veto à une loi contraignant le ministère de la Justice à publier des documents dans l\'affaire Epstein', extrait: 'Le président américain en a informé les élus de la Chambre des Représentants par une missive, quelques minutes avant la date butoir de promulgation du texte, à minuit.' },
+          "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/donald-trump-met-son-veto-a-une-loi-contraignant-le-ministere-de-la-justice-a-publier-des-documents-dans-l-affaire-epstein_8332989.html#xtor=RSS-3-[lestitres]",
+          "titre": "Donald Trump met son veto à une loi contraignant le ministère de la Justice à publier des documents dans l'affaire Epstein",
+          "extrait": "Le président américain en a informé les élus de la Chambre des Représentants par une missive, quelques minutes avant la date butoir de promulgation du texte, à minuit."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-trump-met-son-veto-%C3%A0-une-loi-sur-la-transparence-de-documents-li%C3%A9s-%C3%A0-epstein", titre: 'Trump met son veto à une loi sur la transparence de documents liés à Epstein', extrait: 'Le président américain a bloqué mercredi une loi visant à contraindre le ministère américain de la Justice à plus de transparence dans l\'affaire Epstein et à divulguer davantage de documents, une poignée de minutes avant la date butoir de p...' },
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261217-trump-met-son-veto-%C3%A0-une-loi-sur-la-transparence-de-documents-li%C3%A9s-%C3%A0-epstein",
+          "titre": "Trump met son veto à une loi sur la transparence de documents liés à Epstein",
+          "extrait": "Le président américain a bloqué mercredi une loi visant à contraindre le ministère américain de la Justice à plus de transparence dans l'affaire Epstein et à divulguer davantage de documents, une poignée de minutes avant la date butoir de p..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss", titre: 'Trump vetoes Epstein files bill minutes before deadline', extrait: 'The bill would have become a law compelling his administration to release more files connected to the late sex offender.' },
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+          "titre": "Trump vetoes Epstein files bill minutes before deadline",
+          "extrait": "The bill would have become a law compelling his administration to release more files connected to the late sex offender."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss", titre: 'Trump vetoes Epstein Bill minutes before midnight deadline', extrait: 'The bill would have allowed victims of Epstein the right to obtain full records about themselves, including FBI reports.' },
+          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
+          "titre": "Trump vetoes Epstein Bill minutes before midnight deadline",
+          "extrait": "The bill would have allowed victims of Epstein the right to obtain full records about themselves, including FBI reports."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2307990/trump-veto-loi-epstein", titre: 'Trump met son veto à une loi pour la transparence dans l’affaire Epstein', extrait: 'La loi visait à contraindre son administration à divulguer davantage de documents.' }
+          "url": "https://ici.radio-canada.ca/article/info/2307990/trump-veto-loi-epstein",
+          "titre": "Trump met son veto à une loi pour la transparence dans l’affaire Epstein",
+          "extrait": "La loi visait à contraindre son administration à divulguer davantage de documents."
+        }
       ]
     },
     {
@@ -159,16 +204,28 @@ window.SCOOP_DAYS['2026-12-17'] = {
         },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-un-tir-israelien-tue-quatre-casques-bleus-le-petrole-senvole-le-point-sur-la-nuit-f3fe7192-f9cb-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Guerre au Moyen-Orient : un tir israélien tue quatre Casques bleus, le pétrole s’envole… Le point sur la nuit', extrait: 'Quatre Casques bleus népalais tués par un tir israélien « accidentel » en Syrie, deux missiles houthistes interceptés par l’Arabie saoudite, un pétrolier coulé au large de Djibouti… Le point sur la nuit du 16 au 17 décembre 2026.' },
+          "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-un-tir-israelien-tue-quatre-casques-bleus-le-petrole-senvole-le-point-sur-la-nuit-f3fe7192-f9cb-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Guerre au Moyen-Orient : un tir israélien tue quatre Casques bleus, le pétrole s’envole… Le point sur la nuit",
+          "extrait": "Quatre Casques bleus népalais tués par un tir israélien « accidentel » en Syrie, deux missiles houthistes interceptés par l’Arabie saoudite, un pétrolier coulé au large de Djibouti… Le point sur la nuit du 16 au 17 décembre 2026."
+        },
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/onu-la-mort-de-quatre-casques-bleus-dans-un-tir-israelien-en-syrie-embarrasse-le-gouvernement-eisenkot_296079", titre: 'La mort de quatre Casques bleus dans un tir israélien en Syrie embarrasse le gouvernement Eisenkot', extrait: 'L’armée israélienne a reconnu mercredi avoir touché “par erreur” une installation de l’ONU dans le sud du pays, présentant de rares excuses. Cet incident constitue un “premier test” délicat pour le nouveau gouvernement Eisenkot, soucieux de...' },
+          "url": "https://www.courrierinternational.com/article/onu-la-mort-de-quatre-casques-bleus-dans-un-tir-israelien-en-syrie-embarrasse-le-gouvernement-eisenkot_296079",
+          "titre": "La mort de quatre Casques bleus dans un tir israélien en Syrie embarrasse le gouvernement Eisenkot",
+          "extrait": "L’armée israélienne a reconnu mercredi avoir touché “par erreur” une installation de l’ONU dans le sud du pays, présentant de rares excuses. Cet incident constitue un “premier test” délicat pour le nouveau gouvernement Eisenkot, soucieux de..."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/16/syrie-une-frappe-israelienne-tue-deux-casques-bleus-nepalais-et-fait-12-blesses", titre: 'Syrie : une frappe israélienne tue deux casques bleus népalais et fait 12 blessés', extrait: 'L\'attaque intervient sur fond de différend plus large au sujet de la présence militaire d\'Israël dans une zone tampon surveillée par l\'ONU, créée en vertu d\'un accord de 1974 avec la Syrie.' },
+          "url": "https://fr.euronews.com/2026/12/16/syrie-une-frappe-israelienne-tue-deux-casques-bleus-nepalais-et-fait-12-blesses",
+          "titre": "Syrie : une frappe israélienne tue deux casques bleus népalais et fait 12 blessés",
+          "extrait": "L'attaque intervient sur fond de différend plus large au sujet de la présence militaire d'Israël dans une zone tampon surveillée par l'ONU, créée en vertu d'un accord de 1974 avec la Syrie."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2307755/israel-tir-accident-poste-onu-syrie", titre: 'Frappe israélienne en Syrie : quatre Casques bleus tués « par erreur »', extrait: 'L\'armée israélienne affirme que les circonstances de l\'incident feront l\'objet d\'une enquête approfondie.' }
+          "url": "https://ici.radio-canada.ca/article/info/2307755/israel-tir-accident-poste-onu-syrie",
+          "titre": "Frappe israélienne en Syrie : quatre Casques bleus tués « par erreur »",
+          "extrait": "L'armée israélienne affirme que les circonstances de l'incident feront l'objet d'une enquête approfondie."
+        }
       ]
     },
     {
@@ -180,10 +237,16 @@ window.SCOOP_DAYS['2026-12-17'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/17/guerre-en-ukraine-un-sommet-europeen-express-pour-faire-bloc-derriere-volodymyr-zelensky_6822498_3210.html", titre: 'Guerre en Ukraine : un sommet européen express pour faire bloc derrière Volodymyr Zelensky', extrait: 'Au lendemain du G20 de Miami, marqué par la complaisance de Donald Trump envers Moscou, les Vingt-Sept ont réitéré leur soutien à Kiev et ont décidé, mercredi 16 décembre, de permettre à l’Ukraine d’avancer dans les négociations d’adhésion ...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/17/guerre-en-ukraine-un-sommet-europeen-express-pour-faire-bloc-derriere-volodymyr-zelensky_6822498_3210.html",
+          "titre": "Guerre en Ukraine : un sommet européen express pour faire bloc derrière Volodymyr Zelensky",
+          "extrait": "Au lendemain du G20 de Miami, marqué par la complaisance de Donald Trump envers Moscou, les Vingt-Sept ont réitéré leur soutien à Kiev et ont décidé, mercredi 16 décembre, de permettre à l’Ukraine d’avancer dans les négociations d’adhésion ..."
+        },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-volodymyr-zelensky-recadre-donald-trump-les-europeens-affichent-leur-soutien-a-lukraine-le-point-sur-la-nuit-ae9c1936-f9c3-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Guerre en Ukraine : Volodymyr Zelensky recadre Donald Trump, les Européens affichent leur soutien à l’Ukraine… Le point sur la nuit', extrait: 'Volodymyr Zelensky dénonce les propos de Donald Trump, qui l’accuse de ne pas vouloir la paix, tandis que les dirigeants européens réaffirment leur soutien à Kiev. Des incendies ont par ailleurs été signalés à en Russie après une attaque de...' }
+          "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-volodymyr-zelensky-recadre-donald-trump-les-europeens-affichent-leur-soutien-a-lukraine-le-point-sur-la-nuit-ae9c1936-f9c3-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Guerre en Ukraine : Volodymyr Zelensky recadre Donald Trump, les Européens affichent leur soutien à l’Ukraine… Le point sur la nuit",
+          "extrait": "Volodymyr Zelensky dénonce les propos de Donald Trump, qui l’accuse de ne pas vouloir la paix, tandis que les dirigeants européens réaffirment leur soutien à Kiev. Des incendies ont par ailleurs été signalés à en Russie après une attaque de..."
+        }
       ]
     },
     {
@@ -195,13 +258,22 @@ window.SCOOP_DAYS['2026-12-17'] = {
       "sources": [
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261217-je-n-ai-pas-les-mots-en-ukraine-l-%C3%A9motion-des-prisonniers-de-guerre-de-retour-dans-leur-pays", titre: '«Je n’ai pas les mots»: en Ukraine, l\'émotion des prisonniers de guerre de retour dans leur pays', extrait: 'Le plus important échange de prisonniers de guerre entre l\'Ukraine et la Russie depuis le début du conflit s\'est poursuivi mercredi 16 décembre, sous l\'égide des États-Unis. Après la libération de 500 prisonniers de chaque camp la veille, 5...' },
+          "url": "https://www.rfi.fr/fr/europe/20261217-je-n-ai-pas-les-mots-en-ukraine-l-%C3%A9motion-des-prisonniers-de-guerre-de-retour-dans-leur-pays",
+          "titre": "«Je n’ai pas les mots»: en Ukraine, l'émotion des prisonniers de guerre de retour dans leur pays",
+          "extrait": "Le plus important échange de prisonniers de guerre entre l'Ukraine et la Russie depuis le début du conflit s'est poursuivi mercredi 16 décembre, sous l'égide des États-Unis. Après la libération de 500 prisonniers de chaque camp la veille, 5..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss", titre: 'US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap', extrait: 'Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia\'s war.' },
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "titre": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "extrait": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html", titre: 'Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap', extrait: 'The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.' }
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+          "titre": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+          "extrait": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia."
+        }
       ]
     },
     {
@@ -213,16 +285,28 @@ window.SCOOP_DAYS['2026-12-17'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/17/l-economiste-espagnol-pablo-hernandez-de-cos-formellement-nomme-a-la-presidence-de-la-bce_6822284_3234.html", titre: 'L’économiste espagnol Pablo Hernandez de Cos formellement nommé à la présidence de la BCE', extrait: 'L’actuel directeur de la Banque des règlements internationaux, âgé de 55 ans, prendra ses fonctions à la BCE le 8 février 2027, au lendemain du départ de Christine Lagarde.' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/17/l-economiste-espagnol-pablo-hernandez-de-cos-formellement-nomme-a-la-presidence-de-la-bce_6822284_3234.html",
+          "titre": "L’économiste espagnol Pablo Hernandez de Cos formellement nommé à la présidence de la BCE",
+          "extrait": "L’actuel directeur de la Banque des règlements internationaux, âgé de 55 ans, prendra ses fonctions à la BCE le 8 février 2027, au lendemain du départ de Christine Lagarde."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-t%C3%AAte-de-la-bce", titre: 'L\'Espagnol Pablo Hernandez de Cos officiellement nommé à la tête de la BCE', extrait: 'Les dirigeants européens réunis en sommet lundi ont formellement nommé l\'économiste espagnol Pablo Hernandez de Cos à la présidence de la Banque centrale européenne en remplacement de Christine Lagarde. Ils ont aussi approuvé l\'entrée au di...' },
+          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-t%C3%AAte-de-la-bce",
+          "titre": "L'Espagnol Pablo Hernandez de Cos officiellement nommé à la tête de la BCE",
+          "extrait": "Les dirigeants européens réunis en sommet lundi ont formellement nommé l'économiste espagnol Pablo Hernandez de Cos à la présidence de la Banque centrale européenne en remplacement de Christine Lagarde. Ils ont aussi approuvé l'entrée au di..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-pr%C3%A9sidence-de-la-bce", titre: 'L\'Espagnol Pablo Hernandez de Cos officiellement nommé à la présidence de la BCE', extrait: 'Les dirigeants européens ont formellement nommé, mercredi 16 décembre, l\'économiste espagnol Pablo Hernandez de Cos à la présidence de la Banque centrale européenne (BCE), où il remplacera en février 2027 la Française Christine Lagarde, a i...' },
+          "url": "https://www.rfi.fr/fr/europe/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-pr%C3%A9sidence-de-la-bce",
+          "titre": "L'Espagnol Pablo Hernandez de Cos officiellement nommé à la présidence de la BCE",
+          "extrait": "Les dirigeants européens ont formellement nommé, mercredi 16 décembre, l'économiste espagnol Pablo Hernandez de Cos à la présidence de la Banque centrale européenne (BCE), où il remplacera en février 2027 la Française Christine Lagarde, a i..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/monde/4270566-20261217-union-europeenne-officiel-espagnol-pablo-hernandez-cos-va-prendre-tete-bce?at_medium=display&at_campaign=149", titre: 'Union européenne : C’est officiel… L’Espagnol Pablo Hernandez de Cos va prendre la tête de la BCE', extrait: 'L’ancien gouverneur de la Banque d’Espagne prendra ses fonctions à la BCE le 8 février 2027, au lendemain du départ de Christine Lagarde' }
+          "url": "https://www.20minutes.fr/monde/4270566-20261217-union-europeenne-officiel-espagnol-pablo-hernandez-cos-va-prendre-tete-bce?at_medium=display&at_campaign=149",
+          "titre": "Union européenne : C’est officiel… L’Espagnol Pablo Hernandez de Cos va prendre la tête de la BCE",
+          "extrait": "L’ancien gouverneur de la Banque d’Espagne prendra ses fonctions à la BCE le 8 février 2027, au lendemain du départ de Christine Lagarde"
+        }
       ]
     },
     {
@@ -234,13 +318,22 @@ window.SCOOP_DAYS['2026-12-17'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/17/le-president-algerien-relance-la-france-sur-l-indemnisation-des-victimes-des-essais-nucleaires_6822391_3212.html", titre: 'Le président algérien relance la France sur l’indemnisation des victimes des essais nucléaires', extrait: 'La France « doit payer, qu’elle le veuille ou non, et nettoyer » les sites contaminés, a déclaré Abdelmadjid Tebboune, mercredi, alors que le gouvernement français a saisi le Conseil constitutionnel après l’adoption d’une loi sur l’indemnis...' },
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/17/le-president-algerien-relance-la-france-sur-l-indemnisation-des-victimes-des-essais-nucleaires_6822391_3212.html",
+          "titre": "Le président algérien relance la France sur l’indemnisation des victimes des essais nucléaires",
+          "extrait": "La France « doit payer, qu’elle le veuille ou non, et nettoyer » les sites contaminés, a déclaré Abdelmadjid Tebboune, mercredi, alors que le gouvernement français a saisi le Conseil constitutionnel après l’adoption d’une loi sur l’indemnis..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/france/20261217-algerie-essais-nucleaires-abdelmadjid-tebboune-relance-france-indemnisations-decontamination", titre: 'Essais nucléaires en Algérie : Abdelmadjid Tebboune relance la France sur les indemnisations', extrait: 'Le président algérien Abdelmadjid Tebboune a assuré mercredi que "le temps viendra où l\'indemnisation aura lieu", alors que le gouvernement français a saisi le Conseil constitutionnel après l\'adoption d\'une loi facilitant l\'indemnisation de...' },
+          "url": "https://www.france24.com/fr/france/20261217-algerie-essais-nucleaires-abdelmadjid-tebboune-relance-france-indemnisations-decontamination",
+          "titre": "Essais nucléaires en Algérie : Abdelmadjid Tebboune relance la France sur les indemnisations",
+          "extrait": "Le président algérien Abdelmadjid Tebboune a assuré mercredi que \"le temps viendra où l'indemnisation aura lieu\", alors que le gouvernement français a saisi le Conseil constitutionnel après l'adoption d'une loi facilitant l'indemnisation de..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/monde/4270587-20261217-tebboune-exige-france-indemnise-algerie-essais-nucleaires?at_medium=display&at_campaign=149", titre: 'Tebboune exige que la France indemnise l’Algérie pour les essais nucléaires', extrait: 'Entre 1960 et 1966, la France a procédé à 17 essais nucléaires sur plusieurs sites dans le Sahara algérien, entraînant d’importantes retombées radioactives' },
+          "url": "https://www.20minutes.fr/monde/4270587-20261217-tebboune-exige-france-indemnise-algerie-essais-nucleaires?at_medium=display&at_campaign=149",
+          "titre": "Tebboune exige que la France indemnise l’Algérie pour les essais nucléaires",
+          "extrait": "Entre 1960 et 1966, la France a procédé à 17 essais nucléaires sur plusieurs sites dans le Sahara algérien, entraînant d’importantes retombées radioactives"
+        },
         {
           "name": "Le Temps (Suisse)",
           "url": "https://www.letemps.ch/monde/essais-nucleaires-en-algerie-abdelmadjid-tebboune-met-la-pression-sur-la-france-pour-les-indemnisations"
@@ -256,13 +349,22 @@ window.SCOOP_DAYS['2026-12-17'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/16/canada-les-services-de-renseignement-pointent-l-implication-de-l-iran-dans-des-attaques-contre-des-sites-juifs-et-le-consulat-americain-a-toronto_6822283_3210.html", titre: 'Canada : les services de renseignement pointent l’implication de l’Iran dans des attaques contre des sites juifs et le consulat américain à Toronto', extrait: '« Mon message à l’Iran est que le Canada se défendra », a prévenu le premier ministre canadien, Mark Carney.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/16/canada-les-services-de-renseignement-pointent-l-implication-de-l-iran-dans-des-attaques-contre-des-sites-juifs-et-le-consulat-americain-a-toronto_6822283_3210.html",
+          "titre": "Canada : les services de renseignement pointent l’implication de l’Iran dans des attaques contre des sites juifs et le consulat américain à Toronto",
+          "extrait": "« Mon message à l’Iran est que le Canada se défendra », a prévenu le premier ministre canadien, Mark Carney."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-canada-implique-iran-tirs-contre-communaute-juive-un-consulat-americain", titre: 'Le Canada implique l\'Iran dans des tirs contre la communauté juive et un consulat américain', extrait: 'Le Renseignement canadien a affirmé lundi que des fusillades depuis des véhicules, menées cette année contre des commerces juifs, des synagogues et le consulat américain à Toronto, portent la marque de modes d\'action iraniens, et que des pr...' },
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261216-canada-implique-iran-tirs-contre-communaute-juive-un-consulat-americain",
+          "titre": "Le Canada implique l'Iran dans des tirs contre la communauté juive et un consulat américain",
+          "extrait": "Le Renseignement canadien a affirmé lundi que des fusillades depuis des véhicules, menées cette année contre des commerces juifs, des synagogues et le consulat américain à Toronto, portent la marque de modes d'action iraniens, et que des pr..."
+        },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china", titre: 'Canada spy chief says Iran probably behind attacks on synagogues and US consulate', extrait: 'Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia US politics live – latest updates The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consula...' }
+          "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+          "titre": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+          "extrait": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia US politics live – latest updates The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consula..."
+        }
       ]
     },
     {
@@ -274,10 +376,16 @@ window.SCOOP_DAYS['2026-12-17'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/15/xenia-fedorova-visee-par-une-enquete-pour-non-declaration-d-activites-d-influence-etrangere_6821915_823448.html", titre: 'Xenia Fedorova visée par une enquête pour non-déclaration d’activités d’influence étrangère', extrait: 'Le parquet de Paris a ouvert une enquête, mardi 15 décembre, contre l’ancienne chroniqueuse russe des médias du groupe de Vincent Bolloré, qui ne s’était pas inscrite au répertoire de l’influence étrangère, créé en 2024.' },
+          "url": "https://www.lemonde.fr/politique/article/2026/12/15/xenia-fedorova-visee-par-une-enquete-pour-non-declaration-d-activites-d-influence-etrangere_6821915_823448.html",
+          "titre": "Xenia Fedorova visée par une enquête pour non-déclaration d’activités d’influence étrangère",
+          "extrait": "Le parquet de Paris a ouvert une enquête, mardi 15 décembre, contre l’ancienne chroniqueuse russe des médias du groupe de Vincent Bolloré, qui ne s’était pas inscrite au répertoire de l’influence étrangère, créé en 2024."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/societe/justice/xenia-fedorova-visee-par-une-enquete-pour-non-declaration-d-activites-d-influence-etrangere_8332968.html#xtor=RSS-3-[lestitres]", titre: 'Xenia Fedorova visée par une enquête pour non-déclaration d’activités d’influence étrangère', extrait: 'L\'ancienne chroniqueuse de la chaîne CNews, accusée par le gouvernement de français de relayer la propagande russe, est accusée d\'avoir exercé une activité pour le compte d\'un acteur étranger sans l\'avoir déclarée, apprend franceinfo jeudi.' }
+          "url": "https://www.franceinfo.fr/societe/justice/xenia-fedorova-visee-par-une-enquete-pour-non-declaration-d-activites-d-influence-etrangere_8332968.html#xtor=RSS-3-[lestitres]",
+          "titre": "Xenia Fedorova visée par une enquête pour non-déclaration d’activités d’influence étrangère",
+          "extrait": "L'ancienne chroniqueuse de la chaîne CNews, accusée par le gouvernement de français de relayer la propagande russe, est accusée d'avoir exercé une activité pour le compte d'un acteur étranger sans l'avoir déclarée, apprend franceinfo jeudi."
+        }
       ]
     },
     {
@@ -289,13 +397,22 @@ window.SCOOP_DAYS['2026-12-17'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/17/en-espagne-le-siege-du-parti-d-extreme-droite-vox-perquisitionne-dans-le-cadre-d-une-enquete-sur-un-possible-detournement-de-fonds-de-l-ue_6822522_3210.html", titre: 'Le siège de Vox, parti d’extrême droite espagnol, perquisitionné à Madrid dans le cadre d’une enquête sur un possible détournement de fonds de l’UE', extrait: 'L’enquête porte sur des soupçons de « fraude au détriment du budget général de l’Union européenne, un détournement de fonds publics et des faits de faux », a précisé dans un communiqué le parquet européen.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/17/en-espagne-le-siege-du-parti-d-extreme-droite-vox-perquisitionne-dans-le-cadre-d-une-enquete-sur-un-possible-detournement-de-fonds-de-l-ue_6822522_3210.html",
+          "titre": "Le siège de Vox, parti d’extrême droite espagnol, perquisitionné à Madrid dans le cadre d’une enquête sur un possible détournement de fonds de l’UE",
+          "extrait": "L’enquête porte sur des soupçons de « fraude au détriment du budget général de l’Union européenne, un détournement de fonds publics et des faits de faux », a précisé dans un communiqué le parquet européen."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261217-espagne-le-si%C3%A8ge-du-parti-vox-perquisitionn%C3%A9-dans-une-enqu%C3%AAte-sur-des-soup%C3%A7ons-de-fraude", titre: 'Espagne: le siège du parti Vox perquisitionné dans une enquête sur des soupçons de fraude', extrait: 'En Espagne, une perquisition a été menée jeudi 17 décembre au siège du parti d\'extrême droite Vox à Madrid, dans le cadre d\'une enquête du parquet européen sur des soupçons de détournement de fonds de l\'Union européenne (UE), a annoncé l\'or...' },
+          "url": "https://www.rfi.fr/fr/europe/20261217-espagne-le-si%C3%A8ge-du-parti-vox-perquisitionn%C3%A9-dans-une-enqu%C3%AAte-sur-des-soup%C3%A7ons-de-fraude",
+          "titre": "Espagne: le siège du parti Vox perquisitionné dans une enquête sur des soupçons de fraude",
+          "extrait": "En Espagne, une perquisition a été menée jeudi 17 décembre au siège du parti d'extrême droite Vox à Madrid, dans le cadre d'une enquête du parquet européen sur des soupçons de détournement de fonds de l'Union européenne (UE), a annoncé l'or..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/europe/extreme-droite-des-perquisitions-menees-au-siege-du-parti-vox-a-madrid-20261217_OOKFG5JJNNCR3FBS2AJ555W6M4/", titre: 'Extrême droite : des perquisitions menées au siège du parti Vox à Madrid', extrait: 'Les investigations concernent une enquête sur des soupçons de fraude et de détournement de fonds, a annoncé le Parquet européen ce jeudi 17 décembre.' },
+          "url": "https://www.liberation.fr/international/europe/extreme-droite-des-perquisitions-menees-au-siege-du-parti-vox-a-madrid-20261217_OOKFG5JJNNCR3FBS2AJ555W6M4/",
+          "titre": "Extrême droite : des perquisitions menées au siège du parti Vox à Madrid",
+          "extrait": "Les investigations concernent une enquête sur des soupçons de fraude et de détournement de fonds, a annoncé le Parquet européen ce jeudi 17 décembre."
+        },
         {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/international/espagne-le-siege-de-vox-a-madrid-perquisitionne-dans-une-enquete-sur-des-soupcons-de-fraude-20261217"
@@ -311,13 +428,22 @@ window.SCOOP_DAYS['2026-12-17'] = {
       "sources": [
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid", titre: 'Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid', extrait: 'Thousands of riot police deployed as opposing groups of demonstrators gather for verdict against daughter of Rodrigo Duterte Philippine senators have found vice-president Sara Duterte guilty of accumulating unexplained wealth, in a move tha...' },
+          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+          "titre": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+          "extrait": "Thousands of riot police deployed as opposing groups of demonstrators gather for verdict against daughter of Rodrigo Duterte Philippine senators have found vice-president Sara Duterte guilty of accumulating unexplained wealth, in a move tha..."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html", titre: 'Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote', extrait: 'Ms. Duterte, a scion of a powerful political family, is likely to be ousted after the Philippine Senate convicted her of amassing unexplained wealth.' },
+          "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+          "titre": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+          "extrait": "Ms. Duterte, a scion of a powerful political family, is likely to be ousted after the Philippine Senate convicted her of amassing unexplained wealth."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss", titre: 'Philippine Senate votes to impeach VP Sarah Duterte', extrait: 'Fifteen of 20 senators vote to remove Vice President Duterte from office.' }
+          "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
+          "titre": "Philippine Senate votes to impeach VP Sarah Duterte",
+          "extrait": "Fifteen of 20 senators vote to remove Vice President Duterte from office."
+        }
       ]
     },
     {
@@ -329,13 +455,22 @@ window.SCOOP_DAYS['2026-12-17'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261217-en-direct-la-russie-affirme-avoir-frapp%C3%A9-un-navire-transportant-une-cargaison-militaire-en-mer-noire", titre: 'En direct : Zelensky rencontre les dirigeants de l\'UE après avoir accusé Trump de "prendre le parti de la Russie"', extrait: 'Le président ukrainien Volodmyr Zelensky a déclaré jeudi souhaiter la paix pour 2027, alors qu\'il rencontrait des dirigeants de l\'UE, après avoir accusé le président américain Donald Trump de "prendre le parti de la Russie" dans le cadre de...' },
+          "url": "https://www.france24.com/fr/europe/20261217-en-direct-la-russie-affirme-avoir-frapp%C3%A9-un-navire-transportant-une-cargaison-militaire-en-mer-noire",
+          "titre": "En direct : Zelensky rencontre les dirigeants de l'UE après avoir accusé Trump de \"prendre le parti de la Russie\"",
+          "extrait": "Le président ukrainien Volodmyr Zelensky a déclaré jeudi souhaiter la paix pour 2027, alors qu'il rencontrait des dirigeants de l'UE, après avoir accusé le président américain Donald Trump de \"prendre le parti de la Russie\" dans le cadre de..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss", titre: 'Trump remark that Ukraine doesn\'t want peace deal \'nonsense\', Zelensky says', extrait: 'The Ukrainian president said Trump\'s remarks at the G20 summit in Miami showed he was "taking Russia\'s side".' },
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+          "titre": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+          "extrait": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\"."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/monde/ukraine/4270586-20261217-direct-guerre-ukraine-ursula-von-der-leyen-espere-treve-noel-debouche-paix-durable?at_medium=display&at_campaign=149", titre: 'EN DIRECT Guerre en Ukraine : Zelensky critique la « médiation » des Etats-Unis, qui « prend le parti de la Russie »...', extrait: 'Suivez avec nous les informations de ce jeudi 17 décembre 2026 sur le conflit russo-ukrainien' }
+          "url": "https://www.20minutes.fr/monde/ukraine/4270586-20261217-direct-guerre-ukraine-ursula-von-der-leyen-espere-treve-noel-debouche-paix-durable?at_medium=display&at_campaign=149",
+          "titre": "EN DIRECT Guerre en Ukraine : Zelensky critique la « médiation » des Etats-Unis, qui « prend le parti de la Russie »...",
+          "extrait": "Suivez avec nous les informations de ce jeudi 17 décembre 2026 sur le conflit russo-ukrainien"
+        }
       ]
     },
     {
@@ -347,17 +482,26 @@ window.SCOOP_DAYS['2026-12-17'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/politique/modem/assistants-parlementaires-du-modem/francois-bayrou-a-nouveau-relaxe-en-appel-dans-l-affaire-des-assistants-parlementaires-d-eurodeputes-du-modem_8333589.html#xtor=RSS-3-[lestitres]", titre: 'François Bayrou à nouveau relaxé en appel dans l\'affaire des assistants parlementaires d\'eurodéputés du MoDem', extrait: 'L\'ancien Premier ministre avait déjà été relaxé en première instance. Il était accusé d\'avoir fait travailler au bénéfice du parti centriste des assistants parlementaires payés par le Parlement européen.' },
+          "url": "https://www.franceinfo.fr/politique/modem/assistants-parlementaires-du-modem/francois-bayrou-a-nouveau-relaxe-en-appel-dans-l-affaire-des-assistants-parlementaires-d-eurodeputes-du-modem_8333589.html#xtor=RSS-3-[lestitres]",
+          "titre": "François Bayrou à nouveau relaxé en appel dans l'affaire des assistants parlementaires d'eurodéputés du MoDem",
+          "extrait": "L'ancien Premier ministre avait déjà été relaxé en première instance. Il était accusé d'avoir fait travailler au bénéfice du parti centriste des assistants parlementaires payés par le Parlement européen."
+        },
         {
           "name": "France 24",
           "url": "https://www.france24.com/fr/france/20261217-affaire-des-assistants-d-eurod%C3%A9put%C3%A9s-modem-fran%C3%A7ois-bayrou-%C3%A0-nouveau-relax%C3%A9-en-appel"
         },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/assistants-d-eurodeputes-du-modem-francois-bayrou-a-nouveau-relaxe-en-appel-20261217", titre: 'Assistants d\'eurodéputés du MoDem : François Bayrou à nouveau relaxé en appel', extrait: 'Le leader centriste avait été relaxé en première instance. L’affaire lui avait valu de quitter précipitamment son poste de ministre de la Justice, un mois et quatre jours après sa nomination.' },
+          "url": "https://www.lefigaro.fr/actualite-france/assistants-d-eurodeputes-du-modem-francois-bayrou-a-nouveau-relaxe-en-appel-20261217",
+          "titre": "Assistants d'eurodéputés du MoDem : François Bayrou à nouveau relaxé en appel",
+          "extrait": "Le leader centriste avait été relaxé en première instance. L’affaire lui avait valu de quitter précipitamment son poste de ministre de la Justice, un mois et quatre jours après sa nomination."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/politique/4270713-20261217-assistants-eurodeputes-modem-bayrou-nouveau-relaxe-appel?at_medium=display&at_campaign=149", titre: 'Assistants d’eurodéputés MoDem : Bayrou à nouveau relaxé en appel', extrait: 'La cour d’appel de Paris a de nouveau relaxé l’ancien Premier ministre ce jeudi dans le dossier des assistants parlementaires européens du MoDem' }
+          "url": "https://www.20minutes.fr/politique/4270713-20261217-assistants-eurodeputes-modem-bayrou-nouveau-relaxe-appel?at_medium=display&at_campaign=149",
+          "titre": "Assistants d’eurodéputés MoDem : Bayrou à nouveau relaxé en appel",
+          "extrait": "La cour d’appel de Paris a de nouveau relaxé l’ancien Premier ministre ce jeudi dans le dossier des assistants parlementaires européens du MoDem"
+        }
       ]
     },
     {
@@ -369,13 +513,22 @@ window.SCOOP_DAYS['2026-12-17'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html", titre: 'TikTok : la Commission européenne inflige une amende record de 1,91 milliard d’euros pour sa « conception addictive »', extrait: 'Dans une sanction publiée jeudi, l’exécutif communautaire reproche au réseau social chinois sa « conception addictive » et l’impact néfaste de celle-ci sur « le bien-être physique et mental des utilisateurs, en particulier des mineurs et de...' },
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html",
+          "titre": "TikTok : la Commission européenne inflige une amende record de 1,91 milliard d’euros pour sa « conception addictive »",
+          "extrait": "Dans une sanction publiée jeudi, l’exécutif communautaire reproche au réseau social chinois sa « conception addictive » et l’impact néfaste de celle-ci sur « le bien-être physique et mental des utilisateurs, en particulier des mineurs et de..."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/17/lue-inflige-191-milliard-damende-a-tiktok-et-impose-une-refonte-de-ses-fonctions-addictive", titre: 'L’UE inflige 1,91 milliard € d’amende à TikTok et impose une refonte de ses fonctions addictives', extrait: 'Cette amende historique est la plus élevée jamais infligée à une entreprise technologique au titre des règles numériques de l\'UE et adresse un avertissement aux géants du numérique sur l\'impact nuisible de leurs plateformes.' },
+          "url": "https://fr.euronews.com/2026/12/17/lue-inflige-191-milliard-damende-a-tiktok-et-impose-une-refonte-de-ses-fonctions-addictive",
+          "titre": "L’UE inflige 1,91 milliard € d’amende à TikTok et impose une refonte de ses fonctions addictives",
+          "extrait": "Cette amende historique est la plus élevée jamais infligée à une entreprise technologique au titre des règles numériques de l'UE et adresse un avertissement aux géants du numérique sur l'impact nuisible de leurs plateformes."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss", titre: 'TikTok fined €1.9bn and told to stop \'addictive features\'', extrait: 'The social media platform said it strongly disagreed with the decision and would be appealing.' }
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+          "titre": "TikTok fined €1.9bn and told to stop 'addictive features'",
+          "extrait": "The social media platform said it strongly disagreed with the decision and would be appealing."
+        }
       ]
     },
     {
@@ -387,13 +540,22 @@ window.SCOOP_DAYS['2026-12-17'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/france/toulouse-depasse-lyon-et-devient-officiellement-la-troisieme-ville-de-france-selon-l-insee_8333484.html#xtor=RSS-3-[lestitres]", titre: 'Toulouse dépasse Lyon et devient officiellement la troisième ville de France, selon l\'Insee', extrait: 'Paris reste de son côté largement en tête, avec quelque 2,1 millions d\'habitants recensés au 1er janvier 2025. Marseille est deuxième avec 891 000 habitants.' },
+          "url": "https://www.franceinfo.fr/france/toulouse-depasse-lyon-et-devient-officiellement-la-troisieme-ville-de-france-selon-l-insee_8333484.html#xtor=RSS-3-[lestitres]",
+          "titre": "Toulouse dépasse Lyon et devient officiellement la troisième ville de France, selon l'Insee",
+          "extrait": "Paris reste de son côté largement en tête, avec quelque 2,1 millions d'habitants recensés au 1er janvier 2025. Marseille est deuxième avec 891 000 habitants."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/toulouse-depasse-lyon-et-devient-la-troisieme-ville-la-plus-peuplee-de-france-20261217", titre: 'Toulouse devient la troisième ville la plus peuplée de France, devant Lyon', extrait: 'Selon les dernières données de l’Insee, publiées jeudi, la Ville rose compte désormais près de 5 000 habitants de plus que Lyon. À l’échelle des agglomérations, la métropole lyonnaise conserve toutefois une nette avance.' },
+          "url": "https://www.lefigaro.fr/actualite-france/toulouse-depasse-lyon-et-devient-la-troisieme-ville-la-plus-peuplee-de-france-20261217",
+          "titre": "Toulouse devient la troisième ville la plus peuplée de France, devant Lyon",
+          "extrait": "Selon les dernières données de l’Insee, publiées jeudi, la Ville rose compte désormais près de 5 000 habitants de plus que Lyon. À l’échelle des agglomérations, la métropole lyonnaise conserve toutefois une nette avance."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/societe/4270702-20261217-toulouse-devient-3e-ville-plus-peuplee-france-devant-lyon?at_medium=display&at_campaign=149", titre: 'Toulouse devient la 3e ville la plus peuplée de France, devant Lyon', extrait: 'Portée par une croissance démographique soutenue, la Ville rose dépasse Lyon pour la première fois depuis plus d’un siècle dans le classement des communes les plus peuplées' }
+          "url": "https://www.20minutes.fr/societe/4270702-20261217-toulouse-devient-3e-ville-plus-peuplee-france-devant-lyon?at_medium=display&at_campaign=149",
+          "titre": "Toulouse devient la 3e ville la plus peuplée de France, devant Lyon",
+          "extrait": "Portée par une croissance démographique soutenue, la Ville rose dépasse Lyon pour la première fois depuis plus d’un siècle dans le classement des communes les plus peuplées"
+        }
       ]
     },
     {
@@ -405,16 +567,28 @@ window.SCOOP_DAYS['2026-12-17'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/17/le-journaliste-serge-moati-observateur-de-longue-date-de-la-vie-politique-francaise-est-mort_6822586_3382.html", titre: 'Le journaliste Serge Moati, observateur de longue date de la vie politique française, est mort', extrait: 'Sa disparition, survenue jeudi, « des suites d’un infarctus », à Boulogne-Billancourt, a été annoncée par sa famille à l’Agence France-Presse. Il avait 80 ans.' },
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/17/le-journaliste-serge-moati-observateur-de-longue-date-de-la-vie-politique-francaise-est-mort_6822586_3382.html",
+          "titre": "Le journaliste Serge Moati, observateur de longue date de la vie politique française, est mort",
+          "extrait": "Sa disparition, survenue jeudi, « des suites d’un infarctus », à Boulogne-Billancourt, a été annoncée par sa famille à l’Agence France-Presse. Il avait 80 ans."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/economie/medias/le-journaliste-et-documentariste-serge-moati-presentateur-de-l-emission-politique-ripostes-est-mort-a-l-age-de-80-ans_8333943.html#xtor=RSS-3-[lestitres]", titre: 'Le journaliste et documentariste Serge Moati, présentateur de l\'émission politique "Ripostes", est mort à l\'âge de 80 ans', extrait: '"La famille de Serge Moati annonce son décès ce matin à l\'hôpital Ambroise-Paré des suites d\'un infarctus", ont déclaré ses proches dans un communiqué transmis à l\'AFP.' },
+          "url": "https://www.franceinfo.fr/economie/medias/le-journaliste-et-documentariste-serge-moati-presentateur-de-l-emission-politique-ripostes-est-mort-a-l-age-de-80-ans_8333943.html#xtor=RSS-3-[lestitres]",
+          "titre": "Le journaliste et documentariste Serge Moati, présentateur de l'émission politique \"Ripostes\", est mort à l'âge de 80 ans",
+          "extrait": "\"La famille de Serge Moati annonce son décès ce matin à l'hôpital Ambroise-Paré des suites d'un infarctus\", ont déclaré ses proches dans un communiqué transmis à l'AFP."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/medias/le-journaliste-serge-moati-est-decede-20261217", titre: 'Le journaliste Serge Moati est décédé', extrait: 'Observateur de longue date de la vie politique française, le documentariste s’est éteint jeudi matin à Paris, a annoncé sa famille. Il avait 80 ans.' },
+          "url": "https://www.lefigaro.fr/medias/le-journaliste-serge-moati-est-decede-20261217",
+          "titre": "Le journaliste Serge Moati est décédé",
+          "extrait": "Observateur de longue date de la vie politique française, le documentariste s’est éteint jeudi matin à Paris, a annoncé sa famille. Il avait 80 ans."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/arts-stars/medias/4270785-20261217-serge-moati-journaliste-documentariste-proche-mitterrand-decede-80-ans?at_medium=display&at_campaign=149", titre: 'Serge Moati, journaliste, documentariste et proche de Mitterrand, est décédé à 80 ans', extrait: 'Serge Moati était un grand observateur de la vie politique. Il est décédé d’un infarctus, selon sa famille' }
+          "url": "https://www.20minutes.fr/arts-stars/medias/4270785-20261217-serge-moati-journaliste-documentariste-proche-mitterrand-decede-80-ans?at_medium=display&at_campaign=149",
+          "titre": "Serge Moati, journaliste, documentariste et proche de Mitterrand, est décédé à 80 ans",
+          "extrait": "Serge Moati était un grand observateur de la vie politique. Il est décédé d’un infarctus, selon sa famille"
+        }
       ]
     },
     {
@@ -426,13 +600,22 @@ window.SCOOP_DAYS['2026-12-17'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/17/manifestation-du-19-decembre-a-paris-le-parcours-republique-nation-interdit-la-prefecture-de-police-propose-un-rassemblement-statique_6822543_823449.html", titre: 'Manifestation du 19 décembre : le parcours République-Nation interdit à Paris ; 70 000 policiers et gendarmes mobilisés dans tout le pays', extrait: 'Evoquant des « appels inquiétants », à « tonalité insurrectionnelle », publiés sur les réseaux sociaux, le ministre de l’intérieur, Laurent Nuñez, a fait savoir que les forces de l’ordre seraient « intraitables ».' },
+          "url": "https://www.lemonde.fr/politique/article/2026/12/17/manifestation-du-19-decembre-a-paris-le-parcours-republique-nation-interdit-la-prefecture-de-police-propose-un-rassemblement-statique_6822543_823449.html",
+          "titre": "Manifestation du 19 décembre : le parcours République-Nation interdit à Paris ; 70 000 policiers et gendarmes mobilisés dans tout le pays",
+          "extrait": "Evoquant des « appels inquiétants », à « tonalité insurrectionnelle », publiés sur les réseaux sociaux, le ministre de l’intérieur, Laurent Nuñez, a fait savoir que les forces de l’ordre seraient « intraitables »."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/mobilisation-du-19-decembre-le-parcours-republique-nation-interdit-la-prefecture-propose-un-rassemblement-statique-20261217", titre: 'Mobilisation du 19 décembre : le parcours République-Nation interdit, la préfecture propose un rassemblement statique cours de Vincennes', extrait: 'La préfecture de police de Paris a interdit jeudi le trajet République-Nation de la manifestation prévue samedi à l’appel de la CGT et d’étudiants, proposant à la place un rassemblement statique cours de Vincennes.' },
+          "url": "https://www.lefigaro.fr/actualite-france/mobilisation-du-19-decembre-le-parcours-republique-nation-interdit-la-prefecture-propose-un-rassemblement-statique-20261217",
+          "titre": "Mobilisation du 19 décembre : le parcours République-Nation interdit, la préfecture propose un rassemblement statique cours de Vincennes",
+          "extrait": "La préfecture de police de Paris a interdit jeudi le trajet République-Nation de la manifestation prévue samedi à l’appel de la CGT et d’étudiants, proposant à la place un rassemblement statique cours de Vincennes."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/societe/4270727-20261217-mobilisation-19-decembre-parcours-interdit-paris-aucune-manifestation-centre-ville-securite-prevue?at_medium=display&at_campaign=149", titre: 'Manifestations du 19 décembre : Policiers, centres-villes, parcours… Le gouvernement met le paquet sur la sécurité', extrait: 'L’Etat prévoit un copieux dispositif de sécurité, notamment à Paris, pour éviter des débordements en ce week-end de manifestations et d’achats de Noël' }
+          "url": "https://www.20minutes.fr/societe/4270727-20261217-mobilisation-19-decembre-parcours-interdit-paris-aucune-manifestation-centre-ville-securite-prevue?at_medium=display&at_campaign=149",
+          "titre": "Manifestations du 19 décembre : Policiers, centres-villes, parcours… Le gouvernement met le paquet sur la sécurité",
+          "extrait": "L’Etat prévoit un copieux dispositif de sécurité, notamment à Paris, pour éviter des débordements en ce week-end de manifestations et d’achats de Noël"
+        }
       ]
     },
     {
@@ -444,13 +627,42 @@ window.SCOOP_DAYS['2026-12-17'] = {
       "sources": [
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/politique-avec-son-plan-sur-dix-ans-burnham-trace-une-nouvelle-voie-pour-le-royaume-uni_296175", titre: 'Avec son plan sur dix ans, “Burnham trace une nouvelle voie” pour le Royaume-Uni', extrait: 'Cinq mois après son arrivée à Downing Street, le Premier ministre travailliste a présenté, le jeudi 17 décembre, un plan décennal pour transformer le Royaume-Uni d’ici à 2036. Logement social, transports, eau : Andy Burnham promet de renfor...' },
+          "url": "https://www.courrierinternational.com/article/politique-avec-son-plan-sur-dix-ans-burnham-trace-une-nouvelle-voie-pour-le-royaume-uni_296175",
+          "titre": "Avec son plan sur dix ans, “Burnham trace une nouvelle voie” pour le Royaume-Uni",
+          "extrait": "Cinq mois après son arrivée à Downing Street, le Premier ministre travailliste a présenté, le jeudi 17 décembre, un plan décennal pour transformer le Royaume-Uni d’ici à 2036. Logement social, transports, eau : Andy Burnham promet de renfor..."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/17/burnham-ouvre-la-porte-a-un-possible-retour-du-royaume-uni-dans-lue-avec-son-plan-decennal", titre: 'Burnham ouvre la porte à un possible retour du Royaume-Uni dans l’UE avec son plan décennal', extrait: 'Le Premier ministre britannique présente un plan sur 10 ans rejetant le statu quo post-Brexit, promettant de définir avant les prochaines élections générales un modèle privilégié pour des liens plus étroits avec l\'Union européenne (UE), tou...' },
+          "url": "https://fr.euronews.com/2026/12/17/burnham-ouvre-la-porte-a-un-possible-retour-du-royaume-uni-dans-lue-avec-son-plan-decennal",
+          "titre": "Burnham ouvre la porte à un possible retour du Royaume-Uni dans l’UE avec son plan décennal",
+          "extrait": "Le Premier ministre britannique présente un plan sur 10 ans rejetant le statu quo post-Brexit, promettant de définir avant les prochaines élections générales un modèle privilégié pour des liens plus étroits avec l'Union européenne (UE), tou..."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss", titre: 'UK’s Burnham announces plan to replace House of Lords with elected senate', extrait: 'Prime Minister Andy Burnham reveals 10-year national plan to shift power from London to regions and communities.' }
+          "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate?traffic_source=rss",
+          "titre": "UK’s Burnham announces plan to replace House of Lords with elected senate",
+          "extrait": "Prime Minister Andy Burnham reveals 10-year national plan to shift power from London to regions and communities."
+        }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Le Conseil constitutionnel valide la loi pour une présomption de légitime défense pour les forces de l’ordre, avec des réserves minimes",
+      "text": "Le Monde : « Députés et sénateurs de gauche avaient saisi les sages de la rue Montpensier après l’adoption le 20 novembre du texte porté par un député Les Républicains et soutenu par le gouvernement. Jeudi, le Conseil constitutionnel leur a donné tort. » Libération : « Dans une décision publiée ce jeudi 17 décembre, les «sages» ont estimé que ce texte, dépeint comme un «permis de tuer» par la gauche, était conforme à la Constitution, tout en l’assortissant de deux légères précisions «d’interprétation». » Information également rapportée par La Croix, Mediapart.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/17/le-conseil-constitutionnel-valide-la-loi-pour-une-presomption-de-legitime-defense-pour-les-forces-de-l-ordre-avec-des-reserves-minimes_6822611_3224.html", titre: 'Le Conseil constitutionnel valide la loi pour une présomption de légitime défense pour les forces de l’ordre, avec des réserves minimes', extrait: 'Députés et sénateurs de gauche avaient saisi les sages de la rue Montpensier après l’adoption le 20 novembre du texte porté par un député Les Républicains et soutenu par le gouvernement. Jeudi, le Conseil constitutionnel leur a donné tort.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/police-justice/presomption-dusage-legal-des-armes-pour-les-forces-de-lordre-le-conseil-constitutionnel-valide-le-texte-avec-deux-petites-reserves-20261217_MACRAVEXZRELFCQJBTQBGJLFCU/", titre: 'Présomption d’usage légal des armes pour les forces de l’ordre : le Conseil constitutionnel valide le texte avec deux petites réserves', extrait: 'Dans une décision publiée ce jeudi 17 décembre, les «sages» ont estimé que ce texte, dépeint comme un «permis de tuer» par la gauche, était conforme à la Constitution, tout en l’assortissant de deux légères précisions «d’interprétation».' },
+        {
+          "name": "La Croix",
+          "url": "https://www.la-croix.com/societe/police-feu-vert-du-conseil-constitutionnel-a-la-loi-sur-la-presomption-de-legitime-defense-20261217", titre: 'Police : feu vert du Conseil constitutionnel à la loi sur la présomption de légitime défense', extrait: 'Le Conseil constitutionnel a validé, jeudi 17 décembre, la loi instaurant une présomption de légalité pour les policiers et gendarmes faisant usage de leurs armes. Le texte poursuit un « objectif d’intérêt général » en sécurisant « juridiqu...' },
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/france/171226/le-conseil-constitutionnel-valide-la-loi-permis-de-tuer-en-faisant-mine-de-l-encadrer", titre: 'Le Conseil constitutionnel valide la loi «permis de tuer» en faisant mine de l’encadrer', extrait: 'Saisi par la gauche, le Conseil constitutionnel a jugé, jeudi 17 décembre, que la présomption d’usage légal des armes accordée aux forces de l’ordre répondait à «un objectif d’intérêt général». Il assortit toutefois sa décision d’une réserv...' }
       ]
     }
   ],
@@ -1149,9 +1361,17 @@ window.SCOOP_DAYS['2026-12-17'] = {
         {
           "t": "input",
           "q": "Combien de milliards d'euros l'amende record infligée à TikTok représente-t-elle (réponse avec deux décimales) ?",
-          "a": ["1,91","1.91"],
+          "a": [
+            "1,91",
+            "1.91"
+          ],
           "x": "Le Monde, Euronews, BBC : 1,91 milliard d'euros.",
-          "qv": ["Quel montant, en milliards d'euros, l'UE réclame-t-elle à TikTok ?","À combien de milliards d'euros se chiffre la sanction contre TikTok ?","Quelle somme en milliards la Commission européenne a-t-elle fixée pour TikTok ?","Combien de milliards TikTok doit-elle payer, selon la décision de jeudi ?"]
+          "qv": [
+            "Quel montant, en milliards d'euros, l'UE réclame-t-elle à TikTok ?",
+            "À combien de milliards d'euros se chiffre la sanction contre TikTok ?",
+            "Quelle somme en milliards la Commission européenne a-t-elle fixée pour TikTok ?",
+            "Combien de milliards TikTok doit-elle payer, selon la décision de jeudi ?"
+          ]
         },
         {
           "t": "qcm",
@@ -1338,12 +1558,85 @@ window.SCOOP_DAYS['2026-12-17'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 20 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Monde : « Le _____ constitutionnel valide la loi pour une présomption de légitime défense pour les forces de l’ordre, avec des réserves minimes »",
+          "a": [
+            "Conseil"
+          ],
+          "x": "Titre exact : « Le Conseil constitutionnel valide la loi pour une présomption de légitime défense pour les forces de l’ordre, avec des réserves minimes »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Le Conseil constitutionnel valide la loi pour une présomption de légitime défense pour les forces de l’ordre, avec des réserves minimes » ?",
+          "c": [
+            "Le Monde",
+            "RFI",
+            "The New York Times",
+            "BBC News"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Monde."
+        },
+        {
+          "t": "vf",
+          "q": "Le Monde a publié ce titre : « Le Conseil constitutionnel valide la loi pour une présomption de légitime défense pour les forces de l’ordre, avec des réserves minimes »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Le Conseil constitutionnel valide la loi pour une présomption de légitime défense pour les forces de l’ordre, avec des réserves minimes\n\nLe Monde : « Députés et sénateurs de gauche avaient saisi les sages de la rue Montpensier après l’adoption le 20 novembre du texte porté par un député Les Républicains et soutenu par le gouvernement. Jeudi, le Conseil constitutionnel leur a donné tort. » Libération : « Dans une décision publiée ce jeudi 17 décembre, les «sages» ont estimé que ce texte, dépeint comme un «permis de tuer» par la gauche, était conforme à la Constitution, tout en l’assortissant de deux légères précisions «d’interprétation». » Information également rapportée par La Croix, Mediapart.",
+          "model": "**Chapô publié par Le Monde :** Députés et sénateurs de gauche avaient saisi les sages de la rue Montpensier après l’adoption le 20 novembre du texte porté par un député Les Républicains et soutenu par le gouvernement. Jeudi, le Conseil constitutionnel leur a donné tort.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
-    { "at": "11:00", "stories": [10, 11, 12] },
-    { "at": "14:00", "stories": [13, 14, 15] },
-    { "at": "18:00", "stories": [16, 17, 18] }
+    {
+      "at": "11:00",
+      "stories": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "at": "20:00",
+      "stories": [
+        19
+      ]
+    }
   ],
   "shorts": [
     {
