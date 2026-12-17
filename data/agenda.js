@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2026-12-16T09:40:00+01:00",
-  "from": "2026-12-16",
-  "to": "2026-12-23",
+  "updated": "2026-12-17T09:00:00+01:00",
+  "from": "2026-12-17",
+  "to": "2026-12-24",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -25,7 +25,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "bdx-2026-marche-noel",
         "date": "2026-11-30",
-        "fin": "2026-12-23",
+        "fin": "2026-12-24",
         "heure": "11:00",
         "titre": "Marché de Noël",
         "lieu": "Place des Quinconces (tous les jours, 11 h - 21 h, jusqu'au 27 décembre)",
@@ -94,9 +94,46 @@ window.SCOOP_AGENDA = {
             "url": "https://oazis.app/en/event/rassemblement-samedi-19-decembre-2026-a-bordeaux-gilets-bordeaux-2026-12-19"
           }
         ]
+      },
+      {
+        "id": "bdx-2026-12-20-tbm-gratuit",
+        "date": "2026-12-20",
+        "titre": "Transports en commun TBM gratuits pour le dernier dimanche avant Noël",
+        "lieu": "Réseau TBM de Bordeaux Métropole (bus, tram, Bato, Flex')",
+        "type": "autre",
+        "note": "Gratuité les dimanches 13 et 20 décembre, vélos exclus.",
+        "sources": [
+          {
+            "name": "Économie Matin",
+            "url": "https://www.economiematin.fr/bordeaux-tbm-transports-gratuits-13-20-decembre-2026"
+          },
+          {
+            "name": "Le Bonbon Bordeaux",
+            "url": "https://lebonbon.fr/bordeaux/news/bordeaux-transports-commun-deviennent-gratuits-decembre-favoriser-acces-centre-ville-noel/"
+          }
+        ]
       }
     ],
     "Paris": [
+      {
+        "id": "par-2026-12-13-greve-ligne-l",
+        "date": "2026-12-13",
+        "fin": "2026-12-18",
+        "titre": "Grève sur la ligne L du Transilien (Saint-Lazare)",
+        "lieu": "Ligne L (gare Saint-Lazare et ouest de l'Île-de-France)",
+        "type": "greve",
+        "note": "Grève lancée le 13 décembre, reconduite jusqu'au vendredi 18 décembre au soir selon un délégué SUD-Rail cité par l'AFP ; préavis reconductible, la suite se décidera à la veille des vacances. Trafic du RER A réduit sur les branches de Cergy et Poissy (situation au 15 décembre).",
+        "sources": [
+          {
+            "name": "Sortir à Paris (15 décembre)",
+            "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361174-greve-ligne-l-et-rer-a-quel-trafic-ce-mardi-15-et-mercredi-16-decembre"
+          },
+          {
+            "name": "Économie Matin",
+            "url": "https://www.economiematin.fr/transilien-ligne-l-greve-13-14-decembre-2026-horaires"
+          }
+        ]
+      },
       {
         "id": "par-2026-12-15-conseil-paris",
         "date": "2026-12-15",
@@ -120,7 +157,7 @@ window.SCOOP_AGENDA = {
         "titre": "Mobilisation CGT et FO à Aéroports de Paris (Roissy et Orly)",
         "lieu": "Aéroports de Roissy-Charles-de-Gaulle et d'Orly",
         "type": "greve",
-        "note": "Préavis CGT et FO pour tous les salariés du groupe, du jeudi 17 décembre 5 h au dimanche 20 décembre minuit. Revendications : +20 % sur l'indemnité de transport, prime carburant de 1 000 euros, recrutements. Selon Air Journal (13 décembre), aucune annulation de vol annoncée ; les précédentes actions ont surtout allongé les files d'attente. Les pilotes d'Air France (SPAF, SNPL) ont levé leur préavis du 17 au 26 décembre ; Économie Matin indique que les syndicats d'hôtesses et stewards l'ont levé aussi, ce qu'Air Journal ne confirmait pas encore.",
+        "note": "Préavis CGT et FO pour tous les salariés du groupe, du jeudi 17 décembre 5 h au dimanche 20 décembre minuit. Revendications : +20 % sur l'indemnité de transport, prime carburant de 1 000 euros, recrutements. Selon Air Journal (13 décembre), aucune annulation de vol annoncée ; les précédentes actions ont surtout allongé les files d'attente. Les pilotes d'Air France (SPAF, SNPL) ont levé leur préavis du 17 au 26 décembre ; Économie Matin indique que les syndicats d'hôtesses et stewards l'ont levé aussi, ce qu'Air Journal ne confirmait pas encore. AirHelp (mis à jour le 15 décembre) confirme que la CGT et FO maintiennent leur préavis ; contrôleurs aériens et personnel navigant ne sont pas concernés.",
         "sources": [
           {
             "name": "Air Journal",
@@ -133,6 +170,10 @@ window.SCOOP_AGENDA = {
           {
             "name": "Économie Matin (levée du préavis d'Air France)",
             "url": "https://www.economiematin.fr/air-france-levee-preavis-pilotes-noel-12-decembre-2026"
+          },
+          {
+            "name": "AirHelp (15 décembre)",
+            "url": "https://www.airhelp.fr/actualites-vols/greve-du-personnel-aeroport-paris-cdg-orly-14122026/"
           }
         ]
       },
@@ -156,7 +197,7 @@ window.SCOOP_AGENDA = {
         "titre": "Nouvelle journée de mobilisation des gilets jaunes, avec des organisations étudiantes et lycéennes (premier jour des vacances de Noël)",
         "lieu": "Lieu pas encore confirmé (rassemblements et blocages annoncés à Paris et en Île-de-France)",
         "type": "manifestation",
-        "note": "Appels nés surtout sur les réseaux sociaux ; la coordination des gilets jaunes annonce un « acte X » (« Noël pour tous et toutes »), dans les centres-villes et sur les ronds-points ; l'Union syndicale Solidaires s'y associe, les grandes confédérations n'appellent pas à la grève générale. Plus de 1 100 actions annoncées en France (blocages de dépôts pétroliers, ports, péages). Parcours et horaires parisiens pas encore annoncés. Selon Sud Radio (14 décembre), une trentaine de points de rendez-vous sont listés à Paris, avec des blocages annoncés dès 6 h 30 dans le Quartier latin et à la Bastille ; parcours autorisés et fermetures de stations de métro pas encore connus. L'interdiction des rassemblements devant 16 lycées parisiens (14-18 décembre) a été suspendue par la justice selon le fil de Sud Radio du 15 décembre.",
+        "note": "Appels nés surtout sur les réseaux sociaux ; la coordination des gilets jaunes annonce un « acte X » (« Noël pour tous et toutes »), dans les centres-villes et sur les ronds-points ; l'Union syndicale Solidaires s'y associe, les grandes confédérations n'appellent pas à la grève générale. Plus de 1 100 actions annoncées en France (blocages de dépôts pétroliers, ports, péages). Parcours et horaires parisiens pas encore annoncés. Selon Sud Radio (14 décembre), une trentaine de points de rendez-vous sont listés à Paris, avec des blocages annoncés dès 6 h 30 dans le Quartier latin et à la Bastille ; parcours autorisés et fermetures de stations de métro pas encore connus. L'interdiction des rassemblements devant 16 lycées parisiens (14-18 décembre) a été suspendue par la justice selon le fil de Sud Radio du 15 décembre. Selon ICI (France Bleu), les organisateurs veulent défiler entre la place de la République et Nation ; Sortir à Paris (mis à jour le 16 décembre) indique qu'aucun parcours officiel n'est encore connu, que rien n'indique que les rassemblements soient déclarés (arrêtés de la préfecture de police attendus) et qu'aucune fermeture de station n'est annoncée. L'UFSE-CGT (agents de l'État) a rejoint l'appel le 15 décembre ; la CFDT et FO ne participent pas.",
         "sources": [
           {
             "name": "Sortir à Paris",
@@ -173,6 +214,14 @@ window.SCOOP_AGENDA = {
           {
             "name": "Sud Radio (14 décembre)",
             "url": "https://www.sudradio.fr/sud-radio/mobilisations-du-samedi-19-decembre-une-journee-de-tenebres-avant-noel"
+          },
+          {
+            "name": "ICI Paris",
+            "url": "https://www.ici.fr/ile-de-france/paris-75/paris/mobilisation-du-19-decembre-a-paris-les-organisateurs-veulent-defiler-entre-la-place-de-la-republique-et-nation-6278720"
+          },
+          {
+            "name": "Sortir à Paris (16 décembre)",
+            "url": "https://sortiraparis.com/actualites/a-paris/articles/360927-manifestation-du-19-decembre-a-quoi-s-attendre-a-paris"
           }
         ]
       }
@@ -181,7 +230,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "lil-2026-marche-noel",
         "date": "2026-11-18",
-        "fin": "2026-12-23",
+        "fin": "2026-12-24",
         "titre": "Marché de Noël",
         "lieu": "Place Rihour (jusqu'au 30 décembre, entrée libre)",
         "type": "culture",
@@ -249,7 +298,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "lyo-2026-12-09-greve-metropole",
         "date": "2026-12-09",
-        "fin": "2026-12-23",
+        "fin": "2026-12-24",
         "titre": "Préavis de grève à la Métropole de Lyon",
         "lieu": "Services de la Métropole (services touchés à confirmer)",
         "type": "greve",
@@ -309,6 +358,21 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
+        "id": "lyo-2026-12-19-noel-du-peuple",
+        "date": "2026-12-19",
+        "heure": "14:00",
+        "titre": "Rassemblement « Noël du peuple » (appel national à manifester et à bloquer les centres commerciaux)",
+        "lieu": "Place Bellecour",
+        "type": "manifestation",
+        "note": "Selon Lyon Mag (15 décembre, mis à jour le 17), la tenue du rassemblement et son horaire « restent toutefois à confirmer » ; il n'est pas exclu qu'aucune déclaration ne soit déposée en préfecture.",
+        "sources": [
+          {
+            "name": "Lyon Mag",
+            "url": "https://www.lyonmag.com/article/155462/noel-du-peuple-de-nouveaux-appels-a-manifester-a-lyon-pour-le-19-decembre-dernier-samedi-avant-les-fetes"
+          }
+        ]
+      },
+      {
         "id": "lyo-2026-12-19-gilets-jaunes",
         "date": "2026-12-19",
         "titre": "Rassemblement des gilets jaunes",
@@ -350,7 +414,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "mrs-2026-foire-santons",
         "date": "2026-11-14",
-        "fin": "2026-12-23",
+        "fin": "2026-12-24",
         "titre": "Foire aux santons",
         "lieu": "Quai du Port, Vieux-Port (jusqu'au 3 janvier, entrée libre)",
         "type": "culture",
@@ -368,7 +432,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "mrs-2026-marche-noel",
         "date": "2026-11-28",
-        "fin": "2026-12-23",
+        "fin": "2026-12-24",
         "titre": "Marché de Noël",
         "lieu": "Quai de la Fraternité, Vieux-Port (jusqu'au 3 janvier, entrée libre)",
         "type": "culture",
@@ -473,7 +537,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "tls-2026-marche-noel",
         "date": "2026-11-26",
-        "fin": "2026-12-23",
+        "fin": "2026-12-24",
         "titre": "Marché de Noël",
         "lieu": "Place du Capitole, square Charles-de-Gaulle, allées Jean-Jaurès (jusqu'au 27 décembre)",
         "type": "culture",
@@ -489,20 +553,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "tls-2026-12-16-reunion-quartier-roseraie",
-        "date": "2026-12-16",
-        "heure": "19:00",
-        "titre": "Réunion publique de quartier Jolimont-Soupetard-Roseraie-Gloire-Gramont-Amouroux",
-        "lieu": "Salle polyvalente de la MTS Roseraie, 8 bis avenue du Parc",
-        "type": "institution",
-        "sources": [
-          {
-            "name": "Toulouse Métropole (agenda)",
-            "url": "https://metropole.toulouse.fr/agenda/reunion-publique-de-quartier-jolimont-soupetard-roseraie-gloire-gramont-amouroux"
-          }
-        ]
-      },
-      {
         "id": "tls-2026-12-18-farandole-lucioles",
         "date": "2026-12-18",
         "heure": "16:30",
@@ -513,6 +563,21 @@ window.SCOOP_AGENDA = {
           {
             "name": "Toulouse Métropole (agenda)",
             "url": "https://metropole.toulouse.fr/agenda/farandole-des-lucioles-1"
+          }
+        ]
+      },
+      {
+        "id": "tls-2026-12-18-concert-noel-saint-sernin",
+        "date": "2026-12-18",
+        "heure": "20:00",
+        "titre": "Concert de Noël de la Maîtrise de Toulouse",
+        "lieu": "Basilique Saint-Sernin, 7 place Saint-Sernin",
+        "type": "culture",
+        "note": "Entrée gratuite sur réservation, complet selon l'agenda de la Métropole.",
+        "sources": [
+          {
+            "name": "Toulouse Métropole (agenda)",
+            "url": "https://metropole.toulouse.fr/agenda/concert-de-noel"
           }
         ]
       },
