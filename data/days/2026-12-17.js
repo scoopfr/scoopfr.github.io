@@ -588,6 +588,18 @@ window.SCOOP_DAYS['2026-12-17'] = {
           "url": "https://www.20minutes.fr/arts-stars/medias/4270785-20261217-serge-moati-journaliste-documentariste-proche-mitterrand-decede-80-ans?at_medium=display&at_campaign=149",
           "titre": "Serge Moati, journaliste, documentariste et proche de Mitterrand, est décédé à 80 ans",
           "extrait": "Serge Moati était un grand observateur de la vie politique. Il est décédé d’un infarctus, selon sa famille"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261217-mort-de-serge-moati-documentariste-de-la-vie-politique-fran%C3%A7aise",
+          "titre": "Mort de Serge Moati, documentariste de la vie politique française",
+          "ajout": "21:00"
+        },
+        {
+          "name": "Le Temps (Suisse)",
+          "url": "https://www.letemps.ch/monde/france/disparition-du-journaliste-et-documentariste-serge-moati",
+          "titre": "Disparition du journaliste et documentariste Serge Moati",
+          "ajout": "21:00"
         }
       ]
     },
