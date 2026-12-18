@@ -348,6 +348,45 @@ window.SCOOP_DAYS['2026-12-18'] = {
         {"name": "Le Monde", "url": "https://www.lemonde.fr/politique/article/2026/12/18/des-eleves-francais-participent-a-une-journee-de-volontariat-sur-une-base-militaire-en-israel-selon-disclose-le-ministere-de-l-education-ouvre-une-enquete_6822815_823448.html", titre: 'Des élèves français participent à une « journée de volontariat » sur une base militaire en Israël, selon « Disclose » ; le ministère de l’éducation ouvre une enquête', extrait: 'L’enquête portera sur la participation de quelque 150 élèves de lycées privés sous contrat à une journée de volontariat sur une base israélienne lors de voyages scolaires. Les inspecteurs généraux auront pour tâche de « discerner le vrai du...' },
         {"name": "20 Minutes", "url": "https://www.20minutes.fr/monde/israel/4270882-20261218-eleves-stage-bases-israeliennes-ministre-education-nationale-ouvre-enquete?at_medium=display&at_campaign=149", titre: 'Des élèves français en stage sur des bases israéliennes ? Le ministre de l’Éducation nationale ouvre une enquête', extrait: 'Édouard Geffray a assuré sur France Info qu’une enquête de l’inspection générale avait été ouverte après les révélations de Disclose sur les élèves de lycées envoyés en stage sur les bases israéliennes' }
       ]
+    },
+    {
+      "tag": "Sport",
+      "title": "L'OM sanctionné par l'UEFA : huis clos en Ligue Europa après les incidents contre le Levski Sofia",
+      "sujet": "Une sanction européenne après des violences en tribunes",
+      "text": "L'**UEFA** a sanctionné vendredi 18 décembre l'**Olympique de Marseille** après les affrontements entre supporteurs lors du match de Ligue Europa contre le **Levski Sofia**, le 26 novembre au Vélodrome : le club jouera à **huis clos** tous ses matchs de Ligue Europa à domicile cette saison. Selon Al Jazeera, une exclusion des compétitions européennes est aussi prononcée, mais **suspendue** pendant deux ans de probation. L'OM a annoncé qu'il allait contester la sanction devant le **Tribunal arbitral du sport** (TAS).",
+      "why": "Une sanction « avec sursis » signifie que l'exclusion ne s'applique que si le club récidive pendant la période de probation. Le TAS est l'instance qui tranche les litiges sportifs internationaux, souvent saisie après une décision d'une fédération comme l'UEFA. Les médias doivent préciser quelle partie de la sanction est ferme et laquelle est suspendue.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/18/apres-les-incidents-contre-le-levski-sofia-l-olympique-de-marseille-menace-d-exclusion-des-coupes-d-europe_6822856_3242.html", titre: 'Après les incidents contre le Levski Sofia, l’Olympique de Marseille menacé d’exclusion des Coupes d’Europe', extrait: 'A la suite des affrontements entre supporteurs lors du match de Ligue Europa, le 26 novembre, l’UEFA a sanctionné le club phocéen, vendredi. L’OM disputera le restant de ses matchs à domicile de la compétition cette saison à huis clos. Une ...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sports/foot/om/l-om-condamne-a-jouer-a-huis-clos-tous-ses-matchs-a-domicile-de-ligue-europa-cette-saison-apres-les-violents-affrontements-contre-le-levski-sofia_8335179.html#xtor=RSS-3-[lestitres]", titre: 'L\'OM condamné à jouer à huis clos tous ses matchs de Ligue Europa à domicile cette saison, après les violents affrontements en tribunes contre le Levski Sofia', extrait: 'Trois semaines après les incidents qui ont eu lieu au Vélodrome, l\'UEFA a prononcé sa sanction vendredi. Le club marseillais a annoncé sa volonté de la contester devant le Tribunal arbitral du sport.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/sport/football/ligue_europa/4270977-20261218-ligue-europa-om-lourdement-sanctionne-uefa-huis-clos-toute-saison-apres-incidents-contre-sofia?at_medium=display&at_campaign=149", titre: 'Ligue Europa : Huis clos toute la saison, l’OM lourdement sanctionné par l’UEFA après les incidents contre Sofia', extrait: 'Le club marseillais a écopé ce vendredi de la part de l’UEFA de l’interdiction totale de ses supporteurs en Ligue Europa jusqu’à la fin de la saison, à domicile comme à l’extérieur. L’OM va déposer un recours devant le TAS face à cette « in...' },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/18/marseille-ordered-to-play-european-games-in-empty-stadium-over-fan-violence?traffic_source=rss", titre: 'Marseille ordered to play European games in empty stadium over fan violence', extrait: 'French club also handed a one-competition ban from European tournaments, suspended for a two-year probationary period.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Lampedusa : au moins 15 migrants meurent dans le naufrage d'un canot",
+      "sujet": "Un drame de la migration en Méditerranée centrale",
+      "text": "Au moins **15 migrants**, dont **huit femmes et sept enfants**, sont morts vendredi 18 décembre lorsque leur canot pneumatique a heurté des rochers près de l'île italienne de **Lampedusa**. Selon Al Jazeera, l'embarcation, partie de **Libye**, transportait **49 personnes** ; **32** ont été secourues et plusieurs autres sont portées disparues. Le drame survient le jour de la **Journée internationale des migrants**, selon France 24.",
+      "why": "Lampedusa est une île italienne proche des côtes africaines, point d'arrivée fréquent des traversées de la Méditerranée centrale. Un bilan de naufrage est provisoire tant que des personnes sont portées disparues : les rédactions disent « au moins » et mettent à jour les chiffres.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss", titre: 'At least 15 migrants dead as dinghy hits rocks off Italian island', extrait: 'Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.' },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss", titre: 'Boat sinks off Italy’s Lampedusa killing at least 15 migrants', extrait: 'Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/video/20261218-15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa", titre: '15 women and children drown as migrant boat hits rocks off Lampedusa', extrait: 'At least 15 women and children drowned on Friday after their rubber dinghy hit rocks as they tried to reach Italy\'s Lampedusa island in the dark. The boat capsized "just metres from safety" as the world marks International Migrants Day, sai...' }
+      ]
     }
   ],
   "memo": [
@@ -1081,8 +1120,137 @@ window.SCOOP_DAYS['2026-12-18'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle institution a sanctionné l'OM après les incidents contre le Levski Sofia ?",
+          "c": [
+            "L'UEFA",
+            "La FIFA",
+            "Le Tribunal arbitral du sport",
+            "La LFP"
+          ],
+          "a": 0,
+          "x": "franceinfo : l'UEFA a prononcé sa sanction vendredi.",
+          "qv": [
+            "Qui a prononcé la sanction contre le club marseillais ?",
+            "Quelle instance du football européen a puni l'OM ?",
+            "Selon franceinfo, qui a sanctionné l'OM vendredi ?",
+            "Après les incidents du 26 novembre, quelle instance a décidé de la sanction ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "L'OM jouera à huis clos tous ses matchs de Ligue Europa à domicile cette saison.",
+          "a": true,
+          "x": "Le Monde, franceinfo : huis clos à domicile.",
+          "vv": [
+            {
+              "q": "L'OM a annoncé qu'il accepterait la sanction sans recours.",
+              "a": false,
+              "x": "franceinfo : le club veut la contester devant le TAS."
+            },
+            {
+              "q": "Les incidents ont eu lieu le 26 novembre.",
+              "a": true,
+              "x": "Le Monde."
+            },
+            {
+              "q": "Les incidents ont eu lieu lors d'un match contre le Levski Sofia.",
+              "a": true,
+              "x": "Le Monde, franceinfo."
+            },
+            {
+              "q": "Selon Al Jazeera, l'exclusion des compétitions européennes est appliquée immédiatement.",
+              "a": false,
+              "x": "Al Jazeera : elle est suspendue pendant deux ans de probation."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Devant quelle instance l'OM veut-il contester la sanction de l'UEFA ? (sigle)",
+          "a": [
+            "TAS",
+            "le TAS",
+            "Tribunal arbitral du sport",
+            "le Tribunal arbitral du sport"
+          ],
+          "x": "franceinfo, 20 Minutes : le Tribunal arbitral du sport (TAS).",
+          "qv": [
+            "Quel tribunal sportif l'OM va-t-il saisir ?",
+            "Où le club marseillais compte-t-il déposer un recours ?",
+            "Quelle instance doit examiner le recours de l'OM ?",
+            "Selon 20 Minutes, devant quel tribunal l'OM va-t-il faire appel ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Combien de personnes étaient à bord du canot qui a heurté les rochers près de Lampedusa ?",
+          "c": [
+            "49",
+            "15",
+            "32",
+            "60"
+          ],
+          "a": 0,
+          "x": "Al Jazeera : 49 personnes à bord.",
+          "qv": [
+            "Selon Al Jazeera, combien de personnes l'embarcation transportait-elle ?",
+            "Quel est le nombre de personnes à bord du dinghy parti de Libye ?",
+            "Combien de migrants étaient sur le canot avant le drame ?",
+            "D'après Al Jazeera, quel était le nombre d'occupants du bateau ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Le naufrage près de Lampedusa a fait au moins 15 morts.",
+          "a": true,
+          "x": "BBC, Al Jazeera : au moins 15 morts.",
+          "vv": [
+            {
+              "q": "Parmi les morts figurent sept enfants.",
+              "a": true,
+              "x": "BBC News : huit femmes et sept enfants."
+            },
+            {
+              "q": "Le canot était parti de Tunisie.",
+              "a": false,
+              "x": "Al Jazeera : il était parti de Libye."
+            },
+            {
+              "q": "Trente-deux personnes ont été secourues.",
+              "a": true,
+              "x": "BBC News."
+            },
+            {
+              "q": "Le drame est survenu le jour de la Journée internationale des migrants.",
+              "a": true,
+              "x": "France 24."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🎯 Attaque",
+          "src": "Dépêche :\n\nL'UEFA a sanctionné vendredi l'Olympique de Marseille après les violences en tribunes lors du match contre le Levski Sofia, le 26 novembre : le club jouera à huis clos tous ses matchs de Ligue Europa à domicile cette saison. L'OM va contester devant le TAS.\n\nÉcris l'attaque de l'article.",
+          "max": 250,
+          "model": "L'UEFA a condamné vendredi l'OM à jouer à huis clos tous ses matchs de Ligue Europa à domicile cette saison, après les violences du match contre le Levski Sofia ; le club va saisir le TAS.",
+          "crit": [
+            "250 signes maximum",
+            "La sanction (huis clos en Ligue Europa) est annoncée d'emblée",
+            "Les incidents contre le Levski Sofia ou le recours devant le TAS apparaît",
+            "Ton factuel, sans jugement"
+          ]
+        }
+      ]
     }
   ],
-  "updates": [{ "at": "11:00", "stories": [10, 11, 12] }, { "at": "14:00", "stories": [13, 14, 15] }],
+  "updates": [{ "at": "11:00", "stories": [10, 11, 12] }, { "at": "14:00", "stories": [13, 14, 15] }, { "at": "18:00", "stories": [16, 17] }],
   "shorts": []
 };
