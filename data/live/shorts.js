@@ -1,5 +1,5 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-18T16:38:03.972Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-18T20:56:14.041Z' }, /*DATA*/{
  "date": "2026-12-18",
  "videos": [
   {
@@ -35,6 +35,14 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-18T16:38:03.972Z' }, /*DAT
    "curated": false
   },
   {
+   "id": "5sV68V44txU",
+   "source": "franceinfo",
+   "title": "Amazon se lance dans les produits frais",
+   "published": "2026-12-18T16:59:14+00:00",
+   "story": 9,
+   "curated": false
+  },
+  {
    "id": "-Bk30Yk_jJY",
    "source": "France 24",
    "title": "Guerre en Ukraine : \"la musique soigne, les explosions tuent\"",
@@ -56,6 +64,118 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-18T16:38:03.972Z' }, /*DAT
    "title": "Des lycées privés ont-ils envoyé des élèves aider l’armée en Israël ?",
    "published": "2026-12-18T12:04:00+00:00",
    "story": 15,
+   "curated": false
+  },
+  {
+   "id": "Iv6IaqBnLbQ",
+   "source": "franceinfo",
+   "title": "CRANS-MONTANA : la nouvelle vie de Mélanie après l'incendie",
+   "published": "2026-12-18T20:01:19+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "DTpSlaUbTzE",
+   "source": "France Inter",
+   "title": "Thomas Ménagé accuse David Lisnard d'avoir \"copié le programme du RN\"",
+   "published": "2026-12-18T20:00:23+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "y1dMJ1arsJI",
+   "source": "France Inter",
+   "title": "Noémie Merlant : jouer avec Kate Winslet \"J'étais tellement anxieuse\"",
+   "published": "2026-12-18T19:30:27+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "UraTtOFITFI",
+   "source": "franceinfo",
+   "title": "Prendre le car pour lutter contre la vie chère",
+   "published": "2026-12-18T19:01:23+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "LM5pJ_CEUZs",
+   "source": "AFP",
+   "title": "L’influenceur Tommy Robinson condamné pour avoir harcelé des journalistes",
+   "published": "2026-12-18T19:00:51+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "NMajOLICNoM",
+   "source": "franceinfo",
+   "title": "Des tags antisém*tes au lycée",
+   "published": "2026-12-18T18:56:56+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "NdDQz-poEHc",
+   "source": "Le Monde",
+   "title": "New York : qui était Jacky Liang, le chef tué par trois adolescents dans le métro ?",
+   "published": "2026-12-18T18:30:44+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "6aeKVfW4EPA",
+   "source": "TF1 INFO",
+   "title": "Herse automatique : voici la nouvelle arme des gendarmes contre les délits de fuite",
+   "published": "2026-12-18T18:30:13+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "YGDg1y6iG-M",
+   "source": "France Inter",
+   "title": "Violences faites aux femmes : \"Légalement, si vous quittez votre domicile, vous êtes en tort\"",
+   "published": "2026-12-18T18:15:11+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "lU19OpAXAk8",
+   "source": "franceinfo",
+   "title": "La Belgique instaure des tests antifatigue au volant",
+   "published": "2026-12-18T18:02:04+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "HBJOE2FfUT8",
+   "source": "AFP",
+   "title": "Poutine souhaite que Le Pen soit élue, dit Attal à Kiev",
+   "published": "2026-12-18T18:01:18+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "JxTbTK5i1sc",
+   "source": "TF1 INFO",
+   "title": "La caméra de vidéosurveillance de la ville filme... chez lui",
+   "published": "2026-12-18T17:30:34+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "l5RjQtSdOAA",
+   "source": "France Inter",
+   "title": "Le Nail Art : un refuge intime et politique",
+   "published": "2026-12-18T16:45:12+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "x-MPa4YsBCA",
+   "source": "Libération",
+   "title": "Les images du tir de LBD qui a éborgné Maël G. à Tours",
+   "published": "2026-12-18T16:39:52+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -199,126 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-18T16:38:03.972Z' }, /*DAT
    "source": "euronews",
    "title": "Trois morts dans une frappe ukrainienne en territoire occupé, des explosions signalées près du...",
    "published": "2026-12-18T13:14:11+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "AMGwUy41NkA",
-   "source": "Le Monde",
-   "title": "Comment évolue l’image du Rassemblement national à l’approche de la présidentielle ?",
-   "published": "2026-12-18T13:01:02+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Wy8_rmXYoCg",
-   "source": "TF1 INFO",
-   "title": "Blessures à vif, poissons morts... scandale autour de trois élevages de saumon norvégien",
-   "published": "2026-12-18T13:00:03+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "DubQrZ6JsJg",
-   "source": "franceinfo",
-   "title": "Toulouse, troisième ville de France",
-   "published": "2026-12-18T12:59:53+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Rkhy1aJ_NG0",
-   "source": "franceinfo",
-   "title": "Un éboulement coupe la route du Mont-Blanc",
-   "published": "2026-12-18T12:53:52+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "EENkSTvhmYc",
-   "source": "France 24",
-   "title": "Quelles solutions face à la flambée des prix des carburants en Afrique ?",
-   "published": "2026-12-18T12:48:32+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "eTbhFtXyqxg",
-   "source": "TF1 INFO",
-   "title": "Opération XXL pour sauver Igor, un chien bloqué dans une faille par 30 m de profondeur",
-   "published": "2026-12-18T12:45:34+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "4kFgVC3mzJM",
-   "source": "TF1 INFO",
-   "title": "À 24 ans, Julia Cherot, athlète française spécialiste du 800 m, annonce être atteinte d'un cancer",
-   "published": "2026-12-18T12:22:34+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Hz5FbeVbdSM",
-   "source": "euronews",
-   "title": "Sécurité maritime : l'Italie, la Grèce et Chypre mènent un exercice conjoint en Méditerranée",
-   "published": "2026-12-18T12:19:41+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "CxPbcgMRg9g",
-   "source": "TV5MONDE Info",
-   "title": "Tunisie: nouvelle mobilisation contre le pouvoir de Kaïs Saïed",
-   "published": "2026-12-18T11:49:10+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "wg02vxecFe0",
-   "source": "franceinfo",
-   "title": "Colère dans la rue : la présidentielle sous pression ?",
-   "published": "2026-12-18T11:46:28+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "klGFDigZ0Ro",
-   "source": "France Inter",
-   "title": "Qui sont les \"délibataires”, ces personnes qui font le choix de ne pas être en couple ?",
-   "published": "2026-12-18T11:30:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Zh_SZlEMIbA",
-   "source": "franceinfo",
-   "title": "Charles Alloncle, dans le 8h30 de franceinfo",
-   "published": "2026-12-18T11:12:45+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ayWlkqNWTLo",
-   "source": "RFI",
-   "title": "Namibie : pionnière de l'hydrogène vert ?",
-   "published": "2026-12-18T11:05:29+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "E3T6qa2NIic",
-   "source": "TF1 INFO",
-   "title": "Une \"guerre des sapins\" entre lycéens à Paris",
-   "published": "2026-12-18T10:44:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "khPnUmrt4Tg",
-   "source": "HugoDécrypte",
-   "title": "Ces pompiers déguisés en lutins du Père Noël ont apporté des cadeaux aux enfants malades",
-   "published": "2026-12-18T10:30:15+00:00",
    "story": null,
    "curated": false
   }
