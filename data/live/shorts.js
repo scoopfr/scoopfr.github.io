@@ -1,29 +1,21 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-18T10:56:32.547Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-18T16:38:03.972Z' }, /*DATA*/{
  "date": "2026-12-18",
  "videos": [
   {
-   "id": "j-V-Yuthkh8",
-   "source": "franceinfo",
-   "title": "Affaire Epstein : le Congrès américain contourne le veto de Donald Trump",
-   "published": "2026-12-17T21:23:22+00:00",
+   "id": "nhpQL8eQ53s",
+   "source": "France 24",
+   "title": "Le Congrès américain passe outre le veto de Donald Trump sur l'affaire Epstein",
+   "published": "2026-12-18T12:00:43+00:00",
    "story": 0,
    "curated": false
   },
   {
-   "id": "gzSKX2ZT7W0",
-   "source": "HugoDécrypte",
-   "title": "L’hommage émouvant à Ginette Kolinka aux Invalides",
-   "published": "2026-12-18T09:26:20+00:00",
+   "id": "hgXMx1S3LJQ",
+   "source": "France Inter",
+   "title": "Hommage à Ginette Kolinka : pour le porte-parole du RN, la volonté de la famille ne doit pas primer",
+   "published": "2026-12-18T11:46:46+00:00",
    "story": 1,
-   "curated": false
-  },
-  {
-   "id": "yXcWwjlaaDo",
-   "source": "franceinfo",
-   "title": "Le journaliste et documentariste Serge Moati s'est éteint",
-   "published": "2026-12-17T19:30:36+00:00",
-   "story": 5,
    "curated": false
   },
   {
@@ -43,11 +35,275 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-18T10:56:32.547Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "CbHXK7Mk73Q",
-   "source": "Le Monde",
-   "title": "Guerre en Ukraine : tout comprendre au projet de défense antibalistique « Freyja »",
-   "published": "2026-12-16T18:30:54+00:00",
+   "id": "-Bk30Yk_jJY",
+   "source": "France 24",
+   "title": "Guerre en Ukraine : \"la musique soigne, les explosions tuent\"",
+   "published": "2026-12-18T15:06:44+00:00",
    "story": 12,
+   "curated": false
+  },
+  {
+   "id": "w76ac_E17mY",
+   "source": "franceinfo",
+   "title": "Crépol : la justice confirme la circonstance aggravante de racisme",
+   "published": "2026-12-18T11:30:44+00:00",
+   "story": 14,
+   "curated": false
+  },
+  {
+   "id": "8Z5MPovn1Kw",
+   "source": "franceinfo",
+   "title": "Des lycées privés ont-ils envoyé des élèves aider l’armée en Israël ?",
+   "published": "2026-12-18T12:04:00+00:00",
+   "story": 15,
+   "curated": false
+  },
+  {
+   "id": "C2Mas5gb1X4",
+   "source": "Brut",
+   "title": "L’OM a perdu un point sur une décision juridique, une première dans l’histoire de la L1.",
+   "published": "2026-12-18T16:32:33+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "VSXb8QY5nt8",
+   "source": "TF1 INFO",
+   "title": "Le passage à niveau le plus dangereux de France ferme définitivement",
+   "published": "2026-12-18T16:30:39+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "AXBrNyGlpjs",
+   "source": "France 24",
+   "title": "Tunisie : des manifestations à Tunis à l'occasion des 16 ans de la révolution",
+   "published": "2026-12-18T16:24:12+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "1Ma46cZ9j0o",
+   "source": "TV5MONDE Info",
+   "title": "Côte d'Ivoire: des entrepreneurs privés de visas demandent une meilleure mobilité",
+   "published": "2026-12-18T16:15:35+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "k_2e2M59S28",
+   "source": "franceinfo",
+   "title": "Les pompiers venaient pour leur calendrier, ils sauvent la retraitée",
+   "published": "2026-12-18T16:06:03+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "e7i8QsNTKRQ",
+   "source": "France 24",
+   "title": "Au Bangladesh, l’épidémie de dengue s’aggrave sous l’effet du climat",
+   "published": "2026-12-18T15:50:46+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "IZK-onNFMH8",
+   "source": "Le Figaro",
+   "title": "Villages préférés des Français : «Les Corses ne votent jamais",
+   "published": "2026-12-18T15:49:43+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "AP3Vx_W8H-s",
+   "source": "Brut",
+   "title": "À quoi faut-il s’attendre ce samedi 19 décembre ?",
+   "published": "2026-12-18T15:30:00+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "akWn0Pl9rIU",
+   "source": "France 24",
+   "title": "Dans la bande de Gaza, les inondations menacent encore la situation humanitaire",
+   "published": "2026-12-18T15:24:41+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "VSRsZLeSmIg",
+   "source": "Le Parisien",
+   "title": "Un chien avale des saucisses piégées aux vis en forêt de Meudon",
+   "published": "2026-12-18T15:09:31+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "zIo1KlcixNk",
+   "source": "franceinfo",
+   "title": "L'histoire éclairante de la raie torpille",
+   "published": "2026-12-18T15:00:14+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "yXNfAwKZ3NE",
+   "source": "HugoDécrypte",
+   "title": "Comment la mafia est-elle devenue aussi puissante aux États-Unis ? Je vous explique avec @arte",
+   "published": "2026-12-18T14:57:08+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "5wOuiZHCpQU",
+   "source": "euronews",
+   "title": "Au Portugal, l'entreprise Deathclean est spécialisée dans le nettoyage des scènes de décès",
+   "published": "2026-12-18T14:47:45+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "7CI6_G9rv_U",
+   "source": "Le Parisien",
+   "title": "PSG : des joueurs déjà en vacances, mais « à vous de les trouver »",
+   "published": "2026-12-18T14:41:19+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "PEDoOJl0LdA",
+   "source": "Brut",
+   "title": "Luka, 21 ans, a disparu après une soirée en boîte de nuit en Allemagne.",
+   "published": "2026-12-18T14:31:52+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "1EPpSYvfez8",
+   "source": "AFP",
+   "title": "Traversée meurtrière : un survivant sénégalais témoigne",
+   "published": "2026-12-18T14:28:15+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "b8C8ri2qbf0",
+   "source": "Brut",
+   "title": "Le 19 décembre n’est pas une journée de mobilisation, selon le ministre de l'Intérieur.",
+   "published": "2026-12-18T13:40:49+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "IAVBYW95FZA",
+   "source": "euronews",
+   "title": "Trois morts dans une frappe ukrainienne en territoire occupé, des explosions signalées près du...",
+   "published": "2026-12-18T13:14:11+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "AMGwUy41NkA",
+   "source": "Le Monde",
+   "title": "Comment évolue l’image du Rassemblement national à l’approche de la présidentielle ?",
+   "published": "2026-12-18T13:01:02+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Wy8_rmXYoCg",
+   "source": "TF1 INFO",
+   "title": "Blessures à vif, poissons morts... scandale autour de trois élevages de saumon norvégien",
+   "published": "2026-12-18T13:00:03+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "DubQrZ6JsJg",
+   "source": "franceinfo",
+   "title": "Toulouse, troisième ville de France",
+   "published": "2026-12-18T12:59:53+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Rkhy1aJ_NG0",
+   "source": "franceinfo",
+   "title": "Un éboulement coupe la route du Mont-Blanc",
+   "published": "2026-12-18T12:53:52+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "EENkSTvhmYc",
+   "source": "France 24",
+   "title": "Quelles solutions face à la flambée des prix des carburants en Afrique ?",
+   "published": "2026-12-18T12:48:32+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "eTbhFtXyqxg",
+   "source": "TF1 INFO",
+   "title": "Opération XXL pour sauver Igor, un chien bloqué dans une faille par 30 m de profondeur",
+   "published": "2026-12-18T12:45:34+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "4kFgVC3mzJM",
+   "source": "TF1 INFO",
+   "title": "À 24 ans, Julia Cherot, athlète française spécialiste du 800 m, annonce être atteinte d'un cancer",
+   "published": "2026-12-18T12:22:34+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Hz5FbeVbdSM",
+   "source": "euronews",
+   "title": "Sécurité maritime : l'Italie, la Grèce et Chypre mènent un exercice conjoint en Méditerranée",
+   "published": "2026-12-18T12:19:41+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "CxPbcgMRg9g",
+   "source": "TV5MONDE Info",
+   "title": "Tunisie: nouvelle mobilisation contre le pouvoir de Kaïs Saïed",
+   "published": "2026-12-18T11:49:10+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "wg02vxecFe0",
+   "source": "franceinfo",
+   "title": "Colère dans la rue : la présidentielle sous pression ?",
+   "published": "2026-12-18T11:46:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "klGFDigZ0Ro",
+   "source": "France Inter",
+   "title": "Qui sont les \"délibataires”, ces personnes qui font le choix de ne pas être en couple ?",
+   "published": "2026-12-18T11:30:37+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Zh_SZlEMIbA",
+   "source": "franceinfo",
+   "title": "Charles Alloncle, dans le 8h30 de franceinfo",
+   "published": "2026-12-18T11:12:45+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ayWlkqNWTLo",
+   "source": "RFI",
+   "title": "Namibie : pionnière de l'hydrogène vert ?",
+   "published": "2026-12-18T11:05:29+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -63,262 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-18T10:56:32.547Z' }, /*DAT
    "source": "HugoDécrypte",
    "title": "Ces pompiers déguisés en lutins du Père Noël ont apporté des cadeaux aux enfants malades",
    "published": "2026-12-18T10:30:15+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Ey0iQDzSRuE",
-   "source": "TF1 INFO",
-   "title": "Grasse : ces étudiants dorment dans des cellules de prison réhabilitées",
-   "published": "2026-12-18T10:28:55+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Hh0OPMBqjTU",
-   "source": "Brut",
-   "title": "TOP 5 des meilleures actions du sport amateur de la semaine.",
-   "published": "2026-12-18T09:19:14+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "uEBYJf3kiS4",
-   "source": "euronews",
-   "title": "Explosion meurtrière en Serbie : l'UE débloque une aide de 60 millions d'euros",
-   "published": "2026-12-18T09:17:23+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "tJCoWDmD1Yw",
-   "source": "euronews",
-   "title": "L'Europe fait face à un \"tsunami de cocaïne\", la quantité de drogues non-saisies inquiète",
-   "published": "2026-12-18T09:13:12+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "FnyJgHcFa54",
-   "source": "franceinfo",
-   "title": "Mobilisations du 19 décembre : les centres-villes interdits ?",
-   "published": "2026-12-18T09:03:26+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "4fkQuVZmr4w",
-   "source": "franceinfo",
-   "title": "Sécheresse : y aura-til des sapins à Noël ?",
-   "published": "2026-12-18T09:00:29+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ADd2EoHdq78",
-   "source": "TF1 INFO",
-   "title": "Luka, 21 ans, est toujours introuvable, une enquête pour enlèvement ouverte",
-   "published": "2026-12-18T08:30:21+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "OMHoeWWD4lU",
-   "source": "franceinfo",
-   "title": "Procès Luigi Mangione : des personnes campent à New York",
-   "published": "2026-12-18T08:22:13+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "5IIYRWVcPck",
-   "source": "TF1 INFO",
-   "title": "☃️ Aura-t-on de la neige à Noël ?",
-   "published": "2026-12-18T07:54:58+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "yTSW_iO2uWk",
-   "source": "Le Figaro",
-   "title": "Surtourisme : «Je souffre de voir souffrir le musée du Louvre ou le château de Versailles qui",
-   "published": "2026-12-18T07:47:56+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "HyYw8n5t3gQ",
-   "source": "TF1 INFO",
-   "title": "Présidentielle : les images du dernier meeting de Jean-Luc Mélenchon en Guadeloupe",
-   "published": "2026-12-18T07:13:31+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ez-gStVRzck",
-   "source": "franceinfo",
-   "title": "Jusqu'à 255€ pour quatre heures de stationnement à Paris",
-   "published": "2026-12-18T07:07:43+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "azFtGikH-7Q",
-   "source": "euronews",
-   "title": "L’UE inflige 1,91 milliard € d’amende à TikTok et impose une refonte de ses fonctions addictives",
-   "published": "2026-12-18T06:30:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "wqKFAgwQNfQ",
-   "source": "franceinfo",
-   "title": "Une influenceuse chasse française fait polémique en Ukraine",
-   "published": "2026-12-18T06:01:04+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "0GcdaoV-cms",
-   "source": "Le Parisien",
-   "title": "A400M sur la banquise : l'exploit inédit de l'armée française",
-   "published": "2026-12-18T06:00:28+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "1uelMOgUwB8",
-   "source": "TV5MONDE Info",
-   "title": "Ebola en RD Congo : l'importance du soutien psychologique",
-   "published": "2026-12-18T06:00:24+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "8JYs64BN4dA",
-   "source": "France Culture",
-   "title": "Dans l'ombre de Pétain, ce général est le vrai héros de la bataille de Verdun",
-   "published": "2026-12-18T06:00:14+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "5Jkp1-gci1Y",
-   "source": "France Inter",
-   "title": "Le Zimsterne : le biscuit star de Noël",
-   "published": "2026-12-18T06:00:06+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "2vsCcihcUfQ",
-   "source": "franceinfo",
-   "title": "Marchés de Noël en Allemagne : la sécurité à tout prix",
-   "published": "2026-12-18T05:01:25+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "33Jtw-bXuC4",
-   "source": "franceinfo",
-   "title": "Natacha Polony veut supprimer le bac",
-   "published": "2026-12-17T21:58:58+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "wg_k39HM_mE",
-   "source": "France Inter",
-   "title": "Quel impact le “coming-out” transphobe de j.K rowling a eu sur les fans d’harry potter ?",
-   "published": "2026-12-17T21:30:36+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "900cL9LFogQ",
-   "source": "franceinfo",
-   "title": "Liban : bras de fer entre l'État et le Hezbollah",
-   "published": "2026-12-17T21:01:02+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "sBr4gCFlHMk",
-   "source": "TF1 INFO",
-   "title": "Shana Mendes, Miss France 2027 : son message à Bruno Mars",
-   "published": "2026-12-17T21:00:29+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "dqwerLXr1Bw",
-   "source": "TF1 INFO",
-   "title": "Alençon : poursuivi par la police, un commando armé provoque un accident grave",
-   "published": "2026-12-17T20:41:50+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "qOce6uwPUoE",
-   "source": "franceinfo",
-   "title": "Refus d'obtempérer à Alençon : sept blessés",
-   "published": "2026-12-17T20:30:53+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "UldR5k2K1e4",
-   "source": "France Inter",
-   "title": "Shoah : \"la portée universelle ne doit s'accompagner d'une déjudaïsation des victimes\"",
-   "published": "2026-12-17T20:30:34+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "-emfeunjL-k",
-   "source": "franceinfo",
-   "title": "ISRAËL : des citoyens arabes pris pour cible",
-   "published": "2026-12-17T20:01:26+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "DPX_WGakY28",
-   "source": "Le Figaro",
-   "title": "Pourquoi Jésus a déconcerté ceux qui attendaient le Messie",
-   "published": "2026-12-17T20:00:32+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "6_Xgzk34Q2w",
-   "source": "TF1 INFO",
-   "title": "Ordures ménagères : les collectes diminuent mais les taxes augmentent !",
-   "published": "2026-12-17T19:53:26+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "BkzcorWO43M",
-   "source": "Brut",
-   "title": "Des députés en viennent aux mains en plein vote sur le Budget au Kosovo.",
-   "published": "2026-12-17T19:46:30+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "bU8-Z2IkDzk",
-   "source": "France Inter",
-   "title": "Super Quinquin, le supermarché participatif",
-   "published": "2026-12-17T19:30:19+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "xJe9Af6uUTo",
-   "source": "franceinfo",
-   "title": "Le revente de données personnelles volées se \"démocratise\"",
-   "published": "2026-12-17T19:02:02+00:00",
    "story": null,
    "curated": false
   }
