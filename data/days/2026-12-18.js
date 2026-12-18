@@ -251,6 +251,66 @@ window.SCOOP_DAYS['2026-12-18'] = {
           "name": "20 Minutes",
           "url": "https://www.20minutes.fr/economie/4270851-20261218-rompant-monoprix-amazon-lance-seul-livrer-produits-frais?at_medium=display&at_campaign=149", titre: 'Rompant avec Monoprix, Amazon se lance seul pour livrer des produits frais', extrait: 'Le géant de l’e-commerce compte livrer en quatre heures maximum fruits, légumes, lait ou viande, d’abord en Île-de-France, avant de s’étendre en 2027' }
       ]
+    },
+    {
+      "tag": "Culture",
+      "title": "Le chanteur William Sheller, auteur d'« Un homme heureux », est mort à 80 ans",
+      "sujet": "La disparition d'un monument de la chanson française",
+      "text": "Le chanteur et compositeur **William Sheller** est mort jeudi à l'âge de **80 ans**, a annoncé sa fille, **Johanna Hand**, sur Facebook. Il était connu pour « **Un homme heureux** » et « **Rock'n'Dollars** ». **Emmanuel Macron** a salué un « monument de la chanson française ».",
+      "why": "Quand une personnalité meurt, les rédactions publient une nécrologie : elles rappellent son parcours et ses œuvres, et citent les réactions officielles. Le chef de l'État y est souvent cité, ce qui donne de la portée à l'événement.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/18/william-sheller-chanteur-et-compositeur-a-l-electisme-raisonne-est-mort-a-l-age-de-80-ans_6822797_3382.html", titre: 'William Sheller, chanteur et compositeur à l’éclectisme délicat, est mort à l’âge de 80 ans', extrait: 'L’auteur d’« Un homme heureux » et du « Carnet à spirale » avait une culture classique très poussée, même s’il s’est, assez tôt, tourné vers la variété. Un « monument de la chanson française s’en est allé », a réagi Emmanuel Macron.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/culture/musique/chanson-francaise/le-chanteur-william-sheller-connu-notamment-pour-son-titre-un-homme-heureux-est-mort-a-l-age-de-80-ans_5638556.html#xtor=RSS-3-[lestitres]", titre: 'Le chanteur William Sheller, connu notamment pour son titre "Un homme heureux", est mort à l\'âge de 80 ans', extrait: 'Le chanteur s\'est éteint jeudi, a annoncé sa fille Johanna Hand sur Facebook.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/culture/20261218-le-chanteur-et-compositeur-william-sheller-est-mort-%C3%A0-80-ans", titre: 'Le chanteur et compositeur William Sheller est mort à 80 ans', extrait: 'Le chanteur et compositeur William Sheller, artiste prolifique des années 1970 et 1980 avec des titres comme "Rock\'n\'Dollars" et "Un Homme heureux", est décédé jeudi dans son sommeil, à l\'âge de 80 ans.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/musique/le-chanteur-william-sheller-interprete-d-un-homme-heureux-est-mort-a-l-age-de-80-ans-20261218", titre: 'Le chanteur William Sheller, interprète d’Un homme heureux, est mort à l’âge de 80 ans', extrait: '«Il est mort subitement dans son sommeil, il était très bien la veille», a précisé Johanna Hand, la fille de l’artiste qui s’était retiré de la vie médiatique et résidait dans le Loiret.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Philippines : le Sénat destitue la vice-présidente Sara Duterte",
+      "sujet": "Une destitution qui rebat les cartes de la présidentielle de 2028",
+      "text": "Le Sénat philippin a destitué la vice-présidente **Sara Duterte** et l'a rendue **inéligible**, ce qui l'empêche de se présenter à la présidentielle de **2028**, où elle était la favorite. Ex-alliée devenue l'ennemie jurée du président **Bongbong Marcos**, elle dit que sa destitution est « no surprise » (« sans surprise ») et qu'elle n'a pas fait pression sur les sénateurs.",
+      "why": "La destitution (« impeachment ») est une procédure par laquelle un Parlement démet un responsable de ses fonctions. Ici, le Sénat joue le rôle de juge, et la sanction inclut l'inéligibilité.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/le-senat-philippin-destitue-et-rend-ineligible-la-vice-presidente-sara-duterte_6822789_3210.html", titre: 'Le sénat philippin destitue et rend inéligible la vice-présidente Sara Duterte', extrait: 'La destitution de l’ex-alliée devenue l’ennemie jurée du président Bongbong Marcos rebat les cartes de la présidentielle de 2028.' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss", titre: 'Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction', extrait: 'Duterte\'s conviction also disqualifies her from running for president in 2028, where she is the frontrunner.' },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss", titre: 'Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’', extrait: 'Former Philippine VP Sara Duterte said her impeachment came as no surprise, and that she hadn’t lobbied senators.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Guerre en Ukraine : le pont de Crimée de nouveau attaqué",
+      "sujet": "Un pont stratégique pris pour cible",
+      "text": "Les autorités d'occupation russes ont confirmé vendredi une nouvelle attaque ukrainienne contre le **pont de Crimée**, qui relie la péninsule annexée par Moscou en **2014** au territoire russe ; la circulation y est **suspendue**. Euronews rappelle que les forces ukrainiennes avaient déjà frappé le pont en **novembre**, endommageant ses parties routière et ferroviaire.",
+      "why": "Ce pont, inauguré en 2018, est un axe logistique stratégique entre la Russie et la Crimée annexée. Dans un conflit, viser une infrastructure de transport vise à gêner l'approvisionnement de l'adversaire. Les informations viennent ici de sources russes d'occupation : il faut les attribuer.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-l-armee-ukrainienne-a-de-nouveau-attaque-le-pont-de-crimee_6821338_3210.html", titre: 'EN DIRECT, guerre en Ukraine : l’armée ukrainienne a de nouveau attaqué le pont de Crimée', extrait: 'Les autorités d’occupation russes ont confirmé une nouvelle attaque contre le pont de Crimée, vendredi. « La circulation est actuellement suspendue, et tous les services nécessaires sont à pied d’œuvre », a annoncé le gouverneur installé pa...' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie", titre: 'Ukraine en direct : Kiev a de nouveau attaqué le pont de Crimée, la circulation suspendue', extrait: 'L\'Ukraine a attaqué vendredi le pont de Crimée, qui relie la péninsule ukrainienne annexée au territoire russe, et la circulation a été suspendue, selon les déclarations d\'un responsable russe. Une partie de ce pont stratégique a été détrui...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261218-ukraine-le-pont-de-crim%C3%A9e-de-nouveau-attaqu%C3%A9-une-frappe-fait-trois-morts-%C3%A0-lougansk-selon-moscou", titre: 'Ukraine: le pont de Crimée de nouveau attaqué, une frappe fait trois morts à Louhansk selon Moscou', extrait: 'Le pont reliant la Russie à la péninsule de Crimée annexée par Moscou en 2014 a de nouveau été pris pour cible par une attaque ukrainienne, a annoncé vendredi 18 décembre le chef des autorités locales nommé par Moscou. Inauguré en 2018, cet...' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/18/trois-morts-dans-une-frappe-ukrainienne-en-territoire-occupe-des-explosions-signalees-pres", titre: 'Trois morts dans une frappe ukrainienne en territoire occupé, des explosions signalées près du pont de Crimée', extrait: 'Les forces ukrainiennes avaient déjà frappé le pont de Crimée en novembre, endommageant ses parties routière et ferroviaire et provoquant l\'effondrement d\'une partie de l\'ouvrage.' }
+      ]
     }
   ],
   "memo": [
@@ -748,7 +808,126 @@ window.SCOOP_DAYS['2026-12-18'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel titre de William Sheller figure parmi ses plus connus, selon franceinfo ?",
+          "c": [
+            "Un homme heureux",
+            "Le Sud",
+            "Ma petite entreprise",
+            "Foule sentimentale"
+          ],
+          "a": 0,
+          "x": "franceinfo : il est « connu notamment pour son titre Un homme heureux ».",
+          "qv": [
+            "Quelle chanson franceinfo cite-t-elle d'abord à propos de William Sheller ?",
+            "Le chanteur mort jeudi à 80 ans est surtout connu pour quel titre ?",
+            "Quel morceau est associé à William Sheller dans le titre de franceinfo ?",
+            "« Un homme heureux » est un titre de quel chanteur mort à 80 ans ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "La mort de William Sheller a été annoncée par sa fille sur Facebook.",
+          "a": true,
+          "x": "franceinfo : sa fille Johanna Hand l'a annoncée sur Facebook.",
+          "vv": [
+            {
+              "q": "William Sheller est mort à 70 ans.",
+              "a": false,
+              "x": "Il avait 80 ans."
+            },
+            {
+              "q": "Emmanuel Macron a qualifié William Sheller de « monument de la chanson française ».",
+              "a": true,
+              "x": "Le Monde : « monument de la chanson française s'en est allé »."
+            },
+            {
+              "q": "William Sheller est mort mercredi.",
+              "a": false,
+              "x": "France 24, franceinfo : jeudi."
+            },
+            {
+              "q": "Sa fille s'appelle Johanna Hand.",
+              "a": true,
+              "x": "franceinfo, Le Figaro : Johanna Hand."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Qu'est-ce qui empêche Sara Duterte de se présenter à la présidentielle de 2028 ?",
+          "c": [
+            "Sa destitution la rend inéligible",
+            "Elle a renoncé à se présenter",
+            "Son parti ne l'a pas investie",
+            "Elle a démissionné"
+          ],
+          "a": 0,
+          "x": "Le Monde, BBC News : la condamnation la rend inéligible.",
+          "qv": [
+            "Quelle conséquence la destitution a-t-elle pour Sara Duterte en 2028 ?",
+            "Pourquoi Sara Duterte ne pourra-t-elle pas être candidate en 2028 ?",
+            "Que prévoit la sanction prononcée contre Sara Duterte ?",
+            "Quelle sanction accompagne la destitution de Sara Duterte, selon la BBC ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel organe du Parlement philippin a destitué la vice-présidente Sara Duterte ?",
+          "a": [
+            "Sénat",
+            "le Sénat",
+            "senat"
+          ],
+          "x": "Le Monde : « le Sénat philippin destitue » la vice-présidente.",
+          "qv": [
+            "Quelle chambre a prononcé la destitution de Sara Duterte ?",
+            "Qui a voté la destitution de la vice-présidente philippine ?",
+            "Quelle assemblée philippine a rendu Sara Duterte inéligible ?",
+            "Selon Le Monde, quelle institution destitue Sara Duterte ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Qu'est-ce qui est suspendu sur le pont de Crimée après l'attaque ?",
+          "c": [
+            "La circulation",
+            "Le chantier de réparation",
+            "L'accès aux journalistes",
+            "Le trafic maritime uniquement"
+          ],
+          "a": 0,
+          "x": "Le Monde, France 24 : « la circulation est actuellement suspendue ».",
+          "qv": [
+            "Que suspendent les autorités russes après l'attaque du pont de Crimée ?",
+            "Quelle conséquence immédiate l'attaque a-t-elle sur le pont de Crimée ?",
+            "France 24 titre sur quelle mesure prise sur le pont ?",
+            "Après la frappe, qu'est-il arrêté sur le pont reliant la Crimée à la Russie ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🎯 Attaque",
+          "src": "Dépêche :\n\nLe Sénat philippin a destitué vendredi la vice-présidente Sara Duterte et l'a rendue inéligible. Elle était la favorite de la présidentielle de 2028. Elle dit que sa destitution est « no surprise » et n'avoir pas fait pression sur les sénateurs.\n\nRédige une **attaque** de 250 signes maximum.",
+          "max": 250,
+          "model": "Le Sénat philippin a destitué vendredi la vice-présidente Sara Duterte et l'a rendue inéligible, ce qui l'écarte de la présidentielle de 2028, où elle était favorite.",
+          "crit": [
+            "250 signes maximum",
+            "La destitution par le Sénat est annoncée d'emblée",
+            "L'inéligibilité ou la présidentielle de 2028 apparaît",
+            "Ton factuel, sans jugement"
+          ]
+        }
+      ]
     }
   ],
+  "updates": [{ "at": "11:00", "stories": [10, 11, 12] }],
   "shorts": []
 };
