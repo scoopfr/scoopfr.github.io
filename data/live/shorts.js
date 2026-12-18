@@ -1,53 +1,21 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-17T21:47:11.566Z' }, /*DATA*/{
- "date": "2026-12-17",
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-18T10:56:32.547Z' }, /*DATA*/{
+ "date": "2026-12-18",
  "videos": [
-  {
-   "id": "6MQV6C4H1Zg",
-   "source": "Brut",
-   "title": "Ginette Kolinka : L'importance du devoir de mémoire",
-   "published": "2026-12-17T05:00:56+00:00",
-   "story": 0,
-   "curated": true
-  },
   {
    "id": "j-V-Yuthkh8",
    "source": "franceinfo",
    "title": "Affaire Epstein : le Congrès américain contourne le veto de Donald Trump",
    "published": "2026-12-17T21:23:22+00:00",
-   "story": 2,
+   "story": 0,
    "curated": false
   },
   {
-   "id": "O72cRKZeYcM",
-   "source": "TV5MONDE Info",
-   "title": "Syrie : 4 casques bleus tués par une frappe",
-   "published": "2026-12-17T13:07:00+00:00",
-   "story": 3,
-   "curated": false
-  },
-  {
-   "id": "nUUWd587cPI",
-   "source": "TV5MONDE Info",
-   "title": "Ukraine-Russie : 500 prisonniers libérés",
-   "published": "2026-12-16T11:30:03+00:00",
-   "story": 5,
-   "curated": true
-  },
-  {
-   "id": "3VBWoU9P69E",
+   "id": "gzSKX2ZT7W0",
    "source": "HugoDécrypte",
-   "title": "La Russie et l’Ukraine mènent en ce moment le plus important échange de prisonniers depuis 2022",
-   "published": "2026-12-16T18:14:05+00:00",
-   "story": 12,
-   "curated": false
-  },
-  {
-   "id": "U27hFdwwahE",
-   "source": "AFP",
-   "title": "Toulouse devient la 3e ville la plus peuplée de France",
-   "published": "2026-12-17T16:34:33+00:00",
-   "story": 15,
+   "title": "L’hommage émouvant à Ginette Kolinka aux Invalides",
+   "published": "2026-12-18T09:26:20+00:00",
+   "story": 1,
    "curated": false
   },
   {
@@ -55,7 +23,207 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-17T21:47:11.566Z' }, /*DAT
    "source": "franceinfo",
    "title": "Le journaliste et documentariste Serge Moati s'est éteint",
    "published": "2026-12-17T19:30:36+00:00",
-   "story": 16,
+   "story": 5,
+   "curated": false
+  },
+  {
+   "id": "i2IQcWwhzIQ",
+   "source": "Le Monde",
+   "title": "L’audition de ce ministre américain central dans l’affaire Nvidia au Sénat",
+   "published": "2026-12-18T08:30:54+00:00",
+   "story": 6,
+   "curated": false
+  },
+  {
+   "id": "2wdcvP7a95Q",
+   "source": "euronews",
+   "title": "Le siège du parti Vox perquisitionné après une demande d’enquête du Parquet européen",
+   "published": "2026-12-18T06:26:34+00:00",
+   "story": 7,
+   "curated": false
+  },
+  {
+   "id": "CbHXK7Mk73Q",
+   "source": "Le Monde",
+   "title": "Guerre en Ukraine : tout comprendre au projet de défense antibalistique « Freyja »",
+   "published": "2026-12-16T18:30:54+00:00",
+   "story": 12,
+   "curated": false
+  },
+  {
+   "id": "E3T6qa2NIic",
+   "source": "TF1 INFO",
+   "title": "Une \"guerre des sapins\" entre lycéens à Paris",
+   "published": "2026-12-18T10:44:37+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "khPnUmrt4Tg",
+   "source": "HugoDécrypte",
+   "title": "Ces pompiers déguisés en lutins du Père Noël ont apporté des cadeaux aux enfants malades",
+   "published": "2026-12-18T10:30:15+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Ey0iQDzSRuE",
+   "source": "TF1 INFO",
+   "title": "Grasse : ces étudiants dorment dans des cellules de prison réhabilitées",
+   "published": "2026-12-18T10:28:55+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Hh0OPMBqjTU",
+   "source": "Brut",
+   "title": "TOP 5 des meilleures actions du sport amateur de la semaine.",
+   "published": "2026-12-18T09:19:14+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "uEBYJf3kiS4",
+   "source": "euronews",
+   "title": "Explosion meurtrière en Serbie : l'UE débloque une aide de 60 millions d'euros",
+   "published": "2026-12-18T09:17:23+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "tJCoWDmD1Yw",
+   "source": "euronews",
+   "title": "L'Europe fait face à un \"tsunami de cocaïne\", la quantité de drogues non-saisies inquiète",
+   "published": "2026-12-18T09:13:12+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "FnyJgHcFa54",
+   "source": "franceinfo",
+   "title": "Mobilisations du 19 décembre : les centres-villes interdits ?",
+   "published": "2026-12-18T09:03:26+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "4fkQuVZmr4w",
+   "source": "franceinfo",
+   "title": "Sécheresse : y aura-til des sapins à Noël ?",
+   "published": "2026-12-18T09:00:29+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ADd2EoHdq78",
+   "source": "TF1 INFO",
+   "title": "Luka, 21 ans, est toujours introuvable, une enquête pour enlèvement ouverte",
+   "published": "2026-12-18T08:30:21+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "OMHoeWWD4lU",
+   "source": "franceinfo",
+   "title": "Procès Luigi Mangione : des personnes campent à New York",
+   "published": "2026-12-18T08:22:13+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "5IIYRWVcPck",
+   "source": "TF1 INFO",
+   "title": "☃️ Aura-t-on de la neige à Noël ?",
+   "published": "2026-12-18T07:54:58+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "yTSW_iO2uWk",
+   "source": "Le Figaro",
+   "title": "Surtourisme : «Je souffre de voir souffrir le musée du Louvre ou le château de Versailles qui",
+   "published": "2026-12-18T07:47:56+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "HyYw8n5t3gQ",
+   "source": "TF1 INFO",
+   "title": "Présidentielle : les images du dernier meeting de Jean-Luc Mélenchon en Guadeloupe",
+   "published": "2026-12-18T07:13:31+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ez-gStVRzck",
+   "source": "franceinfo",
+   "title": "Jusqu'à 255€ pour quatre heures de stationnement à Paris",
+   "published": "2026-12-18T07:07:43+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "azFtGikH-7Q",
+   "source": "euronews",
+   "title": "L’UE inflige 1,91 milliard € d’amende à TikTok et impose une refonte de ses fonctions addictives",
+   "published": "2026-12-18T06:30:39+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "wqKFAgwQNfQ",
+   "source": "franceinfo",
+   "title": "Une influenceuse chasse française fait polémique en Ukraine",
+   "published": "2026-12-18T06:01:04+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "0GcdaoV-cms",
+   "source": "Le Parisien",
+   "title": "A400M sur la banquise : l'exploit inédit de l'armée française",
+   "published": "2026-12-18T06:00:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "1uelMOgUwB8",
+   "source": "TV5MONDE Info",
+   "title": "Ebola en RD Congo : l'importance du soutien psychologique",
+   "published": "2026-12-18T06:00:24+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "8JYs64BN4dA",
+   "source": "France Culture",
+   "title": "Dans l'ombre de Pétain, ce général est le vrai héros de la bataille de Verdun",
+   "published": "2026-12-18T06:00:14+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "5Jkp1-gci1Y",
+   "source": "France Inter",
+   "title": "Le Zimsterne : le biscuit star de Noël",
+   "published": "2026-12-18T06:00:06+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "2vsCcihcUfQ",
+   "source": "franceinfo",
+   "title": "Marchés de Noël en Allemagne : la sécurité à tout prix",
+   "published": "2026-12-18T05:01:25+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "33Jtw-bXuC4",
+   "source": "franceinfo",
+   "title": "Natacha Polony veut supprimer le bac",
+   "published": "2026-12-17T21:58:58+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -151,174 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-17T21:47:11.566Z' }, /*DAT
    "source": "franceinfo",
    "title": "Le revente de données personnelles volées se \"démocratise\"",
    "published": "2026-12-17T19:02:02+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "t-YJDVCPMvo",
-   "source": "Le Monde",
-   "title": "Pourquoi les produits ultra-transformés sont-ils mauvais pour notre santé ?",
-   "published": "2026-12-17T19:00:35+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "_xYgXuPAFGQ",
-   "source": "France 24",
-   "title": "Tunisie : 16 ans après la Révolution, les problèmes sociaux persistent",
-   "published": "2026-12-17T18:56:23+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "5rQD-yf9LfU",
-   "source": "Le Figaro",
-   "title": "Tableau «Marianne rêve» à l'Assemblée nationale : «Il y a l'appauvrissement formel de la création",
-   "published": "2026-12-17T18:51:21+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "UX29h7rDQBo",
-   "source": "RFI",
-   "title": "Kemi Seba : pots-de-vin présumés ou préparation d’une caution ?",
-   "published": "2026-12-17T18:45:04+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "nOiD1jDRbEA",
-   "source": "Le Parisien",
-   "title": "Une ancienne prison transformée en résidence étudiante",
-   "published": "2026-12-17T18:35:23+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ZmcA6kGsn9U",
-   "source": "Brut",
-   "title": "Voici ce que contient le projet de loi sur l’interdiction des réseaux sociaux aux moins de 15 ans.",
-   "published": "2026-12-17T18:17:08+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "mjQHTgQIYg8",
-   "source": "AFP",
-   "title": "Un \"Super El Niño\" frappe la planète",
-   "published": "2026-12-17T18:02:24+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Fbpb_1zpOLQ",
-   "source": "franceinfo",
-   "title": "Qui veut encore de la Ligue 1 ?",
-   "published": "2026-12-17T18:01:21+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Y0YpoJ2iE5E",
-   "source": "Le Monde",
-   "title": "Pourquoi la présence du RN a suscité l’indignation ?",
-   "published": "2026-12-17T18:00:28+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "S8WeUrX6HL0",
-   "source": "franceinfo",
-   "title": "Le malaise des élus RN face à la presse",
-   "published": "2026-12-17T17:30:58+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "iAfa217OB1Q",
-   "source": "France Inter",
-   "title": "Faut-il faire ses courses avec ses enfants ?",
-   "published": "2026-12-17T17:30:27+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "PxJS5qpM6TM",
-   "source": "Le Figaro",
-   "title": "Les jeunes sont-ils plus fiers d’être français que leurs parents ?",
-   "published": "2026-12-17T17:30:05+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "C83ja6vlBZ8",
-   "source": "euronews",
-   "title": "Budget de l’UE : pour l’eurodéputé Lukas Mandl, le contenu de l’accord prime sur la rapidité",
-   "published": "2026-12-17T17:23:17+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "WuT7FUWqp0U",
-   "source": "TF1 INFO",
-   "title": "Ils ne supportent plus les terrains de padel en face de chez eux !",
-   "published": "2026-12-17T17:22:08+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "xAX4SaalAyA",
-   "source": "France 24",
-   "title": "Nigeria : les \"Mining Marshals\" déployés contre l’exploitation minière illégale",
-   "published": "2026-12-17T17:18:09+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "iSk2Gw6KZJM",
-   "source": "franceinfo",
-   "title": "Marine le Pen, \"extrêmement zen\" ?",
-   "published": "2026-12-17T17:01:44+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "tb0tUn4TE3I",
-   "source": "Brut",
-   "title": "Un sanglier se balade sur des toits sans que l’on sache comment il s’est retrouvé là.",
-   "published": "2026-12-17T17:01:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "mmFFxAeQRb4",
-   "source": "Le Parisien",
-   "title": "Team du château : un an de prison ferme pour Mounim Sabhi",
-   "published": "2026-12-17T16:43:01+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "pM3QHoS6KIA",
-   "source": "TV5MONDE Info",
-   "title": "Décembre : diasporas en fête à Abidjan et Cotonou",
-   "published": "2026-12-17T16:03:02+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "JkF3wLDegoY",
-   "source": "franceinfo",
-   "title": "La fin du devoir conjugal",
-   "published": "2026-12-17T16:01:19+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "YzxRFOpMxmY",
-   "source": "TF1 INFO",
-   "title": "Des milliers de foyers privés d'internet à cause d'une énorme bourde sur un chantier de construction",
-   "published": "2026-12-17T15:50:47+00:00",
    "story": null,
    "curated": false
   }
