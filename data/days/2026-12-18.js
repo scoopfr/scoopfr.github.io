@@ -1,4 +1,4 @@
-/* Scoop — édition du 2026-12-18 */
+/* Scoop — édition du 2026-12-18 (mise à jour de secours sans IA) */
 window.SCOOP_DAYS = window.SCOOP_DAYS || {};
 window.SCOOP_DAYS['2026-12-18'] = {
   "date": "2026-12-18",
@@ -72,19 +72,34 @@ window.SCOOP_DAYS['2026-12-18'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/18/affaire-epstein-le-congres-inflige-une-humiliation-a-donald-trump-en-surmontant-son-veto-et-impose-plus-de-transparence_6822758_3210.html", titre: 'Affaire Epstein : le Congrès inflige une humiliation à Donald Trump en surmontant son veto et impose plus de transparence', extrait: 'Alors que la future majorité démocrate promet de redoubler d’efforts dans ce dossier, le Sénat et la Chambre, par deux votes bipartisans quasi unanimes, ont donné force de loi à un texte visant à surmonter les entraves posées par le ministè...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/affaire-epstein-le-congres-inflige-une-humiliation-a-donald-trump-en-surmontant-son-veto-et-impose-plus-de-transparence_6822758_3210.html",
+          "titre": "Affaire Epstein : le Congrès inflige une humiliation à Donald Trump en surmontant son veto et impose plus de transparence",
+          "extrait": "Alors que la future majorité démocrate promet de redoubler d’efforts dans ce dossier, le Sénat et la Chambre, par deux votes bipartisans quasi unanimes, ont donné force de loi à un texte visant à surmonter les entraves posées par le ministè..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-contourne-a-la-quasi-unanimite-le-veto-de-donald-trump-qui-s-opposait-a-une-loi-visant-plus-de-transparence-dans-l-affaire-epstein_8334078.html#xtor=RSS-3-[lestitres]", titre: 'Affaire Epstein : le Congrès américain contourne à la quasi-unanimité le veto de Donald Trump, qui s\'opposait à une loi visant plus de transparence', extrait: 'Le président républicain avait bloqué le texte mercredi soir juste avant son entrée en vigueur, affirmant qu\'il "porterait préjudice aux victimes" de Jeffrey Epstein et jugeant cette loi "manifestement anticonstitutionnelle".' },
+          "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-contourne-a-la-quasi-unanimite-le-veto-de-donald-trump-qui-s-opposait-a-une-loi-visant-plus-de-transparence-dans-l-affaire-epstein_8334078.html#xtor=RSS-3-[lestitres]",
+          "titre": "Affaire Epstein : le Congrès américain contourne à la quasi-unanimité le veto de Donald Trump, qui s'opposait à une loi visant plus de transparence",
+          "extrait": "Le président républicain avait bloqué le texte mercredi soir juste avant son entrée en vigueur, affirmant qu'il \"porterait préjudice aux victimes\" de Jeffrey Epstein et jugeant cette loi \"manifestement anticonstitutionnelle\"."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-affaire-epstein-le-congr%C3%A8s-contourne-officiellement-le-veto-de-trump-apr%C3%A8s-un-vote-au-s%C3%A9nat", titre: 'Affaire Epstein: le Congrès contourne officiellement le veto de Trump et lui inflige un revers humiliant', extrait: 'Le Congrès américain a voté jeudi 17 décembre pour contourner formellement le veto de Donald Trump sur une loi exigeant plus de transparence dans l\'affaire Epstein, infligeant un camouflet cinglant au président républicain. « Je n\'ai rien à...' },
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-affaire-epstein-le-congr%C3%A8s-contourne-officiellement-le-veto-de-trump-apr%C3%A8s-un-vote-au-s%C3%A9nat",
+          "titre": "Affaire Epstein: le Congrès contourne officiellement le veto de Trump et lui inflige un revers humiliant",
+          "extrait": "Le Congrès américain a voté jeudi 17 décembre pour contourner formellement le veto de Donald Trump sur une loi exigeant plus de transparence dans l'affaire Epstein, infligeant un camouflet cinglant au président républicain. « Je n'ai rien à..."
+        },
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/etats-unis-affaire-epstein-le-congres-inflige-a-trump-un-desaveu-cinglant-en-passant-outre-son-veto_296244", titre: 'Affaire Epstein : le Congrès inflige à Trump un “désaveu cinglant” en passant outre son veto', extrait: 'La Chambre des représentants et le Sénat, tous deux contrôlés par les ‌républicains, ont décidé jeudi à une majorité écrasante d’outrepasser le veto présidentiel opposé la veille à un projet de loi exigeant plus de transparence dans l’affai...' },
+          "url": "https://www.courrierinternational.com/article/etats-unis-affaire-epstein-le-congres-inflige-a-trump-un-desaveu-cinglant-en-passant-outre-son-veto_296244",
+          "titre": "Affaire Epstein : le Congrès inflige à Trump un “désaveu cinglant” en passant outre son veto",
+          "extrait": "La Chambre des représentants et le Sénat, tous deux contrôlés par les ‌républicains, ont décidé jeudi à une majorité écrasante d’outrepasser le veto présidentiel opposé la veille à un projet de loi exigeant plus de transparence dans l’affai..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss", titre: 'Trump says he has \'nothing to hide\' after Congress overrides Epstein files veto', extrait: 'The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims\' privacy at risk and opened officials to legal "attack".' }
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+          "titre": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+          "extrait": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
+        }
       ]
     },
     {
@@ -96,16 +111,28 @@ window.SCOOP_DAYS['2026-12-18'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/18/nous-sommes-devenus-votre-voix-lors-de-l-hommage-a-ginette-kolinka-l-emotion-des-eleves-et-la-gravite-d-emmanuel-macron-contre-cet-odieux-antisemitisme_6822756_3224.html", titre: '« Nous sommes devenus votre voix » : lors de l’hommage à Ginette Kolinka, l’émotion des élèves et la gravité d’Emmanuel Macron contre « cet odieux antisémitisme »', extrait: 'Une cérémonie aux Invalides avec 200 jeunes a salué la survivante de la Shoah au sourire lumineux et au langage cru, morte le 9 décembre dans sa cent-deuxième année, après un inlassable travail de mémoire.' },
+          "url": "https://www.lemonde.fr/societe/article/2026/12/18/nous-sommes-devenus-votre-voix-lors-de-l-hommage-a-ginette-kolinka-l-emotion-des-eleves-et-la-gravite-d-emmanuel-macron-contre-cet-odieux-antisemitisme_6822756_3224.html",
+          "titre": "« Nous sommes devenus votre voix » : lors de l’hommage à Ginette Kolinka, l’émotion des élèves et la gravité d’Emmanuel Macron contre « cet odieux antisémitisme »",
+          "extrait": "Une cérémonie aux Invalides avec 200 jeunes a salué la survivante de la Shoah au sourire lumineux et au langage cru, morte le 9 décembre dans sa cent-deuxième année, après un inlassable travail de mémoire."
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/france/171226/ginette-kolinka-l-hommage-et-l-offense", titre: 'Ginette Kolinka: l’hommage et l’offense', extrait: 'Un hommage national a été rendu aux Invalides jeudi 17 décembre à Ginette Kolinka, rescapée de la Shoah, décédée le 9 décembre 2026 à l’âge de 101 ans. Le Rassemblement national y était représenté, contre le souhait de la famille, suscitant...' },
+          "url": "https://www.mediapart.fr/journal/france/171226/ginette-kolinka-l-hommage-et-l-offense",
+          "titre": "Ginette Kolinka: l’hommage et l’offense",
+          "extrait": "Un hommage national a été rendu aux Invalides jeudi 17 décembre à Ginette Kolinka, rescapée de la Shoah, décédée le 9 décembre 2026 à l’âge de 101 ans. Le Rassemblement national y était représenté, contre le souhait de la famille, suscitant..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/societe/4270812-20261218-fort-plus-cours-comment-ginette-kolinka-marque-generations-eleves?at_medium=display&at_campaign=149", titre: '« C’était fort plus que dans les cours »… Comment Ginette Kolinka a marqué des générations d’élèves', extrait: 'Des dizaines d’élèves étaient présents ce jeudi aux Invalides, lors de l’hommage à Ginette Kolinka, rescapée de la Shoah, qui n’a cessé de témoigner de l’horreur des camps de concentration dans les collèges et lycées' },
+          "url": "https://www.20minutes.fr/societe/4270812-20261218-fort-plus-cours-comment-ginette-kolinka-marque-generations-eleves?at_medium=display&at_campaign=149",
+          "titre": "« C’était fort plus que dans les cours »… Comment Ginette Kolinka a marqué des générations d’élèves",
+          "extrait": "Des dizaines d’élèves étaient présents ce jeudi aux Invalides, lors de l’hommage à Ginette Kolinka, rescapée de la Shoah, qui n’a cessé de témoigner de l’horreur des camps de concentration dans les collèges et lycées"
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/%C3%A9missions/politique/20261217-hommage-national-%C3%A0-ginette-kolinka-le-rassemblement-national-rattrap%C3%A9-par-son-pass%C3%A9", titre: 'Hommage national à Ginette Kolinka : Le Rassemblement National rattrapé par son passé', extrait: 'En 2018, le Front national change de nom pour devenir le Rassemblement National, mais son passé de parti antisémite continue, malgré la stratégie de dédiabolisation, de le poursuivre. Et quand la France rend un hommage national à Ginette Ko...' }
+          "url": "https://www.france24.com/fr/%C3%A9missions/politique/20261217-hommage-national-%C3%A0-ginette-kolinka-le-rassemblement-national-rattrap%C3%A9-par-son-pass%C3%A9",
+          "titre": "Hommage national à Ginette Kolinka : Le Rassemblement National rattrapé par son passé",
+          "extrait": "En 2018, le Front national change de nom pour devenir le Rassemblement National, mais son passé de parti antisémite continue, malgré la stratégie de dédiabolisation, de le poursuivre. Et quand la France rend un hommage national à Ginette Ko..."
+        }
       ]
     },
     {
@@ -117,13 +144,22 @@ window.SCOOP_DAYS['2026-12-18'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/societe/manifestations/a-quoi-faut-il-s-attendre-pour-la-journee-de-mobilisation-du-19-decembre-jugee-a-haut-risque-par-laurent-nunez_8331660.html#xtor=RSS-3-[lestitres]", titre: 'A quoi faut-il s\'attendre pour la journée de mobilisation du 19 décembre, jugée à "haut risque" par Laurent Nuñez ?', extrait: 'Les autorités redoutent des pillages et des dégradations pour cette nouvelle journée de manifestations contre la vie chère. Les appels à se mobiliser sur les réseaux sociaux se sont multipliés et les gilets jaunes ainsi que certains syndica...' },
+          "url": "https://www.franceinfo.fr/societe/manifestations/a-quoi-faut-il-s-attendre-pour-la-journee-de-mobilisation-du-19-decembre-jugee-a-haut-risque-par-laurent-nunez_8331660.html#xtor=RSS-3-[lestitres]",
+          "titre": "A quoi faut-il s'attendre pour la journée de mobilisation du 19 décembre, jugée à \"haut risque\" par Laurent Nuñez ?",
+          "extrait": "Les autorités redoutent des pillages et des dégradations pour cette nouvelle journée de manifestations contre la vie chère. Les appels à se mobiliser sur les réseaux sociaux se sont multipliés et les gilets jaunes ainsi que certains syndica..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/mobilisation-du-19-decembre-aucune-manifestation-dans-les-centres-villes-annonce-laurent-nunez-20261217", titre: 'Manifestations du 19 décembre : pas de cortèges dans les centres-villes, 70.000 forces de l’ordre mobilisées… Laurent Nuñez annonce un dispositif massif', extrait: 'Le ministre de l’Intérieur a dévoilé jeudi un dispositif de sécurité massif sur l’ensemble du territoire pour ce samedi «extrêmement commerçant». Le gouvernement craint une journée similaire à celle du 17 octobre.' },
+          "url": "https://www.lefigaro.fr/actualite-france/mobilisation-du-19-decembre-aucune-manifestation-dans-les-centres-villes-annonce-laurent-nunez-20261217",
+          "titre": "Manifestations du 19 décembre : pas de cortèges dans les centres-villes, 70.000 forces de l’ordre mobilisées… Laurent Nuñez annonce un dispositif massif",
+          "extrait": "Le ministre de l’Intérieur a dévoilé jeudi un dispositif de sécurité massif sur l’ensemble du territoire pour ce samedi «extrêmement commerçant». Le gouvernement craint une journée similaire à celle du 17 octobre."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/societe/4270705-20261218-manifestations-19-decembre-quoi-attendre-journee-mobilisation-quelques-jours-noel?at_medium=display&at_campaign=149", titre: 'Manifestations du 19 décembre : A quoi s’attendre pour cette journée de mobilisation à quelques jours de Noël ?', extrait: 'À l’aube d’une mobilisation que le gouvernement juge « à haut risque », les commerces de centre-ville craignent de revivre le 17 octobre au pire moment de l’année' }
+          "url": "https://www.20minutes.fr/societe/4270705-20261218-manifestations-19-decembre-quoi-attendre-journee-mobilisation-quelques-jours-noel?at_medium=display&at_campaign=149",
+          "titre": "Manifestations du 19 décembre : A quoi s’attendre pour cette journée de mobilisation à quelques jours de Noël ?",
+          "extrait": "À l’aube d’une mobilisation que le gouvernement juge « à haut risque », les commerces de centre-ville craignent de revivre le 17 octobre au pire moment de l’année"
+        }
       ]
     },
     {
@@ -135,10 +171,16 @@ window.SCOOP_DAYS['2026-12-18'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/police/le-conseil-constitutionnel-valide-la-loi-instaurant-une-presomption-d-usage-legal-des-armes-par-les-forces-de-l-ordre_8334117.html#xtor=RSS-3-[lestitres]", titre: 'Le Conseil constitutionnel valide la loi instaurant une présomption d\'usage légal des armes par les forces de l\'ordre', extrait: 'Adopté définitivement le 20 novembre, le texte avait été déféré au Conseil constitutionnel par des parlementaires de gauche. Les Sages l\'ont validé en émettant deux réserves.' },
+          "url": "https://www.franceinfo.fr/faits-divers/police/le-conseil-constitutionnel-valide-la-loi-instaurant-une-presomption-d-usage-legal-des-armes-par-les-forces-de-l-ordre_8334117.html#xtor=RSS-3-[lestitres]",
+          "titre": "Le Conseil constitutionnel valide la loi instaurant une présomption d'usage légal des armes par les forces de l'ordre",
+          "extrait": "Adopté définitivement le 20 novembre, le texte avait été déféré au Conseil constitutionnel par des parlementaires de gauche. Les Sages l'ont validé en émettant deux réserves."
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/france/171226/le-conseil-constitutionnel-valide-la-loi-permis-de-tuer-en-faisant-mine-de-l-encadrer", titre: 'Le Conseil constitutionnel valide la loi «permis de tuer» en faisant mine de l’encadrer', extrait: 'Saisi par la gauche, le Conseil constitutionnel a jugé, jeudi 17 décembre, que la présomption d’usage légal des armes accordée aux forces de l’ordre répondait à «un objectif d’intérêt général». Il assortit toutefois sa décision d’une réserv...' }
+          "url": "https://www.mediapart.fr/journal/france/171226/le-conseil-constitutionnel-valide-la-loi-permis-de-tuer-en-faisant-mine-de-l-encadrer",
+          "titre": "Le Conseil constitutionnel valide la loi «permis de tuer» en faisant mine de l’encadrer",
+          "extrait": "Saisi par la gauche, le Conseil constitutionnel a jugé, jeudi 17 décembre, que la présomption d’usage légal des armes accordée aux forces de l’ordre répondait à «un objectif d’intérêt général». Il assortit toutefois sa décision d’une réserv..."
+        }
       ]
     },
     {
@@ -150,10 +192,16 @@ window.SCOOP_DAYS['2026-12-18'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/18/au-proces-bollore-la-defense-plaide-l-absence-d-offre-corruptrice-et-demande-la-relaxe_6822755_3224.html", titre: 'Au procès Bolloré, la défense plaide « l’absence d’offre corruptrice » et demande la relaxe', extrait: 'Les conseils de Vincent Bolloré et de deux de ses ex-subordonnés ont estimé qu’« il n’y a pas dans ce dossier de faisceaux d’indices graves et concordants », jeudi 17 décembre, au dernier jour du procès à Paris de l’homme d’affaires, jugé n...' },
+          "url": "https://www.lemonde.fr/societe/article/2026/12/18/au-proces-bollore-la-defense-plaide-l-absence-d-offre-corruptrice-et-demande-la-relaxe_6822755_3224.html",
+          "titre": "Au procès Bolloré, la défense plaide « l’absence d’offre corruptrice » et demande la relaxe",
+          "extrait": "Les conseils de Vincent Bolloré et de deux de ses ex-subordonnés ont estimé qu’« il n’y a pas dans ce dossier de faisceaux d’indices graves et concordants », jeudi 17 décembre, au dernier jour du procès à Paris de l’homme d’affaires, jugé n..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261217-proc%C3%A8s-bollor%C3%A9-la-d%C3%A9fense-plaide-la-relaxe-et-d%C3%A9nonce-une-proc%C3%A9dure-pour-faire-tomber-le-milliardaire", titre: 'Procès Bolloré: la défense plaide la relaxe et dénonce une procédure «pour faire tomber» le milliardaire', extrait: 'Au dernier jour du procès de Vincent Bolloré à Paris, ses avocats ont plaidé la relaxe jeudi 17 décembre. Ils estiment que le dossier de corruption présumée du président togolais Faure Gnassingbé est vide de preuves. La défense a aussi déno...' }
+          "url": "https://www.rfi.fr/fr/france/20261217-proc%C3%A8s-bollor%C3%A9-la-d%C3%A9fense-plaide-la-relaxe-et-d%C3%A9nonce-une-proc%C3%A9dure-pour-faire-tomber-le-milliardaire",
+          "titre": "Procès Bolloré: la défense plaide la relaxe et dénonce une procédure «pour faire tomber» le milliardaire",
+          "extrait": "Au dernier jour du procès de Vincent Bolloré à Paris, ses avocats ont plaidé la relaxe jeudi 17 décembre. Ils estiment que le dossier de corruption présumée du président togolais Faure Gnassingbé est vide de preuves. La défense a aussi déno..."
+        }
       ]
     },
     {
@@ -165,10 +213,16 @@ window.SCOOP_DAYS['2026-12-18'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/17/le-journaliste-serge-moati-observateur-de-longue-date-de-la-vie-politique-francaise-est-mort_6822586_3382.html", titre: 'Le journaliste Serge Moati, observateur de longue date de la vie politique française, est mort', extrait: 'Sa disparition, survenue jeudi, « des suites d’un infarctus », à Boulogne-Billancourt, a été annoncée par sa famille à l’Agence France-Presse. Il avait 80 ans.' },
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/17/le-journaliste-serge-moati-observateur-de-longue-date-de-la-vie-politique-francaise-est-mort_6822586_3382.html",
+          "titre": "Le journaliste Serge Moati, observateur de longue date de la vie politique française, est mort",
+          "extrait": "Sa disparition, survenue jeudi, « des suites d’un infarctus », à Boulogne-Billancourt, a été annoncée par sa famille à l’Agence France-Presse. Il avait 80 ans."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/economie/medias/le-journaliste-et-documentariste-serge-moati-presentateur-de-l-emission-politique-ripostes-est-mort-a-l-age-de-80-ans_8333943.html#xtor=RSS-3-[lestitres]", titre: 'Le journaliste et documentariste Serge Moati, présentateur de l\'émission politique "Ripostes", est mort à l\'âge de 80 ans', extrait: '"La famille de Serge Moati annonce son décès ce matin à l\'hôpital Ambroise-Paré des suites d\'un infarctus", ont déclaré ses proches dans un communiqué transmis à l\'AFP.' }
+          "url": "https://www.franceinfo.fr/economie/medias/le-journaliste-et-documentariste-serge-moati-presentateur-de-l-emission-politique-ripostes-est-mort-a-l-age-de-80-ans_8333943.html#xtor=RSS-3-[lestitres]",
+          "titre": "Le journaliste et documentariste Serge Moati, présentateur de l'émission politique \"Ripostes\", est mort à l'âge de 80 ans",
+          "extrait": "\"La famille de Serge Moati annonce son décès ce matin à l'hôpital Ambroise-Paré des suites d'un infarctus\", ont déclaré ses proches dans un communiqué transmis à l'AFP."
+        }
       ]
     },
     {
@@ -180,17 +234,26 @@ window.SCOOP_DAYS['2026-12-18'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/18/scandale-nvidia-face-aux-questions-pressantes-des-senateurs-americains-les-contre-feux-du-secretaire-au-commerce-howard-lutnick_6822764_3210.html", titre: 'Scandale Nvidia : face aux questions pressantes des sénateurs américains, les contre-feux du secrétaire au commerce, Howard Lutnick', extrait: 'Ce proche de Trump est sur la sellette depuis que son administration a tardé à placer sur la liste rouge des entreprises étrangères la société Megaspeed, soupçonnée d’avoir été au cœur d’une vaste contrebande de puces dernier cri vers la Ch...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/scandale-nvidia-face-aux-questions-pressantes-des-senateurs-americains-les-contre-feux-du-secretaire-au-commerce-howard-lutnick_6822764_3210.html",
+          "titre": "Scandale Nvidia : face aux questions pressantes des sénateurs américains, les contre-feux du secrétaire au commerce, Howard Lutnick",
+          "extrait": "Ce proche de Trump est sur la sellette depuis que son administration a tardé à placer sur la liste rouge des entreprises étrangères la société Megaspeed, soupçonnée d’avoir été au cœur d’une vaste contrebande de puces dernier cri vers la Ch..."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/le-ministre-americain-du-commerce-howard-lutnick-dement-toute-responsabilite-dans-le-scandale-nvidia"
         },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2307823/lutnick-commerce-audience-nvidia-megaspeed", titre: 'Affaire Nvidia : le secrétaire au Commerce Lutnick se dédouane de toute responsabilité', extrait: 'L\'audience publique, qui s\'annonce tendue, porte sur son rôle dans ce scandale lié à la sécurité nationale.' },
+          "url": "https://ici.radio-canada.ca/article/info/2307823/lutnick-commerce-audience-nvidia-megaspeed",
+          "titre": "Affaire Nvidia : le secrétaire au Commerce Lutnick se dédouane de toute responsabilité",
+          "extrait": "L'audience publique, qui s'annonce tendue, porte sur son rôle dans ce scandale lié à la sécurité nationale."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss", titre: 'US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing', extrait: 'The US commerce secretary said senators were citing "fake news" while one Republican told him: "You\'re hurting your country."' }
+          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+          "titre": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+          "extrait": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
+        }
       ]
     },
     {
@@ -202,17 +265,26 @@ window.SCOOP_DAYS['2026-12-18'] = {
       "sources": [
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/17/le-siege-du-parti-vox-perquisitionne-apres-une-demande-denquete-du-parquet-europeen", titre: 'Le siège du parti Vox perquisitionné après une demande d’enquête du Parquet européen', extrait: 'Le Parquet européen a demandé d\'enquêter sur Jorge Buxadé, eurodéputé du parti d\'extrême droite, dans le cadre d\'une enquête portant sur des soupçons de malversation et de falsification de documents.' },
+          "url": "https://fr.euronews.com/2026/12/17/le-siege-du-parti-vox-perquisitionne-apres-une-demande-denquete-du-parquet-europeen",
+          "titre": "Le siège du parti Vox perquisitionné après une demande d’enquête du Parquet européen",
+          "extrait": "Le Parquet européen a demandé d'enquêter sur Jorge Buxadé, eurodéputé du parti d'extrême droite, dans le cadre d'une enquête portant sur des soupçons de malversation et de falsification de documents."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/en-espagne-le-siege-de-vox-a-ete-perquisitionne-dans-le-cadre-d-une-enquete-de-detournement-de-fonds-publics"
         },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss", titre: 'Police sent to HQ of Spain\'s far-right Vox party in EU fraud inquiry', extrait: 'It comes as Vox continues talks on forming a potential coalition government as a junior partner.' },
+          "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+          "titre": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+          "extrait": "It comes as Vox continues talks on forming a potential coalition government as a junior partner."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation", titre: 'Spanish police raid Vox headquarters in EU fraud investigation', extrait: 'Spanish police searched the Madrid headquarters of far-right party Vox on Thursday as part of an EU investigation into suspected misuse of European funds, on the same day the party joined talks on the transfer of power following last month\'...' }
+          "url": "https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation",
+          "titre": "Spanish police raid Vox headquarters in EU fraud investigation",
+          "extrait": "Spanish police searched the Madrid headquarters of far-right party Vox on Thursday as part of an EU investigation into suspected misuse of European funds, on the same day the party joined talks on the transfer of power following last month'..."
+        }
       ]
     },
     {
@@ -224,10 +296,16 @@ window.SCOOP_DAYS['2026-12-18'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/ce-qu-il-faut-savoir-sur-chambre-lords-premier-ministre-britannique-veut-abolir", titre: 'Ce qu\'il faut savoir sur la Chambre des Lords, que le Premier ministre britannique veut abolir', extrait: 'Le Premier ministre britannique Andy Burnham a annoncé jeudi vouloir remplacer la Chambre des lords, chambre haute du Royaume-Uni, par un Sénat élu. Le point d\'orgue de plusieurs décennies de réformes. Cinq choses à savoir sur ce corps du P...' },
+          "url": "https://www.france24.com/fr/ce-qu-il-faut-savoir-sur-chambre-lords-premier-ministre-britannique-veut-abolir",
+          "titre": "Ce qu'il faut savoir sur la Chambre des Lords, que le Premier ministre britannique veut abolir",
+          "extrait": "Le Premier ministre britannique Andy Burnham a annoncé jeudi vouloir remplacer la Chambre des lords, chambre haute du Royaume-Uni, par un Sénat élu. Le point d'orgue de plusieurs décennies de réformes. Cinq choses à savoir sur ce corps du P..."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html", titre: 'UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate', extrait: 'Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.' }
+          "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+          "titre": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+          "extrait": "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country."
+        }
       ]
     },
     {
@@ -239,17 +317,26 @@ window.SCOOP_DAYS['2026-12-18'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/18/amazon-lance-la-livraison-de-produits-frais-en-ile-de-france-et-met-fin-a-son-partenariat-avec-monoprix_6822761_3234.html", titre: 'Amazon lance la livraison de produits frais en Ile-de-France et met fin à son partenariat avec Monoprix', extrait: 'Le géant de l’e-commerce prévoit d’étendre la livraison de produits frais à d’autres grandes villes françaises dès 2027.' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/18/amazon-lance-la-livraison-de-produits-frais-en-ile-de-france-et-met-fin-a-son-partenariat-avec-monoprix_6822761_3234.html",
+          "titre": "Amazon lance la livraison de produits frais en Ile-de-France et met fin à son partenariat avec Monoprix",
+          "extrait": "Le géant de l’e-commerce prévoit d’étendre la livraison de produits frais à d’autres grandes villes françaises dès 2027."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/internet/amazon/fruits-legumes-viande-ufs-amazon-se-lance-dans-la-vente-de-produits-frais_8334495.html#xtor=RSS-3-[lestitres]", titre: 'Fruits et légumes, viande, œufs, surgelés… Amazon se lance dans la vente de produits frais', extrait: 'Le géant américain de la livraison à domicile va mettre en place ce nouveau service, apprend vendredi franceinfo. Amazon livre déjà des produits frais aux Etats-Unis et en Angleterre.' },
+          "url": "https://www.franceinfo.fr/internet/amazon/fruits-legumes-viande-ufs-amazon-se-lance-dans-la-vente-de-produits-frais_8334495.html#xtor=RSS-3-[lestitres]",
+          "titre": "Fruits et légumes, viande, œufs, surgelés… Amazon se lance dans la vente de produits frais",
+          "extrait": "Le géant américain de la livraison à domicile va mettre en place ce nouveau service, apprend vendredi franceinfo. Amazon livre déjà des produits frais aux Etats-Unis et en Angleterre."
+        },
         {
           "name": "AFP (via Le Figaro)",
           "url": "https://www.lefigaro.fr/conso/amazon-va-livrer-des-produits-frais-en-quatre-heures-en-ile-de-france-et-met-fin-a-son-partenariat-avec-monoprix-20261218"
         },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/economie/4270851-20261218-rompant-monoprix-amazon-lance-seul-livrer-produits-frais?at_medium=display&at_campaign=149", titre: 'Rompant avec Monoprix, Amazon se lance seul pour livrer des produits frais', extrait: 'Le géant de l’e-commerce compte livrer en quatre heures maximum fruits, légumes, lait ou viande, d’abord en Île-de-France, avant de s’étendre en 2027' }
+          "url": "https://www.20minutes.fr/economie/4270851-20261218-rompant-monoprix-amazon-lance-seul-livrer-produits-frais?at_medium=display&at_campaign=149",
+          "titre": "Rompant avec Monoprix, Amazon se lance seul pour livrer des produits frais",
+          "extrait": "Le géant de l’e-commerce compte livrer en quatre heures maximum fruits, légumes, lait ou viande, d’abord en Île-de-France, avant de s’étendre en 2027"
+        }
       ]
     },
     {
@@ -261,16 +348,28 @@ window.SCOOP_DAYS['2026-12-18'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/18/william-sheller-chanteur-et-compositeur-a-l-electisme-raisonne-est-mort-a-l-age-de-80-ans_6822797_3382.html", titre: 'William Sheller, chanteur et compositeur à l’éclectisme délicat, est mort à l’âge de 80 ans', extrait: 'L’auteur d’« Un homme heureux » et du « Carnet à spirale » avait une culture classique très poussée, même s’il s’est, assez tôt, tourné vers la variété. Un « monument de la chanson française s’en est allé », a réagi Emmanuel Macron.' },
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/18/william-sheller-chanteur-et-compositeur-a-l-electisme-raisonne-est-mort-a-l-age-de-80-ans_6822797_3382.html",
+          "titre": "William Sheller, chanteur et compositeur à l’éclectisme délicat, est mort à l’âge de 80 ans",
+          "extrait": "L’auteur d’« Un homme heureux » et du « Carnet à spirale » avait une culture classique très poussée, même s’il s’est, assez tôt, tourné vers la variété. Un « monument de la chanson française s’en est allé », a réagi Emmanuel Macron."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/culture/musique/chanson-francaise/le-chanteur-william-sheller-connu-notamment-pour-son-titre-un-homme-heureux-est-mort-a-l-age-de-80-ans_5638556.html#xtor=RSS-3-[lestitres]", titre: 'Le chanteur William Sheller, connu notamment pour son titre "Un homme heureux", est mort à l\'âge de 80 ans', extrait: 'Le chanteur s\'est éteint jeudi, a annoncé sa fille Johanna Hand sur Facebook.' },
+          "url": "https://www.franceinfo.fr/culture/musique/chanson-francaise/le-chanteur-william-sheller-connu-notamment-pour-son-titre-un-homme-heureux-est-mort-a-l-age-de-80-ans_5638556.html#xtor=RSS-3-[lestitres]",
+          "titre": "Le chanteur William Sheller, connu notamment pour son titre \"Un homme heureux\", est mort à l'âge de 80 ans",
+          "extrait": "Le chanteur s'est éteint jeudi, a annoncé sa fille Johanna Hand sur Facebook."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/culture/20261218-le-chanteur-et-compositeur-william-sheller-est-mort-%C3%A0-80-ans", titre: 'Le chanteur et compositeur William Sheller est mort à 80 ans', extrait: 'Le chanteur et compositeur William Sheller, artiste prolifique des années 1970 et 1980 avec des titres comme "Rock\'n\'Dollars" et "Un Homme heureux", est décédé jeudi dans son sommeil, à l\'âge de 80 ans.' },
+          "url": "https://www.france24.com/fr/culture/20261218-le-chanteur-et-compositeur-william-sheller-est-mort-%C3%A0-80-ans",
+          "titre": "Le chanteur et compositeur William Sheller est mort à 80 ans",
+          "extrait": "Le chanteur et compositeur William Sheller, artiste prolifique des années 1970 et 1980 avec des titres comme \"Rock'n'Dollars\" et \"Un Homme heureux\", est décédé jeudi dans son sommeil, à l'âge de 80 ans."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/musique/le-chanteur-william-sheller-interprete-d-un-homme-heureux-est-mort-a-l-age-de-80-ans-20261218", titre: 'Le chanteur William Sheller, interprète d’Un homme heureux, est mort à l’âge de 80 ans', extrait: '«Il est mort subitement dans son sommeil, il était très bien la veille», a précisé Johanna Hand, la fille de l’artiste qui s’était retiré de la vie médiatique et résidait dans le Loiret.' }
+          "url": "https://www.lefigaro.fr/musique/le-chanteur-william-sheller-interprete-d-un-homme-heureux-est-mort-a-l-age-de-80-ans-20261218",
+          "titre": "Le chanteur William Sheller, interprète d’Un homme heureux, est mort à l’âge de 80 ans",
+          "extrait": "«Il est mort subitement dans son sommeil, il était très bien la veille», a précisé Johanna Hand, la fille de l’artiste qui s’était retiré de la vie médiatique et résidait dans le Loiret."
+        }
       ]
     },
     {
@@ -282,13 +381,22 @@ window.SCOOP_DAYS['2026-12-18'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/18/le-senat-philippin-destitue-et-rend-ineligible-la-vice-presidente-sara-duterte_6822789_3210.html", titre: 'Le sénat philippin destitue et rend inéligible la vice-présidente Sara Duterte', extrait: 'La destitution de l’ex-alliée devenue l’ennemie jurée du président Bongbong Marcos rebat les cartes de la présidentielle de 2028.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/le-senat-philippin-destitue-et-rend-ineligible-la-vice-presidente-sara-duterte_6822789_3210.html",
+          "titre": "Le sénat philippin destitue et rend inéligible la vice-présidente Sara Duterte",
+          "extrait": "La destitution de l’ex-alliée devenue l’ennemie jurée du président Bongbong Marcos rebat les cartes de la présidentielle de 2028."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss", titre: 'Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction', extrait: 'Duterte\'s conviction also disqualifies her from running for president in 2028, where she is the frontrunner.' },
+          "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+          "titre": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+          "extrait": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss", titre: 'Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’', extrait: 'Former Philippine VP Sara Duterte said her impeachment came as no surprise, and that she hadn’t lobbied senators.' }
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
+          "titre": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
+          "extrait": "Former Philippine VP Sara Duterte said her impeachment came as no surprise, and that she hadn’t lobbied senators."
+        }
       ]
     },
     {
@@ -300,53 +408,115 @@ window.SCOOP_DAYS['2026-12-18'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-l-armee-ukrainienne-a-de-nouveau-attaque-le-pont-de-crimee_6821338_3210.html", titre: 'EN DIRECT, guerre en Ukraine : l’armée ukrainienne a de nouveau attaqué le pont de Crimée', extrait: 'Les autorités d’occupation russes ont confirmé une nouvelle attaque contre le pont de Crimée, vendredi. « La circulation est actuellement suspendue, et tous les services nécessaires sont à pied d’œuvre », a annoncé le gouverneur installé pa...' },
+          "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-l-armee-ukrainienne-a-de-nouveau-attaque-le-pont-de-crimee_6821338_3210.html",
+          "titre": "EN DIRECT, guerre en Ukraine : l’armée ukrainienne a de nouveau attaqué le pont de Crimée",
+          "extrait": "Les autorités d’occupation russes ont confirmé une nouvelle attaque contre le pont de Crimée, vendredi. « La circulation est actuellement suspendue, et tous les services nécessaires sont à pied d’œuvre », a annoncé le gouverneur installé pa..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie", titre: 'Ukraine en direct : Kiev a de nouveau attaqué le pont de Crimée, la circulation suspendue', extrait: 'L\'Ukraine a attaqué vendredi le pont de Crimée, qui relie la péninsule ukrainienne annexée au territoire russe, et la circulation a été suspendue, selon les déclarations d\'un responsable russe. Une partie de ce pont stratégique a été détrui...' },
+          "url": "https://www.france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie",
+          "titre": "Ukraine en direct : Kiev a de nouveau attaqué le pont de Crimée, la circulation suspendue",
+          "extrait": "L'Ukraine a attaqué vendredi le pont de Crimée, qui relie la péninsule ukrainienne annexée au territoire russe, et la circulation a été suspendue, selon les déclarations d'un responsable russe. Une partie de ce pont stratégique a été détrui..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261218-ukraine-le-pont-de-crim%C3%A9e-de-nouveau-attaqu%C3%A9-une-frappe-fait-trois-morts-%C3%A0-lougansk-selon-moscou", titre: 'Ukraine: le pont de Crimée de nouveau attaqué, une frappe fait trois morts à Louhansk selon Moscou', extrait: 'Le pont reliant la Russie à la péninsule de Crimée annexée par Moscou en 2014 a de nouveau été pris pour cible par une attaque ukrainienne, a annoncé vendredi 18 décembre le chef des autorités locales nommé par Moscou. Inauguré en 2018, cet...' },
+          "url": "https://www.rfi.fr/fr/europe/20261218-ukraine-le-pont-de-crim%C3%A9e-de-nouveau-attaqu%C3%A9-une-frappe-fait-trois-morts-%C3%A0-lougansk-selon-moscou",
+          "titre": "Ukraine: le pont de Crimée de nouveau attaqué, une frappe fait trois morts à Louhansk selon Moscou",
+          "extrait": "Le pont reliant la Russie à la péninsule de Crimée annexée par Moscou en 2014 a de nouveau été pris pour cible par une attaque ukrainienne, a annoncé vendredi 18 décembre le chef des autorités locales nommé par Moscou. Inauguré en 2018, cet..."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/18/trois-morts-dans-une-frappe-ukrainienne-en-territoire-occupe-des-explosions-signalees-pres", titre: 'Trois morts dans une frappe ukrainienne en territoire occupé, des explosions signalées près du pont de Crimée', extrait: 'Les forces ukrainiennes avaient déjà frappé le pont de Crimée en novembre, endommageant ses parties routière et ferroviaire et provoquant l\'effondrement d\'une partie de l\'ouvrage.' }
+          "url": "https://fr.euronews.com/2026/12/18/trois-morts-dans-une-frappe-ukrainienne-en-territoire-occupe-des-explosions-signalees-pres",
+          "titre": "Trois morts dans une frappe ukrainienne en territoire occupé, des explosions signalées près du pont de Crimée",
+          "extrait": "Les forces ukrainiennes avaient déjà frappé le pont de Crimée en novembre, endommageant ses parties routière et ferroviaire et provoquant l'effondrement d'une partie de l'ouvrage."
+        }
       ]
     },
     {
-    "tag": "Politique",
-    "title": "Présidentielle 2027 : Bernard Cazeneuve soutient Raphaël Glucksmann",
-    "sujet": "Un ralliement dans la campagne présidentielle à gauche",
-    "text": "L'ancien Premier ministre **Bernard Cazeneuve** a annoncé vendredi 18 décembre son **soutien** au candidat à la présidentielle **Raphaël Glucksmann**, lors d'une conférence de presse commune à Paris. « J'ai dit que j'aiderai et je suis là pour vous aider », a-t-il déclaré, en appelant à un « large rassemblement ». Raphaël Glucksmann a salué « un modèle d'intégrité et de solidité démocratique ».",
-    "why": "Un ralliement est le soutien public d'une personnalité à un candidat. Venant d'un ancien Premier ministre, il élargit l'image du candidat au-delà de son camp d'origine : c'est un geste d'abord politique, que les journalistes décryptent comme un signal de campagne.",
+      "tag": "Politique",
+      "title": "Présidentielle 2027 : Bernard Cazeneuve soutient Raphaël Glucksmann",
+      "sujet": "Un ralliement dans la campagne présidentielle à gauche",
+      "text": "L'ancien Premier ministre **Bernard Cazeneuve** a annoncé vendredi 18 décembre son **soutien** au candidat à la présidentielle **Raphaël Glucksmann**, lors d'une conférence de presse commune à Paris. « J'ai dit que j'aiderai et je suis là pour vous aider », a-t-il déclaré, en appelant à un « large rassemblement ». Raphaël Glucksmann a salué « un modèle d'intégrité et de solidité démocratique ».",
+      "why": "Un ralliement est le soutien public d'une personnalité à un candidat. Venant d'un ancien Premier ministre, il élargit l'image du candidat au-delà de son camp d'origine : c'est un geste d'abord politique, que les journalistes décryptent comme un signal de campagne.",
       "sources": [
-        {"name": "Le Monde", "url": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-bernard-cazeneuve-annonce-officiellement-son-soutien-a-raphael-glucksmann-et-appelle-a-un-un-large-rassemblement_6822762_823448.html", titre: 'EN DIRECT, présidentielle 2027 : Bernard Cazeneuve annonce officiellement son soutien à Raphaël Glucksmann et appelle à un « large rassemblement »', extrait: '« J’ai dit que j’aiderai et je suis là pour vous aider », a assumé l’ancien premier ministre lors d’une conférence de presse commune avec le candidat à la présidentielle. Ce dernier a salué « un modèle d’intégrité et de solidité démocratiqu...' },
-        {"name": "franceinfo", "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html#xtor=RSS-3-[lestitres]", titre: '"Je suis là pour vous aider" : l\'ex-Premier ministre Bernard Cazeneuve annonce son soutien à Raphaël Glucksmann pour la présidentielle', extrait: 'L\'ancien Premier ministre a donné une conférence de presse conjointe avec le candidat à la présidentielle, vendredi.' },
-        {"name": "Libération", "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE/", titre: 'EN DIRECT – Présidentielle 2027 : Bernard Cazeneuve va «aider» Raphaël Glucksmann', extrait: 'L’ancien Premier ministre a annoncé son soutien au candidat social-démocrate ce vendredi 18 décembre à l’occasion d’une conférence de presse commune à Paris.' },
-        {"name": "20 Minutes", "url": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos?at_medium=display&at_campaign=149", titre: 'EN DIRECT Présidentielle 2027 : Glucksmann reçoit le soutien de l\'ex-Premier ministre Bernard Cazeneuve...', extrait: 'Suivez avec nous les informations de la campagne présidentielle 2027 et des débats sur le budget en ce vendredi 18 décembre' }
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-bernard-cazeneuve-annonce-officiellement-son-soutien-a-raphael-glucksmann-et-appelle-a-un-un-large-rassemblement_6822762_823448.html",
+          "titre": "EN DIRECT, présidentielle 2027 : Bernard Cazeneuve annonce officiellement son soutien à Raphaël Glucksmann et appelle à un « large rassemblement »",
+          "extrait": "« J’ai dit que j’aiderai et je suis là pour vous aider », a assumé l’ancien premier ministre lors d’une conférence de presse commune avec le candidat à la présidentielle. Ce dernier a salué « un modèle d’intégrité et de solidité démocratiqu..."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html#xtor=RSS-3-[lestitres]",
+          "titre": "\"Je suis là pour vous aider\" : l'ex-Premier ministre Bernard Cazeneuve annonce son soutien à Raphaël Glucksmann pour la présidentielle",
+          "extrait": "L'ancien Premier ministre a donné une conférence de presse conjointe avec le candidat à la présidentielle, vendredi."
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE/",
+          "titre": "EN DIRECT – Présidentielle 2027 : Bernard Cazeneuve va «aider» Raphaël Glucksmann",
+          "extrait": "L’ancien Premier ministre a annoncé son soutien au candidat social-démocrate ce vendredi 18 décembre à l’occasion d’une conférence de presse commune à Paris."
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos?at_medium=display&at_campaign=149",
+          "titre": "EN DIRECT Présidentielle 2027 : Glucksmann reçoit le soutien de l'ex-Premier ministre Bernard Cazeneuve...",
+          "extrait": "Suivez avec nous les informations de la campagne présidentielle 2027 et des débats sur le budget en ce vendredi 18 décembre"
+        }
       ]
     },
     {
-    "tag": "Justice",
-    "title": "Meurtre de Thomas à Crépol : le racisme retenu comme circonstance aggravante",
-    "sujet": "Une décision de justice sur l'affaire de Crépol, dans la Drôme",
-    "text": "La **chambre de l'instruction** de la cour d'appel de **Grenoble** a validé vendredi le renvoi de **onze accusés** devant les assises pour le meurtre de **Thomas Perotto** à Crépol, en retenant la **circonstance aggravante de racisme**, fondée sur des propos rapportés par 19 témoins. Le parquet de Valence et des avocats de la défense s'opposent à cette lecture ; l'avocat de trois mineurs mis en examen a annoncé un **recours en cassation**.",
-    "why": "Une circonstance aggravante est un élément qui alourdit la peine encourue ; ici, elle expose les accusés à la perpétuité. La chambre de l'instruction est la juridiction d'appel de l'instruction : elle contrôle les décisions des juges d'instruction. Le recours en cassation porte, lui, sur le respect du droit.",
+      "tag": "Justice",
+      "title": "Meurtre de Thomas à Crépol : le racisme retenu comme circonstance aggravante",
+      "sujet": "Une décision de justice sur l'affaire de Crépol, dans la Drôme",
+      "text": "La **chambre de l'instruction** de la cour d'appel de **Grenoble** a validé vendredi le renvoi de **onze accusés** devant les assises pour le meurtre de **Thomas Perotto** à Crépol, en retenant la **circonstance aggravante de racisme**, fondée sur des propos rapportés par 19 témoins. Le parquet de Valence et des avocats de la défense s'opposent à cette lecture ; l'avocat de trois mineurs mis en examen a annoncé un **recours en cassation**.",
+      "why": "Une circonstance aggravante est un élément qui alourdit la peine encourue ; ici, elle expose les accusés à la perpétuité. La chambre de l'instruction est la juridiction d'appel de l'instruction : elle contrôle les décisions des juges d'instruction. Le recours en cassation porte, lui, sur le respect du droit.",
       "sources": [
-        {"name": "Le Monde", "url": "https://www.lemonde.fr/societe/article/2026/12/18/meurtre-de-thomas-perotto-a-crepol-la-justice-confirme-que-la-circonstance-aggravante-de-racisme-est-retenue-contre-les-onze-accuses_6822812_3224.html", titre: 'Meurtre de Thomas Perotto à Crépol : la justice confirme que la circonstance aggravante de racisme est retenue contre les onze accusés', extrait: 'La circonstance aggravante de discrimination envers « la race blanche et la nation française », fondée sur des propos rapportés par 19 témoins, expose les accusés à une condamnation à la perpétuité.' },
-        {"name": "franceinfo", "url": "https://www.franceinfo.fr/faits-divers/meurtre-de-thomas-a-crepol/meurtre-de-thomas-a-crepol-la-circonstance-aggravante-de-racisme-retenue-contre-les-accuses_8332077.html#xtor=RSS-3-[lestitres]", titre: 'Meurtre de Thomas à Crépol : la justice valide le renvoi des accusés devant les assises avec la circonstance aggravante de racisme', extrait: 'Dans sa décision rendue vendredi, la chambre de l\'instruction de la cour d\'appel de Grenoble a retenu le caractère raciste du meurtre. L\'avocat de trois mineurs mis en examen a annoncé dans la foulée un recours en cassation.' },
-        {"name": "Le Figaro", "url": "https://www.lefigaro.fr/faits-divers/meurtre-de-thomas-a-crepol-la-circonstance-aggravante-de-racisme-contre-la-race-blanche-et-la-nation-francaise-confirmee-par-la-justice-20261218", titre: 'Meurtre de Thomas à Crépol : la circonstance aggravante de racisme contre «la race blanche et la nation française» confirmée par la justice', extrait: 'La cour d’appel de Grenoble a validé le renvoi pour «meurtre» des mis en cause, avec la circonstance aggravante que les faits ont été accompagnés d’insultes racistes. Le parquet de Valence et des avocats de la défense s’opposent à cette lec...' },
-        {"name": "20 Minutes", "url": "https://www.20minutes.fr/faits_divers/4270900-20261218-meurtre-thomas-crepol-circonstance-aggravante-racisme-contre-race-blanche-retenue-justice?at_medium=display&at_campaign=149", titre: 'Meurtre de Thomas à Crépol : La circonstance aggravante de racisme contre « la race blanche » retenue par la justice', extrait: 'La justice a validé le renvoi de onze jeunes hommes devant les assises pour meurtre aggravé par du racisme contre « la race blanche et la nation française » dans l’affaire du meurtre de Thomas à Crépol' }
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/18/meurtre-de-thomas-perotto-a-crepol-la-justice-confirme-que-la-circonstance-aggravante-de-racisme-est-retenue-contre-les-onze-accuses_6822812_3224.html",
+          "titre": "Meurtre de Thomas Perotto à Crépol : la justice confirme que la circonstance aggravante de racisme est retenue contre les onze accusés",
+          "extrait": "La circonstance aggravante de discrimination envers « la race blanche et la nation française », fondée sur des propos rapportés par 19 témoins, expose les accusés à une condamnation à la perpétuité."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/meurtre-de-thomas-a-crepol/meurtre-de-thomas-a-crepol-la-circonstance-aggravante-de-racisme-retenue-contre-les-accuses_8332077.html#xtor=RSS-3-[lestitres]",
+          "titre": "Meurtre de Thomas à Crépol : la justice valide le renvoi des accusés devant les assises avec la circonstance aggravante de racisme",
+          "extrait": "Dans sa décision rendue vendredi, la chambre de l'instruction de la cour d'appel de Grenoble a retenu le caractère raciste du meurtre. L'avocat de trois mineurs mis en examen a annoncé dans la foulée un recours en cassation."
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/faits-divers/meurtre-de-thomas-a-crepol-la-circonstance-aggravante-de-racisme-contre-la-race-blanche-et-la-nation-francaise-confirmee-par-la-justice-20261218",
+          "titre": "Meurtre de Thomas à Crépol : la circonstance aggravante de racisme contre «la race blanche et la nation française» confirmée par la justice",
+          "extrait": "La cour d’appel de Grenoble a validé le renvoi pour «meurtre» des mis en cause, avec la circonstance aggravante que les faits ont été accompagnés d’insultes racistes. Le parquet de Valence et des avocats de la défense s’opposent à cette lec..."
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/faits_divers/4270900-20261218-meurtre-thomas-crepol-circonstance-aggravante-racisme-contre-race-blanche-retenue-justice?at_medium=display&at_campaign=149",
+          "titre": "Meurtre de Thomas à Crépol : La circonstance aggravante de racisme contre « la race blanche » retenue par la justice",
+          "extrait": "La justice a validé le renvoi de onze jeunes hommes devant les assises pour meurtre aggravé par du racisme contre « la race blanche et la nation française » dans l’affaire du meurtre de Thomas à Crépol"
+        }
       ]
     },
     {
-    "tag": "Société",
-    "title": "Élèves français sur une base militaire en Israël : le ministère ouvre une enquête",
-    "sujet": "Une enquête ouverte sur des voyages scolaires de lycées privés",
-    "text": "Selon **Disclose**, quelque **150 élèves** de lycées privés sous contrat ont participé à une « journée de volontariat » sur une **base militaire israélienne** lors de voyages scolaires. Le ministre de l'Éducation nationale **Édouard Geffray** a annoncé sur franceinfo l'ouverture d'une **enquête de l'inspection générale**, chargée de « discerner le vrai du faux ».",
-    "why": "Disclose est un média d'investigation : ses révélations sont ici reprises et confirmées par d'autres rédactions, et l'enquête de l'inspection générale doit établir les faits. Les lycées privés sous contrat sont financés en partie par l'État, d'où la compétence du ministère.",
+      "tag": "Société",
+      "title": "Élèves français sur une base militaire en Israël : le ministère ouvre une enquête",
+      "sujet": "Une enquête ouverte sur des voyages scolaires de lycées privés",
+      "text": "Selon **Disclose**, quelque **150 élèves** de lycées privés sous contrat ont participé à une « journée de volontariat » sur une **base militaire israélienne** lors de voyages scolaires. Le ministre de l'Éducation nationale **Édouard Geffray** a annoncé sur franceinfo l'ouverture d'une **enquête de l'inspection générale**, chargée de « discerner le vrai du faux ».",
+      "why": "Disclose est un média d'investigation : ses révélations sont ici reprises et confirmées par d'autres rédactions, et l'enquête de l'inspection générale doit établir les faits. Les lycées privés sous contrat sont financés en partie par l'État, d'où la compétence du ministère.",
       "sources": [
-        {"name": "Le Monde", "url": "https://www.lemonde.fr/politique/article/2026/12/18/des-eleves-francais-participent-a-une-journee-de-volontariat-sur-une-base-militaire-en-israel-selon-disclose-le-ministere-de-l-education-ouvre-une-enquete_6822815_823448.html", titre: 'Des élèves français participent à une « journée de volontariat » sur une base militaire en Israël, selon « Disclose » ; le ministère de l’éducation ouvre une enquête', extrait: 'L’enquête portera sur la participation de quelque 150 élèves de lycées privés sous contrat à une journée de volontariat sur une base israélienne lors de voyages scolaires. Les inspecteurs généraux auront pour tâche de « discerner le vrai du...' },
-        {"name": "20 Minutes", "url": "https://www.20minutes.fr/monde/israel/4270882-20261218-eleves-stage-bases-israeliennes-ministre-education-nationale-ouvre-enquete?at_medium=display&at_campaign=149", titre: 'Des élèves français en stage sur des bases israéliennes ? Le ministre de l’Éducation nationale ouvre une enquête', extrait: 'Édouard Geffray a assuré sur France Info qu’une enquête de l’inspection générale avait été ouverte après les révélations de Disclose sur les élèves de lycées envoyés en stage sur les bases israéliennes' }
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/18/des-eleves-francais-participent-a-une-journee-de-volontariat-sur-une-base-militaire-en-israel-selon-disclose-le-ministere-de-l-education-ouvre-une-enquete_6822815_823448.html",
+          "titre": "Des élèves français participent à une « journée de volontariat » sur une base militaire en Israël, selon « Disclose » ; le ministère de l’éducation ouvre une enquête",
+          "extrait": "L’enquête portera sur la participation de quelque 150 élèves de lycées privés sous contrat à une journée de volontariat sur une base israélienne lors de voyages scolaires. Les inspecteurs généraux auront pour tâche de « discerner le vrai du..."
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/monde/israel/4270882-20261218-eleves-stage-bases-israeliennes-ministre-education-nationale-ouvre-enquete?at_medium=display&at_campaign=149",
+          "titre": "Des élèves français en stage sur des bases israéliennes ? Le ministre de l’Éducation nationale ouvre une enquête",
+          "extrait": "Édouard Geffray a assuré sur France Info qu’une enquête de l’inspection générale avait été ouverte après les révélations de Disclose sur les élèves de lycées envoyés en stage sur les bases israéliennes"
+        }
       ]
     },
     {
@@ -358,16 +528,28 @@ window.SCOOP_DAYS['2026-12-18'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/sport/article/2026/12/18/apres-les-incidents-contre-le-levski-sofia-l-olympique-de-marseille-menace-d-exclusion-des-coupes-d-europe_6822856_3242.html", titre: 'Après les incidents contre le Levski Sofia, l’Olympique de Marseille menacé d’exclusion des Coupes d’Europe', extrait: 'A la suite des affrontements entre supporteurs lors du match de Ligue Europa, le 26 novembre, l’UEFA a sanctionné le club phocéen, vendredi. L’OM disputera le restant de ses matchs à domicile de la compétition cette saison à huis clos. Une ...' },
+          "url": "https://www.lemonde.fr/sport/article/2026/12/18/apres-les-incidents-contre-le-levski-sofia-l-olympique-de-marseille-menace-d-exclusion-des-coupes-d-europe_6822856_3242.html",
+          "titre": "Après les incidents contre le Levski Sofia, l’Olympique de Marseille menacé d’exclusion des Coupes d’Europe",
+          "extrait": "A la suite des affrontements entre supporteurs lors du match de Ligue Europa, le 26 novembre, l’UEFA a sanctionné le club phocéen, vendredi. L’OM disputera le restant de ses matchs à domicile de la compétition cette saison à huis clos. Une ..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/sports/foot/om/l-om-condamne-a-jouer-a-huis-clos-tous-ses-matchs-a-domicile-de-ligue-europa-cette-saison-apres-les-violents-affrontements-contre-le-levski-sofia_8335179.html#xtor=RSS-3-[lestitres]", titre: 'L\'OM condamné à jouer à huis clos tous ses matchs de Ligue Europa à domicile cette saison, après les violents affrontements en tribunes contre le Levski Sofia', extrait: 'Trois semaines après les incidents qui ont eu lieu au Vélodrome, l\'UEFA a prononcé sa sanction vendredi. Le club marseillais a annoncé sa volonté de la contester devant le Tribunal arbitral du sport.' },
+          "url": "https://www.franceinfo.fr/sports/foot/om/l-om-condamne-a-jouer-a-huis-clos-tous-ses-matchs-a-domicile-de-ligue-europa-cette-saison-apres-les-violents-affrontements-contre-le-levski-sofia_8335179.html#xtor=RSS-3-[lestitres]",
+          "titre": "L'OM condamné à jouer à huis clos tous ses matchs de Ligue Europa à domicile cette saison, après les violents affrontements en tribunes contre le Levski Sofia",
+          "extrait": "Trois semaines après les incidents qui ont eu lieu au Vélodrome, l'UEFA a prononcé sa sanction vendredi. Le club marseillais a annoncé sa volonté de la contester devant le Tribunal arbitral du sport."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/sport/football/ligue_europa/4270977-20261218-ligue-europa-om-lourdement-sanctionne-uefa-huis-clos-toute-saison-apres-incidents-contre-sofia?at_medium=display&at_campaign=149", titre: 'Ligue Europa : Huis clos toute la saison, l’OM lourdement sanctionné par l’UEFA après les incidents contre Sofia', extrait: 'Le club marseillais a écopé ce vendredi de la part de l’UEFA de l’interdiction totale de ses supporteurs en Ligue Europa jusqu’à la fin de la saison, à domicile comme à l’extérieur. L’OM va déposer un recours devant le TAS face à cette « in...' },
+          "url": "https://www.20minutes.fr/sport/football/ligue_europa/4270977-20261218-ligue-europa-om-lourdement-sanctionne-uefa-huis-clos-toute-saison-apres-incidents-contre-sofia?at_medium=display&at_campaign=149",
+          "titre": "Ligue Europa : Huis clos toute la saison, l’OM lourdement sanctionné par l’UEFA après les incidents contre Sofia",
+          "extrait": "Le club marseillais a écopé ce vendredi de la part de l’UEFA de l’interdiction totale de ses supporteurs en Ligue Europa jusqu’à la fin de la saison, à domicile comme à l’extérieur. L’OM va déposer un recours devant le TAS face à cette « in..."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/18/marseille-ordered-to-play-european-games-in-empty-stadium-over-fan-violence?traffic_source=rss", titre: 'Marseille ordered to play European games in empty stadium over fan violence', extrait: 'French club also handed a one-competition ban from European tournaments, suspended for a two-year probationary period.' }
+          "url": "https://www.aljazeera.com/sports/2026/12/18/marseille-ordered-to-play-european-games-in-empty-stadium-over-fan-violence?traffic_source=rss",
+          "titre": "Marseille ordered to play European games in empty stadium over fan violence",
+          "extrait": "French club also handed a one-competition ban from European tournaments, suspended for a two-year probationary period."
+        }
       ]
     },
     {
@@ -379,13 +561,64 @@ window.SCOOP_DAYS['2026-12-18'] = {
       "sources": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss", titre: 'At least 15 migrants dead as dinghy hits rocks off Italian island', extrait: 'Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.' },
+          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+          "titre": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+          "extrait": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss", titre: 'Boat sinks off Italy’s Lampedusa killing at least 15 migrants', extrait: 'Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island.' },
+          "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss",
+          "titre": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
+          "extrait": "Dinghy with 49 aboard set off from Libya before hitting rocks off the Italian island."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/en/video/20261218-15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa", titre: '15 women and children drown as migrant boat hits rocks off Lampedusa', extrait: 'At least 15 women and children drowned on Friday after their rubber dinghy hit rocks as they tried to reach Italy\'s Lampedusa island in the dark. The boat capsized "just metres from safety" as the world marks International Migrants Day, sai...' }
+          "url": "https://www.france24.com/en/video/20261218-15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa",
+          "titre": "15 women and children drown as migrant boat hits rocks off Lampedusa",
+          "extrait": "At least 15 women and children drowned on Friday after their rubber dinghy hit rocks as they tried to reach Italy's Lampedusa island in the dark. The boat capsized \"just metres from safety\" as the world marks International Migrants Day, sai..."
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Attentat de la rue Copernic : le Canada refuse d’extrader en France Hassan Diab, condamné à perpétuité en 2023 : « On a le coupable et on ne veut pas qu’il paie pour ses actes ? »",
+      "text": "Le Monde : « Le 3 octobre 1980, l’explosion d’une bombe posée sur une moto à proximité de la synagogue de la rue Copernic, à Paris, avait fait quatre morts et plusieurs dizaines de blessés. » RFI : « Le Canada a refusé d'extrader vers la France Hassan Diab, condamné en 2023 à Paris en son absence pour l'attentat antisémite de la rue Copernic en 1980. » Information également rapportée par La Croix, Le Devoir.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/18/attentat-de-la-rue-copernic-le-canada-refuse-d-extrader-en-france-hassan-diab-condamne-a-perpetuite-en-2023-on-a-le-coupable-et-on-ne-veut-pas-qu-il-paie-pour-ses-actes_6822871_3224.html", titre: 'Attentat de la rue Copernic : le Canada refuse d’extrader en France Hassan Diab, condamné à perpétuité en 2023 : « On a le coupable et on ne veut pas qu’il paie pour ses actes ? »', extrait: 'Le 3 octobre 1980, l’explosion d’une bombe posée sur une moto à proximité de la synagogue de la rue Copernic, à Paris, avait fait quatre morts et plusieurs dizaines de blessés.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261218-attentat-antis%C3%A9mite-de-la-rue-copernic-en-1980-le-canada-refuse-d-extrader-le-coupable-vers-la-france", titre: 'Attentat antisémite de la rue Copernic en 1980: le Canada refuse d\'extrader le coupable vers la France', extrait: 'Le Canada a refusé d\'extrader vers la France Hassan Diab, condamné en 2023 à Paris en son absence pour l\'attentat antisémite de la rue Copernic en 1980. L’information communiquée vendredi 18 décembre par le parquet antiterroriste français a...' },
+        {
+          "name": "La Croix",
+          "url": "https://www.la-croix.com/societe/attentat-de-la-basilique-de-nice-brahim-aouissaoui-condamne-en-appel-a-la-perpetuite-reelle-20261218", titre: 'Attentat de la basilique de Nice : Brahim Aouissaoui condamné en appel à la perpétuité réelle', extrait: 'La cour d’assises spéciale d’appel de Paris a condamné vendredi 18 décembre Brahim Aouissaoui à la perpétuité réelle. Le Tunisien de 27 ans était rejugé pour l’attentat djihadiste de la basilique Notre-Dame de Nice qui avait coûté la vie à ...' },
+        {
+          "name": "Le Devoir",
+          "url": "https://www.ledevoir.com/monde/europe/1033565/ottawa-refuse-extrader-homme-juge-coupable-attentat-rue-copernic-vers-france"
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Liban : la Finul autorisée à poursuivre certaines de ses missions en 2027",
+      "text": "France 24 : « Le Conseil de sécurité de l'ONU a voté vendredi en faveur de l'adoption d'une résolution rédigée par la France concernant le retrait des forces de maintien de la paix de la Finul du Liban. » RFI : « Le Conseil de sécurité de l'ONU a adopté vendredi 18 décembre une résolution autorisant la Force intérimaire des Nations unies au Liban (Finul) à continuer certaines missions d'ici à sa liquidation fin 2027 et s'est donné jusqu'au 31 mars p […] » Information également rapportée par AFP (via Le Figaro), La Croix.",
+      "why": "",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/moyen-orient/20261218-liban-finul-autoris%C3%A9e-poursuivre-certaines-missions-2027-onu-r%C3%A9solution-france", titre: 'Liban : la Finul autorisée à poursuivre certaines de ses missions en 2027', extrait: 'Le Conseil de sécurité de l\'ONU a voté vendredi en faveur de l\'adoption d\'une résolution rédigée par la France concernant le retrait des forces de maintien de la paix de la Finul du Liban. Le mandat de ces Casques bleus postés dans le sud d...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261218-liban-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-autorise-la-finul-%C3%A0-continuer-certaines-missions-en-2027", titre: 'Liban: le Conseil de sécurité de l\'ONU autorise la Finul à continuer certaines missions en 2027', extrait: 'Le Conseil de sécurité de l\'ONU a adopté vendredi 18 décembre une résolution autorisant la Force intérimaire des Nations unies au Liban (Finul) à continuer certaines missions d\'ici à sa liquidation fin 2027 et s\'est donné jusqu\'au 31 mars p...' },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/international/liban-l-onu-prolonge-certaines-missions-de-la-finul-jusqu-a-fin-2027-20261218"
+        },
+        {
+          "name": "La Croix",
+          "url": "https://www.la-croix.com/international/liban-l-onu-autorise-la-finul-a-poursuivre-quatre-missions-pendant-son-retrait-jusquen-2027-20261218", titre: 'Liban : l’ONU autorise la Finul à poursuivre quatre missions pendant son retrait jusqu’en 2027', extrait: 'Le Conseil de sécurité de l’ONU a adopté vendredi 18 décembre une résolution portée par la France autorisant la Finul à poursuivre quatre missions d’appui au Liban durant son retrait progressif jusqu’à fin 2027. L’instance se donne jusqu’au...' }
       ]
     }
   ],
@@ -1249,8 +1482,111 @@ window.SCOOP_DAYS['2026-12-18'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 20 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Attentat de la rue Copernic : le Canada refuse d’extrader en France Hassan Diab, condamné à perpétuité en 2023 : « On a le coupable et on » ?",
+          "c": [
+            "Le Monde",
+            "Courrier international",
+            "franceinfo",
+            "Mediapart"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Monde."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par France 24 : « Liban : la Finul autorisée à poursuivre certaines de ses missions en _____ »",
+          "a": [
+            "2027"
+          ],
+          "x": "Titre exact : « Liban : la Finul autorisée à poursuivre certaines de ses missions en 2027 »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Liban : la Finul autorisée à poursuivre certaines de ses missions en 2027 » ?",
+          "c": [
+            "France 24",
+            "franceinfo",
+            "The New York Times",
+            "Le Devoir"
+          ],
+          "a": 0,
+          "x": "Titre publié par France 24."
+        },
+        {
+          "t": "vf",
+          "q": "Le Monde a publié ce titre : « Attentat de la rue Copernic : le Canada refuse d’extrader en France Hassan Diab, condamné à perpétuité en 2023 : « On a le coupable et on ne veut pas qu’il paie pour ses actes ? » »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "vf",
+          "q": "France 24 a publié ce titre : « Liban : la Canada autorisée à poursuivre certaines de ses missions en 2027 »",
+          "a": false,
+          "x": "Le titre exact est : « Liban : la Finul autorisée à poursuivre certaines de ses missions en 2027 »"
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Monde : « Attentat de la rue Copernic : le Canada refuse d’extrader en France _____ Diab, condamné à perpétuité en 2023 : « On a le coupable et on ne veut pas qu’il paie pour ses actes ? » »",
+          "a": [
+            "Hassan"
+          ],
+          "x": "Titre exact : « Attentat de la rue Copernic : le Canada refuse d’extrader en France Hassan Diab, condamné à perpétuité en 2023 : « On a le coupable et on ne veut pas qu’il paie pour ses actes ? » »"
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Attentat de la rue Copernic : le Canada refuse d’extrader en France Hassan Diab, condamné à perpétuité en 2023 : « On a le coupable et on ne veut pas qu’il paie pour ses actes ? »\n\nLe Monde : « Le 3 octobre 1980, l’explosion d’une bombe posée sur une moto à proximité de la synagogue de la rue Copernic, à Paris, avait fait quatre morts et plusieurs dizaines de blessés. » RFI : « Le Canada a refusé d'extrader vers la France Hassan Diab, condamné en 2023 à Paris en son absence pour l'attentat antisémite de la rue Copernic en 1980. » Information également rapportée par La Croix, Le Devoir.",
+          "model": "**Chapô publié par Le Monde :** Le 3 octobre 1980, l’explosion d’une bombe posée sur une moto à proximité de la synagogue de la rue Copernic, à Paris, avait fait quatre morts et plusieurs dizaines de blessés.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
-  "updates": [{ "at": "11:00", "stories": [10, 11, 12] }, { "at": "14:00", "stories": [13, 14, 15] }, { "at": "18:00", "stories": [16, 17] }],
+  "updates": [
+    {
+      "at": "11:00",
+      "stories": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        16,
+        17
+      ]
+    },
+    {
+      "at": "20:00",
+      "stories": [
+        18,
+        19
+      ]
+    }
+  ],
   "shorts": []
 };
