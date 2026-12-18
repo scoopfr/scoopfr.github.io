@@ -311,6 +311,43 @@ window.SCOOP_DAYS['2026-12-18'] = {
           "name": "Euronews",
           "url": "https://fr.euronews.com/2026/12/18/trois-morts-dans-une-frappe-ukrainienne-en-territoire-occupe-des-explosions-signalees-pres", titre: 'Trois morts dans une frappe ukrainienne en territoire occupé, des explosions signalées près du pont de Crimée', extrait: 'Les forces ukrainiennes avaient déjà frappé le pont de Crimée en novembre, endommageant ses parties routière et ferroviaire et provoquant l\'effondrement d\'une partie de l\'ouvrage.' }
       ]
+    },
+    {
+    "tag": "Politique",
+    "title": "Présidentielle 2027 : Bernard Cazeneuve soutient Raphaël Glucksmann",
+    "sujet": "Un ralliement dans la campagne présidentielle à gauche",
+    "text": "L'ancien Premier ministre **Bernard Cazeneuve** a annoncé vendredi 18 décembre son **soutien** au candidat à la présidentielle **Raphaël Glucksmann**, lors d'une conférence de presse commune à Paris. « J'ai dit que j'aiderai et je suis là pour vous aider », a-t-il déclaré, en appelant à un « large rassemblement ». Raphaël Glucksmann a salué « un modèle d'intégrité et de solidité démocratique ».",
+    "why": "Un ralliement est le soutien public d'une personnalité à un candidat. Venant d'un ancien Premier ministre, il élargit l'image du candidat au-delà de son camp d'origine : c'est un geste d'abord politique, que les journalistes décryptent comme un signal de campagne.",
+      "sources": [
+        {"name": "Le Monde", "url": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-bernard-cazeneuve-annonce-officiellement-son-soutien-a-raphael-glucksmann-et-appelle-a-un-un-large-rassemblement_6822762_823448.html", titre: 'EN DIRECT, présidentielle 2027 : Bernard Cazeneuve annonce officiellement son soutien à Raphaël Glucksmann et appelle à un « large rassemblement »', extrait: '« J’ai dit que j’aiderai et je suis là pour vous aider », a assumé l’ancien premier ministre lors d’une conférence de presse commune avec le candidat à la présidentielle. Ce dernier a salué « un modèle d’intégrité et de solidité démocratiqu...' },
+        {"name": "franceinfo", "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html#xtor=RSS-3-[lestitres]", titre: '"Je suis là pour vous aider" : l\'ex-Premier ministre Bernard Cazeneuve annonce son soutien à Raphaël Glucksmann pour la présidentielle', extrait: 'L\'ancien Premier ministre a donné une conférence de presse conjointe avec le candidat à la présidentielle, vendredi.' },
+        {"name": "Libération", "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE/", titre: 'EN DIRECT – Présidentielle 2027 : Bernard Cazeneuve va «aider» Raphaël Glucksmann', extrait: 'L’ancien Premier ministre a annoncé son soutien au candidat social-démocrate ce vendredi 18 décembre à l’occasion d’une conférence de presse commune à Paris.' },
+        {"name": "20 Minutes", "url": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos?at_medium=display&at_campaign=149", titre: 'EN DIRECT Présidentielle 2027 : Glucksmann reçoit le soutien de l\'ex-Premier ministre Bernard Cazeneuve...', extrait: 'Suivez avec nous les informations de la campagne présidentielle 2027 et des débats sur le budget en ce vendredi 18 décembre' }
+      ]
+    },
+    {
+    "tag": "Justice",
+    "title": "Meurtre de Thomas à Crépol : le racisme retenu comme circonstance aggravante",
+    "sujet": "Une décision de justice sur l'affaire de Crépol, dans la Drôme",
+    "text": "La **chambre de l'instruction** de la cour d'appel de **Grenoble** a validé vendredi le renvoi de **onze accusés** devant les assises pour le meurtre de **Thomas Perotto** à Crépol, en retenant la **circonstance aggravante de racisme**, fondée sur des propos rapportés par 19 témoins. Le parquet de Valence et des avocats de la défense s'opposent à cette lecture ; l'avocat de trois mineurs mis en examen a annoncé un **recours en cassation**.",
+    "why": "Une circonstance aggravante est un élément qui alourdit la peine encourue ; ici, elle expose les accusés à la perpétuité. La chambre de l'instruction est la juridiction d'appel de l'instruction : elle contrôle les décisions des juges d'instruction. Le recours en cassation porte, lui, sur le respect du droit.",
+      "sources": [
+        {"name": "Le Monde", "url": "https://www.lemonde.fr/societe/article/2026/12/18/meurtre-de-thomas-perotto-a-crepol-la-justice-confirme-que-la-circonstance-aggravante-de-racisme-est-retenue-contre-les-onze-accuses_6822812_3224.html", titre: 'Meurtre de Thomas Perotto à Crépol : la justice confirme que la circonstance aggravante de racisme est retenue contre les onze accusés', extrait: 'La circonstance aggravante de discrimination envers « la race blanche et la nation française », fondée sur des propos rapportés par 19 témoins, expose les accusés à une condamnation à la perpétuité.' },
+        {"name": "franceinfo", "url": "https://www.franceinfo.fr/faits-divers/meurtre-de-thomas-a-crepol/meurtre-de-thomas-a-crepol-la-circonstance-aggravante-de-racisme-retenue-contre-les-accuses_8332077.html#xtor=RSS-3-[lestitres]", titre: 'Meurtre de Thomas à Crépol : la justice valide le renvoi des accusés devant les assises avec la circonstance aggravante de racisme', extrait: 'Dans sa décision rendue vendredi, la chambre de l\'instruction de la cour d\'appel de Grenoble a retenu le caractère raciste du meurtre. L\'avocat de trois mineurs mis en examen a annoncé dans la foulée un recours en cassation.' },
+        {"name": "Le Figaro", "url": "https://www.lefigaro.fr/faits-divers/meurtre-de-thomas-a-crepol-la-circonstance-aggravante-de-racisme-contre-la-race-blanche-et-la-nation-francaise-confirmee-par-la-justice-20261218", titre: 'Meurtre de Thomas à Crépol : la circonstance aggravante de racisme contre «la race blanche et la nation française» confirmée par la justice', extrait: 'La cour d’appel de Grenoble a validé le renvoi pour «meurtre» des mis en cause, avec la circonstance aggravante que les faits ont été accompagnés d’insultes racistes. Le parquet de Valence et des avocats de la défense s’opposent à cette lec...' },
+        {"name": "20 Minutes", "url": "https://www.20minutes.fr/faits_divers/4270900-20261218-meurtre-thomas-crepol-circonstance-aggravante-racisme-contre-race-blanche-retenue-justice?at_medium=display&at_campaign=149", titre: 'Meurtre de Thomas à Crépol : La circonstance aggravante de racisme contre « la race blanche » retenue par la justice', extrait: 'La justice a validé le renvoi de onze jeunes hommes devant les assises pour meurtre aggravé par du racisme contre « la race blanche et la nation française » dans l’affaire du meurtre de Thomas à Crépol' }
+      ]
+    },
+    {
+    "tag": "Société",
+    "title": "Élèves français sur une base militaire en Israël : le ministère ouvre une enquête",
+    "sujet": "Une enquête ouverte sur des voyages scolaires de lycées privés",
+    "text": "Selon **Disclose**, quelque **150 élèves** de lycées privés sous contrat ont participé à une « journée de volontariat » sur une **base militaire israélienne** lors de voyages scolaires. Le ministre de l'Éducation nationale **Édouard Geffray** a annoncé sur franceinfo l'ouverture d'une **enquête de l'inspection générale**, chargée de « discerner le vrai du faux ».",
+    "why": "Disclose est un média d'investigation : ses révélations sont ici reprises et confirmées par d'autres rédactions, et l'enquête de l'inspection générale doit établir les faits. Les lycées privés sous contrat sont financés en partie par l'État, d'où la compétence du ministère.",
+      "sources": [
+        {"name": "Le Monde", "url": "https://www.lemonde.fr/politique/article/2026/12/18/des-eleves-francais-participent-a-une-journee-de-volontariat-sur-une-base-militaire-en-israel-selon-disclose-le-ministere-de-l-education-ouvre-une-enquete_6822815_823448.html", titre: 'Des élèves français participent à une « journée de volontariat » sur une base militaire en Israël, selon « Disclose » ; le ministère de l’éducation ouvre une enquête', extrait: 'L’enquête portera sur la participation de quelque 150 élèves de lycées privés sous contrat à une journée de volontariat sur une base israélienne lors de voyages scolaires. Les inspecteurs généraux auront pour tâche de « discerner le vrai du...' },
+        {"name": "20 Minutes", "url": "https://www.20minutes.fr/monde/israel/4270882-20261218-eleves-stage-bases-israeliennes-ministre-education-nationale-ouvre-enquete?at_medium=display&at_campaign=149", titre: 'Des élèves français en stage sur des bases israéliennes ? Le ministre de l’Éducation nationale ouvre une enquête', extrait: 'Édouard Geffray a assuré sur France Info qu’une enquête de l’inspection générale avait été ouverte après les révélations de Disclose sur les élèves de lycées envoyés en stage sur les bases israéliennes' }
+      ]
     }
   ],
   "memo": [
@@ -926,8 +963,126 @@ window.SCOOP_DAYS['2026-12-18'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel ancien Premier ministre a annoncé son soutien à Raphaël Glucksmann ?",
+          "c": [
+            "Bernard Cazeneuve",
+            "Édouard Philippe",
+            "Manuel Valls",
+            "Jean Castex"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo : Bernard Cazeneuve.",
+          "qv": [
+            "Qui a rallié Raphaël Glucksmann vendredi 18 décembre ?",
+            "Quel ex-chef de gouvernement soutient le candidat Glucksmann ?",
+            "Selon franceinfo, qui dit « Je suis là pour vous aider » ?",
+            "Quel ancien Premier ministre appelle à un « large rassemblement » ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle juridiction a retenu la circonstance aggravante de racisme dans l'affaire de Crépol ?",
+          "c": [
+            "La chambre de l'instruction de la cour d'appel de Grenoble",
+            "La Cour de cassation",
+            "Le tribunal de Valence",
+            "Le Conseil constitutionnel"
+          ],
+          "a": 0,
+          "x": "franceinfo : la chambre de l'instruction de la cour d'appel de Grenoble.",
+          "qv": [
+            "Qui a validé le renvoi des onze accusés avec la circonstance aggravante de racisme ?",
+            "Quelle cour d'appel a rendu la décision sur Crépol ?",
+            "Dans l'affaire Thomas, quelle chambre a tranché vendredi ?",
+            "Où siège la juridiction qui a confirmé le caractère raciste du meurtre ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Onze accusés sont renvoyés devant les assises dans l'affaire de Crépol.",
+          "a": true,
+          "x": "Le Monde, Le Figaro : onze accusés.",
+          "vv": [
+            {
+              "q": "Le renvoi concerne cinq accusés.",
+              "a": false,
+              "x": "Il concerne onze accusés."
+            },
+            {
+              "q": "L'avocat de trois mineurs a annoncé un recours en cassation.",
+              "a": true,
+              "x": "franceinfo."
+            },
+            {
+              "q": "Le parquet de Valence soutient la circonstance aggravante de racisme.",
+              "a": false,
+              "x": "Le Figaro : le parquet de Valence s'y oppose."
+            },
+            {
+              "q": "Les propos retenus ont été rapportés par 19 témoins.",
+              "a": true,
+              "x": "Le Monde."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel média a révélé la « journée de volontariat » d'élèves français sur une base militaire israélienne ?",
+          "c": [
+            "Disclose",
+            "Mediapart",
+            "Le Canard enchaîné",
+            "Libération"
+          ],
+          "a": 0,
+          "x": "Le Monde, 20 Minutes : selon Disclose.",
+          "qv": [
+            "Selon quel média des lycéens ont participé à une journée sur une base en Israël ?",
+            "Quelle rédaction d'investigation est à l'origine de l'affaire des voyages scolaires en Israël ?",
+            "Qui a publié les révélations sur les 150 élèves de lycées privés ?",
+            "Les révélations sur les stages sur des bases israéliennes viennent de quel média ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel organisme du ministère de l'Éducation nationale est chargé de l'enquête sur ces voyages scolaires ?",
+          "a": [
+            "inspection générale",
+            "l'inspection générale",
+            "inspection generale"
+          ],
+          "x": "20 Minutes : une enquête de l'inspection générale.",
+          "qv": [
+            "Quelle inspection mène l'enquête annoncée par Édouard Geffray ?",
+            "Qui enquête sur les élèves envoyés sur des bases israéliennes ?",
+            "Quel corps de contrôle doit « discerner le vrai du faux » ?",
+            "Selon 20 Minutes, quelle inspection a été saisie ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🎯 Attaque",
+          "src": "Dépêche :\n\nL'ancien Premier ministre Bernard Cazeneuve a annoncé vendredi à Paris son soutien au candidat à la présidentielle Raphaël Glucksmann, lors d'une conférence de presse commune. Il a appelé à un « large rassemblement ».\n\nÉcris l'attaque de l'article.",
+          "max": 250,
+          "model": "L'ancien Premier ministre Bernard Cazeneuve a annoncé vendredi son soutien à Raphaël Glucksmann, candidat à la présidentielle de 2027, et appelé à un « large rassemblement ».",
+          "crit": [
+            "250 signes maximum",
+            "Le soutien de Cazeneuve à Glucksmann est annoncé d'emblée",
+            "La présidentielle ou le « large rassemblement » apparaît",
+            "Ton factuel, sans jugement"
+          ]
+        }
+      ]
     }
   ],
-  "updates": [{ "at": "11:00", "stories": [10, 11, 12] }],
+  "updates": [{ "at": "11:00", "stories": [10, 11, 12] }, { "at": "14:00", "stories": [13, 14, 15] }],
   "shorts": []
 };
