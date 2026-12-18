@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2026-12-17T09:00:00+01:00",
-  "from": "2026-12-17",
-  "to": "2026-12-24",
+  "updated": "2026-12-18T10:10:00+01:00",
+  "from": "2026-12-18",
+  "to": "2026-12-25",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -34,20 +34,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Ville de Bordeaux",
             "url": "https://www.bordeaux.fr/agenda/marche-de-noel-de-bordeaux"
-          }
-        ]
-      },
-      {
-        "id": "bdx-2026-12-17-ia-meriadeck",
-        "date": "2026-12-17",
-        "heure": "14:00",
-        "titre": "Discussion « Les Illectroniques anonymes » sur l'intelligence artificielle",
-        "lieu": "Bibliothèque Mériadeck",
-        "type": "conference",
-        "sources": [
-          {
-            "name": "Oazis (agenda Bordeaux)",
-            "url": "https://oazis.app/en/whats-on/bordeaux/december-2026"
           }
         ]
       },
@@ -122,8 +108,16 @@ window.SCOOP_AGENDA = {
         "titre": "Grève sur la ligne L du Transilien (Saint-Lazare)",
         "lieu": "Ligne L (gare Saint-Lazare et ouest de l'Île-de-France)",
         "type": "greve",
-        "note": "Grève lancée le 13 décembre, reconduite jusqu'au vendredi 18 décembre au soir selon un délégué SUD-Rail cité par l'AFP ; préavis reconductible, la suite se décidera à la veille des vacances. Trafic du RER A réduit sur les branches de Cergy et Poissy (situation au 15 décembre).",
+        "note": "Grève lancée le 13 décembre ; les grévistes ont voté sa poursuite jusqu'au vendredi 18 décembre au soir. Le préavis court au-delà et un prolongement le week-end des départs en vacances « reste possible » selon DéplacementsPros (16 décembre) ; la suite dépend d'un nouveau vote. RER A réduit sur les branches de Cergy et Poissy ; prévisions publiées vers 17 h la veille.",
         "sources": [
+          {
+            "name": "DéplacementsPros (16 décembre)",
+            "url": "https://www.deplacementspros.com/transport/ligne-l-rer-a-le-point-sur-les-perturbations-jusqu-a-la-fin-de-semaine"
+          },
+          {
+            "name": "Stéphane Larue (16 décembre)",
+            "url": "https://stephanelarue.com/greve-ligne-l-les-cheminots-la-prolongent-jusqua-vendredi-les-trajets-de-secours/"
+          },
           {
             "name": "Sortir à Paris (15 décembre)",
             "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361174-greve-ligne-l-et-rer-a-quel-trafic-ce-mardi-15-et-mercredi-16-decembre"
@@ -154,11 +148,15 @@ window.SCOOP_AGENDA = {
         "id": "par-2026-12-17-greve-adp",
         "date": "2026-12-17",
         "fin": "2026-12-20",
-        "titre": "Mobilisation CGT et FO à Aéroports de Paris (Roissy et Orly)",
+        "titre": "Aéroports de Paris (Roissy et Orly) : le préavis CGT et FO du 17 au 20 décembre est retiré selon Sortir à Paris",
         "lieu": "Aéroports de Roissy-Charles-de-Gaulle et d'Orly",
         "type": "greve",
-        "note": "Préavis CGT et FO pour tous les salariés du groupe, du jeudi 17 décembre 5 h au dimanche 20 décembre minuit. Revendications : +20 % sur l'indemnité de transport, prime carburant de 1 000 euros, recrutements. Selon Air Journal (13 décembre), aucune annulation de vol annoncée ; les précédentes actions ont surtout allongé les files d'attente. Les pilotes d'Air France (SPAF, SNPL) ont levé leur préavis du 17 au 26 décembre ; Économie Matin indique que les syndicats d'hôtesses et stewards l'ont levé aussi, ce qu'Air Journal ne confirmait pas encore. AirHelp (mis à jour le 15 décembre) confirme que la CGT et FO maintiennent leur préavis ; contrôleurs aériens et personnel navigant ne sont pas concernés.",
+        "note": "Sortir à Paris (mis à jour le 17 décembre) indique que le préavis de grève à Roissy et Orly a été retiré ; les autres sources, plus anciennes (13-15 décembre), le disaient maintenu : vérifier avant de partir. Revendications initiales : +20 % sur l'indemnité de transport, prime carburant de 1 000 euros, recrutements. Les pilotes d'Air France avaient déjà levé leur préavis du 17 au 26 décembre.",
         "sources": [
+          {
+            "name": "Sortir à Paris (17 décembre)",
+            "url": "https://www.sortiraparis.com/en/news/in-paris/articles/360927-december-19-protest-in-paris-where-and-what-to-expect-this-saturday"
+          },
           {
             "name": "Air Journal",
             "url": "https://www.air-journal.fr/2026-12-13-air-france-les-pilotes-levent-leur-preavis-de-greve-de-noel-mais-la-menace-persiste-chez-aeroports-de-paris-5280704.html"
@@ -195,35 +193,36 @@ window.SCOOP_AGENDA = {
         "id": "par-2026-12-19-mobilisation",
         "date": "2026-12-19",
         "titre": "Nouvelle journée de mobilisation des gilets jaunes, avec des organisations étudiantes et lycéennes (premier jour des vacances de Noël)",
-        "lieu": "Lieu pas encore confirmé (rassemblements et blocages annoncés à Paris et en Île-de-France)",
+        "lieu": "Rassemblement statique proposé par la préfecture cours de Vincennes (12e), entre la rue des Pyrénées et les boulevards Soult et Davout ; parcours République-Nation interdit",
         "type": "manifestation",
-        "note": "Appels nés surtout sur les réseaux sociaux ; la coordination des gilets jaunes annonce un « acte X » (« Noël pour tous et toutes »), dans les centres-villes et sur les ronds-points ; l'Union syndicale Solidaires s'y associe, les grandes confédérations n'appellent pas à la grève générale. Plus de 1 100 actions annoncées en France (blocages de dépôts pétroliers, ports, péages). Parcours et horaires parisiens pas encore annoncés. Selon Sud Radio (14 décembre), une trentaine de points de rendez-vous sont listés à Paris, avec des blocages annoncés dès 6 h 30 dans le Quartier latin et à la Bastille ; parcours autorisés et fermetures de stations de métro pas encore connus. L'interdiction des rassemblements devant 16 lycées parisiens (14-18 décembre) a été suspendue par la justice selon le fil de Sud Radio du 15 décembre. Selon ICI (France Bleu), les organisateurs veulent défiler entre la place de la République et Nation ; Sortir à Paris (mis à jour le 16 décembre) indique qu'aucun parcours officiel n'est encore connu, que rien n'indique que les rassemblements soient déclarés (arrêtés de la préfecture de police attendus) et qu'aucune fermeture de station n'est annoncée. L'UFSE-CGT (agents de l'État) a rejoint l'appel le 15 décembre ; la CFDT et FO ne participent pas.",
+        "note": "Le 17 décembre à la mi-journée, la préfecture de police a interdit par arrêtés le parcours République-Nation (départ prévu à 14 h place de la République à l'appel de la CGT Paris ; déclaration aussi déposée par la coordination des gilets jaunes, Interfac et des organisations lycéennes et étudiantes, via Bastille) et propose un rassemblement statique cours de Vincennes, sans horaire annoncé. La CGT annonce un recours devant la justice (Conseil d'État selon BFMTV). Le ministre de l'Intérieur annonce 70 000 policiers et gendarmes en France et dit qu'aucune manifestation ne sera tolérée en centre-ville. Appellent : CGT Paris, Solidaires, UFSE-CGT, Unef, coordination lycéenne ; pas la CFDT ni FO. Aucune fermeture de station annoncée jeudi soir (surveiller Nation et Porte de Vincennes). Le 15 décembre, le tribunal administratif a suspendu l'interdiction des rassemblements devant 16 lycées. Participer à une manifestation interdite expose à une amende de 135 euros.",
         "sources": [
           {
-            "name": "Sortir à Paris",
-            "url": "https://www.sortiraparis.com/en/news/in-paris/articles/360927-december-19-protest-yellow-vests-and-high-school-students-mobilize-again"
+            "name": "BFMTV via Yahoo Actualités (17 décembre)",
+            "url": "https://fr.news.yahoo.com/manifestation-19-d%C3%A9cembre-%C3%A0-paris-135855267.html"
+          },
+          {
+            "name": "Sortir à Paris (17 décembre)",
+            "url": "https://www.sortiraparis.com/en/news/in-paris/articles/360927-december-19-protest-in-paris-where-and-what-to-expect-this-saturday"
+          },
+          {
+            "name": "France 3 Paris Île-de-France",
+            "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/manifestations-du-19-decembre-la-prefecture-interdit-le-parcours-entre-republique-et-nation-un-rassemblement-statique-propose-3467927.html"
+          },
+          {
+            "name": "CNews (17 décembre)",
+            "url": "https://www.cnews.fr/france/2026-12-17/mobilisation-du-19-decembre-le-parcours-republique-nation-interdit-paris-un"
           },
           {
             "name": "Noovo (AFP)",
             "url": "https://www.noovo.info/nouvelles/international/article/colere-sociale-nombreux-appels-a-manifester-en-france-le-19-decembre/"
           },
           {
-            "name": "Sud Radio",
-            "url": "https://www.sudradio.fr/sud-radio/manifestations-du-19-decembre-les-autorites-redoutent-un-regain-de-violence"
-          },
-          {
-            "name": "Sud Radio (14 décembre)",
-            "url": "https://www.sudradio.fr/sud-radio/mobilisations-du-samedi-19-decembre-une-journee-de-tenebres-avant-noel"
-          },
-          {
             "name": "ICI Paris",
             "url": "https://www.ici.fr/ile-de-france/paris-75/paris/mobilisation-du-19-decembre-a-paris-les-organisateurs-veulent-defiler-entre-la-place-de-la-republique-et-nation-6278720"
-          },
-          {
-            "name": "Sortir à Paris (16 décembre)",
-            "url": "https://sortiraparis.com/actualites/a-paris/articles/360927-manifestation-du-19-decembre-a-quoi-s-attendre-a-paris"
           }
-        ]
+        ],
+        "heure": "14:00"
       }
     ],
     "Lille": [
@@ -364,11 +363,15 @@ window.SCOOP_AGENDA = {
         "titre": "Rassemblement « Noël du peuple » (appel national à manifester et à bloquer les centres commerciaux)",
         "lieu": "Place Bellecour",
         "type": "manifestation",
-        "note": "Selon Lyon Mag (15 décembre, mis à jour le 17), la tenue du rassemblement et son horaire « restent toutefois à confirmer » ; il n'est pas exclu qu'aucune déclaration ne soit déposée en préfecture.",
+        "note": "Selon Lyon Mag (15 décembre, mis à jour le 17), la tenue du rassemblement et son horaire « restent toutefois à confirmer » ; il n'est pas exclu qu'aucune déclaration ne soit déposée en préfecture. Lyon Mag a publié le 17 décembre au soir un article annonçant des « manifestations interdites » et un dispositif policier massif pour samedi : vérifier les arrêtés de la préfecture du Rhône.",
         "sources": [
           {
             "name": "Lyon Mag",
             "url": "https://www.lyonmag.com/article/155462/noel-du-peuple-de-nouveaux-appels-a-manifester-a-lyon-pour-le-19-decembre-dernier-samedi-avant-les-fetes"
+          },
+          {
+            "name": "Lyon Mag (17 décembre)",
+            "url": "https://www.lyonmag.com/article/155512/lyon-menaces-pillages-manifestations-interdites-dispositif-policier-massif-attend-ville-samedi"
           }
         ]
       },
@@ -388,29 +391,6 @@ window.SCOOP_AGENDA = {
       }
     ],
     "Marseille": [
-      {
-        "id": "mrs-2026-proces-rue-aubagne",
-        "date": "2026-11-02",
-        "fin": "2026-12-19",
-        "titre": "Procès en appel des effondrements de la rue d'Aubagne : réquisitoire puis plaidoiries de la défense",
-        "lieu": "Tribunal de Marseille",
-        "type": "institution",
-        "note": "Le 11 décembre, l'avocat général a requis notamment deux ans ferme contre l'ex-adjoint Julien Ruas et trois ans ferme contre Xavier Cachard ; plaidoiries de la défense cette semaine, fin des débats prévue le 19 décembre, puis la cour fixera la date de sa décision. Stéphane Larue situe le procès devant la cour d'appel d'Aix-en-Provence.",
-        "sources": [
-          {
-            "name": "Boursorama (AFP)",
-            "url": "https://www.boursorama.com/immobilier/actualites/marseille-l-heure-du-requisitoire-au-proces-des-effondrements-de-la-rue-d-aubagne-b911f376336fc501f507d98ffe57d070"
-          },
-          {
-            "name": "Maritima",
-            "url": "https://maritima.fr/actualites/justice/marseille/9588/effondrements-de-la-rue-daubagne-a-marseille-proces-en-appel-du-2-novembre-au-19-decembre-2026"
-          },
-          {
-            "name": "Stéphane Larue (11 décembre)",
-            "url": "https://stephanelarue.com/rue-daubagne-le-parquet-general-reclame-deux-ans-ferme-contre-lex-adjoint-julien-ruas/"
-          }
-        ]
-      },
       {
         "id": "mrs-2026-foire-santons",
         "date": "2026-11-14",
@@ -448,25 +428,16 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "mrs-2026-12-16-greve-rtm",
-        "date": "2026-12-16",
-        "fin": "2026-12-17",
-        "titre": "RTM : l'appel à la grève des 16 et 17 décembre est reporté, le préavis reste déposé",
-        "lieu": "Réseau de la RTM (métro, tram, bus)",
-        "type": "greve",
-        "note": "L'intersyndicale (CGT, CFDT, CFE-CGC, FO) a reporté son appel le 9 décembre après des négociations sur la situation financière de la RTM ; selon FO, « le préavis de grève reste pour l'heure maintenu ». L'agenda Ma vigilance mentionne encore la grève des 16 et 17 décembre : vérifier la veille.",
+        "id": "mrs-2026-12-18-conseil-municipal",
+        "date": "2026-12-18",
+        "titre": "Conseil municipal : dépenses avant le vote du budget 2027, plan d'aide aux commerces après le 17 octobre, révision du PLUi",
+        "lieu": "Lieu pas encore confirmé (lieu et heure non indiqués dans l'ordre du jour)",
+        "type": "institution",
+        "note": "125 points à l'ordre du jour, dont l'autorisation de dépenses avant l'adoption du budget primitif 2027, un plan d'aide exceptionnel au redémarrage de l'activité commerciale après les événements du 17 octobre, le bilan du PLUi Marseille Provence et la production de logements sociaux.",
         "sources": [
           {
-            "name": "Marsactu (report de l'appel)",
-            "url": "https://marsactu.fr/bref/pas-de-greve-a-la-rtm-les-16-et-17-decembre-prochains/"
-          },
-          {
-            "name": "Marsactu (appel initial)",
-            "url": "https://marsactu.fr/bref/une-intersyndicale-de-la-rtm-lance-un-appel-a-la-greve-le-16-et-17-decembre/"
-          },
-          {
-            "name": "Ma vigilance (agenda des grèves)",
-            "url": "https://mavigilance.fr/agenda/"
+            "name": "Ville de Marseille (ordre du jour)",
+            "url": "https://www.marseille.fr/sites/default/files/contenu/mairie/CM/ODJ%20CM%2018122026.pdf"
           }
         ]
       },
