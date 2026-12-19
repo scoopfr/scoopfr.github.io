@@ -359,16 +359,59 @@ window.SCOOP_DAYS['2026-12-19'] = {
       "sources": [
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219" },
+          "url": "https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219", titre: 'EN DIRECT - Mobilisation du 19 décembre : 73.000 manifestants et 662 interpellations dans toute la France, «la situation est maîtrisée», affirme Laurent Nuñez', extrait: 'Deux mois après les émeutes qui ont embrasé la France, les «gilets jaunes» et plusieurs organisations lycéennes et étudiantes appelaient à manifester contre la vie chère. La mobilisation a été moins importante que prévu, mais des heurts ont...' },
         {
           "name": "franceinfo",
           "url": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]" },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-mobilisation-du-19-d%C3%A9cembre-%C3%A0-paris-des-centaines-de-manifestants-dans-un-p%C3%A9rim%C3%A8tre-encadr%C3%A9" },
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-mobilisation-du-19-d%C3%A9cembre-%C3%A0-paris-des-centaines-de-manifestants-dans-un-p%C3%A9rim%C3%A8tre-encadr%C3%A9", titre: 'Mobilisation du 19 décembre : à Paris, des centaines de manifestants dans un périmètre encadré', extrait: 'Alors que les manifestations sont interdites dans plusieurs centres-villes, quelques centaines de personnes se sont rassemblées cours de Vincennes, à Paris, dans un périmètre de sécurité strictement encadré par les forces de l’ordre. Étudia...' },
         {
           "name": "Le Monde",
           "url": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-de-nombreuses-interpellations-place-de-la-republique-a-paris-des-corteges-sauvages-a-marseille_6823412_823448.html" }
+      ]
+    },
+    {
+      "tag": "Europe",
+      "title": "Roumanie : trois navires marchands frappés par des drones en mer Noire, Bucarest accuse la Russie",
+      "sujet": "Une attaque visant la navigation en mer Noire",
+      "text": "Trois **navires marchands** ont été frappés par des **drones** le **vendredi 18 décembre** en **mer Noire**, près des côtes **roumaines** ; un incendie s'est déclaré à bord de l'un d'eux et son **capitaine** est porté disparu. Le président roumain, **Nicusor Dan**, a accusé la **Russie** d'être responsable des frappes, samedi, et la Roumanie a abattu un drone dans son espace aérien. L'**Union européenne** condamne des « actes irresponsables » et les alliés européens se consultent.",
+      "why": "La **Roumanie** est membre de l'**Union européenne** : une attaque visant des navires près de ses côtes concerne donc ses partenaires, d'où les consultations entre alliés. Une accusation de ce type reste une **position officielle** de Bucarest, que les rédactions rapportent en l'attribuant à son auteur.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/19/la-roumanie-accuse-la-russie-d-attaques-de-drones-en-mer-noire-l-ue-condamne-ces-actions-irresponsables_6823436_3210.html", titre: 'La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables »', extrait: 'Trois navires marchands ont été frappés, vendredi, par des drones en mer Noire, près des côtes roumaines, provoquant un incendie à bord de l’un d’eux et la disparition de son capitaine.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261219-la-roumanie-accuse-la-russie-d-avoir-attaqu%C3%A9-des-navires-marchands-en-mer-noire-l-ue-condamne", titre: 'La Roumanie accuse la Russie d\'avoir attaqué des navires marchands en mer Noire, l\'UE condamne', extrait: 'Après des attaques de drones contre trois navires marchands près des côtes roumaines en mer Noire, le président roumain, Nicusor Sur, a accusé la Russie d\'être responsable des frappes, samedi matin, lors d\'une conférence de presse. L\'Union ...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire", titre: 'La Roumanie accuse la Russie après des frappes de drones contre trois navires marchands en mer Noire', extrait: 'Trois navires marchands ont été frappés par des drones vendredi 18 décembre 2026 en mer Noire, près des côtes roumaines, et le capitaine de l\'un d\'eux est porté disparu. Le président roumain, Nicusor Dan, a affirmé samedi qu\'il n\'y avait « ...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/europe/trois-navires-attaques-par-des-drones-russes-en-mer-noire-bucarest-replique-les-allies-europeens-se-consultent-20261219_X4WOGZCKF5B5JEIPCTVMNDQSSM/", titre: 'Trois navires attaqués par des drones russes en mer Noire, Bucarest réplique, les alliés européens se consultent', extrait: 'Trois navires marchands ont été frappés vendredi 18 décembre par des drones en mer Noire, près des côtes roumaines. Samedi, la Roumanie a abattu un drone dans son espace aérien, dénonçant une nouvelle escalade russe.' }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Mort de François Walthéry, créateur de « Natacha », à 80 ans",
+      "sujet": "Disparition d'une figure de la bande dessinée franco-belge",
+      "text": "Le dessinateur belge **François Walthéry**, créateur de **Natacha**, est mort à **Liège** à l'âge de **80 ans**, ont annoncé les **éditions Dupuis**. Sa héroïne, une **hôtesse de l'air** apparue en **1970** dans le **Journal Spirou**, incarne « l'aventure au féminin » depuis plus de cinquante ans. Il était l'une des figures de l'**école de Marcinelle**, courant majeur de la bande dessinée franco-belge.",
+      "why": "Le **Journal Spirou**, publié par **Dupuis**, a façonné la bande dessinée franco-belge. Une nécrologie raconte une œuvre et son importance : elle s'appuie sur des dates et des titres précis.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/19/francois-walthery-auteur-de-bande-dessinee-et-pere-de-natacha-est-mort_6823441_3382.html", titre: 'François Walthéry, auteur de bande dessinée et père de « Natacha », est mort', extrait: 'Surtout connu pour son personnage d’hôtesse de l’air, qui a été repris par de nombreux scénaristes, le dessinateur s’est éteint le samedi 19 décembre, à Liège, à l’âge de 80 ans.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/culture/bd/le-dessinateur-francois-walthery-createur-de-natacha-et-figure-majeure-de-l-histoire-du-journal-spirou-est-mort-a-l-age-de-80-ans_8336715.html", titre: 'Le dessinateur François Walthéry, créateur de "Natacha" et figure majeure de l’histoire du Journal "Spirou", est mort à l\'âge de 80 ans', extrait: 'L\'artiste a fait rayonner la bande dessinée franco-belge notamment grâce à Natacha, une hôtesse de l\'air qui incarne l\'aventure au féminin depuis plus de cinquante ans.' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/culture/bande-dessinee/le-belge-francois-walthery-figure-de-la-bande-dessinee-et-createur-du-personnage-de-natacha-est-mort-a-lage-de-80-ans-24657a9e-fbe1-11f1-a606-fb5dc38b9a4b", titre: 'Le Belge François Walthéry, figure de la bande dessinée et créateur du personnage de Natacha, est mort à l’âge de 80 ans', extrait: 'Les Éditions Dupuis ont annoncé, ce samedi 19 décembre 2026, la mort de François Walthéry, dessinateur de bande dessinée et créateur du personnage de Natacha, impétueuse hôtesse de l’air. Il était âgé de 80 ans.' },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/culture/livres/francois-walthery-createur-de-natacha-et-figure-majeure-de-la-bd-franco-belge-est-mort-a-80-ans"
+        }
       ]
     }
   ],
@@ -1184,12 +1227,88 @@ window.SCOOP_DAYS['2026-12-19'] = {
           "crit": ["Il fait 80 signes ou moins", "Il donne l'essentiel (qui, quoi)", "Il contient un verbe ou une idée d'action", "Tout ce qui est écrit figure dans la dépêche"]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Combien de navires marchands ont été frappés par des drones en mer Noire près des côtes roumaines ?",
+          "c": [
+            "Trois",
+            "Un",
+            "Cinq",
+            "Dix"
+          ],
+          "a": 0,
+          "x": "Trois navires marchands ont été frappés le vendredi 18 décembre.",
+          "qv": [
+            "Quel est le nombre de navires touchés près des côtes roumaines ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel est le prénom et le nom du président roumain qui a accusé la Russie ? (nom seul accepté)",
+          "a": [
+            "Nicusor Dan",
+            "Dan"
+          ],
+          "x": "Le président roumain Nicusor Dan a accusé la Russie, samedi.",
+          "qv": [
+            "Qui est le président roumain qui a mis en cause Moscou ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Selon les articles, le capitaine de l'un des navires est porté disparu.",
+          "a": true,
+          "x": "Le Monde et RFI indiquent que le capitaine de l'un des navires est porté disparu.",
+          "vv": [
+            {
+              "q": "L'Union européenne n'a pas réagi à ces attaques.",
+              "a": false,
+              "x": "L'UE a condamné des actions « irresponsables »."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel personnage de bande dessinée François Walthéry a-t-il créé ?",
+          "c": [
+            "Natacha",
+            "Tintin",
+            "Spirou",
+            "Lucky Luke"
+          ],
+          "a": 0,
+          "x": "François Walthéry est le créateur de Natacha, hôtesse de l'air apparue en 1970.",
+          "qv": [
+            "Quelle héroïne est associée à François Walthéry ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe dessinateur belge François Walthéry, créateur de Natacha, hôtesse de l'air apparue en 1970 dans le Journal Spirou, est mort à Liège à l'âge de 80 ans, ont annoncé les éditions Dupuis.\n\nÉcris un **titre** de 80 signes ou moins.",
+          "max": 80,
+          "model": "François Walthéry, père de Natacha, est mort à 80 ans",
+          "crit": [
+            "Il fait 80 signes ou moins",
+            "Il donne l'essentiel (qui, quoi)",
+            "Il contient un verbe ou une idée d'action",
+            "Tout ce qui est écrit figure dans la dépêche"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
     { "at": "11:00", "stories": [10, 11] },
     { "at": "14:00", "stories": [12, 13] },
-    { "at": "18:00", "stories": [14] }
+    { "at": "18:00", "stories": [14] },
+    { "at": "21:00", "stories": [15, 16] }
   ],
   "shorts": []
 };
