@@ -349,6 +349,27 @@ window.SCOOP_DAYS['2026-12-19'] = {
           "name": "20 Minutes",
           "url": "https://www.20minutes.fr/planete/4270948-20261218-tempete-diane-orages-pluie-rafales-quoi-faut-attendre-week-end?at_medium=display&at_campaign=149", titre: 'Tempête Diane : Orages, pluie, rafales… À quoi faut-il s’attendre ce week-end ?', extrait: 'La tempête Diane arrive ce week-end. Météo-France place au moins 59 départements en vigilance pour du vent fort, avec de la pluie, des orages et de la neige en montagne' }
       ]
+    },
+    {
+      "tag": "Société",
+      "title": "Mobilisation du 19 décembre : 370 interpellations en France, une journée peu suivie",
+      "sujet": "Le bilan de la journée de mobilisation contre la vie chère",
+      "text": "Au soir de la **journée de mobilisation du 19 décembre**, **370 interpellations** ont été recensées dans toute la France, avec des tensions à **Paris, Marseille, Bordeaux** et dans d'autres villes. À Paris, quelques centaines de personnes se sont rassemblées **cours de Vincennes**, dans un périmètre encadré, sans « incident notable » lors de la manifestation autorisée ; des cortèges non autorisés se sont formés au cœur de la capitale. **RFI** décrit une journée « très peu suivie » face à un dispositif policier massif de **70 000 policiers et gendarmes**.",
+      "why": "Une manifestation **autorisée** suit un parcours et un lieu validés par la préfecture ; un cortège **non autorisé** peut conduire à des interpellations. Le bilan d'une journée (nombre de participants, d'interpellations) est souvent chiffré différemment selon les sources, d'où l'intérêt de les recouper.",
+      "sources": [
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219" },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]" },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261219-mobilisation-du-19-d%C3%A9cembre-%C3%A0-paris-des-centaines-de-manifestants-dans-un-p%C3%A9rim%C3%A8tre-encadr%C3%A9" },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-de-nombreuses-interpellations-place-de-la-republique-a-paris-des-corteges-sauvages-a-marseille_6823412_823448.html" }
+      ]
     }
   ],
   "memo": [
@@ -1118,11 +1139,57 @@ window.SCOOP_DAYS['2026-12-19'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Combien d'interpellations ont été recensées dans toute la France lors de la mobilisation du 19 décembre ?",
+          "c": ["370", "37", "3 700", "70"],
+          "a": 0,
+          "x": "Le Figaro fait état de 370 interpellations dans toute la France.",
+          "qv": ["Quel bilan d'interpellations est annoncé pour la journée du 19 décembre ?"]
+        },
+        {
+          "t": "input",
+          "q": "Dans quel lieu de Paris la manifestation autorisée s'est-elle tenue ? (deux mots)",
+          "a": ["cours de Vincennes", "Cours de Vincennes"],
+          "x": "Quelques centaines de personnes se sont rassemblées cours de Vincennes, dans un périmètre encadré.",
+          "qv": ["Où le rassemblement encadré a-t-il eu lieu à Paris le 19 décembre ?"]
+        },
+        {
+          "t": "vf",
+          "q": "À Paris, la manifestation autorisée a donné lieu à un « incident notable ».",
+          "a": false,
+          "x": "franceinfo relève qu'il n'y a pas eu d'incident notable lors de la manifestation autorisée.",
+          "vv": [{"q": "Des cortèges non autorisés se sont formés au cœur de Paris.", "a": true, "x": "Des cortèges non autorisés ont été signalés au cœur de la capitale."}]
+        },
+        {
+          "t": "qcm",
+          "q": "Combien de policiers et gendarmes étaient déployés en France ce jour-là ?",
+          "c": ["70 000", "7 000", "700 000", "17 000"],
+          "a": 0,
+          "x": "70 000 policiers et gendarmes étaient mobilisés.",
+          "qv": ["Quel effectif de forces de l'ordre a été mobilisé le 19 décembre ?"]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nAu soir de la journée de mobilisation du 19 décembre contre la vie chère, 370 interpellations ont été recensées en France, avec des tensions à Paris, Marseille et Bordeaux. À Paris, quelques centaines de personnes se sont rassemblées cours de Vincennes, sans incident notable.\n\nÉcris un **titre** de 80 signes ou moins.",
+          "max": 80,
+          "model": "Mobilisation du 19 décembre : 370 interpellations en France",
+          "crit": ["Il fait 80 signes ou moins", "Il donne l'essentiel (qui, quoi)", "Il contient un verbe ou une idée d'action", "Tout ce qui est écrit figure dans la dépêche"]
+        }
+      ]
     }
   ],
   "updates": [
     { "at": "11:00", "stories": [10, 11] },
-    { "at": "14:00", "stories": [12, 13] }
+    { "at": "14:00", "stories": [12, 13] },
+    { "at": "18:00", "stories": [14] }
   ],
   "shorts": []
 };
