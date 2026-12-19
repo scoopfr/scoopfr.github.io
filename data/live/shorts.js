@@ -1,5 +1,5 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-19T15:40:58.261Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-19T19:29:58.444Z' }, /*DATA*/{
  "date": "2026-12-19",
  "videos": [
   {
@@ -27,19 +27,147 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-19T15:40:58.261Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "rM4fiKWTW9U",
-   "source": "Le Parisien",
-   "title": "Chine : Des projections de « Dune 3 » annulées à cause du Dalaï-Lama ?",
-   "published": "2026-12-19T15:06:45+00:00",
+   "id": "GK97wLwiVsc",
+   "source": "TV5MONDE Info",
+   "title": "Dune 3 : des avant-premières annulées à cause d'une tenue inspirée du Dalaï-lama ?",
+   "published": "2026-12-19T19:00:23+00:00",
    "story": 11,
    "curated": false
   },
   {
-   "id": "YnxyzYPpok8",
-   "source": "TF1 INFO",
-   "title": "Emmanuel Macron a perçu près d'1 million d'euros de revenus de mai 2022 à fin novembre 2026",
-   "published": "2026-12-19T10:53:00+00:00",
+   "id": "lvXg4qZN8LE",
+   "source": "franceinfo",
+   "title": "Le patrimoine d'Emmanuel Macron dévoilé",
+   "published": "2026-12-19T15:59:37+00:00",
    "story": 12,
+   "curated": false
+  },
+  {
+   "id": "BoljXA8wiP4",
+   "source": "franceinfo",
+   "title": "Journée de mobilisation contre la vie chère",
+   "published": "2026-12-19T18:03:19+00:00",
+   "story": 14,
+   "curated": false
+  },
+  {
+   "id": "cQZkoQYd-IE",
+   "source": "franceinfo",
+   "title": "L'aventurier Sylvain Tesson raconta sa passion pour les stacks",
+   "published": "2026-12-19T19:01:31+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "SaypVh7sclo",
+   "source": "TF1 INFO",
+   "title": "Exploit médical à Madrid après une double greffe sur un bébé de six mois",
+   "published": "2026-12-19T18:57:51+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "GHk5899HdIU",
+   "source": "AFP",
+   "title": "19 décembre : mobilisation en baisse et tensions",
+   "published": "2026-12-19T18:39:10+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "NQFynQdcvg0",
+   "source": "Libération",
+   "title": "Les trois piliers de la méthode Mélenchon - Partie 1",
+   "published": "2026-12-19T18:00:12+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "hscbLD-THTM",
+   "source": "franceinfo",
+   "title": "Des passages à niveau encore trop dangereux",
+   "published": "2026-12-19T17:55:51+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "2xAOsFTyvsE",
+   "source": "France Inter",
+   "title": "Le prix à payer pour être au pouvoir selon Christophe André",
+   "published": "2026-12-19T17:30:10+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "HGIWW48DnRA",
+   "source": "euronews",
+   "title": "Lampedusa : le bilan du naufrage d'une embarcation de migrants grimpe à 19 morts",
+   "published": "2026-12-19T16:53:39+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "v66WmL-j4kU",
+   "source": "France Inter",
+   "title": "Phayik Charaf, le pianiste qui joue là où on ne l'attend pas",
+   "published": "2026-12-19T16:45:20+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "2iy-kimZaCo",
+   "source": "euronews",
+   "title": "Une personne tuée et sept blessées dans des frappes russes de missiles et de drones au centre...",
+   "published": "2026-12-19T16:40:45+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "5iKfcZncIMI",
+   "source": "TF1 INFO",
+   "title": "Plus de 700 personnes participent à une battue pour retrouver Luka, disparu en Allemagne",
+   "published": "2026-12-19T16:31:42+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "iBsP58TZpRM",
+   "source": "Le Parisien",
+   "title": "Paris : cortèges sauvages et tensions dans le centre",
+   "published": "2026-12-19T16:22:55+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "RY5CapCvGxM",
+   "source": "Le Parisien",
+   "title": "19 décembre : « On manifeste contre la répression policière »",
+   "published": "2026-12-19T16:14:18+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "-8gRsv1yDYU",
+   "source": "TV5MONDE Info",
+   "title": "Mozambique : les effets concrets du puissant épisode d'El Nino",
+   "published": "2026-12-19T16:09:01+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "nIHkRtW4P6I",
+   "source": "Brut",
+   "title": "Comment avertir les générations futures du danger des déchets nucléaires ?",
+   "published": "2026-12-19T16:00:42+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "qpbYjU-QVSI",
+   "source": "franceinfo",
+   "title": "15 femmes et enfants m0rts lors d'un naufrage",
+   "published": "2026-12-19T15:55:58+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -191,134 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-19T15:40:58.261Z' }, /*DAT
    "source": "Libération",
    "title": "Les candidats à la présidentielle préparent Noël.",
    "published": "2026-12-19T11:00:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "v8bC1tXxGf4",
-   "source": "RFI",
-   "title": "Kenya : l’auto-défense pour lutter contre les VSS",
-   "published": "2026-12-19T11:00:22+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "dX5Ig-dPyPM",
-   "source": "TF1 INFO",
-   "title": "Instagram peut-il vraiment scruter ton regard en temps réel ?",
-   "published": "2026-12-19T11:00:19+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "P2DmbKJTfQ4",
-   "source": "Le Figaro",
-   "title": "Éoliennes : «Si vous avez une jolie maison, sa valeur perd 30% avec la construction d’éoliennes à",
-   "published": "2026-12-19T10:48:03+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "4muTR-LE5U0",
-   "source": "franceinfo",
-   "title": "Les budgets pour 2027 définitivement adoptés",
-   "published": "2026-12-19T10:00:52+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "93s-iKDLuDo",
-   "source": "franceinfo",
-   "title": "Colère après la disparition d'un jeune Alsacien",
-   "published": "2026-12-19T09:30:00+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "YBP7QAC6XT4",
-   "source": "franceinfo",
-   "title": "Comment va Wikipédia aujourd'hui ?",
-   "published": "2026-12-19T09:01:27+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ogZz-iL0I_w",
-   "source": "TF1 INFO",
-   "title": "Marine rejoint \"Angry Birds\" : \"Un commentaire disait que je ressemblais à l’oiseau rouge !\"",
-   "published": "2026-12-19T09:00:21+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "bNXwBiE4LVM",
-   "source": "France Inter",
-   "title": "Les Français sont-ils prêts à élire un président libéral ?",
-   "published": "2026-12-19T08:00:27+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "59m2s91gnHk",
-   "source": "AFP",
-   "title": "Le \"marathon\" de Mélanie, gravement brûlée à Crans-Montana",
-   "published": "2026-12-19T07:30:51+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ftdE7brFZCg",
-   "source": "franceinfo",
-   "title": "Une nouvelle espèce de musaraigne \"minuscule\"",
-   "published": "2026-12-19T07:01:04+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "XYMbbq5EwRI",
-   "source": "Brut",
-   "title": "La photo de cette voiture ornée de guirlandes a été partagée par la gendarmerie.",
-   "published": "2026-12-19T07:00:43+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "fmYFdid22fA",
-   "source": "TF1 INFO",
-   "title": "Kevin hart et Dwayne Johnson : ces souvenirs de \"Jumanji\" ne leur manqueront pas",
-   "published": "2026-12-19T07:00:04+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "YvYv074V9cI",
-   "source": "France Culture",
-   "title": "Plus on a peur, plus on vote pour un dirigeant autoritaire ?",
-   "published": "2026-12-19T06:00:35+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "azVyEnqI09A",
-   "source": "TV5MONDE Info",
-   "title": "Parlons Éco : comment acheminer et protéger des marchandises avec Arnaud Bouraïma",
-   "published": "2026-12-19T06:00:23+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "0MJ5ouw2YNc",
-   "source": "franceinfo",
-   "title": "Des cours de couture pour faire des économies",
-   "published": "2026-12-19T05:01:22+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "fpReKiYkfS4",
-   "source": "TF1 INFO",
-   "title": "Mobilisation du 19 décembre : des réseaux sociaux sous surveillance",
-   "published": "2026-12-18T22:03:57+00:00",
    "story": null,
    "curated": false
   }
