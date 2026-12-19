@@ -1,61 +1,125 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-19T00:07:48.287Z' }, /*DATA*/{
- "date": "2026-12-18",
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-19T10:27:40.218Z' }, /*DATA*/{
+ "date": "2026-12-19",
  "videos": [
   {
-   "id": "nhpQL8eQ53s",
-   "source": "France 24",
-   "title": "Le Congrès américain passe outre le veto de Donald Trump sur l'affaire Epstein",
-   "published": "2026-12-18T12:00:43+00:00",
+   "id": "BkzcorWO43M",
+   "source": "Brut",
+   "title": "Des députés en viennent aux mains en plein vote sur le Budget au Kosovo.",
+   "published": "2026-12-17T19:46:30+00:00",
    "story": 0,
    "curated": false
   },
   {
-   "id": "hgXMx1S3LJQ",
-   "source": "France Inter",
-   "title": "Hommage à Ginette Kolinka : pour le porte-parole du RN, la volonté de la famille ne doit pas primer",
-   "published": "2026-12-18T11:46:46+00:00",
+   "id": "b8C8ri2qbf0",
+   "source": "Brut",
+   "title": "Le 19 décembre n’est pas une journée de mobilisation, selon le ministre de l'Intérieur.",
+   "published": "2026-12-18T13:40:49+00:00",
    "story": 1,
    "curated": false
   },
   {
-   "id": "i2IQcWwhzIQ",
+   "id": "4muTR-LE5U0",
+   "source": "franceinfo",
+   "title": "Les budgets pour 2027 définitivement adoptés",
+   "published": "2026-12-19T10:00:52+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "93s-iKDLuDo",
+   "source": "franceinfo",
+   "title": "Colère après la disparition d'un jeune Alsacien",
+   "published": "2026-12-19T09:30:00+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "YBP7QAC6XT4",
+   "source": "franceinfo",
+   "title": "Comment va Wikipédia aujourd'hui ?",
+   "published": "2026-12-19T09:01:27+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "x8Mtnw8PszM",
    "source": "Le Monde",
-   "title": "L’audition de ce ministre américain central dans l’affaire Nvidia au Sénat",
-   "published": "2026-12-18T08:30:54+00:00",
-   "story": 6,
+   "title": "Ebola : le quotidien des berceuses en République démocratique du Congo",
+   "published": "2026-12-19T09:01:01+00:00",
+   "story": null,
    "curated": false
   },
   {
-   "id": "2wdcvP7a95Q",
-   "source": "euronews",
-   "title": "Le siège du parti Vox perquisitionné après une demande d’enquête du Parquet européen",
-   "published": "2026-12-18T06:26:34+00:00",
-   "story": 7,
+   "id": "ogZz-iL0I_w",
+   "source": "TF1 INFO",
+   "title": "Marine rejoint \"Angry Birds\" : \"Un commentaire disait que je ressemblais à l’oiseau rouge !\"",
+   "published": "2026-12-19T09:00:21+00:00",
+   "story": null,
    "curated": false
   },
   {
-   "id": "5sV68V44txU",
+   "id": "bNXwBiE4LVM",
+   "source": "France Inter",
+   "title": "Les Français sont-ils prêts à élire un président libéral ?",
+   "published": "2026-12-19T08:00:27+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "59m2s91gnHk",
+   "source": "AFP",
+   "title": "Le \"marathon\" de Mélanie, gravement brûlée à Crans-Montana",
+   "published": "2026-12-19T07:30:51+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ftdE7brFZCg",
    "source": "franceinfo",
-   "title": "Amazon se lance dans les produits frais",
-   "published": "2026-12-18T16:59:14+00:00",
-   "story": 9,
+   "title": "Une nouvelle espèce de musaraigne \"minuscule\"",
+   "published": "2026-12-19T07:01:04+00:00",
+   "story": null,
    "curated": false
   },
   {
-   "id": "-Bk30Yk_jJY",
-   "source": "France 24",
-   "title": "Guerre en Ukraine : \"la musique soigne, les explosions tuent\"",
-   "published": "2026-12-18T15:06:44+00:00",
-   "story": 12,
+   "id": "XYMbbq5EwRI",
+   "source": "Brut",
+   "title": "La photo de cette voiture ornée de guirlandes a été partagée par la gendarmerie.",
+   "published": "2026-12-19T07:00:43+00:00",
+   "story": null,
    "curated": false
   },
   {
-   "id": "8Z5MPovn1Kw",
+   "id": "fmYFdid22fA",
+   "source": "TF1 INFO",
+   "title": "Kevin hart et Dwayne Johnson : ces souvenirs de \"Jumanji\" ne leur manqueront pas",
+   "published": "2026-12-19T07:00:04+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "YvYv074V9cI",
+   "source": "France Culture",
+   "title": "Plus on a peur, plus on vote pour un dirigeant autoritaire ?",
+   "published": "2026-12-19T06:00:35+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "azVyEnqI09A",
+   "source": "TV5MONDE Info",
+   "title": "Parlons Éco : comment acheminer et protéger des marchandises avec Arnaud Bouraïma",
+   "published": "2026-12-19T06:00:23+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "0MJ5ouw2YNc",
    "source": "franceinfo",
-   "title": "Des lycées privés ont-ils envoyé des élèves aider l’armée en Israël ?",
-   "published": "2026-12-18T12:04:00+00:00",
-   "story": 15,
+   "title": "Des cours de couture pour faire des économies",
+   "published": "2026-12-19T05:01:22+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -123,14 +187,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-19T00:07:48.287Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "Iv6IaqBnLbQ",
-   "source": "franceinfo",
-   "title": "CRANS-MONTANA : la nouvelle vie de Mélanie après l'incendie",
-   "published": "2026-12-18T20:01:19+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
    "id": "DTpSlaUbTzE",
    "source": "France Inter",
    "title": "Thomas Ménagé accuse David Lisnard d'avoir \"copié le programme du RN\"",
@@ -151,14 +207,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-19T00:07:48.287Z' }, /*DAT
    "source": "franceinfo",
    "title": "Prendre le car pour lutter contre la vie chère",
    "published": "2026-12-18T19:01:23+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "LM5pJ_CEUZs",
-   "source": "AFP",
-   "title": "L’influenceur Tommy Robinson condamné pour avoir harcelé des journalistes",
-   "published": "2026-12-18T19:00:51+00:00",
    "story": null,
    "curated": false
   },
@@ -219,6 +267,14 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-19T00:07:48.287Z' }, /*DAT
    "curated": false
   },
   {
+   "id": "5sV68V44txU",
+   "source": "franceinfo",
+   "title": "Amazon se lance dans les produits frais",
+   "published": "2026-12-18T16:59:14+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
    "id": "l5RjQtSdOAA",
    "source": "France Inter",
    "title": "Le Nail Art : un refuge intime et politique",
@@ -263,62 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-19T00:07:48.287Z' }, /*DAT
    "source": "TV5MONDE Info",
    "title": "Côte d'Ivoire: des entrepreneurs privés de visas demandent une meilleure mobilité",
    "published": "2026-12-18T16:15:35+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "k_2e2M59S28",
-   "source": "franceinfo",
-   "title": "Les pompiers venaient pour leur calendrier, ils sauvent la retraitée",
-   "published": "2026-12-18T16:06:03+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "e7i8QsNTKRQ",
-   "source": "France 24",
-   "title": "Au Bangladesh, l’épidémie de dengue s’aggrave sous l’effet du climat",
-   "published": "2026-12-18T15:50:46+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "IZK-onNFMH8",
-   "source": "Le Figaro",
-   "title": "Villages préférés des Français : «Les Corses ne votent jamais",
-   "published": "2026-12-18T15:49:43+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "AP3Vx_W8H-s",
-   "source": "Brut",
-   "title": "À quoi faut-il s’attendre ce samedi 19 décembre ?",
-   "published": "2026-12-18T15:30:00+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "akWn0Pl9rIU",
-   "source": "France 24",
-   "title": "Dans la bande de Gaza, les inondations menacent encore la situation humanitaire",
-   "published": "2026-12-18T15:24:41+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "VSRsZLeSmIg",
-   "source": "Le Parisien",
-   "title": "Un chien avale des saucisses piégées aux vis en forêt de Meudon",
-   "published": "2026-12-18T15:09:31+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "zIo1KlcixNk",
-   "source": "franceinfo",
-   "title": "L'histoire éclairante de la raie torpille",
-   "published": "2026-12-18T15:00:14+00:00",
    "story": null,
    "curated": false
   }
