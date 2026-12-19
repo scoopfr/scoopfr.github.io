@@ -1,6 +1,6 @@
 /* Scoop — index des éditions (le plus récent en premier). Mis à jour automatiquement. */
 window.SCOOP_DAYS_INDEX = [
-  {"date": "2026-12-19", "title": "Budget 2027 adopté, Eisenkot reste à Gaza, Mangione condamné, BHV liquidé", "lessons": 4},
+  {"date": "2026-12-19", "title": "Budget 2027 adopté, Eisenkot reste à Gaza, Mangione condamné, BHV liquidé", "lessons": 5},
   {"date": "2026-12-18", "title": "Veto de Trump brisé sur Epstein, hommage à Kolinka, manifs du 19 décembre", "lessons": 7},
   {"date": "2026-12-17", "title": "Hommage à Kolinka, cassation pour Le Pen, veto de Trump sur Epstein, BCE", "lessons": 7},
   {"date": "2026-12-16", "title": "G20 de Miami sans mot sur l'Ukraine, Kolinka et le RN, Pretti, Cuba", "lessons": 7},

@@ -305,6 +305,50 @@ window.SCOOP_DAYS['2026-12-19'] = {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment", titre: 'First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment', extrait: 'Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s cos...' }
       ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Le patrimoine d'Emmanuel Macron rendu public : près de 975 000 euros de revenus depuis 2022",
+      "sujet": "La déclaration de situation patrimoniale du chef de l'État",
+      "text": "La **déclaration de situation patrimoniale** d'**Emmanuel Macron** a été publiée **samedi 19 décembre** au **Journal officiel**. Le président a perçu près de **975 000 euros** de revenus depuis le début de son second mandat, essentiellement des **indemnités présidentielles**. Il dispose aussi de **deux contrats d'assurance-vie**, dont le rachat représenterait environ **470 000 euros**, et d'une **maison de 420 mètres carrés**. La **Haute Autorité pour la transparence de la vie publique (HATVP)** doit publier son avis sur l'évolution de ce patrimoine d'ici **janvier 2027**.",
+      "why": "La loi impose au chef de l'État de déclarer son patrimoine en début et en fin de mandat. La **HATVP**, autorité indépendante, en contrôle ensuite la variation : c'est un outil de transparence de la vie publique.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html", titre: 'Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat', extrait: 'Selon sa déclaration de situation patrimoniale, le chef de l’Etat dispose également de deux contrats d’assurance-vie, dont le rachat serait actuellement d’environ 470 000 euros. Il possède aussi une maison de 420 mètres carrés par le biais ...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-mai-2022_8336199.html#xtor=RSS-3-[lestitres]", titre: 'Emmanuel Macron a perçu près de 975 000 euros de revenus depuis mai 2022', extrait: 'L\'essentiel de ses revenus provient de ses indemnités présidentielles.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/politique/maison-a-2-3-millions-d-euros-assurances-vie-comment-le-patrimoine-d-emmanuel-macron-a-evolue-depuis-2022-20261219"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/economie/revenus-assurances-vie-biens-immobiliers-le-patrimoine-demmanuel-macron-rendu-public-20261219_NXAQWHHDTNGRFLGRX5L5G72I2I/", titre: 'Revenus, assurances vie, biens immobiliers… Le patrimoine d’Emmanuel Macron rendu public', extrait: 'Les données ont été publiées ce samedi 19 décembre au Journal officiel. La Haute Autorité pour la transparence de la vie publique (HATVP) doit publier, d’ici janvier 2027, son avis sur la variation de ce patrimoine au cours de ce deuxième m...' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/politique/emmanuel-macron/infographie-maison-de-420-m2-pres-de-975-000-euros-de-revenus-voici-le-patrimoine-demmanuel-macron-au-cours-de-son-deuxieme-mandat-64b6b292-fb97-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'INFOGRAPHIE. Maison de 420 m², près de 975 000 euros de revenus… Voici le patrimoine d’Emmanuel Macron au cours de son deuxième mandat', extrait: 'Le Journal officiel a dévoilé ce samedi la situation patrimoniale du chef de l’État depuis le début de son deuxième mandat en 2022. La Haute Autorité pour la transparence de la vie publique doit publier d’ici janvier 2027 son avis.' }
+      ]
+    },
+    {
+      "tag": "Climat",
+      "title": "La tempête Diane arrive sur l'ouest de la France, avec des rafales à plus de 100 km/h",
+      "sujet": "Une perturbation attendue sur la façade atlantique pour le premier week-end de Noël",
+      "text": "La **tempête Diane** touche l'**ouest de la France** dans la nuit de **samedi 19 à dimanche 20 décembre**, avec des **rafales à plus de 100 km/h**, de la pluie et des **vagues jusqu'à 10 mètres**, de la **Bretagne** à la **Nouvelle-Aquitaine**. **Météo-France** place au moins **59 départements** en vigilance pour vent fort. De nombreux événements liés à Noël ont été annulés, notamment en Bretagne et dans les Pays de la Loire. La perturbation doit durer au moins jusqu'à dimanche.",
+      "why": "Les alertes de **Météo-France** sont graduées par couleur de vigilance. Les tempêtes hivernales sur la façade atlantique combinent vent, pluie et submersion marine, ce qui explique l'annulation d'événements en plein week-end de Noël.",
+      "sources": [
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/meteo/avec-la-depression-diane-des-rafales-a-plus-de-100-km-h-sont-attendues-pour-ce-premier-week-end-de-noel-20261219"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/environnement/climat/rafales-pluies-vagues-jusqua-10-metres-la-tempete-diane-sur-le-point-de-toucher-le-pays-de-la-bretagne-jusqua-la-nouvelle-aquitaine-20261219_V336772OSNAYNLD2OWDXQVBEAE/", titre: 'Rafales, pluies, vagues jusqu’à 10 mètres : la tempête Diane sur le point de toucher le pays, de la Bretagne jusqu’à la Nouvelle-Aquitaine', extrait: 'Dans la nuit de ce samedi 19 décembre à dimanche, les intempéries vont déferler sur les côtes atlantiques et dans l’ouest du pays. De nombreux événements liés à Noël ont dû être annulés notamment en Bretagne, dans les Pays de la Loire, dans...' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/planete/4270948-20261218-tempete-diane-orages-pluie-rafales-quoi-faut-attendre-week-end?at_medium=display&at_campaign=149", titre: 'Tempête Diane : Orages, pluie, rafales… À quoi faut-il s’attendre ce week-end ?', extrait: 'La tempête Diane arrive ce week-end. Météo-France place au moins 59 départements en vigilance pour du vent fort, avec de la pluie, des orages et de la neige en montagne' }
+      ]
     }
   ],
   "memo": [
@@ -985,10 +1029,100 @@ window.SCOOP_DAYS['2026-12-19'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Où la déclaration de patrimoine du président a-t-elle été publiée ?",
+          "c": [
+            "Au Journal officiel",
+            "Sur le site de l'Élysée uniquement",
+            "Dans la presse quotidienne régionale",
+            "Au Parlement"
+          ],
+          "a": 0,
+          "x": "Elle a été publiée au Journal officiel le samedi 19 décembre.",
+          "qv": [
+            "Quel support officiel a publié le patrimoine d'Emmanuel Macron ?",
+            "Dans quel document officiel figure la situation patrimoniale du chef de l'État ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quelle autorité doit publier d'ici janvier 2027 son avis sur l'évolution du patrimoine présidentiel ? (sigle)",
+          "a": [
+            "HATVP",
+            "la HATVP"
+          ],
+          "x": "La Haute Autorité pour la transparence de la vie publique (HATVP).",
+          "qv": [
+            "Quelle Haute Autorité rendra son avis sur la variation du patrimoine du président ? (sigle)"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "L'essentiel des revenus déclarés par Emmanuel Macron provient de ses indemnités présidentielles.",
+          "a": true,
+          "x": "Près de 975 000 euros de revenus, essentiellement des indemnités présidentielles.",
+          "vv": [
+            {
+              "q": "Emmanuel Macron a perçu moins de 100 000 euros de revenus depuis le début de son second mandat.",
+              "a": false,
+              "x": "Il a perçu près de 975 000 euros."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "À partir de quelle vitesse des rafales sont-elles attendues avec la tempête Diane ?",
+          "c": [
+            "Plus de 100 km/h",
+            "Plus de 50 km/h",
+            "Plus de 200 km/h",
+            "Plus de 150 km/h"
+          ],
+          "a": 0,
+          "x": "Des rafales à plus de 100 km/h sont attendues dans l'ouest.",
+          "qv": [
+            "Quelle force de vent est annoncée sur l'ouest de la France ce week-end ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel organisme place au moins 59 départements en vigilance pour vent fort ?",
+          "a": [
+            "Météo-France",
+            "Meteo-France",
+            "Météo France"
+          ],
+          "x": "Météo-France place au moins 59 départements en vigilance.",
+          "qv": [
+            "Quel service météorologique a déclenché la vigilance dans au moins 59 départements ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLa tempête Diane touche l'ouest de la France dans la nuit de samedi à dimanche, avec des rafales à plus de 100 km/h et des vagues jusqu'à 10 mètres. Météo-France place au moins 59 départements en vigilance pour vent fort ; de nombreux événements de Noël sont annulés.\n\nÉcris un **titre** de 80 signes ou moins.",
+          "max": 80,
+          "model": "Tempête Diane : rafales à plus de 100 km/h sur l'ouest, fêtes annulées",
+          "crit": [
+            "Il fait 80 signes ou moins",
+            "Il donne l'essentiel (qui, quoi)",
+            "Il contient un verbe ou une idée d'action",
+            "Tout ce qui est écrit figure dans la dépêche"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
-    { "at": "11:00", "stories": [10, 11] }
+    { "at": "11:00", "stories": [10, 11] },
+    { "at": "14:00", "stories": [12, 13] }
   ],
   "shorts": []
 };
