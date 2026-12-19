@@ -258,6 +258,53 @@ window.SCOOP_DAYS['2026-12-19'] = {
           "name": "RFI",
           "url": "https://www.rfi.fr/fr/moyen-orient/20261218-liban-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-autorise-la-finul-%C3%A0-continuer-certaines-missions-en-2027", titre: 'Liban: le Conseil de sécurité de l\'ONU autorise la Finul à continuer certaines missions en 2027', extrait: 'Le Conseil de sécurité de l\'ONU a adopté vendredi 18 décembre une résolution autorisant la Force intérimaire des Nations unies au Liban (Finul) à continuer certaines missions d\'ici à sa liquidation fin 2027 et s\'est donné jusqu\'au 31 mars p...' }
       ]
+    },
+    {
+      "tag": "Économie",
+      "title": "SFR : Bouygues Telecom, Free et Orange signent l'accord de rachat pour 20,35 milliards d'euros",
+      "sujet": "Une étape clé dans la vente d'un des grands opérateurs télécoms français",
+      "text": "**Bouygues Telecom**, **Iliad** (Free) et **Orange** ont signé samedi 19 décembre un **accord engageant** avec **Patrick Drahi** (Altice) pour racheter **SFR**, pour **20,35 milliards d'euros**. La signature intervient après un **protocole d'accord en juin** et après un accord avec les **syndicats de SFR** sur le volet social. La cession reste **soumise à autorisation**.",
+      "why": "L'accord signé engage les acheteurs, mais la vente n'est pas terminée : elle doit encore être autorisée par les autorités. Le dossier réunit trois des principaux concurrents de SFR sur le marché des télécoms.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html", titre: 'Bouygues Telecom, Free et Orange concluent un accord final avec Patrick Drahi pour racheter SFR', extrait: 'Juste après avoir trouvé, au terme de six mois de bras de fer, un terrain d’entente avec les syndicats de SFR sur le volet social de la vente de l’opérateur, le trio d’acheteurs, composé de Bouygues, Orange et Free, a signé le contrat défin...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/telecom/rachat-de-sfr/bouygues-telecom-iliad-orange-et-altice-signent-un-accord-engageant-en-vue-de-la-vente-de-sfr-toujours-soumise-a-autorisation_8336298.html#xtor=RSS-3-[lestitres]", titre: 'Bouygues Telecom, Iliad, Orange et Altice signent un "accord engageant" en vue de la vente de SFR, toujours soumise à autorisation', extrait: 'Après des mois de négociations, l\'accord conclu pour une cession à hauteur de 20,35 milliards d\'euros se concrétise un peu plus.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/orange-free-et-bouygues-telecom-s-engagent-a-racheter-sfr-pour-20-35-milliards-d-euros-20261219"
+        }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "« Dune : Troisième partie » : l'avant-première en Chine annulée après une polémique sur le dalaï-lama",
+      "sujet": "Un film américain rattrapé par une polémique politique",
+      "text": "L'**avant-première officielle** de « **Dune : Troisième partie** » en **Chine**, prévue lundi et mardi à **Pékin**, a été **annulée** après une polémique sur un **costume inspiré du dalaï-lama**. La costumière avait révélé s'être inspirée d'une tenue du dirigeant tibétain pour un costume porté par **Timothée Chalamet**. Des projections anticipées ont aussi été supprimées dans plusieurs villes ; la sortie du film est prévue le **31 décembre**.",
+      "why": "Le dalaï-lama, chef spirituel tibétain en exil, est considéré comme un séparatiste par les autorités chinoises. La polémique, rapportée par le magazine américain The Hollywood Reporter, montre comment un détail de costume peut devenir un sujet politique.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html", titre: '« Dune. Troisième partie » : l’avant-première officielle annulée en Chine après une polémique sur un costume inspiré du dalaï-lama', extrait: 'De nombreux cinémas chinois avaient déjà annoncé l’annulation d’avant-premières de la superproduction américaine, dont la sortie est prévue le 31 décembre, au motif que la « ligne rouge » avait été franchie, selon le magazine « The Hollywoo...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/culture/cinema/l-avant-premiere-officielle-de-dune-3-annulee-en-chine-apres-une-polemique-autour-d-un-costume-inspire-du-dalai-lama_8336250.html#xtor=RSS-3-[lestitres]", titre: 'L\'avant-première officielle de "Dune 3" annulée en Chine, après une polémique autour d\'un costume inspiré du dalaï-lama', extrait: 'Le dirigeant bouddhiste tibétain est considéré comme un séparatiste par les autorités chinoises.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261219-dune-3-l-avant-premi%C3%A8re-officielle-en-chine-annul%C3%A9e-apr%C3%A8s-une-allusion-au-dala%C3%AF-lama", titre: '«Dune 3» : l\'avant-première officielle en Chine annulée après une allusion au dalaï-lama', extrait: 'Les premières projections en Chine de la superproduction américaine « Dune : Troisième partie » ont été annulées, a annoncé samedi un compte officiel du film, après une polémique rapportée par le média américain The Hollywood Reporter autou...' },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/culture/ecrans/une-robe-inspiree-du-dalai-lama-compromet-la-sortie-de-dune-troisieme-partie-en-chine"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss", titre: 'Chinese premiere of Dune: Part Three cancelled', extrait: 'Cinemas in several Chinese cities have also pulled advance screenings.' },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment", titre: 'First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment', extrait: 'Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s cos...' }
+      ]
     }
   ],
   "memo": [
@@ -819,7 +866,129 @@ window.SCOOP_DAYS['2026-12-19'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Pour quel montant les trois opérateurs s'engagent-ils à racheter SFR ?",
+          "c": [
+            "20,35 milliards d'euros",
+            "2,035 milliards d'euros",
+            "35 milliards d'euros",
+            "12 milliards d'euros"
+          ],
+          "a": 0,
+          "x": "La cession reste soumise à autorisation.",
+          "qv": [
+            "Quel prix prévoit l'accord signé pour la vente de SFR ?",
+            "À combien est évalué le rachat de SFR par ses concurrents ?",
+            "Quelle somme figure dans l'accord de cession de SFR ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel homme d'affaires vend SFR ?",
+          "a": [
+            "Patrick Drahi",
+            "Drahi"
+          ],
+          "x": "Patrick Drahi (Altice) cède SFR à ses trois concurrents.",
+          "qv": [
+            "Qui est le vendeur de SFR dans cet accord ?",
+            "Quel actionnaire d'Altice a signé l'accord de vente de SFR ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "La vente de SFR est définitivement achevée : plus aucune autorisation n'est nécessaire.",
+          "a": false,
+          "x": "La cession reste soumise à autorisation.",
+          "vv": [
+            {
+              "q": "La cession de SFR reste soumise à autorisation.",
+              "a": true,
+              "x": "L'accord est signé, mais la vente doit encore être autorisée."
+            },
+            {
+              "q": "Bouygues Telecom, Free et Orange sont les trois acheteurs de SFR.",
+              "a": true,
+              "x": "Ils ont signé l'accord avec Patrick Drahi."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi l'avant-première chinoise de « Dune : Troisième partie » a-t-elle été annulée ?",
+          "c": [
+            "À cause d'un costume inspiré du dalaï-lama",
+            "À cause d'une grève des cinémas",
+            "À cause d'un retard de tournage",
+            "À cause d'un désaccord sur le budget du film"
+          ],
+          "a": 0,
+          "x": "La costumière avait révélé s'être inspirée d'une tenue du dirigeant tibétain.",
+          "qv": [
+            "Quelle polémique a entraîné l'annulation de l'avant-première en Chine ?",
+            "Qu'est-ce qui a conduit à l'annulation de l'avant-première de Dune 3 à Pékin ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quelle date de sortie est prévue pour « Dune : Troisième partie » ?",
+          "a": [
+            "31 décembre",
+            "Le 31 décembre"
+          ],
+          "x": "La sortie est prévue le 31 décembre.",
+          "qv": [
+            "Quel jour le film « Dune : Troisième partie » doit-il sortir ?"
+          ]
+        },
+        {
+          "t": "match",
+          "q": "Associe chaque élément à son rôle",
+          "pairs": [
+            [
+              "Patrick Drahi",
+              "Vendeur de SFR"
+            ],
+            [
+              "Timothée Chalamet",
+              "Acteur portant le costume en cause"
+            ],
+            [
+              "Dalaï-lama",
+              "Dirigeant tibétain considéré comme un séparatiste par Pékin"
+            ],
+            [
+              "Iliad",
+              "Maison mère de Free, acheteur de SFR"
+            ]
+          ],
+          "x": "Ces éléments figurent dans le brief."
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nL'avant-première officielle de « Dune : Troisième partie » en Chine, prévue lundi et mardi à Pékin, a été annulée après une polémique sur un costume inspiré du dalaï-lama, dirigeant tibétain considéré comme un séparatiste par les autorités chinoises. La sortie du film est prévue le 31 décembre.\n\nÉcris un **titre** de 80 signes ou moins.",
+          "max": 80,
+          "model": "« Dune 3 » : l'avant-première en Chine annulée après une polémique",
+          "crit": [
+            "Il fait 80 signes ou moins",
+            "Il donne l'essentiel (qui, quoi)",
+            "Il contient un verbe ou une idée d'action",
+            "Tout ce qui est écrit figure dans la dépêche"
+          ]
+        }
+      ]
     }
+  ],
+  "updates": [
+    { "at": "11:00", "stories": [10, 11] }
   ],
   "shorts": []
 };
