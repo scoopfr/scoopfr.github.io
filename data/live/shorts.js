@@ -1,15 +1,7 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-19T19:29:58.444Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-19T22:45:48.012Z' }, /*DATA*/{
  "date": "2026-12-19",
  "videos": [
-  {
-   "id": "BkzcorWO43M",
-   "source": "Brut",
-   "title": "Des députés en viennent aux mains en plein vote sur le Budget au Kosovo.",
-   "published": "2026-12-17T19:46:30+00:00",
-   "story": 0,
-   "curated": false
-  },
   {
    "id": "b8C8ri2qbf0",
    "source": "Brut",
@@ -48,6 +40,102 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-19T19:29:58.444Z' }, /*DAT
    "title": "Journée de mobilisation contre la vie chère",
    "published": "2026-12-19T18:03:19+00:00",
    "story": 14,
+   "curated": false
+  },
+  {
+   "id": "2iy-kimZaCo",
+   "source": "euronews",
+   "title": "Une personne tuée et sept blessées dans des frappes russes de missiles et de drones au centre...",
+   "published": "2026-12-19T16:40:45+00:00",
+   "story": 15,
+   "curated": false
+  },
+  {
+   "id": "xj83abyZmlY",
+   "source": "TF1 INFO",
+   "title": "Luka, jeune Français de 21 ans, a disparu en Allemagne, une enquête ouverte",
+   "published": "2026-12-19T22:30:31+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "VmyeZg7ryEo",
+   "source": "France Inter",
+   "title": "Comment Paul Bocuse a-t-il transformé l'image des cuisiniers ?",
+   "published": "2026-12-19T21:30:34+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "eaVUVJ8Sbv8",
+   "source": "TF1 INFO",
+   "title": "Mobilisations du 19 décembre : le 20H fait le point sur les manifestations",
+   "published": "2026-12-19T21:22:04+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "S6juoHHDp7g",
+   "source": "franceinfo",
+   "title": "La judokate Romane Dicko contrainte de passer un test de féminité",
+   "published": "2026-12-19T21:01:08+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "R3mYM3IMuLo",
+   "source": "France Inter",
+   "title": "Gérard Larcher réagit à la déchéance de nationalité pour les délinquants binationaux",
+   "published": "2026-12-19T21:00:39+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "MnZY1eqdltA",
+   "source": "France Inter",
+   "title": "Étienne de Crécy est sur la B.O de GTA VI",
+   "published": "2026-12-19T20:30:20+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "hpdkPkEd0uo",
+   "source": "TF1 INFO",
+   "title": "Route nationale 2027 :Anne-Claire Coudray conduit-elle vraiment la voiture ?",
+   "published": "2026-12-19T20:04:42+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "YLoQZuYBHho",
+   "source": "franceinfo",
+   "title": "ROMANS-PHOTOS : le vintage revient en force",
+   "published": "2026-12-19T20:01:00+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "oZERSY2tjXQ",
+   "source": "France Inter",
+   "title": "Camelia Jordana Carmen, loiseau rebelle féminicide",
+   "published": "2026-12-19T20:00:33+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "GrIybOVOLdY",
+   "source": "euronews",
+   "title": "Manifestations en France : entre 73 000 et 100 000 personnes mobilisées ce samedi",
+   "published": "2026-12-19T19:32:47+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "vUuGCCR8ELQ",
+   "source": "France Inter",
+   "title": "Tamara Klink : \"n'achetez plus mon livre\"",
+   "published": "2026-12-19T19:30:04+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -111,22 +199,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-19T19:29:58.444Z' }, /*DAT
    "source": "France Inter",
    "title": "Phayik Charaf, le pianiste qui joue là où on ne l'attend pas",
    "published": "2026-12-19T16:45:20+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "2iy-kimZaCo",
-   "source": "euronews",
-   "title": "Une personne tuée et sept blessées dans des frappes russes de missiles et de drones au centre...",
-   "published": "2026-12-19T16:40:45+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "5iKfcZncIMI",
-   "source": "TF1 INFO",
-   "title": "Plus de 700 personnes participent à une battue pour retrouver Luka, disparu en Allemagne",
-   "published": "2026-12-19T16:31:42+00:00",
    "story": null,
    "curated": false
   },
@@ -235,14 +307,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-19T19:29:58.444Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "Hr9OLVsPQPg",
-   "source": "France Culture",
-   "title": "Comment \"le grand méchant loup\" a-t-il changé d‘image ? L'historien Jean-Marc Moriceau nous éclaire",
-   "published": "2026-12-19T14:00:16+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
    "id": "WiJBulLlk7U",
    "source": "euronews",
    "title": "Un “Jour sans nous“ : les travailleurs immigrés rappellent leur rôle économique.",
@@ -255,70 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-19T19:29:58.444Z' }, /*DAT
    "source": "TF1 INFO",
    "title": "🖼️ Des faux Picasso en Bretagne ? Un trafic d'œuvres d'art mis au jour par la justice belge",
    "published": "2026-12-19T13:13:58+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "8oNhoKSIMKc",
-   "source": "TV5MONDE Info",
-   "title": "Pretty Yende, la Sud-africaine star mondiale du chant lyrique",
-   "published": "2026-12-19T12:21:04+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "6YVTMcoqEoU",
-   "source": "Le Monde",
-   "title": "Ebola : le quotidien des hygiénistes en République démocratique du Congo",
-   "published": "2026-12-19T12:01:05+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "xRU_2Jxx2Xo",
-   "source": "France Inter",
-   "title": "David Castello-Lopes est 0% suisse",
-   "published": "2026-12-19T12:00:16+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "sHPyX7UMxsI",
-   "source": "AFP",
-   "title": "Découverte à Lima de la plus ancienne momie connue à ce jour",
-   "published": "2026-12-19T11:47:13+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "eWlbMm-vF20",
-   "source": "HugoDécrypte",
-   "title": "Je réponds à vos questions sur le don d’organes avec @dondorganesetdetissus",
-   "published": "2026-12-19T11:13:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "GbBW4Xab3FE",
-   "source": "Le Parisien",
-   "title": "19 décembre : L'Élysée se barricade",
-   "published": "2026-12-19T11:06:13+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "EVO1VeWJchs",
-   "source": "Mediapart",
-   "title": "La logique infernale de la « préférence nationale »",
-   "published": "2026-12-19T11:01:52+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "0gdJyjUqOqc",
-   "source": "Libération",
-   "title": "Les candidats à la présidentielle préparent Noël.",
-   "published": "2026-12-19T11:00:37+00:00",
    "story": null,
    "curated": false
   }
