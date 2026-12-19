@@ -1,5 +1,5 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-18T20:56:14.041Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-19T00:07:48.287Z' }, /*DATA*/{
  "date": "2026-12-18",
  "videos": [
   {
@@ -51,19 +51,75 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-18T20:56:14.041Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "w76ac_E17mY",
-   "source": "franceinfo",
-   "title": "Crépol : la justice confirme la circonstance aggravante de racisme",
-   "published": "2026-12-18T11:30:44+00:00",
-   "story": 14,
-   "curated": false
-  },
-  {
    "id": "8Z5MPovn1Kw",
    "source": "franceinfo",
    "title": "Des lycées privés ont-ils envoyé des élèves aider l’armée en Israël ?",
    "published": "2026-12-18T12:04:00+00:00",
    "story": 15,
+   "curated": false
+  },
+  {
+   "id": "fpReKiYkfS4",
+   "source": "TF1 INFO",
+   "title": "Mobilisation du 19 décembre : des réseaux sociaux sous surveillance",
+   "published": "2026-12-18T22:03:57+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "zFhzdDT53vk",
+   "source": "franceinfo",
+   "title": "Huit femmes et sept enfants me*rent dans un naufrage",
+   "published": "2026-12-18T22:00:51+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ZrZygVtx2wE",
+   "source": "TF1 INFO",
+   "title": "Coulée de boue m*urtrière au Pérou, conséquence d'El Niño",
+   "published": "2026-12-18T21:45:08+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "aMt_8ebQkVo",
+   "source": "France Inter",
+   "title": "Pourquoi la pratique de l'escalade attire de plus en plus de gens ?",
+   "published": "2026-12-18T21:30:20+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "9fTAf6IMXFk",
+   "source": "LCI",
+   "title": "Toutes les motions de censure rejetées, le budget 2027 définitivement adopté",
+   "published": "2026-12-18T21:04:31+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Qg6_dNy68RQ",
+   "source": "franceinfo",
+   "title": "Essais nucléaires : Le président algérien relance la France sur l'indemnisation des victimes",
+   "published": "2026-12-18T21:00:45+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "5rMhbBxtbIY",
+   "source": "France Inter",
+   "title": "On a retrouvé le plus vieux vomi de l'Histoire",
+   "published": "2026-12-18T21:00:27+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "cHXHL21JWN8",
+   "source": "euronews",
+   "title": "La France \"particulièrement vulnérable\" : comment lutter contre la manipulation de l'information ?",
+   "published": "2026-12-18T20:57:56+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -263,62 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-18T20:56:14.041Z' }, /*DAT
    "source": "franceinfo",
    "title": "L'histoire éclairante de la raie torpille",
    "published": "2026-12-18T15:00:14+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "yXNfAwKZ3NE",
-   "source": "HugoDécrypte",
-   "title": "Comment la mafia est-elle devenue aussi puissante aux États-Unis ? Je vous explique avec @arte",
-   "published": "2026-12-18T14:57:08+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "5wOuiZHCpQU",
-   "source": "euronews",
-   "title": "Au Portugal, l'entreprise Deathclean est spécialisée dans le nettoyage des scènes de décès",
-   "published": "2026-12-18T14:47:45+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "7CI6_G9rv_U",
-   "source": "Le Parisien",
-   "title": "PSG : des joueurs déjà en vacances, mais « à vous de les trouver »",
-   "published": "2026-12-18T14:41:19+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "PEDoOJl0LdA",
-   "source": "Brut",
-   "title": "Luka, 21 ans, a disparu après une soirée en boîte de nuit en Allemagne.",
-   "published": "2026-12-18T14:31:52+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "1EPpSYvfez8",
-   "source": "AFP",
-   "title": "Traversée meurtrière : un survivant sénégalais témoigne",
-   "published": "2026-12-18T14:28:15+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "b8C8ri2qbf0",
-   "source": "Brut",
-   "title": "Le 19 décembre n’est pas une journée de mobilisation, selon le ministre de l'Intérieur.",
-   "published": "2026-12-18T13:40:49+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "IAVBYW95FZA",
-   "source": "euronews",
-   "title": "Trois morts dans une frappe ukrainienne en territoire occupé, des explosions signalées près du...",
-   "published": "2026-12-18T13:14:11+00:00",
    "story": null,
    "curated": false
   }
