@@ -231,6 +231,48 @@ window.SCOOP_DAYS['2026-12-20'] = {
           "name": "Radio-Canada",
           "url": "https://ici.radio-canada.ca/article/info/2308619/cuba-riposte-donald-trump-invasion", titre: 'Le président cubain promet « l’enfer sur terre » à tout agresseur', extrait: 'Miguel Diaz-Canel répond aux menaces d\'invasion du président américain, Donald Trump.' }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Israël : Jean-Noël Barrot à Jérusalem pour relancer les relations bilatérales",
+      "sujet": "Une visite diplomatique pour tenter de renouer le dialogue entre deux pays",
+      "text": "Le ministre français des Affaires étrangères, **Jean-Noël Barrot**, est attendu dimanche 20 décembre à Jérusalem, où il doit rencontrer son homologue **Yaïr Lapid**, récemment entré en fonction dans le nouveau gouvernement israélien. Paris souhaite **renouer avec Israël** après l'arrivée au pouvoir de **Gadi Eisenkot**, malgré des désaccords persistants, afin de relancer des relations jugées dégradées.",
+      "why": "La diplomatie française, le rôle d'un ministre des Affaires étrangères et l'effet d'un changement de gouvernement sur les relations entre deux États sont des sujets classiques de politique étrangère.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/moyen-orient/20261220-le-chef-de-la-diplomatie-fran%C3%A7aise-barrot-en-israel-pour-tenter-de-relancer-les-relations-bilaterales-eisenkot-netanyahu",
+          "titre": "Le chef de la diplomatie française en Israël pour tenter de relancer les relations bilatérales",
+          "extrait": "Le ministre français des Affaires étrangères Jean-Noël Barrot est attendu dimanche à Jérusalem pour une rencontre avec son homologue Yaïr Lapid. Paris souhaite renouer avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, malgré des désa..."
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-jean-no%C3%ABl-barrot-en-visite-dans-l-%C3%A9tat-h%C3%A9breu-pour-renouer-des-relations-d%C3%A9grad%C3%A9es",
+          "titre": "Israël: Jean-Noël Barrot en visite pour renouer des relations dégradées",
+          "extrait": "Le ministre français des Affaires étrangères, Jean-Noël Barrot, est en visite en Israël ce dimanche 20 décembre. Il y rencontrera notamment son homologue Yair Lapid, récemment entré en fonction dans le nouveau gouvernement de l'État hébreu ..."
+        }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "SFR : Bouygues, Free et Orange signent l'accord final de rachat avec Patrick Drahi",
+      "sujet": "Une opération de concentration majeure dans le secteur des télécoms",
+      "text": "Après six mois de bras de fer, les trois acheteurs, **Bouygues Telecom**, **Iliad (Free)** et **Orange**, ont signé le contrat définitif avec **Altice France**, maison mère de SFR et propriété de **Patrick Drahi**, pour la cession de l'opérateur pour **20,35 milliards d'euros**. Cette signature intervient juste après un accord avec les syndicats de SFR sur le volet social. La vente reste **soumise à l'aval de l'Autorité de la concurrence**.",
+      "why": "Le rôle de l'Autorité de la concurrence et la concentration d'un marché passant de quatre à trois opérateurs sont des questions classiques d'économie et de régulation.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html",
+          "titre": "Bouygues Telecom, Free et Orange concluent un accord final avec Patrick Drahi pour racheter SFR",
+          "extrait": "Juste après avoir trouvé, au terme de six mois de bras de fer, un terrain d'entente avec les syndicats de SFR sur le volet social de la vente de l'opérateur, le trio d'acheteurs, composé de Bouygues, Orange et Free, a signé le contrat défin..."
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/economie/social/vente-de-sfr-un-pas-de-plus-vers-lacquisition-de-loperateur-par-ses-rivaux-bouygues-free-et-orange-20261220_XZVLJ4QWCZHKHHVBYQ73F2LVZY/",
+          "titre": "Vente de SFR : un pas de plus vers l'acquisition de l'opérateur par ses rivaux Bouygues, Free et Orange",
+          "extrait": "Après de longues discussions, Bouygues Telecom, Iliad (Free) et Orange ont signé avec Altice France, maison mère de SFR, en vue de la cession pour 20,35 milliards d'euros de cet opérateur, toujours soumise à l'aval de l'Autorité de la concu..."
+        }
+      ]
     }
   ],
   "memo": [
@@ -803,7 +845,119 @@ window.SCOOP_DAYS['2026-12-20'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel ministre français est attendu à Jérusalem le dimanche 20 décembre ?",
+          "c": [
+            "Jean-Noël Barrot",
+            "Yaïr Lapid",
+            "Gadi Eisenkot",
+            "Patrick Drahi"
+          ],
+          "a": 0,
+          "x": "Le ministre des Affaires étrangères Jean-Noël Barrot doit y rencontrer son homologue israélien.",
+          "qv": [
+            "Qui est le chef de la diplomatie française en visite en Israël le 20 décembre ?",
+            "Quel membre du gouvernement français se rend à Jérusalem dimanche 20 décembre ?",
+            "Quel ministre français effectue une visite en Israël pour renouer les relations ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Avec quel homologue israélien le ministre français doit-il s'entretenir ?",
+          "c": [
+            "Yaïr Lapid",
+            "Gadi Eisenkot",
+            "Jean-Noël Barrot",
+            "Benyamin Nétanyahou"
+          ],
+          "a": 0,
+          "x": "Yaïr Lapid vient d'entrer en fonction dans le nouveau gouvernement israélien.",
+          "qv": [
+            "Quel responsable israélien le ministre Barrot rencontre-t-il à Jérusalem ?",
+            "Qui est l'homologue du chef de la diplomatie française en Israël ?",
+            "Quel ministre israélien reçoit le ministre français le 20 décembre ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "La cession de SFR est soumise à l'aval de l'Autorité de la concurrence.",
+          "a": true,
+          "x": "Le contrat est signé, mais l'Autorité de la concurrence doit encore donner son aval.",
+          "vv": [
+            {
+              "q": "La cession de SFR reste soumise à l'aval de l'Autorité de la concurrence.",
+              "a": true,
+              "x": "Le contrat est signé, mais l'autorité doit encore donner son accord."
+            },
+            {
+              "q": "Les acheteurs de SFR ont signé un contrat définitif avec Altice France.",
+              "a": true,
+              "x": "Bouygues Telecom, Iliad (Free) et Orange ont signé avec la maison mère de SFR."
+            },
+            {
+              "q": "Aucune autorisation n'est requise pour finaliser le rachat de SFR.",
+              "a": false,
+              "x": "L'Autorité de la concurrence doit encore se prononcer."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Pour combien de milliards d'euros SFR doit-il être cédé ?",
+          "a": [
+            "20,35",
+            "20.35"
+          ],
+          "x": "La cession est évaluée à 20,35 milliards d'euros.",
+          "qv": [
+            "Quel montant, en milliards d'euros, est prévu pour la vente de SFR ?",
+            "À quelle somme, en milliards d'euros, la cession de l'opérateur SFR est-elle chiffrée ?",
+            "Combien de milliards d'euros les acheteurs de SFR doivent-ils verser à Altice France ?"
+          ],
+          "hint": "Un peu plus de 20 milliards"
+        },
+        {
+          "t": "qcm",
+          "q": "Quels sont les trois acheteurs de SFR ?",
+          "c": [
+            "Bouygues Telecom, Free et Orange",
+            "Orange, Altice et Free",
+            "Bouygues Telecom, Altice et Orange",
+            "Free, Altice et Bouygues Telecom"
+          ],
+          "a": 0,
+          "x": "Altice France, maison mère de SFR, est le vendeur, pas l'acheteur.",
+          "qv": [
+            "Quel trio d'opérateurs rachète SFR à Altice France ?",
+            "Qui a signé le contrat définitif d'achat de SFR ?",
+            "Quels opérateurs se partagent le rachat de SFR ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nBouygues Telecom, Iliad (Free) et Orange ont signé le contrat définitif avec Altice France, maison mère de SFR, pour la cession de l'opérateur pour 20,35 milliards d'euros. L'opération reste soumise à l'aval de l'Autorité de la concurrence.",
+          "max": 80,
+          "model": "SFR : Bouygues, Free et Orange signent l'accord final de rachat",
+          "crit": [
+            "Il tient en 80 signes",
+            "Il donne l'information principale",
+            "Il est précis et sans jugement",
+            "Il ne contient pas de faute"
+          ]
+        }
+      ]
     }
+  ],
+  "updates": [
+    { "at": "11:00", "stories": [9, 10] }
   ],
   "shorts": []
 };
