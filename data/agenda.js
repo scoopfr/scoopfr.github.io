@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2026-12-19T08:49:00+01:00",
-  "from": "2026-12-19",
-  "to": "2026-12-26",
+  "updated": "2026-12-20T09:20:00+01:00",
+  "from": "2026-12-20",
+  "to": "2026-12-27",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -25,7 +25,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "bdx-2026-marche-noel",
         "date": "2026-11-30",
-        "fin": "2026-12-24",
+        "fin": "2026-12-27",
         "heure": "11:00",
         "titre": "Marché de Noël",
         "lieu": "Place des Quinconces (tous les jours, 11 h - 21 h, jusqu'au 27 décembre)",
@@ -34,50 +34,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Ville de Bordeaux",
             "url": "https://www.bordeaux.fr/agenda/marche-de-noel-de-bordeaux"
-          }
-        ]
-      },
-      {
-        "id": "bdx-2026-12-19-quai-richelieu",
-        "date": "2026-12-19",
-        "heure": "14:30",
-        "titre": "Rassemblement des gilets jaunes (« acte X »)",
-        "lieu": "Quai Richelieu",
-        "type": "manifestation",
-        "note": "Point recensé sur la carte participative des gilets jaunes, que l'agenda Oazis ne vérifie pas. La préfète de la Gironde interdit toute manifestation dans un large périmètre du centre de Bordeaux samedi : confirmer avant de s'y rendre.",
-        "sources": [
-          {
-            "name": "Oazis (agenda Bordeaux)",
-            "url": "https://oazis.app/en/event/manifestation-samedi-19-decembre-2026-a-bordeaux-gilets-bordeaux-2026-12-19-2"
-          }
-        ]
-      },
-      {
-        "id": "bdx-2026-12-19-victoire",
-        "date": "2026-12-19",
-        "heure": "20:00",
-        "titre": "Rassemblement des gilets jaunes (« acte X »)",
-        "lieu": "Place de la Victoire",
-        "type": "manifestation",
-        "note": "Point recensé sur la carte participative des gilets jaunes, que l'agenda Oazis ne vérifie pas. La préfète de la Gironde interdit toute manifestation dans un large périmètre du centre de Bordeaux samedi : confirmer avant de s'y rendre.",
-        "sources": [
-          {
-            "name": "Oazis (agenda Bordeaux)",
-            "url": "https://oazis.app/evenements/manifestation-samedi-19-decembre-2026-a-bordeaux-gilets-bordeaux"
-          }
-        ]
-      },
-      {
-        "id": "bdx-2026-12-19-gilets-jaunes",
-        "date": "2026-12-19",
-        "titre": "Rassemblement des gilets jaunes",
-        "lieu": "Port de Bordeaux (bassins à flot)",
-        "type": "manifestation",
-        "note": "Horaire non indiqué.",
-        "sources": [
-          {
-            "name": "Oazis (agenda Bordeaux)",
-            "url": "https://oazis.app/en/event/rassemblement-samedi-19-decembre-2026-a-bordeaux-gilets-bordeaux-2026-12-19"
           }
         ]
       },
@@ -123,10 +79,18 @@ window.SCOOP_AGENDA = {
         "titre": "Grève sur la ligne L du Transilien (Saint-Lazare)",
         "lieu": "Ligne L (gare Saint-Lazare et ouest de l'Île-de-France)",
         "type": "greve",
-        "note": "Grève lancée le 13 décembre, prolongée jusqu'au lundi 21 décembre selon les syndicats ; aucune date de retour à la normale n'est fixée au-delà. Un train sur deux en moyenne vendredi 18 ; aucune prévision publiée jeudi soir pour samedi, dimanche et lundi (liste des trains maintenus vers 17 h la veille sur transilien.com). RER A réduit samedi entre Nanterre-Préfecture et Cergy-le-Haut ou Poissy. Motif : le passage de la ligne sous SNCF Voyageurs Cœur Ouest.",
+        "note": "Grève lancée le 13 décembre, reconduite jusqu'au lundi 21 décembre selon les syndicats (SUD-Rail, CGT, Unsa, CFDT, FO) ; « aucune date de retour à un trafic normal n'a été fixée au-delà du lundi 21 décembre ». Un train sur deux en moyenne samedi 19 et dimanche 20 selon IDFM ; prévisions de lundi attendues dimanche vers 17 h (liste des trains maintenus sur transilien.com). Motif : le transfert de 800 cheminots à la filiale SNCF Voyageurs Cœur Ouest ; les syndicats rejettent le calendrier de réunions proposé (mi-janvier, début février, mars).",
         "sources": [
           {
-            "name": "Stéphane Larue (17 décembre)",
+            "name": "DéplacementsPros (18 décembre)",
+            "url": "https://www.deplacementspros.com/transport/ligne-l-rer-a-la-greve-reconduite-jusqu-au-lundi-21-decembre"
+          },
+          {
+            "name": "Jean-Marc Morandini (AFP)",
+            "url": "https://www.jeanmarcmorandini.com/article-660321-transports-en-ile-de-france-la-greve-reconduite-jusqu-a-lundi-des-perturbations-a-prevoir-en-banlieue-ouest-de-paris-les-details-ici.html"
+          },
+          {
+            "name": "Stéphane Larue (17 décembre, mis à jour le 19)",
             "url": "https://stephanelarue.com/greve-ligne-l-un-train-sur-deux-vendredi-larret-de-travail-court-jusqua-lundi/"
           },
           {
@@ -201,59 +165,13 @@ window.SCOOP_AGENDA = {
             "url": "https://www.publicsenat.fr/actualites/societe/on-sera-intraitable-le-dispositif-policier-prevu-pour-les-mobilisations-du-19-decembre"
           }
         ]
-      },
-      {
-        "id": "par-2026-12-19-mobilisation",
-        "date": "2026-12-19",
-        "titre": "Nouvelle journée de mobilisation des gilets jaunes, avec des organisations étudiantes et lycéennes (premier jour des vacances de Noël)",
-        "lieu": "Rassemblement statique proposé par la préfecture cours de Vincennes (12e), entre la rue des Pyrénées et les boulevards Soult et Davout ; parcours République-Nation interdit",
-        "type": "manifestation",
-        "note": "Le tribunal administratif de Paris a rejeté vendredi 18 décembre le recours en référé des organisateurs (Unef, CGT Paris, lycéens, étudiants, coordination des gilets jaunes) : le défilé République-Nation, prévu à 14 h, reste interdit. Un recours devant le Conseil d'État est possible mais pourrait ne pas être jugé à temps. Rassemblement statique proposé cours de Vincennes, entre la rue des Pyrénées et les boulevards Soult et Davout (voies exclues) : horaire non confirmé par la préfecture. 21 stations et gares fermées samedi à la demande de la préfecture de police, dont 11 toute la journée (Hôtel de Ville, Cité, Invalides, Champs-Élysées - Clemenceau, Assemblée nationale…) et 9 à partir de 10 h (dont Châtelet et Les Halles) ; Nation, Porte de Vincennes et République restent ouvertes pour l'instant. 70 000 policiers et gendarmes en France, dispositif maintenu dimanche. Appellent : CGT Paris, Solidaires, UFSE-CGT, Unef, Interfac, Union étudiante, coordination lycéenne ; pas la CFDT ni FO. Vigilance jaune vent (tempête Diane). Participer à une manifestation interdite expose à une amende de 135 euros.",
-        "sources": [
-          {
-            "name": "Sortir à Paris (18 décembre)",
-            "url": "https://www.sortiraparis.com/en/news/in-paris/articles/360927-december-19-protest-in-paris-where-and-what-to-expect-this-saturday"
-          },
-          {
-            "name": "Public Sénat (17 décembre)",
-            "url": "https://www.publicsenat.fr/actualites/societe/on-sera-intraitable-le-dispositif-policier-prevu-pour-les-mobilisations-du-19-decembre"
-          },
-          {
-            "name": "Stéphane Larue (18 décembre)",
-            "url": "https://stephanelarue.com/macron-reunit-un-conseil-de-defense-paris-lyon-et-bordeaux-interdisent-les-corteges/"
-          },
-          {
-            "name": "Parlons politique (17 décembre)",
-            "url": "https://www.parlons-politique.fr/actualite-nationale/manifestation-du-19-decembre-pourquoi-le-parcours-parisien-change-et-ce-que-cela-implique-pour-les-participants_33330/"
-          },
-          {
-            "name": "BFMTV via Yahoo Actualités (17 décembre)",
-            "url": "https://fr.news.yahoo.com/manifestation-19-d%C3%A9cembre-%C3%A0-paris-135855267.html"
-          },
-          {
-            "name": "France 3 Paris Île-de-France",
-            "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/manifestations-du-19-decembre-la-prefecture-interdit-le-parcours-entre-republique-et-nation-un-rassemblement-statique-propose-3467927.html"
-          },
-          {
-            "name": "CNews (17 décembre)",
-            "url": "https://www.cnews.fr/france/2026-12-17/mobilisation-du-19-decembre-le-parcours-republique-nation-interdit-paris-un"
-          },
-          {
-            "name": "Noovo (AFP)",
-            "url": "https://www.noovo.info/nouvelles/international/article/colere-sociale-nombreux-appels-a-manifester-en-france-le-19-decembre/"
-          },
-          {
-            "name": "ICI Paris",
-            "url": "https://www.ici.fr/ile-de-france/paris-75/paris/mobilisation-du-19-decembre-a-paris-les-organisateurs-veulent-defiler-entre-la-place-de-la-republique-et-nation-6278720"
-          }
-        ]
       }
     ],
     "Lille": [
       {
         "id": "lil-2026-marche-noel",
         "date": "2026-11-18",
-        "fin": "2026-12-24",
+        "fin": "2026-12-27",
         "titre": "Marché de Noël",
         "lieu": "Place Rihour (jusqu'au 30 décembre, entrée libre)",
         "type": "culture",
@@ -270,49 +188,17 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "lil-2026-12-19-republique",
-        "date": "2026-12-19",
-        "heure": "13:30",
-        "titre": "Rassemblement des gilets jaunes (« acte X »)",
-        "lieu": "Place de la République",
-        "type": "manifestation",
-        "note": "13 h 30 selon la liste Oazis, « horaire à confirmer » sur la fiche de l'événement. Point recensé sur la carte participative des gilets jaunes, que l'agenda Oazis ne vérifie pas : confirmer avant de s'y rendre.",
-        "sources": [
-          {
-            "name": "Oazis (fiche)",
-            "url": "https://oazis.app/en/event/manifestation-samedi-19-decembre-2026-a-lille-gilets-jaunes-lille-2026-12-19-3"
-          },
-          {
-            "name": "Oazis (agenda engagé Lille)",
-            "url": "https://oazis.app/sorties/lille/engage"
-          }
-        ]
-      },
-      {
-        "id": "lil-2026-12-19-handicap",
-        "date": "2026-12-19",
+        "id": "lil-2026-12-20-pietonnisation",
+        "date": "2026-12-20",
         "heure": "14:00",
-        "titre": "« Lille Handicap - Égalité et Dignité » (droits des personnes handicapées)",
-        "lieu": "Palais des Beaux-Arts, salle Valmy",
-        "type": "conference",
+        "titre": "Centre-ville de Lille réservé aux piétons (dernier dimanche avant Noël)",
+        "lieu": "Centre-ville de Lille (périmètre non détaillé)",
+        "type": "autre",
+        "note": "De 14 h à 20 h. Aucune manifestation n'était confirmée à Lille pour ce dimanche selon Lille Évous.",
         "sources": [
           {
-            "name": "Oazis (agenda engagé Lille)",
-            "url": "https://oazis.app/sorties/lille/engage"
-          }
-        ]
-      },
-      {
-        "id": "lil-2026-12-19-grand-place",
-        "date": "2026-12-19",
-        "titre": "Rassemblement des gilets jaunes",
-        "lieu": "Grand-Place (place du Général-de-Gaulle)",
-        "type": "manifestation",
-        "note": "Horaire encore à confirmer. Point recensé sur la carte participative des gilets jaunes, que l'agenda Oazis ne vérifie pas : confirmer avant de s'y rendre.",
-        "sources": [
-          {
-            "name": "Oazis (agenda Lille)",
-            "url": "https://oazis.app/en/event/manifestation-samedi-19-decembre-2026-a-lille-gilets-jaunes-lille-2026-12-19-4"
+            "name": "Lille Évous",
+            "url": "https://lille.evous.fr/citoyen/manifestations-greves-et-rassemblements/"
           }
         ]
       }
@@ -321,7 +207,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "lyo-2026-12-09-greve-metropole",
         "date": "2026-12-09",
-        "fin": "2026-12-24",
+        "fin": "2026-12-27",
         "titre": "Préavis de grève à la Métropole de Lyon",
         "lieu": "Services de la Métropole (services touchés à confirmer)",
         "type": "greve",
@@ -334,72 +220,44 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "lyo-2026-12-19-interdiction",
-        "date": "2026-12-19",
-        "heure": "05:00",
-        "titre": "Arrêté préfectoral : manifestations et rassemblements revendicatifs interdits dans une partie de Lyon (5 h - 22 h)",
-        "lieu": "Partie de Lyon définie par l'arrêté du préfet du Rhône (périmètre non détaillé dans la presse)",
+        "id": "lyo-2026-12-09-rue-grenette",
+        "date": "2026-12-09",
+        "fin": "2026-12-27",
+        "titre": "Rue Grenette : arrêté du maire interdisant le retour des voitures jusqu'au 2 janvier, bras de fer avec la Métropole",
+        "lieu": "Rue Grenette (2e arrondissement)",
         "type": "institution",
-        "note": "Également interdits dans le Rhône : artifices, carburant en jerrican, port d'armes et d'équipements de protection. La CCI et la CMA ont mis en place une cellule de crise ; les commerçants sont invités à baisser le rideau.",
+        "note": "Arrêté signé le 9 décembre par Grégory Doucet, valable jusqu'au 2 janvier ; la Métropole (Véronique Sarselli) voulait rouvrir l'axe aux voitures. Selon Lyon Mag (17 décembre), deux recours ont été rejetés et l'interdiction est maintenue jusqu'au 2 janvier.",
         "sources": [
           {
-            "name": "Lyon Mag (17 décembre, mis à jour le 19)",
-            "url": "https://www.lyonmag.com/article/155512/lyon-menaces-pillages-manifestations-interdites-dispositif-policier-massif-attend-ville-samedi"
+            "name": "Stéphane Larue (10 décembre)",
+            "url": "https://stephanelarue.com/rue-grenette-a-lyon-le-maire-interdit-le-retour-des-voitures-jusquau-2-janvier/"
           },
-          {
-            "name": "Stéphane Larue (18 décembre)",
-            "url": "https://stephanelarue.com/macron-reunit-un-conseil-de-defense-paris-lyon-et-bordeaux-interdisent-les-corteges/"
-          }
-        ]
-      },
-      {
-        "id": "lyo-2026-12-19-blocage-autoroute",
-        "date": "2026-12-19",
-        "heure": "09:00",
-        "titre": "Blocage de l'autoroute annoncé dans le cadre de la mobilisation du 19 décembre",
-        "lieu": "Autoroute non précisée (lieu pas encore confirmé)",
-        "type": "manifestation",
-        "sources": [
-          {
-            "name": "Sud Radio (14 décembre)",
-            "url": "https://www.sudradio.fr/sud-radio/mobilisations-du-samedi-19-decembre-une-journee-de-tenebres-avant-noel"
-          }
-        ]
-      },
-      {
-        "id": "lyo-2026-12-19-noel-du-peuple",
-        "date": "2026-12-19",
-        "heure": "14:00",
-        "titre": "Rassemblement « Noël du peuple » (appel national à manifester et à bloquer les centres commerciaux)",
-        "lieu": "Place Bellecour",
-        "type": "manifestation",
-        "note": "Le préfet du Rhône a pris un arrêté interdisant toute manifestation, tout cortège ou rassemblement revendicatif sur la voie publique dans une partie de Lyon samedi, de 5 h à 22 h (périmètre exact non détaillé dans la presse ; vérifier si la place Bellecour en fait partie). Les services de l'État attendent jusqu'à 15 000 personnes ; plusieurs centaines de policiers et gendarmes mobilisés ; restrictions possibles dans les transports. Selon Lyon Mag (15 décembre), la tenue du rassemblement et son horaire restaient à confirmer.",
-        "sources": [
           {
             "name": "Lyon Mag",
-            "url": "https://www.lyonmag.com/article/155462/noel-du-peuple-de-nouveaux-appels-a-manifester-a-lyon-pour-le-19-decembre-dernier-samedi-avant-les-fetes"
+            "url": "https://www.lyonmag.com/article/155357/rue-grenette-a-lyon-gregory-doucet-oppose-un-arrete-au-retour-des-voitures"
           },
           {
-            "name": "Lyon Mag (17 décembre)",
-            "url": "https://www.lyonmag.com/article/155512/lyon-menaces-pillages-manifestations-interdites-dispositif-policier-massif-attend-ville-samedi"
-          },
-          {
-            "name": "Stéphane Larue (18 décembre)",
-            "url": "https://stephanelarue.com/macron-reunit-un-conseil-de-defense-paris-lyon-et-bordeaux-interdisent-les-corteges/"
+            "name": "Ville de Lyon",
+            "url": "https://www.lyon.fr/node/952775"
           }
         ]
       },
       {
-        "id": "lyo-2026-12-19-gilets-jaunes",
-        "date": "2026-12-19",
-        "titre": "Rassemblement des gilets jaunes",
-        "lieu": "Rond-point au croisement de la Grande Rue de la Guillotière et de la rue du Docteur-Crestin",
-        "type": "manifestation",
-        "note": "Horaire non indiqué.",
+        "id": "lyo-2026-12-14-preavis-tcl",
+        "date": "2026-12-14",
+        "fin": "2026-12-27",
+        "titre": "Préavis de grève CGT sur le réseau TCL (métros, funiculaires) jusqu'au 31 décembre",
+        "lieu": "Réseau TCL (métro exploité par RATP Dev Lyon)",
+        "type": "greve",
+        "note": "« Le préavis court jusqu'au jeudi 31 décembre : d'autres journées perturbées restent possibles pendant les fêtes. » Les journées touchées sont annoncées la veille sur tcl.fr ; aucune perturbation précise n'est annoncée à ce jour pour la semaine du 21 décembre. La CGT TCL Mode lourd réclame 200 euros brut de plus par mois.",
         "sources": [
           {
-            "name": "Oazis (agenda Lyon)",
-            "url": "https://oazis.app/es/evento/rassemblement-samedi-19-decembre-2026-a-lyon-gilets-jaunes"
+            "name": "Stéphane Larue (14 décembre)",
+            "url": "https://stephanelarue.com/greve-tcl-a-lyon-mardi-metros-coupes-jusqua-22h-preavis-cgt-jusquau-31-decembre/"
+          },
+          {
+            "name": "Économie Matin (12 décembre)",
+            "url": "https://www.economiematin.fr/lyon-greve-tcl-14-decembre-2026-tramways-metro"
           }
         ]
       }
@@ -408,7 +266,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "mrs-2026-foire-santons",
         "date": "2026-11-14",
-        "fin": "2026-12-24",
+        "fin": "2026-12-27",
         "titre": "Foire aux santons",
         "lieu": "Quai du Port, Vieux-Port (jusqu'au 3 janvier, entrée libre)",
         "type": "culture",
@@ -426,7 +284,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "mrs-2026-marche-noel",
         "date": "2026-11-28",
-        "fin": "2026-12-24",
+        "fin": "2026-12-27",
         "titre": "Marché de Noël",
         "lieu": "Quai de la Fraternité, Vieux-Port (jusqu'au 3 janvier, entrée libre)",
         "type": "culture",
@@ -438,59 +296,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Fréquence Sud",
             "url": "https://www.frequence-sud.fr/art-24100-les_festivites_de_noel_a_marseille_marseille"
-          }
-        ]
-      },
-      {
-        "id": "mrs-2026-12-19-vieux-port",
-        "date": "2026-12-19",
-        "heure": "05:30",
-        "titre": "Blocage annoncé par les gilets jaunes",
-        "lieu": "Vieux-Port",
-        "type": "manifestation",
-        "note": "Point recensé sur la carte participative des gilets jaunes, que l'agenda Oazis ne vérifie pas : confirmer avant de s'y rendre.",
-        "sources": [
-          {
-            "name": "Oazis (agenda engagé Marseille)",
-            "url": "https://oazis.app/sorties/marseille/engage"
-          }
-        ]
-      },
-      {
-        "id": "mrs-2026-12-19-prado",
-        "date": "2026-12-19",
-        "heure": "08:00",
-        "titre": "Manifestation des gilets jaunes (journée du 19 décembre)",
-        "lieu": "Avenue du Prado",
-        "type": "manifestation",
-        "note": "Sud Radio annonce la manifestation sans horaire ; 8 h selon la liste Oazis.",
-        "sources": [
-          {
-            "name": "Sud Radio (14 décembre)",
-            "url": "https://www.sudradio.fr/sud-radio/mobilisations-du-samedi-19-decembre-une-journee-de-tenebres-avant-noel"
-          },
-          {
-            "name": "Oazis (agenda engagé Marseille)",
-            "url": "https://oazis.app/sorties/marseille/engage"
-          }
-        ]
-      },
-      {
-        "id": "mrs-2026-12-19-rassemblements-14h",
-        "date": "2026-12-19",
-        "heure": "14:00",
-        "titre": "Rassemblements de la coordination des gilets jaunes (« quatre rassemblements » annoncés à 14 h)",
-        "lieu": "Vieux-Port, Réformés, place Jean-Jaurès, la Plaine, place Castellane",
-        "type": "manifestation",
-        "note": "Made in Marseille annonce quatre rassemblements à 14 h mais cite cinq lieux. FO et la CFDT ne participeraient pas ; la CGT ne s'était pas prononcée le 17 décembre. Aucune interdiction préfectorale signalée ; restrictions de circulation à préciser. Réseau RTM à 2 euros en illimité samedi 19 et dimanche 20.",
-        "sources": [
-          {
-            "name": "Made in Marseille (17 décembre)",
-            "url": "https://madeinmarseille.net/actualite/216685-manifestations-et-blocages-a-marseille-a-quoi-sattendre-ce-samedi-19-decembre/"
-          },
-          {
-            "name": "Stéphane Larue (18 décembre)",
-            "url": "https://stephanelarue.com/macron-reunit-un-conseil-de-defense-paris-lyon-et-bordeaux-interdisent-les-corteges/"
           }
         ]
       },
@@ -527,7 +332,7 @@ window.SCOOP_AGENDA = {
       {
         "id": "tls-2026-marche-noel",
         "date": "2026-11-26",
-        "fin": "2026-12-24",
+        "fin": "2026-12-27",
         "titre": "Marché de Noël",
         "lieu": "Place du Capitole, square Charles-de-Gaulle, allées Jean-Jaurès (jusqu'au 27 décembre)",
         "type": "culture",
@@ -539,67 +344,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Toulouse Métropole",
             "url": "https://metropole.toulouse.fr/actualites/les-marches-et-villages-de-noel-toulouse"
-          }
-        ]
-      },
-      {
-        "id": "tls-2026-12-19-cortege-antiraciste",
-        "date": "2026-12-19",
-        "heure": "14:00",
-        "titre": "« Acte VIII » : cortège antiraciste",
-        "lieu": "Lieu pas encore confirmé",
-        "type": "manifestation",
-        "sources": [
-          {
-            "name": "Oazis (agenda Toulouse)",
-            "url": "https://oazis.app/en/event/toulouse-acte-viii-cortege-antiraciste"
-          }
-        ]
-      },
-      {
-        "id": "tls-2026-12-19-parades-noel",
-        "date": "2026-12-19",
-        "heure": "18:00",
-        "titre": "Parades des vacances de Noël : quatre déambulations gratuites dans le centre-ville",
-        "lieu": "Départs place de l'Estrapade, place Arnaud-Bernard, parvis du Castelet et place de la Charte-des-libertés-communales",
-        "type": "culture",
-        "note": "De 18 h à 19 h 45 selon les parcours ; arrivées place Saint-Sernin, rue d'Alsace-Lorraine, place Saint-Étienne.",
-        "sources": [
-          {
-            "name": "Toulouse Métropole (agenda)",
-            "url": "https://metropole.toulouse.fr/agenda/parades-des-vacances-de-noel"
-          },
-          {
-            "name": "Le Bonbon Toulouse",
-            "url": "https://www.lebonbon.fr/toulouse/good-news/quatre-grandes-parades-lumineuses-gratuites-vont-traverser-toulouse-ce-samedi/"
-          }
-        ]
-      },
-      {
-        "id": "tls-2026-12-19-jean-jaures",
-        "date": "2026-12-19",
-        "titre": "Manifestation des gilets jaunes (journée du 19 décembre)",
-        "lieu": "Métro Jean-Jaurès",
-        "type": "manifestation",
-        "note": "Horaire non indiqué. Point recensé sur la carte participative des gilets jaunes, que l'agenda Oazis ne vérifie pas : confirmer avant de s'y rendre.",
-        "sources": [
-          {
-            "name": "Oazis (agenda Toulouse)",
-            "url": "https://oazis.app/en/event/manifestation-samedi-19-decembre-2026-a-toulouse-gilets"
-          }
-        ]
-      },
-      {
-        "id": "tls-2026-12-19-matabiau",
-        "date": "2026-12-19",
-        "titre": "Rassemblement des gilets jaunes",
-        "lieu": "Gare Toulouse-Matabiau",
-        "type": "manifestation",
-        "note": "Horaire non indiqué. Point recensé sur la carte participative des gilets jaunes, que l'agenda Oazis ne vérifie pas : confirmer avant de s'y rendre.",
-        "sources": [
-          {
-            "name": "Oazis (agenda Toulouse)",
-            "url": "https://oazis.app/en/event/rassemblement-samedi-19-decembre-2026-a-toulouse-gilets-toulouse"
           }
         ]
       }
