@@ -1,5 +1,5 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-20T19:50:38.505Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-20T23:02:56.974Z' }, /*DATA*/{
  "date": "2026-12-20",
  "videos": [
   {
@@ -43,10 +43,10 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-20T19:50:38.505Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "lW-81-qw-xs",
-   "source": "France Inter",
-   "title": "Deux adolescents mis en examen, soupçonnés d'avoir planifié une attaque visant le siège de LFI",
-   "published": "2026-12-20T15:31:26+00:00",
+   "id": "xUO3APffQT0",
+   "source": "TF1 INFO",
+   "title": "Projet terroriste déjoué : deux jeunes de 17 et 18 ans écroués",
+   "published": "2026-12-20T20:46:56+00:00",
    "story": 11,
    "curated": false
   },
@@ -56,6 +56,46 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-20T19:50:38.505Z' }, /*DAT
    "title": "Nouvelle attaque ukrainienne contre le pont de Crimée",
    "published": "2026-12-20T14:54:41+00:00",
    "story": 14,
+   "curated": false
+  },
+  {
+   "id": "Q82TxsPH2SI",
+   "source": "franceinfo",
+   "title": "SUD-LIBAN : le dernier Noël des Casques bleus",
+   "published": "2026-12-20T20:01:10+00:00",
+   "story": 15,
+   "curated": false
+  },
+  {
+   "id": "0YNjFcpuKu4",
+   "source": "Brut",
+   "title": "The Social Network : l'ouverture de cette scène culte",
+   "published": "2026-12-20T21:02:03+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ucg9HbajCEE",
+   "source": "franceinfo",
+   "title": "Le succès des maques LED",
+   "published": "2026-12-20T21:01:21+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "fs7WygQCXFA",
+   "source": "France Inter",
+   "title": "Le fou rire de Sylvie Vartan pour “J’ai un problème” avec Johnny Hallyday",
+   "published": "2026-12-20T21:00:08+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "q86pJIuqRT0",
+   "source": "France Inter",
+   "title": "Quand (D)Juno s'est mise au norvégien sur un coup de tête",
+   "published": "2026-12-20T20:00:29+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -279,46 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-20T19:50:38.505Z' }, /*DAT
    "source": "France Inter",
    "title": "Beata Umubyeyi Mairesse a grandi avec l’idée qu’elle était “l’enfant du péché”",
    "published": "2026-12-20T12:00:06+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Aovpn2M-jNM",
-   "source": "France Inter",
-   "title": "Économies sur les agences de l'État : \"Ça, c'est des foutaises\"",
-   "published": "2026-12-20T11:30:06+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "_URsoYhsFy4",
-   "source": "euronews",
-   "title": "Affrontements entre police et manifestants à Tirana",
-   "published": "2026-12-20T11:17:32+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "fxM3pv_e514",
-   "source": "France Inter",
-   "title": "Nouvelles têtes Rubix michael jackson",
-   "published": "2026-12-20T10:00:08+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "flCJjadUmIg",
-   "source": "TV5MONDE Info",
-   "title": "Centrafrique : les motos-taxis, incontournables mais source de nombreux accidents",
-   "published": "2026-12-20T09:13:00+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "XhFIHNhc154",
-   "source": "AFP",
-   "title": "Royaume-Uni : le survivalisme conforté",
-   "published": "2026-12-20T09:06:05+00:00",
    "story": null,
    "curated": false
   }
