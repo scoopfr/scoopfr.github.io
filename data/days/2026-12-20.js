@@ -412,7 +412,9 @@ window.SCOOP_DAYS['2026-12-20'] = {
           "url": "https://www.liberation.fr/societe/police-justice/deux-jeunes-hommes-mis-en-examen-pour-un-projet-dattentat-qui-visait-notamment-la-france-insoumise-20261220_EVY7G26E3FA3FJN6VFPDK552SE/", titre: 'Deux jeunes hommes mis en examen pour un projet d’attentat qui visait notamment La France insoumise', extrait: 'Le ministre de l’Intérieur Laurent Nuñez, a confirmé ce dimanche 20 décembre sur France Inter que deux suspects avaient été mis en examen le 21 novembre. Selon «le Monde», ils auraient planifié une action violente avec «plusieurs cibles».' },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/societe/faits-divers/deux-jeunes-de-17-et-18-ans-mis-en-examen-pour-un-projet-terroriste-le-siege-de-la-france-insoumise-parmi-les-cibles-envisagees-f2b617dc-fc72-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Deux jeunes de 17 et 18 ans mis en examen pour un projet « terroriste », le siège de La France insoumise parmi les cibles envisagées', extrait: 'Deux adolescents de 17 et 18 ans mis en examen pour un projet « terroriste », le siège de La France insoumise serait parmi les cibles envisagées, ont indiqué des sources proches du dossier à l’Agence France-Presse.' }
+          "url": "https://www.ouest-france.fr/societe/faits-divers/deux-jeunes-de-17-et-18-ans-mis-en-examen-pour-un-projet-terroriste-le-siege-de-la-france-insoumise-parmi-les-cibles-envisagees-f2b617dc-fc72-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Deux jeunes de 17 et 18 ans mis en examen pour un projet « terroriste », le siège de La France insoumise parmi les cibles envisagées', extrait: 'Deux adolescents de 17 et 18 ans mis en examen pour un projet « terroriste », le siège de La France insoumise serait parmi les cibles envisagées, ont indiqué des sources proches du dossier à l’Agence France-Presse.' },
+        {"name": "Euronews", "url": "https://fr.euronews.com/2026/12/20/france-deux-jeunes-hommes-de-17-et-18-ans-mis-en-examen-pour-un-projet-dattentat", ajout: '21:00' },
+        {"name": "Le Temps (Suisse)", "url": "https://www.letemps.ch/monde/france/deux-adolescents-ecroues-pour-un-projet-d-attentat-visant-le-siege-parisien-de-la-france-insoumise", ajout: '21:00' }
       ]
     },
     {
@@ -456,8 +458,7 @@ window.SCOOP_DAYS['2026-12-20'] = {
         },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/politique/4271154-20261220-direct-presidentielle-2027-bayrou-accuse-lisnard-vouloir-donner-pouvoir-argent?at_medium=display&at_campaign=149"
-        }
+          "url": "https://www.20minutes.fr/politique/4271154-20261220-direct-presidentielle-2027-bayrou-accuse-lisnard-vouloir-donner-pouvoir-argent?at_medium=display&at_campaign=149", titre: 'EN DIRECT Présidentielle 2027 : La décision sur les dates de l’élection présidentielle « sera prise dans les jours qui viennent »…', extrait: 'Suivez avec nous les informations de la campagne présidentielle 2027 en ce dimanche 20 décembre' }
       ]
     },
     {
@@ -469,20 +470,78 @@ window.SCOOP_DAYS['2026-12-20'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261220-l-ukraine-revendique-une-nouvelle-attaque-massive-sur-le-pont-de-crim%C3%A9e"
+          "url": "https://www.france24.com/fr/europe/20261220-l-ukraine-revendique-une-nouvelle-attaque-massive-sur-le-pont-de-crim%C3%A9e", titre: 'L\'Ukraine revendique une nouvelle attaque "massive" sur le pont de Crimée', extrait: 'L\'Ukraine a déclaré, dimanche, vouloir voir le pont de Crimée finir "au fond de la mer Noire" après une nouvelle "attaque massive" contre cet ouvrage reliant la péninsule annexée à la Russie. Dans la région de Donetsk, alors que les combats...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261220-ukraine-le-pont-de-crim%C3%A9e-vis%C3%A9-par-de-nouvelles-frappes-l-arm%C3%A9e-ukrainienne-revendique-l-attaque", titre: 'Ukraine: le pont de Crimée visé par de nouvelles frappes, l\'armée ukrainienne revendique l\'attaque', extrait: 'Le pont qui relie la Russie à la Crimée annexée a de nouveau été ciblé par des missiles et des drones ce dimanche 20 décembre 2026, affirment les autorités russes de la région. L\'armée ukrainienne a revendiqué l\'attaque. Le pont avait déjà ...' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/20/nouvelle-attaque-ukrainienne-contre-le-pont-de-crimee", titre: 'Nouvelle attaque ukrainienne contre le pont de Crimée', extrait: 'Le pont de Crimée a également été attaqué vendredi, entraînant l’arrêt des trains. Des images satellites prises samedi semblent montrer des travaux de réparation en cours.' },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2308673/ukraine-attaque-pont-crimee", titre: 'Le pont de Crimée de nouveau attaqué par l’Ukraine', extrait: 'L\'armée ukrainienne a revendiqué cette « attaque massive par drones ukrainiens » pour en finir avec le pont.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Macron attendu lundi au Liban auprès des soldats français de la Finul",
+      "sujet": "Un déplacement présidentiel de Noël auprès des Casques bleus",
+      "text": "**Emmanuel Macron** est attendu **lundi 21 décembre** au **Liban**, auprès des troupes françaises de la **Finul** (Force intérimaire des Nations unies au Liban), selon une source proche du dossier ; le déplacement n'est pas officiellement confirmé. Le président doit assister à des démonstrations militaires et partager un **dîner de Noël** avec les soldats français, environ **700** déployés dans la Finul. Ce voyage intervient après le vote d'une **résolution** de l'ONU autorisant la Finul à poursuivre certaines missions au-delà de 2026, alors que la mission des Casques bleus s'achève en **2027**.",
+      "why": "La Finul est la force de l'ONU déployée dans le sud du Liban : la présence française et le calendrier de son retrait sont des repères classiques des questions sur le Proche-Orient.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-attendu-lundi-au-liban-pour-une-visite-officielle_8337612.html", titre: 'Emmanuel Macron attendu lundi au Liban pour une visite officielle', extrait: 'Le président français avait salué vendredi le vote d\'une résolution autorisant la Force intérimaire des Nations unies au Liban (Finul) à poursuivre certaines missions au-delà de 2026.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/moyen-orient/20261220-emmanuel-macron-est-attendu-lundi-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul-onu-casques-bleus", titre: 'Emmanuel Macron est attendu lundi au Liban auprès des troupes françaises de la Finul', extrait: 'Emmanuel Macron devrait se rendre lundi au Liban auprès des soldats français de la Finul, selon une source proche du dossier. Ce déplacement, qui n\'a pas été officiellement confirmé, intervient après l\'adoption par l\'ONU d\'une résolution fr...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/liban-emmanuel-macron-se-rendra-aupres-des-troupes-francaises-lundi-20261220"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/monde/liban/liban-emmanuel-macron-attendu-lundi-aupres-des-troupes-francaises-de-la-finul-avant-leur-retrait-en-2027-f2e96742-fc9d-11f1-ac39-07ca3283b1bc", titre: 'Liban : Emmanuel Macron attendu lundi auprès des troupes françaises de la Finul, avant leur retrait en 2027', extrait: 'Emmanuel Macron est attendu lundi 21 décembre au Liban, auprès des troupes françaises de la Force intérimaire des Nations unies (Finul), alors que ces Casques bleus voient leur mission s’achever en 2027.' }
+      ]
+    },
+    {
+      "tag": "Sport",
+      "title": "Handball : les Bleues championnes d'Europe en battant l'Allemagne 28-18",
+      "sujet": "Un nouveau sacre continental pour les handballeuses",
+      "text": "L'**équipe de France féminine de handball** a été sacrée **championne d'Europe** dimanche 20 décembre, en Pologne, en battant l'**Allemagne 28-18** en finale de l'Euro 2026. C'est le **deuxième titre européen** de son histoire, **huit ans** après le premier. Les Bleues ont pris le dessus dès les premières minutes et ont creusé l'écart jusqu'à la mi-temps, mettant la victoire hors de portée des Allemandes, pourtant favorites.",
+      "why": "Un titre continental d'une équipe de France est un fait de sport majeur : score, adversaire, lieu et nombre de titres sont des détails que les concours demandent souvent.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/l-equipe-de-france-sacree-championne-d-europe-de-handball-apres-un-recital-contre-l-allemagne-en-finale_8337648.html", titre: 'L\'équipe de France sacrée championne d\'Europe de handball après un récital contre l\'Allemagne en finale', extrait: 'Les Bleues ont livré une prestation collective impressionnante pour se défaire des favorites allemandes (28-18), dimanche, en finale du tournoi.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/sports/20261220-handball-l-%C3%A9quipe-de-france-f%C3%A9minine-championne-d-europe-pour-la-2e-fois-de-son-histoire-bat-allemagne-bleues-euro-f%C3%A9minin"
         },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261220-ukraine-le-pont-de-crim%C3%A9e-vis%C3%A9-par-de-nouvelles-frappes-l-arm%C3%A9e-ukrainienne-revendique-l-attaque"
-        },
+          "url": "https://www.rfi.fr/fr/sports/20261220-handball-les-bleues-%C3%A9crasent-l-allemagne-et-remportent-leur-2e-euro", titre: 'Handball: les Bleues écrasent l\'Allemagne et remportent leur deuxième Euro', extrait: 'L\'équipe de France de handball a fait exploser l\'Allemagne dès les premières minutes de la finale de l\'Euro féminin, ce dimanche 20 décembre 2026, avant de creuser l\'écart et de se mettre hors de portée de ses adversaires dès la mi-temps. L...' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/sport/handball/4271163-20261220-direct-france-allemagne-incroyables-demie-bleues-plus-marche-titre-suivez-finale-euro", titre: 'France - Allemagne : Magistrales, les Bleues championnes d\'Europe après une finale parfaite... Revivez le match avec nous...', extrait: 'La France a battu l\'Allemagne (28-18) au terme d\'une finale gérée à la perfection et sont sacrées championnes d\'Europe' }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Manifestations : les commerçants disent avoir perdu 40 % de chiffre d'affaires samedi",
+      "sujet": "Le coût économique de la journée de mobilisation avant Noël",
+      "text": "Pour le **dernier samedi avant Noël**, les commerçants ont perdu **40 % de chiffre d'affaires** par rapport à 2025, selon **CCI France**, après la journée de mobilisation du 19 décembre contre la vie chère. La journée a connu une affluence réduite et s'est déroulée globalement dans le calme, avec des incidents dans plusieurs villes et des fermetures anticipées dans des centres-villes, de Marseille à Bordeaux. Selon *Euronews*, les commerçants se disent les **principales victimes** des manifestations, les centres-villes étant relativement désertés.",
+      "why": "Au-delà du nombre de manifestants, le coût pour le commerce à l'approche de Noël est un angle économique du mouvement : savoir citer l'organisme source (CCI France) et le chiffre est un réflexe de journaliste.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/20/manifestations-du-19-decembre-pour-le-dernier-samedi-avant-noel-les-commercants-ont-perdu-40-de-chiffre-d-affaires-par-rapport-a-2025-selon-cci-france_6823745_3234.html", titre: 'Manifestations du 19 décembre : pour le dernier samedi avant Noël, les commerçants ont perdu 40 % de chiffre d’affaires par rapport à 2025, selon CCI France', extrait: 'La journée de mobilisation contre la vie chère, samedi, a connu une affluence réduite et s’est déroulée globalement dans le calme. Des incidents ont été constatés dans plusieurs villes, mais loin des scènes de dégradations et de pillages du...' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/societe/4271168-20261220-manifestations-commercants-perdu-40-chiffre-affaires-samedi-rapport-an-dernier", titre: 'Manifestations : Les commerçants ont perdu 40 % de chiffre d’affaires samedi par rapport à l’an dernier', extrait: 'À quelques jours de Noël, le dernier week-end d’achats a été lourdement pénalisé par les débordements et les fermetures anticipées dans plusieurs centres-villes, de Marseille à Bordeaux, selon un premier bilan de CCI France' },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/20/nouvelle-attaque-ukrainienne-contre-le-pont-de-crimee"
-        },
-        {
-          "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2308673/ukraine-attaque-pont-crimee"
-        }
+          "url": "https://fr.euronews.com/2026/12/20/france-les-degats-et-les-pertes-economiques-saccumulent-apres-les-manifestations", titre: 'France : les dégâts et les pertes économiques s\'accumulent après les manifestations', extrait: 'Les commerçants affirment être les principales victimes des manifestations, les centres-villes étant relativement désertés et les ventes pâtissant à l’approche de Noël.' }
       ]
     }
   ],
@@ -1369,6 +1428,93 @@ window.SCOOP_DAYS['2026-12-20'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Auprès de quelles troupes Emmanuel Macron est-il attendu lundi au Liban ?",
+          "c": [
+            "Les soldats français de la Finul",
+            "Les soldats de l'opération Barkhane",
+            "Les soldats de la mission en Irak",
+            "Les soldats de l'Otan en Pologne"
+          ],
+          "a": 0,
+          "x": "Il est attendu auprès des quelque 700 soldats français de la Finul, la force de l'ONU au Liban.",
+          "qv": [
+            "À quelle force de l'ONU les soldats français rendus visite par Macron appartiennent-ils ?",
+            "Quels militaires le président doit-il retrouver pour un dîner de Noël au Liban ?",
+            "Au côté de quelles troupes Macron doit-il passer lundi au Liban ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Environ combien de soldats français sont déployés dans la Finul ?",
+          "c": ["700","70","7 000","70 000"],
+          "a": 0,
+          "x": "Environ 700 soldats français sont déployés dans le cadre de la Finul, dont la mission s'achève en 2027.",
+          "qv": ["Quel est l'effectif approximatif du contingent français de la Finul ?","Combien de militaires français Macron doit-il retrouver au Liban ?","De combien de soldats français la Finul se compose-t-elle environ ?"]
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle équipe les Bleues ont-elles battue en finale de l'Euro féminin de handball ?",
+          "c": [
+            "L'Allemagne",
+            "La Norvège",
+            "Le Danemark",
+            "La Suède"
+          ],
+          "a": 0,
+          "x": "La France a battu l'Allemagne 28-18 en finale, dimanche 20 décembre.",
+          "qv": [
+            "Contre quel pays l'équipe de France féminine a-t-elle joué la finale de l'Euro ?",
+            "Quelle sélection a perdu 28-18 face aux Bleues ?",
+            "Qui était l'adversaire de la France en finale de l'Euro 2026 de handball ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel rang ce sacre occupe-t-il dans l'histoire de l'équipe de France féminine de handball à l'Euro ?",
+          "c": ["Le 2e titre","Le 1er titre","Le 3e titre","Le 4e titre"],
+          "a": 0,
+          "x": "C'est son deuxième titre européen, huit ans après le premier.",
+          "qv": ["Quel est le nombre de titres européens des Bleues après leur victoire ?","Combien de fois les handballeuses françaises ont-elles été championnes d'Europe ?","De combien de sacres européens dispose la France féminine de handball ?"]
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle organisation a chiffré à 40 % la perte de chiffre d'affaires des commerçants samedi ?",
+          "c": [
+            "CCI France",
+            "L'Insee",
+            "La Banque de France",
+            "L'Arcom"
+          ],
+          "a": 0,
+          "x": "Selon CCI France, les commerçants ont perdu 40 % de chiffre d'affaires par rapport à 2025.",
+          "qv": [
+            "Selon quel organisme les commerçants ont-ils perdu 40 % de chiffre d'affaires ?",
+            "Quelle source donne le chiffre de 40 % de pertes pour les commerçants ?",
+            "Qui a avancé la baisse de 40 % du chiffre d'affaires samedi ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nL'équipe de France féminine de handball a été sacrée championne d'Europe dimanche 20 décembre, en Pologne, en battant l'Allemagne 28-18 en finale. C'est son deuxième titre européen, huit ans après le premier.\n\nÉcris un **titre** de 80 signes maximum.",
+          "max": 80,
+          "model": "Handball : les Bleues championnes d'Europe en battant l'Allemagne",
+          "crit": [
+            "Il tient en 80 signes",
+            "Il donne l'information principale",
+            "Il est précis et sans jugement",
+            "Il ne contient pas de faute"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1392,6 +1538,14 @@ window.SCOOP_DAYS['2026-12-20'] = {
       "stories": [
         13,
         14
+      ]
+    },
+    {
+      "at": "21:00",
+      "stories": [
+        15,
+        16,
+        17
       ]
     }
   ],
