@@ -1,5 +1,5 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-20T10:35:24.567Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-20T15:56:53.155Z' }, /*DATA*/{
  "date": "2026-12-20",
  "videos": [
   {
@@ -8,6 +8,22 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-20T10:35:24.567Z' }, /*DAT
    "title": "Journée de mobilisation contre la vie chère",
    "published": "2026-12-19T18:03:19+00:00",
    "story": 1,
+   "curated": false
+  },
+  {
+   "id": "kHElvFu4S38",
+   "source": "AFP",
+   "title": "Israël : une manifestation pro-Netanyahu dégénère",
+   "published": "2026-12-20T11:28:21+00:00",
+   "story": 2,
+   "curated": false
+  },
+  {
+   "id": "opmxoniOPYU",
+   "source": "Le Parisien",
+   "title": "Serbie : la Russie soupçonnée d’être derrière l’explosion",
+   "published": "2026-12-20T14:03:23+00:00",
+   "story": 4,
    "curated": false
   },
   {
@@ -24,6 +40,126 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-20T10:35:24.567Z' }, /*DAT
    "title": "Dune 3 : des avant-premières annulées à cause d'une tenue inspirée du Dalaï-lama ?",
    "published": "2026-12-19T19:00:23+00:00",
    "story": 7,
+   "curated": false
+  },
+  {
+   "id": "lW-81-qw-xs",
+   "source": "France Inter",
+   "title": "Deux adolescents mis en examen, soupçonnés d'avoir planifié une attaque visant le siège de LFI",
+   "published": "2026-12-20T15:31:26+00:00",
+   "story": 11,
+   "curated": false
+  },
+  {
+   "id": "wdWgjv5Sc1U",
+   "source": "Le Parisien",
+   "title": "Ivry-sur-Seine : un chauffeur de bus emboutit une dizaine de voitures",
+   "published": "2026-12-20T15:25:26+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ustOL_Zqx0Y",
+   "source": "TV5MONDE Info",
+   "title": "Maroc : à Agadir, le boom du marché de la location immobilière de courte durée",
+   "published": "2026-12-20T15:24:39+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "CjTkCUmyxEY",
+   "source": "Brut",
+   "title": "Caveau nucléaire : l’héritage empoisonné ?",
+   "published": "2026-12-20T15:00:54+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "XxxUnVXzVxU",
+   "source": "franceinfo",
+   "title": "Offrez de la santé à vos proches",
+   "published": "2026-12-20T15:00:37+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "tz1LnQePDJQ",
+   "source": "RFI",
+   "title": "Viol : une arme de guerre pour détruire une nation",
+   "published": "2026-12-20T15:00:07+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "N4A_Ukm8SaI",
+   "source": "euronews",
+   "title": "Nouvelle attaque ukrainienne contre le pont de Crimée",
+   "published": "2026-12-20T14:54:41+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "_RXmY7li-OI",
+   "source": "euronews",
+   "title": "L'Athens Santa Run transforme le centre d'Athènes en course solidaire de Pères Noël",
+   "published": "2026-12-20T14:48:57+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "JrMWiB4aiM0",
+   "source": "Le Monde",
+   "title": "Violences lors d'une manifestation pro-Nétanyahou à Tel-Aviv",
+   "published": "2026-12-20T12:38:22+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "hA_3nwvk7p0",
+   "source": "TV5MONDE Info",
+   "title": "Burundi : un enrôlé de force par l'armée russe témoigne d'un mois en enfer sur le front ukrainien",
+   "published": "2026-12-20T12:31:10+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "SX_ylP1urw0",
+   "source": "TF1 INFO",
+   "title": "Fraude : un garagiste accusé de ne pas avoir remplacé des airbags Takata",
+   "published": "2026-12-20T12:24:35+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ZsGUvn7XCrQ",
+   "source": "euronews",
+   "title": "Les Houthis affirment que des frappes saoudiennes à Sanaa ont fait 10 morts",
+   "published": "2026-12-20T12:01:13+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "tPUTRFfu8Do",
+   "source": "France Inter",
+   "title": "Beata Umubyeyi Mairesse a grandi avec l’idée qu’elle était “l’enfant du péché”",
+   "published": "2026-12-20T12:00:06+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Aovpn2M-jNM",
+   "source": "France Inter",
+   "title": "Économies sur les agences de l'État : \"Ça, c'est des foutaises\"",
+   "published": "2026-12-20T11:30:06+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "_URsoYhsFy4",
+   "source": "euronews",
+   "title": "Affrontements entre police et manifestants à Tirana",
+   "published": "2026-12-20T11:17:32+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -183,142 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-20T10:35:24.567Z' }, /*DAT
    "source": "AFP",
    "title": "19 décembre : mobilisation en baisse et tensions",
    "published": "2026-12-19T18:39:10+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "NQFynQdcvg0",
-   "source": "Libération",
-   "title": "Les trois piliers de la méthode Mélenchon - Partie 1",
-   "published": "2026-12-19T18:00:12+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "hscbLD-THTM",
-   "source": "franceinfo",
-   "title": "Des passages à niveau encore trop dangereux",
-   "published": "2026-12-19T17:55:51+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "2xAOsFTyvsE",
-   "source": "France Inter",
-   "title": "Le prix à payer pour être au pouvoir selon Christophe André",
-   "published": "2026-12-19T17:30:10+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "HGIWW48DnRA",
-   "source": "euronews",
-   "title": "Lampedusa : le bilan du naufrage d'une embarcation de migrants grimpe à 19 morts",
-   "published": "2026-12-19T16:53:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "v66WmL-j4kU",
-   "source": "France Inter",
-   "title": "Phayik Charaf, le pianiste qui joue là où on ne l'attend pas",
-   "published": "2026-12-19T16:45:20+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "2iy-kimZaCo",
-   "source": "euronews",
-   "title": "Une personne tuée et sept blessées dans des frappes russes de missiles et de drones au centre...",
-   "published": "2026-12-19T16:40:45+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "iBsP58TZpRM",
-   "source": "Le Parisien",
-   "title": "Paris : cortèges sauvages et tensions dans le centre",
-   "published": "2026-12-19T16:22:55+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "RY5CapCvGxM",
-   "source": "Le Parisien",
-   "title": "19 décembre : « On manifeste contre la répression policière »",
-   "published": "2026-12-19T16:14:18+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "-8gRsv1yDYU",
-   "source": "TV5MONDE Info",
-   "title": "Mozambique : les effets concrets du puissant épisode d'El Nino",
-   "published": "2026-12-19T16:09:01+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "nIHkRtW4P6I",
-   "source": "Brut",
-   "title": "Comment avertir les générations futures du danger des déchets nucléaires ?",
-   "published": "2026-12-19T16:00:42+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "qpbYjU-QVSI",
-   "source": "franceinfo",
-   "title": "15 femmes et enfants m0rts lors d'un naufrage",
-   "published": "2026-12-19T15:55:58+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "cuiXQnkoKgI",
-   "source": "AFP",
-   "title": "Interfac dénonce un manque de réponse de la part du gouvernement",
-   "published": "2026-12-19T15:15:45+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Y0r3rrySEc4",
-   "source": "franceinfo",
-   "title": "Les bois de rennes : un trésor pour la médecine",
-   "published": "2026-12-19T15:01:18+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "mj0Njgug-2Q",
-   "source": "TV5MONDE Info",
-   "title": "Lagos Life, le jeu vidéo nigérian phénomène dans le haut des tendances Google 2026",
-   "published": "2026-12-19T15:00:20+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "fkvlKH_iIVQ",
-   "source": "franceinfo",
-   "title": "Atterrissage à hauts risques sur la banquise",
-   "published": "2026-12-19T14:55:52+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "TXGEWziIDj4",
-   "source": "Le Parisien",
-   "title": "19 décembre : un hélicoptère de la gendarmerie survole la capitale",
-   "published": "2026-12-19T14:49:34+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "aRUGCNTBA6Q",
-   "source": "TF1 INFO",
-   "title": "Incendie dans un site Safran classé Seveso, des habitants confinés",
-   "published": "2026-12-19T14:40:10+00:00",
    "story": null,
    "curated": false
   }
