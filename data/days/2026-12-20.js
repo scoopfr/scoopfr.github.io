@@ -58,22 +58,45 @@ window.SCOOP_DAYS['2026-12-20'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/19/la-roumanie-accuse-la-russie-d-attaques-de-drones-en-mer-noire-l-ue-condamne-ces-actions-irresponsables_6823436_3210.html", titre: 'La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables »', extrait: 'Trois navires marchands ont été frappés, vendredi, par des drones en mer Noire, près des côtes roumaines, provoquant un incendie à bord de l’un d’eux et la disparition de son capitaine.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/19/la-roumanie-accuse-la-russie-d-attaques-de-drones-en-mer-noire-l-ue-condamne-ces-actions-irresponsables_6823436_3210.html",
+          "titre": "La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables »",
+          "extrait": "Trois navires marchands ont été frappés, vendredi, par des drones en mer Noire, près des côtes roumaines, provoquant un incendie à bord de l’un d’eux et la disparition de son capitaine."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire", titre: 'La Roumanie accuse la Russie après des frappes de drones contre trois navires marchands en mer Noire', extrait: 'Trois navires marchands ont été frappés par des drones vendredi 18 décembre 2026 en mer Noire, près des côtes roumaines, et le capitaine de l\'un d\'eux est porté disparu. Le président roumain, Nicusor Dan, a affirmé samedi qu\'il n\'y avait « ...' },
+          "url": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire",
+          "titre": "La Roumanie accuse la Russie après des frappes de drones contre trois navires marchands en mer Noire",
+          "extrait": "Trois navires marchands ont été frappés par des drones vendredi 18 décembre 2026 en mer Noire, près des côtes roumaines, et le capitaine de l'un d'eux est porté disparu. Le président roumain, Nicusor Dan, a affirmé samedi qu'il n'y avait « ..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/europe/trois-navires-attaques-par-des-drones-russes-en-mer-noire-bucarest-replique-les-allies-europeens-se-consultent-20261219_X4WOGZCKF5B5JEIPCTVMNDQSSM/", titre: 'Trois navires attaqués par des drones russes en mer Noire, Bucarest réplique, les alliés européens se consultent', extrait: 'Trois navires marchands ont été frappés vendredi 18 décembre par des drones en mer Noire, près des côtes roumaines. Samedi, la Roumanie a abattu un drone dans son espace aérien, dénonçant une nouvelle escalade russe.' },
+          "url": "https://www.liberation.fr/international/europe/trois-navires-attaques-par-des-drones-russes-en-mer-noire-bucarest-replique-les-allies-europeens-se-consultent-20261219_X4WOGZCKF5B5JEIPCTVMNDQSSM/",
+          "titre": "Trois navires attaqués par des drones russes en mer Noire, Bucarest réplique, les alliés européens se consultent",
+          "extrait": "Trois navires marchands ont été frappés vendredi 18 décembre par des drones en mer Noire, près des côtes roumaines. Samedi, la Roumanie a abattu un drone dans son espace aérien, dénonçant une nouvelle escalade russe."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/19/des-drones-frappent-trois-navires-marchands-en-mer-noire-un-capitaine-porte-disparu", titre: '"Il n\'y a aucun doute" : la Roumanie accuse la Russie des attaques de drones en mer Noire', extrait: 'Le président du Conseil européen, António Costa, a également condamné samedi, dans un message publié sur X, les "attaques présumées de drones russes", estimant que "ces actes irresponsables représentent une grave menace pour la sécurité mar...' },
+          "url": "https://fr.euronews.com/2026/12/19/des-drones-frappent-trois-navires-marchands-en-mer-noire-un-capitaine-porte-disparu",
+          "titre": "\"Il n'y a aucun doute\" : la Roumanie accuse la Russie des attaques de drones en mer Noire",
+          "extrait": "Le président du Conseil européen, António Costa, a également condamné samedi, dans un message publié sur X, les \"attaques présumées de drones russes\", estimant que \"ces actes irresponsables représentent une grave menace pour la sécurité mar..."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2308581/ue-condamne-attaques-russes-navires-marchands", titre: 'L’UE condamne des attaques russes contre des navires marchands près de la Roumanie', extrait: 'Le président roumain, Nicusor Dan, a accusé samedi Moscou d\'être responsable de ces attaques de drones.' },
+          "url": "https://ici.radio-canada.ca/article/info/2308581/ue-condamne-attaques-russes-navires-marchands",
+          "titre": "L’UE condamne des attaques russes contre des navires marchands près de la Roumanie",
+          "extrait": "Le président roumain, Nicusor Dan, a accusé samedi Moscou d'être responsable de ces attaques de drones."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss", titre: 'Romania accuses Russia of attacking three cargo ships in Nato country\'s waters', extrait: 'Concern has been growing across Europe over Russian moves against countries backing Ukraine.' }
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "titre": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "extrait": "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+        },
+        {
+          "name": "France 24 English",
+          "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
+          "ajout": "14:00"
+        }
       ]
     },
     {
@@ -85,22 +108,40 @@ window.SCOOP_DAYS['2026-12-20'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/20/mobilisations-du-19-decembre-partout-en-france-des-manifestations-empechees-et-eclatees-en-corteges-spontanes_6823480_823448.html", titre: 'Mobilisations du 19 décembre : partout en France, des manifestations empêchées et éclatées en cortèges spontanés', extrait: 'Alors que les autorités avaient alerté sur le risque d’un nouveau 17 octobre, la journée s’est déroulée dans l’ensemble sans incident majeur, samedi, à Paris, Lyon ou Marseille. Dans la capitale, l’injonction à une manifestation statique co...' },
+          "url": "https://www.lemonde.fr/politique/article/2026/12/20/mobilisations-du-19-decembre-partout-en-france-des-manifestations-empechees-et-eclatees-en-corteges-spontanes_6823480_823448.html",
+          "titre": "Mobilisations du 19 décembre : partout en France, des manifestations empêchées et éclatées en cortèges spontanés",
+          "extrait": "Alors que les autorités avaient alerté sur le risque d’un nouveau 17 octobre, la journée s’est déroulée dans l’ensemble sans incident majeur, samedi, à Paris, Lyon ou Marseille. Dans la capitale, l’injonction à une manifestation statique co..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261219-ri", titre: 'Mobilisation du 19 décembre en France: une journée de manifestations moins suivie face à un important dispositif policier', extrait: 'Une nouvelle journée de mobilisation contre la vie chère, classée à « haut risque » par les autorités et surnommée le « Noël du peuple », s\'est tenue samedi 19 décembre 2026, premier jour des vacances scolaires, à Paris et dans plusieurs gr...' },
+          "url": "https://www.rfi.fr/fr/france/20261219-ri",
+          "titre": "Mobilisation du 19 décembre en France: une journée de manifestations moins suivie face à un important dispositif policier",
+          "extrait": "Une nouvelle journée de mobilisation contre la vie chère, classée à « haut risque » par les autorités et surnommée le « Noël du peuple », s'est tenue samedi 19 décembre 2026, premier jour des vacances scolaires, à Paris et dans plusieurs gr..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219", titre: 'Mobilisation du 19 décembre : 73.000 manifestants et 662 interpellations dans toute la France, «la situation est maîtrisée», affirme Laurent Nuñez', extrait: 'Deux mois après les émeutes qui ont embrasé la France, les «gilets jaunes» et plusieurs organisations lycéennes et étudiantes appelaient à manifester contre la vie chère. La mobilisation a été moins importante que prévu, mais des heurts ont...' },
+          "url": "https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219",
+          "titre": "Mobilisation du 19 décembre : 73.000 manifestants et 662 interpellations dans toute la France, «la situation est maîtrisée», affirme Laurent Nuñez",
+          "extrait": "Deux mois après les émeutes qui ont embrasé la France, les «gilets jaunes» et plusieurs organisations lycéennes et étudiantes appelaient à manifester contre la vie chère. La mobilisation a été moins importante que prévu, mais des heurts ont..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/societe/en-direct-mobilisation-du-19-decembre-20261219_NWJFK6IINVB7LD3TFDPAMNGRRM/", titre: 'Mobilisation du 19 décembre : 73 000 manifestants face à 70 000 policiers et gendarmes ce samedi, selon le ministère de l’Intérieur', extrait: 'Redoutant un 17 octobre bis, les autorités ont interdit les manifestations dans les centres-villes. A Paris, Bordeaux ou Marseille, des cortèges sauvages ont tenté d’y pénétrer, provoquant des affrontements avec les forces de l’ordre.' },
+          "url": "https://www.liberation.fr/societe/en-direct-mobilisation-du-19-decembre-20261219_NWJFK6IINVB7LD3TFDPAMNGRRM/",
+          "titre": "Mobilisation du 19 décembre : 73 000 manifestants face à 70 000 policiers et gendarmes ce samedi, selon le ministère de l’Intérieur",
+          "extrait": "Redoutant un 17 octobre bis, les autorités ont interdit les manifestations dans les centres-villes. A Paris, Bordeaux ou Marseille, des cortèges sauvages ont tenté d’y pénétrer, provoquant des affrontements avec les forces de l’ordre."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/19/manifestations-en-france-entre-73-000-et-100-000-personnes-mobilisees-ce-samedi", titre: 'Manifestations en France : entre 73 000 et 100 000 personnes mobilisées ce samedi', extrait: 'Selon le ministère de l\'Intérieur, 73 000 personnes ont manifesté samedi en France, dont 5 500 à Paris. L\'Union étudiante avance un bilan supérieur à 100 000 participants. Au moins 370 personnes ont été interpellées.' },
+          "url": "https://fr.euronews.com/2026/12/19/manifestations-en-france-entre-73-000-et-100-000-personnes-mobilisees-ce-samedi",
+          "titre": "Manifestations en France : entre 73 000 et 100 000 personnes mobilisées ce samedi",
+          "extrait": "Selon le ministère de l'Intérieur, 73 000 personnes ont manifesté samedi en France, dont 5 500 à Paris. L'Union étudiante avance un bilan supérieur à 100 000 participants. Au moins 370 personnes ont été interpellées."
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/france/191226/j-espere-que-ce-n-est-pas-la-fin-du-mouvement-notre-recit-de-la-mobilisation-du-19-decembre", titre: '«J’espère que ce n’est pas la fin du mouvement.» Notre récit de la mobilisation du 19 décembre', extrait: 'Gilets jaunes, lycéens, étudiants et une partie des syndicats avaient donné rendez-vous dans la rue, mais les interdictions de manifester et les verbalisations ont plu sur le mouvement. Selon le ministère de l’intérieur, 73 000 personnes se...' }
+          "url": "https://www.mediapart.fr/journal/france/191226/j-espere-que-ce-n-est-pas-la-fin-du-mouvement-notre-recit-de-la-mobilisation-du-19-decembre",
+          "titre": "«J’espère que ce n’est pas la fin du mouvement.» Notre récit de la mobilisation du 19 décembre",
+          "extrait": "Gilets jaunes, lycéens, étudiants et une partie des syndicats avaient donné rendez-vous dans la rue, mais les interdictions de manifester et les verbalisations ont plu sur le mouvement. Selon le ministère de l’intérieur, 73 000 personnes se..."
+        }
       ]
     },
     {
@@ -112,19 +153,39 @@ window.SCOOP_DAYS['2026-12-20'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html", titre: 'En Israël, Benyamin Nétanyahou engage la bataille de la rue contre le gouvernement Eisenkot', extrait: 'Pour le deuxième samedi consécutif, des milliers de manifestants de droite et d’extrême droite ont contesté, à Tel-Aviv, la légitimité d’un exécutif soutenu par des députés arabes, lors d’un rassemblement qui a donné lieu à de violents heur...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html",
+          "titre": "En Israël, Benyamin Nétanyahou engage la bataille de la rue contre le gouvernement Eisenkot",
+          "extrait": "Pour le deuxième samedi consécutif, des milliers de manifestants de droite et d’extrême droite ont contesté, à Tel-Aviv, la légitimité d’un exécutif soutenu par des députés arabes, lors d’un rassemblement qui a donné lieu à de violents heur..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/moyen-orient/20261219-isra%C3%ABl-plusieurs-milliers-de-partisans-de-benjamin-netanyahu-manifestent-contre-gadi-eisenkot", titre: 'Israël : plusieurs milliers de partisans de Benjamin Netanyahu manifestent contre Gadi Eisenkot', extrait: 'Plusieurs milliers de manifestants ont répondu à l\'appel de Benjamin Netanyahu à manifester samedi soir à Tel-Aviv pour contester le gouvernement de Gadi Eisenkot. Les jours précédents, des manifestations du camp de Benjamin Netanyahu ont é...' },
+          "url": "https://www.france24.com/fr/moyen-orient/20261219-isra%C3%ABl-plusieurs-milliers-de-partisans-de-benjamin-netanyahu-manifestent-contre-gadi-eisenkot",
+          "titre": "Israël : plusieurs milliers de partisans de Benjamin Netanyahu manifestent contre Gadi Eisenkot",
+          "extrait": "Plusieurs milliers de manifestants ont répondu à l'appel de Benjamin Netanyahu à manifester samedi soir à Tel-Aviv pour contester le gouvernement de Gadi Eisenkot. Les jours précédents, des manifestations du camp de Benjamin Netanyahu ont é..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot", titre: 'Israël: violents heurts à Tel-Aviv lors d\'une manifestation pro-Netanyahu contre le gouvernement Eisenkot', extrait: 'Pour le deuxième samedi consécutif, les partisans de Benyamin Netanyahu ont manifesté à Tel-Aviv contre le nouveau gouvernement de Gadi Eisenkot. Dans un message vidéo, l\'ancien Premier ministre a promis de continuer à se « battre » contre ...' },
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot",
+          "titre": "Israël: violents heurts à Tel-Aviv lors d'une manifestation pro-Netanyahu contre le gouvernement Eisenkot",
+          "extrait": "Pour le deuxième samedi consécutif, les partisans de Benyamin Netanyahu ont manifesté à Tel-Aviv contre le nouveau gouvernement de Gadi Eisenkot. Dans un message vidéo, l'ancien Premier ministre a promis de continuer à se « battre » contre ..."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2308645/israel-manifestation-pro-netanyahou-gadi-eisenkot", titre: 'Israël : une manifestation pro-Nétanyahou dégénère, 29 policiers blessés', extrait: 'Plus de 20 personnes ont été interpellées samedi à Tel-Aviv lors de heurts visant le nouveau gouvernement.' },
+          "url": "https://ici.radio-canada.ca/article/info/2308645/israel-manifestation-pro-netanyahou-gadi-eisenkot",
+          "titre": "Israël : une manifestation pro-Nétanyahou dégénère, 29 policiers blessés",
+          "extrait": "Plus de 20 personnes ont été interpellées samedi à Tel-Aviv lors de heurts visant le nouveau gouvernement."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss", titre: 'Thousands join Israel’s biggest protest yet against new government', extrait: 'Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.' }
+          "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+          "titre": "Thousands join Israel’s biggest protest yet against new government",
+          "extrait": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway."
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/slogans-anti-arabes-policiers-blesses-a-tel-aviv-les-manifestations-des-partisans-de-benyamin-netanyahou-degenerent-20261220",
+          "ajout": "14:00"
+        }
       ]
     },
     {
@@ -136,16 +197,28 @@ window.SCOOP_DAYS['2026-12-20'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/elections/attaque-par-david-lisnard-francois-bayrou-accuse-le-candidat-nouvelle-energie-de-vouloir-donner-le-pouvoir-a-l-argent_8336820.html#xtor=RSS-3-[lestitres]", titre: 'Attaqué par David Lisnard, François Bayrou accuse le candidat Nouvelle Energie de vouloir donner le "pouvoir" à "l\'argent"', extrait: 'Le candidat à la présidentielle n\'a pas apprécié que l\'ancien Premier ministre l\'accuse d\'ouvrir "la porte à une entente avec l\'extrême droite".' },
+          "url": "https://www.franceinfo.fr/elections/attaque-par-david-lisnard-francois-bayrou-accuse-le-candidat-nouvelle-energie-de-vouloir-donner-le-pouvoir-a-l-argent_8336820.html#xtor=RSS-3-[lestitres]",
+          "titre": "Attaqué par David Lisnard, François Bayrou accuse le candidat Nouvelle Energie de vouloir donner le \"pouvoir\" à \"l'argent\"",
+          "extrait": "Le candidat à la présidentielle n'a pas apprécié que l'ancien Premier ministre l'accuse d'ouvrir \"la porte à une entente avec l'extrême droite\"."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/politique/votre-projet-n-est-pas-liberal-francois-bayrou-repond-a-david-lisnard-et-denonce-des-injonctions-meprisantes-20261219", titre: '«Votre projet n’est pas libéral» : François Bayrou répond à David Lisnard et dénonce des «injonctions méprisantes»', extrait: '«Il faut partir maintenant», lui avait demandé le maire de Cannes samedi matin. «On vous voit et entend depuis des décennies et des décennies, ce qui a tendance à devenir fatigant», avait-il ajouté.' },
+          "url": "https://www.lefigaro.fr/politique/votre-projet-n-est-pas-liberal-francois-bayrou-repond-a-david-lisnard-et-denonce-des-injonctions-meprisantes-20261219",
+          "titre": "«Votre projet n’est pas libéral» : François Bayrou répond à David Lisnard et dénonce des «injonctions méprisantes»",
+          "extrait": "«Il faut partir maintenant», lui avait demandé le maire de Cannes samedi matin. «On vous voit et entend depuis des décennies et des décennies, ce qui a tendance à devenir fatigant», avait-il ajouté."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/politique/4271148-20261220-presidentielle-2027-pleine-campagne-critiques-fusent-entre-lisnard-bayrou?at_medium=display&at_campaign=149", titre: 'Présidentielle 2027 : En pleine campagne, les critiques fusent entre Lisnard et Bayrou', extrait: 'Alors que Bayrou accuse Lisnard de connivence avec l’extrême droite, le candidat à l’Élysée demande au président du MoDem de « partir » de la vie politique' },
+          "url": "https://www.20minutes.fr/politique/4271148-20261220-presidentielle-2027-pleine-campagne-critiques-fusent-entre-lisnard-bayrou?at_medium=display&at_campaign=149",
+          "titre": "Présidentielle 2027 : En pleine campagne, les critiques fusent entre Lisnard et Bayrou",
+          "extrait": "Alors que Bayrou accuse Lisnard de connivence avec l’extrême droite, le candidat à l’Élysée demande au président du MoDem de « partir » de la vie politique"
+        },
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html", titre: 'Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion', extrait: 'Le CAC 40 cherche depuis un an une option libérale susceptible d’éviter le duel entre Marine Le Pen et Jean-Luc Mélenchon au second tour de la présidentielle. Edouard Philippe a déçu. Jordan Bardella a été testé. C’est désormais le tour de ...' }
+          "url": "https://www.lemonde.fr/economie/article/2026/12/20/presidentielle-2027-d-edouard-philippe-a-david-lisnard-l-errance-des-patrons-en-quete-de-leur-champion_6823681_3234.html",
+          "titre": "Présidentielle 2027 : d’Edouard Philippe à David Lisnard, l’errance des patrons en quête de leur champion",
+          "extrait": "Le CAC 40 cherche depuis un an une option libérale susceptible d’éviter le duel entre Marine Le Pen et Jean-Luc Mélenchon au second tour de la présidentielle. Edouard Philippe a déçu. Jordan Bardella a été testé. C’est désormais le tour de ..."
+        }
       ]
     },
     {
@@ -157,16 +230,28 @@ window.SCOOP_DAYS['2026-12-20'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html", titre: 'Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York Times »', extrait: 'Le président serbe par intérim, Aleksandar Cupic, a annoncé, samedi, à l’issue d’une réunion des plus hauts responsables gouvernementaux et des services de sécurité du pays, que Belgrade allait solliciter une assistance internationale, a ra...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/19/les-renseignements-americains-attribuent-aux-services-secrets-russes-les-explosions-meurtrieres-dans-une-usine-serbe-selon-le-new-york-times_6823446_3210.html",
+          "titre": "Les renseignements américains attribuent aux services secrets russes les explosions meurtrières dans une usine serbe, selon le « New York Times »",
+          "extrait": "Le président serbe par intérim, Aleksandar Cupic, a annoncé, samedi, à l’issue d’une réunion des plus hauts responsables gouvernementaux et des services de sécurité du pays, que Belgrade allait solliciter une assistance internationale, a ra..."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html", titre: 'U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions', extrait: 'The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.' },
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+          "titre": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+          "extrait": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss", titre: 'Serbia seeks international help to investigate factory explosion', extrait: 'Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.' },
+          "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+          "titre": "Serbia seeks international help to investigate factory explosion",
+          "extrait": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports", titre: 'US suspects Russia was behind deadly Serbia factory explosion, NYT reports', extrait: 'US intelligence suspects Russian military spies were behind the December 12 explosion at the Prva Iskra plant near Belgrade, which left at least 16 people dead and over 1,800 injured, the The New York Times reported on Saturday. Serbia, a t...' }
+          "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
+          "titre": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
+          "extrait": "US intelligence suspects Russian military spies were behind the December 12 explosion at the Prva Iskra plant near Belgrade, which left at least 16 people dead and over 1,800 injured, the The New York Times reported on Saturday. Serbia, a t..."
+        }
       ]
     },
     {
@@ -178,10 +263,16 @@ window.SCOOP_DAYS['2026-12-20'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/actualite-medias/article/2026/12/18/cnews-lit-a-l-antenne-un-communique-de-l-arcom-evoquant-des-propos-a-caractere-discriminatoire-tenus-sur-la-chaine_6822895_3236.html", titre: 'CNews lit à l’antenne un communiqué de l’Arcom évoquant des « propos à caractère discriminatoire » tenus sur la chaîne', extrait: 'Dans sa décision rendue publique, l’Autorité de régulation de l’audiovisuel et du numérique obligeait la lecture à l’antenne sous huit jours de ce communiqué à portée pédagogique.' },
+          "url": "https://www.lemonde.fr/actualite-medias/article/2026/12/18/cnews-lit-a-l-antenne-un-communique-de-l-arcom-evoquant-des-propos-a-caractere-discriminatoire-tenus-sur-la-chaine_6822895_3236.html",
+          "titre": "CNews lit à l’antenne un communiqué de l’Arcom évoquant des « propos à caractère discriminatoire » tenus sur la chaîne",
+          "extrait": "Dans sa décision rendue publique, l’Autorité de régulation de l’audiovisuel et du numérique obligeait la lecture à l’antenne sous huit jours de ce communiqué à portée pédagogique."
+        },
         {
           "name": "Ouest-France",
-          "url": "https://programmetv.ouest-france.fr/chaines/programme-tv-cnews-226/cnews-condamne-a-650-000-euros-damende-par-larcom-ou-va-largent-verse-a-lautorite-de-regulation-de-laudiovisuel-on-vous-repond-32850ed8-f951-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'CNews condamné à 650 000 € d’amende par l’Arcom : où va l’argent versé à l’autorité de régulation de l’audiovisuel ? On vous répond', extrait: 'L’Arcom a infligé, lundi 14 décembre, deux amendes d’un montant total de 650 000 € à CNews. Une décision que la chaîne a décidé de contester devant le Conseil d’État. Ce n’est pas la première fois que le régulateur de l’audiovisuel sanction...' }
+          "url": "https://programmetv.ouest-france.fr/chaines/programme-tv-cnews-226/cnews-condamne-a-650-000-euros-damende-par-larcom-ou-va-largent-verse-a-lautorite-de-regulation-de-laudiovisuel-on-vous-repond-32850ed8-f951-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "CNews condamné à 650 000 € d’amende par l’Arcom : où va l’argent versé à l’autorité de régulation de l’audiovisuel ? On vous répond",
+          "extrait": "L’Arcom a infligé, lundi 14 décembre, deux amendes d’un montant total de 650 000 € à CNews. Une décision que la chaîne a décidé de contester devant le Conseil d’État. Ce n’est pas la première fois que le régulateur de l’audiovisuel sanction..."
+        }
       ]
     },
     {
@@ -193,10 +284,16 @@ window.SCOOP_DAYS['2026-12-20'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html", titre: 'Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat', extrait: 'Selon sa déclaration de situation patrimoniale, le chef de l’Etat dispose également de deux contrats d’assurance-vie, dont le rachat serait actuellement d’environ 470 000 euros. Il possède aussi une maison de 420 mètres carrés par le biais ...' },
+          "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html",
+          "titre": "Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat",
+          "extrait": "Selon sa déclaration de situation patrimoniale, le chef de l’Etat dispose également de deux contrats d’assurance-vie, dont le rachat serait actuellement d’environ 470 000 euros. Il possède aussi une maison de 420 mètres carrés par le biais ..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/economie/revenus-assurances-vie-biens-immobiliers-le-patrimoine-demmanuel-macron-rendu-public-20261219_NXAQWHHDTNGRFLGRX5L5G72I2I/", titre: 'Revenus, assurances vie, biens immobiliers… Le patrimoine d’Emmanuel Macron rendu public', extrait: 'Les données ont été publiées ce samedi 19 décembre au Journal officiel. La Haute Autorité pour la transparence de la vie publique (HATVP) doit publier, d’ici janvier 2027, son avis sur la variation de ce patrimoine au cours de ce deuxième m...' }
+          "url": "https://www.liberation.fr/economie/revenus-assurances-vie-biens-immobiliers-le-patrimoine-demmanuel-macron-rendu-public-20261219_NXAQWHHDTNGRFLGRX5L5G72I2I/",
+          "titre": "Revenus, assurances vie, biens immobiliers… Le patrimoine d’Emmanuel Macron rendu public",
+          "extrait": "Les données ont été publiées ce samedi 19 décembre au Journal officiel. La Haute Autorité pour la transparence de la vie publique (HATVP) doit publier, d’ici janvier 2027, son avis sur la variation de ce patrimoine au cours de ce deuxième m..."
+        }
       ]
     },
     {
@@ -208,13 +305,27 @@ window.SCOOP_DAYS['2026-12-20'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html", titre: '« Dune. Troisième partie » : l’avant-première officielle annulée en Chine après une polémique sur un costume inspiré du dalaï-lama', extrait: 'De nombreux cinémas chinois avaient déjà annoncé l’annulation d’avant-premières de la superproduction américaine, dont la sortie est prévue le 31 décembre, au motif que la « ligne rouge » avait été franchie, selon le magazine « The Hollywoo...' },
+          "url": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html",
+          "titre": "« Dune. Troisième partie » : l’avant-première officielle annulée en Chine après une polémique sur un costume inspiré du dalaï-lama",
+          "extrait": "De nombreux cinémas chinois avaient déjà annoncé l’annulation d’avant-premières de la superproduction américaine, dont la sortie est prévue le 31 décembre, au motif que la « ligne rouge » avait été franchie, selon le magazine « The Hollywoo..."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2308574/dune-3-premiere-chine-annulee", titre: 'Dune 3 : la première en Chine annulée après une référence au dalaï-lama', extrait: 'Le dirigeant bouddhiste tibétain de 91 ans, en exil en Inde, est considéré comme un séparatiste par Pékin.' },
+          "url": "https://ici.radio-canada.ca/article/info/2308574/dune-3-premiere-chine-annulee",
+          "titre": "Dune 3 : la première en Chine annulée après une référence au dalaï-lama",
+          "extrait": "Le dirigeant bouddhiste tibétain de 91 ans, en exil en Inde, est considéré comme un séparatiste par Pékin."
+        },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment", titre: 'First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment', extrait: 'Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s cos...' }
+          "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+          "titre": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+          "extrait": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s cos..."
+        },
+        {
+          "name": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/analyse-dune-troisieme-partie-religion-politique-et-bruitages-quelques-secrets-du-film_296377",
+          "ajout": "14:00"
+        }
       ]
     },
     {
@@ -226,10 +337,16 @@ window.SCOOP_DAYS['2026-12-20'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/19/cuba-met-en-garde-contre-une-intervention-americaine-promettant-l-enfer-sur-terre-pour-tout-envahisseur_6823448_3210.html", titre: 'Cuba met en garde contre une intervention américaine, promettant « l’enfer sur terre pour tout envahisseur »', extrait: 'Alors que Donald Trump a prédit des événements « spectaculaires » à Cuba dans les deux prochaines années, La Havane dénonce une « guerre multidimensionnelle » menée par Washington, mêlant sanctions, désinformation et menaces militaires.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/19/cuba-met-en-garde-contre-une-intervention-americaine-promettant-l-enfer-sur-terre-pour-tout-envahisseur_6823448_3210.html",
+          "titre": "Cuba met en garde contre une intervention américaine, promettant « l’enfer sur terre pour tout envahisseur »",
+          "extrait": "Alors que Donald Trump a prédit des événements « spectaculaires » à Cuba dans les deux prochaines années, La Havane dénonce une « guerre multidimensionnelle » menée par Washington, mêlant sanctions, désinformation et menaces militaires."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2308619/cuba-riposte-donald-trump-invasion", titre: 'Le président cubain promet « l’enfer sur terre » à tout agresseur', extrait: 'Miguel Diaz-Canel répond aux menaces d\'invasion du président américain, Donald Trump.' }
+          "url": "https://ici.radio-canada.ca/article/info/2308619/cuba-riposte-donald-trump-invasion",
+          "titre": "Le président cubain promet « l’enfer sur terre » à tout agresseur",
+          "extrait": "Miguel Diaz-Canel répond aux menaces d'invasion du président américain, Donald Trump."
+        }
       ]
     },
     {
@@ -272,6 +389,54 @@ window.SCOOP_DAYS['2026-12-20'] = {
           "titre": "Vente de SFR : un pas de plus vers l'acquisition de l'opérateur par ses rivaux Bouygues, Free et Orange",
           "extrait": "Après de longues discussions, Bouygues Telecom, Iliad (Free) et Orange ont signé avec Altice France, maison mère de SFR, en vue de la cession pour 20,35 milliards d'euros de cet opérateur, toujours soumise à l'aval de l'Autorité de la concu..."
         }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Deux jeunes de 17 et 18 ans mis en examen pour un projet d'attentat visant notamment LFI",
+      "sujet": "Un projet terroriste déjoué visant des personnalités politiques et des médias",
+      "text": "Deux jeunes hommes de **17 et 18 ans**, originaires des Yvelines et des Bouches-du-Rhône, ont été **mis en examen le 21 novembre** pour « **association de malfaiteurs terroriste criminelle** », selon *Le Monde*. Le ministre de l'Intérieur **Laurent Nuñez** a confirmé ce dimanche qu'ils ciblaient des **personnalités de La France insoumise** et de tout autre bord politique, ainsi que des **médias proches de l'extrême droite**. Pour l'un d'eux, il y a des références à l'ultradroite, voire au nazisme.",
+      "why": "Le suivi des projets d'attentat déjoués et la qualification d'« association de malfaiteurs terroriste » sont des sujets récurrents de l'actualité judiciaire et de l'ordre public.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html", titre: 'Deux adolescents écroués pour avoir élaboré un projet d’attaque terroriste visant notamment le siège de La France insoumise', extrait: 'Selon les informations du « Monde », les deux suspects ont été mis en examen le 21 novembre pour « association de malfaiteurs terroriste criminelle ». Originaires des Yvelines et des Bouches-du-Rhône, ils sont soupçonnés d’avoir planifié un...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/deux-jeunes-hommes-mis-en-examen-pour-un-projet-d-attentat-dejoue-visant-des-personnalites-de-lfi-et-de-tout-autre-bord-politique-annonce-laurent-nunez-dans-franc-jeu_8337534.html#xtor=RSS-3-[lestitres]", titre: 'Deux jeunes, dont un mineur, mis en examen pour un projet d\'attentat déjoué visant "des personnalités de LFI et de tout autre bord politique", annonce Laurent Nuñez', extrait: '"Pour l\'un d’entre eux, il y a des références à l’ultradroite, voire au nazisme", a précisé le ministre de l\'Intérieur.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/deux-jeunes-hommes-de-17-et-18-ans-mis-en-examen-pour-un-projet-terroriste-ciblant-des-personnalites-politiques-des-medias-siege-lfi-20261220", titre: 'Deux jeunes hommes de 17 et 18 ans mis en examen pour un projet «terroriste» ciblant des personnalités politiques, des médias et le siège de LFI', extrait: 'Selon le ministre de l’Intérieur, Laurent Nuñez, ils ciblaient des «médias proches de l’extrême droite, des personnalités de La France insoumise et de tout autre bord politique».' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/police-justice/deux-jeunes-hommes-mis-en-examen-pour-un-projet-dattentat-qui-visait-notamment-la-france-insoumise-20261220_EVY7G26E3FA3FJN6VFPDK552SE/", titre: 'Deux jeunes hommes mis en examen pour un projet d’attentat qui visait notamment La France insoumise', extrait: 'Le ministre de l’Intérieur Laurent Nuñez, a confirmé ce dimanche 20 décembre sur France Inter que deux suspects avaient été mis en examen le 21 novembre. Selon «le Monde», ils auraient planifié une action violente avec «plusieurs cibles».' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/societe/faits-divers/deux-jeunes-de-17-et-18-ans-mis-en-examen-pour-un-projet-terroriste-le-siege-de-la-france-insoumise-parmi-les-cibles-envisagees-f2b617dc-fc72-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Deux jeunes de 17 et 18 ans mis en examen pour un projet « terroriste », le siège de La France insoumise parmi les cibles envisagées', extrait: 'Deux adolescents de 17 et 18 ans mis en examen pour un projet « terroriste », le siège de La France insoumise serait parmi les cibles envisagées, ont indiqué des sources proches du dossier à l’Agence France-Presse.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Liban : le Hezbollah rassemble ses partisans à Beyrouth contre le désarmement",
+      "sujet": "Le bras de fer entre le Hezbollah et le gouvernement libanais",
+      "text": "À l'appel du **Hezbollah**, des dizaines de milliers de partisans se sont rassemblés ce dimanche 20 décembre dans le centre de **Beyrouth**, près du siège du gouvernement : plus de **75 000** selon *Ouest-France*, plus de **150 000** selon RFI. Le mouvement de contestation a débuté le **1er décembre** contre des autorités qui veulent **désarmer** le groupe pro-iranien, seul groupe non étatique à détenir des armes au Liban. Son chef, **Naim Qassem**, s'est exprimé lors d'une allocution télévisée.",
+      "why": "Le désarmement d'un groupe armé non étatique et le rapport de force entre un mouvement et l'État libanais sont des enjeux majeurs du Proche-Orient, à savoir expliquer simplement.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/20/liban-le-hezbollah-organise-un-grand-rassemblement-populaire-pres-du-siege-du-gouvernement-a-beyrouth_6823734_3210.html", titre: 'Liban : le Hezbollah organise un « grand rassemblement populaire » près du siège du gouvernement à Beyrouth', extrait: 'Le Hezbollah, seul groupe non étatique à détenir des armes au Liban, mène, depuis le 1ᵉʳ décembre, un mouvement de contestation contre les autorités, qui cherchent à désarmer la formation pro-iranienne.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261220-en-direct-au-liban-le-hezbollah-appelle-ses-partisans-%C3%A0-manifester-dans-tout-le-pays", titre: 'EN DIRECT - Au Liban, le chef du Hezbollah s\'en prend au gouvernement et aux États-Unis devant plus de 150000 personnes', extrait: 'Le Hezbollah maintient la pression au Liban, vingt jours après le début d\'un mouvement de contestation contre une décision du gouvernement de déférer devant la Cour de justice une saisie d\'explosifs destinés au mouvement pro-iranien. Ce dim...' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/monde/liban/liban-plus-de-75-000-manifestants-protestent-contre-le-desarmement-du-hezbollah-dans-le-centre-de-beyrouth-eb84aefa-fc69-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Liban : plus de 75 000 manifestants protestent contre le désarmement du Hezbollah dans le centre de Beyrouth', extrait: 'Plus de 75 000 manifestants se sont massés ce dimanche 20 décembre à l’appel du Hezbollah pro-iranien dans le centre de Beyrouth, au Liban, aux abords du siège du gouvernement, pour protester contre les autorités libanaises déterminées à dé...' },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss", titre: 'Hezbollah rallies near government HQ as Lebanon power struggle intensifies', extrait: 'Supporters gather in Riad al-Solh Square before a televised address by Hezbollah Secretary-General Naim Qassem.' },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html", titre: 'Hezbollah Supporters Protest Lebanese Government in Beirut', extrait: 'The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia’s supporters.' }
       ]
     }
   ],
@@ -954,10 +1119,133 @@ window.SCOOP_DAYS['2026-12-20'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Pour quelle qualification les deux jeunes ont-ils été mis en examen ?",
+          "c": [
+            "Association de malfaiteurs terroriste criminelle",
+            "Apologie du terrorisme",
+            "Détention d'armes de guerre",
+            "Provocation à la haine"
+          ],
+          "a": 0,
+          "x": "Ils ont été mis en examen le 21 novembre pour « association de malfaiteurs terroriste criminelle », selon Le Monde.",
+          "qv": [
+            "Quel chef de mise en examen vise les deux suspects du projet d'attentat ?",
+            "Pour quoi les deux jeunes hommes sont-ils poursuivis ?",
+            "Quelle qualification juridique est retenue contre les deux suspects ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel ministre a confirmé la mise en examen des deux jeunes ?",
+          "c": [
+            "Laurent Nuñez",
+            "Jean-Noël Barrot",
+            "Gadi Eisenkot",
+            "Patrick Drahi"
+          ],
+          "a": 0,
+          "x": "Le ministre de l'Intérieur Laurent Nuñez a détaillé les cibles envisagées.",
+          "qv": [
+            "Qui est le ministre de l'Intérieur qui a annoncé l'affaire ?",
+            "Quel membre du gouvernement a parlé du projet d'attentat déjoué ?",
+            "Quel ministre a précisé les cibles du projet terroriste ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Les deux suspects du projet d'attentat ont 17 et 18 ans.",
+          "a": true,
+          "x": "Les deux jeunes hommes ont 17 et 18 ans, selon Le Figaro et Ouest-France.",
+          "vv": [
+            {
+              "q": "Le projet terroriste déjoué est attribué à deux jeunes de 17 et 18 ans.",
+              "a": true,
+              "x": "Deux jeunes hommes de 17 et 18 ans ont été mis en examen."
+            },
+            {
+              "q": "Les deux suspects sont des adultes de plus de 30 ans.",
+              "a": false,
+              "x": "Ils ont 17 et 18 ans."
+            },
+            {
+              "q": "Le projet visait notamment le siège de La France insoumise.",
+              "a": true,
+              "x": "Le siège de LFI figure parmi les cibles envisagées."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Depuis quel jour de décembre dure le mouvement de contestation du Hezbollah au Liban ?",
+          "a": [
+            "1er",
+            "1",
+            "premier",
+            "1er décembre"
+          ],
+          "x": "Le mouvement de contestation a débuté le 1er décembre.",
+          "qv": [
+            "Quel jour de décembre a débuté la contestation menée par le Hezbollah ?",
+            "À quelle date de décembre le mouvement du Hezbollah contre les autorités a-t-il commencé ?",
+            "Depuis quelle date de décembre le Hezbollah proteste-t-il ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Que contestent les partisans du Hezbollah rassemblés à Beyrouth ?",
+          "c": [
+            "Le projet de désarmement du groupe",
+            "Une hausse des prix du carburant",
+            "La réforme des retraites",
+            "L'élection présidentielle"
+          ],
+          "a": 0,
+          "x": "Les autorités libanaises veulent désarmer le Hezbollah, seul groupe non étatique à détenir des armes au Liban.",
+          "qv": [
+            "Contre quoi manifestent les partisans du Hezbollah à Beyrouth ?",
+            "Quelle décision des autorités libanaises est visée par le rassemblement ?",
+            "Quel est l'enjeu du rassemblement du 20 décembre à Beyrouth ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nÀ l'appel du Hezbollah, des dizaines de milliers de partisans se sont rassemblés le dimanche 20 décembre dans le centre de Beyrouth, près du siège du gouvernement, pour protester contre le projet de désarmement du groupe pro-iranien.\n\nÉcris un **titre** de 80 signes maximum.",
+          "max": 80,
+          "model": "Liban : le Hezbollah mobilise ses partisans à Beyrouth contre son désarmement",
+          "crit": [
+            "Il tient en 80 signes",
+            "Il donne l'information principale",
+            "Il est précis et sans jugement",
+            "Il ne contient pas de faute"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
-    { "at": "11:00", "stories": [9, 10] }
+    {
+      "at": "11:00",
+      "stories": [
+        9,
+        10
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        11,
+        12
+      ]
+    }
   ],
   "shorts": []
 };
