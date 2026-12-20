@@ -237,6 +237,10 @@ window.SCOOP_AGENDA = {
             "url": "https://www.lyonmag.com/article/155357/rue-grenette-a-lyon-gregory-doucet-oppose-un-arrete-au-retour-des-voitures"
           },
           {
+            "name": "Lyon Mag (fil du 19 décembre : recours rejetés)",
+            "url": "https://www.lyonmag.com/tags/31799/19-decembre"
+          },
+          {
             "name": "Ville de Lyon",
             "url": "https://www.lyon.fr/node/952775"
           }
