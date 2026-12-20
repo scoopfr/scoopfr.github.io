@@ -438,6 +438,52 @@ window.SCOOP_DAYS['2026-12-20'] = {
           "name": "The New York Times",
           "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html", titre: 'Hezbollah Supporters Protest Lebanese Government in Beirut', extrait: 'The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia’s supporters.' }
       ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Présidentielle : la décision sur les dates du scrutin « sera prise dans les jours qui viennent »",
+      "sujet": "Le calendrier de l'élection présidentielle de 2027",
+      "text": "Le ministre de l'Intérieur **Laurent Nuñez** a assuré ce dimanche que la décision sur les **dates de l'élection présidentielle** « sera prise dans les jours qui viennent ». Selon *franceinfo*, « il y a une majorité » de partis qui souhaitent **avancer le scrutin d'une semaine**, le premier tour étant aujourd'hui fixé au **18 avril** et le second au **2 mai**. Le ministre avait reçu mardi les formations politiques pour en discuter.",
+      "why": "Le calendrier d'une élection et le rôle du ministère de l'Intérieur, qui l'organise, sont des bases du suivi de l'actualité politique.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/elections/la-decision-de-changer-les-dates-de-la-presidentielle-sera-prise-dans-les-jours-qui-viennent-selon-laurent-nunez_8337624.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/politique/4271154-20261220-direct-presidentielle-2027-bayrou-accuse-lisnard-vouloir-donner-pouvoir-argent?at_medium=display&at_campaign=149"
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Ukraine : nouvelle attaque revendiquée contre le pont de Crimée",
+      "sujet": "La guerre en Ukraine et ses infrastructures stratégiques",
+      "text": "L'armée ukrainienne a revendiqué ce dimanche une nouvelle **attaque massive** contre le **pont de Crimée**, qui relie la Russie à la péninsule annexée. Les autorités russes de la région affirment que l'ouvrage a été visé par des **missiles et des drones**. Selon *Euronews*, le pont avait déjà été attaqué vendredi, ce qui avait provoqué l'**arrêt des trains**, et des images satellites montrent des travaux de réparation.",
+      "why": "Le pont de Crimée est une cible stratégique et symbolique de la guerre en Ukraine : savoir le situer et dire qui l'attaque est un classique des questions d'actualité.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261220-l-ukraine-revendique-une-nouvelle-attaque-massive-sur-le-pont-de-crim%C3%A9e"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261220-ukraine-le-pont-de-crim%C3%A9e-vis%C3%A9-par-de-nouvelles-frappes-l-arm%C3%A9e-ukrainienne-revendique-l-attaque"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/20/nouvelle-attaque-ukrainienne-contre-le-pont-de-crimee"
+        },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2308673/ukraine-attaque-pont-crimee"
+        }
+      ]
     }
   ],
   "memo": [
@@ -445,7 +491,9 @@ window.SCOOP_DAYS['2026-12-20'] = {
     "Mobilisation du 19 décembre : **73 000 manifestants** (ministère), **662 interpellations**, 70 000 policiers et gendarmes.",
     "Israël : **29 policiers blessés** à Tel-Aviv lors de la manifestation pro-Nétanyahou contre le gouvernement Eisenkot.",
     "CNews : **650 000 €** d'amende de l'Arcom, recours devant le **Conseil d'État**.",
-    "Macron : près de **975 000 €** de revenus déclarés, avis de la **HATVP** attendu d'ici janvier 2027."
+    "Macron : près de **975 000 €** de revenus déclarés, avis de la **HATVP** attendu d'ici janvier 2027.",
+    "Présidentielle : la décision sur les **dates du scrutin** (1er tour le **18 avril**, 2nd le **2 mai**) « sera prise dans les jours qui viennent », dit Laurent Nuñez.",
+    "Ukraine : nouvelle **attaque massive** revendiquée contre le **pont de Crimée**, déjà visé vendredi."
   ],
   "lessons": [
     {
@@ -1229,6 +1277,98 @@ window.SCOOP_DAYS['2026-12-20'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel ministre a annoncé que la décision sur les dates de la présidentielle serait prise « dans les jours qui viennent » ?",
+          "c": [
+            "Laurent Nuñez",
+            "Jean-Noël Barrot",
+            "Sébastien Lecornu",
+            "Gérald Darmanin"
+          ],
+          "a": 0,
+          "x": "Le ministre de l'Intérieur Laurent Nuñez l'a affirmé dimanche 20 décembre.",
+          "qv": [
+            "Quel membre du gouvernement a évoqué une décision prochaine sur le calendrier de la présidentielle ?",
+            "Qui a reçu les partis politiques mardi pour parler des dates de l'élection ?",
+            "Quel ministre s'est exprimé dimanche sur les dates du scrutin présidentiel ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Une majorité de partis souhaitent avancer d'une semaine les dates de la présidentielle.",
+          "a": true,
+          "x": "Selon franceinfo, « il y a une majorité » de partis favorables à cette avance d'une semaine.",
+          "vv": [
+            {
+              "q": "Selon franceinfo, une majorité de partis veulent avancer le scrutin d'une semaine.",
+              "a": true,
+              "x": "Laurent Nuñez a évoqué « une majorité » de partis dans ce sens."
+            },
+            {
+              "q": "Aucun parti ne souhaite modifier les dates de la présidentielle.",
+              "a": false,
+              "x": "Une majorité de partis souhaitent avancer le scrutin d'une semaine."
+            },
+            {
+              "q": "Les dates du scrutin ont déjà été modifiées de façon définitive.",
+              "a": false,
+              "x": "La décision « sera prise dans les jours qui viennent »."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel jour d'avril est actuellement fixé pour le premier tour de la présidentielle ?",
+          "a": [
+            "18",
+            "18 avril",
+            "le 18"
+          ],
+          "x": "Le premier tour est fixé au 18 avril et le second au 2 mai.",
+          "qv": [
+            "Quelle est la date actuelle du premier tour de la présidentielle, en avril ?",
+            "À quel jour d'avril le premier tour est-il aujourd'hui prévu ?",
+            "Quel jour d'avril a été retenu pour le premier tour ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel ouvrage l'armée ukrainienne a-t-elle de nouveau attaqué dimanche ?",
+          "c": [
+            "Le pont de Crimée",
+            "Le barrage de Kakhovka",
+            "Le port d'Odessa",
+            "Le gazoduc Nord Stream"
+          ],
+          "a": 0,
+          "x": "L'Ukraine a revendiqué une nouvelle attaque massive contre le pont de Crimée, qui relie la Russie à la péninsule annexée.",
+          "qv": [
+            "Quel pont a été ciblé par une attaque revendiquée par l'Ukraine ce dimanche ?",
+            "Quel ouvrage reliant la Russie à la Crimée a de nouveau été visé ?",
+            "Quelle infrastructure a subi une nouvelle attaque ukrainienne le 20 décembre ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nL'armée ukrainienne a revendiqué dimanche 20 décembre une nouvelle attaque massive contre le pont de Crimée, qui relie la Russie à la péninsule annexée. Le pont avait déjà été visé vendredi, ce qui avait provoqué l'arrêt des trains.\n\nÉcris un **titre** de 80 signes maximum.",
+          "max": 80,
+          "model": "Ukraine : nouvelle attaque revendiquée contre le pont de Crimée",
+          "crit": [
+            "Il tient en 80 signes",
+            "Il donne l'information principale",
+            "Il est précis et sans jugement",
+            "Il ne contient pas de faute"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1244,6 +1384,14 @@ window.SCOOP_DAYS['2026-12-20'] = {
       "stories": [
         11,
         12
+      ]
+    }
+,
+    {
+      "at": "18:00",
+      "stories": [
+        13,
+        14
       ]
     }
   ],
