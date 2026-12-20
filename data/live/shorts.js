@@ -1,5 +1,5 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-20T15:56:53.155Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-20T19:50:38.505Z' }, /*DATA*/{
  "date": "2026-12-20",
  "videos": [
   {
@@ -51,10 +51,154 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-20T15:56:53.155Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "wdWgjv5Sc1U",
-   "source": "Le Parisien",
-   "title": "Ivry-sur-Seine : un chauffeur de bus emboutit une dizaine de voitures",
-   "published": "2026-12-20T15:25:26+00:00",
+   "id": "N4A_Ukm8SaI",
+   "source": "euronews",
+   "title": "Nouvelle attaque ukrainienne contre le pont de Crimée",
+   "published": "2026-12-20T14:54:41+00:00",
+   "story": 14,
+   "curated": false
+  },
+  {
+   "id": "Q7b8_HxAyoM",
+   "source": "Brut",
+   "title": "Trois conseils d’un pro pour progresser aux fléchettes.",
+   "published": "2026-12-20T19:30:52+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Xvsy_0wY8Y8",
+   "source": "RFI",
+   "title": "1936, le Front populaire : l'union de la gauche au détriment des luttes indépendantistes",
+   "published": "2026-12-20T19:00:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "CEXEKDU3JyU",
+   "source": "France Inter",
+   "title": "Et je remets l'album de George Michael : \"Listen without prejudice\"",
+   "published": "2026-12-20T19:00:24+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "8B1F7DaY22Q",
+   "source": "TV5MONDE Info",
+   "title": "Québec : la fin des contrôles routiers au faciès grâce au combat d'un Canadien d'origine congolaise",
+   "published": "2026-12-20T19:00:06+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "mS488f5lLbA",
+   "source": "TF1 INFO",
+   "title": "Jusqu'à 60 cm de neige dans les Pyrénées !",
+   "published": "2026-12-20T18:30:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Kqe0MvnpaWI",
+   "source": "franceinfo",
+   "title": "Un élan de solidarité sauve un bar-tabac du Nord",
+   "published": "2026-12-20T18:01:19+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "8XCrSOk8HoA",
+   "source": "Le Monde",
+   "title": "10 ans avec Macron : Comment Macron a-t-il gouverné ?",
+   "published": "2026-12-20T18:00:51+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "k9prFJfJXxs",
+   "source": "Libération",
+   "title": "Les trois piliers de la méthode Mélenchon - Partie 2",
+   "published": "2026-12-20T18:00:03+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "q_2YRhfiIFU",
+   "source": "TF1 INFO",
+   "title": "Après 170 ans d'existence, le BHV s'achemine vers une liquidation judiciaire",
+   "published": "2026-12-20T17:39:09+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "uRTZh1FOQx4",
+   "source": "euronews",
+   "title": "RDC : le chef de l'OMS appelle à une trêve humanitaire pour enrayer l'épidémie d'Ebola",
+   "published": "2026-12-20T17:32:01+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "wbxZOkBv4yA",
+   "source": "RFI",
+   "title": "Afrique du Sud : Playtopia, les jeux vidéo sont-ils une forme d'art ?",
+   "published": "2026-12-20T17:00:20+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ruyt3EkQJUk",
+   "source": "France Inter",
+   "title": "Le désengagement américain, \"une émancipation\" pour l'Europe ?",
+   "published": "2026-12-20T17:00:03+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "qfd6X08bBRo",
+   "source": "Le Monde",
+   "title": "Le vice-président américain hué par des trumpistes",
+   "published": "2026-12-20T16:46:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "BXYJL0XPXHo",
+   "source": "France Inter",
+   "title": "Repas de famille et politique : \"Écouter l’autre, ce n’est pas être mou, bien au contraire\"",
+   "published": "2026-12-20T16:45:20+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "T9teA14mjH4",
+   "source": "AFP",
+   "title": "Leurs métiers menacés par l'IA ?",
+   "published": "2026-12-20T16:30:44+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "CeAeFkBfRa8",
+   "source": "France Inter",
+   "title": "Les propos \"inappropriés\" du policier dont le tir de LBD a fait perdre un oeil à Maël",
+   "published": "2026-12-20T16:30:26+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "FEZCf0IvTi4",
+   "source": "TF1 INFO",
+   "title": "Ivry-sur-Seine : Un chauffeur de bus perd le contrôle et percute 10 voitures",
+   "published": "2026-12-20T16:29:00+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "SKp9Q2yQ0YQ",
+   "source": "franceinfo",
+   "title": "Ce couple allemand installe 650 sapins de Noël dans sa propre maison",
+   "published": "2026-12-20T16:00:12+00:00",
    "story": null,
    "curated": false
   },
@@ -87,14 +231,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-20T15:56:53.155Z' }, /*DAT
    "source": "RFI",
    "title": "Viol : une arme de guerre pour détruire une nation",
    "published": "2026-12-20T15:00:07+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "N4A_Ukm8SaI",
-   "source": "euronews",
-   "title": "Nouvelle attaque ukrainienne contre le pont de Crimée",
-   "published": "2026-12-20T14:54:41+00:00",
    "story": null,
    "curated": false
   },
@@ -183,142 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-20T15:56:53.155Z' }, /*DAT
    "source": "AFP",
    "title": "Royaume-Uni : le survivalisme conforté",
    "published": "2026-12-20T09:06:05+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "izZ1R_MzFt8",
-   "source": "TV5MONDE Info",
-   "title": "Ghana : le \"Ghana Must Go\", l'histoire d'un sac devenu mythique et symbole de résilience",
-   "published": "2026-12-20T06:00:15+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "gqDftYVsKqs",
-   "source": "France Culture",
-   "title": "Tout comprendre sur les neutrinos avec le prix Nobel de physique 2026",
-   "published": "2026-12-20T06:00:07+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "6sinXjUGaK0",
-   "source": "franceinfo",
-   "title": "La koutia, un dessert typique des fêtes de Noël en Ukraine",
-   "published": "2026-12-20T05:01:34+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "xj83abyZmlY",
-   "source": "TF1 INFO",
-   "title": "Luka, jeune Français de 21 ans, a disparu en Allemagne, une enquête ouverte",
-   "published": "2026-12-19T22:30:31+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "VmyeZg7ryEo",
-   "source": "France Inter",
-   "title": "Comment Paul Bocuse a-t-il transformé l'image des cuisiniers ?",
-   "published": "2026-12-19T21:30:34+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "eaVUVJ8Sbv8",
-   "source": "TF1 INFO",
-   "title": "Mobilisations du 19 décembre : le 20H fait le point sur les manifestations",
-   "published": "2026-12-19T21:22:04+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "S6juoHHDp7g",
-   "source": "franceinfo",
-   "title": "La judokate Romane Dicko contrainte de passer un test de féminité",
-   "published": "2026-12-19T21:01:08+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "R3mYM3IMuLo",
-   "source": "France Inter",
-   "title": "Gérard Larcher réagit à la déchéance de nationalité pour les délinquants binationaux",
-   "published": "2026-12-19T21:00:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "MnZY1eqdltA",
-   "source": "France Inter",
-   "title": "Étienne de Crécy est sur la B.O de GTA VI",
-   "published": "2026-12-19T20:30:20+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "hpdkPkEd0uo",
-   "source": "TF1 INFO",
-   "title": "Route nationale 2027 :Anne-Claire Coudray conduit-elle vraiment la voiture ?",
-   "published": "2026-12-19T20:04:42+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "YLoQZuYBHho",
-   "source": "franceinfo",
-   "title": "ROMANS-PHOTOS : le vintage revient en force",
-   "published": "2026-12-19T20:01:00+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "oZERSY2tjXQ",
-   "source": "France Inter",
-   "title": "Camelia Jordana Carmen, loiseau rebelle féminicide",
-   "published": "2026-12-19T20:00:33+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "GrIybOVOLdY",
-   "source": "euronews",
-   "title": "Manifestations en France : entre 73 000 et 100 000 personnes mobilisées ce samedi",
-   "published": "2026-12-19T19:32:47+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "vUuGCCR8ELQ",
-   "source": "France Inter",
-   "title": "Tamara Klink : \"n'achetez plus mon livre\"",
-   "published": "2026-12-19T19:30:04+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "cQZkoQYd-IE",
-   "source": "franceinfo",
-   "title": "L'aventurier Sylvain Tesson raconta sa passion pour les stacks",
-   "published": "2026-12-19T19:01:31+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "SaypVh7sclo",
-   "source": "TF1 INFO",
-   "title": "Exploit médical à Madrid après une double greffe sur un bébé de six mois",
-   "published": "2026-12-19T18:57:51+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "GHk5899HdIU",
-   "source": "AFP",
-   "title": "19 décembre : mobilisation en baisse et tensions",
-   "published": "2026-12-19T18:39:10+00:00",
    "story": null,
    "curated": false
   }
