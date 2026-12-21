@@ -168,6 +168,10 @@ window.SCOOP_DAYS['2026-12-21'] = {
         {
           "name": "Euronews",
           "url": "https://fr.euronews.com/2026/12/20/france-deux-jeunes-hommes-de-17-et-18-ans-mis-en-examen-pour-un-projet-dattentat", titre: 'France : deux jeunes hommes de 17 et 18 ans mis en examen pour un projet d\'attentat', extrait: 'L’information révélée dans la presse est confirmée par le ministre de l’Intérieur Laurent Nuñez. Selon lui, les suspects semblent adhérer à des théories proches de l\'ultradroite et de l\'État islamique.' }
+,
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/france/211226/deux-jeunes-hommes-ecroues-pour-un-projet-terroriste-le-siege-de-lfi-parmi-les-cibles-envisagees", ajout: '11:00', titre: 'Deux jeunes hommes écroués pour un projet «terroriste», le siège de LFI parmi les cibles envisagées', extrait: '' }
       ]
     },
     {
@@ -269,6 +273,51 @@ window.SCOOP_DAYS['2026-12-21'] = {
         {
           "name": "20 Minutes",
           "url": "https://www.20minutes.fr/sport/handball/4271189-20261220-euro-hand-elles-monstrueuses-comment-gardiennes-laura-glauser-hatadou-sako-degoute-allemagne?at_medium=display&at_campaign=149", titre: 'Euro de hand : « Elles sont monstrueuses »… Comment les gardiennes Laura Glauser et Hatadou Sako ont dégoûté l’Allemagne', extrait: 'Les Françaises ont été sacrées championnes d’Europe ce dimanche en battant l’Allemagne (28-18)' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Gaza : Jean-Noël Barrot entre « symboliquement » dans l'enclave, une première pour un ministre français",
+      "sujet": "Une visite inédite d'un chef de la diplomatie française à Gaza",
+      "text": "Le ministre français des Affaires étrangères **Jean-Noël Barrot** est brièvement entré lundi 21 décembre dans la **bande de Gaza** pour accompagner l'acheminement d'aide humanitaire, une **première** pour un chef de la diplomatie française depuis le début de la guerre. Il a qualifié d'« **insupportable** » la poursuite des bombardements israéliens et dénoncé les « entraves à l'aide humanitaire ». En visite en Israël depuis le **19 décembre** pour relancer des relations fortement détériorées, il s'est entretenu avec son homologue israélien.",
+      "why": "Une première se vérifie dans plusieurs sources : ici, Le Monde, franceinfo, RFI et France 24 la qualifient de la même façon. Le mot « symboliquement » rappelle que la visite est brève et à portée surtout diplomatique.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/21/gaza-jean-noel-barrot-entre-symboliquement-dans-l-enclave-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_6824054_6325529.html", titre: 'Jean-Noël Barrot entre « symboliquement » dans la bande de Gaza, une première pour un ministre des affaires étrangères depuis le début de la guerre', extrait: 'Le chef de la diplomatie française a qualifié d’« insupportable » la poursuite des bombardements israéliens dans l’enclave palestinienne et dénoncé la persistance « des entraves à l’aide humanitaire ».' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-est-brievement-entre-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_8338296.html#xtor=RSS-3-[lestitres]", titre: 'Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre', extrait: 'Le chef de la diplomatie française a annoncé l\'entrée d\'aide humanitaire dans l\'enclave palestinienne dévastée par la guerre.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261221-territoires-palestiniens-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-%C3%A0-gaza-une-premi%C3%A8re-depuis-le-d%C3%A9but-de-la-guerre", titre: 'Territoires palestiniens: Jean-Noël Barrot entre brièvement à Gaza, une première depuis le début de la guerre', extrait: 'En visite en Israël depuis le samedi 19 décembre pour relancer des relations fortement détériorées, le ministre français des Affaires étrangères est entré « symboliquement » dans l’enclave palestinienne.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/moyen-orient/20261221-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-dans-gaza-pour-acheminer-aide-humanitaire", titre: 'Jean-Noël Barrot entre brièvement dans Gaza pour y acheminer de l\'aide humanitaire', extrait: 'Le ministre français des Affaires étrangères est brièvement entré lundi dans la bande de Gaza pour accompagner l\'acheminement de l\'aide humanitaire.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/moyen-orient/jean-noel-barrot-entre-symboliquement-dans-la-bande-de-gaza-20261221_LXZLNHVU5JC4RIXEMXCVYGUKLA/", titre: 'Jean-Noël Barrot entre «symboliquement» dans la bande de Gaza', extrait: 'Le ministre des Affaires étrangères a pour la première fois depuis le début de la guerre fait une incursion dans l’enclave palestinienne ce lundi 21 décembre.' }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Explosion du port de Beyrouth : quatre hauts gradés dont l'ancien chef de l'armée arrêtés",
+      "sujet": "Un rebond judiciaire dans l'enquête sur l'explosion de 2020 au Liban",
+      "text": "Le juge **Tarek Bitar** a ordonné lundi 21 décembre l'arrestation de **quatre anciens hauts responsables militaires** libanais dans l'enquête sur l'explosion du port de Beyrouth d'**août 2020**, dont l'ancien commandant en chef de l'armée **Jean Kahwaji**. Selon une source judiciaire citée par l'AFP, l'ancien chef des services de renseignement et deux anciens généraux sont aussi arrêtés. Le magistrat avait délivré le **14 décembre** des citations à comparaître à **30 personnes** ; son enquête a été entravée pendant des années par des pressions politiques.",
+      "why": "Une arrestation n'est pas une condamnation : les personnes arrêtées restent présumées innocentes. Ce dossier est devenu un symbole de l'impunité au Liban, et ce rebond relance une enquête bloquée depuis des années.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/21/explosion-dans-le-port-de-beyrouth-quatre-hauts-grades-arretes-l-enquete-relancee-apres-des-annees-de-blocage_6824057_3210.html", titre: 'Explosion dans le port de Beyrouth : quatre hauts gradés arrêtés ; l’enquête relancée après des années de blocage', extrait: 'Le magistrat Tarek Bitar, dont l’enquête a été entravée pendant des années par des pressions politiques, avait délivré, le 14 décembre, des citations à comparaître à 30 personnes.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261221-explosion-du-port-de-beyrouth-l-ancien-commandant-en-chef-de-l-arm%C3%A9e-arr%C3%AAt%C3%A9", titre: 'Explosion du port de Beyrouth: l\'ancien commandant en chef de l\'armée arrêté', extrait: 'Quatre hauts gradés libanais, y compris l\'ancien commandant en chef de l\'armée libanaise, ont été arrêtés lundi 21 décembre dans le cadre de l\'enquête sur l\'explosion du port de Beyrouth en août 2020.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/explosion-au-port-de-beyrouth-l-ancien-chef-de-l-armee-libanaise-arrete-20261221", titre: 'Explosion au port de Beyrouth en 2020 : l\'ancien chef de l\'armée libanaise arrêté', extrait: 'Le chef des services de renseignement de l’époque et deux anciens généraux ont également été arrêtés, a indiqué une source judiciaire à l’AFP.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/moyen-orient/explosion-du-port-de-beyrouth-en-2020-quatre-haut-grades-de-larmee-arretes-au-liban-20261221_KVNQAQ65IFBSNDEWORJSW3IRHU/", titre: 'Explosion du port de Beyrouth en 2020 : quatre haut-gradés de l’armée arrêtés au Liban', extrait: 'Le juge Tarek Bitar, en charge du dossier devenu un symbole de l’impunité dans le pays, a ordonné ce lundi 21 décembre l’arrestation de quatre anciens responsables militaires.' }
       ]
     }
   ],
@@ -822,7 +871,137 @@ window.SCOOP_DAYS['2026-12-21'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Qu'a de particulier la visite de Jean-Noël Barrot à Gaza le 21 décembre ?",
+          "c": [
+            "C'est la première d'un ministre français des Affaires étrangères depuis le début de la guerre",
+            "C'est sa troisième visite dans l'enclave cette année",
+            "Elle a duré plusieurs jours",
+            "Elle a eu lieu sans aucune aide humanitaire"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo, RFI et France 24 parlent d'une première pour un chef de la diplomatie française depuis le début de la guerre.",
+          "qv": [
+            "Pourquoi la visite de Jean-Noël Barrot à Gaza est-elle inédite ?",
+            "Qu'a d'historique l'entrée du ministre français dans l'enclave palestinienne ?",
+            "Que souligne-t-on à propos du déplacement de Barrot à Gaza ?",
+            "Quel caractère inédit présente la visite du ministre français à Gaza ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel adverbe, entre guillemets, qualifie l'entrée de Jean-Noël Barrot dans l'enclave palestinienne selon Le Monde, RFI et Libération ?",
+          "a": [
+            "symboliquement",
+            "symboliquement."
+          ],
+          "x": "Le ministre est entré « symboliquement » dans la bande de Gaza.",
+          "qv": [
+            "Complétez : Jean-Noël Barrot est entré « ... » dans la bande de Gaza.",
+            "Quel mot entre guillemets décrit l'entrée du ministre français à Gaza ?",
+            "Comment RFI qualifie-t-elle l'entrée de Barrot dans l'enclave ?",
+            "Quel adverbe revient dans les titres du Monde et de Libération sur la visite de Barrot ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel magistrat a ordonné l'arrestation de quatre anciens responsables militaires dans l'enquête sur l'explosion du port de Beyrouth ?",
+          "c": [
+            "Tarek Bitar",
+            "Jean Kahwaji",
+            "Yaïr Lapid",
+            "Laurent Nuñez"
+          ],
+          "a": 0,
+          "x": "Libération et Le Monde citent le juge Tarek Bitar, dont l'enquête a été entravée pendant des années.",
+          "qv": [
+            "Quel juge mène l'enquête sur l'explosion du port de Beyrouth ?",
+            "Qui a ordonné les arrestations du 21 décembre dans l'affaire du port de Beyrouth ?",
+            "Quel magistrat libanais avait cité 30 personnes à comparaître le 14 décembre ?",
+            "Comment s'appelle le juge d'instruction du dossier de l'explosion de 2020 à Beyrouth ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "L'ancien commandant en chef de l'armée libanaise Jean Kahwaji fait partie des personnes arrêtées.",
+          "a": true,
+          "x": "RFI et Libération le citent parmi les quatre hauts gradés arrêtés.",
+          "vv": [
+            {
+              "q": "Jean Kahwaji, ancien chef de l'armée libanaise, a été arrêté lundi 21 décembre.",
+              "a": true,
+              "x": "Il fait partie des quatre responsables arrêtés."
+            },
+            {
+              "q": "Seuls des civils ont été arrêtés dans l'enquête sur le port de Beyrouth.",
+              "a": false,
+              "x": "Ce sont quatre hauts gradés militaires."
+            },
+            {
+              "q": "L'explosion du port de Beyrouth date d'août 2020.",
+              "a": true,
+              "x": "Les articles la datent d'août 2020."
+            },
+            {
+              "q": "Le juge avait cité 3 personnes à comparaître le 14 décembre.",
+              "a": false,
+              "x": "Le Monde parle de 30 personnes."
+            }
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Jean-Noël Barrot est en visite en Israël depuis le 19 décembre.",
+          "a": true,
+          "x": "RFI précise que la visite a commencé le samedi 19 décembre pour relancer des relations détériorées.",
+          "vv": [
+            {
+              "q": "Le ministre français est en Israël depuis le samedi 19 décembre.",
+              "a": true,
+              "x": "C'est ce que précise RFI."
+            },
+            {
+              "q": "Barrot est arrivé en Israël le 21 décembre seulement.",
+              "a": false,
+              "x": "Il est en visite depuis le 19."
+            },
+            {
+              "q": "Barrot a qualifié d'« insupportable » la poursuite des bombardements israéliens.",
+              "a": true,
+              "x": "Le Monde rapporte ce mot."
+            },
+            {
+              "q": "Barrot s'est félicité des bombardements israéliens.",
+              "a": false,
+              "x": "Il les a jugés « insupportables »."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe ministre français des Affaires étrangères, Jean-Noël Barrot, est brièvement entré lundi 21 décembre dans la bande de Gaza pour accompagner l'acheminement d'aide humanitaire, une première pour un chef de la diplomatie française depuis le début de la guerre.\n\nÉcrivez un **titre** de 90 signes maximum.",
+          "max": 90,
+          "model": "Barrot entre brièvement à Gaza, une première pour un ministre français",
+          "crit": [
+            "90 signes maximum",
+            "Le sujet (Barrot) et le fait (entrée à Gaza)",
+            "Un verbe d'action",
+            "Le caractère inédit"
+          ]
+        }
+      ]
     }
   ],
-  "shorts": []
+  "shorts": [],
+  "updates": [
+    { "at": "11:00", "stories": [10, 11] }
+  ]
 };
