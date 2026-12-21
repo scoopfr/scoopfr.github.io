@@ -66,27 +66,42 @@ window.SCOOP_DAYS['2026-12-21'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/21/en-direct-guerre-en-ukraine-en-crimee-la-circulation-toujours-suspendue-sur-le-pont-de-kertch-vise-par-des-bombardements-ukrainiens_6823647_3210.html", titre: 'EN DIRECT, guerre en Ukraine : en Crimée, la circulation toujours suspendue sur le pont de Kertch, visé par des bombardements ukrainiens', extrait: 'Seuls les trains circulaient encore depuis les précédentes attaques de novembre contre ce pont inauguré en 2018 par le président russe, Vladimir Poutine, et que l’armée ukrainienne veut voir finir « au fond de la mer Noire ».' },
+          "url": "https://www.lemonde.fr/international/live/2026/12/21/en-direct-guerre-en-ukraine-en-crimee-la-circulation-toujours-suspendue-sur-le-pont-de-kertch-vise-par-des-bombardements-ukrainiens_6823647_3210.html",
+          "titre": "EN DIRECT, guerre en Ukraine : en Crimée, la circulation toujours suspendue sur le pont de Kertch, visé par des bombardements ukrainiens",
+          "extrait": "Seuls les trains circulaient encore depuis les précédentes attaques de novembre contre ce pont inauguré en 2018 par le président russe, Vladimir Poutine, et que l’armée ukrainienne veut voir finir « au fond de la mer Noire »."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261220-ukraine-le-pont-de-crim%C3%A9e-vis%C3%A9-par-de-nouvelles-frappes-l-arm%C3%A9e-ukrainienne-revendique-l-attaque", titre: 'Ukraine: le pont de Crimée visé par de nouvelles frappes, l\'armée ukrainienne revendique l\'attaque', extrait: 'Le pont qui relie la Russie à la Crimée annexée a de nouveau été ciblé par des missiles et des drones ce dimanche 20 décembre 2026, affirment les autorités russes de la région. L\'armée ukrainienne a revendiqué l\'attaque. Le pont avait déjà ...' },
+          "url": "https://www.rfi.fr/fr/europe/20261220-ukraine-le-pont-de-crim%C3%A9e-vis%C3%A9-par-de-nouvelles-frappes-l-arm%C3%A9e-ukrainienne-revendique-l-attaque",
+          "titre": "Ukraine: le pont de Crimée visé par de nouvelles frappes, l'armée ukrainienne revendique l'attaque",
+          "extrait": "Le pont qui relie la Russie à la Crimée annexée a de nouveau été ciblé par des missiles et des drones ce dimanche 20 décembre 2026, affirment les autorités russes de la région. L'armée ukrainienne a revendiqué l'attaque. Le pont avait déjà ..."
+        },
         {
           "name": "AFP (via Le Figaro)",
           "url": "https://www.lefigaro.fr/international/le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-avant-la-treve-de-noel-20261221"
         },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/monde/ukraine/4271181-20261220-guerre-ukraine-pont-crimee-nouveau-attaque-maire-sloviansk-appelle-evacuer?at_medium=display&at_campaign=149", titre: 'Guerre en Ukraine : Le pont de Crimée à nouveau attaqué, le maire de Sloviansk appelle à évacuer…', extrait: '« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce dimanche, l’Ukraine a de nouveau attaqué le pont qui sépare la Russie de la Crimée, paralysant le trafic' },
+          "url": "https://www.20minutes.fr/monde/ukraine/4271181-20261220-guerre-ukraine-pont-crimee-nouveau-attaque-maire-sloviansk-appelle-evacuer?at_medium=display&at_campaign=149",
+          "titre": "Guerre en Ukraine : Le pont de Crimée à nouveau attaqué, le maire de Sloviansk appelle à évacuer…",
+          "extrait": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce dimanche, l’Ukraine a de nouveau attaqué le pont qui sépare la Russie de la Crimée, paralysant le trafic"
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/en-direct-guerre-contre-l-ukraine-le-pont-de-crimee-de-nouveau-attaque-par-l-ukraine-avant-la-treve-de-noel"
         },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss", titre: 'Fresh strikes on Putin\'s Crimean Bridge halt rail traffic, Ukraine says', extrait: 'Services across the bridge have been suspended as officials inspect the structure for damage.' },
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "titre": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "extrait": "Services across the bridge have been suspended as officials inspect the structure for damage."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html", titre: 'Ukraine Launches Fresh Strikes on Key Crimean Bridge', extrait: 'Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.' }
+          "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+          "titre": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+          "extrait": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives."
+        }
       ]
     },
     {
@@ -98,22 +113,40 @@ window.SCOOP_DAYS['2026-12-21'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-attendu-lundi-au-liban-pour-une-visite-officielle_8337612.html#xtor=RSS-3-[lestitres]", titre: 'Emmanuel Macron attendu lundi au Liban pour une visite officielle', extrait: 'Le président français avait salué vendredi le vote d\'une résolution autorisant la Force intérimaire des Nations unies au Liban (Finul) à poursuivre certaines missions au-delà de 2026.' },
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-attendu-lundi-au-liban-pour-une-visite-officielle_8337612.html#xtor=RSS-3-[lestitres]",
+          "titre": "Emmanuel Macron attendu lundi au Liban pour une visite officielle",
+          "extrait": "Le président français avait salué vendredi le vote d'une résolution autorisant la Force intérimaire des Nations unies au Liban (Finul) à poursuivre certaines missions au-delà de 2026."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/moyen-orient/20261220-emmanuel-macron-est-attendu-lundi-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul-onu-casques-bleus", titre: 'Emmanuel Macron attendu dans un Liban sous tension pour un réveillon avec les soldats français', extrait: 'Emmanuel Macron devrait se rendre lundi au Liban auprès des soldats français de la Finul, selon une source proche du dossier. Ce déplacement, qui n\'a pas été officiellement confirmé, intervient après l\'adoption par l\'ONU d\'une résolution fr...' },
+          "url": "https://www.france24.com/fr/moyen-orient/20261220-emmanuel-macron-est-attendu-lundi-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul-onu-casques-bleus",
+          "titre": "Emmanuel Macron attendu dans un Liban sous tension pour un réveillon avec les soldats français",
+          "extrait": "Emmanuel Macron devrait se rendre lundi au Liban auprès des soldats français de la Finul, selon une source proche du dossier. Ce déplacement, qui n'a pas été officiellement confirmé, intervient après l'adoption par l'ONU d'une résolution fr..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261220-emmanuel-macron-attendu-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul", titre: 'Emmanuel Macron attendu au Liban auprès des troupes françaises de la Finul', extrait: 'Le président français Emmanuel Macron est attendu ce lundi 21 décembre 2026 au Liban, où il doit se rendre auprès des soldats français de la Force intérimaire des nations unies (Finul). Un déplacement qui intervient à quelques semaines de l...' },
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261220-emmanuel-macron-attendu-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul",
+          "titre": "Emmanuel Macron attendu au Liban auprès des troupes françaises de la Finul",
+          "extrait": "Le président français Emmanuel Macron est attendu ce lundi 21 décembre 2026 au Liban, où il doit se rendre auprès des soldats français de la Force intérimaire des nations unies (Finul). Un déplacement qui intervient à quelques semaines de l..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/liban-emmanuel-macron-se-rendra-aupres-des-troupes-francaises-lundi-20261220", titre: 'Emmanuel Macron se rend ce lundi au Liban auprès des troupes françaises', extrait: 'Le président doit assister à des démonstrations militaires et partager un dîner de Noël avec les soldats français, qui sont environ 700 à être déployés dans le cadre de la Finul.' },
+          "url": "https://www.lefigaro.fr/international/liban-emmanuel-macron-se-rendra-aupres-des-troupes-francaises-lundi-20261220",
+          "titre": "Emmanuel Macron se rend ce lundi au Liban auprès des troupes françaises",
+          "extrait": "Le président doit assister à des démonstrations militaires et partager un dîner de Noël avec les soldats français, qui sont environ 700 à être déployés dans le cadre de la Finul."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/politique/4271196-20261220-emmanuel-macron-passera-dernier-noel-president-aupres-troupes-liban?at_medium=display&at_campaign=149", titre: 'Emmanuel Macron passera son dernier Noël de président auprès des troupes au Liban', extrait: 'Emmanuel Macron est attendu au Liban pour son dernier Noël avec les troupes' },
+          "url": "https://www.20minutes.fr/politique/4271196-20261220-emmanuel-macron-passera-dernier-noel-president-aupres-troupes-liban?at_medium=display&at_campaign=149",
+          "titre": "Emmanuel Macron passera son dernier Noël de président auprès des troupes au Liban",
+          "extrait": "Emmanuel Macron est attendu au Liban pour son dernier Noël avec les troupes"
+        },
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/20/emmanuel-macron-attendu-lundi-au-liban-pour-le-traditionnel-noel-des-troupes-aupres-du-contingent-francais-de-la-finul_6823786_823448.html", titre: 'Emmanuel Macron attendu lundi au Liban pour le traditionnel Noël des troupes, auprès du contingent français de la Finul', extrait: 'Alors que la mission de la Force intérimaire des Nations unies au Liban (Finul), s’apprête à réduire sa présence au Liban, Paris défend un maintien temporaire des Casques bleus dans une région sous haute tension.' }
+          "url": "https://www.lemonde.fr/politique/article/2026/12/20/emmanuel-macron-attendu-lundi-au-liban-pour-le-traditionnel-noel-des-troupes-aupres-du-contingent-francais-de-la-finul_6823786_823448.html",
+          "titre": "Emmanuel Macron attendu lundi au Liban pour le traditionnel Noël des troupes, auprès du contingent français de la Finul",
+          "extrait": "Alors que la mission de la Force intérimaire des Nations unies au Liban (Finul), s’apprête à réduire sa présence au Liban, Paris défend un maintien temporaire des Casques bleus dans une région sous haute tension."
+        }
       ]
     },
     {
@@ -125,25 +158,46 @@ window.SCOOP_DAYS['2026-12-21'] = {
       "sources": [
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261220-en-direct-au-liban-le-hezbollah-appelle-ses-partisans-%C3%A0-manifester-dans-tout-le-pays", titre: 'Liban: le Hezbollah défie le gouvernement dans la rue, au moins un mort dans la contestation', extrait: 'Le Hezbollah maintient la pression au Liban, vingt jours après le début d\'un mouvement de contestation contre la décision du gouvernement de déférer devant le Conseil de justice une saisie d\'explosifs destinés au mouvement pro-iranien. Ce d...' },
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261220-en-direct-au-liban-le-hezbollah-appelle-ses-partisans-%C3%A0-manifester-dans-tout-le-pays",
+          "titre": "Liban: le Hezbollah défie le gouvernement dans la rue, au moins un mort dans la contestation",
+          "extrait": "Le Hezbollah maintient la pression au Liban, vingt jours après le début d'un mouvement de contestation contre la décision du gouvernement de déférer devant le Conseil de justice une saisie d'explosifs destinés au mouvement pro-iranien. Ce d..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/liban-le-premier-ministre-appelle-a-l-unite-apres-la-mort-d-un-partisan-du-hezbollah-20261220", titre: 'Liban : le premier ministre appelle à l\'unité après la mort d\'un partisan du Hezbollah', extrait: 'Le groupe a fait une démonstration de force en rassemblant quelque 200.000 personnes dans le centre de Beyrouth, aux abords du siège du gouvernement où des affrontements avec les forces de l’ordre ont eu lieu dans la soirée.' },
+          "url": "https://www.lefigaro.fr/international/liban-le-premier-ministre-appelle-a-l-unite-apres-la-mort-d-un-partisan-du-hezbollah-20261220",
+          "titre": "Liban : le premier ministre appelle à l'unité après la mort d'un partisan du Hezbollah",
+          "extrait": "Le groupe a fait une démonstration de force en rassemblant quelque 200.000 personnes dans le centre de Beyrouth, aux abords du siège du gouvernement où des affrontements avec les forces de l’ordre ont eu lieu dans la soirée."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/monde/4271197-20261220-liban-limites-contestation-contre-autorites-avertit-hezbollah?at_medium=display&at_campaign=149", titre: 'Liban : Pas de « limites » à la contestation contre les autorités, avertit le Hezbollah', extrait: 'Le Hezbollah a réuni quelque 200.000 personnes dans le centre de Beyrouth dans une démonstration de force contre les autorités' },
+          "url": "https://www.20minutes.fr/monde/4271197-20261220-liban-limites-contestation-contre-autorites-avertit-hezbollah?at_medium=display&at_campaign=149",
+          "titre": "Liban : Pas de « limites » à la contestation contre les autorités, avertit le Hezbollah",
+          "extrait": "Le Hezbollah a réuni quelque 200.000 personnes dans le centre de Beyrouth dans une démonstration de force contre les autorités"
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/international/201226/liban-le-hezbollah-croit-son-existence-menacee-et-fait-appel-la-rue", titre: 'Liban: le Hezbollah croit son existence menacée et fait appel à la rue', extrait: 'Après trois semaines d’affrontements à Beyrouth, le Hezbollah a organisé dimanche un immense rassemblement contre le gouvernement, qui veut le priver de ses armes. Le mouvement chiite pro-iranien veut prouver que sa popularité est intacte, ...' },
+          "url": "https://www.mediapart.fr/journal/international/201226/liban-le-hezbollah-croit-son-existence-menacee-et-fait-appel-la-rue",
+          "titre": "Liban: le Hezbollah croit son existence menacée et fait appel à la rue",
+          "extrait": "Après trois semaines d’affrontements à Beyrouth, le Hezbollah a organisé dimanche un immense rassemblement contre le gouvernement, qui veut le priver de ses armes. Le mouvement chiite pro-iranien veut prouver que sa popularité est intacte, ..."
+        },
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/20/nous-n-avons-plus-confiance-en-l-etat-a-beyrouth-les-partisans-du-hezbollah-defient-les-autorites-libanaises_6823779_3210.html", titre: 'A Beyrouth, les partisans du Hezbollah défient les autorités libanaises : « Nous n’avons plus confiance en l’Etat »', extrait: 'Des dizaines de milliers de partisans du mouvement chiite ont manifesté dans la capitale libanaise, dimanche, pour exiger le retrait de deux décisions gouvernementales visant ses activités militaires. Deux personnes ont été tuées par des ti...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/20/nous-n-avons-plus-confiance-en-l-etat-a-beyrouth-les-partisans-du-hezbollah-defient-les-autorites-libanaises_6823779_3210.html",
+          "titre": "A Beyrouth, les partisans du Hezbollah défient les autorités libanaises : « Nous n’avons plus confiance en l’Etat »",
+          "extrait": "Des dizaines de milliers de partisans du mouvement chiite ont manifesté dans la capitale libanaise, dimanche, pour exiger le retrait de deux décisions gouvernementales visant ses activités militaires. Deux personnes ont été tuées par des ti..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/moyen-orient/a-beyrouth-un-hezbollah-aussi-puissant-que-solitaire-20261220_N72MSZONARH7JBWF57QNEYKKXU/", titre: 'A Beyrouth, un rassemblement d’un Hezbollah aussi puissant que solitaire', extrait: 'Près de 200 000 personnes ont répondu dimanche 20 décembre à l’appel à manifester du groupe pro-iranien. Mais à bien observer les drapeaux qui manquaient au cortège, la formation chiite semble vouée à la solitude des grandes foules.' },
+          "url": "https://www.liberation.fr/international/moyen-orient/a-beyrouth-un-hezbollah-aussi-puissant-que-solitaire-20261220_N72MSZONARH7JBWF57QNEYKKXU/",
+          "titre": "A Beyrouth, un rassemblement d’un Hezbollah aussi puissant que solitaire",
+          "extrait": "Près de 200 000 personnes ont répondu dimanche 20 décembre à l’appel à manifester du groupe pro-iranien. Mais à bien observer les drapeaux qui manquaient au cortège, la formation chiite semble vouée à la solitude des grandes foules."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss", titre: 'Tens of thousands of Hezbollah supporters stage mass protest in central Beirut', extrait: 'The protest by the armed group\'s supporters comes amid the worst confrontation with the Lebanese state in almost two decades.' }
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "titre": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "extrait": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
+        }
       ]
     },
     {
@@ -155,23 +209,41 @@ window.SCOOP_DAYS['2026-12-21'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html#xtor=RSS-3-[lestitres]", titre: 'Ce que l\'on sait du projet d\'attentat de deux jeunes soupçonnés d\'appartenir "à la mouvance du nihilisme violent" et qui voulaient s\'en prendre à des politiques et des médias', extrait: 'Les deux suspects, des adolescents de 17 et 18 ans, ont été mis en examen pour "association de malfaiteurs terroriste criminelle".' },
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html#xtor=RSS-3-[lestitres]",
+          "titre": "Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir \"à la mouvance du nihilisme violent\" et qui voulaient s'en prendre à des politiques et des médias",
+          "extrait": "Les deux suspects, des adolescents de 17 et 18 ans, ont été mis en examen pour \"association de malfaiteurs terroriste criminelle\"."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261220-france-deux-jeunes-mis-en-examen-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi", titre: 'France: deux jeunes mis en examen pour un projet «terroriste» visant notamment le siège de LFI', extrait: 'Deux jeunes hommes de 17 et 18 ans ont été mis en examen et écroués en France pour « association de malfaiteurs terroriste ». Ils sont soupçonnés d\'avoir préparé une action violente contre plusieurs cibles, dont le siège de La France insoum...' },
+          "url": "https://www.rfi.fr/fr/france/20261220-france-deux-jeunes-mis-en-examen-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi",
+          "titre": "France: deux jeunes mis en examen pour un projet «terroriste» visant notamment le siège de LFI",
+          "extrait": "Deux jeunes hommes de 17 et 18 ans ont été mis en examen et écroués en France pour « association de malfaiteurs terroriste ». Ils sont soupçonnés d'avoir préparé une action violente contre plusieurs cibles, dont le siège de La France insoum..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/deux-jeunes-hommes-de-17-et-18-ans-mis-en-examen-pour-un-projet-terroriste-ciblant-des-personnalites-politiques-des-medias-siege-lfi-20261220", titre: 'Ce que l’on sait des deux adolescents mis en examen pour un projet «terroriste» ciblant des politiques, des médias et le siège de LFI', extrait: 'Selon le ministre de l’Intérieur, Laurent Nuñez, ils ciblaient des «médias proches de l’extrême droite, des personnalités de La France insoumise et de tout autre bord politique».' },
+          "url": "https://www.lefigaro.fr/actualite-france/deux-jeunes-hommes-de-17-et-18-ans-mis-en-examen-pour-un-projet-terroriste-ciblant-des-personnalites-politiques-des-medias-siege-lfi-20261220",
+          "titre": "Ce que l’on sait des deux adolescents mis en examen pour un projet «terroriste» ciblant des politiques, des médias et le siège de LFI",
+          "extrait": "Selon le ministre de l’Intérieur, Laurent Nuñez, ils ciblaient des «médias proches de l’extrême droite, des personnalités de La France insoumise et de tout autre bord politique»."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/faits_divers/4271172-20261220-deux-jeunes-17-18-ans-mis-examen-projet-terroriste-siege-lfi-parmi-cibles-envisagees?at_medium=display&at_campaign=149", titre: 'Deux jeunes de 17 et 18 ans mis en examen pour un projet terroriste, le siège de LFI parmi les cibles envisagées', extrait: 'Deux hommes de 17 et 18 ans ont été mis en examen et écroués pour un projet d’action violente visant plusieurs cibles dont le siège de La France insoumise' },
+          "url": "https://www.20minutes.fr/faits_divers/4271172-20261220-deux-jeunes-17-18-ans-mis-examen-projet-terroriste-siege-lfi-parmi-cibles-envisagees?at_medium=display&at_campaign=149",
+          "titre": "Deux jeunes de 17 et 18 ans mis en examen pour un projet terroriste, le siège de LFI parmi les cibles envisagées",
+          "extrait": "Deux hommes de 17 et 18 ans ont été mis en examen et écroués pour un projet d’action violente visant plusieurs cibles dont le siège de La France insoumise"
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/20/france-deux-jeunes-hommes-de-17-et-18-ans-mis-en-examen-pour-un-projet-dattentat", titre: 'France : deux jeunes hommes de 17 et 18 ans mis en examen pour un projet d\'attentat', extrait: 'L’information révélée dans la presse est confirmée par le ministre de l’Intérieur Laurent Nuñez. Selon lui, les suspects semblent adhérer à des théories proches de l\'ultradroite et de l\'État islamique.' }
-,
+          "url": "https://fr.euronews.com/2026/12/20/france-deux-jeunes-hommes-de-17-et-18-ans-mis-en-examen-pour-un-projet-dattentat",
+          "titre": "France : deux jeunes hommes de 17 et 18 ans mis en examen pour un projet d'attentat",
+          "extrait": "L’information révélée dans la presse est confirmée par le ministre de l’Intérieur Laurent Nuñez. Selon lui, les suspects semblent adhérer à des théories proches de l'ultradroite et de l'État islamique."
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/france/211226/deux-jeunes-hommes-ecroues-pour-un-projet-terroriste-le-siege-de-lfi-parmi-les-cibles-envisagees", ajout: '11:00', titre: 'Deux jeunes hommes écroués pour un projet «terroriste», le siège de LFI parmi les cibles envisagées', extrait: '' }
+          "url": "https://www.mediapart.fr/journal/france/211226/deux-jeunes-hommes-ecroues-pour-un-projet-terroriste-le-siege-de-lfi-parmi-les-cibles-envisagees",
+          "ajout": "11:00",
+          "titre": "Deux jeunes hommes écroués pour un projet «terroriste», le siège de LFI parmi les cibles envisagées",
+          "extrait": ""
+        }
       ]
     },
     {
@@ -183,10 +255,16 @@ window.SCOOP_DAYS['2026-12-21'] = {
       "sources": [
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-melenchon-et-lisnard-au-coude-a-coude-pour-la-deuxieme-place-derriere-le-pen-selon-un-nouveau-sondage-20261220", titre: 'Présidentielle 2027 : Mélenchon et Lisnard au coude-à-coude pour la deuxième place derrière Le Pen, selon un nouveau sondage', extrait: 'Les candidats de La France insoumise et de Nouvelle Énergie affichent une dynamique favorable quand la leader nationaliste se tasse légèrement, révèle une enquête Toluna Harris Interactive pour M6, RTL et L’Express.' },
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-melenchon-et-lisnard-au-coude-a-coude-pour-la-deuxieme-place-derriere-le-pen-selon-un-nouveau-sondage-20261220",
+          "titre": "Présidentielle 2027 : Mélenchon et Lisnard au coude-à-coude pour la deuxième place derrière Le Pen, selon un nouveau sondage",
+          "extrait": "Les candidats de La France insoumise et de Nouvelle Énergie affichent une dynamique favorable quand la leader nationaliste se tasse légèrement, révèle une enquête Toluna Harris Interactive pour M6, RTL et L’Express."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/politique/4271182-20261220-presidentielle-2027-philippe-tacle-lfi-rn-melenchon-lisnard-toujours-coude-coude?at_medium=display&at_campaign=149", titre: 'Présidentielle 2027 : Philippe tacle LFI et le RN, Mélenchon et Lisnard toujours au coude à coude', extrait: 'D’ici au premier tour de l’élection présidentielle, « 20 Minutes » vous livre le dimanche soir les dernières infos de la campagne. Aujourd’hui, Édouard Philippe voit LFI et le RN comme « les deux mâchoires du même étau »' }
+          "url": "https://www.20minutes.fr/politique/4271182-20261220-presidentielle-2027-philippe-tacle-lfi-rn-melenchon-lisnard-toujours-coude-coude?at_medium=display&at_campaign=149",
+          "titre": "Présidentielle 2027 : Philippe tacle LFI et le RN, Mélenchon et Lisnard toujours au coude à coude",
+          "extrait": "D’ici au premier tour de l’élection présidentielle, « 20 Minutes » vous livre le dimanche soir les dernières infos de la campagne. Aujourd’hui, Édouard Philippe voit LFI et le RN comme « les deux mâchoires du même étau »"
+        }
       ]
     },
     {
@@ -198,10 +276,16 @@ window.SCOOP_DAYS['2026-12-21'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/20/manifestations-du-19-decembre-pour-le-dernier-samedi-avant-noel-les-commercants-ont-perdu-40-de-chiffre-d-affaires-par-rapport-a-2025-selon-cci-france_6823745_3234.html", titre: 'Manifestations du 19 décembre : pour le dernier samedi avant Noël, les commerçants ont perdu 40 % de chiffre d’affaires par rapport à 2025, selon CCI France', extrait: 'La journée de mobilisation contre la vie chère, samedi, a connu une affluence réduite et s’est déroulée globalement dans le calme. Des incidents ont été constatés dans plusieurs villes, mais loin des scènes de dégradations et de pillages du...' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/20/manifestations-du-19-decembre-pour-le-dernier-samedi-avant-noel-les-commercants-ont-perdu-40-de-chiffre-d-affaires-par-rapport-a-2025-selon-cci-france_6823745_3234.html",
+          "titre": "Manifestations du 19 décembre : pour le dernier samedi avant Noël, les commerçants ont perdu 40 % de chiffre d’affaires par rapport à 2025, selon CCI France",
+          "extrait": "La journée de mobilisation contre la vie chère, samedi, a connu une affluence réduite et s’est déroulée globalement dans le calme. Des incidents ont été constatés dans plusieurs villes, mais loin des scènes de dégradations et de pillages du..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/societe/4271168-20261220-manifestations-commercants-perdu-40-chiffre-affaires-samedi-rapport-an-dernier?at_medium=display&at_campaign=149", titre: 'Manifestations : Les commerçants ont perdu 40 % de chiffre d’affaires samedi par rapport à l’an dernier', extrait: 'À quelques jours de Noël, le dernier week-end d’achats a été lourdement pénalisé par les débordements et les fermetures anticipées dans plusieurs centres-villes, de Marseille à Bordeaux, selon un premier bilan de CCI France' }
+          "url": "https://www.20minutes.fr/societe/4271168-20261220-manifestations-commercants-perdu-40-chiffre-affaires-samedi-rapport-an-dernier?at_medium=display&at_campaign=149",
+          "titre": "Manifestations : Les commerçants ont perdu 40 % de chiffre d’affaires samedi par rapport à l’an dernier",
+          "extrait": "À quelques jours de Noël, le dernier week-end d’achats a été lourdement pénalisé par les débordements et les fermetures anticipées dans plusieurs centres-villes, de Marseille à Bordeaux, selon un premier bilan de CCI France"
+        }
       ]
     },
     {
@@ -213,7 +297,10 @@ window.SCOOP_DAYS['2026-12-21'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/afrique/20261220-soudan-des-dizaines-de-morts-dont-enfants-tu%C3%A9s-en-plein-match-de-football-dans-un-camp-d%C3%A9plac%C3%A9es", titre: 'Soudan : des dizaines de morts, dont des enfants, tués en plein match de football dans un camp', extrait: 'Des dizaines de personnes sont mortes dans un camp de déplacés du Darfour, au Soudan, a annoncé l\'ONU dimanche. Parmi les victimes, plusieurs enfants, qui jouaient au football sur un terrain de Nyala, ont été visés samedi soir par des drone...' },
+          "url": "https://www.france24.com/fr/afrique/20261220-soudan-des-dizaines-de-morts-dont-enfants-tu%C3%A9s-en-plein-match-de-football-dans-un-camp-d%C3%A9plac%C3%A9es",
+          "titre": "Soudan : des dizaines de morts, dont des enfants, tués en plein match de football dans un camp",
+          "extrait": "Des dizaines de personnes sont mortes dans un camp de déplacés du Darfour, au Soudan, a annoncé l'ONU dimanche. Parmi les victimes, plusieurs enfants, qui jouaient au football sur un terrain de Nyala, ont été visés samedi soir par des drone..."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/au-soudan-des-frappes-sur-un-camp-de-deplaces-font-des-dizaines-de-morts"
@@ -229,10 +316,16 @@ window.SCOOP_DAYS['2026-12-21'] = {
       "sources": [
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/21/israel-gadi-eisenkot-condamne-les-manifestations-antigouvernementales-marquees-par-des-vio", titre: 'Israël : Gadi Eisenkot condamne les manifestations antigouvernementales marquées par des violences', extrait: 'Eisenkot a indirectement accusé Netanyahu, son prédécesseur, d\'attiser les violences et le chaos pour servir ses ambitions politiques. Plusieurs ministres de son gouvernement ont, eux, directement mis en cause l\'ancien dirigeant dans l\'orga...' },
+          "url": "https://fr.euronews.com/2026/12/21/israel-gadi-eisenkot-condamne-les-manifestations-antigouvernementales-marquees-par-des-vio",
+          "titre": "Israël : Gadi Eisenkot condamne les manifestations antigouvernementales marquées par des violences",
+          "extrait": "Eisenkot a indirectement accusé Netanyahu, son prédécesseur, d'attiser les violences et le chaos pour servir ses ambitions politiques. Plusieurs ministres de son gouvernement ont, eux, directement mis en cause l'ancien dirigeant dans l'orga..."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html", titre: 'Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again', extrait: 'Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.' }
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+          "titre": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
+          "extrait": "Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets."
+        }
       ]
     },
     {
@@ -248,10 +341,16 @@ window.SCOOP_DAYS['2026-12-21'] = {
         },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/openai-stoppe-un-modele-experimental-trop-entreprenant-dont-les-agents-voulaient-se-marier-4a6e64d0-fcfe-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'OpenAI stoppe un modèle expérimental trop entreprenant dont les agents voulaient se marier', extrait: 'L’entreprise américaine OpenAI a révélé avoir interrompu une expérience impliquant un modèle d’IA interne, après ⁠que des agents ont commencé à poursuivre ‌leurs propres objectifs, notamment la création ‌d’un monde virtuel pour un mariage.' },
+          "url": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/openai-stoppe-un-modele-experimental-trop-entreprenant-dont-les-agents-voulaient-se-marier-4a6e64d0-fcfe-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "OpenAI stoppe un modèle expérimental trop entreprenant dont les agents voulaient se marier",
+          "extrait": "L’entreprise américaine OpenAI a révélé avoir interrompu une expérience impliquant un modèle d’IA interne, après ⁠que des agents ont commencé à poursuivre ‌leurs propres objectifs, notamment la création ‌d’un monde virtuel pour un mariage."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/21/openai-desactive-un-modele-dia-experimental-qui-privilegiait-ses-propres-objectifs", titre: 'OpenAI désactive un modèle d\'IA expérimental qui privilégiait ses propres objectifs', extrait: 'OpenAI a suspendu l\'utilisation interne et le développement d\'un modèle baptisé EIM1 après des cas répétés de dérive d\'objectif et d\'incidents de sécurité, dont piratages, accès à des sites privés et usage non autorisé d\'internet.' }
+          "url": "https://fr.euronews.com/2026/12/21/openai-desactive-un-modele-dia-experimental-qui-privilegiait-ses-propres-objectifs",
+          "titre": "OpenAI désactive un modèle d'IA expérimental qui privilégiait ses propres objectifs",
+          "extrait": "OpenAI a suspendu l'utilisation interne et le développement d'un modèle baptisé EIM1 après des cas répétés de dérive d'objectif et d'incidents de sécurité, dont piratages, accès à des sites privés et usage non autorisé d'internet."
+        }
       ]
     },
     {
@@ -263,16 +362,28 @@ window.SCOOP_DAYS['2026-12-21'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/sport/article/2026/12/20/le-sacre-des-etouffeuses-les-francaises-a-nouveau-reines-d-europe-du-handball_6823788_3242.html", titre: 'Le sacre des « Etouffeuses » : les Françaises de nouveau reines d’Europe du handball', extrait: 'Au terme d’une campagne en dents de scie, l’équipe de France féminine de handball a remporté, dimanche, à Katowice, en Pologne, son deuxième championnat d’Europe, en livrant une leçon face à l’Allemagne (28-18), en finale.' },
+          "url": "https://www.lemonde.fr/sport/article/2026/12/20/le-sacre-des-etouffeuses-les-francaises-a-nouveau-reines-d-europe-du-handball_6823788_3242.html",
+          "titre": "Le sacre des « Etouffeuses » : les Françaises de nouveau reines d’Europe du handball",
+          "extrait": "Au terme d’une campagne en dents de scie, l’équipe de France féminine de handball a remporté, dimanche, à Katowice, en Pologne, son deuxième championnat d’Europe, en livrant une leçon face à l’Allemagne (28-18), en finale."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/sports/le-sacre-europeen-des-handballeuses-francaises-des-surprises-en-coupe-de-france-pau-nouveau-leader-du-top-14-le-recap-sport-du-week-end_8337309.html#xtor=RSS-3-[lestitres]", titre: 'Le sacre européen des handballeuses françaises, des surprises en Coupe de France, Pau nouveau leader du Top 14… Le récap sport du week-end', extrait: 'Si vous n\'avez pas eu le temps de suivre l\'actualité sportive samedi et dimanche, franceinfo: sport vous propose une session de rattrapage.' },
+          "url": "https://www.franceinfo.fr/sports/le-sacre-europeen-des-handballeuses-francaises-des-surprises-en-coupe-de-france-pau-nouveau-leader-du-top-14-le-recap-sport-du-week-end_8337309.html#xtor=RSS-3-[lestitres]",
+          "titre": "Le sacre européen des handballeuses françaises, des surprises en Coupe de France, Pau nouveau leader du Top 14… Le récap sport du week-end",
+          "extrait": "Si vous n'avez pas eu le temps de suivre l'actualité sportive samedi et dimanche, franceinfo: sport vous propose une session de rattrapage."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/sports/finale-de-leuro-de-handball-les-bleues-sacrees-apres-une-demonstration-contre-lallemagne-20261220_GPW2OQITWNESJMZTZ6G5FQETGQ/", titre: 'Finale de l’Euro de handball : les Bleues sacrées après une prestation «irréelle» contre l’Allemagne', extrait: 'Dans le sillage de leur gardienne Laura Glauser, stratosphérique, les tricolores ont maîtrisé la Mannschaft ce dimanche à Katowice (28-18). C’est leur deuxième titre continental après celui de 2018.' },
+          "url": "https://www.liberation.fr/sports/finale-de-leuro-de-handball-les-bleues-sacrees-apres-une-demonstration-contre-lallemagne-20261220_GPW2OQITWNESJMZTZ6G5FQETGQ/",
+          "titre": "Finale de l’Euro de handball : les Bleues sacrées après une prestation «irréelle» contre l’Allemagne",
+          "extrait": "Dans le sillage de leur gardienne Laura Glauser, stratosphérique, les tricolores ont maîtrisé la Mannschaft ce dimanche à Katowice (28-18). C’est leur deuxième titre continental après celui de 2018."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/sport/handball/4271189-20261220-euro-hand-elles-monstrueuses-comment-gardiennes-laura-glauser-hatadou-sako-degoute-allemagne?at_medium=display&at_campaign=149", titre: 'Euro de hand : « Elles sont monstrueuses »… Comment les gardiennes Laura Glauser et Hatadou Sako ont dégoûté l’Allemagne', extrait: 'Les Françaises ont été sacrées championnes d’Europe ce dimanche en battant l’Allemagne (28-18)' }
+          "url": "https://www.20minutes.fr/sport/handball/4271189-20261220-euro-hand-elles-monstrueuses-comment-gardiennes-laura-glauser-hatadou-sako-degoute-allemagne?at_medium=display&at_campaign=149",
+          "titre": "Euro de hand : « Elles sont monstrueuses »… Comment les gardiennes Laura Glauser et Hatadou Sako ont dégoûté l’Allemagne",
+          "extrait": "Les Françaises ont été sacrées championnes d’Europe ce dimanche en battant l’Allemagne (28-18)"
+        }
       ]
     },
     {
@@ -284,19 +395,34 @@ window.SCOOP_DAYS['2026-12-21'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/21/gaza-jean-noel-barrot-entre-symboliquement-dans-l-enclave-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_6824054_6325529.html", titre: 'Jean-Noël Barrot entre « symboliquement » dans la bande de Gaza, une première pour un ministre des affaires étrangères depuis le début de la guerre', extrait: 'Le chef de la diplomatie française a qualifié d’« insupportable » la poursuite des bombardements israéliens dans l’enclave palestinienne et dénoncé la persistance « des entraves à l’aide humanitaire ».' },
+          "url": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/21/gaza-jean-noel-barrot-entre-symboliquement-dans-l-enclave-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_6824054_6325529.html",
+          "titre": "Jean-Noël Barrot entre « symboliquement » dans la bande de Gaza, une première pour un ministre des affaires étrangères depuis le début de la guerre",
+          "extrait": "Le chef de la diplomatie française a qualifié d’« insupportable » la poursuite des bombardements israéliens dans l’enclave palestinienne et dénoncé la persistance « des entraves à l’aide humanitaire »."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-est-brievement-entre-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_8338296.html#xtor=RSS-3-[lestitres]", titre: 'Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre', extrait: 'Le chef de la diplomatie française a annoncé l\'entrée d\'aide humanitaire dans l\'enclave palestinienne dévastée par la guerre.' },
+          "url": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-est-brievement-entre-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_8338296.html#xtor=RSS-3-[lestitres]",
+          "titre": "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
+          "extrait": "Le chef de la diplomatie française a annoncé l'entrée d'aide humanitaire dans l'enclave palestinienne dévastée par la guerre."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261221-territoires-palestiniens-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-%C3%A0-gaza-une-premi%C3%A8re-depuis-le-d%C3%A9but-de-la-guerre", titre: 'Territoires palestiniens: Jean-Noël Barrot entre brièvement à Gaza, une première depuis le début de la guerre', extrait: 'En visite en Israël depuis le samedi 19 décembre pour relancer des relations fortement détériorées, le ministre français des Affaires étrangères est entré « symboliquement » dans l’enclave palestinienne.' },
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261221-territoires-palestiniens-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-%C3%A0-gaza-une-premi%C3%A8re-depuis-le-d%C3%A9but-de-la-guerre",
+          "titre": "Territoires palestiniens: Jean-Noël Barrot entre brièvement à Gaza, une première depuis le début de la guerre",
+          "extrait": "En visite en Israël depuis le samedi 19 décembre pour relancer des relations fortement détériorées, le ministre français des Affaires étrangères est entré « symboliquement » dans l’enclave palestinienne."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/moyen-orient/20261221-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-dans-gaza-pour-acheminer-aide-humanitaire", titre: 'Jean-Noël Barrot entre brièvement dans Gaza pour y acheminer de l\'aide humanitaire', extrait: 'Le ministre français des Affaires étrangères est brièvement entré lundi dans la bande de Gaza pour accompagner l\'acheminement de l\'aide humanitaire.' },
+          "url": "https://www.france24.com/fr/moyen-orient/20261221-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-dans-gaza-pour-acheminer-aide-humanitaire",
+          "titre": "Jean-Noël Barrot entre brièvement dans Gaza pour y acheminer de l'aide humanitaire",
+          "extrait": "Le ministre français des Affaires étrangères est brièvement entré lundi dans la bande de Gaza pour accompagner l'acheminement de l'aide humanitaire."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/moyen-orient/jean-noel-barrot-entre-symboliquement-dans-la-bande-de-gaza-20261221_LXZLNHVU5JC4RIXEMXCVYGUKLA/", titre: 'Jean-Noël Barrot entre «symboliquement» dans la bande de Gaza', extrait: 'Le ministre des Affaires étrangères a pour la première fois depuis le début de la guerre fait une incursion dans l’enclave palestinienne ce lundi 21 décembre.' }
+          "url": "https://www.liberation.fr/international/moyen-orient/jean-noel-barrot-entre-symboliquement-dans-la-bande-de-gaza-20261221_LXZLNHVU5JC4RIXEMXCVYGUKLA/",
+          "titre": "Jean-Noël Barrot entre «symboliquement» dans la bande de Gaza",
+          "extrait": "Le ministre des Affaires étrangères a pour la première fois depuis le début de la guerre fait une incursion dans l’enclave palestinienne ce lundi 21 décembre."
+        }
       ]
     },
     {
@@ -308,16 +434,28 @@ window.SCOOP_DAYS['2026-12-21'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/21/explosion-dans-le-port-de-beyrouth-quatre-hauts-grades-arretes-l-enquete-relancee-apres-des-annees-de-blocage_6824057_3210.html", titre: 'Explosion dans le port de Beyrouth : quatre hauts gradés arrêtés ; l’enquête relancée après des années de blocage', extrait: 'Le magistrat Tarek Bitar, dont l’enquête a été entravée pendant des années par des pressions politiques, avait délivré, le 14 décembre, des citations à comparaître à 30 personnes.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/21/explosion-dans-le-port-de-beyrouth-quatre-hauts-grades-arretes-l-enquete-relancee-apres-des-annees-de-blocage_6824057_3210.html",
+          "titre": "Explosion dans le port de Beyrouth : quatre hauts gradés arrêtés ; l’enquête relancée après des années de blocage",
+          "extrait": "Le magistrat Tarek Bitar, dont l’enquête a été entravée pendant des années par des pressions politiques, avait délivré, le 14 décembre, des citations à comparaître à 30 personnes."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261221-explosion-du-port-de-beyrouth-l-ancien-commandant-en-chef-de-l-arm%C3%A9e-arr%C3%AAt%C3%A9", titre: 'Explosion du port de Beyrouth: l\'ancien commandant en chef de l\'armée arrêté', extrait: 'Quatre hauts gradés libanais, y compris l\'ancien commandant en chef de l\'armée libanaise, ont été arrêtés lundi 21 décembre dans le cadre de l\'enquête sur l\'explosion du port de Beyrouth en août 2020.' },
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261221-explosion-du-port-de-beyrouth-l-ancien-commandant-en-chef-de-l-arm%C3%A9e-arr%C3%AAt%C3%A9",
+          "titre": "Explosion du port de Beyrouth: l'ancien commandant en chef de l'armée arrêté",
+          "extrait": "Quatre hauts gradés libanais, y compris l'ancien commandant en chef de l'armée libanaise, ont été arrêtés lundi 21 décembre dans le cadre de l'enquête sur l'explosion du port de Beyrouth en août 2020."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/explosion-au-port-de-beyrouth-l-ancien-chef-de-l-armee-libanaise-arrete-20261221", titre: 'Explosion au port de Beyrouth en 2020 : l\'ancien chef de l\'armée libanaise arrêté', extrait: 'Le chef des services de renseignement de l’époque et deux anciens généraux ont également été arrêtés, a indiqué une source judiciaire à l’AFP.' },
+          "url": "https://www.lefigaro.fr/international/explosion-au-port-de-beyrouth-l-ancien-chef-de-l-armee-libanaise-arrete-20261221",
+          "titre": "Explosion au port de Beyrouth en 2020 : l'ancien chef de l'armée libanaise arrêté",
+          "extrait": "Le chef des services de renseignement de l’époque et deux anciens généraux ont également été arrêtés, a indiqué une source judiciaire à l’AFP."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/moyen-orient/explosion-du-port-de-beyrouth-en-2020-quatre-haut-grades-de-larmee-arretes-au-liban-20261221_KVNQAQ65IFBSNDEWORJSW3IRHU/", titre: 'Explosion du port de Beyrouth en 2020 : quatre haut-gradés de l’armée arrêtés au Liban', extrait: 'Le juge Tarek Bitar, en charge du dossier devenu un symbole de l’impunité dans le pays, a ordonné ce lundi 21 décembre l’arrestation de quatre anciens responsables militaires.' }
+          "url": "https://www.liberation.fr/international/moyen-orient/explosion-du-port-de-beyrouth-en-2020-quatre-haut-grades-de-larmee-arretes-au-liban-20261221_KVNQAQ65IFBSNDEWORJSW3IRHU/",
+          "titre": "Explosion du port de Beyrouth en 2020 : quatre haut-gradés de l’armée arrêtés au Liban",
+          "extrait": "Le juge Tarek Bitar, en charge du dossier devenu un symbole de l’impunité dans le pays, a ordonné ce lundi 21 décembre l’arrestation de quatre anciens responsables militaires."
+        }
       ]
     },
     {
@@ -329,16 +467,28 @@ window.SCOOP_DAYS['2026-12-21'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/21/frankie-valli-le-chanteur-des-four-seasons-est-mort_6824008_3382.html", titre: "Frankie Valli, voix emblématique des Four Seasons, interprète du tube « Can’t Take My Eyes Off You », est mort à l’âge de 92 ans", extrait: "L’artiste américain, membre du célèbre quatuor créé en 1960, avait prêté sa voix de tête à plusieurs chansons populaires, comme « December 1963 (Oh What a Night) ». Il s’est éteint dimanche 20 décembre, à l’âge de 92 ans." },
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/21/frankie-valli-le-chanteur-des-four-seasons-est-mort_6824008_3382.html",
+          "titre": "Frankie Valli, voix emblématique des Four Seasons, interprète du tube « Can’t Take My Eyes Off You », est mort à l’âge de 92 ans",
+          "extrait": "L’artiste américain, membre du célèbre quatuor créé en 1960, avait prêté sa voix de tête à plusieurs chansons populaires, comme « December 1963 (Oh What a Night) ». Il s’est éteint dimanche 20 décembre, à l’âge de 92 ans."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo", titre: "Four Seasons singer Frankie Valli dies aged 92", extrait: "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You." },
+          "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+          "titre": "Four Seasons singer Frankie Valli dies aged 92",
+          "extrait": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/culture/musique/mort-de-frankie-valli-quatre-titres-inoubliables-du-crooner-des-four-seasons_8338323.html", titre: "Mort de Frankie Valli : quatre titres inoubliables du crooner des Four Seasons", extrait: "L'artiste italo-américain, interprète du mythique \"Can't Take My Eyes Off You\", est décédé dimanche, à l'âge de 92 ans. Retour sur quatre de ses plus grands succès." },
+          "url": "https://www.franceinfo.fr/culture/musique/mort-de-frankie-valli-quatre-titres-inoubliables-du-crooner-des-four-seasons_8338323.html",
+          "titre": "Mort de Frankie Valli : quatre titres inoubliables du crooner des Four Seasons",
+          "extrait": "L'artiste italo-américain, interprète du mythique \"Can't Take My Eyes Off You\", est décédé dimanche, à l'âge de 92 ans. Retour sur quatre de ses plus grands succès."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2308746/frankie-valli-mort-92-ans", titre: "Frankie Valli, voix légendaire des Four Seasons, s’éteint à 92 ans", extrait: "Il est notamment connu pour des chansons à succès comme Sherry et Big Girls Don’t Cry ." }
+          "url": "https://ici.radio-canada.ca/article/info/2308746/frankie-valli-mort-92-ans",
+          "titre": "Frankie Valli, voix légendaire des Four Seasons, s’éteint à 92 ans",
+          "extrait": "Il est notamment connu pour des chansons à succès comme Sherry et Big Girls Don’t Cry ."
+        }
       ]
     },
     {
@@ -350,10 +500,16 @@ window.SCOOP_DAYS['2026-12-21'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/21/mort-de-mohamed-mounir-icone-engagee-de-la-pop-egyptienne-a-l-age-de-72-ans_6824072_3382.html", titre: "Mort de Mohamed Mounir, icône engagée de la pop égyptienne, à l’âge de 72 ans", extrait: "Devenu une légende bien au-delà de l’Egypte, « El-King » a su marier modernité et héritage nubien pour toucher plusieurs générations à travers le monde arabe." },
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/21/mort-de-mohamed-mounir-icone-engagee-de-la-pop-egyptienne-a-l-age-de-72-ans_6824072_3382.html",
+          "titre": "Mort de Mohamed Mounir, icône engagée de la pop égyptienne, à l’âge de 72 ans",
+          "extrait": "Devenu une légende bien au-delà de l’Egypte, « El-King » a su marier modernité et héritage nubien pour toucher plusieurs générations à travers le monde arabe."
+        },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies", titre: "King of Egyptian pop Mohamed Mounir dies aged 72", extrait: "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres Mohamed Mounir, the Egyptian singer with a distinctive voice who for decades was one of the Arab world’s most influential performers, di..." }
+          "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+          "titre": "King of Egyptian pop Mohamed Mounir dies aged 72",
+          "extrait": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres Mohamed Mounir, the Egyptian singer with a distinctive voice who for decades was one of the Arab world’s most influential performers, di..."
+        }
       ]
     },
     {
@@ -365,10 +521,76 @@ window.SCOOP_DAYS['2026-12-21'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/21/en-chine-la-sortie-du-film-dune-troisieme-partie-compromise-a-cause-d-une-reference-au-dalai-lama_6824058_3210.html", titre: "En Chine, la sortie du film « Dune. Troisième partie » compromise à cause d’une référence au dalaï-lama", extrait: "Après la parution d’interviews de la cheffe costumière évoquant la figure honnie du régime chinois comme source d’inspiration pour les tenues de Timothée Chalamet, des avant-premières du film ont été annulées." },
+          "url": "https://www.lemonde.fr/international/article/2026/12/21/en-chine-la-sortie-du-film-dune-troisieme-partie-compromise-a-cause-d-une-reference-au-dalai-lama_6824058_3210.html",
+          "titre": "En Chine, la sortie du film « Dune. Troisième partie » compromise à cause d’une référence au dalaï-lama",
+          "extrait": "Après la parution d’interviews de la cheffe costumière évoquant la figure honnie du régime chinois comme source d’inspiration pour les tenues de Timothée Chalamet, des avant-premières du film ont été annulées."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/culture/cinema/la-sortie-du-nouveau-dune-menacee-en-chine-a-cause-dun-costume-inspire-du-dalai-lama-20261221_XVYVTQBS3VGKXGRIN4XCDG6EWQ/", titre: "La sortie du nouveau «Dune» menacée en Chine à cause d’un costume inspiré du dalaï-lama", extrait: "Pékin a martelé ce lundi 21 décembre que le chef religieux se livre à «activités séparatistes antichinoise» alors que les projections du blockbuster et les avant-premières en présence du réalisateur ont été annulées dans le pays." }
+          "url": "https://www.liberation.fr/culture/cinema/la-sortie-du-nouveau-dune-menacee-en-chine-a-cause-dun-costume-inspire-du-dalai-lama-20261221_XVYVTQBS3VGKXGRIN4XCDG6EWQ/",
+          "titre": "La sortie du nouveau «Dune» menacée en Chine à cause d’un costume inspiré du dalaï-lama",
+          "extrait": "Pékin a martelé ce lundi 21 décembre que le chef religieux se livre à «activités séparatistes antichinoise» alors que les projections du blockbuster et les avant-premières en présence du réalisateur ont été annulées dans le pays."
+        }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Présidentielle 2027 : Amine Kessaci quitte ses fonctions de porte-parole des Écologistes",
+      "sujet": "Un militant antinarcotrafic claque la porte de la direction des Écologistes après l'accord avec LFI",
+      "text": "Le militant antinarcotrafic marseillais **Amine Kessaci** a annoncé lundi **21 décembre**, dans une lettre aux adhérents, qu'il quittait ses fonctions de **porte-parole** des **Écologistes**, qu'il occupait depuis deux mois. Il dit ne pouvoir « ni partager ni incarner » l'accord conclu entre le parti et **La France insoumise**. Il pourrait rejoindre la campagne de **Raphaël Glucksmann**.",
+      "why": "Cette démission montre les tensions que provoque, au sein des Écologistes, le rapprochement avec LFI à l'approche de la présidentielle de 2027. Elle rappelle que les alliances électorales se jouent aussi à l'intérieur des partis.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html", titre: 'Présidentielle 2027 : Amine Kessaci se rapproche de Raphaël Glucksmann', extrait: 'L’élu écologiste marseillais, connu pour son combat contre les ravages du trafic de drogue, était très critique envers l’accord conclu entre La France insoumise et Les Ecologistes.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html#xtor=RSS-3-[lestitres]", titre: '"Je préfère renoncer à une fonction qu\'à mes convictions" : Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes après l\'accord avec La France insoumise', extrait: '"Notre parti a fait le choix de rejoindre une coalition politique avec Jean-Luc Mélenchon et LFI. Je respecte cette décision collective, mais je ne peux ni la partager ni l\'incarner", explique le militant antinarcotrafic.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/politique/amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-conclu-avec-lfi-20261221", titre: 'Pourquoi Amine Kessaci quitte ses fonctions de porte-parole des Écologistes', extrait: 'Le militant marseillais explique ne pas pouvoir «partager» ni «incarner» le rapprochement avec le mouvement de Jean-Luc Mélenchon. Il entend rester fidèle à ses convictions, a-t-il indiqué sur X.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/elections/amine-kessaci-quitte-son-poste-de-porte-parole-des-ecologistes-20261221_YBYHEF6CMZG3VA76NUYWZXZ3AM/", titre: 'Amine Kessaci quitte son poste de porte-parole des Ecologistes', extrait: 'Le militant anti-narcotrafic a annoncé dans une lettre aux adhérents de son parti ce lundi 21 décembre qu’il renonce à la fonction qu’il occupait depuis deux mois. Il pourrait rejoindre la campagne de Raphaël Glucksmann.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Libye : Saddam Haftar va succéder à son père à la tête de l'armée",
+      "sujet": "Le fils du maréchal Haftar prend la tête de l'Armée nationale libyenne",
+      "text": "**Saddam Haftar** va succéder à son père, le maréchal **Khalifa Haftar**, à la tête de l'**Armée nationale libyenne** (ANL), après un vote du **Parlement** lundi **21 décembre**. Khalifa Haftar règne en maître sur l'est et le sud du pays depuis une dizaine d'années. La **Libye** est scindée en deux depuis la chute de **Mouammar Khadafi** en 2011.",
+      "why": "Cette transmission du pouvoir militaire de père en fils consolide le camp Haftar dans l'est de la Libye, un pays toujours divisé depuis 2011. Elle pèse sur les équilibres politiques et diplomatiques de la région.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/21/en-libye-saddam-haftar-va-succeder-a-son-pere-a-la-tete-de-l-armee_6824106_3210.html", titre: 'En Libye, Saddam Haftar va succéder à son père, le maréchal Khalifa Haftar, à la tête de l’armée', extrait: 'Khalifa Haftar, qui règne en maître sur l’est et le sud de la Libye depuis une dizaine d’années, avait fait monter ces dernières années son fils Saddam. Récemment, il avait fait plusieurs déplacements diplomatiques pour représenter son père...' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/afrique/20261221-libye-fils-mar%C3%A9chal-haftar-choisi-reprendre-r%C3%AAnes-arm%C3%A9e-nationale-libyenne-saddam", titre: 'En Libye, le fils du maréchal Haftar choisi pour reprendre les rênes de l\'Armée nationale libyenne', extrait: 'Saddam Haftar, fils du maréchal Khalifa Haftar, a été choisi par le Parlement lundi pour succéder à son père à la tête de l\'Armée nationale libyenne. La Libye est scindée en deux depuis la chute de Mouammar Khadafi en 2011 et il prendra ain...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/afrique/20261221-en-libye-saddam-haftar-va-succ%C3%A9der-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e", titre: 'En Libye, Saddam Haftar va succéder à son père à la tête de l\'armée', extrait: 'Saddam Haftar va succéder à son père, le maréchal Khalifa Haftar, à la tête de l\'Armée nationale libyenne (ANL), au terme de plusieurs années d\'ascension au sein du pouvoir dans l\'est du pays après un vote lundi 21 décembre du Parlement.' }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Royaume-Uni : Philip Young, le « Pelicot britannique », condamné à la prison à vie",
+      "sujet": "Un ancien élu conservateur condamné pour avoir drogué et violé son ex-femme",
+      "text": "**Philip Young**, ancien élu conservateur britannique, a été condamné lundi **21 décembre** à la **prison à vie**, avec une période de sûreté d'au moins **24 ans**. Il a drogué et violé son ex-femme **Joanne Young** et l'a livrée à des inconnus recrutés en ligne pendant **treize ans**. L'affaire est comparée à celle de **Gisèle Pelicot** en France.",
+      "why": "Cette condamnation fait écho à l'affaire des viols de Mazan en France et met en lumière la soumission chimique. Elle montre que ce type de crimes, longtemps invisibles, aboutit désormais à des peines très lourdes.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/21/royaume-uni-au-dela-de-la-condamnation-de-philip-young-le-pelicot-britannique-une-serie-d-affaires-comparables_6824115_3210.html", titre: 'Royaume-Uni : au-delà de la condamnation de Philip Young, le « Pélicot » britannique, une série d’affaires comparables', extrait: 'Philip Young a été condamné, lundi 21 décembre, à au moins 24 ans de prison, pour avoir drogué et violé son ex-femme, Joanne, et invité des inconnus à abuser sexuellement d’elle. L’agence nationale de lutte contre la criminalité, qui a iden...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/affaire-des-viols-de-mazan/philip-young-condamne-a-la-prison-a-vie-pour-avoir-drogue-viole-et-livre-sa-femme-joanne-a-des-inconnus-pendant-treize-ans_8338802.html#xtor=RSS-3-[lestitres]", titre: 'Philip Young condamné à la prison à vie pour avoir drogué, violé et livré sa femme Joanne à des inconnus pendant treize ans', extrait: 'Cet ancien élu conservateur administrait de fortes doses de médicaments à son ex-femme et recrutait en ligne des hommes pour l\'agresser.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261221-royaume-uni-prison-%C3%A0-vie-pour-le-principal-accus%C3%A9-de-l-affaire-pelicot-britannique", titre: 'Royaume-Uni: prison à vie pour le principal accusé de l\'«affaire Pelicot» britannique', extrait: 'Philip Young, un Britannique reconnu coupable d\'avoir drogué et violé son ex-femme, Joanne Young, et de l\'avoir livrée à des inconnus pendant treize ans, a été condamné, lundi 21 décembre, à la prison à vie, assortie d\'une période de sûreté...' },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html", titre: 'Philip Young Sentenced to Life in Prison for Drugging and Raping Wife Along With Others', extrait: 'Philip Young invited men to sexually assault his unconscious wife, Joanne Young, for over a decade. The case echoed that of Gisèle Pelicot in France.' }
       ]
     }
   ],
@@ -1177,11 +1399,112 @@ window.SCOOP_DAYS['2026-12-21'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle fonction Amine Kessaci quitte-t-il chez Les Écologistes ?",
+          "c": [
+            "Porte-parole",
+            "Secrétaire national",
+            "Candidat à la présidentielle",
+            "Maire de Marseille"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo, Le Figaro et Libération parlent de ses fonctions de porte-parole."
+        },
+        {
+          "t": "vf",
+          "q": "Amine Kessaci quitte ses fonctions après l'accord conclu entre Les Écologistes et La France insoumise.",
+          "a": true,
+          "x": "Franceinfo et Le Figaro le disent : il ne peut ni partager ni incarner cet accord."
+        },
+        {
+          "t": "qcm",
+          "q": "Qui va succéder à Khalifa Haftar à la tête de l'Armée nationale libyenne ?",
+          "c": [
+            "Son fils Saddam",
+            "Son frère",
+            "Le Premier ministre",
+            "Un général américain"
+          ],
+          "a": 0,
+          "x": "Le Monde, France 24 et RFI annoncent la succession de Saddam Haftar après un vote du Parlement."
+        },
+        {
+          "t": "input",
+          "q": "Depuis la chute de quel dirigeant, en 2011, la Libye est-elle scindée en deux ?",
+          "a": [
+            "khadafi",
+            "kadhafi",
+            "mouammar khadafi",
+            "mouammar kadhafi",
+            "khaddafi"
+          ],
+          "x": "France 24 rappelle que la Libye est scindée depuis la chute de Mouammar Khadafi en 2011."
+        },
+        {
+          "t": "qcm",
+          "q": "À quelle peine Philip Young a-t-il été condamné le 21 décembre ?",
+          "c": [
+            "À la prison à vie",
+            "À 5 ans de prison",
+            "À une amende",
+            "À 24 mois avec sursis"
+          ],
+          "a": 0,
+          "x": "Franceinfo et RFI évoquent la prison à vie ; Le Monde précise au moins 24 ans."
+        },
+        {
+          "t": "vf",
+          "q": "Philip Young a drogué et violé son ex-femme pendant treize ans.",
+          "a": true,
+          "x": "Franceinfo et RFI parlent de treize ans."
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nPhilip Young, ancien élu conservateur britannique, a été condamné lundi 21 décembre à la prison à vie, avec une période de sûreté d'au moins 24 ans, pour avoir drogué et violé son ex-femme Joanne pendant treize ans et l'avoir livrée à des inconnus.\n\nÉcrivez un **titre** de 90 signes maximum.",
+          "max": 90,
+          "model": "Philip Young, le « Pelicot britannique », condamné à la prison à vie",
+          "crit": [
+            "90 signes maximum",
+            "Le sujet (Philip Young) et le fait (condamnation)",
+            "La peine (prison à vie)",
+            "Un titre clair, sans jargon"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [],
   "updates": [
-    { "at": "11:00", "stories": [10, 11] },
-    { "at": "14:00", "stories": [12, 13, 14] }
+    {
+      "at": "11:00",
+      "stories": [
+        10,
+        11
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        15,
+        16,
+        17
+      ]
+    }
   ]
 };
