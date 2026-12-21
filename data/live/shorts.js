@@ -1,20 +1,20 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-21T12:35:07.146Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-21T21:26:36.036Z' }, /*DATA*/{
  "date": "2026-12-21",
  "videos": [
   {
-   "id": "N4A_Ukm8SaI",
+   "id": "xt8ekKRsI-0",
    "source": "euronews",
-   "title": "Nouvelle attaque ukrainienne contre le pont de Crimée",
-   "published": "2026-12-20T14:54:41+00:00",
+   "title": "Le trafic suspendu sur le pont de Crimée après une nouvelle attaque ukrainienne",
+   "published": "2026-12-21T17:45:10+00:00",
    "story": 0,
    "curated": false
   },
   {
-   "id": "Q82TxsPH2SI",
-   "source": "franceinfo",
-   "title": "SUD-LIBAN : le dernier Noël des Casques bleus",
-   "published": "2026-12-20T20:01:10+00:00",
+   "id": "ZFYHCOkC6os",
+   "source": "France 24",
+   "title": "Liban : Emmanuel Macron va fêter Noël avec des soldats de la Finul",
+   "published": "2026-12-21T17:46:44+00:00",
    "story": 1,
    "curated": false
   },
@@ -27,11 +27,11 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-21T12:35:07.146Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "xUO3APffQT0",
-   "source": "TF1 INFO",
-   "title": "Projet terroriste déjoué : deux jeunes de 17 et 18 ans écroués",
-   "published": "2026-12-20T20:46:56+00:00",
-   "story": 3,
+   "id": "KcN729WQbeY",
+   "source": "France Inter",
+   "title": "Handball : les Bleues décrochent le titre européen et se qualifient pour les JO 2028",
+   "published": "2026-12-21T16:45:08+00:00",
+   "story": 9,
    "curated": false
   },
   {
@@ -43,282 +43,282 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-21T12:35:07.146Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "VerGBy7a1Yg",
-   "source": "TF1 INFO",
-   "title": "Vendu 18€, le jambon-beurre fait un carton à New York !",
-   "published": "2026-12-21T12:21:03+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ZPerx-cQ5FM",
-   "source": "Le Parisien",
-   "title": "Une invasion d'abeilles perturbe un match de foot au Bénin",
-   "published": "2026-12-21T12:20:30+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "MV6uUGzS3L0",
-   "source": "TV5MONDE Info",
-   "title": "Liban : manifestation de soutien au Hezbollah",
-   "published": "2026-12-21T12:13:34+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "xYZmx9y4GtA",
-   "source": "Le Parisien",
-   "title": "MK2 : un pan de plafond s'effondre sur les spectateurs",
-   "published": "2026-12-21T12:04:59+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "kH5m57kHO5Y",
-   "source": "France Inter",
-   "title": "Projet d'attaque terroriste visant LFI : \"Laurent Nuñez a été en dessous de tout\"",
-   "published": "2026-12-21T12:00:05+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "KL-MPrnWBQ8",
-   "source": "euronews",
-   "title": "Noël au palais présidentiel de Chypre : chants, cadeaux et joie pour petits et grands",
-   "published": "2026-12-21T11:58:27+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "XGk0Ln27jVA",
-   "source": "Brut",
-   "title": "Scènes de chaos aux championnats de France du 5 km.",
-   "published": "2026-12-21T11:57:36+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "_BMtrmUezXU",
-   "source": "franceinfo",
-   "title": "Julien Odoul, porte-parole du RN",
-   "published": "2026-12-21T11:33:45+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "cbBdJiTyqvI",
-   "source": "TF1 INFO",
-   "title": "Des faux médias gérés depuis l'étranger diffusent des fausses polémiques politiques",
-   "published": "2026-12-21T11:30:04+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "fA9uiHH47X0",
-   "source": "France 24",
-   "title": "Gabon : le droit de grève dans le viseur des autorités",
-   "published": "2026-12-21T11:13:05+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "itDG84ZFJAU",
-   "source": "franceinfo",
-   "title": "Marine Le Pen veut-elle un traitement de faveur judiciaire ?",
-   "published": "2026-12-21T10:56:47+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "lZQZ-eKg3Dk",
-   "source": "TF1 INFO",
-   "title": "❄️ Jusqu’à 120 cm en 48h : le soulagement dans les stations après les premières neiges",
-   "published": "2026-12-21T10:43:14+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "6uMur4uNq0k",
-   "source": "France Inter",
-   "title": "De Gaulle, un \"enfant au sale caractère\"",
-   "published": "2026-12-21T10:30:14+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "OUSnRd9cTfs",
-   "source": "franceinfo",
-   "title": "Une police de caractères contre le pillage des IA ?",
-   "published": "2026-12-21T10:01:41+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "2pxtYWCeNWs",
-   "source": "AFP",
-   "title": "États-Unis : JD Vance hué lors d'un discours",
-   "published": "2026-12-21T09:59:05+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "FxSY-wXO6yk",
-   "source": "HugoDécrypte",
-   "title": "Des poubelles flottantes ont été installées dans la baie de Sydney en Australie",
-   "published": "2026-12-21T09:52:06+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "O_VdfhWW8jI",
-   "source": "TF1 INFO",
-   "title": "🎄 400 € d'économies pour 3 nuits : ils échangent leur maison pour les vacances de Noël",
-   "published": "2026-12-21T09:36:16+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "6HCfdnAsOnU",
-   "source": "TV5MONDE Info",
-   "title": "Serbie : la Russie derrière l'explosion à Baric ?",
-   "published": "2026-12-21T09:10:05+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "RV1vhvX2s_g",
-   "source": "TF1 INFO",
-   "title": "Disparitions inquiétantes : comment des détectives amateurs relancent des enquêtes",
-   "published": "2026-12-21T09:07:44+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "2vXrEn2XZkk",
-   "source": "Brut",
-   "title": "Ray Gunn, le nouveau film d'animation de Brad Bird.",
-   "published": "2026-12-21T09:01:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "dTmnIDTjWyc",
-   "source": "Libération",
-   "title": "Les trois piliers de la méthode Mélenchon - Partie 3",
-   "published": "2026-12-21T09:00:23+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "SbtpKBhKX2k",
-   "source": "Le Monde",
-   "title": "Equateur : les images d’un cimetière détruit par les inondations",
-   "published": "2026-12-21T08:45:43+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ElkfXOfup50",
-   "source": "TF1 INFO",
-   "title": "Il lègue sa fortune estimée à 2 millions d'euros à sa ville !",
-   "published": "2026-12-21T07:29:10+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
    "id": "XsZdgN5WzHQ",
    "source": "franceinfo",
    "title": "Le chanteur Frankie Valli est m0rt à 92 ans",
    "published": "2026-12-21T06:39:07+00:00",
+   "story": 12,
+   "curated": false
+  },
+  {
+   "id": "qf0p6LOFnHk",
+   "source": "France 24",
+   "title": "Chine : l'avant-première de \"Dune 3\" annulée après une polémique sur le dalaï-lama",
+   "published": "2026-12-21T17:28:09+00:00",
+   "story": 14,
+   "curated": false
+  },
+  {
+   "id": "9sBmolNY_E4",
+   "source": "TF1 INFO",
+   "title": "Le geste de liberté d'une jeune iranienne de 13 ans",
+   "published": "2026-12-21T21:13:34+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "9jUtTE9p_CQ",
+   "id": "c3nbXeUz50A",
+   "source": "franceinfo",
+   "title": "soumission chimique : un ex-élu britannique condamné à la perpétuité",
+   "published": "2026-12-21T21:01:33+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "_alR_1drXe4",
+   "source": "France Inter",
+   "title": "Claude Monet, un artiste bougon ?",
+   "published": "2026-12-21T21:00:01+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "aoOikakcV74",
+   "source": "franceinfo",
+   "title": "Jouets spectaculaires : trop beaux pour être vrais",
+   "published": "2026-12-21T20:01:41+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "obehba1TYgc",
+   "source": "France Inter",
+   "title": "[Rediffusion] Mosimann : Peut-on aimer quelqu’un sans être aimé en retour ?",
+   "published": "2026-12-21T20:00:26+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "pB6PdXaoczM",
+   "source": "Le Parisien",
+   "title": "Il a transformé Montmartre en piste de danse avec une simple Wii",
+   "published": "2026-12-21T19:49:19+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "q2clhMJnma0",
+   "source": "franceinfo",
+   "title": "Un Noël très anglais chez les descendants de Charles Dickens",
+   "published": "2026-12-21T19:01:46+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "iOllVJFdPj8",
+   "source": "Brut",
+   "title": "Voici les principaux records climatiques battus en France en 2026.",
+   "published": "2026-12-21T19:00:42+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "eyh7edjw4VY",
    "source": "TV5MONDE Info",
-   "title": "Soudan : l'église médiévale de Dongola continue de révéler ses secrets aux archéologues ébahis",
-   "published": "2026-12-21T06:00:34+00:00",
+   "title": "Thaïlande : enquête ouverte pour traite d'humains",
+   "published": "2026-12-21T18:42:42+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "WqysoWLJlDo",
-   "source": "France Inter",
-   "title": "La formidable soirée de Merwane Benlazar",
-   "published": "2026-12-21T06:00:05+00:00",
+   "id": "-HzlLkPPRww",
+   "source": "TF1 INFO",
+   "title": "Ces Français font 10 heures de bus pour faire leurs achats en Espagne !",
+   "published": "2026-12-21T18:36:35+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "kxiTuzoSStE",
-   "source": "France Culture",
-   "title": "La stratégie de paix de Guillaume le Conquérant",
-   "published": "2026-12-21T06:00:00+00:00",
+   "id": "EENtFFxhJjQ",
+   "source": "Brut",
+   "title": "Une fresque à l'effigie de Salahdine Parnasse inaugurée à Aubervilliers.",
+   "published": "2026-12-21T18:31:38+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "lvUI7MNC66E",
-   "source": "franceinfo",
-   "title": "Robots humanoïdes, la révolution IA",
-   "published": "2026-12-21T05:55:59+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "za4ZHmdG5oI",
+   "id": "z-qDOoDt7mg",
    "source": "euronews",
-   "title": "France : les dégâts et les pertes économiques s'accumulent après les manifestations",
-   "published": "2026-12-21T05:30:40+00:00",
+   "title": "Serbie : Eurojust va aider à enquêter sur l'explosion meurtrière d'une usine de munitions",
+   "published": "2026-12-21T18:26:44+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "0YNjFcpuKu4",
-   "source": "Brut",
-   "title": "The Social Network : l'ouverture de cette scène culte",
-   "published": "2026-12-20T21:02:03+00:00",
+   "id": "4jfiLhOUYlc",
+   "source": "euronews",
+   "title": "Prague attend 780 000 à 800 000 touristes en décembre",
+   "published": "2026-12-21T18:26:13+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "ucg9HbajCEE",
+   "id": "F9e3e5MBAVM",
    "source": "franceinfo",
-   "title": "Le succès des maques LED",
-   "published": "2026-12-20T21:01:21+00:00",
+   "title": "Un nuage d'abeilles interrompt un match de foot au Bénin",
+   "published": "2026-12-21T18:00:47+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "fs7WygQCXFA",
-   "source": "France Inter",
-   "title": "Le fou rire de Sylvie Vartan pour “J’ai un problème” avec Johnny Hallyday",
-   "published": "2026-12-20T21:00:08+00:00",
+   "id": "jktlDxYQw4c",
+   "source": "Le Monde",
+   "title": "Le concert de Tiakola interrompu en Côte d’Ivoire à cause de nombreux malaises",
+   "published": "2026-12-21T18:00:46+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "q86pJIuqRT0",
-   "source": "France Inter",
-   "title": "Quand (D)Juno s'est mise au norvégien sur un coup de tête",
-   "published": "2026-12-20T20:00:29+00:00",
+   "id": "9hTVmytUvvU",
+   "source": "Le Parisien",
+   "title": "Placement de Denzel, 9 ans : la colère de ses proches paralyse le Morbihan",
+   "published": "2026-12-21T18:00:32+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "Q7b8_HxAyoM",
-   "source": "Brut",
-   "title": "Trois conseils d’un pro pour progresser aux fléchettes.",
-   "published": "2026-12-20T19:30:52+00:00",
+   "id": "XSgKRXid5JQ",
+   "source": "France 24",
+   "title": "Mali : 22 associations et ONG locales interdites par les autorités",
+   "published": "2026-12-21T17:50:22+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "Xvsy_0wY8Y8",
+   "id": "ashKbQCPgR0",
+   "source": "Le Monde",
+   "title": "Iran : Arefeh Azimi, une adolescente de 13 ans qui a fait irruption sur un terrain de football",
+   "published": "2026-12-21T17:30:42+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "O6ChirQa-qQ",
+   "source": "Le Parisien",
+   "title": "À 13 ans, elle brave l'interdit du voile devant tout un stade",
+   "published": "2026-12-21T17:21:44+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "s-FFcxiiOaQ",
+   "source": "Le Monde",
+   "title": "Que font les Ukrainiens quand il y a des alertes aériennes ?",
+   "published": "2026-12-21T17:00:50+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "lMHT0A2BTNQ",
+   "source": "Libération",
+   "title": "Une scientifique met en musique les propriétés de la matière",
+   "published": "2026-12-21T17:00:13+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "UslR7uAmpG8",
+   "source": "Le Parisien",
+   "title": "Coureurs piétinés à Vincennes : le chaos des France du 5 km",
+   "published": "2026-12-21T16:41:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "DFUerFHFyr0",
+   "source": "TV5MONDE Info",
+   "title": "Kenya : de réfugié soudanais à médecin",
+   "published": "2026-12-21T16:00:26+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "i5HC6yUGOoc",
    "source": "RFI",
-   "title": "1936, le Front populaire : l'union de la gauche au détriment des luttes indépendantistes",
-   "published": "2026-12-20T19:00:28+00:00",
+   "title": "AES - Iran : quels sont les intérêts derrière ce rapprochement ? #iran #sahel #mali #niger #burkina",
+   "published": "2026-12-21T16:00:25+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "6UXUOujuKyM",
+   "source": "TF1 INFO",
+   "title": "😲 Il vole la caméra d'une journaliste en plein direct à la TV brésilienne !",
+   "published": "2026-12-21T15:37:55+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "9F3auGHeSxQ",
+   "source": "Libération",
+   "title": "Soirée pizza 2027 à Marseille : \"on a peur de basculer dans le pire\"",
+   "published": "2026-12-21T15:19:43+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "2PwWb4C4vfE",
+   "source": "franceinfo",
+   "title": "Allemagne : en Saxe-Anhalt, l’AfD veut soutenir un art \"patriote\"",
+   "published": "2026-12-21T15:01:27+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "7T0WtLd03vw",
+   "source": "TF1 INFO",
+   "title": "Cyberattaques et vols de données : pourquoi la France est-elle si vulnérable ?",
+   "published": "2026-12-21T14:30:57+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "vFQJvPV3OV4",
+   "source": "Brut",
+   "title": "Plusieurs produits consommés à Noël peuvent contenir des concentrations importantes de cadmium.",
+   "published": "2026-12-21T14:22:34+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "u2pjl4QErY8",
+   "source": "AFP",
+   "title": "À Gaza, obligé de brûler du plastique face au froid hivernal",
+   "published": "2026-12-21T14:07:44+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "MgzOA2YkbHE",
+   "source": "TF1 INFO",
+   "title": "Des rafales jusqu'à 100 km/h : la tempête Diane a laissé des traces sur la côte basque",
+   "published": "2026-12-21T14:01:02+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "SbY_jkuSjyo",
+   "source": "HugoDécrypte",
+   "title": "⚠️ Cette démarche est à faire avant la présidentielle 2027",
+   "published": "2026-12-21T13:31:18+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "FDdJzfI1-Ok",
+   "source": "France 24",
+   "title": "Nigéria : deux femmes candidates à la présidentielle de janvier 2027",
+   "published": "2026-12-21T13:21:39+00:00",
    "story": null,
    "curated": false
   }
