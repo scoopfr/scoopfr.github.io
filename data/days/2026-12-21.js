@@ -319,6 +319,57 @@ window.SCOOP_DAYS['2026-12-21'] = {
           "name": "Libération",
           "url": "https://www.liberation.fr/international/moyen-orient/explosion-du-port-de-beyrouth-en-2020-quatre-haut-grades-de-larmee-arretes-au-liban-20261221_KVNQAQ65IFBSNDEWORJSW3IRHU/", titre: 'Explosion du port de Beyrouth en 2020 : quatre haut-gradés de l’armée arrêtés au Liban', extrait: 'Le juge Tarek Bitar, en charge du dossier devenu un symbole de l’impunité dans le pays, a ordonné ce lundi 21 décembre l’arrestation de quatre anciens responsables militaires.' }
       ]
+    },
+    {
+      "tag": "Culture",
+      "title": "Mort de Frankie Valli, voix des Four Seasons, à 92 ans",
+      "sujet": "Disparition d'une figure de la pop américaine des années 1960",
+      "text": "Le chanteur américain **Frankie Valli**, voix de tête du groupe **The Four Seasons**, est mort dimanche **20 décembre** à l'âge de **92 ans**. Le quatuor, créé en **1960**, est connu pour des succès comme **« Can't Take My Eyes Off You »**, **« December 1963 (Oh What a Night) »**, **« Sherry »** et **« Big Girls Don't Cry »**.",
+      "why": "Une nécrologie raconte une vie à travers son œuvre : ici, les titres qui ont marqué plusieurs générations. L'information est la même dans tous les médias ; ce sont l'angle et le choix des chansons citées qui changent d'une rédaction à l'autre.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/21/frankie-valli-le-chanteur-des-four-seasons-est-mort_6824008_3382.html", titre: "Frankie Valli, voix emblématique des Four Seasons, interprète du tube « Can’t Take My Eyes Off You », est mort à l’âge de 92 ans", extrait: "L’artiste américain, membre du célèbre quatuor créé en 1960, avait prêté sa voix de tête à plusieurs chansons populaires, comme « December 1963 (Oh What a Night) ». Il s’est éteint dimanche 20 décembre, à l’âge de 92 ans." },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo", titre: "Four Seasons singer Frankie Valli dies aged 92", extrait: "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You." },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/culture/musique/mort-de-frankie-valli-quatre-titres-inoubliables-du-crooner-des-four-seasons_8338323.html", titre: "Mort de Frankie Valli : quatre titres inoubliables du crooner des Four Seasons", extrait: "L'artiste italo-américain, interprète du mythique \"Can't Take My Eyes Off You\", est décédé dimanche, à l'âge de 92 ans. Retour sur quatre de ses plus grands succès." },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2308746/frankie-valli-mort-92-ans", titre: "Frankie Valli, voix légendaire des Four Seasons, s’éteint à 92 ans", extrait: "Il est notamment connu pour des chansons à succès comme Sherry et Big Girls Don’t Cry ." }
+      ]
+    },
+    {
+      "tag": "Culture",
+      "title": "Mort de Mohamed Mounir, « roi » de la pop égyptienne, à 72 ans",
+      "sujet": "Disparition d'une icône de la musique du monde arabe",
+      "text": "Le chanteur égyptien **Mohamed Mounir**, surnommé **« El-King »**, est mort à l'âge de **72 ans**. Il mêlait **modernité** et **héritage nubien**, avec des influences pop, jazz et reggae, et était depuis des décennies l'un des artistes les plus influents du monde arabe.",
+      "why": "Le surnom « El-King » et l'ampleur des hommages montrent le poids de l'artiste bien au-delà de l'Égypte. Deux rédactions de pays différents (France et Royaume-Uni) rapportent la même disparition.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/21/mort-de-mohamed-mounir-icone-engagee-de-la-pop-egyptienne-a-l-age-de-72-ans_6824072_3382.html", titre: "Mort de Mohamed Mounir, icône engagée de la pop égyptienne, à l’âge de 72 ans", extrait: "Devenu une légende bien au-delà de l’Egypte, « El-King » a su marier modernité et héritage nubien pour toucher plusieurs générations à travers le monde arabe." },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies", titre: "King of Egyptian pop Mohamed Mounir dies aged 72", extrait: "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres Mohamed Mounir, the Egyptian singer with a distinctive voice who for decades was one of the Arab world’s most influential performers, di..." }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Chine : la sortie du film « Dune. Troisième partie » menacée à cause du dalaï-lama",
+      "sujet": "Une référence à la figure du dalaï-lama dans un costume de film irrite Pékin",
+      "text": "La sortie en **Chine** du film **« Dune. Troisième partie »** est **compromise** : après des interviews de la cheffe costumière évoquant le **dalaï-lama** comme source d'inspiration pour les tenues de **Timothée Chalamet**, des **avant-premières** ont été annulées. Pékin a martelé lundi **21 décembre** que le chef religieux se livre à des « activités séparatistes antichinoises ».",
+      "why": "Le régime chinois considère le dalaï-lama comme une figure hostile : une simple référence dans un costume suffit à bloquer un blockbuster. C'est un exemple de la façon dont la politique pèse sur la diffusion des films en Chine.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/21/en-chine-la-sortie-du-film-dune-troisieme-partie-compromise-a-cause-d-une-reference-au-dalai-lama_6824058_3210.html", titre: "En Chine, la sortie du film « Dune. Troisième partie » compromise à cause d’une référence au dalaï-lama", extrait: "Après la parution d’interviews de la cheffe costumière évoquant la figure honnie du régime chinois comme source d’inspiration pour les tenues de Timothée Chalamet, des avant-premières du film ont été annulées." },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/culture/cinema/la-sortie-du-nouveau-dune-menacee-en-chine-a-cause-dun-costume-inspire-du-dalai-lama-20261221_XVYVTQBS3VGKXGRIN4XCDG6EWQ/", titre: "La sortie du nouveau «Dune» menacée en Chine à cause d’un costume inspiré du dalaï-lama", extrait: "Pékin a martelé ce lundi 21 décembre que le chef religieux se livre à «activités séparatistes antichinoise» alors que les projections du blockbuster et les avant-premières en présence du réalisateur ont été annulées dans le pays." }
+      ]
     }
   ],
   "memo": [
@@ -998,10 +1049,139 @@ window.SCOOP_DAYS['2026-12-21'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "À quel âge est mort Frankie Valli, voix des Four Seasons ?",
+          "c": [
+            "92 ans",
+            "72 ans",
+            "82 ans",
+            "65 ans"
+          ],
+          "a": 0,
+          "x": "Le Monde, BBC News, franceinfo et Radio-Canada donnent tous 92 ans.",
+          "qv": [
+            "Quel âge avait Frankie Valli à sa mort ?",
+            "Frankie Valli, chanteur des Four Seasons, est mort à quel âge ?",
+            "Quel est l'âge du chanteur des Four Seasons au moment de son décès ?",
+            "Selon la BBC et Le Monde, à quel âge s'est éteint Frankie Valli ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel est le titre du tube des Four Seasons cité par Le Monde, franceinfo et la BBC, qui commence par « Can't Take My Eyes Off… » ?",
+          "a": [
+            "you",
+            "can't take my eyes off you",
+            "can’t take my eyes off you"
+          ],
+          "x": "Il s'agit de « Can't Take My Eyes Off You ».",
+          "qv": [
+            "Complétez le tube de Frankie Valli : « Can't Take My Eyes Off … ».",
+            "Quel mot termine le titre « Can't Take My Eyes Off … » ?",
+            "Quel dernier mot du titre célèbre interprété par Frankie Valli ?",
+            "Complétez : « Can't Take My Eyes Off … », tube des Four Seasons."
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel surnom est donné au chanteur égyptien Mohamed Mounir ?",
+          "c": [
+            "El-King",
+            "El-Maestro",
+            "Le Sphinx",
+            "Le Pharaon"
+          ],
+          "a": 0,
+          "x": "Le Monde parle de « El-King » ; The Guardian le présente comme le « king of Egyptian pop ».",
+          "qv": [
+            "Comment surnomme-t-on Mohamed Mounir ?",
+            "Quel surnom porte la star de la pop égyptienne disparue ?",
+            "Selon Le Monde, quel est le surnom de Mohamed Mounir ?",
+            "Mohamed Mounir est connu sous quel surnom ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Les avant-premières de « Dune. Troisième partie » ont été annulées en Chine.",
+          "a": true,
+          "x": "Le Monde et Libération rapportent l'annulation d'avant-premières.",
+          "vv": [
+            {
+              "q": "En Chine, des avant-premières du nouveau « Dune » ont été annulées.",
+              "a": true,
+              "x": "Le Monde et Libération le confirment."
+            },
+            {
+              "q": "Le film « Dune. Troisième partie » est sorti sans difficulté en Chine.",
+              "a": false,
+              "x": "Sa sortie est compromise."
+            },
+            {
+              "q": "Le dalaï-lama a servi de source d'inspiration aux costumes de Timothée Chalamet, selon la cheffe costumière.",
+              "a": true,
+              "x": "C'est ce que disent ses interviews citées par Le Monde."
+            },
+            {
+              "q": "Pékin a salué le dalaï-lama lundi 21 décembre.",
+              "a": false,
+              "x": "Pékin a martelé qu'il se livre à des activités séparatistes antichinoises."
+            }
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Frankie Valli est mort le dimanche 20 décembre.",
+          "a": true,
+          "x": "Le Monde et Le Figaro précisent dimanche 20 décembre.",
+          "vv": [
+            {
+              "q": "Le chanteur des Four Seasons s'est éteint dimanche 20 décembre.",
+              "a": true,
+              "x": "Date donnée par Le Monde."
+            },
+            {
+              "q": "Les Four Seasons ont été créés en 1990.",
+              "a": false,
+              "x": "Le quatuor a été créé en 1960."
+            },
+            {
+              "q": "Frankie Valli est connu pour sa voix de tête.",
+              "a": true,
+              "x": "Le Monde parle de sa voix de tête."
+            },
+            {
+              "q": "Frankie Valli est mort lundi 21 décembre.",
+              "a": false,
+              "x": "Il est mort dimanche 20 décembre."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe chanteur américain Frankie Valli, voix de tête des Four Seasons et interprète de « Can't Take My Eyes Off You », est mort dimanche 20 décembre à l'âge de 92 ans.\n\nÉcrivez un **titre** de 90 signes maximum.",
+          "max": 90,
+          "model": "Frankie Valli, voix des Four Seasons, est mort à 92 ans",
+          "crit": [
+            "90 signes maximum",
+            "Le sujet (Frankie Valli) et le fait (sa mort)",
+            "L'âge",
+            "Un titre clair, sans jargon"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [],
   "updates": [
-    { "at": "11:00", "stories": [10, 11] }
+    { "at": "11:00", "stories": [10, 11] },
+    { "at": "14:00", "stories": [12, 13, 14] }
   ]
 };
