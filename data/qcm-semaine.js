@@ -1,1174 +1,1230 @@
 /* Scoop — QCM blanc de la semaine (écrit par la routine du lundi, consigne scripts/QCM_HEBDO_PROMPT.md) */
 window.SCOOP_QCM_SEMAINE = {
-  "semaine": "2026-12-14",
-  "du": "2026-12-07",
-  "au": "2026-12-13",
-  "updated": "2026-12-14T09:25:00+01:00",
+  "semaine": "2026-12-21",
+  "du": "2026-12-14",
+  "au": "2026-12-20",
+  "updated": "2026-12-21T09:40:00+01:00",
   "duree": 30,
   "questions": [
     {
       "dom": "actu",
-      "date": "2026-12-07",
-      "q": "Quel ancien chef d'état-major israélien a annoncé le 6 décembre être en mesure de former un gouvernement pour remplacer Benyamin Nétanyahou ?",
+      "date": "2026-12-14",
+      "q": "Dans quelle ville David Lisnard, maire de Cannes et candidat de Nouvelle Énergie à la présidentielle, a-t-il tenu son premier grand meeting de campagne le 13 décembre 2026 ?",
       "c": [
-        "Gadi Eisenkot",
-        "Yaïr Lapid",
-        "Benny Gantz",
-        "Naftali Bennett"
+        "Lyon",
+        "Marseille",
+        "Toulouse",
+        "Lille"
       ],
       "a": 0,
-      "x": "Gadi Eisenkot, centriste de 66 ans, a annoncé un gouvernement « d'urgence » minoritaire ; il avait sept jours pour obtenir la confiance de la Knesset.",
+      "x": "David Lisnard a réuni ses partisans à l'Eurexpo de Lyon ; son entourage revendique 15 000 personnes, un chiffre non vérifié de façon indépendante.",
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/06/en-israel-gadi-eisenkot-reussit-a-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_6818857_3210.html"
+          "url": "https://www.lemonde.fr/politique/article/2026/12/14/presidentielle-2027-a-lyon-la-vague-david-lisnard-a-deferle-avec-un-discours-de-droite-affirme_6821502_823448.html"
         },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_8317470.html#xtor=RSS-3-[lestitres]"
+          "url": "https://www.franceinfo.fr/elections/reportage-on-vient-voir-l-homme-providentiel-au-meeting-de-david-lisnard-a-lyon-l-espoir-retrouve-des-electeurs-de-droite_8327466.html#xtor=RSS-3-[lestitres]"
         },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261206-isra%C3%ABl-le-centriste-gadi-eisenkot-annonce-%C3%AAtre-en-mesure-de-former-un-gouvernement"
+          "url": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-%C3%A0-lyon-david-lisnard-teste-sa-popularit%C3%A9-et-cible-l-extr%C3%AAme-gauche"
         },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/moyen-orient/israel-gadi-eisenkot-a-annonce-etre-mesure-de-former-un-gouvernement-20261206_CGEMZLZUEBBQXKXOQCTB3G6S6Y/"
-        },
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-07",
-      "q": "Quel président sortant a été réélu pour un troisième mandat en Gambie avec 39 % des voix lors du scrutin du 5 décembre ?",
-      "c": [
-        "Adama Barrow",
-        "Ousainu Darboe",
-        "Yahya Jammeh",
-        "Macky Sall"
-      ],
-      "a": 0,
-      "x": "Adama Barrow, 61 ans, l'a emporté de justesse face à l'ancien vice-président Ousainu Darboe, alors qu'il avait promis de ne pas s'éterniser au pouvoir.",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/06/presidentielle-en-gambie-adama-barrow-reelu-pour-un-troisieme-mandat-malgre-les-critiques-sur-la-limitation-des-mandats_6818861_3212.html"
-        },
-        {
-          "name": "France 24",
-          "url": "https://www.france24.com/fr/afrique/20261206-en-gambie-le-pr%C3%A9sident-adama-barrow-rempile-pour-un-troisi%C3%A8me-mandat"
-        },
-        {
-          "name": "RFI",
-          "url": "https://www.rfi.fr/fr/afrique/20261206-pr%C3%A9sidentielle-en-gambie-le-sortant-adama-barrow-r%C3%A9%C3%A9lu-pour-un-troisi%C3%A8me-mandat"
-        },
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-07",
-      "q": "Le procès de Vincent Bolloré pour corruption d'agent public étranger s'est ouvert le 7 décembre à Paris. Quel pays est au cœur de cette accusation ?",
-      "c": [
-        "Le Togo",
-        "Le Cameroun",
-        "La Côte d'Ivoire",
-        "Le Sénégal"
-      ],
-      "a": 0,
-      "x": "Le groupe est soupçonné d'avoir conseillé à moindre coût la campagne de Faure Gnassingbé, au Togo, en échange de contrats portuaires (faits de 2009-2011) ; le milliardaire encourt dix ans de prison.",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/06/pourquoi-vincent-bollore-est-renvoye-devant-le-tribunal-pour-corruption-d-agent-public-etranger-au-togo_6818834_3224.html"
-        },
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/economie/vincent-bollore/conseils-en-communication-contrats-portuaires-on-vous-explique-pourquoi-vincent-bollore-est-juge-a-paris-pour-corruption-au-togo_8312355.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261207-vincent-bollor%C3%A9-comparait-devant-la-justice-fran%C3%A7aise-pour-des-soup%C3%A7ons-de-corruption-au-togo"
-        },
-        {
-          "name": "Libération",
-          "url": "https://www.liberation.fr/idees-et-debats/editorial/proces-de-bollore-pour-corruption-en-afrique-le-milliardaire-est-loin-davoir-perdu-sa-mainmise-20261206_7X3FOJYOG5FN7AXOJBRSKI7ZMY/"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-07",
-      "q": "Quel montant le gouvernement a-t-il annoncé le 7 décembre pour son plan d'adaptation de la France au réchauffement climatique sur cinq ans ?",
-      "c": [
-        "50 milliards d'euros",
-        "5 milliards d'euros",
-        "15 milliards d'euros",
-        "150 milliards d'euros"
-      ],
-      "a": 0,
-      "x": "Présenté par la ministre de la Transition écologique Monique Barbut, ce plan vise à adapter écoles, hôpitaux, logements, transports et forêts à la chaleur et aux incendies.",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/planete/article/2026/12/07/canicule-monique-barbut-annonce-que-le-gouvernement-va-investir-50-milliards-d-euros-pour-faire-face-a-la-montee-des-temperatures-et-aux-incendies_6819083_3244.html"
-        },
-        {
-          "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261207-france-apr%C3%A8s-l-%C3%A9t%C3%A9-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros-pour-l-adaptation"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-07",
-      "q": "Quelle artiste a signé les six vitraux contemporains inaugurés le 7 décembre par Emmanuel Macron à Notre-Dame de Paris ?",
-      "c": [
-        "Claire Tabouret",
-        "Sophie Calle",
-        "Annette Messager",
-        "Orlan"
-      ],
-      "a": 0,
-      "x": "Les six vitraux de la peintre Claire Tabouret, consacrés à la Pentecôte, sont critiqués par des défenseurs du patrimoine, comme l'association Sites et monuments.",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/incendie-de-notre-dame/article/2026/12/07/notre-dame-de-paris-emmanuel-macron-inaugure-les-nouveaux-vitraux-de-la-cathedrale-voulus-par-l-eglise-mais-critiques-par-les-defenseurs-du-patrimoine_6819077_5450561.html"
-        },
-        {
-          "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261207-france-les-six-nouveaux-vitraux-controvers%C3%A9s-de-notre-dame-de-paris-d%C3%A9voil%C3%A9s-ce-lundi"
-        },
-        {
-          "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/culture/patrimoine/notre-dame-de-paris-decouvrez-en-images-les-nouveaux-vitraux-de-la-cathedrale-20261207"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-07",
-      "q": "Quel journal britannique, coproducteur du documentaire israélien « NAZA » sur le ciblage par intelligence artificielle à Gaza, le diffuse gratuitement en ligne ?",
-      "c": [
-        "The Guardian",
-        "The Times",
-        "The Daily Telegraph",
-        "The Independent"
-      ],
-      "a": 0,
-      "x": "Le film, sous-titré en 24 langues, donne la parole sous couvert d'anonymat à 24 soldats et membres du renseignement israéliens.",
-      "sources": [
-        {
-          "name": "AFP (via Le Figaro)",
-          "url": "https://www.lefigaro.fr/flash-actu/le-documentaire-israelien-naza-disponible-gratuitement-en-ligne-20261207"
-        },
-        {
-          "name": "Le Temps",
-          "url": "https://www.letemps.ch/monde/le-documentaire-israelien-naza-desormais-disponible-gratuitement-en-ligne"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-08",
-      "q": "Dans quel Land allemand l'AfD a-t-elle pris la tête du gouvernement régional le 8 décembre, une première pour l'extrême droite depuis 1945 ?",
-      "c": [
-        "La Saxe-Anhalt",
-        "La Thuringe",
-        "La Saxe",
-        "Le Brandebourg"
-      ],
-      "a": 0,
-      "x": "Ulrich Siegmund (AfD) a été élu ministre-président de la Saxe-Anhalt au second tour, avec 44 voix, rompant le « cordon sanitaire ».",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/08/saxe-anhalt-ulrich-siegmund-candidat-du-parti-d-extreme-droite-afd-elu-a-la-tete-du-land-une-premiere-en-allemagne-depuis-1945_6819455_3211.html"
-        },
-        {
-          "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261208-allemagne-l-extr%C3%AAme-droite-prend-la-t%C3%AAte-de-la-r%C3%A9gion-de-saxe-anhalt-une-premi%C3%A8re-depuis-1945"
-        },
-        {
-          "name": "Libération",
-          "url": "https://www.liberation.fr/international/europe/allemagne-au-parlement-de-saxe-anhalt-lafd-rate-dun-rien-lelection-au-premier-tour-un-nouveau-vote-attendu-20261208_PNZ7MHOFEVBH3HHHYBT3CXS5Z4/"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-08",
-      "q": "Quel pays a annoncé que les réseaux sociaux à « fil infini » seront interdits aux moins de 16 ans à partir du 26 mai 2027 ?",
-      "c": [
-        "Le Royaume-Uni",
-        "Le Canada",
-        "L'Irlande",
-        "La Nouvelle-Zélande"
-      ],
-      "a": 0,
-      "x": "Le gouvernement britannique suit l'exemple australien ; la mesure vise des fonctionnalités (fil infini, incitations à rester connecté) plutôt que des contenus.",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/08/au-royaume-uni-l-interdiction-des-reseaux-sociaux-aux-moins-de-16-ans-prendra-effet-en-mai-2027_6819223_4408996.html"
-        },
-        {
-          "name": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261207-royaume-uni-privera-adolescents-moins-de-16-ans-reseaux-sociaux-26-mai-2027"
-        },
-        {
-          "name": "AFP (via Le Figaro)",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/royaume-uni-les-reseaux-sociaux-interdits-aux-moins-de-16-ans-des-le-26-mai-2027-20261207"
-        },
-        {
-          "name": "Le Temps (Suisse)",
-          "url": "https://www.letemps.ch/economie/au-royaume-uni-les-moins-de-16-ans-prives-de-reseaux-sociaux-des-mai-2027"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-08",
-      "q": "Quel télescope spatial de la Nasa, au champ de vision plus de 100 fois plus large que celui de Hubble, a dévoilé ses premières images début décembre ?",
-      "c": [
-        "Le télescope Nancy Grace Roman",
-        "Le télescope James Webb",
-        "Le télescope Kepler",
-        "Le télescope Spitzer"
-      ],
-      "a": 0,
-      "x": "Lancé en août, le télescope Roman observe depuis 1,5 million de kilomètres de la Terre ; il doit cartographier le cosmos et découvrir des milliers d'exoplanètes.",
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/sciences/espace/la-nasa-devoile-les-premieres-images-du-telescope-roman-charge-de-cartographier-le-cosmos_8319048.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/08/nasa-devoile-les-premieres-images-du-telescope-spatial-roman-fenetre-geante-sur-le-cosmos"
-        },
-        {
-          "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2305519/roman-telescope-spatial-nancy-grace-roman"
-        },
-        {
-          "name": "Le Temps (Suisse)",
-          "url": "https://www.letemps.ch/sciences/paradis-pour-les-yeux-et-images-epoustouflantes-la-nasa-devoile-les-premiers-cliches-de-son-telescope-roman"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-08",
-      "q": "Quel diffuseur a obtenu les droits télévisés de la Ligue 1 de football pour la période 2027-2032 ?",
-      "c": [
-        "beIN Sports",
-        "Disney+",
-        "Canal+",
-        "DAZN"
-      ],
-      "a": 0,
-      "x": "La chaîne qatarie paiera en moyenne 300 millions d'euros par saison (de 280 à 335 millions) ; la Ligue de football professionnel a écarté l'offre de Disney+.",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/football/article/2026/12/08/bein-sports-obtient-les-droits-televisuels-de-la-ligue-1-de-football-pour-la-periode-2027-2032_6819542_1616938.html"
-        },
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/sports/foot/ligue-1/bein-sports-remporte-l-appel-d-offres-pour-les-droits-tv-de-la-ligue-1-pour-la-periode-2027-2032_8315217.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "name": "Libération",
-          "url": "https://www.liberation.fr/economie/medias/ligue-1-les-droits-tele-2027-2032-attribues-a-bein-sports-20261208_D4HCXYD7WBF5LEBFQXUB2RFR3E/"
+          "url": "https://www.liberation.fr/politique/a-lyon-lisnard-reussit-sa-demonstration-de-force-et-chasse-a-droite-toute-20261213_NV26K7EDTFACDA3NSTL6ILTPO4/"
         },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/sport/football/ligue-1/4268750-20261208-droits-tv-bein-sports-rafle-mise-contre-disney-offre-300-millions-euros-saison?at_medium=display&at_campaign=149"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-08",
-      "q": "Quelle élue démocrate a annoncé qu'elle serait candidate en 2028 au siège de sénateur de New York laissé par Chuck Schumer, renonçant à la présidentielle ?",
-      "c": [
-        "Alexandria Ocasio-Cortez",
-        "Nancy Pelosi",
-        "Kamala Harris",
-        "Elizabeth Warren"
-      ],
-      "a": 0,
-      "x": "« AOC », élue à la Chambre des représentants depuis 2018 et figure de la gauche progressiste, renonce ainsi à briguer l'investiture démocrate pour la Maison-Blanche.",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/08/etats-unis-alexandria-ocasio-cortez-annonce-sa-candidature-au-senat-en-2028_6819495_3210.html"
-        },
-        {
-          "name": "Libération",
-          "url": "https://www.liberation.fr/international/amerique/candidate-au-senat-en-2028-alexandria-ocasio-cortez-renonce-a-la-maison-blanche-20261208_XLO5FC2HMFBSNBFQFCTEELKRJA/"
-        },
-        {
-          "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/monde/etats-unis/alexandria-ocasio-cortez-figure-de-la-gauche-aux-etats-unis-sera-candidate-au-senat-en-2028-et-renonce-a-lelection-presidentielle-c025539a-f322-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-        },
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-09",
-      "q": "Sur la première partie de quel texte Sébastien Lecornu a-t-il engagé la responsabilité de son gouvernement par le 49.3, le 8 décembre ?",
-      "c": [
-        "Le projet de loi de financement de la Sécurité sociale (PLFSS) pour 2027",
-        "Le projet de loi de finances (budget de l'État) pour 2027",
-        "La loi de programmation militaire",
-        "Le projet de loi sur l'immigration"
-      ],
-      "a": 0,
-      "x": "Faute de compromis à l'Assemblée, le Premier ministre a utilisé le 49.3 sur le PLFSS ; la gauche a répondu par deux motions de censure.",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/09/budget-2027-sebastien-lecornu-entame-son-marathon-de-49-3-en-esperant-echapper-a-la-censure-grace-au-rn_6819723_823448.html"
-        },
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261208-budget-de-la-s%C3%A9cu-s%C3%A9bastien-lecornu-d%C3%A9gaine-le-49-3-la-gauche-d%C3%A9pose-deux-motions-de-censure"
+          "url": "https://www.20minutes.fr/politique/4269856-20261214-direct-presidentielle-2027-melenchon-adresse-0-20-lisnard?at_medium=display&at_campaign=149"
         },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/economie-et-social/081226/budget-de-la-secu-lecornu-degaine-le-49-3-en-misant-sur-la-non-censure-du-rn"
-        },
-        {
-          "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/08/france-sebastien-lecornu-engage-la-responsabilite-du-gouvernement-sur-le-budget-de-la-secu"
+          "url": "https://www.mediapart.fr/journal/politique/131226/au-meeting-de-david-lisnard-les-clins-d-oeil-l-extreme-droite-concurrencent-les-outrances-liberales"
         }
       ]
     },
     {
       "dom": "actu",
-      "date": "2026-12-09",
-      "q": "Dans quelle ville se trouve le Kingdom Center, gratte-ciel de 99 étages touché le 9 décembre par un projectile des houthistes (13 blessés) ?",
+      "date": "2026-12-14",
+      "q": "Dans quel État américain s'est tenu le sommet du G20 des 14 et 15 décembre 2026, organisé par Donald Trump ?",
       "c": [
-        "Riyad",
-        "Djeddah",
-        "Dubaï",
-        "Doha"
+        "La Floride",
+        "Le Texas",
+        "La Californie",
+        "New York"
       ],
       "a": 0,
-      "x": "La frappe sur ce gratte-ciel emblématique de la capitale saoudienne marque une nouvelle escalade entre les houthistes du Yémen et l'Arabie saoudite.",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/09/les-houthistes-ciblent-la-tour-kingdom-center-au-c-ur-de-riyad-apres-des-frappes-saoudiennes-meurtrieres-au-yemen_6819652_3210.html"
-        },
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/une-tour-emblematique-de-riyad-touchee-apres-une-frappe-houthie_8320983.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2306036/houthis-kingdom-center-riyad"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-09",
-      "q": "À combien le gouvernement français a-t-il abaissé, le 9 décembre, sa prévision de croissance pour 2027 ?",
-      "c": [
-        "0,5 %",
-        "1 %",
-        "1,4 %",
-        "2 %"
-      ],
-      "a": 0,
-      "x": "Le ministre de l'Économie Roland Lescure a divisé par deux la prévision pour 2027 (contre 1 % initialement), tout en maintenant un objectif de déficit public de 5 %.",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/09/le-gouvernement-francais-divise-par-deux-sa-prevision-de-croissance-pour-2027-a-0-5-contre-1-prevu-initialement_6819756_3234.html"
-        },
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/economie/la-prevision-de-croissance-pour-2027-sera-a-0-5-plutot-que-1-declare-ministre-de-l-economie_8321205.html#xtor=RSS-3-[lestitres]"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-09",
-      "q": "Ginette Kolinka, rescapée d'Auschwitz-Birkenau morte le 9 décembre à 101 ans, formait un trio de « copines de déportation » avec Marceline Loridan-Ivens et quelle autre déportée ?",
-      "c": [
-        "Simone Veil",
-        "Germaine Tillion",
-        "Lucie Aubrac",
-        "Gisèle Halimi"
-      ],
-      "a": 0,
-      "x": "Déportée en avril 1944 à 19 ans, Ginette Kolinka a témoigné pendant une vingtaine d'années dans les écoles ; elle était la dernière du trio formé avec Simone Veil et Marceline Loridan-Ivens.",
+      "x": "Le G20 s'est tenu au golf de Doral, près de Miami, en Floride, propriété de Donald Trump : la presse a pointé des conflits d'intérêts.",
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/societe/antisemitisme/ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah-est-morte-a-l-age-de-101-ans_8322267.html"
+          "url": "https://www.franceinfo.fr/monde/g20/guerre-en-ukraine-regulation-de-l-ia-treve-commerciale-entre-la-chine-et-les-etats-unis-quels-seront-les-sujets-abordes-lors-du-g20-qui-demarre-lundi-en-floride_8327454.html#xtor=RSS-3-[lestitres]"
         },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans"
-        },
-        {
-          "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261209-rescap%C3%A9e-d-auschwitz-et-passeuse-de-m%C3%A9moire-ginette-kolinka-est-morte-%C3%A0-101-ans"
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261214-le-sommet-du-g20-s-ouvre-%C3%A0-miami-sous-haute-s%C3%A9curit%C3%A9-la-maison-blanche-temp%C3%A8re-les-attentes"
         },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/ginette-kolinka-rescapee-d-auschwitz-birkenau-est-morte-a-101-ans-20261209"
-        },
-        {
-          "name": "Libération",
-          "url": "https://www.liberation.fr/sciences/histoire/mort-de-ginette-kolinka-inlassable-memoire-des-camps-20261209_7MIYYDGGHNEXRIIBOCU3LYLQWM/"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-10",
-      "q": "À quel niveau la Réserve fédérale américaine a-t-elle relevé son taux directeur le 9 décembre, malgré l'opposition de Donald Trump ?",
-      "c": [
-        "Une fourchette de 4 % à 4,25 %",
-        "Une fourchette de 3,5 % à 3,75 %",
-        "Une fourchette de 4,5 % à 4,75 %",
-        "Une fourchette de 5 % à 5,25 %"
-      ],
-      "a": 0,
-      "x": "La Fed a relevé son taux d'un quart de point, à l'unanimité, pour contrer l'inflation, et prévoit au moins deux hausses en 2027 ; Donald Trump juge ces hausses « très injustes ».",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/10/la-fed-releve-ses-taux-pour-contrer-l-inflation-donald-trump-denonce-une-volonte-de-tuer-l-economie-americaine_6819857_3234.html"
-        },
-        {
-          "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/09/la-fed-releve-ses-taux-et-prevoit-dautres-hausses-en-2027-malgre-trump"
+          "url": "https://www.lefigaro.fr/international/macron-dit-avoir-insiste-aupres-de-trump-sur-le-soutien-a-l-ukraine-a-la-veille-du-g20-20261214"
         },
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/economie-la-fed-releve-ses-taux-sourde-aux-pressions-de-trump_294396"
-        },
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2306078/augmentation-taux-directeur-banque-canada-decembre-2026"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-10",
-      "q": "Quelle chaîne le groupe TF1 a-t-il entrepris de racheter en ouvrant des négociations exclusives en décembre ?",
-      "c": [
-        "M6",
-        "France 2",
-        "Canal+",
-        "Arte"
-      ],
-      "a": 0,
-      "x": "Quatre ans après l'échec d'un premier rapprochement, TF1 veut créer un géant français du streaming gratuit ; Bouygues détiendrait 45 % du nouvel ensemble et RTL Group 15 %.",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/10/le-groupe-tf1-ouvre-des-negociations-exclusives-pour-racheter-m6-quatre-ans-apres-une-premiere-tentative-de-rapprochement-avortee_6819856_3234.html"
-        },
-        {
-          "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/medias/le-groupe-tf1-lance-un-projet-d-acquisition-de-m6-quatre-ans-apres-une-premiere-tentative-avortee-de-rapprochement-20261209"
-        },
-        {
-          "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/arts-stars/medias/4269018-20261210-tf1-relance-projet-rachat-m6-quatre-ans-apres-echec-fusion?at_medium=display&at_campaign=149"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-10",
-      "q": "Combien de personnes sans domicile l'Insee a-t-il recensées en France au printemps 2025, selon sa première grande enquête depuis quinze ans ?",
-      "c": [
-        "Au moins 343 000",
-        "Environ 143 000",
-        "Environ 34 000",
-        "Environ 1,3 million"
-      ],
-      "a": 0,
-      "x": "Leur nombre a plus que doublé en treize ans ; près d'un tiers sont des mineurs, et environ 40 000 vivent à la rue, les autres étant hébergés.",
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/societe/pauvrete/age-sexe-situation-familiale-qui-sont-les-343-000-personnes-sans-domicile-fixe-dans-l-hexagone_8323389.html"
+          "url": "https://www.courrierinternational.com/article/etats-unis-un-melange-des-genres-donald-trump-accueille-le-g20-sur-son-golf-prive_295221"
         },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261210-france-343000-personnes-sans-domicile-en-2025-dont-pr%C3%A8s-d-un-tiers-de-mineurs-selon-l-insee"
-        },
-        {
-          "name": "Libération",
-          "url": "https://www.liberation.fr/economie/social/en-france-le-nombre-de-personnes-sans-domicile-a-plus-que-double-en-treize-ans-20261210_VBIKZWTJENHFZHPMJWTWARULG4/"
-        },
-        {
-          "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/societe/4269163-20261210-davantage-enfants-familles-immigres-nombre-personnes-domicile-double-france"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-10",
-      "q": "Quelle juriste sud-africaine, ancienne juge à la Cour pénale internationale, a reçu le 10 décembre à Oslo le prix Nobel de la paix 2026 ?",
-      "c": [
-        "Navi Pillay",
-        "Fatou Bensouda",
-        "Michelle Bachelet",
-        "Louise Arbour"
-      ],
-      "a": 0,
-      "x": "Ancienne haute-commissaire de l'ONU aux droits de l'homme, Navi Pillay, 85 ans, a dénoncé des attaques « honteuses » contre la justice internationale, dont les sanctions américaines contre la CPI.",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/10/la-prix-nobel-de-la-paix-navanethem-pillay-fustige-les-attaques-honteuses-des-grandes-puissances-contre-la-justice-internationale_6820334_3210.html"
-        },
-        {
-          "name": "RFI",
-          "url": "https://www.rfi.fr/fr/monde/20261210-nobel-de-la-paix-navi-pillay-d%C3%A9nonce-les-attaques-honteuses-des-grandes-puissances-contre-la-cpi"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-sv-navi-pillay-nobel-peace-prize"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-10",
-      "q": "Quel pays, seul membre du G7 dépourvu d'un service d'espionnage à l'étranger, a annoncé le 10 décembre la création d'un service de renseignement extérieur ?",
-      "c": [
-        "Le Canada",
-        "Le Royaume-Uni",
-        "La France",
-        "Les États-Unis"
-      ],
-      "a": 0,
-      "x": "Le Premier ministre Mark Carney veut une plus grande autonomie stratégique : le Canada dépendait jusqu'ici des informations de ses alliés britannique et américain.",
-      "sources": [
-        {
-          "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2306386/canada-service-espionnage-etranger"
-        },
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service"
+          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261214-sommet-du-g20-aux-%C3%A9tats-unis-donald-trump-accueille-chez-lui-les-grandes-puissances-et-leur-impose-ses-r%C3%A8gles"
         },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us"
+          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88"
         }
       ]
     },
     {
       "dom": "actu",
-      "date": "2026-12-11",
-      "q": "Par quel score la Knesset a-t-elle investi le 10 décembre le gouvernement de Gadi Eisenkot, mettant fin à l'ère Nétanyahou ?",
+      "date": "2026-12-14",
+      "q": "Quel thème la Banque centrale européenne a-t-elle retenu, le 14 décembre 2026, pour les futurs billets en euros ?",
       "c": [
-        "58 voix contre 50",
-        "61 voix contre 59",
-        "70 voix contre 40",
-        "64 voix contre 56"
+        "Des fleuves et des oiseaux",
+        "Des personnalités historiques européennes",
+        "Des monuments emblématiques des États membres",
+        "Des œuvres d'art de la Renaissance"
       ],
       "a": 0,
-      "x": "Il suffisait d'une majorité simple ; Benyamin Nétanyahou, 77 ans, avait été au pouvoir 19 ans au total. La coalition d'Eisenkot va de la gauche à la droite nationaliste, avec des ultra-orthodoxes.",
+      "x": "Choisi lors d'une consultation de plus de 10 millions d'Européens, le thème des fleuves et des oiseaux écarte les personnalités ; les nouveaux billets sont attendus vers 2030.",
       "sources": [
-        {
-          "name": "France 24",
-          "url": "https://www.france24.com/fr/moyen-orient/20261211-israel-gadi-eisenkot-devient-premier-ministre-tourner-page-netanyahu"
-        },
-        {
-          "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261210-gadi-eisenkot-promet-d-%C3%AAtre-ferme-face-aux-ennemis-d-isra%C3%ABl-et-de-gu%C3%A9rir-sa-soci%C3%A9t%C3%A9-fractur%C3%A9e"
-        },
-        {
-          "name": "Libération",
-          "url": "https://www.liberation.fr/international/moyen-orient/en-direct-israel-lheure-du-vote-de-confiance-pour-le-gouvernement-eisenkot-netanyahou-vers-la-sortie-20261210_LS6QXCLMRFBC3HCOWNEZK6YCWY/"
-        },
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/11/nous-ne-pouvons-pas-changer-le-passe-ni-effacer-la-douleur-de-la-guerre-mais-nous-pouvons-ecrire-l-avenir-la-mission-reparation-de-gadi-eisenkot-quinzieme-premier-ministre-d-israel_6820444_3210.html"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-11",
-      "q": "Dans quelle ville ukrainienne deux frappes russes sur des transports publics ont-elles tué au moins 25 civils le 11 décembre ?",
-      "c": [
-        "Zaporijia",
-        "Kharkiv",
-        "Odessa",
-        "Lviv"
-      ],
-      "a": 0,
-      "x": "Une frappe sur un bus municipal a fait au moins 20 morts et une autre sur un taxi collectif cinq morts ; le gouverneur a dénoncé une frappe « purement terroriste ».",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-a-zaporijia-une-frappe-russe-contre-un-autobus-fait-vingt-morts_6818765_3210.html"
-        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-20-morts-dans-une-frappe-russe-sur-un-bus-dans-le-sud-de-l-ukraine_8325324.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "name": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-en-ukraine-deux-frappes-russes-meurtri%C3%A8res-visent-des-transports-publics"
-        },
-        {
-          "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261211-ukraine-une-frappe-russe-%C3%A0-zaporijjia-fait-plus-d-une-vingtaine-de-morts"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-11",
-      "q": "Dans quel pays se jouera la Coupe du monde féminine de football 2027, dont le tirage au sort a eu lieu le 11 décembre ?",
-      "c": [
-        "Au Brésil",
-        "Aux États-Unis",
-        "En Australie",
-        "Au Canada"
-      ],
-      "a": 0,
-      "x": "La compétition aura lieu du 24 juin au 25 juillet 2027 ; les Bleues de Laurent Bonadei affronteront l'Islande, la Jamaïque et le Cameroun dans le groupe F.",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/sport/article/2026/12/11/coupe-du-monde-2027-un-groupe-abordable-pour-les-bleues-qui-affronteront-l-islande-la-jamaique-et-le-cameroun_6820769_3242.html"
-        },
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/sports/foot/equipe-de-france/l-equipe-de-france-herite-de-l-islande-la-jamaique-et-le-cameroun-lors-de-la-coupe-du-monde-feminine-2027_8325594.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "name": "France 24",
-          "url": "https://www.france24.com/fr/sports/20261211-mondial-2027-islande-jamaique-cameroun-football-feminin-bleues-bresil"
-        },
-        {
-          "name": "RFI",
-          "url": "https://www.rfi.fr/fr/sports/20261211-mondial-f%C3%A9minin-2027-la-france-affrontera-l-islande-la-jama%C3%AFque-et-le-cameroun-selon-le-tirage-au-sort"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-11",
-      "q": "De quel artiste japonais une estampe de « La Grande Vague » a-t-elle été vendue 2,7 millions d'euros à l'hôtel Drouot, un record mondial pour une estampe japonaise ?",
-      "c": [
-        "Hokusai",
-        "Hiroshige",
-        "Utamaro",
-        "Sharaku"
-      ],
-      "a": 0,
-      "x": "L'estampe était estimée entre 500 000 et 600 000 euros : elle a été vendue près de cinq fois plus que l'estimation haute.",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/11/la-celebre-estampe-la-grande-vague-de-hokusai-vendue-2-7-millions-d-euros-aux-encheres-a-paris_6820772_3246.html"
+          "url": "https://www.franceinfo.fr/economie/votre-argent/des-oiseaux-des-fleuves-et-des-institutions-europeennes-decouvrez-les-futurs-billets-en-euros-qui-seront-mis-en-circulation-au-debut-des-annees-2030_8329029.html#xtor=RSS-3-[lestitres]"
         },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/estampe-grande-vague-27-millions-d-euros"
+          "url": "https://www.lefigaro.fr/conjoncture/des-fleuves-et-des-oiseaux-decouvrez-les-visages-des-prochains-billets-en-euros-devoiles-ce-lundi-par-la-bce-20261214"
         },
         {
-          "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/culture/arts/la-celebre-grande-vague-dhokusai-vendue-2-7-millions-deuros-aux-encheres-6e384474-f594-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "name": "Libération",
+          "url": "https://www.liberation.fr/economie/illustres-par-des-personnalites-ou-par-des-paysages-les-futurs-billets-en-euros-ce-lundi-par-la-banque-centrale-europeenne-20261214_M5YQKOBAZBET3NOKN7TO6OD6LU/"
         }
       ]
     },
     {
       "dom": "actu",
-      "date": "2026-12-12",
-      "q": "Quel Premier ministre belge a présenté le 12 décembre sa démission au roi Philippe, qui l'a acceptée, faute d'accord sur le budget ?",
+      "date": "2026-12-14",
+      "q": "De quel montant total sont les deux amendes infligées à CNews par l'Arcom, annoncées le 14 décembre 2026 ?",
       "c": [
-        "Bart De Wever",
-        "Alexander De Croo",
-        "Charles Michel",
-        "Elio Di Rupo"
+        "650 000 euros",
+        "65 000 euros",
+        "3 millions d'euros",
+        "15 millions d'euros"
       ],
       "a": 0,
-      "x": "Le conservateur flamand dirigeait depuis février 2025 une coalition de cinq partis ; le roi avait refusé une première démission début novembre.",
+      "x": "L'Arcom a infligé à CNews deux amendes totalisant 650 000 euros et l'a obligée à lire un communiqué à l'antenne, pour manquements à la maîtrise de l'antenne et au traitement de l'information.",
       "sources": [
         {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/medias/gaza-saint-denis-ukraine-cnews-ecope-de-plusieurs-sanctions-de-l-arcom-20261214"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/economie/medias/bagayoko-fedorova-gaza-larcom-inflige-a-cnews-trois-sanctions-pour-650-000-euros-damendes-cumulees-20261214_KABDF44ZMFGGVJBUF47N373DW4/"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/arts-stars/medias/4270013-20261214-cnews-total-650-000-euros-arcom-inflige-deux-amendes-records-chaine?at_medium=display&at_campaign=149"
+        }
+      ]
+    },
+    {
+      "dom": "actu",
+      "date": "2026-12-14",
+      "q": "De quel peuple autochtone du Brésil le cacique Raoni, mort le 14 décembre 2026 à 94 ans, était-il le chef ?",
+      "c": [
+        "Les Kayapo",
+        "Les Yanomami",
+        "Les Guarani",
+        "Les Mapuche"
+      ],
+      "a": 0,
+      "x": "Raoni Metuktire, chef kayapo reconnaissable à son plateau labial, a consacré sa vie à alerter le monde sur la déforestation de l'Amazonie.",
+      "sources": [
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261214-br%C3%A9sil-d%C3%A9c%C3%A8s-du-chef-indig%C3%A8ne-raoni-d%C3%A9fenseur-embl%C3%A9matique-de-l-amazonie"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/bresil-deces-du-chef-indigene-raoni-defenseur-emblematique-de-l-amazonie-20261214"
+        },
+        {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/12/belgique-le-premier-ministre-conservateur-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire_6821174_3210.html"
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/14/raoni-figure-de-proue-de-la-lutte-pour-la-preservation-de-l-amazonie-et-de-ses-communautes-indigenes-est-mort_6821618_3382.html"
         },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html"
+          "url": "https://www.franceinfo.fr/monde/ameriques/amazonie/le-cacique-raoni-celebre-defenseur-de-l-amazonie-et-des-peuples-autochtones-est-mort-a-l-age-de-94-ans_8062043.html"
+        }
+      ]
+    },
+    {
+      "dom": "actu",
+      "date": "2026-12-14",
+      "q": "Quelle institution a laissé, le 14 décembre 2026, la voie libre à la France pour interdire les réseaux sociaux aux moins de 15 ans ?",
+      "c": [
+        "La Commission européenne",
+        "Le Parlement européen",
+        "La Cour de justice de l'Union européenne",
+        "Le Conseil de l'Europe"
+      ],
+      "a": 0,
+      "x": "Le gel d'au moins un an des lois nationales sur ce sujet, décidé en octobre par l'UE, ne concernait pas la France, dont un premier texte avait été censuré par le Conseil constitutionnel.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/la-commission-europeenne-laisse-la-voie-libre-a-la-france-pour-interdire-les-reseaux-sociaux-aux-moins-de-15-ans_8328723.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/bruxelles-donne-son-feu-vert-a-la-france-pour-interdire-les-reseaux-sociaux-aux-moins-de-15-ans-20261214"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/familles/bruxelles-laisse-la-voie-libre-a-la-france-pour-interdire-les-reseaux-sociaux-aux-moins-de-15-ans-20261214_Z2AT4EUDGBGC7P2PHOW7ND2VAE/"
+        }
+      ]
+    },
+    {
+      "dom": "actu",
+      "date": "2026-12-15",
+      "q": "Quel réseau de téléphonie mobile a été définitivement éteint en France le 15 décembre 2026 ?",
+      "c": [
+        "La 2G",
+        "La 3G",
+        "La 4G",
+        "La 5G"
+      ],
+      "a": 0,
+      "x": "Après Orange en octobre, Bouygues Telecom et SFR ont éteint leur réseau 2G, peu utilisé et énergivore, dont dépendent encore certains appareils comme des alarmes d'ascenseurs.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/15/le-reseau-2g-disparait-definitivement-en-france-mardi_6821731_3234.html"
+        },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/encore-utilise-dans-certains-ascenseurs-le-reseau-mobile-2g-definitivement-eteint-ce-mardi-20261215"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/societe/4270103-20261215-si-ascenseurs-dependent-encore-reseau-2g-eteint-mardi?at_medium=display&at_campaign=149"
+        }
+      ]
+    },
+    {
+      "dom": "actu",
+      "date": "2026-12-15",
+      "q": "Quel pays a nommé, le 14 décembre 2026, Zineb Bentahila comme sa toute première ambassadrice en Israël ?",
+      "c": [
+        "Le Maroc",
+        "Les Émirats arabes unis",
+        "Bahreïn",
+        "La Jordanie"
+      ],
+      "a": 0,
+      "x": "Le roi Mohammed VI a nommé Zineb Bentahila, une première qui marque une étape de plus dans la normalisation des relations entre Rabat et Israël.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/afrique/20261214-maroc-nomme-zineb-bentahila-ambassadrice-en-israel-premi%C3%A8re"
         },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261212-crise-budg%C3%A9taire-en-belgique-le-roi-philippe-a-accept%C3%A9-la-d%C3%A9mission-du-gouvernement-de-wever"
+          "url": "https://www.rfi.fr/fr/afrique/20261215-pour-la-premi%C3%A8re-fois-de-son-histoire-le-maroc-nomme-une-ambassadrice-en-isra%C3%ABl"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador"
+        }
+      ]
+    },
+    {
+      "dom": "actu",
+      "date": "2026-12-15",
+      "q": "Dans quel Land allemand le ministre-président d'extrême droite Ulrich Siegmund (AfD) a-t-il annoncé la création d'un service chargé de la « remigration » ?",
+      "c": [
+        "La Saxe-Anhalt",
+        "La Bavière",
+        "La Thuringe",
+        "Le Brandebourg"
+      ],
+      "a": 0,
+      "x": "Élu le 8 décembre 2026, Ulrich Siegmund est le premier extrémiste de droite à diriger une région depuis la fondation de l'Allemagne fédérale.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261215-en-allemagne-l-extr%C3%AAme-droite-lance-son-offensive-pour-la-remigration-en-saxe-anhalt"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261215-allemagne-l-extr%C3%AAme-droite-cr%C3%A9e-un-service-charg%C3%A9-de-la-remigration-en-saxe-anhalt"
         },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o"
+          "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go"
         }
       ]
     },
     {
       "dom": "actu",
-      "date": "2026-12-12",
-      "q": "Dans quel pays l'indépendantiste catalan Carles Puigdemont était-il exilé depuis neuf ans avant son retour en Espagne le 12 décembre ?",
+      "date": "2026-12-16",
+      "q": "Quel pays membre du G20 n'a pas signé la « Déclaration de Doral » à l'issue du sommet de Miami, le 15 décembre 2026 ?",
       "c": [
-        "La Belgique",
-        "La Suisse",
-        "La France",
-        "Le Portugal"
-      ],
-      "a": 0,
-      "x": "Poursuivi pour la tentative de sécession de 2017, il a bénéficié d'une amnistie et a été accueilli à Barcelone par quelque 8 000 personnes selon RFI.",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/carles-puigdemont-le-retour-en-catalogne-d-un-independantiste-en-quete-de-revanche_6821118_4500055.html"
-        },
-        {
-          "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261212-espagne-le-retour-de-puigdemont-peut-marquer-un-changement-de-cycle-pour-l-ind%C3%A9pendantisme-catalan"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-12",
-      "q": "Quelle autorité les manifestants rassemblés le 12 décembre à Paris appelaient-ils à « débrancher » la chaîne CNews ?",
-      "c": [
-        "L'Arcom",
-        "La CNIL",
-        "L'Autorité de la concurrence",
-        "L'Autorité des marchés financiers"
-      ],
-      "a": 0,
-      "x": "L'Arcom, régulateur de l'audiovisuel, attribue les fréquences de la TNT et peut les retirer ; le collectif « C Mort » visait la chaîne de Vincent Bolloré.",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/12/manifestation-contre-cnews-a-paris-plusieurs-milliers-de-personnes-demandent-a-l-arcom-de-debrancher-la-chaine-de-vincent-bollore_6821135_823449.html"
-        },
-        {
-          "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/medias/des-manifestations-pour-debrancher-cnews-point-dorgue-ce-samedi-dune-semaine-dactions-contre-lempire-bollore-51d6aa64-f639-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-        },
-        {
-          "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/france/121226/paris-une-manifestation-pour-debrancher-l-empire-bollore"
-        },
-        {
-          "name": "Le Temps (Suisse)",
-          "url": "https://www.letemps.ch/monde/france/paris-centre-nevralgique-de-manifestations-reclamant-de-debrancher-la-chaine-cnews"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-13",
-      "q": "Dans quel pays l'explosion de l'usine d'explosifs Prva Iskra a-t-elle fait au moins 14 morts et près de 1 800 blessés ?",
-      "c": [
-        "La Serbie",
-        "La Croatie",
-        "La Bosnie-Herzégovine",
-        "La Hongrie"
-      ],
-      "a": 0,
-      "x": "L'usine se trouve à Baric, à une trentaine de kilomètres de Belgrade ; la Serbie a décrété trois jours de deuil national et la cause (accident, erreur humaine ou sabotage) reste inconnue.",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-14-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html"
-        },
-        {
-          "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/europe/serbie/explosion-dans-une-usine-en-serbie-le-bilan-grimpe-a-14-morts-le-pays-en-deuil-national-pendant-trois-jours-a73879de-f728-11f1-a42a-9e0dd52ecb90"
-        },
-        {
-          "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261213-serbie-apr%C3%A8s-l-explosion-de-l-usine-prva-iskra-le-pays-se-mobilise-pour-les-sinistr%C3%A9s"
-        },
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-c-etait-comme-un-film-d-horreur-en-serbie-la-solidarite-s-organise-dans-les-villes-voisines-de-l-usine-soufflee-par-une-explosion_8141603.html"
-        },
-        {
-          "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2307026/bilan-explosion-serbie-victimes"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-13",
-      "q": "Avec quel pays le Canada a-t-il signé un accord de libre-échange « historique », après une crise diplomatique en 2023 liée à la communauté sikh ?",
-      "c": [
-        "L'Inde",
+        "Le Brésil",
         "La Chine",
-        "Le Pakistan",
-        "Le Bangladesh"
+        "La Russie",
+        "L'Afrique du Sud"
       ],
       "a": 0,
-      "x": "L'accord doit réduire ou supprimer les droits de douane sur 95 % des échanges et plus que doubler le commerce entre les deux pays, selon Radio-Canada.",
+      "x": "Tous les membres sauf le Brésil ont signé la déclaration finale, qui ne mentionne pas la guerre en Ukraine, ce qu'Emmanuel Macron a regretté.",
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html"
-        },
-        {
-          "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2307007/inde-canada-accord-libre-echange"
-        }
-      ]
-    },
-    {
-      "dom": "actu",
-      "date": "2026-12-13",
-      "q": "Quelle candidate a quitté la course à l'Élysée après le vote à 67 % des adhérents des Écologistes en faveur d'un accord de coalition avec La France insoumise ?",
-      "c": [
-        "Marine Tondelier",
-        "Sandrine Rousseau",
-        "Clémentine Autain",
-        "Delphine Batho"
-      ],
-      "a": 0,
-      "x": "Avec une participation de 75 %, les adhérents ont approuvé l'accord : le parti soutient désormais Jean-Luc Mélenchon pour la présidentielle de 2027.",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-les-militants-des-ecologistes-choisissent-de-soutenir-jean-luc-melenchon-avec-67-des-voix_6821351_823448.html"
+          "url": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-g20-de-miami-intelligence-artificielle-guerre-en-ukraine-soupcons-de-corruption-donald-trump-balaie-de-nombreux-sujets-lors-de-sa-conference-de-presse-de-cloture_6821562_3210.html"
         },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html"
+          "url": "https://www.franceinfo.fr/monde/g20/le-sommet-du-g20-organise-par-donald-trump-se-termine-sans-un-mot-sur-l-ukraine-dans-la-declaration-finale_8330970.html#xtor=RSS-3-[lestitres]"
         },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier"
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261215-la-d%C3%A9claration-finale-du-g20-ne-mentionne-pas-la-guerre-en-ukraine"
         },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon"
-        },
-        {
-          "name": "Libération",
-          "url": "https://www.liberation.fr/politique/presidentielle-2027-les-militants-ecologistes-valident-lalliance-avec-jean-luc-melenchon-20261213_Q7TN3WRIZNEH5GG5JO3YB2NVPQ/"
-        }
-      ]
-    },
-    {
-      "dom": "fond",
-      "q": "Que permet l'article 49.3 de la Constitution française ?",
-      "c": [
-        "Faire adopter un texte sans vote, sauf si une motion de censure est votée à la majorité absolue des députés",
-        "Dissoudre l'Assemblée nationale et provoquer des législatives anticipées",
-        "Soumettre directement un projet de loi au référendum",
-        "Donner des pouvoirs exceptionnels au président en cas de crise grave"
-      ],
-      "a": 0,
-      "x": "Le Premier ministre engage la responsabilité du gouvernement sur un texte. Sébastien Lecornu l'a utilisé sur le budget de la Sécurité sociale en décembre 2026.",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/08/budget-2027-sebastien-lecornu-en-passe-d-enclencher-une-serie-de-49-3-avec-le-soutien-tacite-du-rn_6819355_823448.html"
-        },
-        {
-          "name": "Libération",
-          "url": "https://www.liberation.fr/economie/fonctionnaires-retraites-lyceens-avant-le-493-lecornu-sur-un-fil-pour-financer-des-concessions-aux-oppositions-sans-faire-deraper-le-budget-20261208_WHWG5QVJLNDRFPMFNKUTDA66IY/"
-        },
-        {
-          "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-retraites-lyceens-contribuables-qui-serait-perdant-et-qui-serait-gagnant-selon-le-recours-au-49-3-ou-aux-ordonnances-3ccf0980-f239-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-        },
-        {
-          "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/politique/4268537-20261208-budget-2027-sebastien-lecornu-pret-prendre-responsabilites-quitte-laisser-poste?at_medium=display&at_campaign=149"
-        }
-      ]
-    },
-    {
-      "dom": "fond",
-      "q": "Quelle majorité faut-il réunir à l'Assemblée nationale pour adopter une motion de censure et renverser le gouvernement ?",
-      "c": [
-        "La majorité absolue des députés, soit 289 sur 577",
-        "La majorité des suffrages exprimés",
-        "Les trois cinquièmes des députés",
-        "Les deux tiers des députés"
-      ],
-      "a": 0,
-      "x": "Sans les voix du RN, la gauche seule ne peut pas atteindre 289 voix : c'est pourquoi les motions de censure du 11 décembre ont été rejetées.",
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/politique/direct-budget-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-9-heures-a-l-assemblee-nationale_8324550.html#xtor=RSS-3-[lestitres]"
-        },
-        {
-          "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/reflexion/editorial-budget-pourquoi-le-gouvernement-echappe-a-la-censure-mais-reste-a-la-merci-du-rassemblement-national-7919af88-f49d-11f1-af69-3079f260c458?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-        }
-      ]
-    },
-    {
-      "dom": "fond",
-      "q": "Que permet une question prioritaire de constitutionnalité (QPC) ?",
-      "c": [
-        "Contester, au cours d'un procès, la conformité d'une loi à la Constitution",
-        "Demander au Conseil d'État d'annuler un décret",
-        "Saisir la Cour européenne des droits de l'homme",
-        "Obtenir le report d'une élection"
-      ],
-      "a": 0,
-      "x": "La QPC est transmise au Conseil constitutionnel, ce qui suspend l'examen de l'affaire : d'où l'incertitude sur la date d'examen du pourvoi de Marine Le Pen (4 mars ou juin 2027).",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/10/proces-des-assistants-parlementaires-du-fn-l-examen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-annonce-la-cour-de-cassation_6820385_823448.html"
-        },
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/l-examen-du-pourvoi-de-marine-le-pen-dans-l-affaire-des-assistants-parlementaires-du-front-national-devrait-se-tenir-le-4-mars-selon-la-cour-de-cassation_8324142.html"
+          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261215-sommet-du-g20-les-dirigeants-se-retrouvent-pour-une-deuxi%C3%A8me-journ%C3%A9e-des-accords-commerciaux-attendus"
         },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/presidentielle-2027-l-examen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-selon-la-cour-de-cassation-20261210"
+          "url": "https://www.lefigaro.fr/international/sommet-du-g20-emmanuel-macron-regrette-que-la-declaration-du-g20-ne-mentionne-pas-l-ukraine-20261216"
         },
         {
-          "name": "Libération",
-          "url": "https://www.liberation.fr/societe/police-justice/lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-20261210_OTPBCPSNBRHZPOMSX3WEBPIHDQ/"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/societe/justice/proces-des-assistants-parlementaires-du-rn-lexamen-du-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-d4eb5964-f4cb-11f1-9da8-b471bf7a4477"
+          "url": "https://www.ouest-france.fr/monde/etats-unis/xi-jinping-et-donald-trump-sengagent-a-cooperer-dans-les-puces-electroniques-12273b36-f913-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         }
       ]
     },
     {
-      "dom": "fond",
-      "q": "Qu'est-ce qui distingue une amnistie d'une grâce ?",
+      "dom": "actu",
+      "date": "2026-12-16",
+      "q": "Dans l'affaire des « ports africains », jugée à Paris, Vincent Bolloré est accusé d'avoir obtenu la concession de quel port en échange de prestations de communication politique ?",
       "c": [
-        "L'amnistie efface le caractère délictueux des faits, la grâce dispense seulement d'exécuter la peine",
-        "L'amnistie dispense seulement d'exécuter la peine, la grâce efface les faits",
-        "L'amnistie est décidée par un juge, la grâce par le Parlement",
-        "L'amnistie ne concerne que les mineurs, la grâce que les adultes"
+        "Lomé",
+        "Dakar",
+        "Djibouti",
+        "Mombasa"
       ],
       "a": 0,
-      "x": "C'est grâce à une amnistie que l'indépendantiste catalan Carles Puigdemont a pu rentrer en Espagne en décembre 2026.",
+      "x": "Le parquet a requis quatre ans de prison avec sursis contre Vincent Bolloré, accusé d'avoir obtenu des concessions du port de Lomé auprès du président togolais Faure Gnassingbé ; il nie les faits.",
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/carles-puigdemont-le-retour-en-catalogne-d-un-independantiste-en-quete-de-revanche_6821118_4500055.html"
+          "url": "https://www.lemonde.fr/societe/article/2026/12/16/quatre-ans-de-prison-avec-sursis-requis-contre-vincent-bollore-pour-corruption-au-togo_6822268_3224.html"
         },
         {
-          "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261212-espagne-le-retour-de-puigdemont-peut-marquer-un-changement-de-cycle-pour-l-ind%C3%A9pendantisme-catalan"
-        }
-      ]
-    },
-    {
-      "dom": "fond",
-      "q": "Qu'est-ce qu'une enquête préliminaire ?",
-      "c": [
-        "Une enquête menée par le parquet, sans juge d'instruction ni mise en examen, pour vérifier si des faits justifient des poursuites",
-        "Une enquête confiée à un juge d'instruction après une mise en examen",
-        "Une enquête menée par une commission parlementaire",
-        "Le premier jugement rendu par un tribunal correctionnel"
-      ],
-      "a": 0,
-      "x": "Le maire de Saint-Denis, Bally Bagayoko, a été entendu dans une enquête préliminaire du Parquet national financier ; il reste présumé innocent.",
-      "sources": [
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/justice/proces-de-vincent-bollore-pour-corruption-quatre-ans-de-prison-avec-sursis-et-cinq-ans-d-interdiction-de-gerer-des-societes-avec-execution-provisoire-requis-contre-le-milliardaire_8332368.html#xtor=RSS-3-[lestitres]"
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/actualite-france/le-maire-de-saint-denis-bally-bagayoko-auditionne-dans-une-enquete-sur-son-emploi-a-la-ratp-20261211"
+          "url": "https://www.lefigaro.fr/actualite-france/soupcons-de-corruption-au-togo-quatre-ans-de-prison-avec-sursis-requis-contre-vincent-bollore-20261216"
         },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/societe/police-justice/bally-bagayoko-entendu-par-la-justice-sur-son-emploi-a-la-ratp-20261211_KYZAIJTPFZDH5FOJ3JDJA5UFXY/"
-        },
-        {
-          "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/justice/4269513-20261211-saint-denis-bally-bagayoko-entendu-enquete-parquet-financier-emploi-ratp?at_medium=display&at_campaign=149"
+          "url": "https://www.liberation.fr/societe/police-justice/quatre-ans-de-prison-avec-sursis-requis-contre-vincent-bollore-lors-de-son-proces-pour-corruption-20261216_JJ5PN62JGFDFBN7A6JO364AUHQ/"
         }
       ]
     },
     {
-      "dom": "fond",
-      "q": "Qui la Cour pénale internationale (CPI) a-t-elle pour mission de juger ?",
+      "dom": "actu",
+      "date": "2026-12-16",
+      "q": "Contre quel club le Paris Saint-Germain a-t-il remporté la Coupe intercontinentale de la Fifa (2-0), le 16 décembre 2026 au Qatar ?",
       "c": [
-        "Des individus, pour génocide, crimes de guerre et crimes contre l'humanité",
-        "Des États, pour trancher leurs différends",
-        "Des entreprises multinationales, pour fraude fiscale",
-        "Des organisations internationales, pour leurs manquements"
+        "Mamelodi Sundowns",
+        "Flamengo",
+        "Al-Ahly",
+        "Club América"
       ],
       "a": 0,
-      "x": "La CIJ, elle, tranche les différends entre États. La lauréate du Nobel de la paix 2026, Navi Pillay, a dénoncé les sanctions visant les responsables de la CPI.",
+      "x": "Grâce à Ferran Torres et Quentin Ndjantou, le PSG a battu les Sud-Africains de Mamelodi Sundowns et conservé le trophée gagné en 2025.",
       "sources": [
         {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/16/le-psg-remporte-sa-deuxieme-coupe-intercontinentale-et-etoffe-un-peu-plus-sa-collection-de-trophees_6822270_3242.html"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sports/foot/le-psg-conserve-la-coupe-intercontinentale-en-dominant-le-club-sud-africain-des-mamelodi-sundowns_8332266.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/sports/20261216-coupe-intercontinentale-le-psg-domine-sans-forcer-les-mamelodi-sundowns-et-remporte-le-titre"
+        },
+        {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/monde/20261210-nobel-de-la-paix-navi-pillay-d%C3%A9nonce-les-attaques-honteuses-des-grandes-puissances-contre-la-cpi"
+          "url": "https://www.rfi.fr/fr/sports/20261216-face-aux-sud-africains-du-mamelodi-sundowns-le-psg-s-offre-la-coupe-intercontinentale"
+        }
+      ]
+    },
+    {
+      "dom": "actu",
+      "date": "2026-12-17",
+      "q": "Qui les dirigeants européens ont-ils nommé, en décembre 2026, pour succéder à Christine Lagarde à la présidence de la Banque centrale européenne ?",
+      "c": [
+        "Pablo Hernandez de Cos",
+        "Klaas Knot",
+        "Isabel Schnabel",
+        "Joachim Nagel"
+      ],
+      "a": 0,
+      "x": "L'économiste espagnol Pablo Hernandez de Cos, ancien gouverneur de la Banque d'Espagne, prendra ses fonctions le 8 février 2027.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/17/l-economiste-espagnol-pablo-hernandez-de-cos-formellement-nomme-a-la-presidence-de-la-bce_6822284_3234.html"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-t%C3%AAte-de-la-bce"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-pr%C3%A9sidence-de-la-bce"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/monde/4270566-20261217-union-europeenne-officiel-espagnol-pablo-hernandez-cos-va-prendre-tete-bce?at_medium=display&at_campaign=149"
+        }
+      ]
+    },
+    {
+      "dom": "actu",
+      "date": "2026-12-17",
+      "q": "Quel est le montant de l'amende record infligée à TikTok par la Commission européenne en décembre 2026 pour sa « conception addictive » ?",
+      "c": [
+        "1,91 milliard d'euros",
+        "191 millions d'euros",
+        "19,1 milliards d'euros",
+        "910 millions d'euros"
+      ],
+      "a": 0,
+      "x": "C'est la sanction la plus élevée jamais infligée à une entreprise technologique au titre des règles numériques de l'UE ; TikTok annonce faire appel.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html"
         },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/video/2026/12/10/la-sud-africaine-navi-pillay-recoit-le-prix-nobel-de-la-paix-2026-a-oslo"
-        },
-        {
-          "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html"
-        }
-      ]
-    },
-    {
-      "dom": "culture",
-      "q": "Entre quels pays est située Kaliningrad, exclave russe où Vladimir Poutine a annoncé renforcer la présence militaire ?",
-      "c": [
-        "La Pologne et la Lituanie",
-        "La Finlande et l'Estonie",
-        "La Lettonie et la Biélorussie",
-        "L'Allemagne et le Danemark"
-      ],
-      "a": 0,
-      "x": "Une exclave est un territoire séparé du reste de son pays : Kaliningrad borde deux pays de l'Otan, qui y ont mené plusieurs exercices militaires.",
-      "sources": [
-        {
-          "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-annonce-que-la-russie-va-renforcer-sa-presence-militaire-a-kaliningrad-un-territoire-russe-entre-la-pologne-et-la-lituanie_8323251.html"
-        },
-        {
-          "name": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261210-en-direct-ukraine-russie-conference-annuelle-vladimir-poutine-zelensky"
-        },
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-guerre-en-ukraine-vladimir-poutine-tient-jeudi-sa-traditionnelle-grande-conference-de-fin-d-annee-suivez-les-dernieres-informations_6818765_3210.html"
-        }
-      ]
-    },
-    {
-      "dom": "culture",
-      "q": "Pourquoi une épidémie d'Ebola est-elle déclarée terminée après quarante-deux jours sans nouveau cas ?",
-      "c": [
-        "C'est deux fois la durée maximale d'incubation du virus",
-        "C'est la durée de vie maximale du virus hors du corps",
-        "C'est le délai pour produire un vaccin",
-        "C'est la durée d'immunité d'un malade guéri"
-      ],
-      "a": 0,
-      "x": "Le Nigeria a été déclaré exempt d'Ebola le 7 décembre 2026, après quarante-deux jours sans nouveau cas.",
-      "sources": [
-        {
-          "name": "Le Monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/07/nigeria-le-gouvernement-declare-le-pays-exempt-d-ebola-apres-quarante-deux-jours-sans-nouveau-cas_6819111_3212.html"
-        },
-        {
-          "name": "Le Temps",
-          "url": "https://www.letemps.ch/monde/afrique/le-ministre-de-la-sante-declare-le-nigeria-exempt-d-ebola-apres-42-jours-sans-nouveau-cas"
+          "url": "https://fr.euronews.com/2026/12/17/lue-inflige-191-milliard-damende-a-tiktok-et-impose-une-refonte-de-ses-fonctions-addictive"
         },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "dom": "culture",
-      "q": "Qu'appelle-t-on le « retrait-gonflement des argiles » ?",
+      "dom": "actu",
+      "date": "2026-12-17",
+      "q": "Quelle émission de débats politiques sur France 5 a rendu célèbre le journaliste et documentariste Serge Moati, mort le 17 décembre 2026 ?",
       "c": [
-        "Des sols qui se rétractent en période de sécheresse puis gonflent avec la pluie, ce qui fissure les bâtiments",
-        "La montée du niveau de la mer qui érode les côtes argileuses",
-        "Des glissements de terrain provoqués par les séismes",
-        "L'appauvrissement des terres agricoles par l'irrigation"
+        "Ripostes",
+        "C dans l'air",
+        "L'Heure des pros",
+        "Ça se dispute"
       ],
       "a": 0,
-      "x": "Ce phénomène explique 6 des 7,3 milliards d'euros de coût record des catastrophes naturelles en France en 2026, la sécheresse en étant la cause.",
+      "x": "Serge Moati, né à Tunis et un temps conseiller de François Mitterrand, est mort à 80 ans ; sa famille a annoncé son décès à l'AFP.",
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/planete/article/2026/12/09/le-cout-des-catastrophes-naturelles-en-france-estime-a-7-3-milliards-d-euros-en-2026-un-record-selon-le-ministre-de-l-economie_6819812_3244.html"
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/17/le-journaliste-serge-moati-observateur-de-longue-date-de-la-vie-politique-francaise-est-mort_6822586_3382.html"
         },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/environnement/crise-climatique/l-impact-des-catastrophes-naturelles-estime-a-7-3-milliards-d-euros-en-2026-un-record-annonce-le-gouvernement_8321862.html"
+          "url": "https://www.franceinfo.fr/economie/medias/le-journaliste-et-documentariste-serge-moati-presentateur-de-l-emission-politique-ripostes-est-mort-a-l-age-de-80-ans_8333943.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/medias/le-journaliste-serge-moati-est-decede-20261217"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/arts-stars/medias/4270785-20261217-serge-moati-journaliste-documentariste-proche-mitterrand-decede-80-ans?at_medium=display&at_campaign=149"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261217-mort-de-serge-moati-documentariste-de-la-vie-politique-fran%C3%A7aise"
+        },
+        {
+          "name": "Le Temps (Suisse)",
+          "url": "https://www.letemps.ch/monde/france/disparition-du-journaliste-et-documentariste-serge-moati"
+        }
+      ]
+    },
+    {
+      "dom": "actu",
+      "date": "2026-12-17",
+      "q": "Pour quel motif le parquet de Paris a-t-il ouvert, le 15 décembre 2026, une enquête visant Xenia Fedorova, ancienne chroniqueuse des médias du groupe Bolloré ?",
+      "c": [
+        "Ne pas s'être inscrite au répertoire de l'influence étrangère",
+        "Diffamation envers un membre du gouvernement",
+        "Fraude fiscale",
+        "Apologie du terrorisme"
+      ],
+      "a": 0,
+      "x": "L'enquête porte sur l'absence de déclaration au répertoire de l'influence étrangère, créé en 2024, et non sur le contenu de ses chroniques ; la présomption d'innocence s'applique.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/15/xenia-fedorova-visee-par-une-enquete-pour-non-declaration-d-activites-d-influence-etrangere_6821915_823448.html"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/justice/xenia-fedorova-visee-par-une-enquete-pour-non-declaration-d-activites-d-influence-etrangere_8332968.html#xtor=RSS-3-[lestitres]"
+        }
+      ]
+    },
+    {
+      "dom": "actu",
+      "date": "2026-12-17",
+      "q": "De quel pays venaient les Casques bleus tués dans le sud de la Syrie par un tir israélien « par erreur », en décembre 2026 ?",
+      "c": [
+        "Le Népal",
+        "L'Inde",
+        "Le Ghana",
+        "Les Fidji"
+      ],
+      "a": 0,
+      "x": "L'armée israélienne a reconnu avoir touché « par erreur » une installation de l'ONU dans la zone tampon créée en 1974 ; le bilan est passé de deux à quatre morts népalais.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/moyen-orient/20261216-en-syrie-deux-casques-bleus-n%C3%A9palais-tu%C3%A9s-dans-une-frappe-accidentelle-isra%C3%A9lienne"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-un-tir-israelien-tue-quatre-casques-bleus-le-petrole-senvole-le-point-sur-la-nuit-f3fe7192-f9cb-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+        },
+        {
+          "name": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/onu-la-mort-de-quatre-casques-bleus-dans-un-tir-israelien-en-syrie-embarrasse-le-gouvernement-eisenkot_296079"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/16/syrie-une-frappe-israelienne-tue-deux-casques-bleus-nepalais-et-fait-12-blesses"
+        },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2307755/israel-tir-accident-poste-onu-syrie"
+        }
+      ]
+    },
+    {
+      "dom": "actu",
+      "date": "2026-12-18",
+      "q": "Où s'est déroulé, le 17 décembre 2026, l'hommage national à Ginette Kolinka, rescapée d'Auschwitz-Birkenau, présidé par Emmanuel Macron ?",
+      "c": [
+        "Aux Invalides",
+        "Au Panthéon",
+        "Au Mémorial de la Shoah",
+        "Au palais de l'Élysée"
+      ],
+      "a": 0,
+      "x": "Lors de cet hommage aux Invalides, Emmanuel Macron a dénoncé « cet odieux antisémitisme » ; des élus du RN étaient présents, contre le souhait de la famille.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/18/nous-sommes-devenus-votre-voix-lors-de-l-hommage-a-ginette-kolinka-l-emotion-des-eleves-et-la-gravite-d-emmanuel-macron-contre-cet-odieux-antisemitisme_6822756_3224.html"
+        },
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/france/171226/ginette-kolinka-l-hommage-et-l-offense"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/societe/4270812-20261218-fort-plus-cours-comment-ginette-kolinka-marque-generations-eleves?at_medium=display&at_campaign=149"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/%C3%A9missions/politique/20261217-hommage-national-%C3%A0-ginette-kolinka-le-rassemblement-national-rattrap%C3%A9-par-son-pass%C3%A9"
+        }
+      ]
+    },
+    {
+      "dom": "actu",
+      "date": "2026-12-18",
+      "q": "Quel chanteur et compositeur, auteur d'« Un homme heureux » et de « Rock'n'Dollars », est mort en décembre 2026 à 80 ans ?",
+      "c": [
+        "William Sheller",
+        "Michel Jonasz",
+        "Alain Souchon",
+        "Laurent Voulzy"
+      ],
+      "a": 0,
+      "x": "Sa mort a été annoncée par sa fille ; Emmanuel Macron a salué un « monument de la chanson française ».",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/18/william-sheller-chanteur-et-compositeur-a-l-electisme-raisonne-est-mort-a-l-age-de-80-ans_6822797_3382.html"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/culture/musique/chanson-francaise/le-chanteur-william-sheller-connu-notamment-pour-son-titre-un-homme-heureux-est-mort-a-l-age-de-80-ans_5638556.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/culture/20261218-le-chanteur-et-compositeur-william-sheller-est-mort-%C3%A0-80-ans"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/musique/le-chanteur-william-sheller-interprete-d-un-homme-heureux-est-mort-a-l-age-de-80-ans-20261218"
+        }
+      ]
+    },
+    {
+      "dom": "actu",
+      "date": "2026-12-18",
+      "q": "De quel pays Sara Duterte, destituée et rendue inéligible par le Sénat en décembre 2026, était-elle la vice-présidente ?",
+      "c": [
+        "Les Philippines",
+        "L'Indonésie",
+        "La Malaisie",
+        "La Thaïlande"
+      ],
+      "a": 0,
+      "x": "Fille de l'ancien président Rodrigo Duterte, Sara Duterte ne pourra pas se présenter à la présidentielle de 2028, dont elle était la favorite.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/le-senat-philippin-destitue-et-rend-ineligible-la-vice-presidente-sara-duterte_6822789_3210.html"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "dom": "actu",
+      "date": "2026-12-18",
+      "q": "Quel candidat à la présidentielle de 2027 l'ancien Premier ministre Bernard Cazeneuve a-t-il décidé de soutenir, le 18 décembre 2026 ?",
+      "c": [
+        "Raphaël Glucksmann",
+        "Jean-Luc Mélenchon",
+        "Édouard Philippe",
+        "David Lisnard"
+      ],
+      "a": 0,
+      "x": "Lors d'une conférence de presse commune, Bernard Cazeneuve a appelé à un « large rassemblement » derrière Raphaël Glucksmann.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-bernard-cazeneuve-annonce-officiellement-son-soutien-a-raphael-glucksmann-et-appelle-a-un-un-large-rassemblement_6822762_823448.html"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE/"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/politique/4270852-20261218-direct-presidentielle-2027-melenchon-estime-tenue-election-menacee-chaos?at_medium=display&at_campaign=149"
+        }
+      ]
+    },
+    {
+      "dom": "actu",
+      "date": "2026-12-19",
+      "q": "Quel parti, en s'abstenant, a permis au gouvernement de Sébastien Lecornu de survivre aux dernières motions de censure et de faire adopter le budget 2027, le 18 décembre 2026 ?",
+      "c": [
+        "Le Rassemblement national",
+        "Les Républicains",
+        "Le Parti socialiste",
+        "La France insoumise"
+      ],
+      "a": 0,
+      "x": "Les motions avaient été déposées par le PS et LFI ; l'abstention du RN a privé la gauche de la majorité absolue nécessaire pour renverser le gouvernement.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/budget-2027-definitivement-adopte-sebastien-lecornu-gagne-son-pari-grace-au-rn-20261218_Y5CKBZHPC5HPNDA33GXAWISROY/"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/en-direct-budget-2027-sebastien-lecornu-article-49-3-impots-mesures-retraites-contrats-indemnites-rupture-20261218"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261218-france-le-budget-2027-d%C3%A9finitivement-adopt%C3%A9-au-terme-d-un-long-marathon"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/monde/france/le-budget-de-l-etat-francais-pour-2027-definitivement-adopte-apres-l-echec-des-motions-de-censure-de-la-gauche"
+        }
+      ]
+    },
+    {
+      "dom": "actu",
+      "date": "2026-12-19",
+      "q": "Quel pays le Japon désigne-t-il comme son « plus grand défi stratégique » dans la stratégie de sécurité adoptée le 18 décembre 2026 ?",
+      "c": [
+        "La Chine",
+        "La Corée du Nord",
+        "La Russie",
+        "Les États-Unis"
+      ],
+      "a": 0,
+      "x": "Le gouvernement de Sanae Takaichi a annoncé une hausse de 54 % de ses dépenses de défense ; Pékin accuse Tokyo de menacer la paix régionale.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis"
+        }
+      ]
+    },
+    {
+      "dom": "actu",
+      "date": "2026-12-19",
+      "q": "Quel grand magasin parisien va être liquidé, le tribunal des activités économiques de Paris n'ayant retenu aucune offre de reprise le 18 décembre 2026 ?",
+      "c": [
+        "Le BHV",
+        "Le Printemps",
+        "Les Galeries Lafayette",
+        "Le Bon Marché"
+      ],
+      "a": 0,
+      "x": "L'offre de Cédric Meston a été jugée irrecevable ; la liquidation judiciaire du BHV doit être annoncée le 11 janvier 2027 et près de 660 salariés seront licenciés.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/18/le-bhv-sera-liquide-en-janvier-pres-de-660-salaries-vont-etre-licencies_6822882_3234.html"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/commerce/bhv-en-redressement-judiciaire-l-offre-de-reprise-de-cedric-meston-jugee-irrecevable-le-delibere-sera-rendu-le-11-janvier_8335719.html#xtor=RSS-3-[lestitres]"
+        }
+      ]
+    },
+    {
+      "dom": "actu",
+      "date": "2026-12-19",
+      "q": "Quel opérateur télécom, propriété de Patrick Drahi, Bouygues Telecom, Free et Orange ont-ils signé l'accord de racheter pour 20,35 milliards d'euros en décembre 2026 ?",
+      "c": [
+        "SFR",
+        "La Poste Mobile",
+        "Lycamobile",
+        "Prixtel"
+      ],
+      "a": 0,
+      "x": "L'accord avec Altice, maison mère de SFR, a été signé après un accord avec les syndicats ; la vente reste soumise à l'aval de l'Autorité de la concurrence.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/telecom/rachat-de-sfr/bouygues-telecom-iliad-orange-et-altice-signent-un-accord-engageant-en-vue-de-la-vente-de-sfr-toujours-soumise-a-autorisation_8336298.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/orange-free-et-bouygues-telecom-s-engagent-a-racheter-sfr-pour-20-35-milliards-d-euros-20261219"
+        }
+      ]
+    },
+    {
+      "dom": "actu",
+      "date": "2026-12-19",
+      "q": "Près des côtes de quel pays trois navires marchands ont-ils été frappés par des drones en mer Noire, le 18 décembre 2026 ?",
+      "c": [
+        "La Roumanie",
+        "La Bulgarie",
+        "La Turquie",
+        "La Géorgie"
+      ],
+      "a": 0,
+      "x": "Le président roumain Nicusor Dan a accusé la Russie d'être responsable des frappes ; l'Union européenne a condamné des actes « irresponsables ».",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/19/la-roumanie-accuse-la-russie-d-attaques-de-drones-en-mer-noire-l-ue-condamne-ces-actions-irresponsables_6823436_3210.html"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261219-la-roumanie-accuse-la-russie-d-avoir-attaqu%C3%A9-des-navires-marchands-en-mer-noire-l-ue-condamne"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/europe/trois-navires-attaques-par-des-drones-russes-en-mer-noire-bucarest-replique-les-allies-europeens-se-consultent-20261219_X4WOGZCKF5B5JEIPCTVMNDQSSM/"
+        }
+      ]
+    },
+    {
+      "dom": "actu",
+      "date": "2026-12-19",
+      "q": "Quel nom portait la tempête qui a frappé l'ouest de la France dans la nuit du 19 au 20 décembre 2026, avec des rafales à plus de 100 km/h ?",
+      "c": [
+        "Diane",
+        "Ciarán",
+        "Xynthia",
+        "Alex"
+      ],
+      "a": 0,
+      "x": "Météo-France a placé au moins 59 départements en vigilance vent fort, de la Bretagne à la Nouvelle-Aquitaine, avec des vagues jusqu'à 10 mètres.",
+      "sources": [
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/meteo/avec-la-depression-diane-des-rafales-a-plus-de-100-km-h-sont-attendues-pour-ce-premier-week-end-de-noel-20261219"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/environnement/climat/rafales-pluies-vagues-jusqua-10-metres-la-tempete-diane-sur-le-point-de-toucher-le-pays-de-la-bretagne-jusqua-la-nouvelle-aquitaine-20261219_V336772OSNAYNLD2OWDXQVBEAE/"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/planete/4270948-20261218-tempete-diane-orages-pluie-rafales-quoi-faut-attendre-week-end?at_medium=display&at_campaign=149"
+        }
+      ]
+    },
+    {
+      "dom": "actu",
+      "date": "2026-12-20",
+      "q": "Contre quelle équipe les handballeuses françaises sont-elles devenues championnes d'Europe (28-18), le 20 décembre 2026 en Pologne ?",
+      "c": [
+        "L'Allemagne",
+        "La Norvège",
+        "Le Danemark",
+        "Les Pays-Bas"
+      ],
+      "a": 0,
+      "x": "Après avoir éliminé la Norvège en demi-finale, les Bleues ont dominé l'Allemagne en finale et remporté le deuxième titre européen de leur histoire.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/l-equipe-de-france-sacree-championne-d-europe-de-handball-apres-un-recital-contre-l-allemagne-en-finale_8337648.html"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/sports/20261220-handball-l-%C3%A9quipe-de-france-f%C3%A9minine-championne-d-europe-pour-la-2e-fois-de-son-histoire-bat-allemagne-bleues-euro-f%C3%A9minin"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/sports/20261220-handball-les-bleues-%C3%A9crasent-l-allemagne-et-remportent-leur-2e-euro"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/sport/handball/4271163-20261220-direct-france-allemagne-incroyables-demie-bleues-plus-marche-titre-suivez-finale-euro"
+        }
+      ]
+    },
+    {
+      "dom": "actu",
+      "date": "2026-12-20",
+      "q": "Comment s'appelle le chef du Hezbollah, qui s'est exprimé lors du grand rassemblement de ses partisans à Beyrouth contre le désarmement du mouvement, le 20 décembre 2026 ?",
+      "c": [
+        "Naim Qassem",
+        "Hassan Nasrallah",
+        "Nabih Berri",
+        "Hachem Safieddine"
+      ],
+      "a": 0,
+      "x": "Le Hezbollah, seul groupe non étatique armé au Liban, conteste depuis le 1er décembre la volonté des autorités de le désarmer.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/20/liban-le-hezbollah-organise-un-grand-rassemblement-populaire-pres-du-siege-du-gouvernement-a-beyrouth_6823734_3210.html"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261220-en-direct-au-liban-le-hezbollah-appelle-ses-partisans-%C3%A0-manifester-dans-tout-le-pays"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/monde/liban/liban-plus-de-75-000-manifestants-protestent-contre-le-desarmement-du-hezbollah-dans-le-centre-de-beyrouth-eb84aefa-fc69-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
+        }
+      ]
+    },
+    {
+      "dom": "actu",
+      "date": "2026-12-20",
+      "q": "Combien de manifestants la journée de mobilisation contre la vie chère du 19 décembre 2026 a-t-elle réunis en France, selon le ministère de l'Intérieur ?",
+      "c": [
+        "73 000",
+        "15 000",
+        "250 000",
+        "500 000"
+      ],
+      "a": 0,
+      "x": "Le ministère compte 73 000 manifestants, dont 5 500 à Paris, et l'Union étudiante plus de 100 000 : les chiffres diffèrent selon la source. 70 000 policiers et gendarmes étaient mobilisés.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/20/mobilisations-du-19-decembre-partout-en-france-des-manifestations-empechees-et-eclatees-en-corteges-spontanes_6823480_823448.html"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261219-ri"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/en-direct-manifestations-du-19-decembre-70-000-policiers-et-gendarmes-mobilises-les-centres-villes-interdits-aux-manifestants-pour-eviter-un-nouveau-17-octobre-20261219"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/en-direct-mobilisation-du-19-decembre-20261219_NWJFK6IINVB7LD3TFDPAMNGRRM/"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/19/manifestations-en-france-entre-73-000-et-100-000-personnes-mobilisees-ce-samedi"
+        },
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/france/191226/j-espere-que-ce-n-est-pas-la-fin-du-mouvement-notre-recit-de-la-mobilisation-du-19-decembre"
+        }
+      ]
+    },
+    {
+      "dom": "fond",
+      "q": "Que permet l'article 49.3 de la Constitution au gouvernement ?",
+      "c": [
+        "Faire adopter un texte sans vote, sauf si une motion de censure est adoptée",
+        "Dissoudre l'Assemblée nationale",
+        "Soumettre un texte au référendum",
+        "Exercer les pleins pouvoirs en cas de crise grave"
+      ],
+      "a": 0,
+      "x": "Avec le 49.3, le gouvernement engage sa responsabilité sur un texte : il est adopté sans vote, sauf si une motion de censure réunit la majorité absolue des députés. Sébastien Lecornu l'a utilisé pour le budget de la Sécurité sociale.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-sebastien-lecornu-doit-affronter-quatre-motions-de-censure-de-la-gauche-lundi_8328189.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/budget-2027-accuses-de-fournir-une-arme-au-rn-avec-leur-motion-de-censure-les-deputes-ps-droits-dans-leurs-bottes-20261214_NN26DGMDMNF4JIOBBQI55PKT54/"
+        }
+      ]
+    },
+    {
+      "dom": "fond",
+      "q": "Combien de voix faut-il au minimum pour qu'une motion de censure soit adoptée à l'Assemblée nationale, qui compte 577 députés ?",
+      "c": [
+        "289",
+        "290",
+        "300",
+        "385"
+      ],
+      "a": 0,
+      "x": "Une motion de censure doit réunir la majorité absolue des membres de l'Assemblée, soit 289 voix sur 577 : les abstentions ne comptent pas, d'où le poids de l'abstention du RN sur le budget 2027.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/budget-2027-definitivement-adopte-sebastien-lecornu-gagne-son-pari-grace-au-rn-20261218_Y5CKBZHPC5HPNDA33GXAWISROY/"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/en-direct-budget-2027-sebastien-lecornu-article-49-3-impots-mesures-retraites-contrats-indemnites-rupture-20261218"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261218-france-le-budget-2027-d%C3%A9finitivement-adopt%C3%A9-au-terme-d-un-long-marathon"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/monde/france/le-budget-de-l-etat-francais-pour-2027-definitivement-adopte-apres-l-echec-des-motions-de-censure-de-la-gauche"
+        }
+      ]
+    },
+    {
+      "dom": "fond",
+      "q": "Aux États-Unis, à quelle majorité le Congrès peut-il passer outre au veto du président sur une loi ?",
+      "c": [
+        "Aux deux tiers de chaque chambre",
+        "À la majorité absolue de chaque chambre",
+        "Aux trois cinquièmes du Sénat seulement",
+        "Aux trois quarts de la Chambre des représentants seulement"
+      ],
+      "a": 0,
+      "x": "Le Congrès a surmonté le veto de Donald Trump sur la loi de transparence dans l'affaire Epstein, le 17 décembre 2026 : un vote très rare, cas d'école des contre-pouvoirs américains.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/affaire-epstein-le-congres-inflige-une-humiliation-a-donald-trump-en-surmontant-son-veto-et-impose-plus-de-transparence_6822758_3210.html"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-contourne-a-la-quasi-unanimite-le-veto-de-donald-trump-qui-s-opposait-a-une-loi-visant-plus-de-transparence-dans-l-affaire-epstein_8334078.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-affaire-epstein-le-congr%C3%A8s-contourne-officiellement-le-veto-de-trump-apr%C3%A8s-un-vote-au-s%C3%A9nat"
+        },
+        {
+          "name": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/etats-unis-affaire-epstein-le-congres-inflige-a-trump-un-desaveu-cinglant-en-passant-outre-son-veto_296244"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "dom": "fond",
+      "q": "Qu'est-ce que le « droit à la déconnexion », que la Commission européenne veut consacrer dans son projet sur le management algorithmique ?",
+      "c": [
+        "Le droit d'un salarié de ne pas répondre aux sollicitations professionnelles en dehors de son temps de travail",
+        "Le droit de supprimer ses données personnelles d'un réseau social",
+        "Le droit de refuser tout outil numérique au travail",
+        "Le droit d'un abonné de résilier sans frais son contrat internet"
+      ],
+      "a": 0,
+      "x": "Le même projet de la Commission, présenté le 15 décembre 2026, veut interdire les licenciements décidés par une intelligence artificielle.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/15/l-ue-veut-interdire-les-licenciements-par-l-ia-et-consacrer-le-droit-a-la-deconnexion-des-elus-de-gauche-restent-sur-leur-faim_6821886_3234.html"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/seul-un-etre-humain-pourra-decider-de-licencier-l-union-europeenne-veut-interdire-les-licenciements-decides-par-intelligence-artificielle_8331306.html#xtor=RSS-3-[lestitres]"
+        }
+      ]
+    },
+    {
+      "dom": "fond",
+      "q": "Que permet une question prioritaire de constitutionnalité (QPC), comme celles déposées par Marine Le Pen et que la Cour de cassation a refusé de transmettre ?",
+      "c": [
+        "Contester la conformité d'une loi à la Constitution",
+        "Demander la révision d'une condamnation définitive",
+        "Saisir directement la Cour européenne des droits de l'homme",
+        "Obtenir la suspension immédiate d'une peine"
+      ],
+      "a": 0,
+      "x": "La Cour de cassation filtre les QPC avant de les transmettre au Conseil constitutionnel. Le pourvoi de Marine Le Pen sera examiné le 4 mars 2027.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-de-marine-le-pen-sera-examine-le-4-mars-la-cour-de-cassation-ayant-decide-de-ne-pas-transmettre-de-qpc-au-conseil-constitutionnel_8330304.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261216-france-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/justice/4270472-20261216-marine-pen-encore-revers-judiciaire-candidate-rn-apres-decision-cour-cassation?at_medium=display&at_campaign=149"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/la-cour-de-cassation-refuse-de-transmettre-des-qpc-et-maintient-marine-le-pen-sous-pression-judiciaire-20261216"
+        }
+      ]
+    },
+    {
+      "dom": "fond",
+      "q": "Quelle autorité indépendante contrôle l'évolution du patrimoine du président de la République, dont la déclaration a été publiée au Journal officiel le 19 décembre 2026 ?",
+      "c": [
+        "La Haute Autorité pour la transparence de la vie publique (HATVP)",
+        "La Cour des comptes",
+        "Le Conseil d'État",
+        "Le Parquet national financier"
+      ],
+      "a": 0,
+      "x": "Le président déclare son patrimoine en début et en fin de mandat ; la HATVP doit rendre son avis sur la variation de celui d'Emmanuel Macron d'ici janvier 2027.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-mai-2022_8336199.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/politique/maison-a-2-3-millions-d-euros-assurances-vie-comment-le-patrimoine-d-emmanuel-macron-a-evolue-depuis-2022-20261219"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/economie/revenus-assurances-vie-biens-immobiliers-le-patrimoine-demmanuel-macron-rendu-public-20261219_NXAQWHHDTNGRFLGRX5L5G72I2I/"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/politique/emmanuel-macron/infographie-maison-de-420-m2-pres-de-975-000-euros-de-revenus-voici-le-patrimoine-demmanuel-macron-au-cours-de-son-deuxieme-mandat-64b6b292-fb97-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+        }
+      ]
+    },
+    {
+      "dom": "fond",
+      "q": "Lequel de ces pays est l'un des cinq membres permanents du Conseil de sécurité de l'ONU, disposant d'un droit de veto ?",
+      "c": [
+        "La France",
+        "L'Allemagne",
+        "Le Japon",
+        "L'Inde"
+      ],
+      "a": 0,
+      "x": "Les cinq membres permanents sont les États-Unis, la Russie, la Chine, le Royaume-Uni et la France. C'est la France qui a rédigé la résolution sur la Finul adoptée le 18 décembre 2026.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/liban-le-conseil-de-securite-de-l-onu-autorise-la-finul-a-continuer-certaines-missions-en-2027_6822888_3210.html"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/moyen-orient/20261218-liban-finul-autoris%C3%A9e-poursuivre-certaines-missions-2027-onu-r%C3%A9solution-france"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261218-liban-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-autorise-la-finul-%C3%A0-continuer-certaines-missions-en-2027"
         }
       ]
     },
     {
       "dom": "culture",
-      "q": "Qu'est-ce que le phénomène El Niño ?",
+      "q": "Selon l'article 9 de sa Constitution de 1947, à quoi le Japon renonce-t-il ?",
       "c": [
-        "Un réchauffement naturel de l'eau de surface du Pacifique qui perturbe la météo mondiale",
-        "Un courant froid de l'Atlantique nord qui refroidit l'Europe",
-        "La fonte saisonnière de la banquise arctique",
-        "Un vent chaud qui souffle du Sahara vers l'Europe"
+        "À la guerre",
+        "À l'énergie nucléaire",
+        "À la monarchie",
+        "Au droit de vote des étrangers"
       ],
       "a": 0,
-      "x": "Selon l'agence météorologique britannique, El Niño et les gaz à effet de serre devraient faire de 2027 l'année la plus chaude jamais enregistrée (1,58 à 1,82 °C au-dessus du niveau préindustriel).",
+      "x": "Depuis 1947, le Japon renonce à la guerre et ses forces sont dites « d'autodéfense » : la hausse de 54 % de son budget militaire décidée en décembre 2026 est donc un tournant.",
       "sources": [
         {
-          "name": "AFP (via Le Figaro)",
-          "url": "https://www.lefigaro.fr/sciences/l-annee-2027-sera-tres-probablement-la-plus-chaude-dans-le-monde-selon-l-agence-meteo-britannique-20261210"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Le Temps",
-          "url": "https://www.letemps.ch/sciences/l-annee-2027-sera-tres-probablement-la-plus-chaude-jamais-enregistree-selon-l-agence-meteorologique-britannique"
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis"
+        }
+      ]
+    },
+    {
+      "dom": "culture",
+      "q": "En quelle année la Russie a-t-elle annexé la péninsule de Crimée, reliée à son territoire par le pont de nouveau attaqué en décembre 2026 ?",
+      "c": [
+        "2014",
+        "2008",
+        "2018",
+        "2022"
+      ],
+      "a": 0,
+      "x": "La Crimée a été annexée par Moscou en 2014 ; le pont qui la relie à la Russie, inauguré en 2018, est un axe logistique stratégique visé par l'Ukraine.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-l-armee-ukrainienne-a-de-nouveau-attaque-le-pont-de-crimee_6821338_3210.html"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261218-guerre-ukraine-en-direct-kiev-attaque-pont-crimee-circulation-suspendue-declare-moscou-russie"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261218-ukraine-le-pont-de-crim%C3%A9e-de-nouveau-attaqu%C3%A9-une-frappe-fait-trois-morts-%C3%A0-lougansk-selon-moscou"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/18/trois-morts-dans-une-frappe-ukrainienne-en-territoire-occupe-des-explosions-signalees-pres"
+        }
+      ]
+    },
+    {
+      "dom": "culture",
+      "q": "Combien d'essais nucléaires la France a-t-elle menés dans le Sahara algérien entre 1960 et 1966 ?",
+      "c": [
+        "17",
+        "5",
+        "60",
+        "210"
+      ],
+      "a": 0,
+      "x": "Ces 17 essais ont provoqué d'importantes retombées radioactives ; le président algérien Abdelmadjid Tebboune a réclamé en décembre 2026 que la France indemnise et « nettoie » les sites.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/17/le-president-algerien-relance-la-france-sur-l-indemnisation-des-victimes-des-essais-nucleaires_6822391_3212.html"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/france/20261217-algerie-essais-nucleaires-abdelmadjid-tebboune-relance-france-indemnisations-decontamination"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/monde/4270587-20261217-tebboune-exige-france-indemnise-algerie-essais-nucleaires?at_medium=display&at_campaign=149"
+        },
+        {
+          "name": "Le Temps (Suisse)",
+          "url": "https://www.letemps.ch/monde/essais-nucleaires-en-algerie-abdelmadjid-tebboune-met-la-pression-sur-la-france-pour-les-indemnisations"
         }
       ]
     }
