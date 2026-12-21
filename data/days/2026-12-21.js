@@ -593,6 +593,44 @@ window.SCOOP_DAYS['2026-12-21'] = {
           "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html", titre: 'Philip Young Sentenced to Life in Prison for Drugging and Raping Wife Along With Others', extrait: 'Philip Young invited men to sexually assault his unconscious wife, Joanne Young, for over a decade. The case echoed that of Gisèle Pelicot in France.' }
       ]
     }
+,
+    {
+      "tag": "Médias",
+      "title": "Cyberattaque contre la Commission de la carte de presse : les données de milliers de journalistes divulguées",
+      "sujet": "Un pirate revendique le vol des informations personnelles de milliers de journalistes",
+      "text": "Un pirate informatique a revendiqué lundi **21 décembre** le piratage de la **Commission de la carte de presse**, l'organisme qui délivre chaque année plus de **35 000 cartes**. Noms, prénoms, numéros de téléphone, photographies, adresses postales et pseudonymes de journalistes seraient concernés, selon le site spécialisé FrenchBreaches cité par Le Figaro. Le parquet a été saisi.",
+      "why": "La carte de presse est le titre professionnel des journalistes : la fuite de leurs adresses et de leurs pseudonymes pose un risque pour leur sécurité et la protection des sources. L'affaire s'ajoute à la série de cyberattaques visant des organismes français.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/21/cyberattaque-contre-la-commission-de-la-carte-de-presse-les-informations-personnelles-de-milliers-de-journalistes-divulguees_6824125_4408996.html", titre: 'Cyberattaque contre la Commission de la carte de presse : les informations personnelles de milliers de journalistes divulguées', extrait: 'Un hackeur a revendiqué lundi le piratage de l’organisme qui délivre chaque année plus de 35 000 cartes de presse. Nom, prénom, numéro de téléphone, mais aussi photographie, adresse postale et pseudonyme utilisé sont concernés. Le parquet d...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/medias/la-commission-de-la-carte-de-presse-visee-a-son-tour-par-une-cyberattaque-20261221", titre: 'La Commission de la carte de presse visée à son tour par une cyberattaque', extrait: 'Selon le site spécialisé FrenchBreaches, des noms, adresses ou encore photographies ont été dérobés au cours d’un piratage.' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/21/cyberattaque-les-donnees-personnelles-de-dizaines-de-milliers-de-journalistes-francais-fui", titre: 'Cyberattaque : les données personnelles de dizaines de milliers de journalistes français fuitent', extrait: 'Un pirate informatique affirme avoir dérobé les données de la Commission de la carte d\'identité des journalistes professionnels. Noms, pseudonymes, adresses personnelles, numéros de téléphone et photographies figureraient parmi les informat...' }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Les soldes d'hiver prolongées d'une semaine pour soutenir les commerçants",
+      "sujet": "Le Premier ministre annonce une prolongation des soldes après les dégradations de l'automne",
+      "text": "Le Premier ministre **Sébastien Lecornu** a annoncé lundi **21 décembre** que les soldes d'hiver, qui s'ouvrent le **6 janvier**, dureront **cinq semaines** au lieu de quatre. Le ministre du Commerce, **Serge Papin**, doit signer un **arrêté** avant Noël. La mesure vise à soutenir les commerçants touchés par les pillages, manifestations et violences de l'automne.",
+      "why": "Les dates des soldes sont fixées par l'État : seul un arrêté peut les modifier. La prolongation s'ajoute aux circulaires d'automne sur les ouvertures dominicales et à l'accompagnement des commerçants touchés par les troubles urbains.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/soldes/les-soldes-d-hiver-seront-prolonges-d-une-semaine-pour-soutenir-les-commercants-annonce-le-premier-ministre_8339024.html#xtor=RSS-3-[lestitres]", titre: 'Les soldes d\'hiver seront prolongés d\'une semaine pour soutenir les commerçants, annonce le Premier ministre', extrait: 'Le gouvernement prendra avant Noël un arrêté pour que la période des promotions d\'hiver, qui s\'ouvre le 6 janvier, dure cinq semaines au lieu de quatre.' },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/21/les-soldes-d-hiver-seront-prolonges-d-une-semaine-en-soutien-aux-commercants-touches-par-les-degradations-cet-automne_6824126_3234.html", titre: 'Les soldes d’hiver seront prolongés d’une semaine, en soutien aux commerçants touchés par les dégradations cet automne', extrait: 'Cet arrêté complétera « deux circulaires prises à l’automne (…) pour favoriser les ouvertures dominicales et mettre en œuvre un accompagnement renforcé des commerçants touchés par les troubles urbains », a annoncé Sébastien Lecornu.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conso/soutien-aux-commercants-les-soldes-d-hiver-seront-prolonges-d-une-semaine-annonce-sebastien-lecornu-20261221"
+        }
+      ]
+    }
   ],
   "memo": [
     "Pont de Crimée : inauguré en 2018, attaqué dimanche 20 décembre, circulation interrompue.",
@@ -1480,6 +1518,90 @@ window.SCOOP_DAYS['2026-12-21'] = {
         }
       ]
     }
+,
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel organisme a été visé par une cyberattaque revendiquée le 21 décembre ?",
+          "c": [
+            "La Commission de la carte de presse",
+            "L'Arcom",
+            "L'Assemblée nationale",
+            "Le CSA"
+          ],
+          "a": 0,
+          "x": "Le Monde, Le Figaro et Euronews parlent de la Commission de la carte de presse."
+        },
+        {
+          "t": "vf",
+          "q": "La Commission délivre chaque année plus de 35 000 cartes de presse.",
+          "a": true,
+          "x": "Le Monde donne ce chiffre."
+        },
+        {
+          "t": "input",
+          "q": "Quel type de document les journalistes obtiennent-ils auprès de cette commission ? (deux mots)",
+          "a": [
+            "carte de presse",
+            "la carte de presse"
+          ],
+          "x": "Le Monde : l'organisme délivre chaque année plus de 35 000 cartes de presse."
+        },
+        {
+          "t": "qcm",
+          "q": "Combien de semaines dureront les soldes d'hiver 2027 ?",
+          "c": [
+            "Quatre",
+            "Cinq",
+            "Six",
+            "Trois"
+          ],
+          "a": 1,
+          "x": "Franceinfo : cinq semaines au lieu de quatre."
+        },
+        {
+          "t": "vf",
+          "q": "Les soldes d'hiver commenceront le 6 janvier.",
+          "a": true,
+          "x": "Franceinfo et Le Figaro donnent cette date."
+        },
+        {
+          "t": "input",
+          "q": "Quel Premier ministre a annoncé la prolongation des soldes ? (nom de famille)",
+          "a": [
+            "lecornu"
+          ],
+          "x": "Franceinfo, Le Monde et Le Figaro citent Sébastien Lecornu."
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nUn pirate informatique a revendiqué lundi 21 décembre le piratage de la Commission de la carte de presse, qui délivre chaque année plus de 35 000 cartes. Les noms, numéros de téléphone, photographies et adresses de journalistes seraient concernés.\n\nÉcrivez un **titre** de 90 signes maximum.",
+          "max": 90,
+          "model": "Carte de presse : les données de milliers de journalistes piratées",
+          "crit": [
+            "90 signes maximum",
+            "Le fait (piratage) et la cible (carte de presse)",
+            "Les journalistes concernés",
+            "Un titre clair, sans jargon"
+          ]
+        }
+      ]
+    }
+  ],
+  "reco": [
+    {
+      "type": "film",
+      "title": "Spotlight",
+      "by": "Tom McCarthy",
+      "year": 2015,
+      "story": 18,
+      "why": "Ce film retrace l'enquête de journalistes du Boston Globe et montre la place des journalistes et de leurs sources dans la démocratie. Il fait écho à la fuite de données qui expose aujourd'hui des milliers de journalistes français."
+    }
   ],
   "shorts": [],
   "updates": [
@@ -1504,6 +1626,13 @@ window.SCOOP_DAYS['2026-12-21'] = {
         15,
         16,
         17
+      ]
+    },
+    {
+      "at": "21:00",
+      "stories": [
+        18,
+        19
       ]
     }
   ]
