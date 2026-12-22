@@ -340,6 +340,30 @@ window.SCOOP_DAYS['2026-12-22'] = {
           "url": "https://www.letemps.ch/monde/ameriques/une-corruption-stupefiante-le-gouvernement-americain-trouve-un-accord-pour-vendre-une-parcelle-du-siege-de-la-croix-rouge-au-musee-trump"
         }
       ]
+    },
+    {
+      "tag": "Sport",
+      "title": "Espagne : la condamnation de Luis Rubiales pour le baiser forcé est définitive",
+      "sujet": "Fin de la procédure judiciaire dans l'affaire du baiser forcé à Jenni Hermoso",
+      "text": "La **Cour suprême espagnole** a confirmé mardi 22 décembre la condamnation de **Luis Rubiales**, ancien président de la **Fédération espagnole de football**, pour **agression sexuelle**. Il avait embrassé de force la joueuse **Jenni Hermoso** après la victoire de l'Espagne au **Mondial féminin 2023**. La peine, une amende de 10 800 euros, devient définitive.",
+      "why": "Une décision de la plus haute juridiction met un point final à une affaire devenue symbole des violences sexuelles dans le sport : elle rappelle qu'un baiser imposé, même en public et en direct, est une agression sexuelle.",
+      "sources": [
+        { "name": "Le Monde", "url": "https://www.lemonde.fr/sport/article/2026/12/22/affaire-du-baiser-force-la-cour-supreme-espagnole-confirme-la-condamnation-de-luis-rubiales-pour-agression-sexuelle-sur-jenni-hermoso_6824506_3242.html" },
+        { "name": "Le Figaro", "url": "https://www.lefigaro.fr/espagne-la-cour-supreme-confirme-la-condamnation-de-luis-rubiales-pour-le-baiser-force-a-jenni-hermoso-20261222" },
+        { "name": "Libération", "url": "https://www.liberation.fr/international/europe/espagne-la-cour-supreme-confirme-la-condamnation-de-lex-president-de-la-federation-de-foot-luis-rubiales-pour-agression-sexuelle-20261222_ZMTPXG2X6VDDREBBIWGB6LWMZA/" },
+        { "name": "Ouest-France", "url": "https://www.ouest-france.fr/sport/football/equipe-espagne/football-la-cour-supreme-espagnole-confirme-la-condamnation-de-lex-president-de-la-federation-de-foot-luis-rubiales-pour-un-baiser-force-08b9b4a2-fdff-11f1-941a-fad2d65d6924" }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Explosion du port de Beyrouth : des mandats d'arrêt visent de hauts responsables libanais",
+      "sujet": "Un tournant judiciaire dans l'enquête sur la catastrophe du port de Beyrouth",
+      "text": "Dans l'enquête sur l'**explosion du port de Beyrouth**, survenue le **4 août 2020**, la justice libanaise a fait arrêter **neuf dignitaires** et délivré des **mandats d'arrêt par contumace** contre **cinq autres accusés**, dont un **ancien Premier ministre**. L'explosion avait fait plus de **200 morts** et plus de **6 500 blessés**. Dans un pays habitué à l'**impunité**, cette décision provoque un « coup de tonnerre ».",
+      "why": "Des responsables jusqu'ici considérés comme intouchables sont visés : l'affaire teste l'indépendance de la justice libanaise face au pouvoir politique et sécuritaire.",
+      "sources": [
+        { "name": "Le Monde", "url": "https://www.lemonde.fr/international/article/2026/12/22/au-liban-six-ans-apres-les-explosions-au-port-de-beyrouth-une-decision-judiciaire-met-a-nu-l-incompetence-du-systeme-politique-et-securitaire_6824498_3210.html" },
+        { "name": "franceinfo", "url": "https://www.franceinfo.fr/monde/proche-orient/liban/explosions-a-beyrouth/plusieurs-hauts-responsables-libanais-dont-un-ancien-premier-ministre-vises-par-des-mandats-d-arret-apres-l-explosion-au-port-de-beyrouth_8339681.html" }
+      ]
     }
   ],
   "memo": [
@@ -986,6 +1010,113 @@ window.SCOOP_DAYS['2026-12-22'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle juridiction a confirmé la condamnation de Luis Rubiales ?",
+          "c": [
+            "La Cour suprême espagnole",
+            "Le Tribunal arbitral du sport",
+            "La Cour de justice de l'Union européenne",
+            "La Cour pénale internationale"
+          ],
+          "a": 0,
+          "x": "C'est la Cour suprême espagnole qui a rendu la condamnation définitive.",
+          "qv": [
+            "Quel tribunal a rendu définitive la condamnation de Luis Rubiales ?",
+            "Qui a confirmé la peine de l'ancien président de la fédération espagnole ?",
+            "Quelle instance a tranché l'affaire du baiser forcé ?",
+            "Quelle haute juridiction s'est prononcée sur le cas Rubiales ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel est le montant de l'amende infligée à Luis Rubiales, en euros ?",
+          "a": [
+            "10 800 euros",
+            "10 800"
+          ],
+          "x": "Le Figaro et Libération indiquent une amende de 10 800 euros.",
+          "qv": [
+            "De combien d'euros est l'amende de Luis Rubiales ?",
+            "Quelle somme Luis Rubiales doit-il payer ?",
+            "Quel montant la Cour suprême a-t-elle confirmé pour l'amende ?",
+            "À combien s'élève la sanction financière de Rubiales ?"
+          ],
+          "hint": "un nombre"
+        },
+        {
+          "t": "qcm",
+          "q": "Combien de personnes ont été arrêtées dans l'enquête sur l'explosion du port de Beyrouth ?",
+          "c": [
+            "Neuf dignitaires",
+            "Cinq dignitaires",
+            "Une centaine de personnes",
+            "Un seul ancien Premier ministre"
+          ],
+          "a": 0,
+          "x": "Le Monde évoque l'arrestation de neuf dignitaires et des mandats d'arrêt par contumace contre cinq autres accusés.",
+          "qv": [
+            "Combien de dignitaires ont été arrêtés dans l'affaire du port de Beyrouth ?",
+            "Quel nombre d'arrestations Le Monde mentionne-t-il pour l'enquête libanaise ?",
+            "Combien de responsables sont arrêtés après l'explosion de 2020 ?",
+            "Quel est le nombre de dignitaires arrêtés au Liban ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "À quelle date a eu lieu l'explosion du port de Beyrouth ?",
+          "a": [
+            "4 août 2020",
+            "le 4 août 2020",
+            "4 août"
+          ],
+          "x": "Franceinfo rappelle qu'elle est survenue le 4 août 2020.",
+          "qv": [
+            "Quel jour l'explosion a-t-elle dévasté Beyrouth ?",
+            "Quelle est la date de l'explosion au port de Beyrouth ?",
+            "Quand la catastrophe du port de Beyrouth s'est-elle produite ?",
+            "Quelle date retient franceinfo pour l'explosion ?"
+          ],
+          "hint": "une date"
+        },
+        {
+          "t": "vf",
+          "q": "Les mandats d'arrêt visent notamment un ancien Premier ministre libanais.",
+          "a": true,
+          "x": "Franceinfo indique que de hauts responsables, dont un ancien Premier ministre, sont visés.",
+          "vv": [
+            {
+              "q": "Un ancien Premier ministre figure parmi les personnes visées par les mandats d'arrêt.",
+              "a": true,
+              "x": "Franceinfo le précise."
+            },
+            {
+              "q": "Les mandats d'arrêt épargnent tous les anciens chefs de gouvernement.",
+              "a": false,
+              "x": "Un ancien Premier ministre est visé."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLa Cour suprême espagnole a confirmé mardi 22 décembre la condamnation de Luis Rubiales, ancien président de la Fédération espagnole de football, pour agression sexuelle. Il avait embrassé de force la joueuse Jenni Hermoso après la victoire de l'Espagne au Mondial féminin 2023. Il est condamné à une amende de 10 800 euros.\n\nRédigez un **titre** de 90 signes maximum.",
+          "max": 90,
+          "model": "Baiser forcé : la condamnation de Luis Rubiales devient définitive en Espagne",
+          "crit": [
+            "90 signes maximum",
+            "La condamnation de Rubiales confirmée",
+            "La Cour suprême ou le caractère définitif",
+            "Aucun fait inventé"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [],
@@ -996,6 +1127,13 @@ window.SCOOP_DAYS['2026-12-22'] = {
         10,
         11,
         12
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        13,
+        14
       ]
     }
   ]
