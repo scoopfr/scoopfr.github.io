@@ -1,6 +1,6 @@
 /* Scoop — index des éditions (le plus récent en premier). Mis à jour automatiquement. */
 window.SCOOP_DAYS_INDEX = [
-  {"date": "2026-12-22", "title": "Eisenkot chez Trump, Pollard à l'ONU, loi sur les puces, Macron au Liban", "lessons": 6},
+  {"date": "2026-12-22", "title": "Eisenkot chez Trump, Pollard à l'ONU, loi sur les puces, Macron au Liban", "lessons": 7},
   {"date": "2026-12-21", "title": "Pont de Crimée visé, Macron au Liban, 200 000 pour le Hezbollah, Lisnard–Mélenchon", "lessons": 7},
   {"date": "2026-12-20", "title": "Drones en mer Noire, 73 000 manifestants, Nétanyahou dans la rue, Lisnard–Bayrou", "lessons": 7},
   {"date": "2026-12-19", "title": "Budget 2027 adopté, Eisenkot reste à Gaza, Mangione condamné, BHV liquidé", "lessons": 7},

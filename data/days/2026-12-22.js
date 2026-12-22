@@ -554,6 +554,41 @@ window.SCOOP_DAYS['2026-12-22'] = {
           "url": "https://www.letemps.ch/monde/france/nouveau-record-la-france-devrait-emprunter-340-milliards-d-euros-en-2027"
         }
       ]
+    },
+    {
+      "tag": "Sport",
+      "title": "Mort de Maradona : de huit à dix ans de prison pour trois soignants",
+      "text": "franceinfo : « Les trois principaux acteurs du procès autour de la mort de la légende du football argentin Diego Maradona ont écopé mardi de peines lourdes de dix, neuf, et huit ans pour négligence. » RFI : « Le neurochirurgien Leopoldo Luque, 45 ans, à l'époque médecin de confiance de Maradona, a été condamné à dix ans de prison et 10 ans d'interdiction d'exercer. » Information également rapportée par Le Monde et France 24.",
+      "why": "",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sports/foot/mort-de-diego-maradona/des-peines-allant-de-huit-a-dix-ans-de-prison-pour-les-trois-principaux-accuses-dans-le-proces-de-la-mort-de-diego-maradona_8340347.html", titre: 'Des peines allant de huit à dix ans de prison pour les trois principaux accusés dans le procès de la mort de Diego Maradona', extrait: 'Les trois principaux acteurs du procès autour de la mort de la légende du football argentin Diego Maradona ont écopé mardi de peines lourdes de dix, neuf, et huit ans pour négligence.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-proc%C3%A8s-de-la-mort-du-footballeur-diego-maradona-dix-neuf-et-huit-ans-de-prison-pour-les-trois-professionnels-de-sant%C3%A9", titre: 'Procès de la mort du footballeur Diego Maradona: dix, neuf et huit ans de prison pour les trois professionnels de santé', extrait: 'Le neurochirurgien Leopoldo Luque, 45 ans, à l\'époque médecin de confiance de Maradona, a été condamné à dix ans de prison et 10 ans d\'interdiction d\'exercer. La psychiatre Agustina Cosachov, 41 ans, à neuf ans de prison et neuf ans d\'inter...' },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/22/proces-de-la-mort-de-diego-maradona-des-peines-de-dix-neuf-et-huit-ans-de-prison-pour-les-trois-principaux-accuses-de-l-equipe-soignante_6824532_3210.html", titre: 'Mort de Diego Maradona : des peines de dix, neuf et huit ans de prison pour les trois principaux accusés de l’équipe soignante', extrait: 'Le 25 novembre 2020, le footballeur argentin avait été retrouvé sans vie sur son lit dans une résidence louée pour une convalescence après une neurochirurgie bénigne. Les conditions de sous-équipement médical de son hospitalisation à domici...' }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Cyberattaques : la BCE conseille de garder un peu d'argent liquide chez soi",
+      "text": "franceinfo : « La Banque centrale européenne a récemment conseillé de garder une petite réserve d'argent à son domicile afin de faire face à d'éventuelles perturbations du secteur bancaire en cas de cyberattaque. » Le Temps : « Les incidents informatiques signalés par les établissements financiers ont doublé en 2026 selon la BCE. » Information également rapportée par Libération et 20 Minutes.",
+      "why": "",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/votre-argent/une-mesure-de-bon-sens-on-vous-explique-pourquoi-il-est-recommande-de-garder-un-peu-d-argent-liquide-chez-soi-pas-seulement-face-aux-cyberattaques_8340020.html", titre: '"Une mesure de bon sens" : on vous explique pourquoi il est recommandé de garder (un peu) d\'argent liquide chez soi, pas seulement face aux cyberattaques', extrait: 'La Banque centrale européenne a récemment conseillé de garder une petite réserve d\'argent à son domicile afin de faire face à d\'éventuelles perturbations du secteur bancaire en cas de cyberattaque. Un conseil qui ne se limite pas à cette se...' },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/cyber/cybersecurite/face-aux-cyberattaques-la-banque-centrale-europeenne-recommande-de-garder-de-l-argent-liquide-chez-soi-en-cas-de-panne-bancaire"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/economie/economie-numerique/le-cash-un-moyen-de-paiement-qui-revient-a-la-mode-face-aux-cyberattaques-20261222_KAWVXR6YBRAUPL6W3IYYI2VM6U/", titre: 'Le cash, un moyen de paiement qui revient à la mode face aux cyberattaques', extrait: 'La multiplication des piratages de banques augmente le risque de ne plus pouvoir un jour utiliser ses cartes bancaires. L’occasion de rappeler que les pièces et les billets, en perte de vitesse, peuvent redevenir indispensables.' }
+      ]
     }
   ],
   "memo": [
@@ -1399,6 +1434,88 @@ window.SCOOP_DAYS['2026-12-22'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle peine maximale a été prononcée contre un soignant de Diego Maradona ?",
+          "c": [
+            "Dix ans de prison",
+            "Cinq ans de prison",
+            "Vingt ans de prison",
+            "Trois ans avec sursis"
+          ],
+          "a": 0,
+          "x": "franceinfo et RFI : dix, neuf et huit ans de prison.",
+          "qv": [
+            "Quelle est la plus lourde peine du procès Maradona ?",
+            "Combien d'années de prison pour le neurochirurgien Leopoldo Luque ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel est le prénom et le nom du neurochirurgien, médecin de confiance de Maradona, condamné à dix ans de prison ?",
+          "a": [
+            "Leopoldo Luque",
+            "Luque"
+          ],
+          "x": "RFI : Leopoldo Luque, 45 ans.",
+          "qv": [
+            "Comment s'appelle le médecin de confiance de Maradona condamné à dix ans ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Les trois principaux accusés du procès Maradona ont été condamnés pour négligence.",
+          "a": true,
+          "x": "franceinfo : des peines de dix, neuf et huit ans pour négligence."
+        },
+        {
+          "t": "qcm",
+          "q": "Que recommande la Banque centrale européenne en cas de cyberattaque bancaire ?",
+          "c": [
+            "Garder une petite réserve d'argent liquide chez soi",
+            "Fermer son compte en banque",
+            "Acheter de l'or",
+            "Payer uniquement par carte"
+          ],
+          "a": 0,
+          "x": "franceinfo : une petite réserve d'argent à son domicile.",
+          "qv": [
+            "Quel conseil la BCE donne-t-elle face aux perturbations bancaires ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Selon la BCE, les incidents informatiques signalés par les établissements financiers ont été multipliés par combien en 2026 ?",
+          "a": [
+            "2",
+            
+            "doublé"
+          ],
+          "x": "Le Temps : ils ont doublé en 2026.",
+          "qv": [
+            "Les incidents informatiques dans les banques ont-ils doublé ou triplé en 2026 selon la BCE ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLa justice argentine a rendu mardi 22 décembre son verdict dans le procès de la mort de Diego Maradona. Trois soignants, dont le neurochirurgien Leopoldo Luque, ont été condamnés pour négligence à dix, neuf et huit ans de prison.\n\nRédigez un **titre** de 90 signes maximum.",
+          "max": 90,
+          "model": "Mort de Maradona : de huit à dix ans de prison pour trois soignants",
+          "crit": [
+            "90 signes maximum",
+            "Le procès ou la mort de Maradona",
+            "Les peines de huit à dix ans",
+            "Aucun fait inventé"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [],
@@ -1424,6 +1541,13 @@ window.SCOOP_DAYS['2026-12-22'] = {
         15,
         16,
         17
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        18,
+        19
       ]
     }
   ]
