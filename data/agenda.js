@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2026-12-21T09:20:00+01:00",
-  "from": "2026-12-21",
-  "to": "2026-12-28",
+  "updated": "2026-12-22T08:50:00+01:00",
+  "from": "2026-12-22",
+  "to": "2026-12-29",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -42,9 +42,13 @@ window.SCOOP_AGENDA = {
           {
             "name": "Bouger à Bordeaux (21-27 décembre)",
             "url": "https://www.bougerabordeaux.com/actu/news/ou-bouger-bordeaux-21-27-decembre-2026/"
+          },
+          {
+            "name": "Quoi faire à Bordeaux (vacances de Noël 2026)",
+            "url": "https://quoifaireabordeaux.com/que-faire-a-bordeaux-vacances-de-noel-2026/"
           }
         ],
-        "note": "Horaires : 11 h - 21 h selon la fiche de la Ville citée jusqu'ici, 11 h - 22 h selon le programme « Bordeaux fête Noël » : à vérifier. Ouvert le 25 décembre dès 11 h."
+        "note": "Horaires : 11 h - 21 h selon la fiche de la Ville, 11 h - 22 h selon le programme « Bordeaux fête Noël » et Quoi faire à Bordeaux : à vérifier. Ouvert les 24 et 25 décembre."
       },
       {
         "id": "bdx-2026-nuit-lumieres",
@@ -62,20 +66,90 @@ window.SCOOP_AGENDA = {
           {
             "name": "Bouger à Bordeaux (21-27 décembre)",
             "url": "https://www.bougerabordeaux.com/actu/news/ou-bouger-bordeaux-21-27-decembre-2026/"
+          },
+          {
+            "name": "Quoi faire à Bordeaux (vacances de Noël 2026)",
+            "url": "https://quoifaireabordeaux.com/que-faire-a-bordeaux-vacances-de-noel-2026/"
           }
         ]
       },
       {
-        "id": "bdx-2026-12-21-sonarela",
-        "date": "2026-12-21",
+        "id": "bdx-2026-patinoire-pey-berland",
+        "date": "2026-12-22",
+        "fin": "2027-01-03",
+        "heure": "10:00",
+        "titre": "Patinoire de Noël",
+        "lieu": "Place Pey-Berland (10 h - 22 h, jusqu'à 23 h le week-end, 5 € la séance)",
+        "type": "culture",
+        "note": "Date d'ouverture non précisée dans la source ; ouverte jusqu'au 3 janvier.",
+        "sources": [
+          {
+            "name": "Quoi faire à Bordeaux (vacances de Noël 2026)",
+            "url": "https://quoifaireabordeaux.com/que-faire-a-bordeaux-vacances-de-noel-2026/"
+          }
+        ]
+      },
+      {
+        "id": "bdx-2026-12-22-sonarela",
+        "date": "2026-12-22",
+        "fin": "2026-12-29",
         "heure": "18:00",
-        "titre": "« Sonarela : Dans les yeux de Mozart », création en première mondiale",
+        "titre": "« Sonarela : Dans les yeux de Mozart », création au Théâtre Femina",
         "lieu": "Théâtre Femina, 10 rue de Grassi (séances à 18 h et 20 h)",
+        "type": "culture",
+        "note": "Représentations les 22, 23, 26, 27 et 29 décembre ; relâche les 24, 25 et 28.",
+        "sources": [
+          {
+            "name": "Quoi faire à Bordeaux (vacances de Noël 2026)",
+            "url": "https://quoifaireabordeaux.com/que-faire-a-bordeaux-vacances-de-noel-2026/"
+          }
+        ]
+      },
+      {
+        "id": "bdx-2026-12-23-lac-des-cygnes",
+        "date": "2026-12-23",
+        "fin": "2026-12-29",
+        "heure": "15:00",
+        "titre": "« Le Lac des Cygnes » au Grand-Théâtre (séances famille les 23 et 29 décembre)",
+        "lieu": "Grand-Théâtre, place de la Comédie",
+        "type": "culture",
+        "note": "Séances famille à 15 h les 23 et 29 décembre ; les autres dates ne sont pas détaillées dans la source.",
+        "sources": [
+          {
+            "name": "Quoi faire à Bordeaux (vacances de Noël 2026)",
+            "url": "https://quoifaireabordeaux.com/que-faire-a-bordeaux-vacances-de-noel-2026/"
+          }
+        ]
+      },
+      {
+        "id": "bdx-2026-12-23-croisiere-pere-noel",
+        "date": "2026-12-23",
+        "heure": "16:00",
+        "titre": "Croisière du Père Noël sur la Garonne (Bato, 1,90 €)",
+        "lieu": "Pontons Jean-Jaurès et Yves-Parlier (16 h - 19 h)",
         "type": "culture",
         "sources": [
           {
-            "name": "Bouger à Bordeaux (21-27 décembre)",
-            "url": "https://www.bougerabordeaux.com/actu/news/ou-bouger-bordeaux-21-27-decembre-2026/"
+            "name": "Quoi faire à Bordeaux (vacances de Noël 2026)",
+            "url": "https://quoifaireabordeaux.com/que-faire-a-bordeaux-vacances-de-noel-2026/"
+          },
+          {
+            "name": "Ville de Bordeaux (festivités de fin d'année)",
+            "url": "https://www.bordeaux.fr/le-mag/les-festivites-de-fin-dannee-a-bordeaux"
+          }
+        ]
+      },
+      {
+        "id": "bdx-2026-12-27-quatre-saisons",
+        "date": "2026-12-27",
+        "heure": "15:30",
+        "titre": "Concert « Les Quatre Saisons » de Vivaldi",
+        "lieu": "Église Notre-Dame, place du Chapelet",
+        "type": "culture",
+        "sources": [
+          {
+            "name": "Quoi faire à Bordeaux (vacances de Noël 2026)",
+            "url": "https://quoifaireabordeaux.com/que-faire-a-bordeaux-vacances-de-noel-2026/"
           }
         ]
       }
@@ -84,23 +158,23 @@ window.SCOOP_AGENDA = {
       {
         "id": "par-2026-12-13-greve-ligne-l",
         "date": "2026-12-13",
-        "fin": "2026-12-21",
-        "titre": "Grève sur la ligne L du Transilien (Saint-Lazare)",
+        "fin": "2026-12-24",
+        "titre": "Grève sur la ligne L du Transilien (Saint-Lazare), RER A perturbé",
         "lieu": "Ligne L (gare Saint-Lazare et ouest de l'Île-de-France)",
         "type": "greve",
-        "note": "Grève lancée le 13 décembre par SUD-Rail, CGT, Unsa, CFDT et FO, reconduite jusqu'au lundi 21 décembre inclus ; le préavis n'a pas de date de fin et une assemblée générale devait décider lundi 21 au matin de la suite : rien n'était tranché à 7 h 47 selon Sortir à Paris. Lundi 21 : un train sur deux en moyenne (deux sur trois aux heures de pointe) sur la ligne L, trois trains sur quatre sur le RER A entre Nanterre-Préfecture et Cergy-le-Haut / Poissy ; selon le communiqué repris par Sortir à Paris, « le trafic restera perturbé le mardi 22 décembre » sur le RER A. Prévisions du lendemain publiées chaque soir vers 17 h. Motif : le transfert d'environ 800 cheminots à la filiale SNCF Voyageurs Cœur Ouest.",
+        "note": "Grève lancée le 13 décembre par SUD-Rail, CGT, Unsa, CFDT et FO, reconduite au moins jusqu'au lundi 21 décembre inclus ; selon Sortir à Paris (22 décembre, 8 h 36), « le préavis court depuis le 13 décembre sans date de fin » et aucune fin du mouvement n'est annoncée. RER A : trois trains sur quatre entre Nanterre-Préfecture et Cergy-le-Haut / Poissy, toute la journée les 22 et 23 décembre, et « le trafic restera perturbé le jeudi 24 décembre » ; le reste du RER A roule normalement. Aucun chiffre publié pour la ligne L après le 21 (un train sur deux ce jour-là). Prévisions du lendemain publiées chaque soir vers 17 h ; la date de fin indiquée ici est la dernière journée perturbée annoncée. Motif : le transfert d'environ 800 cheminots à la filiale SNCF Voyageurs Cœur Ouest. Ligne K : horaires modifiés pour « mouvement social local » du 21 décembre au 3 janvier.",
         "sources": [
           {
-            "name": "Sortir à Paris (21 décembre, 7 h 47)",
-            "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361174-greve-ligne-l-et-rer-a-quel-trafic-ce-lundi-21-decembre-et-apres"
+            "name": "Sortir à Paris (22 décembre, 8 h 36)",
+            "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361174-greve-ligne-l-et-rer-a-quel-trafic-jusqu-au-mercredi-23-decembre"
+          },
+          {
+            "name": "Sortir à Paris (info trafic du 22 décembre)",
+            "url": "https://www.sortiraparis.com/actualites/a-paris/articles/229644-transports-paris-metro-rer-trains"
           },
           {
             "name": "Sortir à Paris (perturbations du 21 au 27 décembre)",
             "url": "https://www.sortiraparis.com/actualites/a-paris/articles/291320-metro-rer-les-perturbations-a-paris-et-ile-de-france-cette-semaine-du-21-au-27-decembre-2026"
-          },
-          {
-            "name": "Sortir à Paris (info trafic du 21 décembre)",
-            "url": "https://www.sortiraparis.com/actualites/a-paris/articles/229644-transports-paris-metro-rer-trains"
           },
           {
             "name": "DéplacementsPros (18 décembre)",
@@ -119,14 +193,14 @@ window.SCOOP_AGENDA = {
       {
         "id": "par-2026-12-19-rer-b-antony-orsay",
         "date": "2026-12-19",
-        "fin": "2026-12-28",
+        "fin": "2026-12-29",
         "titre": "RER B interrompu entre Antony et Orsay-Ville après un incendie à Massy-Palaiseau",
         "lieu": "RER B, entre Antony et Orsay-Ville (bus de remplacement)",
         "type": "autre",
-        "note": "Incendie le 19 décembre dans un local technique de Massy-Palaiseau ; interruption « jusqu'à nouvel avis », sans date de reprise annoncée (la date de fin indiquée ici n'est que celle de la fenêtre de l'agenda). Par ailleurs, en semaine dès 22 h 45, le RER B est coupé entre Châtelet-Les Halles et Aéroport CDG 2 / Mitry-Claye jusqu'au 31 décembre.",
+        "note": "Incendie le 19 décembre dans un local technique de Massy-Palaiseau ; le 22 décembre au matin, trafic toujours « interrompu entre Antony et Orsay-Ville et très perturbé sur le reste de la ligne » (un train sur deux entre Gare du Nord et Antony, trois sur quatre vers Mitry-Claye / CDG), bus de remplacement La Croix-de-Berny - Massy-Palaiseau et Massy-Palaiseau - Orsay-Ville. Aucune date de reprise annoncée (la date de fin indiquée ici n'est que celle de la fenêtre de l'agenda). Par ailleurs, en semaine dès 22 h 45, le RER B est coupé entre Châtelet-Les Halles et Aéroport CDG 2 / Mitry-Claye jusqu'au 31 décembre.",
         "sources": [
           {
-            "name": "Sortir à Paris (info trafic du 21 décembre)",
+            "name": "Sortir à Paris (info trafic du 22 décembre)",
             "url": "https://www.sortiraparis.com/actualites/a-paris/articles/229644-transports-paris-metro-rer-trains"
           },
           {
@@ -142,8 +216,12 @@ window.SCOOP_AGENDA = {
         "titre": "Vacances de Noël : offre réduite sur les RER D et E, coupures de soirée sur les RER C et D et les lignes J et R",
         "lieu": "Réseau RER et Transilien d'Île-de-France",
         "type": "autre",
-        "note": "RER D : deux trains sur trois du 21 au 31 décembre sur plusieurs branches, coupures de soirée vers Creil, Corbeil et Melun du 21 au 24. RER E : un train sur deux de 9 h à 16 h en semaine du 21 décembre au 3 janvier. RER C coupé en soirée entre Austerlitz et Dourdan les 25 et 27 décembre. Bison Futé annonce des départs chargés jusqu'au jeudi 24 décembre.",
+        "note": "RER D : deux trains sur trois du 21 au 31 décembre sur plusieurs branches, coupures de soirée vers Creil, Corbeil et Melun du 21 au 24. RER E : un train sur deux de 9 h à 16 h en semaine du 21 décembre au 3 janvier. RER C coupé en soirée entre Austerlitz et Dourdan les 25 et 27 décembre. Bison Futé annonce des départs chargés jusqu'au jeudi 24 décembre. Ligne J : les deux derniers trains Saint-Lazare - Mantes supprimés dès 22 h 40 les 21, 22 et 23 décembre ; ligne R interrompue dès 23 h 15 du 21 au 24 décembre (travaux).",
         "sources": [
+          {
+            "name": "Sortir à Paris (info trafic du 22 décembre)",
+            "url": "https://www.sortiraparis.com/actualites/a-paris/articles/229644-transports-paris-metro-rer-trains"
+          },
           {
             "name": "Sortir à Paris (perturbations du 21 au 27 décembre)",
             "url": "https://www.sortiraparis.com/actualites/a-paris/articles/291320-metro-rer-les-perturbations-a-paris-et-ile-de-france-cette-semaine-du-21-au-27-decembre-2026"
@@ -208,6 +286,21 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
+        "id": "lil-2026-jury-experience",
+        "date": "2026-12-19",
+        "fin": "2027-01-09",
+        "titre": "« The Jury Experience » : un procès fictif où le public juge un braquage",
+        "lieu": "Le 1894, Lille",
+        "type": "culture",
+        "note": "Horaires non précisés dans la source (billetterie en ligne, dès 25 €).",
+        "sources": [
+          {
+            "name": "Info-Lux (que faire à Lille cet hiver)",
+            "url": "https://www.info-lux.com/que-faire-a-lille-hiver-2026-2027-sorties-expos-concerts/pays/france/haut-de-france/nord/lille/"
+          }
+        ]
+      },
+      {
         "id": "lil-2026-12-21-collecte-glaneurs",
         "date": "2026-12-21",
         "fin": "2026-12-24",
@@ -233,25 +326,15 @@ window.SCOOP_AGENDA = {
         "titre": "Exposition « Éclats du rire ! » (lille3000) : 154 œuvres de 103 artistes",
         "lieu": "Tripostal, 22 avenue Willy-Brandt (11 h - 18 h)",
         "type": "culture",
-        "note": "Exposition en cours, date de début non précisée dans la source.",
+        "note": "Exposition en cours. Fin : 3 janvier selon la fiche suivie jusqu'ici, 8 janvier selon Info-Lux (article du 16 octobre) : à vérifier.",
         "sources": [
           {
             "name": "Lille Addict (21-27 décembre)",
             "url": "https://lilleaddict.fr/actus-lille/que-faire-a-lille-et-aux-alentours-du-21-au-27-decembre-2026.html"
-          }
-        ]
-      },
-      {
-        "id": "lil-2026-12-21-veillee-chti",
-        "date": "2026-12-21",
-        "heure": "18:30",
-        "titre": "Veillée de Noël en ch'ti : lectures de textes contemporains en picard",
-        "lieu": "Église Saint-Benoît-Labre, 1 rue Colmar (18 h 30 - 19 h 30)",
-        "type": "culture",
-        "sources": [
+          },
           {
-            "name": "Ville de Lille",
-            "url": "https://www.lille.fr/Evenements/Veillee-de-noel-en-ch-ti-2026"
+            "name": "Info-Lux (que faire à Lille cet hiver)",
+            "url": "https://www.info-lux.com/que-faire-a-lille-hiver-2026-2027-sorties-expos-concerts/pays/france/haut-de-france/nord/lille/"
           }
         ]
       },
@@ -266,6 +349,21 @@ window.SCOOP_AGENDA = {
           {
             "name": "Lille Addict (21-27 décembre)",
             "url": "https://lilleaddict.fr/actus-lille/que-faire-a-lille-et-aux-alentours-du-21-au-27-decembre-2026.html"
+          }
+        ]
+      },
+      {
+        "id": "lil-2026-12-26-ballet-of-lights",
+        "date": "2026-12-26",
+        "fin": "2027-01-03",
+        "titre": "« Ballet of Lights : La Belle au bois dormant »",
+        "lieu": "Théâtre Sébastopol, Lille",
+        "type": "culture",
+        "note": "Horaires non précisés dans la source (dès 25 €).",
+        "sources": [
+          {
+            "name": "Info-Lux (que faire à Lille cet hiver)",
+            "url": "https://www.info-lux.com/que-faire-a-lille-hiver-2026-2027-sorties-expos-concerts/pays/france/haut-de-france/nord/lille/"
           }
         ]
       }
@@ -320,7 +418,7 @@ window.SCOOP_AGENDA = {
         "titre": "Préavis de grève CGT sur le réseau TCL (métros, funiculaires) jusqu'au 31 décembre",
         "lieu": "Réseau TCL (métro exploité par RATP Dev Lyon)",
         "type": "greve",
-        "note": "« Le préavis court jusqu'au jeudi 31 décembre : d'autres journées perturbées restent possibles pendant les fêtes. » Manifs en direct signale une grève des TCL le lundi 21 décembre (mise à jour à 7 h), sans détail des lignes touchées : vérifier sur tcl.fr, où les journées perturbées sont annoncées la veille. La CGT TCL Mode lourd réclame 200 euros brut de plus par mois.",
+        "note": "« Le préavis court jusqu'au jeudi 31 décembre : d'autres journées perturbées restent possibles pendant les fêtes. » Aucune nouvelle journée de grève précise trouvée pour la semaine du 22 décembre : vérifier sur tcl.fr, où les journées perturbées sont annoncées la veille. La CGT TCL Mode lourd réclame 200 euros brut de plus par mois.",
         "sources": [
           {
             "name": "Stéphane Larue (14 décembre)",
@@ -333,24 +431,69 @@ window.SCOOP_AGENDA = {
           {
             "name": "Manifs en direct (21 décembre)",
             "url": "https://www.manifsendirect.fr/"
+          },
+          {
+            "name": "Lyon Mag (15 décembre)",
+            "url": "https://www.lyonmag.com/article/155459/greve-des-tcl-a-lyon-de-nouvelles-perturbations-sur-les-metros-et-funiculaires-ce-mardi"
           }
         ]
       },
       {
-        "id": "lyo-2026-12-21-maraude-noel",
-        "date": "2026-12-21",
-        "heure": "15:00",
-        "titre": "Maraude de Noël auprès des sans-abri",
-        "lieu": "Départ : Nouvelle Acropole Lyon, 7 place Antoine-Vollon (2e)",
-        "type": "solidarite",
+        "id": "lyo-2026-fille-madame-angot",
+        "date": "2026-12-14",
+        "fin": "2027-01-03",
+        "titre": "« La Fille de Madame Angot » (opérette de Lecocq)",
+        "lieu": "Opéra national de Lyon",
+        "type": "culture",
+        "note": "Horaires non précisés dans la source.",
         "sources": [
           {
-            "name": "Vamos Eventos (fiche)",
-            "url": "https://www.vamoseventos.com/event/maraude-de-noel-pour-les-sans-abris-fab6bb90-a3d9-4a25-b3f5-57f69efdf554"
-          },
+            "name": "Ville de Lyon (carte Lyon Culture)",
+            "url": "https://www.lyon.fr/actualite/culture/une-fin-dannee-festive-avec-la-carte-lyon-culture"
+          }
+        ]
+      },
+      {
+        "id": "lyo-2026-12-22-coup-fatal",
+        "date": "2026-12-22",
+        "fin": "2026-12-31",
+        "titre": "« Coup Fatal », show-concert",
+        "lieu": "Théâtre des Célestins",
+        "type": "culture",
+        "note": "Horaires non précisés dans la source.",
+        "sources": [
           {
-            "name": "Vamos Eventos (semaine du 21 décembre)",
-            "url": "https://www.vamoseventos.com/lyon/semaine/2026-12-21"
+            "name": "Ville de Lyon (carte Lyon Culture)",
+            "url": "https://www.lyon.fr/actualite/culture/une-fin-dannee-festive-avec-la-carte-lyon-culture"
+          }
+        ]
+      },
+      {
+        "id": "lyo-2026-12-23-dark-circus",
+        "date": "2026-12-23",
+        "fin": "2026-12-31",
+        "titre": "« Dark Circus » et « Antichambre » (Stereoptik), dès 8 ans",
+        "lieu": "Théâtre des Célestins",
+        "type": "culture",
+        "note": "Horaires non précisés dans la source.",
+        "sources": [
+          {
+            "name": "Ville de Lyon (carte Lyon Culture)",
+            "url": "https://www.lyon.fr/actualite/culture/une-fin-dannee-festive-avec-la-carte-lyon-culture"
+          }
+        ]
+      },
+      {
+        "id": "lyo-2026-12-29-julia-roberts",
+        "date": "2026-12-29",
+        "titre": "Rétrospective Julia Roberts et comédies romantiques : soirée cinéma",
+        "lieu": "Institut Lumière (8e)",
+        "type": "culture",
+        "note": "Horaire non précisé dans la source.",
+        "sources": [
+          {
+            "name": "Ville de Lyon (carte Lyon Culture)",
+            "url": "https://www.lyon.fr/actualite/culture/une-fin-dannee-festive-avec-la-carte-lyon-culture"
           }
         ]
       }
@@ -371,6 +514,10 @@ window.SCOOP_AGENDA = {
           {
             "name": "Fréquence Sud",
             "url": "https://www.frequence-sud.fr/art-24100-les_festivites_de_noel_a_marseille_marseille"
+          },
+          {
+            "name": "Marseille Tourisme (Noël)",
+            "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/animations-noel-marseille/"
           }
         ],
         "note": "Tous les jours 10 h - 19 h, jusqu'à 20 h les vendredis et samedis."
@@ -390,9 +537,13 @@ window.SCOOP_AGENDA = {
           {
             "name": "Fréquence Sud",
             "url": "https://www.frequence-sud.fr/art-24100-les_festivites_de_noel_a_marseille_marseille"
+          },
+          {
+            "name": "Marseille Tourisme (Noël)",
+            "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/animations-noel-marseille/"
           }
         ],
-        "note": "Tous les jours 10 h - 20 h, jusqu'à 21 h les vendredis et samedis."
+        "note": "Tous les jours, ouverture à 10 h selon Médiaterranée et Fréquence Sud, à 10 h 30 selon Marseille Tourisme ; fermeture à 20 h, 21 h les vendredis et samedis."
       },
       {
         "id": "mrs-2026-patinoire-j4",
@@ -405,6 +556,10 @@ window.SCOOP_AGENDA = {
           {
             "name": "Fréquence Sud",
             "url": "https://www.frequence-sud.fr/art-24100-les_festivites_de_noel_a_marseille__marche_de_noel__patinoire__feu_d_artifice_et_drones____decouvrez_le_programme_2026_marseille"
+          },
+          {
+            "name": "Marseille Tourisme (Noël)",
+            "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/animations-noel-marseille/"
           }
         ]
       },
@@ -420,6 +575,22 @@ window.SCOOP_AGENDA = {
           {
             "name": "Fréquence Sud",
             "url": "https://www.frequence-sud.fr/art-24100-les_festivites_de_noel_a_marseille__marche_de_noel__patinoire__feu_d_artifice_et_drones____decouvrez_le_programme_2026_marseille"
+          }
+        ]
+      },
+      {
+        "id": "mrs-2026-terrasses-port-noel",
+        "date": "2026-12-21",
+        "fin": "2026-12-24",
+        "heure": "10:00",
+        "titre": "Noël aux Terrasses du Port : carrousel et labyrinthe gratuits",
+        "lieu": "Les Terrasses du Port (10 h - 20 h)",
+        "type": "culture",
+        "note": "Père Noël présent jusqu'au 24 décembre, 10 h - 19 h 30.",
+        "sources": [
+          {
+            "name": "Marseille Tourisme (Noël)",
+            "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/animations-noel-marseille/"
           }
         ]
       },
@@ -463,9 +634,29 @@ window.SCOOP_AGENDA = {
           {
             "name": "Toulouse Tourisme",
             "url": "https://www.toulouse-tourisme.com/noel-a-toulouse/les-marches-de-noel/"
+          },
+          {
+            "name": "Toulouse Métropole (animations de Noël)",
+            "url": "https://metropole.toulouse.fr/actualites/les-animations-de-noel-toulouse"
           }
         ],
         "note": "10 h 30 - 21 h, jusqu'à 22 h les vendredis et samedis ; le 24 décembre 10 h 30 - 19 h, le 25 décembre 14 h - 21 h. Horaires du 24 sur les allées Jean-Jaurès divergents : 11 h - 17 h selon Toulouse Évous, 10 h 30 - 19 h selon l'office de tourisme."
+      },
+      {
+        "id": "tls-2026-patinoire-capitole",
+        "date": "2026-11-26",
+        "fin": "2027-01-03",
+        "heure": "10:30",
+        "titre": "Patinoire de Noël (250 m²)",
+        "lieu": "Place du Capitole (10 h 30 - 21 h, 22 h les vendredis et samedis)",
+        "type": "culture",
+        "note": "Les 24 et 27 décembre 10 h 30 - 19 h, le 25 décembre 14 h - 21 h. 5 € (3 € moins de 6 ans, 2 € demandeurs d'emploi).",
+        "sources": [
+          {
+            "name": "Toulouse Métropole (animations de Noël)",
+            "url": "https://metropole.toulouse.fr/actualites/les-animations-de-noel-toulouse"
+          }
+        ]
       },
       {
         "id": "tls-2026-allees-enchantees",
@@ -478,6 +669,35 @@ window.SCOOP_AGENDA = {
           {
             "name": "Toulouse Évous",
             "url": "https://toulouse.evous.fr/fetes-et-festivals/le-grand-marche-de-noel/"
+          }
+        ]
+      },
+      {
+        "id": "tls-2026-12-22-pere-noel-quartiers",
+        "date": "2026-12-22",
+        "fin": "2026-12-23",
+        "heure": "10:00",
+        "titre": "Le Père Noël dans les quartiers (Mairie de Toulouse)",
+        "lieu": "Mardi 22 : Côte Pavée (10 h - 12 h, de l'avenue Jean-Rieux à la rue Sirole), Pont-des-Demoiselles (14 h 30 - 16 h 30, rue de la Gaieté) ; mercredi 23 : Arnaud-Bernard (16 h - 18 h 30, place Arnaud-Bernard), Pradettes (14 h - 18 h)",
+        "type": "culture",
+        "sources": [
+          {
+            "name": "Toulouse Métropole (animations de Noël)",
+            "url": "https://metropole.toulouse.fr/actualites/les-animations-de-noel-toulouse"
+          }
+        ]
+      },
+      {
+        "id": "tls-2026-12-23-noel-solidaire-pradettes",
+        "date": "2026-12-23",
+        "heure": "18:00",
+        "titre": "« Noël solidaire » avec l'association « Juste à côté de toi »",
+        "lieu": "Rue Ferdinand-de-Lesseps, quartier des Pradettes (18 h - minuit)",
+        "type": "solidarite",
+        "sources": [
+          {
+            "name": "Toulouse Métropole (animations de Noël)",
+            "url": "https://metropole.toulouse.fr/actualites/les-animations-de-noel-toulouse"
           }
         ]
       },
