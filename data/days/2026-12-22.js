@@ -1,4 +1,4 @@
-/* Scoop — édition du 2026-12-22 */
+/* Scoop — édition du 2026-12-22 (mise à jour de secours sans IA) */
 window.SCOOP_DAYS = window.SCOOP_DAYS || {};
 window.SCOOP_DAYS['2026-12-22'] = {
   "date": "2026-12-22",
@@ -75,19 +75,34 @@ window.SCOOP_DAYS['2026-12-22'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-va-rencontrer-donald-trump-aux-etats-unis-l-iran-principal-sujet-a-l-ordre-du-jour_8339531.html#xtor=RSS-3-[lestitres]", titre: 'Le nouveau Premier ministre israélien, Gadi Eisenkot, va rencontrer Donald Trump aux Etats-Unis, l\'Iran "principal sujet à l\'ordre du jour"', extrait: 'Il effectuera une visite éclair dans la résidence du président américain à Mar-a-Lago, en Floride.' },
+          "url": "https://www.franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-va-rencontrer-donald-trump-aux-etats-unis-l-iran-principal-sujet-a-l-ordre-du-jour_8339531.html#xtor=RSS-3-[lestitres]",
+          "titre": "Le nouveau Premier ministre israélien, Gadi Eisenkot, va rencontrer Donald Trump aux Etats-Unis, l'Iran \"principal sujet à l'ordre du jour\"",
+          "extrait": "Il effectuera une visite éclair dans la résidence du président américain à Mar-a-Lago, en Floride."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/moyen-orient/20261222-israel-gadi-eisenkot-va-rencontrer-donald-trump-mar-a-lago-etats-unis", titre: 'Israël : Gadi Eisenkot va rencontrer Donald Trump pour la première fois à Mar-a-Lago', extrait: 'Le nouveau Premier ministre israélien Gadi Eisenkot, en poste depuis le 10 décembre, doit rencontrer mardi pour la première fois le président américain Donald Trump à Mar-a-Lago, en Floride, avec l\'Iran en tête de l\'ordre du jour.' },
+          "url": "https://www.france24.com/fr/moyen-orient/20261222-israel-gadi-eisenkot-va-rencontrer-donald-trump-mar-a-lago-etats-unis",
+          "titre": "Israël : Gadi Eisenkot va rencontrer Donald Trump pour la première fois à Mar-a-Lago",
+          "extrait": "Le nouveau Premier ministre israélien Gadi Eisenkot, en poste depuis le 10 décembre, doit rencontrer mardi pour la première fois le président américain Donald Trump à Mar-a-Lago, en Floride, avec l'Iran en tête de l'ordre du jour."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/le-nouveau-premier-ministre-israelien-gadi-eisenkot-va-rencontrer-donald-trump-ce-mardi-aux-etats-unis-20261222", titre: 'Le nouveau premier ministre israélien Gadi Eisenkot va rencontrer Donald Trump ce mardi aux États-Unis', extrait: 'Pour sa première rencontre en personne avec Donald Trump, mardi aux États-Unis, le nouveau premier ministre israélien Gadi Eisenkot entend consolider la relation privilégiée entre Washington et Tel-Aviv.' },
+          "url": "https://www.lefigaro.fr/international/le-nouveau-premier-ministre-israelien-gadi-eisenkot-va-rencontrer-donald-trump-ce-mardi-aux-etats-unis-20261222",
+          "titre": "Le nouveau premier ministre israélien Gadi Eisenkot va rencontrer Donald Trump ce mardi aux États-Unis",
+          "extrait": "Pour sa première rencontre en personne avec Donald Trump, mardi aux États-Unis, le nouveau premier ministre israélien Gadi Eisenkot entend consolider la relation privilégiée entre Washington et Tel-Aviv."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2308966/rencontre-gadi-eisenkot-israel-donald-trump", titre: 'Le nouveau premier ministre israélien va rencontrer Donald Trump mardi', extrait: 'Gadi Eisenkot se rendra aux États-Unis pour sa première rencontre avec le président américain.' },
+          "url": "https://ici.radio-canada.ca/article/info/2308966/rencontre-gadi-eisenkot-israel-donald-trump",
+          "titre": "Le nouveau premier ministre israélien va rencontrer Donald Trump mardi",
+          "extrait": "Gadi Eisenkot se rendra aux États-Unis pour sa première rencontre avec le président américain."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss", titre: 'Trump to meet Israel’s Eisenkot in Florida: What to expect', extrait: 'Israel\'s new prime minister faces the challenge of repairing a relationship strained by US political divisions.' }
+          "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+          "titre": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+          "extrait": "Israel's new prime minister faces the challenge of repairing a relationship strained by US political divisions."
+        }
       ]
     },
     {
@@ -99,20 +114,32 @@ window.SCOOP_DAYS['2026-12-22'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html", titre: 'Le Congrès américain approuve des restrictions sur l’exportation de puces informatiques ; Pékin promet une réponse « vigoureuse »', extrait: 'Les mesures prises par les parlementaires américains risquent de raviver les tensions entre les deux premières économies mondiales, tandis qu’elles sont aussi critiquées par les alliés européens. Le projet de loi doit encore être promulgué ...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html",
+          "titre": "Le Congrès américain approuve des restrictions sur l’exportation de puces informatiques ; Pékin promet une réponse « vigoureuse »",
+          "extrait": "Les mesures prises par les parlementaires américains risquent de raviver les tensions entre les deux premières économies mondiales, tandis qu’elles sont aussi critiquées par les alliés européens. Le projet de loi doit encore être promulgué ..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261221-le-congr%C3%A8s-am%C3%A9ricain-restreint-l-exportation-de-puces-informatiques-la-chine-s-agace-de-la-mesure", titre: 'Le Congrès américain restreint l\'exportation de puces informatiques, la Chine s\'agace de la mesure', extrait: 'Le Congrès américain a adopté lundi 21 décembre un projet de loi phare pour restreindre les exportations de puces informatiques, un texte auquel Pékin a promis une réponse « vigoureuse », accentuant le risque de reprise du conflit commercia...' },
+          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261221-le-congr%C3%A8s-am%C3%A9ricain-restreint-l-exportation-de-puces-informatiques-la-chine-s-agace-de-la-mesure",
+          "titre": "Le Congrès américain restreint l'exportation de puces informatiques, la Chine s'agace de la mesure",
+          "extrait": "Le Congrès américain a adopté lundi 21 décembre un projet de loi phare pour restreindre les exportations de puces informatiques, un texte auquel Pékin a promis une réponse « vigoureuse », accentuant le risque de reprise du conflit commercia..."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/22/lue-deplore-les-restrictions-americaines-sur-les-puces-von-der-leyen-demande-un-reexamen", titre: 'L\'UE déplore les restrictions américaines sur les puces et appelle Washington à revoir sa position', extrait: 'Ursula von der Leyen a critiqué la loi MATCH, qui prévoit des restrictions extraterritoriales à l\'exportation de puces, y compris à l\'encontre des alliés des États-Unis, et appelé Washington à trouver un terrain d\'entente. Le texte pourrait...' },
+          "url": "https://fr.euronews.com/2026/12/22/lue-deplore-les-restrictions-americaines-sur-les-puces-von-der-leyen-demande-un-reexamen",
+          "titre": "L'UE déplore les restrictions américaines sur les puces et appelle Washington à revoir sa position",
+          "extrait": "Ursula von der Leyen a critiqué la loi MATCH, qui prévoit des restrictions extraterritoriales à l'exportation de puces, y compris à l'encontre des alliés des États-Unis, et appelé Washington à trouver un terrain d'entente. Le texte pourrait..."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/economie/pekin-menace-et-les-allies-de-washington-s-inquietent-apres-l-adoption-par-le-congres-de-restrictions-a-l-exportation-de-puces"
         },
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/guerre-commerciale-une-fureur-bipartisane-pousse-le-congres-americain-a-restreindre-l-export-de-puces-ia-vers-la-chine_297201", titre: 'Une « fureur bipartisane » pousse le Congrès américain à restreindre l’export de puces IA vers la Chine', extrait: 'Dans la foulée du scandale Nvidia, un package de lois contrôlant plus strictement l’accès de Pékin aux semiconducteurs américains a été adopté à l’unanimité par les élus du Capitole. Mais Donald Trump, disposé à vendre plus de puces à la Ch...' }
+          "url": "https://www.courrierinternational.com/article/guerre-commerciale-une-fureur-bipartisane-pousse-le-congres-americain-a-restreindre-l-export-de-puces-ia-vers-la-chine_297201",
+          "titre": "Une « fureur bipartisane » pousse le Congrès américain à restreindre l’export de puces IA vers la Chine",
+          "extrait": "Dans la foulée du scandale Nvidia, un package de lois contrôlant plus strictement l’accès de Pékin aux semiconducteurs américains a été adopté à l’unanimité par les élus du Capitole. Mais Donald Trump, disposé à vendre plus de puces à la Ch..."
+        }
       ]
     },
     {
@@ -131,24 +158,36 @@ window.SCOOP_DAYS['2026-12-22'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/21/onu-catherine-pollard-proposee-pour-assurer-l-interim-d-antonio-guterres_6824138_3210.html", titre: 'ONU : Catherine Pollard proposée pour assurer l’intérim d’Antonio Guterres', extrait: 'Première femme pressentie pour diriger l’ONU, Catherine Pollard devra assurer la transition dans un contexte de blocage inédit et de défis internes majeurs pour l’organisation.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/21/onu-catherine-pollard-proposee-pour-assurer-l-interim-d-antonio-guterres_6824138_3210.html",
+          "titre": "ONU : Catherine Pollard proposée pour assurer l’intérim d’Antonio Guterres",
+          "extrait": "Première femme pressentie pour diriger l’ONU, Catherine Pollard devra assurer la transition dans un contexte de blocage inédit et de défis internes majeurs pour l’organisation."
+        },
         {
           "name": "France 24",
           "url": "https://www.france24.com/fr/am%C3%A9riques/20261221-conseil-s%C3%A9curit%C3%A9-onu-d%C3%A9signe-catherine-pollard-pour-presidence-par-interim-guterres"
         },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/monde/20261221-onu-le-conseil-de-s%C3%A9curit%C3%A9-recommande-de-nommer-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim", titre: 'ONU: le Conseil de sécurité recommande de nommer Catherine Pollard secrétaire générale par intérim', extrait: 'Les membres du Conseil de sécurité de l\'ONU se sont de nouveau réunis ce lundi 21 décembre pour trouver une solution provisoire le temps de trouver un accord sur le nom de celui ou celle qui succèdera à Antonio Guterres au poste de secrétai...' },
+          "url": "https://www.rfi.fr/fr/monde/20261221-onu-le-conseil-de-s%C3%A9curit%C3%A9-recommande-de-nommer-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
+          "titre": "ONU: le Conseil de sécurité recommande de nommer Catherine Pollard secrétaire générale par intérim",
+          "extrait": "Les membres du Conseil de sécurité de l'ONU se sont de nouveau réunis ce lundi 21 décembre pour trouver une solution provisoire le temps de trouver un accord sur le nom de celui ou celle qui succèdera à Antonio Guterres au poste de secrétai..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/qui-est-catherine-pollard-pressentie-pour-etre-la-premiere-femme-a-la-tete-de-lonu-pour-un-cdd-de-courte-duree-20261221_NSZW2766FVF6LHCP26XFQWV4PU/", titre: 'Catherine Pollard, Guyanienne quasi-inconnue recommandée pour un CDD de courte durée à la tête de l’ONU', extrait: 'Après onze scrutins infructueux, l’instance veut confier les clés de l’organisation à la haute fonctionnaire du Guyana qui assurera par intérim pendant au moins deux mois la succession d’António Guterres.' },
+          "url": "https://www.liberation.fr/international/qui-est-catherine-pollard-pressentie-pour-etre-la-premiere-femme-a-la-tete-de-lonu-pour-un-cdd-de-courte-duree-20261221_NSZW2766FVF6LHCP26XFQWV4PU/",
+          "titre": "Catherine Pollard, Guyanienne quasi-inconnue recommandée pour un CDD de courte durée à la tête de l’ONU",
+          "extrait": "Après onze scrutins infructueux, l’instance veut confier les clés de l’organisation à la haute fonctionnaire du Guyana qui assurera par intérim pendant au moins deux mois la succession d’António Guterres."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/le-conseil-de-securite-de-l-onu-recommande-catherine-pollard-pour-diriger-l-onu-par-interim"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss", titre: 'UN Security Council recommends Catherine Pollard as interim chief', extrait: 'Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres.' }
+          "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
+          "titre": "UN Security Council recommends Catherine Pollard as interim chief",
+          "extrait": "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres."
+        }
       ]
     },
     {
@@ -167,19 +206,34 @@ window.SCOOP_DAYS['2026-12-22'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/21/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_6824134_3210.html", titre: 'Au Liban, Emmanuel Macron appelle au déploiement d’une « nouvelle mission multinationale » après la Finul', extrait: 'En déplacement au pays du Cèdre, lundi, le président français a demandé que la souveraineté du territoire libanais soit respectée, insistant sur le départ des troupes israéliennes et le désarmement du Hezbollah pour pouvoir établir la paix.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/21/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_6824134_3210.html",
+          "titre": "Au Liban, Emmanuel Macron appelle au déploiement d’une « nouvelle mission multinationale » après la Finul",
+          "extrait": "En déplacement au pays du Cèdre, lundi, le président français a demandé que la souveraineté du territoire libanais soit respectée, insistant sur le départ des troupes israéliennes et le désarmement du Hezbollah pour pouvoir établir la paix."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261221-au-liban-emmanuel-macron-appelle-au-d%C3%A9ploiement-d-une-nouvelle-mission-multinationale-apr%C3%A8s-la-finul", titre: 'Au Liban, Emmanuel Macron appelle au déploiement d\'une «nouvelle mission multinationale» après la Finul', extrait: 'Le président français Emmanuel Macron s\'est exprimé ce lundi 21 décembre devant les troupes françaises de la Force intérimaire des Nations unies au Liban (Finul), au Liban, à l\'occasion du traditionnel repas de Noël auprès des forces armées...' },
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261221-au-liban-emmanuel-macron-appelle-au-d%C3%A9ploiement-d-une-nouvelle-mission-multinationale-apr%C3%A8s-la-finul",
+          "titre": "Au Liban, Emmanuel Macron appelle au déploiement d'une «nouvelle mission multinationale» après la Finul",
+          "extrait": "Le président français Emmanuel Macron s'est exprimé ce lundi 21 décembre devant les troupes françaises de la Force intérimaire des Nations unies au Liban (Finul), au Liban, à l'occasion du traditionnel repas de Noël auprès des forces armées..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/guerre/il-ne-faut-pas-sous-estimer-le-risque-de-vide-securitaire-que-va-t-il-se-passer-dans-le-sud-du-liban-avec-le-depart-progressif-de-la-finul_8338634.html#xtor=RSS-3-[lestitres]", titre: '"Il ne faut pas sous-estimer le risque de vide sécuritaire" : que va-t-il se passer dans le sud du Liban avec le départ progressif de la Finul ?', extrait: 'Après le 31 décembre, les Casques bleus doivent entamer leur désengagement du terrain, faisant craindre une intensification du conflit entre Israël et le Hezbollah.' },
+          "url": "https://www.franceinfo.fr/monde/proche-orient/guerre/il-ne-faut-pas-sous-estimer-le-risque-de-vide-securitaire-que-va-t-il-se-passer-dans-le-sud-du-liban-avec-le-depart-progressif-de-la-finul_8338634.html#xtor=RSS-3-[lestitres]",
+          "titre": "\"Il ne faut pas sous-estimer le risque de vide sécuritaire\" : que va-t-il se passer dans le sud du Liban avec le départ progressif de la Finul ?",
+          "extrait": "Après le 31 décembre, les Casques bleus doivent entamer leur désengagement du terrain, faisant craindre une intensification du conflit entre Israël et le Hezbollah."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/commemorations-expression-de-la-reconnaissance-de-la-france-emmanuel-macron-en-visite-au-liban-avant-le-depart-des-casques-bleus-20261221", titre: 'Commémorations, expression de la reconnaissance de la France : Emmanuel Macron en visite au Liban avant le départ des Casques bleus', extrait: 'RÉCIT - Alors que le mandat de la Finul expire à la fin du mois, le président a appelé lundi au déploiement d’une «nouvelle mission multinationale» pour accompagner l’armée libanaise.' },
+          "url": "https://www.lefigaro.fr/international/commemorations-expression-de-la-reconnaissance-de-la-france-emmanuel-macron-en-visite-au-liban-avant-le-depart-des-casques-bleus-20261221",
+          "titre": "Commémorations, expression de la reconnaissance de la France : Emmanuel Macron en visite au Liban avant le départ des Casques bleus",
+          "extrait": "RÉCIT - Alors que le mandat de la Finul expire à la fin du mois, le président a appelé lundi au déploiement d’une «nouvelle mission multinationale» pour accompagner l’armée libanaise."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/moyen-orient/20261222-en-direct-moyen-orient-liban-emmanuel-macron-beyrouth-joseph-aoun-israel-eisenkot-trump", titre: 'En direct : Emmanuel Macron attendu à Beyrouth pour soutenir le président libanais', extrait: 'Après un déplacement hautement symbolique auprès des Casques bleus français au Liban, Emmanuel Macron est attendu mardi à Beyrouth pour préparer l’après-Finul et apporter son soutien au président Joseph Aoun, mis sous pression par le Hezbol...' }
+          "url": "https://www.france24.com/fr/moyen-orient/20261222-en-direct-moyen-orient-liban-emmanuel-macron-beyrouth-joseph-aoun-israel-eisenkot-trump",
+          "titre": "En direct : Emmanuel Macron attendu à Beyrouth pour soutenir le président libanais",
+          "extrait": "Après un déplacement hautement symbolique auprès des Casques bleus français au Liban, Emmanuel Macron est attendu mardi à Beyrouth pour préparer l’après-Finul et apporter son soutien au président Joseph Aoun, mis sous pression par le Hezbol..."
+        }
       ]
     },
     {
@@ -191,13 +245,22 @@ window.SCOOP_DAYS['2026-12-22'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/21/royaume-uni-au-dela-de-la-condamnation-de-philip-young-le-pelicot-britannique-une-serie-d-affaires-comparables_6824115_3210.html", titre: 'Royaume-Uni : au-delà de la condamnation de Philip Young, le « Pelicot britannique », une série d’affaires comparables', extrait: 'Philip Young a été condamné, lundi 21 décembre, à au moins vingt-quatre ans de prison, pour avoir drogué et violé son ex-femme, Joanne, et invité des inconnus à abuser sexuellement d’elle. L’Agence nationale de lutte contre la criminalité, ...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/21/royaume-uni-au-dela-de-la-condamnation-de-philip-young-le-pelicot-britannique-une-serie-d-affaires-comparables_6824115_3210.html",
+          "titre": "Royaume-Uni : au-delà de la condamnation de Philip Young, le « Pelicot britannique », une série d’affaires comparables",
+          "extrait": "Philip Young a été condamné, lundi 21 décembre, à au moins vingt-quatre ans de prison, pour avoir drogué et violé son ex-femme, Joanne, et invité des inconnus à abuser sexuellement d’elle. L’Agence nationale de lutte contre la criminalité, ..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261221-royaume-uni-prison-%C3%A0-vie-pour-le-principal-accus%C3%A9-de-l-affaire-pelicot-britannique", titre: 'Royaume-Uni: prison à vie pour le principal accusé de l\'«affaire Pelicot» britannique', extrait: 'Philip Young, un Britannique reconnu coupable d\'avoir drogué et violé son ex-femme, Joanne Young, et de l\'avoir livrée à des inconnus pendant treize ans, a été condamné, lundi 21 décembre, à la prison à vie, assortie d\'une période de sûreté...' },
+          "url": "https://www.rfi.fr/fr/europe/20261221-royaume-uni-prison-%C3%A0-vie-pour-le-principal-accus%C3%A9-de-l-affaire-pelicot-britannique",
+          "titre": "Royaume-Uni: prison à vie pour le principal accusé de l'«affaire Pelicot» britannique",
+          "extrait": "Philip Young, un Britannique reconnu coupable d'avoir drogué et violé son ex-femme, Joanne Young, et de l'avoir livrée à des inconnus pendant treize ans, a été condamné, lundi 21 décembre, à la prison à vie, assortie d'une période de sûreté..."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html", titre: 'Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men', extrait: 'Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.' }
+          "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
+          "titre": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
+          "extrait": "Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France."
+        }
       ]
     },
     {
@@ -209,13 +272,22 @@ window.SCOOP_DAYS['2026-12-22'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/21/les-soldes-d-hiver-seront-prolonges-d-une-semaine-en-soutien-aux-commercants-touches-par-les-degradations-cet-automne_6824126_3234.html", titre: 'Les soldes d’hiver seront prolongés d’une semaine, en soutien aux commerçants touchés par les dégradations cet automne', extrait: 'Cet arrêté complétera « deux circulaires prises à l’automne (…) pour favoriser les ouvertures dominicales et mettre en œuvre un accompagnement renforcé des commerçants touchés par les troubles urbains », a annoncé Sébastien Lecornu.' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/21/les-soldes-d-hiver-seront-prolonges-d-une-semaine-en-soutien-aux-commercants-touches-par-les-degradations-cet-automne_6824126_3234.html",
+          "titre": "Les soldes d’hiver seront prolongés d’une semaine, en soutien aux commerçants touchés par les dégradations cet automne",
+          "extrait": "Cet arrêté complétera « deux circulaires prises à l’automne (…) pour favoriser les ouvertures dominicales et mettre en œuvre un accompagnement renforcé des commerçants touchés par les troubles urbains », a annoncé Sébastien Lecornu."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/economie/c-est-une-vraie-opportunite-se-rejouit-le-conseil-du-commerce-de-france-apres-la-prolongation-des-soldes-d-hiver-d-une-semaine_8339537.html#xtor=RSS-3-[lestitres]", titre: '"C\'est une vraie opportunité", se réjouit le Conseil du commerce de France après la prolongation des soldes d\'hiver d\'une semaine', extrait: 'Alors que certains commerçants disent avoir perdu jusqu\'à 30% de leur chiffre d\'affaires par rapport à l\'an dernier, la prolongation d\'une semaine des soldes d\'hiver est une bonne chose, réagit mardi le président du Conseil du commerce de F...' },
+          "url": "https://www.franceinfo.fr/economie/c-est-une-vraie-opportunite-se-rejouit-le-conseil-du-commerce-de-france-apres-la-prolongation-des-soldes-d-hiver-d-une-semaine_8339537.html#xtor=RSS-3-[lestitres]",
+          "titre": "\"C'est une vraie opportunité\", se réjouit le Conseil du commerce de France après la prolongation des soldes d'hiver d'une semaine",
+          "extrait": "Alors que certains commerçants disent avoir perdu jusqu'à 30% de leur chiffre d'affaires par rapport à l'an dernier, la prolongation d'une semaine des soldes d'hiver est une bonne chose, réagit mardi le président du Conseil du commerce de F..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/economie/4271535-20261221-soutien-commercants-soldes-hiver-prolonges-semaine?at_medium=display&at_campaign=149", titre: 'Soutien aux commerçants : Les soldes d’hiver seront prolongés d’une semaine', extrait: 'Pour aider les commerçants, Sébastien Lecornu rallonge les soldes d’hiver d’une semaine. Serge Papin signera l’arrêté avant Noël, après un automne qui a éprouvé les centres-villes' }
+          "url": "https://www.20minutes.fr/economie/4271535-20261221-soutien-commercants-soldes-hiver-prolonges-semaine?at_medium=display&at_campaign=149",
+          "titre": "Soutien aux commerçants : Les soldes d’hiver seront prolongés d’une semaine",
+          "extrait": "Pour aider les commerçants, Sébastien Lecornu rallonge les soldes d’hiver d’une semaine. Serge Papin signera l’arrêté avant Noël, après un automne qui a éprouvé les centres-villes"
+        }
       ]
     },
     {
@@ -227,13 +299,22 @@ window.SCOOP_DAYS['2026-12-22'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/le-nihilisme-violent-est-une-mouvance-transnationale-et-essentiellement-numerique-explique-une-specialiste_8338335.html#xtor=RSS-3-[lestitres]", titre: 'Projet d\'attentat déjoué : le nihilisme violent est une "mouvance transnationale" et "essentiellement numérique", explique une spécialiste', extrait: 'Deux jeunes hommes soupçonnés d\'avoir préparé un attentat sont suspectés d\'appartenir à la mouvance du nihilisme violent. Laurence Bindner, associée fondatrice de JOS Project, revient pour franceinfo sur la définition de cette mouvance extr...' },
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/le-nihilisme-violent-est-une-mouvance-transnationale-et-essentiellement-numerique-explique-une-specialiste_8338335.html#xtor=RSS-3-[lestitres]",
+          "titre": "Projet d'attentat déjoué : le nihilisme violent est une \"mouvance transnationale\" et \"essentiellement numérique\", explique une spécialiste",
+          "extrait": "Deux jeunes hommes soupçonnés d'avoir préparé un attentat sont suspectés d'appartenir à la mouvance du nihilisme violent. Laurence Bindner, associée fondatrice de JOS Project, revient pour franceinfo sur la définition de cette mouvance extr..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/faits_divers/4271506-20261221-nihilisme-violent-mouvance-place-ados-viseur-antiterrorisme?at_medium=display&at_campaign=149", titre: 'Qu’est-ce que le « nihilisme violent », cette mouvance qui place des ados dans le viseur de l’antiterrorisme ?', extrait: 'Deux jeunes de 17 et 18 ans ont été écroués pour un projet terroriste rattaché au « nihilisme violent ». Une mouvance née en ligne où l’addiction à l’ultraviolence remplace tout projet politique' },
+          "url": "https://www.20minutes.fr/faits_divers/4271506-20261221-nihilisme-violent-mouvance-place-ados-viseur-antiterrorisme?at_medium=display&at_campaign=149",
+          "titre": "Qu’est-ce que le « nihilisme violent », cette mouvance qui place des ados dans le viseur de l’antiterrorisme ?",
+          "extrait": "Deux jeunes de 17 et 18 ans ont été écroués pour un projet terroriste rattaché au « nihilisme violent ». Une mouvance née en ligne où l’addiction à l’ultraviolence remplace tout projet politique"
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/france/211226/projet-d-attentat-dejoue-lfi-s-insurge-de-n-avoir-pas-ete-prevenue-le-parquet-promet-un-protocole", titre: 'Projet d’attentat déjoué: LFI s’insurge de n’avoir pas été prévenue, le parquet promet un protocole', extrait: 'Les insoumis reprochent aux pouvoirs publics, à commencer par le ministre de l’intérieur, de ne les avoir pas prévenus que deux jeunes arrêtés en novembre étaient soupçonnés d’avoir envisagé d’envoyer des lettres empoisonnées à leur siège. ...' }
+          "url": "https://www.mediapart.fr/journal/france/211226/projet-d-attentat-dejoue-lfi-s-insurge-de-n-avoir-pas-ete-prevenue-le-parquet-promet-un-protocole",
+          "titre": "Projet d’attentat déjoué: LFI s’insurge de n’avoir pas été prévenue, le parquet promet un protocole",
+          "extrait": "Les insoumis reprochent aux pouvoirs publics, à commencer par le ministre de l’intérieur, de ne les avoir pas prévenus que deux jeunes arrêtés en novembre étaient soupçonnés d’avoir envisagé d’envoyer des lettres empoisonnées à leur siège. ..."
+        }
       ]
     },
     {
@@ -245,10 +326,16 @@ window.SCOOP_DAYS['2026-12-22'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/21/cyberattaque-contre-la-commission-de-la-carte-de-presse-les-informations-personnelles-de-milliers-de-journalistes-divulguees_6824125_4408996.html", titre: 'Cyberattaque contre la Commission de la carte de presse : les informations personnelles de milliers de journalistes divulguées', extrait: 'Un hackeur a revendiqué lundi le piratage de l’organisme qui délivre chaque année plus de 35 000 cartes de presse. Nom, prénom, numéro de téléphone, mais aussi photographie, adresse postale et pseudonyme utilisé sont concernés. Le parquet d...' },
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/21/cyberattaque-contre-la-commission-de-la-carte-de-presse-les-informations-personnelles-de-milliers-de-journalistes-divulguees_6824125_4408996.html",
+          "titre": "Cyberattaque contre la Commission de la carte de presse : les informations personnelles de milliers de journalistes divulguées",
+          "extrait": "Un hackeur a revendiqué lundi le piratage de l’organisme qui délivre chaque année plus de 35 000 cartes de presse. Nom, prénom, numéro de téléphone, mais aussi photographie, adresse postale et pseudonyme utilisé sont concernés. Le parquet d..."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/21/cyberattaque-les-donnees-personnelles-de-dizaines-de-milliers-de-journalistes-francais-fui", titre: 'Cyberattaque : les données personnelles de dizaines de milliers de journalistes français fuitent', extrait: 'Un pirate informatique affirme avoir dérobé les données de la Commission de la carte d\'identité des journalistes professionnels. Noms, pseudonymes, adresses personnelles, numéros de téléphone et photographies figureraient parmi les informat...' }
+          "url": "https://fr.euronews.com/2026/12/21/cyberattaque-les-donnees-personnelles-de-dizaines-de-milliers-de-journalistes-francais-fui",
+          "titre": "Cyberattaque : les données personnelles de dizaines de milliers de journalistes français fuitent",
+          "extrait": "Un pirate informatique affirme avoir dérobé les données de la Commission de la carte d'identité des journalistes professionnels. Noms, pseudonymes, adresses personnelles, numéros de téléphone et photographies figureraient parmi les informat..."
+        }
       ]
     },
     {
@@ -260,7 +347,10 @@ window.SCOOP_DAYS['2026-12-22'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/21/apres-la-hausse-de-la-tva-canal-ouvre-la-voie-a-une-remise-en-cause-des-accords-de-financement-du-cinema_6824136_3234.html", titre: 'Après la hausse de la TVA, Canal+ ouvre la voie à une remise en cause des accords de financement du cinéma', extrait: 'Dans une lettre datée du lundi 21 décembre, le groupe de Vincent Bolloré donne rendez-vous aux organisations professionnelles du septième art en janvier, et pourrait revenir sur ses engagements d’investir 980 millions d’euros sur la période...' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/21/apres-la-hausse-de-la-tva-canal-ouvre-la-voie-a-une-remise-en-cause-des-accords-de-financement-du-cinema_6824136_3234.html",
+          "titre": "Après la hausse de la TVA, Canal+ ouvre la voie à une remise en cause des accords de financement du cinéma",
+          "extrait": "Dans une lettre datée du lundi 21 décembre, le groupe de Vincent Bolloré donne rendez-vous aux organisations professionnelles du septième art en janvier, et pourrait revenir sur ses engagements d’investir 980 millions d’euros sur la période..."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/france/fache-par-une-hausse-de-la-tva-canal-menace-de-ne-plus-soutenir-le-cinema-francais"
@@ -276,17 +366,26 @@ window.SCOOP_DAYS['2026-12-22'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261221-la-fus%C3%A9e-starship-de-spacex-d%C3%A9colle-pour-tenter-de-rattraper-ses-deux-%C3%A9tages", titre: 'La fusée Starship de SpaceX décolle pour tenter de rattraper ses deux étages', extrait: 'Lancée lundi du Texas, la mégafusée Starship de SpaceX a vu son étage inférieur rattrapé par les bras métalliques du pas de tir environ six minutes après le décollage. Le vaisseau doit encore déployer 24 satellites Starlink en orbite avant ...' },
+          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261221-la-fus%C3%A9e-starship-de-spacex-d%C3%A9colle-pour-tenter-de-rattraper-ses-deux-%C3%A9tages",
+          "titre": "La fusée Starship de SpaceX décolle pour tenter de rattraper ses deux étages",
+          "extrait": "Lancée lundi du Texas, la mégafusée Starship de SpaceX a vu son étage inférieur rattrapé par les bras métalliques du pas de tir environ six minutes après le décollage. Le vaisseau doit encore déployer 24 satellites Starlink en orbite avant ..."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2308927/decollage-fusee-spacex", titre: 'Décollage réussi pour une fusée de SpaceX qui doit faire un double rattrapage', extrait: 'La fusée Starship, issue de la compagnie aérospatiale d\'Elon Musk, a décollé du Texas lundi soir.' },
+          "url": "https://ici.radio-canada.ca/article/info/2308927/decollage-fusee-spacex",
+          "titre": "Décollage réussi pour une fusée de SpaceX qui doit faire un double rattrapage",
+          "extrait": "La fusée Starship, issue de la compagnie aérospatiale d'Elon Musk, a décollé du Texas lundi soir."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/sciences/spacex-lance-sa-megafusee-starship-et-va-tenter-le-rattrapage-de-ses-deux-etages"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss", titre: 'SpaceX catches Starship booster, part one of double catch', extrait: 'SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.' }
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+          "titre": "SpaceX catches Starship booster, part one of double catch",
+          "extrait": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight."
+        }
       ]
     },
     {
@@ -298,16 +397,28 @@ window.SCOOP_DAYS['2026-12-22'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]", titre: 'Présidentielle 2027 : Amine Kessaci quitte le parti des Ecologistes après l\'accord avec La France insoumise', extrait: 'Il doit rencontrer Raphaël Glucksmann dans la journée.' },
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]",
+          "titre": "Présidentielle 2027 : Amine Kessaci quitte le parti des Ecologistes après l'accord avec La France insoumise",
+          "extrait": "Il doit rencontrer Raphaël Glucksmann dans la journée."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-edouard-philippe-sondage-david-lisnard-raphael-glucksmann-amine-kessaci-20261222", titre: 'EN DIRECT - Présidentielle 2027 : «Jamais je ne pourrai militer pour LFI», le militant anti-narcotrafic marseillais Amine Kessaci quitte les Écologistes', extrait: 'Amine Kessaci avait déjà annoncé lundi quitter ses fonctions de porte-parole du parti vert, en raison de l’accord conclu entre Marine Tondelier et La France insoumise pour la présidentielle.' },
+          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-edouard-philippe-sondage-david-lisnard-raphael-glucksmann-amine-kessaci-20261222",
+          "titre": "EN DIRECT - Présidentielle 2027 : «Jamais je ne pourrai militer pour LFI», le militant anti-narcotrafic marseillais Amine Kessaci quitte les Écologistes",
+          "extrait": "Amine Kessaci avait déjà annoncé lundi quitter ses fonctions de porte-parole du parti vert, en raison de l’accord conclu entre Marine Tondelier et La France insoumise pour la présidentielle."
+        },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ce-nest-pas-possible-amine-kessaci-quitte-les-ecologistes-apres-laccord-du-parti-avec-la-france-insoumise-8655054a-fd5c-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Présidentielle 2027. « Ce n’est pas possible » : Amine Kessaci quitte les Écologistes après l’accord du parti avec La France insoumise', extrait: 'Le militant anti-narcotrafic marseillais Amine Kessaci, qui avait annoncé abandonner ses fonctions de porte-parole du parti Les Écologistes, lundi, en raison de l’accord conclu entre Marine Tondelier et La France insoumise pour la président...' },
+          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ce-nest-pas-possible-amine-kessaci-quitte-les-ecologistes-apres-laccord-du-parti-avec-la-france-insoumise-8655054a-fd5c-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Présidentielle 2027. « Ce n’est pas possible » : Amine Kessaci quitte les Écologistes après l’accord du parti avec La France insoumise",
+          "extrait": "Le militant anti-narcotrafic marseillais Amine Kessaci, qui avait annoncé abandonner ses fonctions de porte-parole du parti Les Écologistes, lundi, en raison de l’accord conclu entre Marine Tondelier et La France insoumise pour la président..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/politique/4271553-20261222-direct-presidentielle-2027-ecologistes-dechirent-lfi-charge-laurent-nunez?at_medium=display&at_campaign=149", titre: 'EN DIRECT Présidentielle 2027 : Bruno Le Maire jette l\'éponge, Amine Kessaci quitte totalement les Ecologistes...', extrait: 'Suivez avec nous l’actualité de la campagne présidentielle de ce mardi 22 décembre, à 117 jours de l’élection (sauf si le premier tour est avancé au 11 avril…)' }
+          "url": "https://www.20minutes.fr/politique/4271553-20261222-direct-presidentielle-2027-ecologistes-dechirent-lfi-charge-laurent-nunez?at_medium=display&at_campaign=149",
+          "titre": "EN DIRECT Présidentielle 2027 : Bruno Le Maire jette l'éponge, Amine Kessaci quitte totalement les Ecologistes...",
+          "extrait": "Suivez avec nous l’actualité de la campagne présidentielle de ce mardi 22 décembre, à 117 jours de l’élection (sauf si le premier tour est avancé au 11 avril…)"
+        }
       ]
     },
     {
@@ -319,10 +430,16 @@ window.SCOOP_DAYS['2026-12-22'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques", titre: 'Criminels "opportunistes" : l\'Australie met en garde contre une deuxième vague de cyberattaques', extrait: 'L\'Australie impute à des réseaux criminels et non pas à des acteurs étatiques la série de cyberattaques qui a frappé le pays au mois de décembre. Le gouvernement prévient qu\'il faut s\'attendre à une nouvelle vague.' },
+          "url": "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques",
+          "titre": "Criminels \"opportunistes\" : l'Australie met en garde contre une deuxième vague de cyberattaques",
+          "extrait": "L'Australie impute à des réseaux criminels et non pas à des acteurs étatiques la série de cyberattaques qui a frappé le pays au mois de décembre. Le gouvernement prévient qu'il faut s'attendre à une nouvelle vague."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/asie-pacifique/20261222-cyberattaques-en-australie-des-criminels-opportunistes-en-cause-selon-le-renseignement", titre: 'Cyberattaques en Australie: des criminels «opportunistes» en cause, selon le renseignement', extrait: 'Plus de 90 organisations australiennes, dont la première chaîne de supermarchés du pays, ont été touchées par des cyberattaques en décembre. Le renseignement australien les a attribuées, mardi 22 décembre, à des réseaux criminels, et non à ...' }
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261222-cyberattaques-en-australie-des-criminels-opportunistes-en-cause-selon-le-renseignement",
+          "titre": "Cyberattaques en Australie: des criminels «opportunistes» en cause, selon le renseignement",
+          "extrait": "Plus de 90 organisations australiennes, dont la première chaîne de supermarchés du pays, ont été touchées par des cyberattaques en décembre. Le renseignement australien les a attribuées, mardi 22 décembre, à des réseaux criminels, et non à ..."
+        }
       ]
     },
     {
@@ -334,7 +451,10 @@ window.SCOOP_DAYS['2026-12-22'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/22/le-futur-musee-trump-en-passe-d-acquerir-le-siege-de-la-croix-rouge-selon-le-washington-post_6824437_3210.html", titre: 'Le futur musée Trump en passe d’acquérir le siège de la Croix-Rouge, selon le « Washington Post »', extrait: 'Si elle était confirmée, cette vente, qualifiée d’illégale par l’organisation humanitaire et des parlementaires, donnerait au républicain une implantation durable au cœur de la capitale américaine.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/22/le-futur-musee-trump-en-passe-d-acquerir-le-siege-de-la-croix-rouge-selon-le-washington-post_6824437_3210.html",
+          "titre": "Le futur musée Trump en passe d’acquérir le siège de la Croix-Rouge, selon le « Washington Post »",
+          "extrait": "Si elle était confirmée, cette vente, qualifiée d’illégale par l’organisation humanitaire et des parlementaires, donnerait au républicain une implantation durable au cœur de la capitale américaine."
+        },
         {
           "name": "Le Temps (Suisse)",
           "url": "https://www.letemps.ch/monde/ameriques/une-corruption-stupefiante-le-gouvernement-americain-trouve-un-accord-pour-vendre-une-parcelle-du-siege-de-la-croix-rouge-au-musee-trump"
@@ -348,10 +468,21 @@ window.SCOOP_DAYS['2026-12-22'] = {
       "text": "La **Cour suprême espagnole** a confirmé mardi 22 décembre la condamnation de **Luis Rubiales**, ancien président de la **Fédération espagnole de football**, pour **agression sexuelle**. Il avait embrassé de force la joueuse **Jenni Hermoso** après la victoire de l'Espagne au **Mondial féminin 2023**. La peine, une amende de 10 800 euros, devient définitive.",
       "why": "Une décision de la plus haute juridiction met un point final à une affaire devenue symbole des violences sexuelles dans le sport : elle rappelle qu'un baiser imposé, même en public et en direct, est une agression sexuelle.",
       "sources": [
-        { "name": "Le Monde", "url": "https://www.lemonde.fr/sport/article/2026/12/22/affaire-du-baiser-force-la-cour-supreme-espagnole-confirme-la-condamnation-de-luis-rubiales-pour-agression-sexuelle-sur-jenni-hermoso_6824506_3242.html" },
-        { "name": "Le Figaro", "url": "https://www.lefigaro.fr/espagne-la-cour-supreme-confirme-la-condamnation-de-luis-rubiales-pour-le-baiser-force-a-jenni-hermoso-20261222" },
-        { "name": "Libération", "url": "https://www.liberation.fr/international/europe/espagne-la-cour-supreme-confirme-la-condamnation-de-lex-president-de-la-federation-de-foot-luis-rubiales-pour-agression-sexuelle-20261222_ZMTPXG2X6VDDREBBIWGB6LWMZA/" },
-        { "name": "Ouest-France", "url": "https://www.ouest-france.fr/sport/football/equipe-espagne/football-la-cour-supreme-espagnole-confirme-la-condamnation-de-lex-president-de-la-federation-de-foot-luis-rubiales-pour-un-baiser-force-08b9b4a2-fdff-11f1-941a-fad2d65d6924" }
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/22/affaire-du-baiser-force-la-cour-supreme-espagnole-confirme-la-condamnation-de-luis-rubiales-pour-agression-sexuelle-sur-jenni-hermoso_6824506_3242.html", titre: 'Affaire du baiser forcé : la Cour suprême espagnole confirme la condamnation de Luis Rubiales pour agression sexuelle sur Jenni Hermoso', extrait: 'La décision de la Cour suprême met un terme à la procédure judiciaire engagée après le baiser imposé par l’ancien président de la Fédération de football à la joueuse de la Roja, lors du Mondial féminin 2023.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/espagne-la-cour-supreme-confirme-la-condamnation-de-luis-rubiales-pour-le-baiser-force-a-jenni-hermoso-20261222"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/europe/espagne-la-cour-supreme-confirme-la-condamnation-de-lex-president-de-la-federation-de-foot-luis-rubiales-pour-agression-sexuelle-20261222_ZMTPXG2X6VDDREBBIWGB6LWMZA/"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/sport/football/equipe-espagne/football-la-cour-supreme-espagnole-confirme-la-condamnation-de-lex-president-de-la-federation-de-foot-luis-rubiales-pour-un-baiser-force-08b9b4a2-fdff-11f1-941a-fad2d65d6924"
+        }
       ]
     },
     {
@@ -361,8 +492,67 @@ window.SCOOP_DAYS['2026-12-22'] = {
       "text": "Dans l'enquête sur l'**explosion du port de Beyrouth**, survenue le **4 août 2020**, la justice libanaise a fait arrêter **neuf dignitaires** et délivré des **mandats d'arrêt par contumace** contre **cinq autres accusés**, dont un **ancien Premier ministre**. L'explosion avait fait plus de **200 morts** et plus de **6 500 blessés**. Dans un pays habitué à l'**impunité**, cette décision provoque un « coup de tonnerre ».",
       "why": "Des responsables jusqu'ici considérés comme intouchables sont visés : l'affaire teste l'indépendance de la justice libanaise face au pouvoir politique et sécuritaire.",
       "sources": [
-        { "name": "Le Monde", "url": "https://www.lemonde.fr/international/article/2026/12/22/au-liban-six-ans-apres-les-explosions-au-port-de-beyrouth-une-decision-judiciaire-met-a-nu-l-incompetence-du-systeme-politique-et-securitaire_6824498_3210.html" },
-        { "name": "franceinfo", "url": "https://www.franceinfo.fr/monde/proche-orient/liban/explosions-a-beyrouth/plusieurs-hauts-responsables-libanais-dont-un-ancien-premier-ministre-vises-par-des-mandats-d-arret-apres-l-explosion-au-port-de-beyrouth_8339681.html" }
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/22/au-liban-six-ans-apres-les-explosions-au-port-de-beyrouth-une-decision-judiciaire-met-a-nu-l-incompetence-du-systeme-politique-et-securitaire_6824498_3210.html"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/explosions-a-beyrouth/plusieurs-hauts-responsables-libanais-dont-un-ancien-premier-ministre-vises-par-des-mandats-d-arret-apres-l-explosion-au-port-de-beyrouth_8339681.html"
+        }
+      ]
+    },
+    {
+      "tag": "Médias",
+      "title": "Présidentielle 2027 : les candidats veulent s'inviter aux discussions des repas de famille à Noël",
+      "text": "France 24 : « Va-t-on pouvoir échapper aux discussions sur l'élection présidentielle en France lors des fêtes de fin d'année ? Pas certain, mais les candidats eux espèrent bien s'inviter chez les Français pour Noël. » 20 Minutes : « Non contents de squatter l’actualité depuis des mois, plusieurs candidats à la présidentielle 2027 – Attal, Philippe, Glucksmann, Mélenchon – ont développé de véritables stratégies pour se faire une place à table à Noël entre quiz, jeux et […] » Information également rapportée par Euronews.",
+      "why": "",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-pr%C3%A9sidentielle-2027-les-candidats-veulent-s-inviter-aux-discussions-des-repas-de-famille-%C3%A0-no%C3%ABl", titre: 'Présidentielle 2027 : les candidats veulent s\'inviter aux discussions des repas de famille à Noël', extrait: 'Va-t-on pouvoir échapper aux discussions sur l\'élection présidentielle en France lors des fêtes de fin d\'année ? Pas certain, mais les candidats eux espèrent bien s\'inviter chez les Français pour Noël. Notre journaliste Flore Simon nous par...' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/politique/4271453-20261222-presidentielle-2027-ia-applications-qcm-candidats-veulent-inviter-table-noel?at_medium=display&at_campaign=149", titre: 'Présidentielle 2027 : IA, applications, QCM… Les candidats veulent s’inviter à votre table pour Noël', extrait: 'Non contents de squatter l’actualité depuis des mois, plusieurs candidats à la présidentielle 2027 – Attal, Philippe, Glucksmann, Mélenchon – ont développé de véritables stratégies pour se faire une place à table à Noël entre quiz, jeux et ...' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/22/presidentielle-francaise-comment-les-candidats-tentent-de-sinviter-aux-repas-de-famille", titre: 'Présidentielle française : comment les candidats tentent de s\'inviter aux repas de famille', extrait: 'À l\'approche de Noël, les candidats à l\'Élysée rivalisent d\'imagination pour peser sur les discussions autour de la dinde.' }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Puces électroniques : après le scandale Nvidia, Washington durcit le ton face à la Chine",
+      "text": "France 24 : « Dans le sillage du scandale Nvidia, le Congrès américain a adopté un projet de loi pour durcir les contrôles sur les exportations de puces cruciales pour l'IA, au risque de provoquer des représailles de Pékin. » RFI : « Le Congrès américain a adopté, lundi 21 décembre, une série de mesures pour accentuer le contrôle des exportations de puces électroniques. La Chine s'agace et promet des « contre-mesures » en cas de passage à l'acte. » Information également rapportée par Le Devoir.",
+      "why": "",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261222-puces-%C3%A9lectroniques-apr%C3%A8s-le-scandale-nvidia-washington-durcit-le-ton-face-%C3%A0-la-chine", titre: 'Puces électroniques : après le scandale Nvidia, Washington durcit le ton face à la Chine', extrait: 'Dans le sillage du scandale Nvidia, le Congrès américain a adopté un projet de loi pour durcir les contrôles sur les exportations de puces cruciales pour l\'IA, au risque de provoquer des représailles de Pékin.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261222-restriction-des-exportations-de-puces-%C3%A9lectroniques-un-enjeu-consid%C3%A9rable-aussi-bien-pour-l-europe-que-pour-la-chine", titre: 'Restriction des exportations de puces électroniques: «un enjeu considérable aussi bien pour l\'Europe que pour la Chine»', extrait: 'Le Congrès américain a adopté, lundi 21 décembre, une série de mesures pour accentuer le contrôle des exportations de puces électroniques. La Chine s\'agace et promet des « contre-mesures » en cas de passage à l\'acte. L\'Europe s\'inquiète et ...' },
+        {
+          "name": "Le Devoir",
+          "url": "https://www.ledevoir.com/economie/techno/1034258/chine-evoque-contre-mesures-face-restrictions-americaines-puces-ia"
+        }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "La France contrainte d’emprunter 340 milliards d’euros en 2027, un record",
+      "text": "Le Figaro : « Alors que la dette continue sa course folle (119,6% du PIB), le pays va devoir se financer plus que jamais sur les marchés, dans un contexte de taux élevés. » La Croix : « La France devrait lever 340 milliards d’euros de dette à moyen et long terme en 2027 sur les marchés financiers, a indiqué mardi 22 décembre l’Agence France Trésor. » Information également rapportée par Le Temps.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/la-france-contrainte-d-emprunter-340-milliards-d-euros-en-2027-un-record-20261222", titre: 'La France contrainte d’emprunter 340 milliards d’euros en 2027, un record', extrait: 'Alors que la dette continue sa course folle (119,6% du PIB), le pays va devoir se financer plus que jamais sur les marchés, dans un contexte de taux élevés.' },
+        {
+          "name": "La Croix",
+          "url": "https://www.la-croix.com/economie/dette-la-france-empruntera-340-milliards-d-euros-sur-les-marches-en-2027-un-nouveau-record-20261222", titre: 'Dette : la France empruntera 340 milliards d’euros sur les marchés en 2027, un nouveau record', extrait: 'La France devrait lever 340 milliards d’euros de dette à moyen et long terme en 2027 sur les marchés financiers, a indiqué mardi 22 décembre l’Agence France Trésor. Un niveau historique qui s’explique par le déficit public élevé et l’envolé...' },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/monde/france/nouveau-record-la-france-devrait-emprunter-340-milliards-d-euros-en-2027"
+        }
       ]
     }
   ],
@@ -1117,6 +1307,98 @@ window.SCOOP_DAYS['2026-12-22'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 16 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "vf",
+          "q": "Le Figaro a publié ce titre : « La France contrainte d’emprunter 340 milliards d’euros en 2027, un record »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « La France contrainte d’emprunter 340 milliards d’euros en 2027, un record » ?",
+          "c": [
+            "Le Figaro",
+            "France 24",
+            "Al Jazeera",
+            "The New York Times"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Figaro."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par France 24 : « Puces électroniques : après le scandale Nvidia, _____ durcit le ton face à la Chine »",
+          "a": [
+            "Washington"
+          ],
+          "x": "Titre exact : « Puces électroniques : après le scandale Nvidia, Washington durcit le ton face à la Chine »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Puces électroniques : après le scandale Nvidia, Washington durcit le ton face à la Chine » ?",
+          "c": [
+            "France 24",
+            "Le Monde",
+            "The New York Times",
+            "Le Temps"
+          ],
+          "a": 0,
+          "x": "Titre publié par France 24."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par France 24 : « Présidentielle _____ : les candidats veulent s'inviter aux discussions des repas de famille à Noël »",
+          "a": [
+            "2027"
+          ],
+          "x": "Titre exact : « Présidentielle 2027 : les candidats veulent s'inviter aux discussions des repas de famille à Noël »"
+        },
+        {
+          "t": "vf",
+          "q": "France 24 a publié ce titre : « Présidentielle 2027 : les candidats veulent s'inviter aux discussions des repas de famille à Noël »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Présidentielle 2027 : les candidats veulent s'inviter aux discussions des repas de famille à Noël » ?",
+          "c": [
+            "France 24",
+            "Al Jazeera",
+            "Le Monde",
+            "The New York Times"
+          ],
+          "a": 0,
+          "x": "Titre publié par France 24."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Figaro : « La _____ contrainte d’emprunter 340 milliards d’euros en 2027, un record »",
+          "a": [
+            "France"
+          ],
+          "x": "Titre exact : « La France contrainte d’emprunter 340 milliards d’euros en 2027, un record »"
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Présidentielle 2027 : les candidats veulent s'inviter aux discussions des repas de famille à Noël\n\nFrance 24 : « Va-t-on pouvoir échapper aux discussions sur l'élection présidentielle en France lors des fêtes de fin d'année ? Pas certain, mais les candidats eux espèrent bien s'inviter chez les Français pour Noël. » 20 Minutes : « Non contents de squatter l’actualité depuis des mois, plusieurs candidats à la présidentielle 2027 – Attal, Philippe, Glucksmann, Mélenchon – ont développé de véritables stratégies pour se faire une place à table à Noël entre quiz, jeux et […] » Information également rapportée par Euronews.",
+          "model": "**Chapô publié par France 24 :** Va-t-on pouvoir échapper aux discussions sur l'élection présidentielle en France lors des fêtes de fin d'année ? Pas certain, mais les candidats eux espèrent bien s'inviter chez les Français pour Noël.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [],
@@ -1134,6 +1416,14 @@ window.SCOOP_DAYS['2026-12-22'] = {
       "stories": [
         13,
         14
+      ]
+    },
+    {
+      "at": "16:00",
+      "stories": [
+        15,
+        16,
+        17
       ]
     }
   ]
