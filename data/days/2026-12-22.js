@@ -288,6 +288,58 @@ window.SCOOP_DAYS['2026-12-22'] = {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss", titre: 'SpaceX catches Starship booster, part one of double catch', extrait: 'SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.' }
       ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Présidentielle 2027 : Amine Kessaci quitte les Écologistes après l'accord avec LFI",
+      "sujet": "Une rupture à gauche avant la présidentielle",
+      "text": "Le militant anti-narcotrafic marseillais **Amine Kessaci** a annoncé quitter **Les Écologistes**, après avoir renoncé lundi à ses fonctions de **porte-parole** du parti. Il proteste contre l'**accord** conclu entre **Marine Tondelier** et **La France insoumise** pour la **présidentielle** : « Jamais je ne pourrai militer pour LFI ». Il doit rencontrer **Raphaël Glucksmann** dans la journée.",
+      "why": "Les accords entre partis de gauche pèsent sur la présidentielle de 2027 : ils peuvent rassembler, mais aussi provoquer des départs, comme ici chez les Écologistes.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]", titre: 'Présidentielle 2027 : Amine Kessaci quitte le parti des Ecologistes après l\'accord avec La France insoumise', extrait: 'Il doit rencontrer Raphaël Glucksmann dans la journée.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-edouard-philippe-sondage-david-lisnard-raphael-glucksmann-amine-kessaci-20261222", titre: 'EN DIRECT - Présidentielle 2027 : «Jamais je ne pourrai militer pour LFI», le militant anti-narcotrafic marseillais Amine Kessaci quitte les Écologistes', extrait: 'Amine Kessaci avait déjà annoncé lundi quitter ses fonctions de porte-parole du parti vert, en raison de l’accord conclu entre Marine Tondelier et La France insoumise pour la présidentielle.' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ce-nest-pas-possible-amine-kessaci-quitte-les-ecologistes-apres-laccord-du-parti-avec-la-france-insoumise-8655054a-fd5c-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Présidentielle 2027. « Ce n’est pas possible » : Amine Kessaci quitte les Écologistes après l’accord du parti avec La France insoumise', extrait: 'Le militant anti-narcotrafic marseillais Amine Kessaci, qui avait annoncé abandonner ses fonctions de porte-parole du parti Les Écologistes, lundi, en raison de l’accord conclu entre Marine Tondelier et La France insoumise pour la président...' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/politique/4271553-20261222-direct-presidentielle-2027-ecologistes-dechirent-lfi-charge-laurent-nunez?at_medium=display&at_campaign=149", titre: 'EN DIRECT Présidentielle 2027 : Bruno Le Maire jette l\'éponge, Amine Kessaci quitte totalement les Ecologistes...', extrait: 'Suivez avec nous l’actualité de la campagne présidentielle de ce mardi 22 décembre, à 117 jours de l’élection (sauf si le premier tour est avancé au 11 avril…)' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Australie : des criminels « opportunistes » derrière la vague de cyberattaques",
+      "sujet": "Une série de cyberattaques frappe l'Australie",
+      "text": "Le renseignement australien attribue à des **réseaux criminels**, et non à des **acteurs étatiques**, la série de **cyberattaques** de décembre. Plus de **90 organisations**, dont la **première chaîne de supermarchés** du pays, ont été touchées. Le gouvernement prévient qu'il faut s'attendre à une **deuxième vague**.",
+      "why": "Savoir si une cyberattaque vient d'États ou de criminels change la réponse : diplomatique dans un cas, policière et judiciaire dans l'autre.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261221-l-australie-met-en-garde-contre-une-deuxi%C3%A8me-vague-de-cyberattaques", titre: 'Criminels "opportunistes" : l\'Australie met en garde contre une deuxième vague de cyberattaques', extrait: 'L\'Australie impute à des réseaux criminels et non pas à des acteurs étatiques la série de cyberattaques qui a frappé le pays au mois de décembre. Le gouvernement prévient qu\'il faut s\'attendre à une nouvelle vague.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261222-cyberattaques-en-australie-des-criminels-opportunistes-en-cause-selon-le-renseignement", titre: 'Cyberattaques en Australie: des criminels «opportunistes» en cause, selon le renseignement', extrait: 'Plus de 90 organisations australiennes, dont la première chaîne de supermarchés du pays, ont été touchées par des cyberattaques en décembre. Le renseignement australien les a attribuées, mardi 22 décembre, à des réseaux criminels, et non à ...' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "États-Unis : le futur musée Trump en passe d'acquérir une parcelle du siège de la Croix-Rouge",
+      "sujet": "Une vente immobilière contestée",
+      "text": "Selon le **Washington Post**, le gouvernement américain a trouvé un accord pour vendre une parcelle du **siège de la Croix-Rouge** au futur **musée Trump**. La **Croix-Rouge** et des **parlementaires** jugent cette vente **illégale**. Elle donnerait à **Donald Trump** une implantation durable à quelques centaines de mètres de la **Maison-Blanche**.",
+      "why": "La vente d'un bien public à un projet lié au président pose la question du contrôle des décisions de l'exécutif par le Congrès et par les organisations concernées.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/22/le-futur-musee-trump-en-passe-d-acquerir-le-siege-de-la-croix-rouge-selon-le-washington-post_6824437_3210.html", titre: 'Le futur musée Trump en passe d’acquérir le siège de la Croix-Rouge, selon le « Washington Post »', extrait: 'Si elle était confirmée, cette vente, qualifiée d’illégale par l’organisation humanitaire et des parlementaires, donnerait au républicain une implantation durable au cœur de la capitale américaine.' },
+        {
+          "name": "Le Temps (Suisse)",
+          "url": "https://www.letemps.ch/monde/ameriques/une-corruption-stupefiante-le-gouvernement-americain-trouve-un-accord-pour-vendre-une-parcelle-du-siege-de-la-croix-rouge-au-musee-trump"
+        }
+      ]
     }
   ],
   "memo": [
@@ -827,7 +879,124 @@ window.SCOOP_DAYS['2026-12-22'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Pourquoi Amine Kessaci quitte-t-il Les Écologistes ?",
+          "c": [
+            "À cause de l'accord conclu entre Marine Tondelier et La France insoumise",
+            "Parce qu'il rejoint le Rassemblement national",
+            "Parce qu'il est candidat à la présidentielle",
+            "À cause d'un désaccord sur le budget"
+          ],
+          "a": 0,
+          "x": "Il proteste contre l'accord pour la présidentielle entre Marine Tondelier et LFI.",
+          "qv": [
+            "Quel accord provoque le départ d'Amine Kessaci ?",
+            "Pour quelle raison ce militant marseillais quitte-t-il le parti écologiste ?",
+            "Qu'est-ce qui motive la rupture d'Amine Kessaci avec Les Écologistes ?",
+            "Quel accord politique est contesté par Amine Kessaci ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel dirigeant socialiste Amine Kessaci doit-il rencontrer dans la journée ?",
+          "a": [
+            "Raphaël Glucksmann",
+            "Glucksmann"
+          ],
+          "x": "Franceinfo indique qu'il doit rencontrer Raphaël Glucksmann.",
+          "qv": [
+            "Quel responsable politique Amine Kessaci doit-il voir mardi ?",
+            "Avec qui Amine Kessaci a-t-il rendez-vous dans la journée ?",
+            "Quelle personnalité Amine Kessaci doit-il rencontrer ?",
+            "Quel nom retient-on pour la rencontre prévue avec Amine Kessaci ?"
+          ],
+          "hint": "un nom"
+        },
+        {
+          "t": "qcm",
+          "q": "À qui le renseignement australien attribue-t-il les cyberattaques de décembre ?",
+          "c": [
+            "À des réseaux criminels",
+            "À la Chine",
+            "À la Russie",
+            "À des acteurs étatiques"
+          ],
+          "a": 0,
+          "x": "Il les attribue à des réseaux criminels « opportunistes » et non à des acteurs étatiques.",
+          "qv": [
+            "Qui est tenu pour responsable des cyberattaques en Australie ?",
+            "Quels auteurs sont désignés par le renseignement australien ?",
+            "Selon le renseignement, d'où viennent les attaques de décembre ?",
+            "Quelle origine est retenue pour la série de cyberattaques australiennes ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Plus de combien d'organisations australiennes ont été touchées par les cyberattaques ?",
+          "a": [
+            "90",
+            "plus de 90",
+            "90 organisations"
+          ],
+          "x": "RFI indique que plus de 90 organisations ont été touchées.",
+          "qv": [
+            "Combien d'organisations australiennes au moins ont subi les attaques ?",
+            "Quel est le nombre minimal d'organisations touchées en Australie ?",
+            "Plus de combien d'organisations ont été visées en décembre en Australie ?",
+            "Quel chiffre RFI donne-t-il pour les organisations touchées ?"
+          ],
+          "hint": "un nombre"
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi la vente d'une parcelle du siège de la Croix-Rouge au musée Trump est-elle contestée ?",
+          "c": [
+            "La Croix-Rouge et des parlementaires la jugent illégale",
+            "Elle a été annulée par la Maison-Blanche",
+            "Le prix serait supérieur à la valeur réelle",
+            "Elle concerne un siège situé hors de Washington"
+          ],
+          "a": 0,
+          "x": "La vente est qualifiée d'illégale par la Croix-Rouge et par des parlementaires.",
+          "qv": [
+            "Qui conteste la vente de la parcelle de la Croix-Rouge ?",
+            "Comment la Croix-Rouge qualifie-t-elle cette vente ?",
+            "Quel reproche est fait à la vente au musée Trump ?",
+            "Pourquoi des parlementaires s'opposent-ils à cette vente ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe renseignement australien attribue à des réseaux criminels, et non à des acteurs étatiques, la série de cyberattaques de décembre. Plus de 90 organisations, dont la première chaîne de supermarchés du pays, ont été touchées. Le gouvernement prévient qu'il faut s'attendre à une deuxième vague.\n\nRédigez un **titre** de 90 signes maximum.",
+          "max": 90,
+          "model": "Australie : des criminels derrière la vague de cyberattaques, une seconde est attendue",
+          "crit": [
+            "90 signes maximum",
+            "Des criminels et non des États",
+            "Le risque d'une deuxième vague",
+            "Aucun fait inventé"
+          ]
+        }
+      ]
     }
   ],
-  "shorts": []
+  "shorts": [],
+  "updates": [
+    {
+      "at": "11:00",
+      "stories": [
+        10,
+        11,
+        12
+      ]
+    }
+  ]
 };
