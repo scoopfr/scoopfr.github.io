@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2026-12-22T08:50:00+01:00",
-  "from": "2026-12-22",
-  "to": "2026-12-29",
+  "updated": "2026-12-23T09:10:00+01:00",
+  "from": "2026-12-23",
+  "to": "2026-12-30",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -233,6 +233,22 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
+        "id": "par-2026-marche-noel-tuileries",
+        "date": "2026-12-23",
+        "fin": "2027-01-03",
+        "heure": "11:00",
+        "titre": "Marché de Noël des Tuileries",
+        "lieu": "Jardin des Tuileries (1er), 11 h - 23 h 45, entrée libre",
+        "type": "culture",
+        "note": "Fermeture anticipée les 24 et 31 décembre. Date d'ouverture antérieure au 23 décembre, non reprise ici.",
+        "sources": [
+          {
+            "name": "Sortir à Paris (30 décembre)",
+            "url": "https://www.sortiraparis.com/en/news/in-paris/guides/360009-what-to-do-in-paris-on-wednesday-december-30-2026-outings-and-events-of-the-day"
+          }
+        ]
+      },
+      {
         "id": "par-2026-12-26-festival-merveilleux",
         "date": "2026-12-26",
         "fin": "2027-01-03",
@@ -257,6 +273,35 @@ window.SCOOP_AGENDA = {
           {
             "name": "Sortir à Paris (semaine du 21 au 27 décembre)",
             "url": "https://www.sortiraparis.com/actualites/a-paris/guides/53380-que-faire-cette-semaine-a-paris-du-21-au-27-decembre-2026-les-sorties-incontournables"
+          }
+        ]
+      },
+      {
+        "id": "par-2026-12-30-choeurs-saint-sulpice",
+        "date": "2026-12-30",
+        "heure": "15:00",
+        "titre": "Concert gratuit de chœurs américains (chants de Noël, musique sacrée, spirituals)",
+        "lieu": "Église Saint-Sulpice (6e), entrée libre",
+        "type": "culture",
+        "note": "Près de 50 chanteurs. Article signalé comme sponsorisé par Sortir à Paris.",
+        "sources": [
+          {
+            "name": "Sortir à Paris (30 décembre)",
+            "url": "https://www.sortiraparis.com/en/news/in-paris/guides/360009-what-to-do-in-paris-on-wednesday-december-30-2026-outings-and-events-of-the-day"
+          }
+        ]
+      },
+      {
+        "id": "par-2026-12-30-ordinary-hero",
+        "date": "2026-12-30",
+        "titre": "Projection gratuite de « Ordinary Hero » (VOSTFR)",
+        "lieu": "Centre culturel de Chine à Paris",
+        "type": "culture",
+        "note": "Réservation obligatoire ; horaire non précisé dans la source.",
+        "sources": [
+          {
+            "name": "Sortir à Paris (30 décembre)",
+            "url": "https://www.sortiraparis.com/en/news/in-paris/guides/360009-what-to-do-in-paris-on-wednesday-december-30-2026-outings-and-events-of-the-day"
           }
         ]
       }
@@ -335,20 +380,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Info-Lux (que faire à Lille cet hiver)",
             "url": "https://www.info-lux.com/que-faire-a-lille-hiver-2026-2027-sorties-expos-concerts/pays/france/haut-de-france/nord/lille/"
-          }
-        ]
-      },
-      {
-        "id": "lil-2026-12-22-volley-tlm-toulouse",
-        "date": "2026-12-22",
-        "heure": "20:00",
-        "titre": "Volley-ball, Ligue A (12e journée) : Tourcoing (TLM) - Toulouse",
-        "lieu": "Complexe Léo-Lagrange, 9 allée de Coubertin, Tourcoing",
-        "type": "sport",
-        "sources": [
-          {
-            "name": "Lille Addict (21-27 décembre)",
-            "url": "https://lilleaddict.fr/actus-lille/que-faire-a-lille-et-aux-alentours-du-21-au-27-decembre-2026.html"
           }
         ]
       },
@@ -608,6 +639,20 @@ window.SCOOP_AGENDA = {
             "url": "https://oazis.app/sorties/marseille/engage"
           }
         ]
+      },
+      {
+        "id": "mrs-2026-12-30-hockey-spartiates-nice",
+        "date": "2026-12-30",
+        "titre": "Hockey sur glace : Spartiates de Marseille - Nice",
+        "lieu": "Marseille 10e (adresse non précisée dans la source)",
+        "type": "sport",
+        "note": "Horaire non précisé ; l'agenda de l'office de tourisme couvre la période du 19 décembre 2026 au 4 janvier 2027.",
+        "sources": [
+          {
+            "name": "Office de tourisme de Marseille (vacances de Noël)",
+            "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/idees-de-sorties-pour-les-vacances-de-noel-a-marseille/"
+          }
+        ]
       }
     ],
     "Toulouse": [
@@ -678,14 +723,15 @@ window.SCOOP_AGENDA = {
         "fin": "2026-12-23",
         "heure": "10:00",
         "titre": "Le Père Noël dans les quartiers (Mairie de Toulouse)",
-        "lieu": "Mardi 22 : Côte Pavée (10 h - 12 h, de l'avenue Jean-Rieux à la rue Sirole), Pont-des-Demoiselles (14 h 30 - 16 h 30, rue de la Gaieté) ; mercredi 23 : Arnaud-Bernard (16 h - 18 h 30, place Arnaud-Bernard), Pradettes (14 h - 18 h)",
+        "lieu": "Mardi 22 : Côte Pavée (10 h - 12 h, de l'avenue Jean-Rieux à la rue Sirole), Pont-des-Demoiselles (14 h 30 - 16 h 30, rue de la Gaieté) ; mercredi 23 : Arnaud-Bernard (16 h - 18 h 30, place Arnaud-Bernard)",
         "type": "culture",
         "sources": [
           {
             "name": "Toulouse Métropole (animations de Noël)",
             "url": "https://metropole.toulouse.fr/actualites/les-animations-de-noel-toulouse"
           }
-        ]
+        ],
+        "note": "Le 23, la « Féerie des Pradettes » (14 h - 18 h) se tient devant le Centre culturel Bordeblanche et la salle des Pradettes ; la rencontre avec le Père Noël aux Pradettes avait lieu le 19 décembre."
       },
       {
         "id": "tls-2026-12-23-noel-solidaire-pradettes",
@@ -698,6 +744,55 @@ window.SCOOP_AGENDA = {
           {
             "name": "Toulouse Métropole (animations de Noël)",
             "url": "https://metropole.toulouse.fr/actualites/les-animations-de-noel-toulouse"
+          }
+        ]
+      },
+      {
+        "id": "tls-2026-12-23-miro-abattoirs",
+        "date": "2026-12-23",
+        "fin": "2026-12-26",
+        "titre": "Visite guidée de l'exposition « Joan Miró – Protestation »",
+        "lieu": "Les Abattoirs (musée d'art moderne et contemporain)",
+        "type": "culture",
+        "note": "Visites les 23 et 26 décembre ; horaire non précisé dans la source.",
+        "sources": [
+          {
+            "name": "Toulouse Tourisme (agenda)",
+            "url": "https://www.toulouse-tourisme.com/sortir-a-toulouse/"
+          }
+        ]
+      },
+      {
+        "id": "tls-2026-serge-pey",
+        "date": "2026-12-23",
+        "fin": "2026-12-31",
+        "titre": "Exposition « Serge Pey : la parole des bâtons »",
+        "lieu": "Bibliothèque d'étude et du patrimoine",
+        "type": "culture",
+        "note": "En cours, jusqu'au 31 décembre ; date d'ouverture non reprise ici.",
+        "sources": [
+          {
+            "name": "Toulouse Tourisme (agenda)",
+            "url": "https://www.toulouse-tourisme.com/sortir-a-toulouse/"
+          }
+        ]
+      },
+      {
+        "id": "tls-2026-cirque-noel",
+        "date": "2026-12-23",
+        "fin": "2026-12-30",
+        "titre": "Cirque de Noël",
+        "lieu": "Hippodrome de la Cépière",
+        "type": "culture",
+        "note": "Selon la Mairie, du 1er décembre au 15 janvier ; selon Toulouse Tourisme, « Grand Cirque de Noël » à partir du 23 décembre, avec de nombreuses dates jusqu'au 31. Horaires non précisés.",
+        "sources": [
+          {
+            "name": "Mairie de Toulouse",
+            "url": "https://metropole.toulouse.fr/actualites/les-animations-de-noel-toulouse"
+          },
+          {
+            "name": "Toulouse Tourisme (agenda)",
+            "url": "https://www.toulouse-tourisme.com/sortir-a-toulouse/"
           }
         ]
       },
