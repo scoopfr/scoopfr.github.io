@@ -461,17 +461,36 @@ window.SCOOP_DAYS['2026-12-23'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html", titre: 'Présidentielle 2027 : le premier tour de l’élection avancé au 11 avril et le second tour au 25 avril', extrait: 'Ces nouvelles dates chevauchent les vacances scolaires des trois zones qui s’étalent du 3 avril au 2 mai. Mais une grande majorité des partis politiques avaient contesté le choix initial de convocation des électeurs le 18 avril et le 2 mai.' },
+          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html",
+          "titre": "Présidentielle 2027 : le premier tour de l’élection avancé au 11 avril et le second tour au 25 avril",
+          "extrait": "Ces nouvelles dates chevauchent les vacances scolaires des trois zones qui s’étalent du 3 avril au 2 mai. Mais une grande majorité des partis politiques avaient contesté le choix initial de convocation des électeurs le 18 avril et le 2 mai."
+        },
         {
           "name": "France 24",
           "url": "https://www.france24.com/fr/france/20261223-le-premier-tour-de-la-pr%C3%A9sidentielle-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril"
         },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-l-election-avancee-d-une-semaine-aux-11-et-25-avril-prochains-20261223", titre: 'Présidentielle 2027 : l’élection avancée d’une semaine, aux 11 et 25 avril prochains', extrait: '«Après nouvelle consultation des forces politiques», l’Élysée a annoncé dans un communiqué qu’Emmanuel Macron avait décidé d’accéder à la demande formulée par une majorité de candidats, allant de la gauche socialiste jusqu’à la droite natio...' },
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-l-election-avancee-d-une-semaine-aux-11-et-25-avril-prochains-20261223",
+          "titre": "Présidentielle 2027 : l’élection avancée d’une semaine, aux 11 et 25 avril prochains",
+          "extrait": "«Après nouvelle consultation des forces politiques», l’Élysée a annoncé dans un communiqué qu’Emmanuel Macron avait décidé d’accéder à la demande formulée par une majorité de candidats, allant de la gauche socialiste jusqu’à la droite natio..."
+        },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-les-dates-de-lelection-vont-changer-le-scrutin-avance-aux-dimanches-11-et-25-avril-f941de54-fd0f-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Présidentielle 2027 : les dates de l’élection vont changer, le scrutin avancé aux dimanches 11 et 25 avril', extrait: 'Emmanuel Macron et le gouvernement ont tranché : les dates de l’élection présidentielle vont être avancées d’une semaine, a annoncé l’Elysée, ce mercredi. Plusieurs candidats, mais aussi le président du Sénat, Gérard Larcher, avaient appelé...' }
+          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-les-dates-de-lelection-vont-changer-le-scrutin-avance-aux-dimanches-11-et-25-avril-f941de54-fd0f-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Présidentielle 2027 : les dates de l’élection vont changer, le scrutin avancé aux dimanches 11 et 25 avril",
+          "extrait": "Emmanuel Macron et le gouvernement ont tranché : les dates de l’élection présidentielle vont être avancées d’une semaine, a annoncé l’Elysée, ce mercredi. Plusieurs candidats, mais aussi le président du Sénat, Gérard Larcher, avaient appelé..."
+        },
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/fil-dactualites/231226/le-premier-tour-de-la-presidentielle-avance-au-11-avril-le-second-tour-au-25-avril-annonce-l-el-0",
+          "ajout": "18:00"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html",
+          "ajout": "18:00"
+        }
       ]
     },
     {
@@ -482,16 +501,30 @@ window.SCOOP_DAYS['2026-12-23'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/culture/20261223-mort-clint-eastwood-cow-boy-solitaire-antiheros-legendaire", titre: 'En images : du cow-boy solitaire à l\'antihéros légendaire, Clint Eastwood en huit rôles clés', extrait: 'Clint Eastwood est mort, mardi, à l\'âge de 96 ans. Il reste l\'une des figures les plus marquantes du cinéma américain. Acteur puis réalisateur, il a façonné des rôles d\'antihéros qui ont transcendé les genres, du western aux drames contempo...' },
+          "url": "https://www.france24.com/fr/culture/20261223-mort-clint-eastwood-cow-boy-solitaire-antiheros-legendaire",
+          "titre": "En images : du cow-boy solitaire à l'antihéros légendaire, Clint Eastwood en huit rôles clés",
+          "extrait": "Clint Eastwood est mort, mardi, à l'âge de 96 ans. Il reste l'une des figures les plus marquantes du cinéma américain. Acteur puis réalisateur, il a façonné des rôles d'antihéros qui ont transcendé les genres, du western aux drames contempo..."
+        },
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/23/cineaste-legendaire-a-la-carriere-illustre-le-monde-du-septieme-art-rend-hommage-a-clint-eastwood_6824837_3382.html", titre: '« Cinéaste légendaire » à la « carrière illustre » : le monde du septième art rend hommage à Clint Eastwood', extrait: 'Les réactions à la mort de l’acteur et réalisateur américain de 96 ans mettent en lumière l’influence de cette icône du cinéma sur de nombreuses générations, qui saluent également une personnalité à part.' },
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/23/cineaste-legendaire-a-la-carriere-illustre-le-monde-du-septieme-art-rend-hommage-a-clint-eastwood_6824837_3382.html",
+          "titre": "« Cinéaste légendaire » à la « carrière illustre » : le monde du septième art rend hommage à Clint Eastwood",
+          "extrait": "Les réactions à la mort de l’acteur et réalisateur américain de 96 ans mettent en lumière l’influence de cette icône du cinéma sur de nombreuses générations, qui saluent également une personnalité à part."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/diaporama/diaporama-4271824-images-mort-clint-eastwood-inspecteur-harry-million-dollar-baby-roles-cultes-acteur?at_medium=display&at_campaign=149", titre: 'En images - Mort de Clint Eastwood : « Inspecteur Harry », « Million Dollar Baby »… Les rôles cultes de l’acteur', extrait: 'Clint Eastwood est mort mardi à l’âge de 96 ans. Acteur laconique et réalisateur prolixe, il comptait plus d’une centaine de films à son actif. (Re) découvrez certains de ses plus grands rôles' },
+          "url": "https://www.20minutes.fr/diaporama/diaporama-4271824-images-mort-clint-eastwood-inspecteur-harry-million-dollar-baby-roles-cultes-acteur?at_medium=display&at_campaign=149",
+          "titre": "En images - Mort de Clint Eastwood : « Inspecteur Harry », « Million Dollar Baby »… Les rôles cultes de l’acteur",
+          "extrait": "Clint Eastwood est mort mardi à l’âge de 96 ans. Acteur laconique et réalisateur prolixe, il comptait plus d’une centaine de films à son actif. (Re) découvrez certains de ses plus grands rôles"
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/culture/galerie-clint-eastwood-en-16-images"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/culture/20261223-clint-eastwood-mort-%C3%A0-96-ans-d-un-monument-de-l-histoire-du-cin%C3%A9ma",
+          "ajout": "18:00"
         }
       ]
     },
@@ -503,14 +536,69 @@ window.SCOOP_DAYS['2026-12-23'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html", titre: 'La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027', extrait: 'Le décret d’application, attendu depuis l’adoption du PLF 2026, en février, a été publié mercredi au « Journal officiel ». Il définit les règles de saisine de la commission qui décidera de ces indemnisations, financées par une contribution ...' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
+          "titre": "La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027",
+          "extrait": "Le décret d’application, attendu depuis l’adoption du PLF 2026, en février, a été publié mercredi au « Journal officiel ». Il définit les règles de saisine de la commission qui décidera de ces indemnisations, financées par une contribution ..."
+        },
         {
           "name": "AFP (via Le Figaro)",
           "url": "https://www.lefigaro.fr/conjoncture/la-garantie-emeutes-une-contribution-prelevee-sur-les-assurances-entrera-bien-en-vigueur-le-1er-janvier-2027-20261223"
         },
         {
           "name": "La Croix",
-          "url": "https://www.la-croix.com/economie/garantie-emeutes-le-nouveau-dispositif-d-assurance-entrera-en-vigueur-le-1er-janvier-2027-20261223", titre: 'Garantie émeutes : le nouveau dispositif d’assurance entrera en vigueur le 1er janvier 2027', extrait: 'Le décret d’application de la garantie émeutes a été publié mercredi 23 décembre au Journal officiel. Il définit les critères de qualification et le fonctionnement du dispositif d’indemnisation, financé par une contribution pouvant atteindr...' }
+          "url": "https://www.la-croix.com/economie/garantie-emeutes-le-nouveau-dispositif-d-assurance-entrera-en-vigueur-le-1er-janvier-2027-20261223",
+          "titre": "Garantie émeutes : le nouveau dispositif d’assurance entrera en vigueur le 1er janvier 2027",
+          "extrait": "Le décret d’application de la garantie émeutes a été publié mercredi 23 décembre au Journal officiel. Il définit les critères de qualification et le fonctionnement du dispositif d’indemnisation, financé par une contribution pouvant atteindr..."
+        }
+      ]
+    },
+    {
+      "tag": "Europe",
+      "title": "La Finlande a abattu un engin volant dans le centre du pays",
+      "text": "Le Monde : « Au cours des dernières semaines, de multiples incidents se sont produits en mer Baltique non loin du pays nordique, qui se méfie de la menace russe. » RFI : « La Finlande a annoncé mercredi 23 décembre 2026 avoir abattu un engin volant « sans pilote », qui avait pénétré dans son espace aérien en provenance de Russie. L'incident n'a pas fait de victimes. » Information également rapportée par Ouest-France, Euronews.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/23/la-finlande-a-abattu-un-engin-volant-dans-le-centre-du-pays_6824889_3210.html",
+          "titre": "La Finlande a abattu un engin volant dans le centre du pays",
+          "extrait": "Au cours des dernières semaines, de multiples incidents se sont produits en mer Baltique non loin du pays nordique, qui se méfie de la menace russe."
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261223-finlande-l-arm%C3%A9e-de-l-air-annonce-avoir-abattu-un-objet-volant-en-provenance-de-russie",
+          "titre": "Finlande: l'armée de l'air annonce avoir abattu un «objet volant» en provenance de Russie",
+          "extrait": "La Finlande a annoncé mercredi 23 décembre 2026 avoir abattu un engin volant « sans pilote », qui avait pénétré dans son espace aérien en provenance de Russie. L'incident n'a pas fait de victimes."
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/europe/finlande/un-objet-sans-pilote-la-finlande-a-abattu-un-engin-volant-venant-de-russie-a917628c-feea-11f1-941a-fad2d65d6924", titre: '« Un objet sans pilote » : la Finlande a abattu un engin volant venant de Russie', extrait: 'L’armée de l’air finlandaise a annoncé avoir pris en chasse et abattu un engin volant, un drone ou un missile, en provenance de Russie et étant rentré dans son espace aérien, ce mercredi 23 décembre 2026.' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/23/larmee-de-lair-finlandaise-abat-un-drone-suspect-dans-le-centre-du-pays", titre: 'L\'armée de l\'air finlandaise abat un drone suspect dans le centre du pays', extrait: 'La Finlande a annoncé l\'acquisition d\'un système antidrones destiné à protéger sa frontière avec la Russie et ses côtes, face à la multiplication des activités de drones depuis le début de la guerre en Ukraine.' }
+      ]
+    },
+    {
+      "tag": "Climat",
+      "title": "Paraguay : 24 morts et 160 000 personnes touchées par les intempéries liées à El Niño",
+      "text": "Le Monde : « Le président, Pedro Alliana, a décrété le pays en état de « catastrophe climatique », afin de « mobiliser les forces armées pour contribuer aux évacuations et opérations de sauvetage, à l’acheminement de l’aide ». » Le Figaro (dépêche AFP) : « La mesure, prévue pour une durée de 120 jours, doit permettre de mobiliser les forces armées pour organiser les évacuations, les opérations de secours et l’acheminement de l’aide aux populations touchées. » Information également rapportée par The Guardian.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/23/paraguay-24-morts-et-160-000-personnes-touchees-par-les-intemperies-liees-a-el-nino_6824904_3244.html",
+          "titre": "Paraguay : 24 morts et 160 000 personnes touchées par les intempéries liées à El Niño",
+          "extrait": "Le président, Pedro Alliana, a décrété le pays en état de « catastrophe climatique », afin de « mobiliser les forces armées pour contribuer aux évacuations et opérations de sauvetage, à l’acheminement de l’aide »."
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/paraguay-le-pays-en-etat-de-catastrophe-climatique-apres-des-inondations-et-une-tempete-liees-a-el-nino-20261223",
+          "titre": "Paraguay : le pays en état de «catastrophe climatique» après des inondations et une tempête liées à El Niño",
+          "extrait": "La mesure, prévue pour une durée de 120 jours, doit permettre de mobiliser les forces armées pour organiser les évacuations, les opérations de secours et l’acheminement de l’aide aux populations touchées."
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods", titre: 'Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites', extrait: 'Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin ...' }
       ]
     }
   ],
@@ -1356,6 +1444,73 @@ window.SCOOP_DAYS['2026-12-23'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « La Finlande a abattu un engin volant dans le centre du pays » ?",
+          "c": [
+            "Le Monde",
+            "Radio-Canada",
+            "The Guardian",
+            "Le Temps"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Monde."
+        },
+        {
+          "t": "vf",
+          "q": "Le Monde a publié ce titre : « Paraguay : 24 morts et 160 000 personnes touchées par les intempéries liées à El Niño »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Paraguay : 24 morts et 160 000 personnes touchées par les intempéries liées à El Niño » ?",
+          "c": [
+            "Le Monde",
+            "20 Minutes",
+            "Radio-Canada",
+            "Ouest-France"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Monde."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Monde : « La Finlande a abattu un engin volant dans le centre du _____ »",
+          "a": [
+            "pays"
+          ],
+          "x": "Titre exact : « La Finlande a abattu un engin volant dans le centre du pays »"
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Monde : « Paraguay : 24 morts et 160 000 personnes touchées par les intempéries liées à El _____ »",
+          "a": [
+            "Niño",
+            "Nino"
+          ],
+          "x": "Titre exact : « Paraguay : 24 morts et 160 000 personnes touchées par les intempéries liées à El Niño »"
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : La Finlande a abattu un engin volant dans le centre du pays\n\nLe Monde : « Au cours des dernières semaines, de multiples incidents se sont produits en mer Baltique non loin du pays nordique, qui se méfie de la menace russe. » RFI : « La Finlande a annoncé mercredi 23 décembre 2026 avoir abattu un engin volant « sans pilote », qui avait pénétré dans son espace aérien en provenance de Russie. L'incident n'a pas fait de victimes. » Information également rapportée par Ouest-France, Euronews.",
+          "model": "**Chapô publié par RFI :** La Finlande a annoncé mercredi 23 décembre 2026 avoir abattu un engin volant « sans pilote », qui avait pénétré dans son espace aérien en provenance de Russie. L'incident n'a pas fait de victimes.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1381,6 +1536,13 @@ window.SCOOP_DAYS['2026-12-23'] = {
         15,
         16,
         17
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        18,
+        19
       ]
     }
   ]
