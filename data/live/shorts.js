@@ -1,5 +1,5 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-22T19:48:56.807Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-23T00:09:45.443Z' }, /*DATA*/{
  "date": "2026-12-22",
  "videos": [
   {
@@ -35,11 +35,67 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-22T19:48:56.807Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "WySsQu3fglY",
+   "id": "PG-NLz7t0AY",
    "source": "franceinfo",
-   "title": "Cyberattaques : la BCE recommande de mettre de l'espèce de côté",
-   "published": "2026-12-22T07:27:03+00:00",
-   "story": 19,
+   "title": "49 ans d'écart, 72 jours de mariage et des millions à la clé",
+   "published": "2026-12-22T22:01:03+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ZmXa25ahI0c",
+   "source": "France Inter",
+   "title": "Adèle Exarchopoulos a intégré un groupe de parole de femmes addictes pour \"Garance\"",
+   "published": "2026-12-22T22:00:29+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "YaaApbmc50E",
+   "source": "TF1 INFO",
+   "title": "Inondations, coulées de boue... Déluge m0rtel en Amérique du Sud",
+   "published": "2026-12-22T21:23:53+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "1JSdBtpovdA",
+   "source": "franceinfo",
+   "title": "Clermont-Ferrand interdit la circulation à vélo",
+   "published": "2026-12-22T21:01:33+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "oeD3OXqM17c",
+   "source": "France Inter",
+   "title": "La dédiabolisation du Rassemblement national en recul ?",
+   "published": "2026-12-22T21:00:08+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ah_6Ws7c9N4",
+   "source": "RFI",
+   "title": "Sénégal : Dakar respire après le prêt du FMI",
+   "published": "2026-12-22T20:30:12+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "YmOijGwgNU0",
+   "source": "TF1 INFO",
+   "title": "Brûlures au GPL : des stations suspendent la distribution",
+   "published": "2026-12-22T20:18:50+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "j0-6Ha9U1Vo",
+   "source": "TF1 INFO",
+   "title": "Cyberattaques : avez-vous une réserve de cash au cas où ?",
+   "published": "2026-12-22T19:51:12+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -195,14 +251,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-22T19:48:56.807Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "Z8BD3CS_ypo",
-   "source": "France 24",
-   "title": "Le FMI valide un prêt de 2 milliards de dollars pour le Sénégal",
-   "published": "2026-12-22T16:59:45+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
    "id": "HHAgIjRPOA4",
    "source": "euronews",
    "title": "Guerre en Ukraine : Kyiv utilise pour la première fois son missile balistique de fabrication...",
@@ -221,7 +269,7 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-22T19:48:56.807Z' }, /*DAT
   {
    "id": "qDBap2V_ILg",
    "source": "AFP",
-   "title": "Le lien entre Timothée Chalamet, le dalaï-lama et la Chine",
+   "title": "Timothée Chalamet, le dalaï-lama et la Chine",
    "published": "2026-12-22T16:50:17+00:00",
    "story": null,
    "curated": false
@@ -271,54 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-22T19:48:56.807Z' }, /*DAT
    "source": "TV5MONDE Info",
    "title": "Ukraine : la Russie accentue les frappes sur Zaporijjia",
    "published": "2026-12-22T15:57:41+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "1kQGJabgAM0",
-   "source": "TF1 INFO",
-   "title": "Il a inventé une boule de Noël qui éteint les départs de feu !",
-   "published": "2026-12-22T15:55:28+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "jY4a0BdHg48",
-   "source": "franceinfo",
-   "title": "Le phénomène des \"flottes fantômes\"",
-   "published": "2026-12-22T15:08:47+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Tj4YLGU9qnk",
-   "source": "Le Parisien",
-   "title": "Une mosaïque du temps d'Alexandre le Grand découverte en Grèce",
-   "published": "2026-12-22T14:45:59+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "mAbGExPJpMs",
-   "source": "Le Monde",
-   "title": "Les Égyptiens rendent un dernier hommage au roi de la pop égyptienne",
-   "published": "2026-12-22T14:07:58+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Kifg1i8WgrA",
-   "source": "franceinfo",
-   "title": "L'émouvant discours d'un juge après la libération d'un Américain",
-   "published": "2026-12-22T14:00:57+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "_bnlasv-lkQ",
-   "source": "TF1 INFO",
-   "title": "Ils nous ont quittés en 2026...",
-   "published": "2026-12-22T14:00:14+00:00",
    "story": null,
    "curated": false
   }
