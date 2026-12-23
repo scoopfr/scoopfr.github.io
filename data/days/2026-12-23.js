@@ -162,6 +162,39 @@ window.SCOOP_DAYS['2026-12-23'] = {
         { name: 'Le Monde', url: 'https://www.lemonde.fr/international/article/2026/12/23/liban-routes-bloquees-et-fumees-a-beyrouth-la-mobilisation-du-hezbollah-s-intensifie_6824856_3210.html', titre: 'Liban : des partisans du Hezbollah bloquent des routes dans Beyrouth, notamment celle menant à l’aéroport', extrait: 'Le Liban s’est engagé à désarmer le mouvement chiite. Le Hezbollah est mobilisé contre la décision du gouvernement de saisir une juridiction pénale spéciale après la saisie d’une demi-tonne d’explosifs lui appartenant.' },
         { name: 'France 24', url: 'https://www.france24.com/fr/moyen-orient/20261223-liban-mobilisation-hezbollah-intensifie-acc%C3%A8s-a%C3%A9roport-beyrouth-nouveau-bloqu%C3%A9', titre: 'Liban : la mobilisation du Hezbollah s\'intensifie, l\'accès à l\'aéroport de Beyrouth à nouveau bloqué', extrait: 'Le bras de fer entre le Hezbollah et le gouvernement libanais autour du désarmement du parti chiite se poursuit. Mercredi, de nouvelles actions ont visé plusieurs axes de Beyrouth, dont la route de l\'aéroport, alors que le chef du mouvement...' }
       ]
+    },
+    {
+      tag: 'Société',
+      title: "Fonction publique : la CGT reste en tête, FO et la CFDT à égalité",
+      sujet: "Élections professionnelles dans la fonction publique",
+      text: "Les résultats officiels des **élections professionnelles** dans la **fonction publique** place la **CGT** en tête, devant **FO** et la **CFDT**, à égalité. La **participation** des **5,3 millions** d'agents atteint **45,8 %**, en légère hausse par rapport à 2022.",
+      why: "Ce scrutin mesure le poids des syndicats auprès des agents de l'État, des collectivités et des hôpitaux, et conditionne leur place dans les négociations.",
+      sources: [
+        { name: 'Le Monde', url: 'https://www.lemonde.fr/economie/article/2026/12/23/elections-dans-la-fonction-publique-la-cgt-reste-en-tete-fo-et-la-cfdt-a-egalite_6824858_3234.html', titre: 'Elections syndicales dans la fonction publique : la CGT reste en tête, FO et la CFDT à égalité', extrait: 'Le taux de participation des 5,3 millions d’agents est de 45,8 %, légèrement en hausse comparé aux chiffres de 2022.' },
+        { name: 'Libération', url: 'https://www.liberation.fr/economie/social/elections-dans-la-fonction-publique-la-cgt-reste-numero-un-fo-et-la-cfdt-a-egalite-20261223_TXNFEFPY2ZAUHFDQV4YKOUCG7A/', titre: 'Elections dans la fonction publique : la CGT reste numéro un, FO et la CFDT à égalité', extrait: 'Selon les résultats officiels des élections professionnelles publiés ce mardi 22 décembre, la centrale cégétiste conserve sa place de premier représentant syndical de la fonction publique.' }
+      ]
+    },
+    {
+      tag: 'Monde',
+      title: "Ebola : le Kenya déclare la fin de sa première épidémie",
+      sujet: "Épidémie d'Ebola",
+      text: "Le **Kenya** a déclaré la **fin** de sa première épidémie d'**Ebola**, après **42 jours** sans nouveau cas. Le pays a compté **neuf cas confirmés** et **deux morts**, tous liés à une première infection : celle d'un Kényan revenu de **RDC**. Les autorités maintiennent une « surveillance renforcée ».",
+      why: "Une épidémie est déclarée terminée après 42 jours sans nouveau cas : le délai correspond à deux fois la période maximale d'incubation du virus.",
+      sources: [
+        { name: 'Le Monde', url: 'https://www.lemonde.fr/international/article/2026/12/23/ebola-le-kenya-declare-la-fin-de-la-premiere-epidemie-du-virus-sur-son-sol_6824870_3210.html', titre: 'Ebola : le Kenya déclare la fin de la première épidémie du virus sur son sol', extrait: 'Au total, neuf cas ont été confirmés dans le pays, après le retour au pays d’un Kényan qui vivait en RDC, et deux d’entre eux sont morts.' },
+        { name: 'BBC News', url: 'https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss', titre: 'Kenya declares itself free of Ebola after 42 days with no new cases', extrait: 'Kenya has had a total of nine cases and two deaths, all linked to the first infection.' }
+      ]
+    },
+    {
+      tag: 'Économie',
+      title: "Stellantis arrête ses usines de Rennes et Sochaux en février",
+      sujet: "Industrie automobile : Stellantis",
+      text: "**Stellantis** va **arrêter** ses sites de **Rennes** et de **Sochaux** en **février 2027**, face à la **chute des ventes**. L'usine **Citroën** de Rennes sera à l'arrêt pendant **un mois**, après des périodes de chômage enchaînées depuis **octobre**. Le constructeur négocie en parallèle avec le chinois **Dongfeng**, qui produirait des voitures à Rennes dès **2028**.",
+      why: "Le recul des commandes frappe l'industrie automobile française et pose la question de l'avenir des sites, dont l'un pourrait accueillir un constructeur chinois.",
+      sources: [
+        { name: 'Le Monde', url: 'https://www.lemonde.fr/economie/article/2026/12/22/a-stellantis-l-usine-citroen-de-rennes-sera-encore-arretee-pendant-un-mois-en-fevrier-2027_6824538_3234.html', titre: 'Chez Stellantis, l’usine Citroën de Rennes sera encore arrêtée pendant un mois en février 2027', extrait: 'Le site breton enchaîne les périodes de chômage depuis le mois d’octobre alors que les commandes reculent.' },
+        { name: 'Le Figaro', url: 'https://www.lefigaro.fr/societes/stellantis-va-fermer-ses-sites-de-rennes-et-sochaux-en-fevrier-face-a-la-chute-de-ses-ventes-20261223', titre: 'Stellantis va fermer ses sites de Rennes et Sochaux en février face à la chute de ses ventes', extrait: 'Le constructeur dit adapter «de manière proactive sa production afin de s’aligner sur la demande des clients».' }
+      ]
     }
   ],
   shorts: [],
@@ -220,7 +253,17 @@ window.SCOOP_DAYS['2026-12-23'] = {
         { t: 'qcm', q: "Que bloquent les partisans du Hezbollah à Beyrouth ?", c: ["Des routes, dont celle de l'aéroport", "Le port", "Le Parlement", "La frontière avec Israël"], a: 0, x: "Le Monde et France 24 évoquent la route de l'aéroport.", qv: ["Quel axe stratégique de Beyrouth est bloqué par le Hezbollah ?", "Quelle forme prend la mobilisation du Hezbollah dans la capitale ?", "Que ferment les manifestants du Hezbollah mercredi ?", "Quelle route de Beyrouth est à nouveau bloquée ?"] },
         { t: 'write', q: "🏷️ Titre", src: "Dépêche :\n\nLe tribunal de San Isidro, en Argentine, a condamné mardi les six professionnels de santé jugés pour la mort de Diego Maradona. Les peines vont de trois à dix ans de prison.\n\nÉcris un **titre** de 70 signes maximum.", max: 70, model: "Mort de Maradona : six soignants condamnés en Argentine", crit: ["70 signes maximum", "Verbe d'action", "Fidèle aux faits", "Lieu ou pays mentionné"] }
       ]
+    },
+    {
+      title: '⚡ Flash de 14 h', icon: '⚡', desc: 'Mise à jour', exercises: [
+        { t: 'qcm', q: "Quel syndicat reste en tête des élections dans la fonction publique ?", c: ['La CGT', 'La CFDT', 'FO', "L'UNSA"], a: 0, x: "Le Monde et Libération : la CGT reste numéro un.", qv: ["Quelle organisation arrive première aux élections professionnelles de la fonction publique ?", "Qui conserve sa place de premier syndicat chez les agents publics ?", "Quel syndicat devance FO et la CFDT ?", "Quelle centrale arrive en tête du scrutin des agents publics ?"] },
+        { t: 'input', q: "Quel est le taux de participation aux élections de la fonction publique (en %) ?", a: ['45,8', '45.8', '45,8 %', '45,8%'], x: "Le Monde : 45,8 % des 5,3 millions d'agents.", qv: ["Quelle part des agents a voté aux élections professionnelles ?", "Quel taux de participation pour le scrutin des 5,3 millions d'agents ?", "Combien de pour cent de participation à ces élections syndicales ?", "Quel pourcentage de votants chez les agents publics ?"] },
+        { t: 'vf', q: "Le Kenya a déclaré la fin de sa première épidémie d'Ebola.", a: true, x: "Le Monde et la BBC le confirment.", vv: [{ q: "Le Kenya a compté neuf cas confirmés d'Ebola.", a: true, x: "Neuf cas et deux morts selon la BBC et Le Monde." }, { q: "La fin de l'épidémie est déclarée après 42 jours sans nouveau cas.", a: true, x: "Précisé par la BBC." }, { q: "L'épidémie kényane a fait plus de dix morts.", a: false, x: "Deux personnes sont mortes." }, { q: "Le premier cas venait de RDC.", a: true, x: "Le Monde : un Kényan qui vivait en RDC." }] },
+        { t: 'qcm', q: "Quels sites Stellantis va-t-il arrêter en février 2027 ?", c: ['Rennes et Sochaux', 'Mulhouse et Poissy', 'Douai et Valenciennes', 'Sochaux et Mulhouse'], a: 0, x: "Le Figaro cite Rennes et Sochaux.", qv: ["Quelles usines Stellantis fermera en février ?", "Quels deux sites français du constructeur sont à l'arrêt en février 2027 ?", "Où Stellantis suspend-il la production en février ?", "Quels sites sont touchés par la baisse des ventes de Stellantis ?"] },
+        { t: 'qcm', q: "Quel constructeur chinois négocie avec Stellantis pour produire à Rennes ?", c: ['Dongfeng', 'BYD', 'Geely', 'Chery'], a: 0, x: "Le Monde : Dongfeng produirait ses voitures à Rennes dès 2028.", qv: ["Quel groupe chinois pourrait produire à Rennes dès 2028 ?", "Avec quel constructeur chinois Stellantis discute-t-il ?", "Quelle marque chinoise est citée pour l'usine de Rennes ?", "Quel partenaire chinois est évoqué pour le site breton ?"] },
+        { t: 'write', q: "🏷️ Titre", src: "Dépêche :\n\nLe Kenya a déclaré mercredi la fin de sa première épidémie d'Ebola, après 42 jours sans nouveau cas. Le pays a compté neuf cas confirmés et deux décès.\n\nÉcris un **titre** de 70 signes maximum.", max: 70, model: "Ebola : le Kenya déclare la fin de sa première épidémie", crit: ["70 signes maximum", "Verbe d'action", "Fidèle aux faits", "Pays mentionné"] }
+      ]
     }
   ],
-  updates: [{ at: '11:00', stories: [9, 10, 11] }]
+  updates: [{ at: '11:00', stories: [9, 10, 11] }, { at: '14:00', stories: [12, 13, 14] }]
 };
