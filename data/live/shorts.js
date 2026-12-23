@@ -1,5 +1,5 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-23T18:55:55.684Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-23T23:39:16.815Z' }, /*DATA*/{
  "date": "2026-12-23",
  "videos": [
   {
@@ -48,6 +48,102 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-23T18:55:55.684Z' }, /*DAT
    "title": "Cuba - États-Unis : la dialogue est-il encore possible ?",
    "published": "2026-12-23T17:15:19+00:00",
    "story": 7,
+   "curated": false
+  },
+  {
+   "id": "HKvqSs5seDE",
+   "source": "franceinfo",
+   "title": "Noël dans la Grotte de la Pierre de Volvic",
+   "published": "2026-12-23T21:01:17+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "AFEnJb2WvWA",
+   "source": "France Inter",
+   "title": "Liban : Jean-Noël Barrot annonce une mission européenne dotée de 100 millions d’euros",
+   "published": "2026-12-23T21:00:26+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "7tjz5x6mkAk",
+   "source": "TF1 INFO",
+   "title": "Élection présidentielle : les dates officielles du scrutin dévoilées",
+   "published": "2026-12-23T20:37:55+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "BPCa8FHhzLU",
+   "source": "TF1 INFO",
+   "title": "Disparition de Luka : sa famille cherche des réponses",
+   "published": "2026-12-23T20:11:34+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "tshMTCkPSrQ",
+   "source": "franceinfo",
+   "title": "Cancer du pancréas : un traitement novateur bloqué en France",
+   "published": "2026-12-23T20:01:12+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "0xnJ8WfXjWM",
+   "source": "France Inter",
+   "title": "Aujourd'hui, les fans déplacent des millions. Est-ce une revanche ? #fans #kpop #swifties",
+   "published": "2026-12-23T19:30:20+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "36sfHFB5UaE",
+   "source": "euronews",
+   "title": "Espagne : le nouveau Parlement s'installe, les négociations avec l'extrême droite se poursuivent",
+   "published": "2026-12-23T19:22:22+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "u1lriJZhf-k",
+   "source": "AFP",
+   "title": "Noël : la plateforme Colissimo en \"effervescence\"",
+   "published": "2026-12-23T19:12:27+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "mLms1Ul8SCo",
+   "source": "France 24",
+   "title": "TCHAD : la protection des enfants reste un défi majeur",
+   "published": "2026-12-23T19:03:35+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "-X6QfqPQf4M",
+   "source": "franceinfo",
+   "title": "Le stade, espace de lutte féministe en Iran",
+   "published": "2026-12-23T19:01:48+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "6J42HfwNf2s",
+   "source": "Le Monde",
+   "title": "Pourquoi Macron aime-t-il tant se déguiser ?",
+   "published": "2026-12-23T19:00:49+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "W6xRnDkxREw",
+   "source": "TV5MONDE Info",
+   "title": "Canada : les immigrés indiens pris pour cible",
+   "published": "2026-12-23T19:00:07+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -103,14 +199,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-23T18:55:55.684Z' }, /*DAT
    "source": "France 24",
    "title": "RD Congo : des centaines de personnes exposées à la radioactivité des mines",
    "published": "2026-12-23T17:39:53+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "0kRfuqzXm1M",
-   "source": "Brut",
-   "title": "580 millions d’euros viennent d'être remportés à la loterie de Noël espagnole.",
-   "published": "2026-12-23T17:32:28+00:00",
    "story": null,
    "curated": false
   },
@@ -231,94 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-23T18:55:55.684Z' }, /*DAT
    "source": "France 24",
    "title": "Sénégal : l'accord du FMI salué par le Président et critiqué par l'Assemblée nationale",
    "published": "2026-12-23T12:57:55+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "er1b5feuhl8",
-   "source": "TF1 INFO",
-   "title": "🎄 Les 4 idées reçues sur les fêtes de fin d'année !",
-   "published": "2026-12-23T12:41:38+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "n37l6JPljEA",
-   "source": "franceinfo",
-   "title": "Rougeole : 73 personnes placées en quarantaine en Suisse",
-   "published": "2026-12-23T12:07:38+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "SdyBd81h7LQ",
-   "source": "TV5MONDE Info",
-   "title": "Trump-Eisenkot : première rencontre bilatérale",
-   "published": "2026-12-23T12:03:40+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "a04fP-FOj_0",
-   "source": "TF1 INFO",
-   "title": "GPL : de plus en plus d'automobilistes brûlés aux mains en faisant le plein",
-   "published": "2026-12-23T12:00:19+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "whLV_HoRYPk",
-   "source": "Brut",
-   "title": "Les plus belles actions du sport amateur de l'année 2026 !",
-   "published": "2026-12-23T11:32:55+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "p3U6cnWBy4Y",
-   "source": "France Inter",
-   "title": "Géraldine Nakache n'a aucun recul à propos de Céline Dion.",
-   "published": "2026-12-23T11:30:23+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "HXWGGlhECVY",
-   "source": "franceinfo",
-   "title": "Budget : \" peut-être aurait-on pu résister au RN sur les retraites\" - Agnès Pannier-Runacher",
-   "published": "2026-12-23T11:17:28+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "HHT4RRpNU2s",
-   "source": "France Inter",
-   "title": "Prendre du poids à Noël : ce que disent vraiment les études",
-   "published": "2026-12-23T11:00:20+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "U5nSMan2_dg",
-   "source": "franceinfo",
-   "title": "David Lisnard : le casting de ses soutiens",
-   "published": "2026-12-23T10:42:43+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "IretXnt14P4",
-   "source": "France Inter",
-   "title": "Plongez dans les coulisses de la création de “CYBERNATION”",
-   "published": "2026-12-23T10:30:32+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "KgP6xcTKXwI",
-   "source": "Le Figaro",
-   "title": "Christophe Guilluy : «Les élites n’ont plus de parole»",
-   "published": "2026-12-23T10:30:10+00:00",
    "story": null,
    "curated": false
   }
