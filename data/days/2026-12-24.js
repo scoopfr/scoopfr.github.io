@@ -146,7 +146,8 @@ window.SCOOP_DAYS['2026-12-24'] = {
           "url": "https://ici.radio-canada.ca/article/info/2309407/etats-unis-chine-tensions-treve-commerce",
           "ajout": "11:00",
           "titre": "Malgré les tensions, Pékin et Washington prolongent leur trêve commerciale"
-        }
+        },
+        {"name": "Euronews", "url": "https://fr.euronews.com/2026/12/24/les-etats-unis-et-la-chine-prolongent-la-treve-commerciale-jusquen-juillet-2027", "ajout": "18:00"}
       ]
     },
     {
@@ -285,7 +286,9 @@ window.SCOOP_DAYS['2026-12-24'] = {
           "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
           "titre": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
           "extrait": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service."
-        }
+        },
+        {"name": "franceinfo", "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/spacex-reconnait-avoir-volontairement-restreint-l-acces-de-l-armee-ukrainienne-a-starlink_8343155.html", "ajout": "18:00"},
+        {"name": "Libération", "url": "https://www.liberation.fr/international/spacex-reconnait-avoir-limite-les-capacites-de-starlink-en-ukraine-et-mis-en-danger-les-civils-face-aux-attaques-russes-20261224_OLYFSYSFYJHC5EGQIWHV7KZC6I/", "ajout": "18:00"}
       ]
     },
     {
@@ -328,7 +331,9 @@ window.SCOOP_DAYS['2026-12-24'] = {
         {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/international/pakistan-un-attentat-suicide-lors-de-funerailles-fait-au-moins-27-morts-et-37-blesses-20261224"
-        }
+        },
+        {"name": "Libération", "url": "https://www.liberation.fr/international/asie-pacifique/au-moins-27-morts-dans-un-attentat-suicide-au-pakistan-20261224_E53EMFBAQVHWPDWK55BC5JWWJE/", "ajout": "18:00"},
+        {"name": "Euronews", "url": "https://fr.euronews.com/2026/12/24/un-kamikaze-fait-au-moins-27-morts-a-des-funerailles-dans-le-nord-ouest-du-pakistan", "ajout": "18:00"}
       ]
     },
     {
@@ -347,6 +352,72 @@ window.SCOOP_DAYS['2026-12-24'] = {
         {
           "name": "Le Temps (Suisse)",
           "url": "https://www.letemps.ch/culture/a-la-veille-de-la-sortie-de-la-serie-harry-potter-six-questions-sur-une-franchise-a-35-milliards-de-dollars"
+        }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Cancer du pancréas : Macron annonce un accès accéléré au Rasonque en France",
+      "sujet": "L'accès à un nouveau médicament contre le cancer du pancréas",
+      "text": "Le président **Emmanuel Macron** a annoncé jeudi 24 décembre un accord avec le laboratoire américain **Revolution Medicines** pour un **accès accéléré** au **Rasonque** (daraxonrasib), nouveau traitement contre le **cancer du pancréas** métastatique. Le laboratoire accepte de déposer une demande d'**accès précoce** auprès des autorités françaises, et le médicament pourrait être disponible en France **dès janvier**. Le traitement, qui a **doublé la durée médiane de survie** des malades lors des essais cliniques, était autorisé dans l'Union européenne depuis la mi-novembre mais pas encore en France. Le 22 décembre, une patiente française avait saisi la **Cour de justice de la République** à ce sujet.",
+      "why": "Illustre le rôle de l'exécutif dans l'accès aux médicaments innovants : un **accès précoce** permet de traiter des patients avant la fin des procédures habituelles.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html",
+          "titre": "Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France",
+          "extrait": "Le traitement à base de daraxonrasib était autorisé depuis la mi-novembre dans l'Union européenne, mais pas encore en France. Le 22 décembre, une patiente française a saisi la Cour de justice de la République à ce sujet."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sante/cancer/emmanuel-macron-annonce-que-le-rasonque-nouveau-traitement-contre-le-cancer-du-pancreas-pourrait-etre-disponible-des-janvier-apres-l-engagement-du-laboratoire-pour-un-acces-accelere_8343161.html",
+          "titre": "Emmanuel Macron annonce que le Rasonque, nouveau traitement contre le cancer du pancréas, pourrait être disponible \"dès janvier\"",
+          "extrait": "Ce médicament est très attendu par les patients atteints d'un cancer du pancréas métastatique, car il a montré des résultats inédits en doublant la durée médiane de survie des malades."
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-apres-la-plainte-de-valerie-paecht-lexecutif-accentue-sa-pression-sur-le-laboratoire-du-rasonque-20261224_ILXMGW2II5A5FK4TSI5NTQ2LMU/",
+          "titre": "Cancer du pancréas : après la plainte de Valérie Paecht, Emmanuel Macron annonce un accord avec le laboratoire du Rasonque",
+          "extrait": "Le président écrit sur X que Revolution Medicines accepte de déposer une demande d'accès précoce à son traitement auprès des autorités françaises. Il pourrait être disponible en France dès janvier."
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://sante.ouest-france.fr/cancer/cancer-du-pancreas-emmanuel-macron-annonce-avoir-obtenu-lengagement-du-laboratoire-developpant-le-rasonque-pour-un-acces-accelere-05b4aa92-ffac-11f1-83ca-55352d6cd7ec",
+          "titre": "Cancer du pancréas : Emmanuel Macron annonce avoir obtenu l'engagement du laboratoire développant le Rasonque pour « un accès accéléré »",
+          "extrait": "Emmanuel Macron annonce ce jeudi 24 décembre avoir obtenu de la part du laboratoire américain qui a développé le Rasonque son engagement pour un accès anticipé à la molécule en France."
+        }
+      ]
+    },
+    {
+      "tag": "Sciences",
+      "title": "ISS : sortie spatiale d'urgence la veille de Noël pour réparer un système de refroidissement",
+      "sujet": "Une panne sur la Station spatiale internationale",
+      "text": "Deux astronautes de la **Station spatiale internationale (ISS)** ont effectué jeudi 24 décembre une **sortie extravéhiculaire urgente** pour tenter de réparer un **système de refroidissement défectueux**. « Tout ce qu'on veut pour Noël, c'est un nouveau module de pompe », a plaisanté l'un de leurs collègues avant la sortie. La **NASA** souligne que les **sept membres d'équipage** à bord sont en sécurité et que « la station continue de fonctionner de manière stable » : la panne, qui touche un système essentiel, ne remet pas en cause leur sécurité.",
+      "why": "Rappelle que l'ISS dépend de systèmes vitaux (refroidissement) qu'il faut parfois réparer en urgence par une **sortie extravéhiculaire**, c'est-à-dire dans le vide spatial.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/sciences/article/2026/12/24/deux-astronautes-sortent-de-l-iss-pour-y-effectuer-des-reparations_6825110_1650684.html",
+          "titre": "ISS : la veille de Noël, deux astronautes sortent en urgence dans l'espace pour effectuer des réparations",
+          "extrait": "« Tout ce qu'on veut pour Noël, c'est un nouveau module de pompe », a plaisanté l'un de leurs collègues avant leur sortie dans le vide spatial, jeudi. La NASA juge que la panne, qui touche un système essentiel, ne remet pas en cause la sécurité."
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/info-en-continu/20261224-sortie-spatiale-urgente-la-veille-de-no%C3%ABl-pour-effectuer-des-r%C3%A9parations-sur-l-iss",
+          "titre": "Sortie spatiale urgente la veille de Noël pour effectuer des réparations sur l'ISS",
+          "extrait": "À bord de la Station spatiale internationale (ISS), deux astronautes sont sortis jeudi dans l'espace pour tenter de réparer en urgence un système de refroidissement défectueux."
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/sciences/tout-ce-qu-on-veut-pour-noel-c-est-un-nouveau-module-de-pompe-une-sortie-spatiale-d-urgence-sur-l-iss-pour-effectuer-des-reparations-20261224",
+          "titre": "« Tout ce qu'on veut pour Noël, c'est un nouveau module de pompe » : une sortie spatiale d'urgence sur l'ISS pour effectuer des réparations",
+          "extrait": "L'agence spatiale américaine a souligné que les sept membres d'équipage vivant à bord de l'ISS étaient en sécurité et que « la station continue de fonctionner de manière stable »."
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/sciences/espace/station-spatiale/des-astronautes-de-liss-effectuent-une-sortie-extravehiculaire-urgente-a-la-veille-de-noel-pour-effectuer-des-reparations-sur-la-station-4b6de66a-ffb7-11f1-83ca-55352d6cd7ec",
+          "titre": "Deux astronautes de l'ISS effectuent une sortie extravéhiculaire urgente à la veille de Noël pour effectuer des réparations sur la Station",
+          "extrait": "Deux astronautes de la Station spatiale internationale (ISS) ont effectué une sortie extravéhiculaire urgente jeudi 24 décembre afin de tenter de réparer en urgence un système de refroidissement défectueux."
         }
       ]
     }
@@ -991,6 +1062,70 @@ window.SCOOP_DAYS['2026-12-24'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel médicament contre le cancer du pancréas Emmanuel Macron a-t-il annoncé pouvoir être accessible plus tôt en France ?",
+          "c": [
+            "Le Rasonque",
+            "Le Doliprane",
+            "Le Keytruda",
+            "Le Glivec"
+          ],
+          "a": 0,
+          "x": "Il s'agit du Rasonque (daraxonrasib), du laboratoire Revolution Medicines."
+        },
+        {
+          "t": "vf",
+          "q": "Le Rasonque pourrait être disponible en France dès janvier.",
+          "a": true,
+          "x": "C'est ce qu'a annoncé Emmanuel Macron après l'engagement du laboratoire."
+        },
+        {
+          "t": "input",
+          "q": "Quel laboratoire américain développe le Rasonque ? (deux mots)",
+          "a": [
+            "Revolution Medicines"
+          ],
+          "x": "Il a accepté de déposer une demande d'accès précoce en France."
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi des astronautes de l'ISS sont-ils sortis dans l'espace le 24 décembre ?",
+          "c": [
+            "Pour réparer un système de refroidissement défectueux",
+            "Pour installer un nouveau module habitable",
+            "Pour accueillir un vaisseau cargo",
+            "Pour un exercice d'évacuation"
+          ],
+          "a": 0,
+          "x": "Un module de pompe du système de refroidissement est en panne."
+        },
+        {
+          "t": "vf",
+          "q": "Selon la NASA, la panne remet en cause la sécurité des sept membres d'équipage.",
+          "a": false,
+          "x": "La NASA affirme que l'équipage est en sécurité et que la station fonctionne de manière stable."
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe président Emmanuel Macron a annoncé jeudi 24 décembre un accord avec le laboratoire américain Revolution Medicines pour un accès accéléré au Rasonque, nouveau traitement contre le cancer du pancréas, qui pourrait être disponible en France dès janvier.\n\nTitre cette dépêche en **12 mots maximum** (80 signes maximum).",
+          "max": 80,
+          "model": "Cancer du pancréas : le Rasonque accessible dès janvier, annonce Macron",
+          "crit": [
+            "12 mots maximum",
+            "L'information principale (accès accéléré au Rasonque) est claire",
+            "Un élément précis (janvier ou Macron) figure dans le titre",
+            "Titre au présent, sans point final"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -999,6 +1134,13 @@ window.SCOOP_DAYS['2026-12-24'] = {
       "stories": [
         9,
         10
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        11,
+        12
       ]
     }
   ]
