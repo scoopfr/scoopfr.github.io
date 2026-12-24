@@ -1,53 +1,261 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-23T23:39:16.815Z' }, /*DATA*/{
- "date": "2026-12-23",
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-24T12:07:25.087Z' }, /*DATA*/{
+ "date": "2026-12-24",
  "videos": [
   {
-   "id": "JkLjZuTge4Y",
-   "source": "RFI",
-   "title": "Clint Eastwood : un héritage en trois films marquants",
-   "published": "2026-12-23T17:30:29+00:00",
-   "story": 0,
-   "curated": false
-  },
-  {
-   "id": "f94nINZnE0w",
-   "source": "franceinfo",
-   "title": "Israël - États-Unis : vers une nouvelle ère ?",
-   "published": "2026-12-23T15:56:08+00:00",
+   "id": "Jra3VX3AmUU",
+   "source": "TF1 INFO",
+   "title": "Au Japon, Noël se fête avec du poulet frit !",
+   "published": "2026-12-24T11:30:22+00:00",
    "story": 1,
    "curated": false
   },
   {
-   "id": "0NtriBlg0-U",
+   "id": "64tRxt6nrGI",
    "source": "France 24",
-   "title": "SpaceX se rapproche des fusées entièrement réutilisables",
-   "published": "2026-12-23T16:40:08+00:00",
+   "title": "Nvidia : la faille américaine face à la Chine",
+   "published": "2026-12-23T07:00:06+00:00",
    "story": 2,
    "curated": false
   },
   {
-   "id": "dolihfqFhPY",
-   "source": "franceinfo",
-   "title": "La Russie frappe l'Ukraine à quelques heures de la trêve",
-   "published": "2026-12-23T14:02:57+00:00",
-   "story": 3,
+   "id": "yy3EB6TV8GU",
+   "source": "France 24",
+   "title": "Liban : Emmanuel Macron s'adresse aux soldats de la Finul et aux Libanais",
+   "published": "2026-12-22T16:43:44+00:00",
+   "story": 5,
    "curated": false
   },
   {
-   "id": "xw7HHQqHfuA",
-   "source": "Le Parisien",
-   "title": "Amine Kessaci lâche les Écologistes et rallie Raphaël Glucksmann",
-   "published": "2026-12-22T18:17:19+00:00",
-   "story": 4,
-   "curated": false
-  },
-  {
-   "id": "9ENiCocMFwM",
-   "source": "RFI",
-   "title": "Cuba - États-Unis : la dialogue est-il encore possible ?",
-   "published": "2026-12-23T17:15:19+00:00",
+   "id": "HHAgIjRPOA4",
+   "source": "euronews",
+   "title": "Guerre en Ukraine : Kyiv utilise pour la première fois son missile balistique de fabrication...",
+   "published": "2026-12-22T16:56:51+00:00",
    "story": 7,
+   "curated": false
+  },
+  {
+   "id": "xoELIGg14fQ",
+   "source": "franceinfo",
+   "title": "25 ouvriers secourus après l'inondation d'une mine en Bolivie",
+   "published": "2026-12-24T12:01:39+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "L0NI2DwGABo",
+   "source": "France Inter",
+   "title": "Changement de dates de la présidentielle : \"Le 1er-Mai aurait pu avoir un impact sur le scrutin\"",
+   "published": "2026-12-24T12:00:20+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "qSKk1iT3lxU",
+   "source": "TV5MONDE Info",
+   "title": "ONU : Catherine Pollard nommée pour l'intérim",
+   "published": "2026-12-24T11:58:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "QHe0iXgUJYM",
+   "source": "euronews",
+   "title": "À Berlin, 2 500 personnes sans domicile fixe fêtent Noël lors d'un grand banquet",
+   "published": "2026-12-24T11:51:49+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "gsm2ZR9ZQRE",
+   "source": "franceinfo",
+   "title": "Présidentielle 2027 : Emmanuel Macron avait-il vraiment le choix ?",
+   "published": "2026-12-24T11:17:30+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "qfs0MFbMaXI",
+   "source": "Le Parisien",
+   "title": "Une voiture s’est conduite toute seule jusqu’à son acheteur",
+   "published": "2026-12-24T11:12:21+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "dN9G6V26vbw",
+   "source": "France Inter",
+   "title": "Où trouver de bonnes bulles à moitié prix pour les fêtes",
+   "published": "2026-12-24T11:00:26+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "0FsZAdMv1Yk",
+   "source": "France Culture",
+   "title": "Vous saturez des repas de Noël ? Voyez plutôt le menu à la table de Louis XIV",
+   "published": "2026-12-24T11:00:23+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "MpSRuRs9Cos",
+   "source": "Libération",
+   "title": "L'année 2026 par les Unes de Libération - Partie 1",
+   "published": "2026-12-24T11:00:10+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "_5TuyUO25q8",
+   "source": "euronews",
+   "title": "Nourrissons jetés par la fenêtre à Pantin : l'une des jumelles décède, sa sœur toujours en...",
+   "published": "2026-12-24T10:58:36+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "5Fw2jgquxdM",
+   "source": "Le Parisien",
+   "title": "Il se retrouve avec des implants mammaires après une chirurgie ratée",
+   "published": "2026-12-24T10:30:41+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "gjTFhd4xvVg",
+   "source": "TF1 INFO",
+   "title": "Et si vous deveniez elfe en Laponie ?",
+   "published": "2026-12-24T10:25:16+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "qNW0uwATOMI",
+   "source": "Le Figaro",
+   "title": "Quand les slogans publicitaires nous invitent à tout exiger",
+   "published": "2026-12-24T10:15:22+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "XnE-Tg7gYOc",
+   "source": "HugoDécrypte",
+   "title": "Cet étudiant français a disparu depuis plus de 10 jours en Allemagne",
+   "published": "2026-12-24T10:07:09+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "6sOZHM38A9M",
+   "source": "franceinfo",
+   "title": "Faux parfums : une usine clandestine découverte en Seine-Saint-Denis",
+   "published": "2026-12-24T10:04:53+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "0mUZJaPpty8",
+   "source": "Libération",
+   "title": "Le kit d’autodéfense féministe pour le réveillon, par Giulia Foïs",
+   "published": "2026-12-24T10:00:27+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "gPvlIBBbEI0",
+   "source": "France Inter",
+   "title": "Chloé Charles : “On n’est pas obligé de se péter le bide à Noël !”",
+   "published": "2026-12-24T09:30:34+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "pAnDnol4fuo",
+   "source": "TV5MONDE Info",
+   "title": "Gabon : une retraite pour les métiers informels ?",
+   "published": "2026-12-24T09:23:55+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "eL5ysb-Xgdc",
+   "source": "Libération",
+   "title": "Les trois piliers de la méthode Mélenchon - Partie 6",
+   "published": "2026-12-24T09:00:19+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "zduBnUvr0Iw",
+   "source": "TF1 INFO",
+   "title": "🎄🎅 Du jardin jusqu’au toit : il transforme sa maison en véritable féerie de Noël !",
+   "published": "2026-12-24T08:08:25+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "KM_pFhn5X3k",
+   "source": "Brut",
+   "title": "Voici quelques épisodes clés pour commencer l'anime du manga One Piece",
+   "published": "2026-12-24T08:00:14+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "RFyWbm8gxL4",
+   "source": "TF1 INFO",
+   "title": "🎅 Il a quitté le pôle Nord : suivez la tournée du Père Noël en temps réel avec nous !",
+   "published": "2026-12-24T07:57:35+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "YhNRLkNTgcw",
+   "source": "franceinfo",
+   "title": "Deux bébés de 3 mois jetés du 3e étage d'un immeuble",
+   "published": "2026-12-24T07:15:06+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "u_9gIB5Fhhk",
+   "source": "TF1 INFO",
+   "title": "Le concert de Jean-Luc Lahaye à Paris interrompu par des Femen",
+   "published": "2026-12-24T07:09:15+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "sHPB3Pn7q38",
+   "source": "Brut",
+   "title": "C'est quoi le pire cadeau de Noël que vous avez reçu ?",
+   "published": "2026-12-24T07:02:07+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "NpObb_EkAKs",
+   "source": "TV5MONDE Info",
+   "title": "Sénégal : des jeux de société africains pour Noël",
+   "published": "2026-12-24T06:00:19+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "cimzmEDSZX0",
+   "source": "France Culture",
+   "title": "Aux origines de la \"bûche\" de Noël",
+   "published": "2026-12-24T06:00:17+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "CvPOAORbboY",
+   "source": "franceinfo",
+   "title": "Des animaux 100 % créoles menacés d’abandon en Guadeloupe",
+   "published": "2026-12-24T05:01:34+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -63,14 +271,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-23T23:39:16.815Z' }, /*DAT
    "source": "France Inter",
    "title": "Liban : Jean-Noël Barrot annonce une mission européenne dotée de 100 millions d’euros",
    "published": "2026-12-23T21:00:26+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "7tjz5x6mkAk",
-   "source": "TF1 INFO",
-   "title": "Élection présidentielle : les dates officielles du scrutin dévoilées",
-   "published": "2026-12-23T20:37:55+00:00",
    "story": null,
    "curated": false
   },
@@ -119,206 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-23T23:39:16.815Z' }, /*DAT
    "source": "France 24",
    "title": "TCHAD : la protection des enfants reste un défi majeur",
    "published": "2026-12-23T19:03:35+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "-X6QfqPQf4M",
-   "source": "franceinfo",
-   "title": "Le stade, espace de lutte féministe en Iran",
-   "published": "2026-12-23T19:01:48+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "6J42HfwNf2s",
-   "source": "Le Monde",
-   "title": "Pourquoi Macron aime-t-il tant se déguiser ?",
-   "published": "2026-12-23T19:00:49+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "W6xRnDkxREw",
-   "source": "TV5MONDE Info",
-   "title": "Canada : les immigrés indiens pris pour cible",
-   "published": "2026-12-23T19:00:07+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "WRXV6lFCAZk",
-   "source": "Le Parisien",
-   "title": "Ces 150 robots trient vos colis de Noël",
-   "published": "2026-12-23T18:36:21+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "NAYz_u24Fy0",
-   "source": "Le Figaro",
-   "title": "Municipales à Paris : où sont passés les électeurs populaires ?",
-   "published": "2026-12-23T18:30:26+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "xhoNENi2Q3w",
-   "source": "France 24",
-   "title": "Malawi : les mines artisanales, nouvel espoir de l'économie",
-   "published": "2026-12-23T18:23:26+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "tx3yE_M32Ps",
-   "source": "franceinfo",
-   "title": "PRÉSIDENTIELLE : que changent les nouvelles dates pour vous ?",
-   "published": "2026-12-23T18:18:45+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "yc-ofu7RcGo",
-   "source": "Le Monde",
-   "title": "Sud Liban : pourquoi le retrait de la Finul inquiète-t-il autant ?",
-   "published": "2026-12-23T18:00:55+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "DqmcQ5eEvgs",
-   "source": "TF1 INFO",
-   "title": "En 50 ans, elle a collectionné près de 700 objets sur le thème de Noël !",
-   "published": "2026-12-23T18:00:21+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "YPL6QGzv6Ao",
-   "source": "France 24",
-   "title": "RD Congo : des centaines de personnes exposées à la radioactivité des mines",
-   "published": "2026-12-23T17:39:53+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "xLarf568AjY",
-   "source": "Le Parisien",
-   "title": "Du caviar chez Burger King : que cache la box à 19,90 € ?",
-   "published": "2026-12-23T17:30:27+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "m6IIsKpmXMw",
-   "source": "TF1 INFO",
-   "title": "Ce village du Cantal a été sacré parmi les meilleurs villages touristiques du monde !",
-   "published": "2026-12-23T17:30:09+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "1CLg5lDeu70",
-   "source": "Le Parisien",
-   "title": "Les dates de l'élection présidentielle avancées aux 11 et 25 avril",
-   "published": "2026-12-23T17:03:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "c33IoHfNzV4",
-   "source": "franceinfo",
-   "title": "Les virements bancaires classiques interrompus pendant les fêtes",
-   "published": "2026-12-23T17:01:44+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "MtouxoOxsqE",
-   "source": "France Inter",
-   "title": "Nagui et Noël : \"je suis passé par tous les états\"",
-   "published": "2026-12-23T17:00:11+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "6YjAGaWXX20",
-   "source": "France 24",
-   "title": "Sénégal : Battling Siki, premier Africain champion du monde de boxe",
-   "published": "2026-12-23T16:59:17+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "9JpStKdZ74Q",
-   "source": "franceinfo",
-   "title": "Une bouteille à la mer et 40 ans d’amitié",
-   "published": "2026-12-23T16:56:20+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ugXQrFiJQ-A",
-   "source": "Le Parisien",
-   "title": "Ukraine : un drone russe abattu s’écrase près de civils",
-   "published": "2026-12-23T15:52:30+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "W3MDpheQq04",
-   "source": "France 24",
-   "title": "Le nord-ouest des États-Unis sous la neige",
-   "published": "2026-12-23T15:33:34+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "OyoLkoM3qX4",
-   "source": "Brut",
-   "title": "Ému, ce juge libère un condamné à tort après 20 ans de prison.",
-   "published": "2026-12-23T15:32:41+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "cumiJAoNVp4",
-   "source": "TF1 INFO",
-   "title": "😲 Plus de 46 000 parfums de contrefaçon saisis dans une usine clandestine en banlieue parisienne !",
-   "published": "2026-12-23T14:45:38+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Ifkqt0JckCo",
-   "source": "Le Figaro",
-   "title": "Côte atlantique : trop cher pour vivre là où l’on est né ?",
-   "published": "2026-12-23T14:30:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ClsfYwSH26w",
-   "source": "euronews",
-   "title": "Crise et manifestations : les commerces sous pression pour les fêtes",
-   "published": "2026-12-23T14:13:12+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "1GYZgH4umug",
-   "source": "Brut",
-   "title": "La scène culte de Tom Cruise dans Mission Impossible 4",
-   "published": "2026-12-23T13:32:43+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "W7ANRpell5w",
-   "source": "France 24",
-   "title": "Sénégal : l'accord du FMI salué par le Président et critiqué par l'Assemblée nationale",
-   "published": "2026-12-23T12:57:55+00:00",
    "story": null,
    "curated": false
   }
