@@ -1,5 +1,5 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-24T19:23:33.826Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-24T23:54:14.500Z' }, /*DATA*/{
  "date": "2026-12-24",
  "videos": [
   {
@@ -35,10 +35,74 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-24T19:23:33.826Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "sZQfwYtF7X8",
+   "id": "tFkq17b3l9Q",
+   "source": "TV5MONDE Info",
+   "title": "Bolivie: des mineurs miraculés avant Noël",
+   "published": "2026-12-24T21:11:46+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "tqTrkUwGuLc",
+   "source": "franceinfo",
+   "title": "Comment Stallone est devenu Rocky ?",
+   "published": "2026-12-24T21:01:27+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Senqjw45LMU",
+   "source": "France Inter",
+   "title": "[Rediffusion] MC Solaar en live sur France inter",
+   "published": "2026-12-24T21:00:22+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "LeQ0x2g0Ggs",
+   "source": "Le Figaro",
+   "title": "Victoire du RN en 2027 : pourquoi Tavoillot redoute des blocages",
+   "published": "2026-12-24T21:00:08+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "68dsOImQhCg",
    "source": "TF1 INFO",
-   "title": "🎄 Réveillon de Noël : ils seront au travail",
-   "published": "2026-12-24T19:19:43+00:00",
+   "title": "💶 Virements bancaires suspendus : prenez vos précautions !",
+   "published": "2026-12-24T20:30:25+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "OtF8hYq8xuo",
+   "source": "France Inter",
+   "title": "Le réveillon de Noël, ses préparatifs… et sa balade digestive !",
+   "published": "2026-12-24T20:00:24+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "YULbdtIjU8c",
+   "source": "TF1 INFO",
+   "title": "Bébés déf*nestrés : hommage à Pantin",
+   "published": "2026-12-24T19:49:37+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "GLMdK1RHEWA",
+   "source": "Le Figaro",
+   "title": "Guerre civile en France : la réponse de Pierre-Henri Tavoillot",
+   "published": "2026-12-24T19:30:35+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ZlwnOYBaH5o",
+   "source": "euronews",
+   "title": "Syrie : une explosion meurtrière frappe un quartier de Damas",
+   "published": "2026-12-24T19:25:13+00:00",
    "story": null,
    "curated": false
   },
@@ -255,70 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-24T19:23:33.826Z' }, /*DAT
    "source": "France 24",
    "title": "JOJ Dakar 2026 : des employés du COJOJ manifestent pour réclamer leurs salaires",
    "published": "2026-12-24T14:28:20+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Tz_j4B9qh98",
-   "source": "euronews",
-   "title": "L'ONU nomme Catherine Pollard secrétaire générale par intérim pour deux mois",
-   "published": "2026-12-24T14:14:55+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Ux6iR9gi21M",
-   "source": "TF1 INFO",
-   "title": "Certains virements bancaires seront impossibles pendant 3 jours",
-   "published": "2026-12-24T14:00:23+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "GyhFS-lVT8A",
-   "source": "franceinfo",
-   "title": "Un homme défenestre les deux bébés de son ex-compagne, l'un d'eux meu*t",
-   "published": "2026-12-24T12:51:53+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "woKkNfnuuSg",
-   "source": "TF1 INFO",
-   "title": "🚨 Rappel de produit : ne mangez pas ces rôtis pour votre réveillon !",
-   "published": "2026-12-24T12:44:54+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "pFfqky1l3uc",
-   "source": "Le Figaro",
-   "title": "Pourquoi la frustration est-elle de plus en plus mal vécue ?",
-   "published": "2026-12-24T12:30:11+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "GZ5PP_pXmcM",
-   "source": "France 24",
-   "title": "Sommet de l'AES : la tentative de rapprochement de pays européens critiquée",
-   "published": "2026-12-24T12:10:33+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "xoELIGg14fQ",
-   "source": "franceinfo",
-   "title": "25 ouvriers secourus après l'inondation d'une mine en Bolivie",
-   "published": "2026-12-24T12:01:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "41r1yTie6hg",
-   "source": "TF1 INFO",
-   "title": "4h de stationnement à Paris vous coûteront jusqu'à 225 euros !",
-   "published": "2026-12-24T12:00:47+00:00",
    "story": null,
    "curated": false
   }
