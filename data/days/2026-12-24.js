@@ -385,7 +385,9 @@ window.SCOOP_DAYS['2026-12-24'] = {
           "url": "https://sante.ouest-france.fr/cancer/cancer-du-pancreas-emmanuel-macron-annonce-avoir-obtenu-lengagement-du-laboratoire-developpant-le-rasonque-pour-un-acces-accelere-05b4aa92-ffac-11f1-83ca-55352d6cd7ec",
           "titre": "Cancer du pancréas : Emmanuel Macron annonce avoir obtenu l'engagement du laboratoire développant le Rasonque pour « un accès accéléré »",
           "extrait": "Emmanuel Macron annonce ce jeudi 24 décembre avoir obtenu de la part du laboratoire américain qui a développé le Rasonque son engagement pour un accès anticipé à la molécule en France."
-        }
+        },
+        {"name": "France 24", "url": "https://www.france24.com/fr/france/20261224-cancer-du-pancr%C3%A9as-le-labo-revolution-medicines-s-engage-%C3%A0-un-acc%C3%A8s-acc%C3%A9l%C3%A9r%C3%A9-%C3%A0-son-m%C3%A9dicament-rasonque", "ajout": "21:00"},
+        {"name": "Euronews", "url": "https://fr.euronews.com/2026/12/24/cancer-du-pancreas-emmanuel-macron-intervient-dans-la-bataille-pour-lacces-a-un-traitement", "ajout": "21:00"}
       ]
     },
     {
@@ -419,6 +421,46 @@ window.SCOOP_DAYS['2026-12-24'] = {
           "titre": "Deux astronautes de l'ISS effectuent une sortie extravéhiculaire urgente à la veille de Noël pour effectuer des réparations sur la Station",
           "extrait": "Deux astronautes de la Station spatiale internationale (ISS) ont effectué une sortie extravéhiculaire urgente jeudi 24 décembre afin de tenter de réparer en urgence un système de refroidissement défectueux."
         }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Cuba : Trump décidera « dans les prochaines semaines » d'une éventuelle intervention militaire",
+      "sujet": "Les menaces américaines contre La Havane",
+      "text": "Le président américain **Donald Trump** a affirmé jeudi 24 décembre qu'il déciderait « dans les **prochaines semaines** » d'une éventuelle **intervention militaire** des États-Unis contre **Cuba**. Il avait déclaré vendredi qu'« quelque chose de très spectaculaire et de positif » se produirait à Cuba au cours des deux prochaines années. Depuis la **capture du président vénézuélien Nicolas Maduro**, début 2026, Washington accentue la pression sur La Havane, et des exercices militaires américains ont lieu près de l'île. Selon l'AFP, ces propos semblent écarter une intervention avant la fin de l'année.",
+      "why": "Montre comment la pression américaine sur les gouvernements de la région s'est accentuée depuis la capture de **Maduro**, et pose la question de la légalité d'une **intervention militaire** décidée sans mandat international.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html", titre: 'Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire des Etats-Unis contre Cuba', extrait: 'Interrogé vendredi sur la possibilité de renverser les dirigeants de La Havane, le président américain avait déclaré que « quelque chose de très spectaculaire et de positif » se produirait à Cuba au cours des deux prochaines années, ou peut...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/cuba/donald-trump-affirme-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-contre-cuba_8343401.html#xtor=RSS-3-[lestitres]", titre: 'Donald Trump affirme qu\'il décidera dans les "prochaines semaines" d\'une éventuelle intervention militaire contre Cuba', extrait: 'Depuis la capture du président vénézuélien Nicolas Maduro, début 2026, Washington n\'a cessé d\'accentuer la pression sur La Havane.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/donald-trump-assure-qu-il-decidera-dans-les-prochaines-semaines-d-une-intervention-militaire-contre-cuba-20261224"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/monde/etats-unis/donald-trump-dit-quil-decidera-dans-les-prochaines-semaines-dune-eventuelle-intervention-militaire-contre-cuba-04e31058-ffd0-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire contre Cuba', extrait: 'Ce 24 décembre, Donald Trump a affirmé qu’il déciderait « au cours des prochaines semaines » d’une éventuelle intervention militaire des États-Unis contre Cuba.' }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "BHV : le grand magasin parisien fermera définitivement le 27 décembre au soir",
+      "sujet": "La fermeture du BHV",
+      "text": "La direction du **BHV**, grand magasin emblématique de Paris, a annoncé jeudi 24 décembre qu'il fermera **définitivement ses portes le 27 décembre au soir**. Le BHV du centre commercial **Parly 2**, dans les Yvelines, est lui aussi concerné. L'annonce intervient alors que le magasin s'apprête à être placé en **liquidation judiciaire**, faute d'**offre de reprise** en mesure de remplir toutes les conditions nécessaires à sa survie.",
+      "why": "Illustre le sort d'une enseigne en difficulté : sans **offre de reprise** valable, le tribunal prononce une **liquidation judiciaire** et l'activité s'arrête.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/commerce/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir_8343392.html#xtor=RSS-3-[lestitres]", titre: 'Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir', extrait: 'Le BHV du centre commercial Parly 2, dans les Yvelines, est lui aussi concerné par cette annonce.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/societes/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-20261224", titre: 'Le BHV fermera définitivement ses portes le 27 décembre au soir', extrait: 'L’annonce intervient alors que le BHV s’apprête à être placé en liquidation judiciaire, faute d’offre de reprise en mesure de remplir toutes les conditions nécessaires à sa survie.' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/economie/commerce/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-annonce-sa-direction-98f8214a-ffce-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Le BHV fermera définitivement ses portes le 27 décembre au soir, annonce sa direction', extrait: 'La direction du BHV annonce ce jeudi 24 septembre que le magasin parisien et celui des Yvelines fermeront définitivement leurs portes le 27 décembre au soir.' }
       ]
     }
   ],
@@ -1126,6 +1168,79 @@ window.SCOOP_DAYS['2026-12-24'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quand Donald Trump dit-il qu'il décidera d'une éventuelle intervention militaire contre Cuba ?",
+          "c": [
+            "Dans les prochaines semaines",
+            "Avant la fin de l'année",
+            "Dans dix ans",
+            "Jamais"
+          ],
+          "a": 0,
+          "x": "Il a parlé de « prochaines semaines » le 24 décembre."
+        },
+        {
+          "t": "vf",
+          "q": "Depuis la capture de Nicolas Maduro, début 2026, Washington accentue la pression sur Cuba.",
+          "a": true,
+          "x": "C'est ce que rappellent franceinfo et d'autres rédactions."
+        },
+        {
+          "t": "input",
+          "q": "Quelle île Donald Trump pourrait-il viser par une intervention militaire ? (un mot)",
+          "a": [
+            "Cuba"
+          ],
+          "x": "Il a évoqué une éventuelle intervention contre Cuba."
+        },
+        {
+          "t": "qcm",
+          "q": "Quand le BHV fermera-t-il définitivement ses portes ?",
+          "c": [
+            "Le 27 décembre au soir",
+            "Le 24 décembre à minuit",
+            "Le 31 décembre",
+            "Le 2 janvier"
+          ],
+          "a": 0,
+          "x": "La direction a annoncé la fermeture le 27 décembre au soir."
+        },
+        {
+          "t": "vf",
+          "q": "Le BHV de Parly 2, dans les Yvelines, est épargné par la fermeture.",
+          "a": false,
+          "x": "Le magasin de Parly 2 est lui aussi concerné."
+        },
+        {
+          "t": "input",
+          "q": "Quelle procédure le BHV s'apprête-t-il à connaître, faute d'offre de reprise ? (deux mots)",
+          "a": [
+            "liquidation judiciaire",
+            "Liquidation judiciaire"
+          ],
+          "x": "Aucune offre de reprise ne remplissait toutes les conditions."
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLa direction du BHV, grand magasin emblématique de Paris, a annoncé jeudi 24 décembre qu'il fermera définitivement ses portes le 27 décembre au soir, ainsi que le magasin de Parly 2, dans les Yvelines. Le BHV s'apprête à être placé en liquidation judiciaire, faute d'offre de reprise en mesure de remplir toutes les conditions nécessaires à sa survie.",
+          "max": 80,
+          "model": "Le BHV fermera définitivement le 27 décembre au soir",
+          "crit": [
+            "12 mots maximum",
+            "L'information principale (fermeture du BHV) est claire",
+            "Une date précise figure dans le titre",
+            "Titre au présent ou au futur, sans point final"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1141,6 +1256,13 @@ window.SCOOP_DAYS['2026-12-24'] = {
       "stories": [
         11,
         12
+      ]
+    },
+    {
+      "at": "21:00",
+      "stories": [
+        13,
+        14
       ]
     }
   ]
