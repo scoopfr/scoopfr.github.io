@@ -75,6 +75,10 @@ window.SCOOP_DAYS['2026-12-24'] = {
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss", titre: 'Two-day Christmas ceasefire between Ukraine and Russia appears to hold', extrait: 'Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.' }
+        ,{
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-volodymyr-zelensky-appelle-a-prolonger-la-treve-de-noel-et-a-ne-pas-reprendre-les-combats_6823647_3210.html", ajout: '11:00', titre: 'EN DIRECT, guerre en Ukraine : Moscou accuse Kiev d\'avoir violé la trêve de Noël'
+        }
       ]
     },
     {
@@ -96,6 +100,10 @@ window.SCOOP_DAYS['2026-12-24'] = {
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss", titre: 'US and China agree to extend trade truce by six months', extrait: 'The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.' }
+        ,{
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2309407/etats-unis-chine-tensions-treve-commerce", ajout: '11:00', titre: 'Malgré les tensions, Pékin et Washington prolongent leur trêve commerciale'
+        }
       ]
     },
     {
