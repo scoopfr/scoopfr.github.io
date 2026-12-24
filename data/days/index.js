@@ -1,6 +1,6 @@
 /* Scoop — index des éditions (le plus récent en premier). Mis à jour automatiquement. */
 window.SCOOP_DAYS_INDEX = [
-  {"date": "2026-12-24", "title": "Présidentielle avancée aux 11 et 25 avril, trêve de Noël, trêve douanière", "lessons": 3},
+  {"date": "2026-12-24", "title": "Présidentielle avancée aux 11 et 25 avril, trêve de Noël, trêve douanière", "lessons": 4},
   {"date": "2026-12-23", "title": "Eastwood est mort, Eisenkot reçu par Trump, Starship rattrapé, trêve en Ukraine", "lessons": 7},
   {"date": "2026-12-22", "title": "Eisenkot chez Trump, Pollard à l'ONU, loi sur les puces, Macron au Liban", "lessons": 7},
   {"date": "2026-12-21", "title": "Pont de Crimée visé, Macron au Liban, 200 000 pour le Hezbollah, Lisnard–Mélenchon", "lessons": 7},

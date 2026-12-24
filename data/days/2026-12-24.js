@@ -41,16 +41,28 @@ window.SCOOP_DAYS['2026-12-24'] = {
       "sources": [
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261223-france-l-%C3%A9lection-pr%C3%A9sidentielle-avanc%C3%A9e-aux-11-et-25-avril", titre: 'France: les deux tours de l\'élection présidentielle avancés aux 11 et 25 avril 2027', extrait: 'L\'élection présidentielle française est avancée d’une semaine. C\'est l\'Élysée qui l\'a annoncé ce 23 décembre 2026. Les deux tours auront lieu les 11 et 25 avril 2027. Objectif : éviter un second tour au lendemain d’un 1er-Mai traditionnelle...' },
+          "url": "https://www.rfi.fr/fr/france/20261223-france-l-%C3%A9lection-pr%C3%A9sidentielle-avanc%C3%A9e-aux-11-et-25-avril",
+          "titre": "France: les deux tours de l'élection présidentielle avancés aux 11 et 25 avril 2027",
+          "extrait": "L'élection présidentielle française est avancée d’une semaine. C'est l'Élysée qui l'a annoncé ce 23 décembre 2026. Les deux tours auront lieu les 11 et 25 avril 2027. Objectif : éviter un second tour au lendemain d’un 1er-Mai traditionnelle..."
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/fil-dactualites/231226/le-premier-tour-de-la-presidentielle-avance-au-11-avril-le-second-tour-au-25-avril-annonce-l-el-0", titre: 'Le premier tour de la présidentielle avancé au 11 avril, le second tour au 25 avril, annonce l’Élysée', extrait: 'Initialement fixé au 2 mai, le second tour aurait obligé à suspendre la campagne la veille, en plein 1er-Mai. Face à la contestation de la quasi-totalité des candidats, à l’exception de LFI et du PCF, l’exécutif a cédé.' },
+          "url": "https://www.mediapart.fr/journal/fil-dactualites/231226/le-premier-tour-de-la-presidentielle-avance-au-11-avril-le-second-tour-au-25-avril-annonce-l-el-0",
+          "titre": "Le premier tour de la présidentielle avancé au 11 avril, le second tour au 25 avril, annonce l’Élysée",
+          "extrait": "Initialement fixé au 2 mai, le second tour aurait obligé à suspendre la campagne la veille, en plein 1er-Mai. Face à la contestation de la quasi-totalité des candidats, à l’exception de LFI et du PCF, l’exécutif a cédé."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/elections/mieux-vaut-tard-que-jamais-il-y-a-un-defaut-d-anticipation-les-reactions-politiques-au-changement-des-dates-de-l-election-presidentielle_8341727.html#xtor=RSS-3-[lestitres]", titre: '"Mieux vaut tard que jamais", il y a un "défaut d’anticipation"… Les réactions politiques au changement des dates de l\'élection présidentielle', extrait: 'L\'Elysée a annoncé mercredi l\'avancée du scrutin présidentiel d\'une semaine, notamment face au contexte politique délicat posé par un second tour tenu au lendemain des défilés du 1er mai.' },
+          "url": "https://www.franceinfo.fr/elections/mieux-vaut-tard-que-jamais-il-y-a-un-defaut-d-anticipation-les-reactions-politiques-au-changement-des-dates-de-l-election-presidentielle_8341727.html#xtor=RSS-3-[lestitres]",
+          "titre": "\"Mieux vaut tard que jamais\", il y a un \"défaut d’anticipation\"… Les réactions politiques au changement des dates de l'élection présidentielle",
+          "extrait": "L'Elysée a annoncé mercredi l'avancée du scrutin présidentiel d'une semaine, notamment face au contexte politique délicat posé par un second tour tenu au lendemain des défilés du 1er mai."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/politique/4271907-20261223-presidentielle-2027-vacances-tout-faut-savoir-voter-procuration-nouvelles-dates?at_medium=display&at_campaign=149", titre: 'Présidentielle 2027 : Vous serez en vacances ? Tout ce qu’il faut savoir pour voter par procuration aux nouvelles dates', extrait: 'Les deux tours de la présidentielle 2027 tomberont pendant les vacances scolaires de printemps. Dates limites, démarches en ligne et choix du mandataire… Voici comment voter par procuration les 11 et 25 avril' }
+          "url": "https://www.20minutes.fr/politique/4271907-20261223-presidentielle-2027-vacances-tout-faut-savoir-voter-procuration-nouvelles-dates?at_medium=display&at_campaign=149",
+          "titre": "Présidentielle 2027 : Vous serez en vacances ? Tout ce qu’il faut savoir pour voter par procuration aux nouvelles dates",
+          "extrait": "Les deux tours de la présidentielle 2027 tomberont pendant les vacances scolaires de printemps. Dates limites, démarches en ligne et choix du mandataire… Voici comment voter par procuration les 11 et 25 avril"
+        }
       ]
     },
     {
@@ -62,22 +74,39 @@ window.SCOOP_DAYS['2026-12-24'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky", titre: 'Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé', extrait: 'La Russie et l\'Ukraine ont entamé mercredi soir le premier de trois cessez-le-feu de 48 heures prévus pendant les fêtes de fin d\'année, après des frappes russes qui ont fait au moins douze morts et privé 330 000 foyers d\'électricité à Kiev....' },
+          "url": "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky",
+          "titre": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé",
+          "extrait": "La Russie et l'Ukraine ont entamé mercredi soir le premier de trois cessez-le-feu de 48 heures prévus pendant les fêtes de fin d'année, après des frappes russes qui ont fait au moins douze morts et privé 330 000 foyers d'électricité à Kiev...."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html#xtor=RSS-3-[lestitres]", titre: 'La trêve de Noël entre la Russie et l\'Ukraine a débuté après une ultime journée de bombardement', extrait: 'Les observateurs internationaux européens restent prudents sur la capacité de la Russie à respecter le cessez-le-feu qui doit durer deux jours.' },
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html#xtor=RSS-3-[lestitres]",
+          "titre": "La trêve de Noël entre la Russie et l'Ukraine a débuté après une ultime journée de bombardement",
+          "extrait": "Les observateurs internationaux européens restent prudents sur la capacité de la Russie à respecter le cessez-le-feu qui doit durer deux jours."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261223-en-direct-bombardements-massifs-en-ukraine-plus-de-330000-foyers-sans-%C3%A9lectricit%C3%A9-apr%C3%A8s-les-frappes-sur-kiev", titre: 'Ukraine: à Kiev, des bombardements meurtriers avant l\'entrée en vigueur de la trêve', extrait: 'La Russie a bombardé intensément l\'Ukraine ce mercredi 23 décembre 2026, faisant au moins 14 morts, provoquant notamment un incendie au siège du Comité international de la Croix-Rouge et entraînant des coupures d\'électricité pour des centai...' },
+          "url": "https://www.rfi.fr/fr/europe/20261223-en-direct-bombardements-massifs-en-ukraine-plus-de-330000-foyers-sans-%C3%A9lectricit%C3%A9-apr%C3%A8s-les-frappes-sur-kiev",
+          "titre": "Ukraine: à Kiev, des bombardements meurtriers avant l'entrée en vigueur de la trêve",
+          "extrait": "La Russie a bombardé intensément l'Ukraine ce mercredi 23 décembre 2026, faisant au moins 14 morts, provoquant notamment un incendie au siège du Comité international de la Croix-Rouge et entraînant des coupures d'électricité pour des centai..."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/24/ukraine-une-fragile-treve-de-noel-entre-en-vigueur-apres-de-meurtrieres-frappes-russes", titre: 'Ukraine : une fragile trêve de Noël entre en vigueur après de meurtrières frappes russes', extrait: 'Les attaques russes ont également touché le siège de la Croix-Rouge à Kyiv, suscitant une vive indignation internationale à quelques heures de l’entrée en vigueur d’une fragile trêve de Noël.' },
+          "url": "https://fr.euronews.com/2026/12/24/ukraine-une-fragile-treve-de-noel-entre-en-vigueur-apres-de-meurtrieres-frappes-russes",
+          "titre": "Ukraine : une fragile trêve de Noël entre en vigueur après de meurtrières frappes russes",
+          "extrait": "Les attaques russes ont également touché le siège de la Croix-Rouge à Kyiv, suscitant une vive indignation internationale à quelques heures de l’entrée en vigueur d’une fragile trêve de Noël."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss", titre: 'Two-day Christmas ceasefire between Ukraine and Russia appears to hold', extrait: 'Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.' }
-        ,{
+          "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+          "titre": "Two-day Christmas ceasefire between Ukraine and Russia appears to hold",
+          "extrait": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war."
+        },
+        {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-volodymyr-zelensky-appelle-a-prolonger-la-treve-de-noel-et-a-ne-pas-reprendre-les-combats_6823647_3210.html", ajout: '11:00', titre: 'EN DIRECT, guerre en Ukraine : Moscou accuse Kiev d\'avoir violé la trêve de Noël'
+          "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-volodymyr-zelensky-appelle-a-prolonger-la-treve-de-noel-et-a-ne-pas-reprendre-les-combats_6823647_3210.html",
+          "ajout": "11:00",
+          "titre": "EN DIRECT, guerre en Ukraine : Moscou accuse Kiev d'avoir violé la trêve de Noël"
         }
       ]
     },
@@ -90,19 +119,33 @@ window.SCOOP_DAYS['2026-12-24'] = {
       "sources": [
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261223-droits-de-douane-les-%C3%A9tats-unis-et-la-chine-prolongent-leur-tr%C3%AAve-commerciale-jusqu-en-juillet-2027", titre: 'Droits de douane: les États-Unis et la Chine prolongent leur trêve commerciale jusqu\'en juillet 2027', extrait: 'Les États-Unis et la Chine vont prolonger jusqu\'au 10 juillet 2027 la trêve concernant les droits de douane qu\'ils s\'appliquent réciproquement, a annoncé mercredi 23 décembre le secrétaire américain au Trésor Scott Bessent, peu avant la con...' },
+          "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261223-droits-de-douane-les-%C3%A9tats-unis-et-la-chine-prolongent-leur-tr%C3%AAve-commerciale-jusqu-en-juillet-2027",
+          "titre": "Droits de douane: les États-Unis et la Chine prolongent leur trêve commerciale jusqu'en juillet 2027",
+          "extrait": "Les États-Unis et la Chine vont prolonger jusqu'au 10 juillet 2027 la trêve concernant les droits de douane qu'ils s'appliquent réciproquement, a annoncé mercredi 23 décembre le secrétaire américain au Trésor Scott Bessent, peu avant la con..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet", titre: 'Droits de douane : la Chine et les États-Unis prolongent leur trêve commerciale jusqu\'au 10 juillet', extrait: 'Afin d\'"éviter des interruptions évitables" à l\'économie, les États-Unis et la Chine vont prolonger jusqu\'au 10 juillet la trêve sur les droits de douane qu\'ils s\'appliquent réciproquement, a annoncé mercredi le secrétaire américain au Trés...' },
+          "url": "https://www.france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet",
+          "titre": "Droits de douane : la Chine et les États-Unis prolongent leur trêve commerciale jusqu'au 10 juillet",
+          "extrait": "Afin d'\"éviter des interruptions évitables\" à l'économie, les États-Unis et la Chine vont prolonger jusqu'au 10 juillet la trêve sur les droits de douane qu'ils s'appliquent réciproquement, a annoncé mercredi le secrétaire américain au Trés..."
+        },
         {
           "name": "Le Temps",
-          "url": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html", titre: 'Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu’en juillet', extrait: 'Cette décision vise à « éviter des interruptions évitables à l’économie, alors que nous cherchons à rebâtir nos industries critiques », a affirmé le secrétaire au Trésor américain, Scott Bessent.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/23/les-etats-unis-et-la-chine-prolongent-la-treve-sur-les-droits-de-douane-jusqu-en-juillet_6824925_3210.html",
+          "titre": "Les Etats-Unis et la Chine prolongent la trêve sur les droits de douane jusqu’en juillet",
+          "extrait": "Cette décision vise à « éviter des interruptions évitables à l’économie, alors que nous cherchons à rebâtir nos industries critiques », a affirmé le secrétaire au Trésor américain, Scott Bessent."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss", titre: 'US and China agree to extend trade truce by six months', extrait: 'The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.' }
-        ,{
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "titre": "US and China agree to extend trade truce by six months",
+          "extrait": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+        },
+        {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2309407/etats-unis-chine-tensions-treve-commerce", ajout: '11:00', titre: 'Malgré les tensions, Pékin et Washington prolongent leur trêve commerciale'
+          "url": "https://ici.radio-canada.ca/article/info/2309407/etats-unis-chine-tensions-treve-commerce",
+          "ajout": "11:00",
+          "titre": "Malgré les tensions, Pékin et Washington prolongent leur trêve commerciale"
         }
       ]
     },
@@ -115,13 +158,22 @@ window.SCOOP_DAYS['2026-12-24'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/23/au-perou-au-moins-54-morts-et-60-disparus-selon-le-dernier-bilan-de-la-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824909_3211.html", titre: 'Au Pérou, au moins 54 morts et 60 disparus, selon le dernier bilan de la nouvelle coulée de boue, provoquée par des pluies liées à El Niño', extrait: 'Les opérations de recherche, de sauvetage et d’évacuation se prolongent mercredi à San Gaban, dans le sud-est du pays, particulièrement touché par les pluies torrentielles.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/23/au-perou-au-moins-54-morts-et-60-disparus-selon-le-dernier-bilan-de-la-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824909_3211.html",
+          "titre": "Au Pérou, au moins 54 morts et 60 disparus, selon le dernier bilan de la nouvelle coulée de boue, provoquée par des pluies liées à El Niño",
+          "extrait": "Les opérations de recherche, de sauvetage et d’évacuation se prolongent mercredi à San Gaban, dans le sud-est du pays, particulièrement touché par les pluies torrentielles."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/amerique/el-nino-au-perou-54-morts-dans-une-nouvelle-coulee-de-boue-dans-les-andes-20261223_DDQ3MABEV5D4PBO3CCRQKBNBLM/", titre: 'El Niño au Pérou : 54 morts dans une nouvelle coulée de boue dans les Andes', extrait: 'Le dernier bilan de ce mercredi 23 décembre fait également état de 60 disparus. La semaine dernière, une coulée de boue dans une autre province andine a fait au moins 19 morts.' },
+          "url": "https://www.liberation.fr/international/amerique/el-nino-au-perou-54-morts-dans-une-nouvelle-coulee-de-boue-dans-les-andes-20261223_DDQ3MABEV5D4PBO3CCRQKBNBLM/",
+          "titre": "El Niño au Pérou : 54 morts dans une nouvelle coulée de boue dans les Andes",
+          "extrait": "Le dernier bilan de ce mercredi 23 décembre fait également état de 60 disparus. La semaine dernière, une coulée de boue dans une autre province andine a fait au moins 19 morts."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/planete/rechauffement-climatique/4271922-20261224-el-nino-perou-bolivie-paraguay-equateur-catastrophes-climatiques-enchainent-faisant-dizaines-morts?at_medium=display&at_campaign=149", titre: 'El Niño : Pérou, Bolivie, Paraguay, Equateur… les catastrophes climatiques s’enchaînent, faisant des dizaines de morts', extrait: 'Les pluies torrentielles liées à El Niño ont fait plus de 120 morts au Pérou, en Bolivie, en Équateur et au Paraguay. Des dizaines de personnes sont encore portées disparues' }
+          "url": "https://www.20minutes.fr/planete/rechauffement-climatique/4271922-20261224-el-nino-perou-bolivie-paraguay-equateur-catastrophes-climatiques-enchainent-faisant-dizaines-morts?at_medium=display&at_campaign=149",
+          "titre": "El Niño : Pérou, Bolivie, Paraguay, Equateur… les catastrophes climatiques s’enchaînent, faisant des dizaines de morts",
+          "extrait": "Les pluies torrentielles liées à El Niño ont fait plus de 120 morts au Pérou, en Bolivie, en Équateur et au Paraguay. Des dizaines de personnes sont encore portées disparues"
+        }
       ]
     },
     {
@@ -133,17 +185,26 @@ window.SCOOP_DAYS['2026-12-24'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-un-juge-donne-un-repit-aux-refugies-somaliens-en-suspendant-leur-expulsion-voulue-par-l-administration-trump_6824965_3210.html", titre: 'Aux Etats-Unis, un juge donne un répit aux réfugiés somaliens en suspendant leur expulsion voulue par l’administration Trump', extrait: 'Quelque 4 400 personnes n’ayant pas obtenu le statut de résident permanent devaient quitter le pays d’ici à la mi-février sous peine d’expulsion. Ils ont à présent jusqu’au 8 janvier pour présenter leurs arguments et « prévenir tout préjudi...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-un-juge-donne-un-repit-aux-refugies-somaliens-en-suspendant-leur-expulsion-voulue-par-l-administration-trump_6824965_3210.html",
+          "titre": "Aux Etats-Unis, un juge donne un répit aux réfugiés somaliens en suspendant leur expulsion voulue par l’administration Trump",
+          "extrait": "Quelque 4 400 personnes n’ayant pas obtenu le statut de résident permanent devaient quitter le pays d’ici à la mi-février sous peine d’expulsion. Ils ont à présent jusqu’au 8 janvier pour présenter leurs arguments et « prévenir tout préjudi..."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/un-juge-americain-suspend-le-plan-d-expulsion-de-refugies-somaliens-de-l-administration-trump"
         },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump", titre: 'Trump administration blocked from deporting Somali immigrants admitted as refugees', extrait: 'Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​a...' },
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+          "titre": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+          "extrait": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​a..."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss", titre: 'US judge halts Trump administration’s bid to expel Somali refugees', extrait: 'Campaigners welcome stay order, describing the administration\'s bid to expel Somali refugees as a \'baseless attack\'.' }
+          "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+          "titre": "US judge halts Trump administration’s bid to expel Somali refugees",
+          "extrait": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'."
+        }
       ]
     },
     {
@@ -155,16 +216,28 @@ window.SCOOP_DAYS['2026-12-24'] = {
       "sources": [
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261223-liban-la-mobilisation-du-hezbollah-s-intensifie-de-nombreuses-routes-bloqu%C3%A9es-%C3%A0-beyrouth", titre: 'Liban: la mobilisation du Hezbollah s\'intensifie, de nombreuses routes bloquées à Beyrouth', extrait: 'À la veille de Noël, les partisans du Hezbollah ont bloqué mercredi 23 décembre une vingtaine d\'axes à Beyrouth et dans sa banlieue, y compris la route de l\'aéroport, dans la mobilisation la plus importante depuis le début de leur contestat...' },
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261223-liban-la-mobilisation-du-hezbollah-s-intensifie-de-nombreuses-routes-bloqu%C3%A9es-%C3%A0-beyrouth",
+          "titre": "Liban: la mobilisation du Hezbollah s'intensifie, de nombreuses routes bloquées à Beyrouth",
+          "extrait": "À la veille de Noël, les partisans du Hezbollah ont bloqué mercredi 23 décembre une vingtaine d'axes à Beyrouth et dans sa banlieue, y compris la route de l'aéroport, dans la mobilisation la plus importante depuis le début de leur contestat..."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2309298/liban-mobilisation-hezbollah-routes-beyrouth", titre: 'Liban : la mobilisation du Hezbollah s’intensifie, des routes bloquées à Beyrouth', extrait: 'Les partisans ont intensifié leur mobilisation contre le gouvernement qui veut désarmer le groupe pro-iranien.' },
+          "url": "https://ici.radio-canada.ca/article/info/2309298/liban-mobilisation-hezbollah-routes-beyrouth",
+          "titre": "Liban : la mobilisation du Hezbollah s’intensifie, des routes bloquées à Beyrouth",
+          "extrait": "Les partisans ont intensifié leur mobilisation contre le gouvernement qui veut désarmer le groupe pro-iranien."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss", titre: 'Hezbollah supporters disrupt Beirut airport access as protests intensify', extrait: 'Protesters in Beirut block roads, disrupting access to the city\'s airport, as demonstrations against the disarmament of Hezbollah intensify.' },
+          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+          "titre": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+          "extrait": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html", titre: 'Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff', extrait: 'The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.' }
+          "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+          "titre": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+          "extrait": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict."
+        }
       ]
     },
     {
@@ -176,10 +249,16 @@ window.SCOOP_DAYS['2026-12-24'] = {
       "sources": [
         {
           "name": "Le Monde Médias",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/22/victime-d-une-cyberattaque-la-commission-de-la-carte-de-presse-reconnait-une-fuite-de-donnees-et-appelle-les-journalistes-a-la-vigilance_6824562_4408996.html", titre: 'Victime d’une cyberattaque, la Commission de la carte de presse reconnaît une fuite de données et appelle les journalistes à la vigilance', extrait: 'La Commission de la carte d’identité des journalistes professionnels a confirmé, mardi, avoir subi une intrusion. Le parquet de Paris a ouvert une enquête pour « atteintes à un système de traitement automatisé de données ».' },
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/22/victime-d-une-cyberattaque-la-commission-de-la-carte-de-presse-reconnait-une-fuite-de-donnees-et-appelle-les-journalistes-a-la-vigilance_6824562_4408996.html",
+          "titre": "Victime d’une cyberattaque, la Commission de la carte de presse reconnaît une fuite de données et appelle les journalistes à la vigilance",
+          "extrait": "La Commission de la carte d’identité des journalistes professionnels a confirmé, mardi, avoir subi une intrusion. Le parquet de Paris a ouvert une enquête pour « atteintes à un système de traitement automatisé de données »."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/societe/un-suspect-interpelle-pour-la-cyberattaque-visant-la-commission-de-la-carte-de-presse-20261223_XIQPAQCUYZF7FJRRF64VDT3VJE/", titre: 'Un suspect interpellé pour la cyberattaque visant la Commission de la carte de presse', extrait: 'Le hacker présumé, âgé de 19 ans, a été interpellé à Tours mardi, dès le lendemain de l’attaque, a annoncé le parquet de Paris ce mercredi 23 décembre. Les données personnelles de 157 000 journalistes avaient été dérobées.' }
+          "url": "https://www.liberation.fr/societe/un-suspect-interpelle-pour-la-cyberattaque-visant-la-commission-de-la-carte-de-presse-20261223_XIQPAQCUYZF7FJRRF64VDT3VJE/",
+          "titre": "Un suspect interpellé pour la cyberattaque visant la Commission de la carte de presse",
+          "extrait": "Le hacker présumé, âgé de 19 ans, a été interpellé à Tours mardi, dès le lendemain de l’attaque, a annoncé le parquet de Paris ce mercredi 23 décembre. Les données personnelles de 157 000 journalistes avaient été dérobées."
+        }
       ]
     },
     {
@@ -191,13 +270,22 @@ window.SCOOP_DAYS['2026-12-24'] = {
       "sources": [
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-spacex-reconnait-avoir-limite-certaines-connexions-militaires-20261223", titre: 'Guerre en Ukraine : SpaceX reconnaît avoir limité certaines connexions militaires', extrait: 'Après les plaintes de Kiev concernant des coupures de connexion, l’entreprise américaine assure avoir rétabli certaines capacités pour les lignes militaires, tout en maintenant des limitations dans les zones contrôlées par la Russie.' },
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-spacex-reconnait-avoir-limite-certaines-connexions-militaires-20261223",
+          "titre": "Guerre en Ukraine : SpaceX reconnaît avoir limité certaines connexions militaires",
+          "extrait": "Après les plaintes de Kiev concernant des coupures de connexion, l’entreprise américaine assure avoir rétabli certaines capacités pour les lignes militaires, tout en maintenant des limitations dans les zones contrôlées par la Russie."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss", titre: 'Musk\'s SpaceX says it restricted Starlink in Ukraine over drone use', extrait: 'In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.' },
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "titre": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+          "extrait": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss", titre: 'SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’', extrait: 'Elon Musk\'s company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.' }
+          "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+          "titre": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+          "extrait": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service."
+        }
       ]
     },
     {
@@ -209,10 +297,57 @@ window.SCOOP_DAYS['2026-12-24'] = {
       "sources": [
         {
           "name": "Le Monde Culture",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/23/le-palais-de-tokyo-va-fermer-pour-travaux-pendant-deux-ans-a-partir-de-l-ete-2027_6824903_3246.html", titre: 'Le Palais de Tokyo va fermer pour travaux pendant deux ans, à partir de l’été 2027', extrait: 'Confronté aux dernières canicules à Paris, le musée d’art contemporain va faire l’objet d’une rénovation, alors que sa toiture, ses menuiseries et ses fenêtres datent en « grande partie de 1937 », soit l’année de sa construction.' },
+          "url": "https://www.lemonde.fr/culture/article/2026/12/23/le-palais-de-tokyo-va-fermer-pour-travaux-pendant-deux-ans-a-partir-de-l-ete-2027_6824903_3246.html",
+          "titre": "Le Palais de Tokyo va fermer pour travaux pendant deux ans, à partir de l’été 2027",
+          "extrait": "Confronté aux dernières canicules à Paris, le musée d’art contemporain va faire l’objet d’une rénovation, alors que sa toiture, ses menuiseries et ses fenêtres datent en « grande partie de 1937 », soit l’année de sa construction."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/culture/il-a-subi-les-consequences-de-la-canicule-le-palais-de-tokyo-va-fermer-deux-ans-pour-travaux-a-partir-de-lete-2027-20261223_JR3P2TTKRFAHPIU7NXCNBN3P5Q/", titre: '«Il a subi les conséquences de la canicule» : le Palais de Tokyo va fermer deux ans pour travaux à partir de l’été 2027', extrait: 'Dans une interview au «Parisien» ce mercredi 23 décembre, le président du lieu Guillaume Désanges détaille les travaux prévus pour adapter le bâtiment parisien notamment au changement climatique. Sa réouverture au public est prévue début 20...' }
+          "url": "https://www.liberation.fr/culture/il-a-subi-les-consequences-de-la-canicule-le-palais-de-tokyo-va-fermer-deux-ans-pour-travaux-a-partir-de-lete-2027-20261223_JR3P2TTKRFAHPIU7NXCNBN3P5Q/",
+          "titre": "«Il a subi les conséquences de la canicule» : le Palais de Tokyo va fermer deux ans pour travaux à partir de l’été 2027",
+          "extrait": "Dans une interview au «Parisien» ce mercredi 23 décembre, le président du lieu Guillaume Désanges détaille les travaux prévus pour adapter le bâtiment parisien notamment au changement climatique. Sa réouverture au public est prévue début 20..."
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Pakistan : un attentat-suicide lors de funérailles fait au moins 27 morts",
+      "sujet": "La violence de l'insurrection armée dans le nord-ouest du Pakistan",
+      "text": "Un **attentat-suicide** a fait au moins **27 morts** et **37 blessés** jeudi 24 décembre pendant des funérailles dans la province de **Khyber Pakhtunkhwa**, dans le nord-ouest du **Pakistan**, près de la frontière afghane. Le bilan a été annoncé à l'AFP par un porte-parole du gouvernement provincial. Cette région est en proie à une insurrection armée : elle avait été placée en **état d'urgence** le mois dernier, mais le gouvernement local n'arrive pas à endiguer une violence qui s'accroît, selon *Le Monde*.",
+      "why": "Montre comment une insurrection armée continue de frapper les civils malgré un état d'urgence.",
+      "sources": [
+        {
+          "name": "Le Monde International",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/au-pakistan-un-attentat-suicide-fait-au-moins-27-morts-dans-le-nord-est_6825082_3210.html", titre: 'Au Pakistan, un attentat-suicide fait au moins 27 morts dans le Nord-Est', extrait: 'La province du Khyber Pakhtunkhwa a été placée en état d’urgence le mois dernier, le gouvernement local n’arrivant pas à endiguer une insurrection dont la violence s’accroît.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261224-attentat-suicide-dans-le-nord-ouest-du-pakistan-au-moins-27-morts", titre: 'Attentat-suicide dans le nord-ouest du Pakistan : au moins 27 morts', extrait: 'Un attentat-suicide jeudi pendant des funérailles dans la province de Khyber Pakhtunkhwa, dans le nord-ouest du Pakistan, a fait au moins 27 morts et 37 blessés, a annoncé à l\'AFP un porte-parole du gouvernement provincial.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261224-pakistan-un-attentat-suicide-dans-le-nord-ouest-fait-plus-d-une-vingtaine-de-morts", titre: 'Pakistan: un attentat-suicide dans le Nord-Ouest fait plus d\'une vingtaine de morts', extrait: 'Un attentat-suicide jeudi 24 décembre pendant des funérailles dans la province de Khyber Pakhtunkhwa, dans le nord-ouest du Pakistan, a fait au moins 27 morts et 37 blessés, a annoncé à l\'AFP un porte-parole du gouvernement provincial.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/pakistan-un-attentat-suicide-lors-de-funerailles-fait-au-moins-27-morts-et-37-blesses-20261224"
+        }
+      ]
+    },
+    {
+      "tag": "Culture",
+      "title": "Série « Harry Potter » : des polémiques avant même la sortie du 25 décembre",
+      "sujet": "Une série événement et les polémiques qui l'entourent",
+      "text": "La série **« Harry Potter »** de **HBO** sera disponible sur HBO Max **vendredi 25 décembre dès 9 heures**. Avant même sa sortie, elle est boycottée par des fans à cause des positions de l'autrice, **J. K. Rowling**, contre les femmes trans, tandis que le choix d'un **acteur noir** pour jouer **Severus Rogue** ulcère une partie des fans, selon *Le Monde*. *Le Temps* rappelle que l'univers du sorcier est une franchise à **35 milliards de dollars**.",
+      "why": "Illustre comment une grosse production culturelle devient un sujet de débat public avant même d'être diffusée.",
+      "sources": [
+        {
+          "name": "Le Monde Culture",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/24/serie-harry-potter-avant-meme-sa-sortie-des-polemiques-en-pagaille_6825033_4408996.html", titre: 'Série « Harry Potter » : avant même sa sortie, des polémiques en pagaille', extrait: 'Le programme de HBO est boycotté par des fans de la saga à cause des positions de l’autrice, J. K. Rowling, contre les femmes trans, tandis que le choix d’un acteur noir pour interpréter le personnage de Severus Rogue ulcère une partie des ...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://tvmag.lefigaro.fr/programme-tv/series/harry-potter-dans-les-secrets-de-la-nouvelle-formule-magique-de-la-serie-pharaonique-de-hbo-max-20261224", titre: 'Harry Potter : dans les secrets de la nouvelle formule magique de la série pharaonique de HBO Max', extrait: 'DÉCRYPTAGE - En transposant en série les aventures du petit sorcier de J.K. Rowling, HBO Max a tout repris de zéro et façonné un imaginaire fertile que les fans pourront découvrir vendredi 25 décembre dès 9 heures.' },
+        {
+          "name": "Le Temps (Suisse)",
+          "url": "https://www.letemps.ch/culture/a-la-veille-de-la-sortie-de-la-serie-harry-potter-six-questions-sur-une-franchise-a-35-milliards-de-dollars"
+        }
       ]
     }
   ],
@@ -779,6 +914,91 @@ window.SCOOP_DAYS['2026-12-24'] = {
             "Aucun fait inventé"
           ]
         }
+      ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Combien de morts au moins a fait l'attentat-suicide du jeudi 24 décembre dans le nord-ouest du Pakistan ?",
+          "c": [
+            "Au moins 27",
+            "Au moins 7",
+            "Au moins 270",
+            "Au moins 17"
+          ],
+          "a": 0,
+          "x": "Le bilan est de 27 morts et 37 blessés."
+        },
+        {
+          "t": "qcm",
+          "q": "Dans quelles circonstances l'attentat-suicide a-t-il eu lieu ?",
+          "c": [
+            "Pendant des funérailles",
+            "Pendant un marché",
+            "Pendant un match",
+            "Pendant une manifestation"
+          ],
+          "a": 0,
+          "x": "Il a visé des funérailles dans la province de Khyber Pakhtunkhwa."
+        },
+        {
+          "t": "vf",
+          "q": "La province de Khyber Pakhtunkhwa avait été placée en état d'urgence le mois dernier.",
+          "a": true,
+          "x": "D'après Le Monde, le gouvernement local n'arrive pas à endiguer l'insurrection."
+        },
+        {
+          "t": "input",
+          "q": "Dans quelle province du Pakistan l'attentat a-t-il eu lieu ?",
+          "a": [
+            "Khyber Pakhtunkhwa"
+          ],
+          "x": "Province du nord-ouest, près de la frontière afghane."
+        },
+        {
+          "t": "qcm",
+          "q": "À quelle date la série « Harry Potter » de HBO est-elle disponible sur HBO Max ?",
+          "c": [
+            "Vendredi 25 décembre dès 9 heures",
+            "Jeudi 24 décembre à minuit",
+            "Samedi 26 décembre",
+            "Dimanche 27 décembre"
+          ],
+          "a": 0,
+          "x": "La sortie a lieu le 25 décembre dès 9 heures."
+        },
+        {
+          "t": "vf",
+          "q": "Selon Le Temps, la franchise « Harry Potter » représente 35 milliards de dollars.",
+          "a": true,
+          "x": "Le Temps parle d'une franchise à 35 milliards de dollars."
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nUn attentat-suicide a fait au moins 27 morts et 37 blessés jeudi 24 décembre pendant des funérailles dans la province de Khyber Pakhtunkhwa, dans le nord-ouest du Pakistan, a annoncé à l'AFP un porte-parole du gouvernement provincial.\n\nTitre cette dépêche en **12 mots maximum** (80 signes maximum).",
+          "max": 80,
+          "model": "Pakistan : un attentat-suicide pendant des funérailles fait 27 morts",
+          "crit": [
+            "12 mots maximum",
+            "L'information principale (l'attentat) est claire",
+            "Un chiffre ou un lieu précis figure dans le titre",
+            "Titre au présent, sans point final"
+          ]
+        }
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "at": "14:00",
+      "stories": [
+        9,
+        10
       ]
     }
   ]
