@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2026-12-23T09:10:00+01:00",
-  "from": "2026-12-23",
-  "to": "2026-12-30",
+  "updated": "2026-12-24T09:05:00+01:00",
+  "from": "2026-12-24",
+  "to": "2026-12-31",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -122,24 +122,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "bdx-2026-12-23-croisiere-pere-noel",
-        "date": "2026-12-23",
-        "heure": "16:00",
-        "titre": "Croisière du Père Noël sur la Garonne (Bato, 1,90 €)",
-        "lieu": "Pontons Jean-Jaurès et Yves-Parlier (16 h - 19 h)",
-        "type": "culture",
-        "sources": [
-          {
-            "name": "Quoi faire à Bordeaux (vacances de Noël 2026)",
-            "url": "https://quoifaireabordeaux.com/que-faire-a-bordeaux-vacances-de-noel-2026/"
-          },
-          {
-            "name": "Ville de Bordeaux (festivités de fin d'année)",
-            "url": "https://www.bordeaux.fr/le-mag/les-festivites-de-fin-dannee-a-bordeaux"
-          }
-        ]
-      },
-      {
         "id": "bdx-2026-12-27-quatre-saisons",
         "date": "2026-12-27",
         "heure": "15:30",
@@ -193,12 +175,24 @@ window.SCOOP_AGENDA = {
       {
         "id": "par-2026-12-19-rer-b-antony-orsay",
         "date": "2026-12-19",
-        "fin": "2026-12-29",
-        "titre": "RER B interrompu entre Antony et Orsay-Ville après un incendie à Massy-Palaiseau",
-        "lieu": "RER B, entre Antony et Orsay-Ville (bus de remplacement)",
+        "fin": "2026-12-31",
+        "titre": "RER B interrompu entre Antony et Le Guichet (Orsay) après un incendie à Massy-Palaiseau",
+        "lieu": "RER B, entre Antony et Le Guichet (bus de remplacement avec changement à Massy-Palaiseau)",
         "type": "autre",
-        "note": "Incendie le 19 décembre dans un local technique de Massy-Palaiseau ; le 22 décembre au matin, trafic toujours « interrompu entre Antony et Orsay-Ville et très perturbé sur le reste de la ligne » (un train sur deux entre Gare du Nord et Antony, trois sur quatre vers Mitry-Claye / CDG), bus de remplacement La Croix-de-Berny - Massy-Palaiseau et Massy-Palaiseau - Orsay-Ville. Aucune date de reprise annoncée (la date de fin indiquée ici n'est que celle de la fenêtre de l'agenda). Par ailleurs, en semaine dès 22 h 45, le RER B est coupé entre Châtelet-Les Halles et Aéroport CDG 2 / Mitry-Claye jusqu'au 31 décembre.",
+        "note": "Incendie le 19 décembre dans un local technique de la gare de Massy-Palaiseau. Selon la RATP (mise à jour du 23 décembre, 23 h), le trafic entre Antony et Le Guichet « ne reprendra pas cette semaine » et la remise en état complète prendra « plusieurs semaines » ; aucune date de reprise annoncée (la date de fin indiquée ici n'est que celle de la fenêtre de l'agenda). Bus de remplacement entre La Croix-de-Berny et Le Guichet, avec changement à Massy-Palaiseau ; Orlyval sans supplément depuis Antony pour les passes Navigo annuels ou mensuels (hors Liberté +), durée non précisée. Le 23 décembre : deux trains sur trois au centre de la ligne, trois sur quatre au nord, un toutes les 20 minutes entre Le Guichet et Saint-Rémy-lès-Chevreuse. Par ailleurs, en semaine dès 22 h 45, le RER B est coupé entre Châtelet-Les Halles et Aéroport CDG 2 / Mitry-Claye jusqu'au 31 décembre.",
         "sources": [
+          {
+            "name": "RATP (incident RER B, mis à jour le 23 décembre)",
+            "url": "https://www.bonjour-ratp.fr/en/actualites/articles/incident-rerb-dec2026/"
+          },
+          {
+            "name": "Stéphane Larue (21 décembre, mis à jour le 23)",
+            "url": "https://stephanelarue.com/rer-b-la-coupure-entre-antony-et-orsay-va-encore-durer-plusieurs-jours/"
+          },
+          {
+            "name": "Stéphane Larue (22 décembre)",
+            "url": "https://stephanelarue.com/rer-b-coupe-a-massy-vers-roissy-des-bus-remplacent-aussi-les-trains-le-soir/"
+          },
           {
             "name": "Sortir à Paris (info trafic du 22 décembre)",
             "url": "https://www.sortiraparis.com/actualites/a-paris/articles/229644-transports-paris-metro-rer-trains"
@@ -304,6 +298,25 @@ window.SCOOP_AGENDA = {
             "url": "https://www.sortiraparis.com/en/news/in-paris/guides/360009-what-to-do-in-paris-on-wednesday-december-30-2026-outings-and-events-of-the-day"
           }
         ]
+      },
+      {
+        "id": "par-2026-12-31-champs-elysees",
+        "date": "2026-12-31",
+        "heure": "23:50",
+        "titre": "Nouvel An sur les Champs-Élysées : vidéo-mapping sur l'Arc de Triomphe et feu d'artifice « Paris infini »",
+        "lieu": "Avenue des Champs-Élysées et place de l'Étoile (8e), accès dès 19 h, gratuit",
+        "type": "culture",
+        "note": "Premier réveillon du maire Emmanuel Grégoire. Vers 23 h 50, spectacle en cinq actes projeté sur l'Arc de Triomphe (voix de Marina Viotti), puis compte à rebours et feu d'artifice. Avenue fermée à la circulation ; certaines stations de métro fermées (liste non vérifiée ici). Diffusion en direct sur France 2.",
+        "sources": [
+          {
+            "name": "Time Out Paris (10 décembre)",
+            "url": "https://www.timeout.fr/paris/actualites/dix-minutes-de-feu-dartifice-et-un-arc-de-triomphe-metamorphose-voila-ce-qui-vous-attend-sur-les-champs-elysees-le-31-decembre-121026"
+          },
+          {
+            "name": "Sortir à Paris (mis à jour le 21 décembre)",
+            "url": "https://www.sortiraparis.com/en/news/christmas-and-holidays/articles/68304-new-year-s-eve-2027-on-the-champs-elysees-fireworks-and-projection-mapping-at-the-arc-de-triomphe"
+          }
+        ]
       }
     ],
     "Lille": [
@@ -337,7 +350,7 @@ window.SCOOP_AGENDA = {
         "titre": "« The Jury Experience » : un procès fictif où le public juge un braquage",
         "lieu": "Le 1894, Lille",
         "type": "culture",
-        "note": "Horaires non précisés dans la source (billetterie en ligne, dès 25 €).",
+        "note": "Horaires non précisés dans la source. Info-Lux (relu le 24 décembre) annonce « The Jury Experience : L'IA meurtrière », du 17 octobre au 10 janvier, dès 20,40 € : intitulé, dates et prix à vérifier.",
         "sources": [
           {
             "name": "Info-Lux (que faire à Lille cet hiver)",
@@ -446,11 +459,19 @@ window.SCOOP_AGENDA = {
         "id": "lyo-2026-12-14-preavis-tcl",
         "date": "2026-12-14",
         "fin": "2026-12-31",
-        "titre": "Préavis de grève CGT sur le réseau TCL (métros, funiculaires) jusqu'au 31 décembre",
+        "titre": "Grève perlée CGT sur le réseau TCL (métros, funiculaires) : coupures quotidiennes par créneaux",
         "lieu": "Réseau TCL (métro exploité par RATP Dev Lyon)",
         "type": "greve",
-        "note": "« Le préavis court jusqu'au jeudi 31 décembre : d'autres journées perturbées restent possibles pendant les fêtes. » Aucune nouvelle journée de grève précise trouvée pour la semaine du 22 décembre : vérifier sur tcl.fr, où les journées perturbées sont annoncées la veille. La CGT TCL Mode lourd réclame 200 euros brut de plus par mois.",
+        "note": "Depuis le 14 décembre, « grève perlée reconductible » avec interruptions quotidiennes sur les métros et funiculaires. Mercredi 23 : métro B arrêté 12 h 30 - 14 h, 18 h 45 - 19 h et 20 h 30 - 22 h ; métros A et D et funiculaires interrompus en soirée jusqu'à 22 h. Préavis CGT jusqu'au 31 décembre selon Stéphane Larue ; selon DéplacementsPros (21 décembre), « un préavis couvrant le mois de janvier a d'ores et déjà été déposé ». Créneaux des jours suivants annoncés la veille sur tcl.fr. Métro C fermé pour panne technique (bus relais Cuire - Hôtel de Ville), sans lien avec la grève. Revendication : 200 euros brut de plus par mois.",
         "sources": [
+          {
+            "name": "Stéphane Larue (mis à jour le 22 décembre)",
+            "url": "https://stephanelarue.com/greve-tcl-mercredi-23-le-metro-b-coupe-trois-fois-a-et-d-le-soir/"
+          },
+          {
+            "name": "DéplacementsPros (21 décembre)",
+            "url": "https://www.deplacementspros.com/transport/greve-tcl-a-lyon-le-metro-perturbe-jusqu-a-fin-janvier"
+          },
           {
             "name": "Stéphane Larue (14 décembre)",
             "url": "https://stephanelarue.com/greve-tcl-a-lyon-mardi-metros-coupes-jusqua-22h-preavis-cgt-jusquau-31-decembre/"
@@ -626,21 +647,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "mrs-2026-12-23-noel-solidaire",
-        "date": "2026-12-23",
-        "heure": "19:00",
-        "titre": "« Noël solidaire : cette année, ne passez pas Noël seul ! »",
-        "lieu": "Salle des Associations (adresse à confirmer)",
-        "type": "solidarite",
-        "note": "L'agenda Oazis affiche deux annonces du même titre pour le 23 : l'une à 19 h, l'autre sans horaire avec « Boulevard de la République » et « Place des États-Généraux » : lieu et horaire à confirmer.",
-        "sources": [
-          {
-            "name": "Oazis (agenda engagé Marseille)",
-            "url": "https://oazis.app/sorties/marseille/engage"
-          }
-        ]
-      },
-      {
         "id": "mrs-2026-12-30-hockey-spartiates-nice",
         "date": "2026-12-30",
         "titre": "Hockey sur glace : Spartiates de Marseille - Nice",
@@ -651,6 +657,21 @@ window.SCOOP_AGENDA = {
           {
             "name": "Office de tourisme de Marseille (vacances de Noël)",
             "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/idees-de-sorties-pour-les-vacances-de-noel-a-marseille/"
+          }
+        ]
+      },
+      {
+        "id": "mrs-2026-12-31-perichole",
+        "date": "2026-12-31",
+        "heure": "20:00",
+        "titre": "« La Périchole » (Offenbach) pour le réveillon",
+        "lieu": "Opéra de Marseille, 2 rue Molière (1er)",
+        "type": "culture",
+        "note": "Prix non indiqué dans la source.",
+        "sources": [
+          {
+            "name": "Marseille Tourisme (où fêter le Nouvel An, mis à jour le 22 décembre)",
+            "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/ou-feter-le-jour-de-lan/"
           }
         ]
       }
@@ -696,50 +717,6 @@ window.SCOOP_AGENDA = {
         "lieu": "Place du Capitole (10 h 30 - 21 h, 22 h les vendredis et samedis)",
         "type": "culture",
         "note": "Les 24 et 27 décembre 10 h 30 - 19 h, le 25 décembre 14 h - 21 h. 5 € (3 € moins de 6 ans, 2 € demandeurs d'emploi).",
-        "sources": [
-          {
-            "name": "Toulouse Métropole (animations de Noël)",
-            "url": "https://metropole.toulouse.fr/actualites/les-animations-de-noel-toulouse"
-          }
-        ]
-      },
-      {
-        "id": "tls-2026-allees-enchantees",
-        "date": "2026-11-28",
-        "fin": "2026-12-23",
-        "titre": "Les Allées enchantées, marché artisanal et solidaire",
-        "lieu": "Allées Jules-Guesde (dimanche-jeudi 11 h - 19 h 30, vendredi-samedi 11 h - 21 h)",
-        "type": "solidarite",
-        "sources": [
-          {
-            "name": "Toulouse Évous",
-            "url": "https://toulouse.evous.fr/fetes-et-festivals/le-grand-marche-de-noel/"
-          }
-        ]
-      },
-      {
-        "id": "tls-2026-12-22-pere-noel-quartiers",
-        "date": "2026-12-22",
-        "fin": "2026-12-23",
-        "heure": "10:00",
-        "titre": "Le Père Noël dans les quartiers (Mairie de Toulouse)",
-        "lieu": "Mardi 22 : Côte Pavée (10 h - 12 h, de l'avenue Jean-Rieux à la rue Sirole), Pont-des-Demoiselles (14 h 30 - 16 h 30, rue de la Gaieté) ; mercredi 23 : Arnaud-Bernard (16 h - 18 h 30, place Arnaud-Bernard)",
-        "type": "culture",
-        "sources": [
-          {
-            "name": "Toulouse Métropole (animations de Noël)",
-            "url": "https://metropole.toulouse.fr/actualites/les-animations-de-noel-toulouse"
-          }
-        ],
-        "note": "Le 23, la « Féerie des Pradettes » (14 h - 18 h) se tient devant le Centre culturel Bordeblanche et la salle des Pradettes ; la rencontre avec le Père Noël aux Pradettes avait lieu le 19 décembre."
-      },
-      {
-        "id": "tls-2026-12-23-noel-solidaire-pradettes",
-        "date": "2026-12-23",
-        "heure": "18:00",
-        "titre": "« Noël solidaire » avec l'association « Juste à côté de toi »",
-        "lieu": "Rue Ferdinand-de-Lesseps, quartier des Pradettes (18 h - minuit)",
-        "type": "solidarite",
         "sources": [
           {
             "name": "Toulouse Métropole (animations de Noël)",
@@ -807,6 +784,30 @@ window.SCOOP_AGENDA = {
           {
             "name": "Actu Alt Plus (Boxing Day du Top 14)",
             "url": "https://www.actu-alt-plus.com/le-cri-joyeux/boxing-day-2026-top-14-programme-horaires-chaine/48687/"
+          }
+        ]
+      },
+      {
+        "id": "tls-2026-12-31-concert-nouvel-an",
+        "date": "2026-12-31",
+        "fin": "2027-01-02",
+        "heure": "20:00",
+        "titre": "Concerts du Nouvel An à la Halle aux Grains",
+        "lieu": "Halle aux Grains, 1 place Dupuy",
+        "type": "culture",
+        "note": "31 décembre 20 h - 22 h, 1er janvier 18 h - 20 h, 2 janvier 20 h - 22 h. Tarif adulte de 5 à 68 €.",
+        "sources": [
+          {
+            "name": "Toulouse Tourisme",
+            "url": "https://www.toulouse-tourisme.com/agenda/concerts-du-nouvel-an/"
+          },
+          {
+            "name": "Unidivers",
+            "url": "https://unidivers.fr/event/concerts-du-nouvel-an-toulouse-haute-garonne-2026-12-31/"
+          },
+          {
+            "name": "Stéphane Larue (réveillon à Toulouse, 18 décembre)",
+            "url": "https://stephanelarue.com/reveillon-du-nouvel-an-2026-a-toulouse-les-soirees-et-sorties-du-31-decembre/"
           }
         ]
       }
