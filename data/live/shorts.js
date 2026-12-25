@@ -1,5 +1,5 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-25T11:56:07.104Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-25T18:23:52.571Z' }, /*DATA*/{
  "date": "2026-12-25",
  "videos": [
   {
@@ -11,18 +11,18 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-25T11:56:07.104Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "phHjg8HQ6Oc",
-   "source": "TF1 INFO",
-   "title": "Léon XIV prie pour que la \"paix de Noël se répande sur la terre\" lors de la messe du réveillon",
-   "published": "2026-12-25T09:30:38+00:00",
+   "id": "JTbC4GIvLZg",
+   "source": "euronews",
+   "title": "Léon XIV prie pour Gaza, l'Ukraine et le Soudan lors de sa bénédiction de Noël",
+   "published": "2026-12-25T17:09:03+00:00",
    "story": 4,
    "curated": false
   },
   {
-   "id": "yQ9JCUhkNu8",
+   "id": "PHWqGq2jM3E",
    "source": "TF1 INFO",
-   "title": "Noël à la Maison-Blanche : l'appel de Donald et Melania Trump aux soldats américains",
-   "published": "2026-12-25T06:56:00+00:00",
+   "title": "😲 Bientôt un brie 100% américain ? Les menaces de Donald Trump",
+   "published": "2026-12-25T16:00:10+00:00",
    "story": 9,
    "curated": false
   },
@@ -40,6 +40,190 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-25T11:56:07.104Z' }, /*DAT
    "title": "Comment être fan de Harry Potter malgré la transphobie de son autrice",
    "published": "2026-12-25T06:00:03+00:00",
    "story": 11,
+   "curated": false
+  },
+  {
+   "id": "GapqNEaDL0E",
+   "source": "Le Monde",
+   "title": "Kinshasa : les images des inondations mortelles provoquées par les fortes pluies",
+   "published": "2026-12-25T14:30:49+00:00",
+   "story": 15,
+   "curated": false
+  },
+  {
+   "id": "-5YRtcjBGHM",
+   "source": "France 24",
+   "title": "Madagascar : une task force mise en place pour fêter Noël en sécurité",
+   "published": "2026-12-25T18:12:59+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "aAHT6a1q3Rw",
+   "source": "euronews",
+   "title": "Hongrie : les retraités précarisés de plus en plus nombreux à l'aide alimentaire de Noël",
+   "published": "2026-12-25T18:11:08+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Wq28aJ8jTVk",
+   "source": "Brut",
+   "title": "Les doudounes - Nous les Français livre",
+   "published": "2026-12-25T17:30:45+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "UHXh6CnOnzE",
+   "source": "franceinfo",
+   "title": "Avoir 30 ans il y a 30 ans et aujourd'hui",
+   "published": "2026-12-25T17:01:36+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "2KEydBNwOOQ",
+   "source": "TF1 INFO",
+   "title": "🥶 Un bain de Noël berlinois à 3,5°C !",
+   "published": "2026-12-25T17:00:37+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "psBQ_mY0JkE",
+   "source": "France Inter",
+   "title": "Du hamster au \"gauchiasse\" : les messages reçus par Benjamin Duhamel",
+   "published": "2026-12-25T17:00:33+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "YlHJbwzZeLg",
+   "source": "France Inter",
+   "title": "Clint Eastwood : \"un physique à part\"",
+   "published": "2026-12-25T16:45:39+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "fEalOzBzC5s",
+   "source": "franceinfo",
+   "title": "Coups de feu à Villejuif",
+   "published": "2026-12-25T16:30:09+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "x5XMHyskaoE",
+   "source": "TF1 INFO",
+   "title": "Naissance d'un bébé requin-pyjama : c'est une première en France !",
+   "published": "2026-12-25T16:30:05+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "0e7xdLuFiYg",
+   "source": "TF1 INFO",
+   "title": "Suspicion de cyberattaque du système de télépaiement des contraventions, l'accès au site suspendu",
+   "published": "2026-12-25T15:40:57+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "709f7DUFlZ0",
+   "source": "franceinfo",
+   "title": "Grandes marées : deux personnes meu*ent noyées",
+   "published": "2026-12-25T15:15:13+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ySPqnP8Mjgg",
+   "source": "Brut",
+   "title": "François Damiens raconte ce qu'il adore faire avec Benoît Poelvoorde.",
+   "published": "2026-12-25T15:02:36+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "6kWph0jxxcQ",
+   "source": "franceinfo",
+   "title": "Qu'est-ce qu'on mange quand il fait froid ?",
+   "published": "2026-12-25T15:00:29+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "93ZbatEJIs4",
+   "source": "TF1 INFO",
+   "title": "🥹 Séparés depuis 40 ans, ces deux frères se retrouvent par hasard dans la même résidence",
+   "published": "2026-12-25T15:00:00+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "FkZMSs_a3tU",
+   "source": "France 24",
+   "title": "RD Congo : un Père Noël redonne le sourire aux enfants de Goma malgré la guerre",
+   "published": "2026-12-25T14:48:42+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "B8LUztDQMwA",
+   "source": "Le Parisien",
+   "title": "À bord d’un camion volé, il se lance dans une course-poursuite avec la police",
+   "published": "2026-12-25T14:13:10+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "M_H5SPQ3p9U",
+   "source": "franceinfo",
+   "title": "L'ANTAI cycberattaqué et mis à l'arrêt",
+   "published": "2026-12-25T14:01:49+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "2nJfWF599IE",
+   "source": "TF1 INFO",
+   "title": "Deux frères sauvent des skieurs ensevelis sous 2 mètres de neige après une avalanche !",
+   "published": "2026-12-25T13:50:05+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "S8KaM5UlQXI",
+   "source": "TF1 INFO",
+   "title": "Drame dans le Morbihan : une femme et son sauveteur de 26 ans meu*ent noyés",
+   "published": "2026-12-25T13:19:01+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "DrVtC3lUCI0",
+   "source": "France 24",
+   "title": "Sénégal : l'OFNAC ouvre une enquête suite aux révélations d'Ousmane Sonko",
+   "published": "2026-12-25T13:18:04+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ErvErfiagOQ",
+   "source": "franceinfo",
+   "title": "Les goodies des candidats à la présidentielle made in France ??",
+   "published": "2026-12-25T13:15:54+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "hNrxLv06nS0",
+   "source": "France Inter",
+   "title": "Fêtes de fin d’année : un moment d’inégalités femmes-hommes plus flagrantes ?",
+   "published": "2026-12-25T12:00:12+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -135,190 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-25T11:56:07.104Z' }, /*DAT
    "source": "AFP",
    "title": "Les Iraniens étranglés par la vie chère",
    "published": "2026-12-25T10:05:50+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "DCDiDurTHj8",
-   "source": "AFP",
-   "title": "Sur le mur de séparation de Bethléem, la Vierge Marie et l'enfant Jésus avec un keffieh",
-   "published": "2026-12-25T10:04:21+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "pui1ZxnI0Yg",
-   "source": "euronews",
-   "title": "L'Italie et l'ONU lancent un projet pilote de formation professionnelle pour les réfugiés",
-   "published": "2026-12-25T09:50:46+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "UhtCiKX43rQ",
-   "source": "France Inter",
-   "title": "Cadeaux de Noël : que faire si nos enfants sont déçus ?",
-   "published": "2026-12-25T09:30:17+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "rkSw7-ks8K0",
-   "source": "Brut",
-   "title": "Brut. a 10 ans !",
-   "published": "2026-12-25T09:01:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "qqRqvK9ONRs",
-   "source": "TV5MONDE Info",
-   "title": "Afrique du sud : data centers et risques écologiques",
-   "published": "2026-12-25T09:00:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "qMQPtwZ_JM0",
-   "source": "TF1 INFO",
-   "title": "⏮️ Retour en 1995, quand Jacques et Bernadette Chirac recevaient des enfants à l'Élysée",
-   "published": "2026-12-25T09:00:30+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "WjmiOWp18iU",
-   "source": "Libération",
-   "title": "Les trois piliers de la méthode Mélenchon - Partie 7",
-   "published": "2026-12-25T09:00:14+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "7t0seFXSWC4",
-   "source": "TF1 INFO",
-   "title": "🥹 \"La journée, je ne vois personne...\" : des bénévoles offrent un Noël aux aînés isolés",
-   "published": "2026-12-25T08:30:19+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "zpkQQQIXJ4g",
-   "source": "AFP",
-   "title": "Des dameuses 100 % électriques en piste dans les Alpes",
-   "published": "2026-12-25T08:02:29+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "HPJlK03BnlQ",
-   "source": "France Inter",
-   "title": "Des rébus en images ou en trois dimensions : l'art du rébus",
-   "published": "2026-12-25T08:00:24+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "0Q8X0kQA98I",
-   "source": "Brut",
-   "title": "Un enfant appelle la police pour mettre sa mère en prison parce qu’elle a mangé sa glace",
-   "published": "2026-12-25T07:00:33+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "CjONHKeOzvg",
-   "source": "France Inter",
-   "title": "Les Saint-Jacques à la citronnelle de Fumiko Kono",
-   "published": "2026-12-25T06:00:01+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "E5A_n2Rd78Y",
-   "source": "franceinfo",
-   "title": "Savez-vous où est né le Père Noël ?",
-   "published": "2026-12-25T05:01:13+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "tFkq17b3l9Q",
-   "source": "TV5MONDE Info",
-   "title": "Bolivie: des mineurs miraculés avant Noël",
-   "published": "2026-12-24T21:11:46+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "tqTrkUwGuLc",
-   "source": "franceinfo",
-   "title": "Comment Stallone est devenu Rocky ?",
-   "published": "2026-12-24T21:01:27+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Senqjw45LMU",
-   "source": "France Inter",
-   "title": "[Rediffusion] MC Solaar en live sur France inter",
-   "published": "2026-12-24T21:00:22+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "LeQ0x2g0Ggs",
-   "source": "Le Figaro",
-   "title": "Victoire du RN en 2027 : pourquoi Tavoillot redoute des blocages",
-   "published": "2026-12-24T21:00:08+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "68dsOImQhCg",
-   "source": "TF1 INFO",
-   "title": "💶 Virements bancaires suspendus : prenez vos précautions !",
-   "published": "2026-12-24T20:30:25+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "YULbdtIjU8c",
-   "source": "TF1 INFO",
-   "title": "Bébés déf*nestrés : hommage à Pantin",
-   "published": "2026-12-24T19:49:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "GLMdK1RHEWA",
-   "source": "Le Figaro",
-   "title": "Guerre civile en France : la réponse de Pierre-Henri Tavoillot",
-   "published": "2026-12-24T19:30:35+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ZlwnOYBaH5o",
-   "source": "euronews",
-   "title": "Syrie : une explosion meurtrière frappe un quartier de Damas",
-   "published": "2026-12-24T19:25:13+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "WEzz6ltHCqQ",
-   "source": "TV5MONDE Info",
-   "title": "Russie-Ukraine : la trêve de Noël entre en vigueur",
-   "published": "2026-12-24T19:04:11+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "fricCzQwMng",
-   "source": "franceinfo",
-   "title": "Le succès des jeux de société à Noël",
-   "published": "2026-12-24T19:01:00+00:00",
    "story": null,
    "curated": false
   }
