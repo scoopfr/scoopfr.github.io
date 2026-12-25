@@ -284,13 +284,22 @@ window.SCOOP_DAYS['2026-12-25'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/25/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_6825242_3210.html", titre: 'La Chine appelle les Etats-Unis à « cesser leurs menaces de recours à la force » contre Cuba', extrait: 'Le président américain, Donald Trump, a déclaré jeudi qu’il déciderait « au cours des prochaines semaines » de la nécessité ou non d’une opération armée contre l’Etat insulaire des Caraïbes.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/25/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_6825242_3210.html",
+          "titre": "La Chine appelle les Etats-Unis à « cesser leurs menaces de recours à la force » contre Cuba",
+          "extrait": "Le président américain, Donald Trump, a déclaré jeudi qu’il déciderait « au cours des prochaines semaines » de la nécessité ou non d’une opération armée contre l’Etat insulaire des Caraïbes."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261225-cuba-la-chine-met-en-garde-washington-contre-toute-intervention-militaire", titre: 'Cuba : la Chine met en garde Washington contre toute intervention militaire', extrait: 'Face aux menaces de Donald Trump d\'une possible intervention militaire sur Cuba, Pékin a dénoncé vendredi la politique de Washington et appelé à mettre fin aux sanctions et au blocus visant La Havane. La Chine a réaffirmé son soutien à la s...' },
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261225-cuba-la-chine-met-en-garde-washington-contre-toute-intervention-militaire",
+          "titre": "Cuba : la Chine met en garde Washington contre toute intervention militaire",
+          "extrait": "Face aux menaces de Donald Trump d'une possible intervention militaire sur Cuba, Pékin a dénoncé vendredi la politique de Washington et appelé à mettre fin aux sanctions et au blocus visant La Havane. La Chine a réaffirmé son soutien à la s..."
+        },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/monde/cuba/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba-af4aab26-0040-11f2-a58a-82dd8596aa49", titre: 'La Chine appelle les États-Unis à « cesser leurs menaces de recours à la force » contre Cuba', extrait: 'La Chine appelle les États-Unis à mettre fin à leurs menaces d’intervention militaire contre Cuba et promis qu’elle continuera à « soutenir fermement » l’île face à toute atteinte à sa souveraineté.' },
+          "url": "https://www.ouest-france.fr/monde/cuba/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba-af4aab26-0040-11f2-a58a-82dd8596aa49",
+          "titre": "La Chine appelle les États-Unis à « cesser leurs menaces de recours à la force » contre Cuba",
+          "extrait": "La Chine appelle les États-Unis à mettre fin à leurs menaces d’intervention militaire contre Cuba et promis qu’elle continuera à « soutenir fermement » l’île face à toute atteinte à sa souveraineté."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/ameriques/la-chine-exhorte-les-etats-unis-a-cesser-leurs-menaces-militaires-contre-cuba-et-promet-son-soutien-a-la-havane"
@@ -306,13 +315,27 @@ window.SCOOP_DAYS['2026-12-25'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-[lestitres]", titre: 'Cancer du pancréas : l\'accès au Rasonque "est le plus beau cadeau de Noël que j\'aie pu recevoir", déclare Valérie Paecht', extrait: 'Valérie Paecht, invitée de franceinfo vendredi, a lancé début décembre une pétition pour dénoncer les lenteurs administratives sur l\'accès au traitement.' },
+          "url": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-[lestitres]",
+          "titre": "Cancer du pancréas : l'accès au Rasonque \"est le plus beau cadeau de Noël que j'aie pu recevoir\", déclare Valérie Paecht",
+          "extrait": "Valérie Paecht, invitée de franceinfo vendredi, a lancé début décembre une pétition pour dénoncer les lenteurs administratives sur l'accès au traitement."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-lacces-au-rasonque-cest-le-plus-cadeau-de-noel-que-jai-pu-recevoir-se-rejouit-valerie-paecht-20261225_JN6NAU3BAJBQDB4LYKIXDIJDYQ/", titre: 'Cancer du pancréas : l’accès au Rasonque, «c’est le plus beau cadeau de Noël que j’ai pu recevoir», se réjouit Valérie Paecht', extrait: 'Ce vendredi 25 décembre, la patiente de 65 ans a exprimé sa joie sur France Info. Jeudi, Emmanuel Macron avait annoncé que le laboratoire américain acceptait de déposer une demande d’accès précoce à son traitement en France.' },
+          "url": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-lacces-au-rasonque-cest-le-plus-cadeau-de-noel-que-jai-pu-recevoir-se-rejouit-valerie-paecht-20261225_JN6NAU3BAJBQDB4LYKIXDIJDYQ/",
+          "titre": "Cancer du pancréas : l’accès au Rasonque, «c’est le plus beau cadeau de Noël que j’ai pu recevoir», se réjouit Valérie Paecht",
+          "extrait": "Ce vendredi 25 décembre, la patiente de 65 ans a exprimé sa joie sur France Info. Jeudi, Emmanuel Macron avait annoncé que le laboratoire américain acceptait de déposer une demande d’accès précoce à son traitement en France."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque", titre: 'France to get accelerated access to pancreatic cancer treatment Rasonque', extrait: 'US startup Revolution Medicines has agreed to speed up access in France to the pancreatic cancer treatment Rasonque, President Emmanuel Macron said Thursday. The drug, which marked the first significant breakthrough against pancreatic cance...' }
+          "url": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque",
+          "titre": "France to get accelerated access to pancreatic cancer treatment Rasonque",
+          "extrait": "US startup Revolution Medicines has agreed to speed up access in France to the pancreatic cancer treatment Rasonque, President Emmanuel Macron said Thursday. The drug, which marked the first significant breakthrough against pancreatic cance..."
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261225-france-le-traitement-rasonque-contre-le-cancer-du-pancr%C3%A9as-disponible-en-janvier",
+          "ajout": "14:00"
+        }
       ]
     },
     {
@@ -324,16 +347,88 @@ window.SCOOP_DAYS['2026-12-25'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/24/serie-harry-potter-avant-meme-sa-sortie-des-polemiques-en-pagaille_6825033_4408996.html", titre: 'Série « Harry Potter » : avant même sa sortie, des polémiques en pagaille', extrait: 'Le programme de HBO est boycotté par des fans de la saga à cause des positions de l’autrice, J. K. Rowling, contre les femmes trans, tandis que le choix d’un acteur noir pour interpréter le personnage de Severus Rogue ulcère une partie des ...' },
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/24/serie-harry-potter-avant-meme-sa-sortie-des-polemiques-en-pagaille_6825033_4408996.html",
+          "titre": "Série « Harry Potter » : avant même sa sortie, des polémiques en pagaille",
+          "extrait": "Le programme de HBO est boycotté par des fans de la saga à cause des positions de l’autrice, J. K. Rowling, contre les femmes trans, tandis que le choix d’un acteur noir pour interpréter le personnage de Severus Rogue ulcère une partie des ..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/culture/20261225-harry-potter-regarder-la-s%C3%A9rie-ou-boycotter-le-casse-t%C3%AAte-des-fans", titre: '«Harry Potter»: regarder la série ou boycotter, le casse-tête des fans', extrait: 'Ce vendredi 25 décembre, Poudlard rouvre ses portes pour une nouvelle génération de spectateurs. Mais entre ferveur planétaire et rejet des prises de position de J.K. Rowling sur le genre, le lancement de la série confronte les fans à un di...' },
+          "url": "https://www.rfi.fr/fr/culture/20261225-harry-potter-regarder-la-s%C3%A9rie-ou-boycotter-le-casse-t%C3%AAte-des-fans",
+          "titre": "«Harry Potter»: regarder la série ou boycotter, le casse-tête des fans",
+          "extrait": "Ce vendredi 25 décembre, Poudlard rouvre ses portes pour une nouvelle génération de spectateurs. Mais entre ferveur planétaire et rejet des prises de position de J.K. Rowling sur le genre, le lancement de la série confronte les fans à un di..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/culture/series/harry-potter-la-serie-avec-hbo-max-une-com-magique-et-la-critique-au-placard-20261225_GATZSMBMVVC5PIZHCL2TAUSWWI/", titre: '«Harry Potter», la série : beaucoup de com et la critique au placard pour un «cadeau de Noël» promis au succès', extrait: 'Lors de la projection de deux premiers épisodes très enfantins, disponibles ce vendredi 25 décembre, HBO Max invitait la presse à produire du «contenu» plus que de la «critique». Le signe d’une certaine fébrilité et de l’identité diluée de ...' },
+          "url": "https://www.liberation.fr/culture/series/harry-potter-la-serie-avec-hbo-max-une-com-magique-et-la-critique-au-placard-20261225_GATZSMBMVVC5PIZHCL2TAUSWWI/",
+          "titre": "«Harry Potter», la série : beaucoup de com et la critique au placard pour un «cadeau de Noël» promis au succès",
+          "extrait": "Lors de la projection de deux premiers épisodes très enfantins, disponibles ce vendredi 25 décembre, HBO Max invitait la presse à produire du «contenu» plus que de la «critique». Le signe d’une certaine fébrilité et de l’identité diluée de ..."
+        },
         {
           "name": "Ouest-France",
-          "url": "https://programmetv.ouest-france.fr/plateformes/max/harry-potter-on-a-vu-les-premiers-episodes-de-la-serie-hbo-max-qui-recycle-le-premier-roman-de-la-saga-voici-ce-quon-en-a-pense-c78c2152-ffb8-11f1-83ca-55352d6cd7ec", titre: '« Harry Potter » : on a vu les premiers épisodes de la série HBO Max, qui recycle le premier roman de la saga, voici ce qu’on en a pensé', extrait: 'La plateforme du groupe Warner Bros diffuse ce vendredi 25 décembre les deux premiers épisodes qui ouvrent sa série sur l’apprenti sorcier, dont la première saison en comptera huit. Une entrée en matière convenue, qui n’apporte finalement p...' }
+          "url": "https://programmetv.ouest-france.fr/plateformes/max/harry-potter-on-a-vu-les-premiers-episodes-de-la-serie-hbo-max-qui-recycle-le-premier-roman-de-la-saga-voici-ce-quon-en-a-pense-c78c2152-ffb8-11f1-83ca-55352d6cd7ec",
+          "titre": "« Harry Potter » : on a vu les premiers épisodes de la série HBO Max, qui recycle le premier roman de la saga, voici ce qu’on en a pensé",
+          "extrait": "La plateforme du groupe Warner Bros diffuse ce vendredi 25 décembre les deux premiers épisodes qui ouvrent sa série sur l’apprenti sorcier, dont la première saison en comptera huit. Une entrée en matière convenue, qui n’apporte finalement p..."
+        }
+      ]
+    },
+    {
+      "tag": "Europe",
+      "title": "Finlande : l'engin abattu mercredi était « probablement » un missile russe chargé d'explosifs",
+      "sujet": "L'engin volant abattu en Finlande",
+      "text": "Le président finlandais **Alexander Stubb** a annoncé vendredi que l'engin volant abattu mercredi dans le centre de la **Finlande** était « probablement » un **missile de croisière russe** transportant des explosifs. « Rien ne nous permet de penser qu'il s'agissait d'un acte délibéré visant spécifiquement la Finlande », a-t-il précisé. Selon franceinfo, le chef de l'**Otan** a dénoncé un « nouvel incident dangereux » et la cheffe de la diplomatie européenne une « nouvelle provocation irresponsable » de Moscou ; Le Figaro indique qu'Helsinki a convoqué l'ambassadeur russe.",
+      "why": "Les rédactions reprennent la même déclaration officielle mais en nuancent la portée : « probablement » (Le Monde) ou « très probablement » (RFI, Mediapart). Le journaliste doit rapporter ce degré de certitude sans le renforcer.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html", titre: 'Finlande : l’engin volant abattu mercredi était « probablement » un missile russe transportant des explosifs', extrait: '« Rien ne nous permet de penser qu’il s’agissait d’un acte délibéré visant spécifiquement la Finlande », a affirmé le président finlandais, Alexander Stubb, au cours d’une conférence de presse, vendredi.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/russie/l-engin-volant-abattu-mercredi-en-finlande-etait-probablement-un-missile-russe-avec-des-explosifs-selon-le-president-du-pays_8344289.html", titre: 'L\'engin volant abattu mercredi en Finlande était "probablement" un missile russe avec des explosifs, selon le président du pays', extrait: 'Le chef de l\'Otan a dénoncé vendredi un "nouvel incident dangereux", tandis que la cheffe de la diplomatie européenne a fustigé une "nouvelle provocation irresponsable" de Moscou.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261225-finlande-l-engin-abattu-mercredi-%C3%A9tait-tr%C3%A8s-probablement-un-missile-russe-transportant-des-explosifs", titre: 'Finlande: l\'engin abattu mercredi était «probablement» un missile russe transportant des explosifs', extrait: 'L\'engin volant abattu mercredi 23 décembre dans le centre de la Finlande était « très probablement » un missile de croisière russe transportant des explosifs, a annoncé vendredi le président finlandais Alexander Stubb. À ce stade, Helsinki ...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs-20261225", titre: 'Finlande : Helsinki convoque l’ambassadeur russe après qu’un engin volant, «probablement» un missile tiré par Moscou, a été abattu', extrait: '«Rien ne nous permet de penser qu’il s’agissait d’un acte délibéré visant spécifiquement la Finlande», a déclaré le président finlandais ce vendredi.' }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "AOP : les producteurs de lait accusent les États-Unis de « voler » la France aux « mille fromages »",
+      "sujet": "Les appellations d'origine face à une loi américaine",
+      "text": "Le président de la **Fédération française des producteurs de lait**, Yohann Barbe, a accusé vendredi sur RMC les **États-Unis** de vouloir « voler » la gastronomie française. Il vise la **« Farm Bill »** que **Donald Trump** vient de promulguer, qui doit permettre à des producteurs américains d'utiliser des dénominations comme camembert, et il appelle la **Commission européenne** à **surtaxer** les produits américains. Le ministère de l'Agriculture est en cours d'analyse du texte, selon Le Figaro.",
+      "why": "Une même prise de parole peut être titrée sur l'accusation (« voler ») ou sur la riposte (« surtaxer »). Le lecteur doit savoir que ces mots sont ceux d'un représentant des producteurs, pas ceux du gouvernement.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html", titre: '"Ils sont en train d\'essayer de voler notre gastronomie" : la Fédération française des producteurs de lait accuse les Etats-Unis de vouloir "rayer" la France "aux mille fromages"', extrait: 'Yohann Barbe, président de la Fédération française des producteurs de lait et également vice-président de la FNSEA, appelle la Commission européenne à surtaxer les produits américains pour riposter face aux Etats-Unis.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conso/face-aux-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-un-appel-a-surtaxer-les-produits-americains-20261225", titre: 'Face aux États-Unis accusés de «voler» la France aux «mille fromages», un appel à «surtaxer» les produits américains', extrait: 'Avec sa «Farm Bill» tout juste promulguée, Donald Trump cherche à laisser des producteurs américains utiliser des dénominations alimentaires avec un statut d’Appellation d’origine protégée. Le ministère de l’Agriculture est en cours d’analy...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/environnement/agriculture/appellations-dorigine-protegees-les-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-20261225_IRLAND5K3JHWBGYPJUFHVWDD5E/", titre: 'Appellations d’origine protégées : les Etats-Unis accusés de «voler» la France aux «mille fromages»', extrait: 'Le président de la Fédération française des producteurs de lait s’érige contre un plan d’aide aux agriculteurs annoncé par Donald Trump, visant à défendre l’utilisation aux Etats-Unis d’au moins 53 dénominations alimentaires.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/economie/4272090-20261225-trump-contre-france-mille-fromages-face-aop-menacees-appel-surtaxer-produits-americains", titre: 'Trump contre « la France aux mille fromages »… Face aux AOP menacées, un appel à surtaxer les produits américains', extrait: 'Ce vendredi sur RMC, le président de la Fédération française des producteurs de lait s’est alarmé de la « Farm Bill » promulguée par Donald Trump et qui autorise les agriculteurs américains à utiliser des dénominations telles que camembert ...' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Ormuz : l'Iran dit autoriser le passage de navires chinois malgré le blocus américain",
+      "sujet": "Le détroit d'Ormuz et le blocus américain",
+      "text": "Le président du Parlement iranien, **Mohammad Bagher Ghalibaf**, a affirmé vendredi que l'**Iran** avait « pris des mesures spéciales » pour permettre à des **navires chinois** de franchir le **détroit d'Ormuz** en toute sécurité, malgré le **blocus américain**. Depuis le début de la guerre fin février, Téhéran a fortement restreint ce passage par lequel transite habituellement environ un cinquième des exportations mondiales de pétrole et de gaz naturel liquéfié, rappelle Le Figaro.",
+      "why": "L'information repose sur la déclaration d'un responsable iranien, que les rédactions rapportent au conditionnel ou en « dit avoir ». Il faut attribuer clairement : rien ne prouve ici que les navires soient déjà passés.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/25/l-iran-dit-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_6825262_3210.html", titre: 'L’Iran dit avoir autorisé le passage de navires chinois par le détroit d’Ormuz, malgré le blocus américain', extrait: '« Nous avons pris des mesures spéciales pour faciliter leur passage et leur permettre de franchir le détroit en toute sécurité », a expliqué vendredi le président du Parlement iranien, Mohammad Bagher Ghalibaf.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/guerre-en-iran-teheran-dit-avoir-autorise-le-passage-de-navires-chinois-par-ormuz-malgre-le-blocus-americain-20261225", titre: 'Guerre en Iran : Téhéran dit avoir autorisé le passage de navires chinois par Ormuz malgré le blocus américain', extrait: 'Depuis le début de la guerre fin février, la République islamique a fortement restreint le trafic dans ce passage maritime par lequel transite habituellement environ un cinquième des exportations mondiales de pétrole et de gaz naturel liqué...' },
+        {
+          "name": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-lunettes-connectees-puces-electroniques-et-detroit-d-ormuz-les-informations-de-la-nuit_297895", titre: 'Lunettes connectées, puces électroniques et détroit d’Ormuz : les informations de la nuit', extrait: 'Les principales actualités de ces dernières heures vues par la presse internationale.' }
       ]
     }
   ],
@@ -933,6 +1028,122 @@ window.SCOOP_DAYS['2026-12-25'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Qui a annoncé que l'engin abattu en Finlande était « probablement » un missile russe ?",
+          "c": [
+            "Le président Alexander Stubb",
+            "Le chef de l'Otan",
+            "L'ambassadeur russe",
+            "La cheffe de la diplomatie européenne"
+          ],
+          "a": 0,
+          "x": "Alexander Stubb l'a annoncé lors d'une conférence de presse vendredi.",
+          "qv": [
+            "Quel responsable finlandais a identifié l'engin abattu mercredi ?",
+            "Qui a parlé d'un missile « probablement » russe vendredi ?",
+            "Quel dirigeant a fait cette annonce en conférence de presse ?",
+            "Selon Le Monde, qui a affirmé que rien ne prouvait un acte visant la Finlande ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Le président finlandais affirme que l'engin visait délibérément la Finlande.",
+          "a": false,
+          "x": "Il dit au contraire que rien ne permet de penser à un acte délibéré visant spécifiquement la Finlande.",
+          "vv": [
+            {
+              "q": "Helsinki a convoqué l'ambassadeur russe, selon Le Figaro.",
+              "a": true,
+              "x": "Le Figaro le titre ainsi."
+            },
+            {
+              "q": "Le missile transportait des explosifs, selon le président finlandais.",
+              "a": true,
+              "x": "Le Monde, RFI et franceinfo le rapportent."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Comment s'appelle la loi américaine promulguée par Donald Trump qui inquiète les producteurs de fromage français ?",
+          "a": [
+            "Farm Bill"
+          ],
+          "x": "La « Farm Bill » doit permettre à des producteurs américains d'utiliser des dénominations comme camembert.",
+          "qv": [
+            "Quel texte promulgué par Trump vise des dénominations alimentaires protégées ?",
+            "Comment s'appelle le texte américain critiqué par la Fédération des producteurs de lait ?",
+            "Quelle loi agricole américaine est au cœur de la polémique sur les AOP ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Que demande la Fédération française des producteurs de lait à la Commission européenne ?",
+          "c": [
+            "Surtaxer les produits américains",
+            "Interdire le camembert américain",
+            "Ouvrir un dialogue avec Trump",
+            "Supprimer les AOP"
+          ],
+          "a": 0,
+          "x": "Elle appelle à surtaxer les produits américains pour riposter.",
+          "qv": [
+            "Quelle riposte réclame Yohann Barbe à Bruxelles ?",
+            "Que doit faire l'Europe selon les producteurs de lait ?",
+            "Quelle mesure est demandée à la Commission européenne face aux États-Unis ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Qui a affirmé que des navires chinois pouvaient franchir le détroit d'Ormuz en sécurité ?",
+          "c": [
+            "Mohammad Bagher Ghalibaf, président du Parlement iranien",
+            "Le président chinois",
+            "Le Pentagone",
+            "Le chef de l'Otan"
+          ],
+          "a": 0,
+          "x": "Ghalibaf a parlé de « mesures spéciales » pour faciliter leur passage.",
+          "qv": [
+            "Quel responsable iranien a annoncé des mesures pour les navires chinois ?",
+            "Qui a parlé de « mesures spéciales » pour Ormuz vendredi ?",
+            "Quel dirigeant iranien a fait cette déclaration malgré le blocus américain ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Environ un cinquième des exportations mondiales de pétrole et de gaz naturel liquéfié transite habituellement par le détroit d'Ormuz.",
+          "a": true,
+          "x": "C'est le rappel fait par Le Figaro.",
+          "vv": [
+            {
+              "q": "Le blocus d'Ormuz est le fait de la Chine.",
+              "a": false,
+              "x": "Il est américain ; l'Iran a restreint le trafic depuis fin février."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nLe président finlandais Alexander Stubb a annoncé vendredi que l'engin volant abattu mercredi dans le centre du pays était « probablement » un missile de croisière russe transportant des explosifs. Il estime que rien ne permet de penser qu'il visait spécifiquement la Finlande. L'Otan a dénoncé un « nouvel incident dangereux ».\n\nRédigez un **chapô** de 250 signes maximum.",
+          "max": 250,
+          "model": "L'engin abattu mercredi en Finlande était « probablement » un missile de croisière russe chargé d'explosifs, a annoncé vendredi le président Stubb. Il ne pense pas que la Finlande était visée. L'Otan dénonce un « nouvel incident dangereux ».",
+          "crit": [
+            "Identifie qui parle (Stubb) et quand (vendredi)",
+            "Garde la nuance « probablement »",
+            "Reste factuel, sans accuser au-delà de la déclaration",
+            "Reste sous 250 signes"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [],
@@ -943,6 +1154,14 @@ window.SCOOP_DAYS['2026-12-25'] = {
         9,
         10,
         11
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        12,
+        13,
+        14
       ]
     }
   ]
