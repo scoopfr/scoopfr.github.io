@@ -95,6 +95,11 @@ window.SCOOP_DAYS['2026-12-25'] = {
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/economie/malgre-le-durcissement-des-exportations-de-puces-adopte-par-le-congres-washington-et-pekin-prolongent-une-treve-commerciale-fragilisee"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/monde/chine/restrictions-americaines-sur-les-puces-apres-la-decision-de-donald-trump-la-chine-predit-un-chaos-et-promet-de-riposter-cf9e8454-0074-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "ajout": "18:00"
         }
       ]
     },
@@ -188,6 +193,11 @@ window.SCOOP_DAYS['2026-12-25'] = {
           "url": "https://ici.radio-canada.ca/article/info/2309545/pape-leon-paix-noel-messe",
           "titre": "Le pape espère que « la paix de Noël » se répandra sur toute la Terre",
           "extrait": "En Ukraine, Noël a été marqué par une trêve temporaire fragile entre Moscou et Kiev."
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/video/2026/12/25/le-pape-leon-xiv-celebre-la-messe-de-noel-au-vatican-et-appelle-a-la-paix-mondiale",
+          "ajout": "18:00"
         }
       ]
     },
@@ -380,16 +390,38 @@ window.SCOOP_DAYS['2026-12-25'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html", titre: 'Finlande : l’engin volant abattu mercredi était « probablement » un missile russe transportant des explosifs', extrait: '« Rien ne nous permet de penser qu’il s’agissait d’un acte délibéré visant spécifiquement la Finlande », a affirmé le président finlandais, Alexander Stubb, au cours d’une conférence de presse, vendredi.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/25/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs_6825255_3210.html",
+          "titre": "Finlande : l’engin volant abattu mercredi était « probablement » un missile russe transportant des explosifs",
+          "extrait": "« Rien ne nous permet de penser qu’il s’agissait d’un acte délibéré visant spécifiquement la Finlande », a affirmé le président finlandais, Alexander Stubb, au cours d’une conférence de presse, vendredi."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/russie/l-engin-volant-abattu-mercredi-en-finlande-etait-probablement-un-missile-russe-avec-des-explosifs-selon-le-president-du-pays_8344289.html", titre: 'L\'engin volant abattu mercredi en Finlande était "probablement" un missile russe avec des explosifs, selon le président du pays', extrait: 'Le chef de l\'Otan a dénoncé vendredi un "nouvel incident dangereux", tandis que la cheffe de la diplomatie européenne a fustigé une "nouvelle provocation irresponsable" de Moscou.' },
+          "url": "https://www.franceinfo.fr/monde/russie/l-engin-volant-abattu-mercredi-en-finlande-etait-probablement-un-missile-russe-avec-des-explosifs-selon-le-president-du-pays_8344289.html",
+          "titre": "L'engin volant abattu mercredi en Finlande était \"probablement\" un missile russe avec des explosifs, selon le président du pays",
+          "extrait": "Le chef de l'Otan a dénoncé vendredi un \"nouvel incident dangereux\", tandis que la cheffe de la diplomatie européenne a fustigé une \"nouvelle provocation irresponsable\" de Moscou."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261225-finlande-l-engin-abattu-mercredi-%C3%A9tait-tr%C3%A8s-probablement-un-missile-russe-transportant-des-explosifs", titre: 'Finlande: l\'engin abattu mercredi était «probablement» un missile russe transportant des explosifs', extrait: 'L\'engin volant abattu mercredi 23 décembre dans le centre de la Finlande était « très probablement » un missile de croisière russe transportant des explosifs, a annoncé vendredi le président finlandais Alexander Stubb. À ce stade, Helsinki ...' },
+          "url": "https://www.rfi.fr/fr/europe/20261225-finlande-l-engin-abattu-mercredi-%C3%A9tait-tr%C3%A8s-probablement-un-missile-russe-transportant-des-explosifs",
+          "titre": "Finlande: l'engin abattu mercredi était «probablement» un missile russe transportant des explosifs",
+          "extrait": "L'engin volant abattu mercredi 23 décembre dans le centre de la Finlande était « très probablement » un missile de croisière russe transportant des explosifs, a annoncé vendredi le président finlandais Alexander Stubb. À ce stade, Helsinki ..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs-20261225", titre: 'Finlande : Helsinki convoque l’ambassadeur russe après qu’un engin volant, «probablement» un missile tiré par Moscou, a été abattu', extrait: '«Rien ne nous permet de penser qu’il s’agissait d’un acte délibéré visant spécifiquement la Finlande», a déclaré le président finlandais ce vendredi.' }
+          "url": "https://www.lefigaro.fr/international/finlande-l-engin-volant-abattu-mercredi-etait-probablement-un-missile-russe-transportant-des-explosifs-20261225",
+          "titre": "Finlande : Helsinki convoque l’ambassadeur russe après qu’un engin volant, «probablement» un missile tiré par Moscou, a été abattu",
+          "extrait": "«Rien ne nous permet de penser qu’il s’agissait d’un acte délibéré visant spécifiquement la Finlande», a déclaré le président finlandais ce vendredi."
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine",
+          "ajout": "18:00"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/europe/lengin-volant-abattu-en-finlande-est-probablement-un-missile-de-croisiere-russe-charge-dexplosifs-selon-helsinki-20261225_KDXJ4R5BQZGZ5BGJPQ65TYNKBY/",
+          "ajout": "18:00"
+        }
       ]
     },
     {
@@ -401,16 +433,28 @@ window.SCOOP_DAYS['2026-12-25'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html", titre: '"Ils sont en train d\'essayer de voler notre gastronomie" : la Fédération française des producteurs de lait accuse les Etats-Unis de vouloir "rayer" la France "aux mille fromages"', extrait: 'Yohann Barbe, président de la Fédération française des producteurs de lait et également vice-président de la FNSEA, appelle la Commission européenne à surtaxer les produits américains pour riposter face aux Etats-Unis.' },
+          "url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html",
+          "titre": "\"Ils sont en train d'essayer de voler notre gastronomie\" : la Fédération française des producteurs de lait accuse les Etats-Unis de vouloir \"rayer\" la France \"aux mille fromages\"",
+          "extrait": "Yohann Barbe, président de la Fédération française des producteurs de lait et également vice-président de la FNSEA, appelle la Commission européenne à surtaxer les produits américains pour riposter face aux Etats-Unis."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conso/face-aux-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-un-appel-a-surtaxer-les-produits-americains-20261225", titre: 'Face aux États-Unis accusés de «voler» la France aux «mille fromages», un appel à «surtaxer» les produits américains', extrait: 'Avec sa «Farm Bill» tout juste promulguée, Donald Trump cherche à laisser des producteurs américains utiliser des dénominations alimentaires avec un statut d’Appellation d’origine protégée. Le ministère de l’Agriculture est en cours d’analy...' },
+          "url": "https://www.lefigaro.fr/conso/face-aux-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-un-appel-a-surtaxer-les-produits-americains-20261225",
+          "titre": "Face aux États-Unis accusés de «voler» la France aux «mille fromages», un appel à «surtaxer» les produits américains",
+          "extrait": "Avec sa «Farm Bill» tout juste promulguée, Donald Trump cherche à laisser des producteurs américains utiliser des dénominations alimentaires avec un statut d’Appellation d’origine protégée. Le ministère de l’Agriculture est en cours d’analy..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/environnement/agriculture/appellations-dorigine-protegees-les-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-20261225_IRLAND5K3JHWBGYPJUFHVWDD5E/", titre: 'Appellations d’origine protégées : les Etats-Unis accusés de «voler» la France aux «mille fromages»', extrait: 'Le président de la Fédération française des producteurs de lait s’érige contre un plan d’aide aux agriculteurs annoncé par Donald Trump, visant à défendre l’utilisation aux Etats-Unis d’au moins 53 dénominations alimentaires.' },
+          "url": "https://www.liberation.fr/environnement/agriculture/appellations-dorigine-protegees-les-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-20261225_IRLAND5K3JHWBGYPJUFHVWDD5E/",
+          "titre": "Appellations d’origine protégées : les Etats-Unis accusés de «voler» la France aux «mille fromages»",
+          "extrait": "Le président de la Fédération française des producteurs de lait s’érige contre un plan d’aide aux agriculteurs annoncé par Donald Trump, visant à défendre l’utilisation aux Etats-Unis d’au moins 53 dénominations alimentaires."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/economie/4272090-20261225-trump-contre-france-mille-fromages-face-aop-menacees-appel-surtaxer-produits-americains", titre: 'Trump contre « la France aux mille fromages »… Face aux AOP menacées, un appel à surtaxer les produits américains', extrait: 'Ce vendredi sur RMC, le président de la Fédération française des producteurs de lait s’est alarmé de la « Farm Bill » promulguée par Donald Trump et qui autorise les agriculteurs américains à utiliser des dénominations telles que camembert ...' }
+          "url": "https://www.20minutes.fr/economie/4272090-20261225-trump-contre-france-mille-fromages-face-aop-menacees-appel-surtaxer-produits-americains",
+          "titre": "Trump contre « la France aux mille fromages »… Face aux AOP menacées, un appel à surtaxer les produits américains",
+          "extrait": "Ce vendredi sur RMC, le président de la Fédération française des producteurs de lait s’est alarmé de la « Farm Bill » promulguée par Donald Trump et qui autorise les agriculteurs américains à utiliser des dénominations telles que camembert ..."
+        }
       ]
     },
     {
@@ -422,13 +466,71 @@ window.SCOOP_DAYS['2026-12-25'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/25/l-iran-dit-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_6825262_3210.html", titre: 'L’Iran dit avoir autorisé le passage de navires chinois par le détroit d’Ormuz, malgré le blocus américain', extrait: '« Nous avons pris des mesures spéciales pour faciliter leur passage et leur permettre de franchir le détroit en toute sécurité », a expliqué vendredi le président du Parlement iranien, Mohammad Bagher Ghalibaf.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/25/l-iran-dit-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_6825262_3210.html",
+          "titre": "L’Iran dit avoir autorisé le passage de navires chinois par le détroit d’Ormuz, malgré le blocus américain",
+          "extrait": "« Nous avons pris des mesures spéciales pour faciliter leur passage et leur permettre de franchir le détroit en toute sécurité », a expliqué vendredi le président du Parlement iranien, Mohammad Bagher Ghalibaf."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/guerre-en-iran-teheran-dit-avoir-autorise-le-passage-de-navires-chinois-par-ormuz-malgre-le-blocus-americain-20261225", titre: 'Guerre en Iran : Téhéran dit avoir autorisé le passage de navires chinois par Ormuz malgré le blocus américain', extrait: 'Depuis le début de la guerre fin février, la République islamique a fortement restreint le trafic dans ce passage maritime par lequel transite habituellement environ un cinquième des exportations mondiales de pétrole et de gaz naturel liqué...' },
+          "url": "https://www.lefigaro.fr/international/guerre-en-iran-teheran-dit-avoir-autorise-le-passage-de-navires-chinois-par-ormuz-malgre-le-blocus-americain-20261225",
+          "titre": "Guerre en Iran : Téhéran dit avoir autorisé le passage de navires chinois par Ormuz malgré le blocus américain",
+          "extrait": "Depuis le début de la guerre fin février, la République islamique a fortement restreint le trafic dans ce passage maritime par lequel transite habituellement environ un cinquième des exportations mondiales de pétrole et de gaz naturel liqué..."
+        },
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-lunettes-connectees-puces-electroniques-et-detroit-d-ormuz-les-informations-de-la-nuit_297895", titre: 'Lunettes connectées, puces électroniques et détroit d’Ormuz : les informations de la nuit', extrait: 'Les principales actualités de ces dernières heures vues par la presse internationale.' }
+          "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-lunettes-connectees-puces-electroniques-et-detroit-d-ormuz-les-informations-de-la-nuit_297895",
+          "titre": "Lunettes connectées, puces électroniques et détroit d’Ormuz : les informations de la nuit",
+          "extrait": "Les principales actualités de ces dernières heures vues par la presse internationale."
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "RDC : au moins 115 morts après des pluies diluviennes à Kinshasa",
+      "sujet": "Les inondations meurtrières à Kinshasa",
+      "text": "Au moins **115 personnes** sont mortes et **12** sont portées disparues après plusieurs jours de **pluies diluviennes** à **Kinshasa**, la capitale de la **République démocratique du Congo**. La nuit du mercredi 23 au jeudi 24 décembre a été la plus meurtrière, avec **81 morts**, selon RFI. Libération évoque des glissements de terrain, des débordements de rivières et des bâtiments effondrés, dans une mégapole d'environ **17 millions d'habitants** à l'urbanisation anarchique.",
+      "why": "Le bilan (115 morts, 12 disparus) est celui rapporté par les rédactions : un bilan provisoire peut évoluer. Les causes (pluies, urbanisation, manque d'infrastructures) sont citées par les médias comme des facteurs, pas comme une explication unique.",
+      "sources": [
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/afrique/20261224-rdc-%C3%A0-kinshasa-des-inondations-meurtri%C3%A8res-font-plus-d-une-centaine-de-morts", titre: 'RDC: à Kinshasa, des inondations meurtrières font plus d\'une centaine de morts', extrait: 'En République démocratique du Congo, au moins 115 personnes sont mortes et 12 sont portées disparues, après plusieurs jours de pluies diluviennes. La nuit du mercredi 23 au jeudi 24 décembre a été la plus meurtrière, avec 81 morts, selon un...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/afrique/rdc-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa-20261225_VZCHWXDA3FDJZCFC26HGEX2J7I/", titre: 'RDC : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa', extrait: 'A la veille de Noël, la capitale congolaise a connu des glissements de terrain, des débordements de rivières et des bâtiments effondrés. L’urbanisation anarchique, le manque d’infrastructures et la crise climatique rendent le pays vulnérabl...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/pluies-diluviennes-en-rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-20261225"
+        },
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/international/251226/en-rdc-au-moins-115-morts-apres-des-pluies-diluviennes-kinshasa", titre: 'En RDC, au moins 115 morts après des pluies diluviennes à Kinshasa', extrait: 'Au moins 115 personnes sont mortes et 12 portées disparues après les pluies diluviennes qui ont frappé ces derniers jours Kinshasa, capitale de la République démocratique du Congo, à l’urbanisation anarchique et où les inondations sont souv...' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-au-moins-115-morts-suite-%C3%A0-des-pluies-et-inondations-en-rd-congo", titre: 'Au moins 115 morts suite à des pluies et inondations en RD Congo', extrait: 'Au moins 115 personnes sont mortes et 12 portées disparues après les pluies diluviennes qui ont frappé la capitale congolaise Kinshasa ces derniers jours. Récit de David Gilberg.' }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "François Hollande relaie une vidéo de vœux générée par IA aux airs de clip de campagne",
+      "sujet": "Présidentielle 2027 : la vidéo de vœux de François Hollande",
+      "text": "L'ancien président **François Hollande** a relayé vendredi une vidéo de vœux réalisée avec l'**intelligence artificielle**, inspirée de la saga « **Retour vers le futur** » et publiée jeudi sur un compte X baptisé « Un meilleur futur ». On l'y voit remonter le temps pour parler à son double de 2017. Les rédactions y voient un clip aux allures de campagne, alors qu'il ne s'est pas prononcé sur une éventuelle candidature à la **présidentielle de 2027**.",
+      "why": "Le texte distingue le fait (une vidéo relayée) de l'interprétation (une préparation de candidature), que les médias formulent sous forme d'hypothèse. Il faut rester prudent : Hollande n'a rien annoncé.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/25/retour-pour-un-meilleur-futur-l-etrange-clip-relaye-par-francois-hollande-ou-il-apparait-comme-le-sauveur-de-la-france_6825268_823448.html", titre: '« Retour pour un meilleur futur » : l’étrange clip relayé par François Hollande où il apparaît comme le sauveur de la France', extrait: 'Cette vidéo, réalisée à l’aide de l’intelligence artificielle et inspirée de la saga « Retour vers le futur », a été publiée jeudi sur un compte X baptisé « Un meilleur futur » et relayée vendredi par l’ancien chef d’Etat.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html", titre: '"Je viens de 2026 et la situation est critique" : François Hollande partage une vidéo de vœux aux allures de clip de campagne pour la présidentielle', extrait: 'Alors qu\'il ne s\'est pas encore prononcé sur une possible candidature à l\'élection présidentielle, l\'ancien chef de l\'Etat a republié une vidéo de lui reprenant les codes de la saga "Retour vers le futur".' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/presidentielle-2027-francois-hollande-publie-une-video-de-voeux-aux-allures-de-clip-de-campagne-20261225_E3NSIVMDC5HOVAQ5VEEKOYGC54/", titre: 'Présidentielle 2027 : François Hollande publie une vidéo de vœux aux allures de clip de campagne', extrait: 'Dans un court métrage généré par IA et partagé ce vendredi 25 décembre sur les réseaux sociaux par l’ancien président socialiste, il se met en scène dans une mission de sauvetage de la France.' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-francois-hollande-publie-une-video-de-vux-pour-noel-aux-allures-de-clip-de-campagne-86daae06-0078-11f2-8655-5e6c9321deed", titre: 'Présidentielle 2027 : François Hollande publie une vidéo de vœux pour Noël aux allures de clip de campagne', extrait: 'Pour Noël, l’ancien président de la République François Hollande a partagé sur ses réseaux sociaux une vidéo de vœux, dans laquelle il revient dans le passé, pour intimer au François Hollande de mai 2017 (à une époque où il était encore pré...' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/politique/4272098-20261225-retour-meilleur-futur-si-video-voeux-francois-hollande-clip-campagne", titre: '« Retour pour un meilleur futur »… Et si la vidéo de vœux de François Hollande était un clip de campagne ?', extrait: 'Ce vendredi, François Hollande a partagé une vidéo conçue par IA et parodiant « Retour vers le futur ». « Le seul moyen de s’en sortir, c’est que tu travailles dur pendant les dix prochaines années », le voit-on dire à son double de 2017…' }
       ]
     }
   ],
@@ -1144,6 +1246,116 @@ window.SCOOP_DAYS['2026-12-25'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel est le bilan provisoire des pluies diluviennes à Kinshasa ?",
+          "c": [
+            "Au moins 115 morts et 12 disparus",
+            "Une dizaine de blessés",
+            "Au moins 15 morts",
+            "Aucune victime"
+          ],
+          "a": 0,
+          "x": "Les rédactions rapportent au moins 115 morts et 12 disparus.",
+          "qv": [
+            "Combien de morts compte-t-on à Kinshasa après les pluies ?",
+            "Quel bilan est avancé pour les inondations en RDC ?",
+            "Combien de personnes sont portées disparues à Kinshasa ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "La nuit du 23 au 24 décembre a été la plus meurtrière à Kinshasa.",
+          "a": true,
+          "x": "Elle a fait 81 morts, selon RFI.",
+          "vv": [
+            {
+              "q": "Kinshasa est une ville d'environ 1 million d'habitants.",
+              "a": false,
+              "x": "Le Figaro parle d'une mégapole d'environ 17 millions d'habitants."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Dans quel pays se trouve la ville de Kinshasa, frappée par des inondations meurtrières ?",
+          "a": [
+            "RDC",
+            "République démocratique du Congo",
+            "Congo-Kinshasa"
+          ],
+          "x": "Kinshasa est la capitale de la République démocratique du Congo.",
+          "qv": [
+            "De quel pays Kinshasa est-elle la capitale ?",
+            "Quel pays est touché par les pluies diluviennes de Noël autour de Kinshasa ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "De quelle saga cinématographique la vidéo de vœux relayée par François Hollande s'inspire-t-elle ?",
+          "c": [
+            "Retour vers le futur",
+            "Harry Potter",
+            "Star Wars",
+            "Matrix"
+          ],
+          "a": 0,
+          "x": "La vidéo générée par IA reprend les codes de « Retour vers le futur ».",
+          "qv": [
+            "Quel film est parodié dans la vidéo de Hollande ?",
+            "Quelle saga inspire le clip de vœux de l'ancien président ?",
+            "Quel titre est détourné en « Retour pour un meilleur futur » ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "François Hollande a annoncé sa candidature à la présidentielle de 2027 dans cette vidéo.",
+          "a": false,
+          "x": "Il ne s'est pas prononcé sur une éventuelle candidature : ce sont les médias qui évoquent un clip de campagne.",
+          "vv": [
+            {
+              "q": "La vidéo a été réalisée à l'aide de l'intelligence artificielle.",
+              "a": true,
+              "x": "Le Monde et Libération le précisent."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Comment s'appelle le compte X sur lequel la vidéo a été publiée jeudi ?",
+          "c": [
+            "Un meilleur futur",
+            "Retour vers 2017",
+            "Hollande 2027",
+            "Le futur proche"
+          ],
+          "a": 0,
+          "x": "Le Monde indique qu'elle a été publiée sur un compte X baptisé « Un meilleur futur ».",
+          "qv": [
+            "Sur quel compte la vidéo a-t-elle d'abord été publiée ?",
+            "Quel nom porte le compte X à l'origine du clip ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nAu moins 115 personnes sont mortes et 12 portées disparues après plusieurs jours de pluies diluviennes à Kinshasa, capitale de la RDC. La nuit du 23 au 24 décembre a été la plus meurtrière, avec 81 morts, selon RFI. Les médias évoquent glissements de terrain, rivières en crue et bâtiments effondrés dans une ville de 17 millions d'habitants à l'urbanisation anarchique.\n\nRédigez un **chapô** de 250 signes maximum.",
+          "max": 250,
+          "model": "Les pluies diluviennes ont fait au moins 115 morts et 12 disparus à Kinshasa, en RDC. La nuit du 23 au 24 décembre a été la plus meurtrière, avec 81 morts, selon RFI. Les infrastructures de la mégapole de 17 millions d'habitants sont inadaptées.",
+          "crit": [
+            "Donne le bilan (115 morts, 12 disparus)",
+            "Situe le lieu (Kinshasa, RDC)",
+            "Mentionne la nuit la plus meurtrière ou la source",
+            "Reste sous 250 signes"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [],
@@ -1162,6 +1374,13 @@ window.SCOOP_DAYS['2026-12-25'] = {
         12,
         13,
         14
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        15,
+        16
       ]
     }
   ]
