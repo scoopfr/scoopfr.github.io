@@ -1,37 +1,245 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-24T23:54:14.500Z' }, /*DATA*/{
- "date": "2026-12-24",
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-25T11:56:07.104Z' }, /*DATA*/{
+ "date": "2026-12-25",
  "videos": [
   {
-   "id": "WEzz6ltHCqQ",
-   "source": "TV5MONDE Info",
-   "title": "Russie-Ukraine : la trêve de Noël entre en vigueur",
-   "published": "2026-12-24T19:04:11+00:00",
-   "story": 1,
+   "id": "LNQ0R49Qr78",
+   "source": "franceinfo",
+   "title": "En Ukraine, la trêve de Noël menacée",
+   "published": "2026-12-25T09:08:49+00:00",
+   "story": 0,
    "curated": false
   },
   {
-   "id": "64tRxt6nrGI",
-   "source": "France 24",
-   "title": "Nvidia : la faille américaine face à la Chine",
-   "published": "2026-12-23T07:00:06+00:00",
-   "story": 2,
+   "id": "phHjg8HQ6Oc",
+   "source": "TF1 INFO",
+   "title": "Léon XIV prie pour que la \"paix de Noël se répande sur la terre\" lors de la messe du réveillon",
+   "published": "2026-12-25T09:30:38+00:00",
+   "story": 4,
    "curated": false
   },
   {
-   "id": "eJdJCglNtCE",
-   "source": "France 24",
-   "title": "Pérou : le bilan de la coulée de boue s’alourdit à 61 morts",
-   "published": "2026-12-24T15:00:07+00:00",
-   "story": 3,
-   "curated": false
-  },
-  {
-   "id": "Jg-HYORknq8",
-   "source": "euronews",
-   "title": "Pakistan : 27 morts dans un attentat-suicide visant des funérailles",
-   "published": "2026-12-24T18:51:14+00:00",
+   "id": "yQ9JCUhkNu8",
+   "source": "TF1 INFO",
+   "title": "Noël à la Maison-Blanche : l'appel de Donald et Melania Trump aux soldats américains",
+   "published": "2026-12-25T06:56:00+00:00",
    "story": 9,
+   "curated": false
+  },
+  {
+   "id": "ZjcGV7nBUds",
+   "source": "franceinfo",
+   "title": "Cancer du pancréas : Emmanuel Macron annonce l’accès accéléré au Rasonque",
+   "published": "2026-12-25T11:26:09+00:00",
+   "story": 10,
+   "curated": false
+  },
+  {
+   "id": "1MIoZNeBSCg",
+   "source": "France Culture",
+   "title": "Comment être fan de Harry Potter malgré la transphobie de son autrice",
+   "published": "2026-12-25T06:00:03+00:00",
+   "story": 11,
+   "curated": false
+  },
+  {
+   "id": "hZc-od6dwzs",
+   "source": "TV5MONDE Info",
+   "title": "Sahel-UE : un dialogue au point mort",
+   "published": "2026-12-25T11:40:15+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "plqWmNgzRww",
+   "source": "HugoDécrypte",
+   "title": "Le Français Cédric Doumbè a mis KO le youtubeur et boxeur americain Jake Paul",
+   "published": "2026-12-25T11:30:55+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "wQSLoTZBE08",
+   "source": "France Inter",
+   "title": "Une adaptation doit-elle forcément être fidèle à l'oeuvre originale pour être réussie ?",
+   "published": "2026-12-25T11:30:21+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "zREQMP8FOpI",
+   "source": "TF1 INFO",
+   "title": "Barbelés, chaînes tendues : attention, danger m0rtel en forêt",
+   "published": "2026-12-25T11:15:34+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "N9TXYiU8b7w",
+   "source": "RFI",
+   "title": "Retour sur les grands événements de l'année 2026",
+   "published": "2026-12-25T11:05:17+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "jrR_Tw4kIBs",
+   "source": "euronews",
+   "title": "Tempête hivernale aux États-Unis : des centaines de vols annulés en pleine période de Noël",
+   "published": "2026-12-25T11:00:50+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "aSismKiSkt8",
+   "source": "France Inter",
+   "title": "Noël moins cher : remplacer le saumon par de la truite française",
+   "published": "2026-12-25T11:00:37+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "TFf-9CE2lM4",
+   "source": "Libération",
+   "title": "L'année 2026 par les Unes de Libération - Partie 2",
+   "published": "2026-12-25T11:00:26+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "hwl3Ew4FYOg",
+   "source": "France Culture",
+   "title": "Qui a vraiment payé les autoroutes françaises ?",
+   "published": "2026-12-25T11:00:01+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Bf4a6le9jiI",
+   "source": "TF1 INFO",
+   "title": "1.000 euros distribués pour chaque nouveau bébé dans ce village de Moselle",
+   "published": "2026-12-25T10:30:17+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "MI4Se9UPWl8",
+   "source": "Le Parisien",
+   "title": "À Sydney, un Noël dans un froid inhabituel",
+   "published": "2026-12-25T10:13:21+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "0KZWjAF9RkI",
+   "source": "AFP",
+   "title": "Les Iraniens étranglés par la vie chère",
+   "published": "2026-12-25T10:05:50+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "DCDiDurTHj8",
+   "source": "AFP",
+   "title": "Sur le mur de séparation de Bethléem, la Vierge Marie et l'enfant Jésus avec un keffieh",
+   "published": "2026-12-25T10:04:21+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "pui1ZxnI0Yg",
+   "source": "euronews",
+   "title": "L'Italie et l'ONU lancent un projet pilote de formation professionnelle pour les réfugiés",
+   "published": "2026-12-25T09:50:46+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "UhtCiKX43rQ",
+   "source": "France Inter",
+   "title": "Cadeaux de Noël : que faire si nos enfants sont déçus ?",
+   "published": "2026-12-25T09:30:17+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "rkSw7-ks8K0",
+   "source": "Brut",
+   "title": "Brut. a 10 ans !",
+   "published": "2026-12-25T09:01:37+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "qqRqvK9ONRs",
+   "source": "TV5MONDE Info",
+   "title": "Afrique du sud : data centers et risques écologiques",
+   "published": "2026-12-25T09:00:39+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "qMQPtwZ_JM0",
+   "source": "TF1 INFO",
+   "title": "⏮️ Retour en 1995, quand Jacques et Bernadette Chirac recevaient des enfants à l'Élysée",
+   "published": "2026-12-25T09:00:30+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "WjmiOWp18iU",
+   "source": "Libération",
+   "title": "Les trois piliers de la méthode Mélenchon - Partie 7",
+   "published": "2026-12-25T09:00:14+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "7t0seFXSWC4",
+   "source": "TF1 INFO",
+   "title": "🥹 \"La journée, je ne vois personne...\" : des bénévoles offrent un Noël aux aînés isolés",
+   "published": "2026-12-25T08:30:19+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "zpkQQQIXJ4g",
+   "source": "AFP",
+   "title": "Des dameuses 100 % électriques en piste dans les Alpes",
+   "published": "2026-12-25T08:02:29+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "HPJlK03BnlQ",
+   "source": "France Inter",
+   "title": "Des rébus en images ou en trois dimensions : l'art du rébus",
+   "published": "2026-12-25T08:00:24+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "0Q8X0kQA98I",
+   "source": "Brut",
+   "title": "Un enfant appelle la police pour mettre sa mère en prison parce qu’elle a mangé sa glace",
+   "published": "2026-12-25T07:00:33+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "CjONHKeOzvg",
+   "source": "France Inter",
+   "title": "Les Saint-Jacques à la citronnelle de Fumiko Kono",
+   "published": "2026-12-25T06:00:01+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "E5A_n2Rd78Y",
+   "source": "franceinfo",
+   "title": "Savez-vous où est né le Père Noël ?",
+   "published": "2026-12-25T05:01:13+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -75,14 +283,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-24T23:54:14.500Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "OtF8hYq8xuo",
-   "source": "France Inter",
-   "title": "Le réveillon de Noël, ses préparatifs… et sa balade digestive !",
-   "published": "2026-12-24T20:00:24+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
    "id": "YULbdtIjU8c",
    "source": "TF1 INFO",
    "title": "Bébés déf*nestrés : hommage à Pantin",
@@ -107,218 +307,18 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-24T23:54:14.500Z' }, /*DAT
    "curated": false
   },
   {
+   "id": "WEzz6ltHCqQ",
+   "source": "TV5MONDE Info",
+   "title": "Russie-Ukraine : la trêve de Noël entre en vigueur",
+   "published": "2026-12-24T19:04:11+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
    "id": "fricCzQwMng",
    "source": "franceinfo",
    "title": "Le succès des jeux de société à Noël",
    "published": "2026-12-24T19:01:00+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "rMi97r2Ildo",
-   "source": "TF1 INFO",
-   "title": "Quel est le pire cadeau que Kevin Hart pourrait offrir à Dwayne Johnson ?",
-   "published": "2026-12-24T19:00:12+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "dZobzUkkoDM",
-   "source": "euronews",
-   "title": "L'Iran ne cédera pas aux sanctions américaines, affirme le ministre Araghchi",
-   "published": "2026-12-24T18:38:00+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "JGy4fdrvqpM",
-   "source": "France 24",
-   "title": "Le Nigéria ferme sa frontière avec le Niger face à l'afflux des réfugiés Mahamid",
-   "published": "2026-12-24T18:08:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "GUsNJ5qB1CY",
-   "source": "Le Figaro",
-   "title": "Blocus à la fac : quels étudiants sont les plus pénalisés ?",
-   "published": "2026-12-24T18:00:35+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "jrhGuuK7CQU",
-   "source": "euronews",
-   "title": "Quatre pétroliers incendiés par des mines marines dans le détroit d'Ormuz",
-   "published": "2026-12-24T17:51:00+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "KnykBXm-Its",
-   "source": "TF1 INFO",
-   "title": "🌕 Rio de Janeiro : une Super Lune illumine le Christ Rédempteur",
-   "published": "2026-12-24T17:31:40+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "MmSRbDjvRic",
-   "source": "Brut",
-   "title": "Faut-il demander à ses invités de retirer leurs chaussures ?",
-   "published": "2026-12-24T17:30:56+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "juYgDBmRmAk",
-   "source": "France Inter",
-   "title": "Cadeaux de Noël : pensez à la seconde main !",
-   "published": "2026-12-24T17:30:23+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "B2qNpkctxeA",
-   "source": "Le Parisien",
-   "title": "Ce Français a fini GTA VI avant tout le monde, sauf un joueur",
-   "published": "2026-12-24T17:21:44+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "hoGY2gAc-g8",
-   "source": "franceinfo",
-   "title": "Un réveillon gastronomique et solidaire sous la Madeleine",
-   "published": "2026-12-24T17:01:28+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "xKDMVLU0yys",
-   "source": "franceinfo",
-   "title": "Repas de Noël : comment éviter que ça tourne au clash ?",
-   "published": "2026-12-24T16:55:55+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "IUak-iSi9V8",
-   "source": "LCI",
-   "title": "Le survol de l'espace aérien par le traineau du Père Noël \"autorisé\" par la Préfecture de police",
-   "published": "2026-12-24T16:45:38+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "x__6Mb0J3dk",
-   "source": "France 24",
-   "title": "Ebola : le Kenya annonce la fin de l’épidémie sur son territoire",
-   "published": "2026-12-24T16:02:55+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "xcUAZY_TzjU",
-   "source": "franceinfo",
-   "title": "La Polynésie en alerte rouge pour le passage de la tempête Zita",
-   "published": "2026-12-24T16:00:47+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "-qlzoLz3gnw",
-   "source": "TF1 INFO",
-   "title": "🎄🎁 Le message de Marine !",
-   "published": "2026-12-24T16:00:04+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "SG7Dybv51PQ",
-   "source": "franceinfo",
-   "title": "Une tempête de neige paralyse les transports aux États-Unis",
-   "published": "2026-12-24T15:56:58+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "IowtPTR8hhY",
-   "source": "RFI",
-   "title": "Onu : pourquoi aucun candidat au poste de Secrétaire général ne fait consensus ?",
-   "published": "2026-12-24T15:45:34+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "bPRjd_DgyB4",
-   "source": "Libération",
-   "title": "Les jouets IA vont-ils passer un mauvais réveillon ?",
-   "published": "2026-12-24T15:31:45+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "NkS2F18TvoM",
-   "source": "euronews",
-   "title": "Sabotages russes : l'Europe peut-elle protéger son industrie de défense ?",
-   "published": "2026-12-24T15:12:55+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "YOmsqzUZjLE",
-   "source": "Brut",
-   "title": "La phobie de François Damiens sur les tournages",
-   "published": "2026-12-24T15:02:35+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "zNAg9icHJgo",
-   "source": "franceinfo",
-   "title": "Les nouveaux chiffres du complotisme en France",
-   "published": "2026-12-24T15:01:44+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "lnOiS6CQa1k",
-   "source": "HugoDécrypte",
-   "title": "Bonne nouvelle : un bébé de 6 mois a reçu une double greffe des poumons",
-   "published": "2026-12-24T15:01:41+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "kXjHC8A8Skw",
-   "source": "TF1 INFO",
-   "title": "Archives : voici les jouets qui cartonnaient pour Noël en 2003 !",
-   "published": "2026-12-24T15:00:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "BQKFkcHSNgc",
-   "source": "Le Figaro",
-   "title": "Professeurs, arbitres, élus : pourquoi sont-ils pris pour cibles ?",
-   "published": "2026-12-24T15:00:26+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "urHf5hYiQN4",
-   "source": "Le Parisien",
-   "title": "Chine : les robots humanoïdes embauchés au tri des colis",
-   "published": "2026-12-24T14:59:23+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "tSeE4DIAw-U",
-   "source": "France 24",
-   "title": "JOJ Dakar 2026 : des employés du COJOJ manifestent pour réclamer leurs salaires",
-   "published": "2026-12-24T14:28:20+00:00",
    "story": null,
    "curated": false
   }
