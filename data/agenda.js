@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2026-12-24T09:05:00+01:00",
-  "from": "2026-12-24",
-  "to": "2026-12-31",
+  "updated": "2026-12-25T09:05:00+01:00",
+  "from": "2026-12-25",
+  "to": "2027-01-01",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -138,37 +138,17 @@ window.SCOOP_AGENDA = {
     ],
     "Paris": [
       {
-        "id": "par-2026-12-13-greve-ligne-l",
-        "date": "2026-12-13",
-        "fin": "2026-12-24",
-        "titre": "Grève sur la ligne L du Transilien (Saint-Lazare), RER A perturbé",
-        "lieu": "Ligne L (gare Saint-Lazare et ouest de l'Île-de-France)",
-        "type": "greve",
-        "note": "Grève lancée le 13 décembre par SUD-Rail, CGT, Unsa, CFDT et FO, reconduite au moins jusqu'au lundi 21 décembre inclus ; selon Sortir à Paris (22 décembre, 8 h 36), « le préavis court depuis le 13 décembre sans date de fin » et aucune fin du mouvement n'est annoncée. RER A : trois trains sur quatre entre Nanterre-Préfecture et Cergy-le-Haut / Poissy, toute la journée les 22 et 23 décembre, et « le trafic restera perturbé le jeudi 24 décembre » ; le reste du RER A roule normalement. Aucun chiffre publié pour la ligne L après le 21 (un train sur deux ce jour-là). Prévisions du lendemain publiées chaque soir vers 17 h ; la date de fin indiquée ici est la dernière journée perturbée annoncée. Motif : le transfert d'environ 800 cheminots à la filiale SNCF Voyageurs Cœur Ouest. Ligne K : horaires modifiés pour « mouvement social local » du 21 décembre au 3 janvier.",
+        "id": "par-2026-grand-palais-patinoire",
+        "date": "2026-12-12",
+        "fin": "2027-01-06",
+        "titre": "Patinoire du Grand Palais",
+        "lieu": "Grand Palais (8e)",
+        "type": "culture",
+        "note": "Horaires non précisés dans la source.",
         "sources": [
           {
-            "name": "Sortir à Paris (22 décembre, 8 h 36)",
-            "url": "https://www.sortiraparis.com/actualites/a-paris/articles/361174-greve-ligne-l-et-rer-a-quel-trafic-jusqu-au-mercredi-23-decembre"
-          },
-          {
-            "name": "Sortir à Paris (info trafic du 22 décembre)",
-            "url": "https://www.sortiraparis.com/actualites/a-paris/articles/229644-transports-paris-metro-rer-trains"
-          },
-          {
-            "name": "Sortir à Paris (perturbations du 21 au 27 décembre)",
-            "url": "https://www.sortiraparis.com/actualites/a-paris/articles/291320-metro-rer-les-perturbations-a-paris-et-ile-de-france-cette-semaine-du-21-au-27-decembre-2026"
-          },
-          {
-            "name": "DéplacementsPros (18 décembre)",
-            "url": "https://www.deplacementspros.com/transport/ligne-l-rer-a-la-greve-reconduite-jusqu-au-lundi-21-decembre"
-          },
-          {
-            "name": "Jean-Marc Morandini (AFP)",
-            "url": "https://www.jeanmarcmorandini.com/article-660321-transports-en-ile-de-france-la-greve-reconduite-jusqu-a-lundi-des-perturbations-a-prevoir-en-banlieue-ouest-de-paris-les-details-ici.html"
-          },
-          {
-            "name": "Stéphane Larue (17 décembre, mis à jour le 19)",
-            "url": "https://stephanelarue.com/greve-ligne-l-un-train-sur-deux-vendredi-larret-de-travail-court-jusqua-lundi/"
+            "name": "Sortir à Paris (1er janvier 2027, mis à jour le 18 décembre)",
+            "url": "https://www.sortiraparis.com/en/news/in-paris/guides/361690-what-to-do-in-paris-on-friday-january-1-2027-events-and-outings-on-the-day"
           }
         ]
       },
@@ -179,7 +159,7 @@ window.SCOOP_AGENDA = {
         "titre": "RER B interrompu entre Antony et Le Guichet (Orsay) après un incendie à Massy-Palaiseau",
         "lieu": "RER B, entre Antony et Le Guichet (bus de remplacement avec changement à Massy-Palaiseau)",
         "type": "autre",
-        "note": "Incendie le 19 décembre dans un local technique de la gare de Massy-Palaiseau. Selon la RATP (mise à jour du 23 décembre, 23 h), le trafic entre Antony et Le Guichet « ne reprendra pas cette semaine » et la remise en état complète prendra « plusieurs semaines » ; aucune date de reprise annoncée (la date de fin indiquée ici n'est que celle de la fenêtre de l'agenda). Bus de remplacement entre La Croix-de-Berny et Le Guichet, avec changement à Massy-Palaiseau ; Orlyval sans supplément depuis Antony pour les passes Navigo annuels ou mensuels (hors Liberté +), durée non précisée. Le 23 décembre : deux trains sur trois au centre de la ligne, trois sur quatre au nord, un toutes les 20 minutes entre Le Guichet et Saint-Rémy-lès-Chevreuse. Par ailleurs, en semaine dès 22 h 45, le RER B est coupé entre Châtelet-Les Halles et Aéroport CDG 2 / Mitry-Claye jusqu'au 31 décembre.",
+        "note": "Incendie le 19 décembre dans un local technique de la gare de Massy-Palaiseau. Selon la RATP (mise à jour du 23 décembre, 23 h), le trafic entre Antony et Le Guichet « ne reprendra pas cette semaine » et la remise en état complète prendra « plusieurs semaines » ; aucune date de reprise annoncée. Mise à jour de Stéphane Larue (24 décembre, 12 h 21) : les dégâts sont « plus importants qu'estimé au départ » et la reprise devrait d'abord se faire avec une offre réduite (la date de fin indiquée ici n'est que celle de la fenêtre de l'agenda). Bus de remplacement entre La Croix-de-Berny et Le Guichet, avec changement à Massy-Palaiseau ; Orlyval sans supplément depuis Antony pour les passes Navigo annuels ou mensuels (hors Liberté +), durée non précisée. Le 23 décembre : deux trains sur trois au centre de la ligne, trois sur quatre au nord, un toutes les 20 minutes entre Le Guichet et Saint-Rémy-lès-Chevreuse. Par ailleurs, en semaine dès 22 h 45, le RER B est coupé entre Châtelet-Les Halles et Aéroport CDG 2 / Mitry-Claye jusqu'au 31 décembre.",
         "sources": [
           {
             "name": "RATP (incident RER B, mis à jour le 23 décembre)",
@@ -359,24 +339,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "lil-2026-12-21-collecte-glaneurs",
-        "date": "2026-12-21",
-        "fin": "2026-12-24",
-        "titre": "Collecte solidaire de Noël au profit des bénéficiaires de la Tente des Glaneurs",
-        "lieu": "La Nouvelle Aventure, 356 rue Léon-Gambetta (fermé le mercredi)",
-        "type": "solidarite",
-        "sources": [
-          {
-            "name": "Lille Addict (21-27 décembre)",
-            "url": "https://lilleaddict.fr/actus-lille/que-faire-a-lille-et-aux-alentours-du-21-au-27-decembre-2026.html"
-          },
-          {
-            "name": "Ville de Lille",
-            "url": "https://www.lille.fr/Evenements/Collecte-solidaire-au-profit-des-beneficiaires-de-la-Tente-des-Glaneurs"
-          }
-        ]
-      },
-      {
         "id": "lil-2026-eclats-du-rire",
         "date": "2026-12-21",
         "fin": "2027-01-03",
@@ -408,6 +370,21 @@ window.SCOOP_AGENDA = {
           {
             "name": "Info-Lux (que faire à Lille cet hiver)",
             "url": "https://www.info-lux.com/que-faire-a-lille-hiver-2026-2027-sorties-expos-concerts/pays/france/haut-de-france/nord/lille/"
+          }
+        ]
+      },
+      {
+        "id": "lil-2026-12-31-saint-so",
+        "date": "2026-12-31",
+        "heure": "21:00",
+        "titre": "Soirée gratuite du Nouvel An (house et techno) à la gare Saint-Sauveur",
+        "lieu": "Bistrot de St So, 17 boulevard Jean-Baptiste-Lebas",
+        "type": "culture",
+        "note": "Entrée gratuite, organisée par La Bonne Fête et System-D. Aucun feu d'artifice annoncé à Lille selon la source.",
+        "sources": [
+          {
+            "name": "Évous (Nouvel An 2027 en France)",
+            "url": "https://www.evous.fr/Guides-France/nouvel-an-en-France-les-meilleurs-reveillons-villes-par-villes/"
           }
         ]
       }
@@ -462,7 +439,7 @@ window.SCOOP_AGENDA = {
         "titre": "Grève perlée CGT sur le réseau TCL (métros, funiculaires) : coupures quotidiennes par créneaux",
         "lieu": "Réseau TCL (métro exploité par RATP Dev Lyon)",
         "type": "greve",
-        "note": "Depuis le 14 décembre, « grève perlée reconductible » avec interruptions quotidiennes sur les métros et funiculaires. Mercredi 23 : métro B arrêté 12 h 30 - 14 h, 18 h 45 - 19 h et 20 h 30 - 22 h ; métros A et D et funiculaires interrompus en soirée jusqu'à 22 h. Préavis CGT jusqu'au 31 décembre selon Stéphane Larue ; selon DéplacementsPros (21 décembre), « un préavis couvrant le mois de janvier a d'ores et déjà été déposé ». Créneaux des jours suivants annoncés la veille sur tcl.fr. Métro C fermé pour panne technique (bus relais Cuire - Hôtel de Ville), sans lien avec la grève. Revendication : 200 euros brut de plus par mois.",
+        "note": "Depuis le 14 décembre, « grève perlée reconductible » avec interruptions quotidiennes sur les métros et funiculaires. Mercredi 23 : métro B arrêté 12 h 30 - 14 h, 18 h 45 - 19 h et 20 h 30 - 22 h ; métros A et D et funiculaires interrompus en soirée jusqu'à 22 h. Préavis CGT jusqu'au 31 décembre selon Stéphane Larue ; selon DéplacementsPros (21 décembre), « un préavis couvrant le mois de janvier a d'ores et déjà été déposé ». Créneaux des jours suivants annoncés la veille sur tcl.fr. Métro C fermé pour panne technique (bus relais Cuire - Hôtel de Ville), sans lien avec la grève. Revendication : 200 euros brut de plus par mois. Selon Stéphane Larue (19 décembre), RATP Dev renvoie les hausses de salaire aux négociations annuelles de février 2027 et aucune réunion n'est prévue avant la fin du préavis. Aucun créneau publié dans nos sources pour les 25 décembre et jours suivants.",
         "sources": [
           {
             "name": "Stéphane Larue (mis à jour le 22 décembre)",
@@ -487,6 +464,10 @@ window.SCOOP_AGENDA = {
           {
             "name": "Lyon Mag (15 décembre)",
             "url": "https://www.lyonmag.com/article/155459/greve-des-tcl-a-lyon-de-nouvelles-perturbations-sur-les-metros-et-funiculaires-ce-mardi"
+          },
+          {
+            "name": "Stéphane Larue (19 décembre)",
+            "url": "https://stephanelarue.com/greve-tcl-ratp-dev-renvoie-les-hausses-de-salaire-a-fevrier-metros-coupes-samedi/"
           }
         ]
       },
@@ -631,22 +612,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "mrs-2026-terrasses-port-noel",
-        "date": "2026-12-21",
-        "fin": "2026-12-24",
-        "heure": "10:00",
-        "titre": "Noël aux Terrasses du Port : carrousel et labyrinthe gratuits",
-        "lieu": "Les Terrasses du Port (10 h - 20 h)",
-        "type": "culture",
-        "note": "Père Noël présent jusqu'au 24 décembre, 10 h - 19 h 30.",
-        "sources": [
-          {
-            "name": "Marseille Tourisme (Noël)",
-            "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/animations-noel-marseille/"
-          }
-        ]
-      },
-      {
         "id": "mrs-2026-12-30-hockey-spartiates-nice",
         "date": "2026-12-30",
         "titre": "Hockey sur glace : Spartiates de Marseille - Nice",
@@ -672,6 +637,24 @@ window.SCOOP_AGENDA = {
           {
             "name": "Marseille Tourisme (où fêter le Nouvel An, mis à jour le 22 décembre)",
             "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/ou-feter-le-jour-de-lan/"
+          }
+        ]
+      },
+      {
+        "id": "mrs-2026-12-31-friche-belle-de-mai",
+        "date": "2026-12-31",
+        "titre": "Réveillon à la Friche la Belle de Mai : 8 heures de musique non-stop",
+        "lieu": "Friche la Belle de Mai, 41 rue Jobin (3e)",
+        "type": "culture",
+        "note": "Horaire non indiqué dans la source. Aucun feu d'artifice municipal annoncé au Vieux-Port pour le 31 décembre ; le spectacle de drones du 20 décembre a été annulé sans report.",
+        "sources": [
+          {
+            "name": "Marseille Tourisme (mis à jour le 22 décembre)",
+            "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/ou-feter-le-jour-de-lan/"
+          },
+          {
+            "name": "Fréquence Sud",
+            "url": "https://www.frequence-sud.fr/art-107567-drones_et_feu_d_artifice_sur_le_vieux-port__rendez-vous_le_dimanche_20_decembre_a_19h_a_marseille_marseille"
           }
         ]
       }
@@ -808,6 +791,21 @@ window.SCOOP_AGENDA = {
           {
             "name": "Stéphane Larue (réveillon à Toulouse, 18 décembre)",
             "url": "https://stephanelarue.com/reveillon-du-nouvel-an-2026-a-toulouse-les-soirees-et-sorties-du-31-decembre/"
+          }
+        ]
+      },
+      {
+        "id": "tls-2026-12-31-tisseo-nuit",
+        "date": "2026-12-31",
+        "fin": "2027-01-01",
+        "titre": "Nuit du réveillon : métros A et B toute la nuit",
+        "lieu": "Réseau Tisséo",
+        "type": "autre",
+        "note": "Selon Évous : métros A et B toute la nuit, tram T1 jusque vers 2 h, Linéo et bus jusque vers 1 h.",
+        "sources": [
+          {
+            "name": "Évous (Nouvel An 2027 en France)",
+            "url": "https://www.evous.fr/Guides-France/nouvel-an-en-France-les-meilleurs-reveillons-villes-par-villes/"
           }
         ]
       }
