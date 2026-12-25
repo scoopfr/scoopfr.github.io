@@ -532,6 +532,24 @@ window.SCOOP_DAYS['2026-12-25'] = {
           "name": "20 Minutes",
           "url": "https://www.20minutes.fr/politique/4272098-20261225-retour-meilleur-futur-si-video-voeux-francois-hollande-clip-campagne", titre: '« Retour pour un meilleur futur »… Et si la vidéo de vœux de François Hollande était un clip de campagne ?', extrait: 'Ce vendredi, François Hollande a partagé une vidéo conçue par IA et parodiant « Retour vers le futur ». « Le seul moyen de s’en sortir, c’est que tu travailles dur pendant les dix prochaines années », le voit-on dire à son double de 2017…' }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "El Niño : 73 morts dans une coulée de boue au Pérou, record de crue à Asunción",
+      "sujet": "Les inondations meurtrières en Amérique du Sud",
+      "text": "Le bilan de la **coulée de boue** survenue lundi 21 décembre au **Pérou**, à San Gabán, s'est de nouveau alourdi vendredi : **73 morts**, selon une autorité municipale, et une soixantaine de disparus dans les Andes selon Libération. Au **Paraguay**, le fleuve Paraguay a atteint un **niveau record** à **Asunción** jeudi soir, et les inondations ont fait **28 morts** depuis le 8 décembre. Le Monde relie ces pluies à l'épisode **El Niño** 2026-2027, le plus intense jamais observé depuis 1950 selon l'Organisation météorologique mondiale.",
+      "why": "Les bilans sont provisoires et évoluent d'heure en heure. Le lien avec El Niño est celui que font les rédactions et l'OMM : un phénomène climatique, pas la cause unique de chaque drame.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/25/perou-le-bilan-de-la-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino-s-alourdit-a-73-morts_6825303_3210.html", titre: 'Pérou : le bilan de la coulée de boue, provoquée par des pluies liées à El Niño, s’alourdit à 73 morts', extrait: 'L’épisode El Niño 2026-2027 est officiellement le plus intense jamais observé depuis le début des relevés modernes en 1950, comme annoncé par l’Organisation météorologique mondiale (OMM) début décembre.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/amerique/el-nino-au-perou-54-morts-dans-une-nouvelle-coulee-de-boue-dans-les-andes-20261223_DDQ3MABEV5D4PBO3CCRQKBNBLM/", titre: 'El Niño au Pérou : un nouveau bilan de 73 morts dans la coulée de boue à San Gabán', extrait: 'Le dernier bilan de ce vendredi 25 décembre fait également état d’une soixantaine de disparus dans les Andes. La semaine dernière, une coulée de boue dans une autre province andine a fait au moins 19 morts.' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/monde/perou/au-perou-le-bilan-de-la-coulee-de-boue-salourdit-de-nouveau-a-73-morts-b6e550be-0097-11f2-8655-5e6c9321deed", titre: 'Au Pérou, le bilan de la coulée de boue s’alourdit de nouveau à 73 morts', extrait: 'Le bilan de la coulée de boue mortelle qui a frappé le Pérou lundi 21 décembre s’est de nouveau alourdi vendredi. 73 personnes ont perdu la vie dans ce drame a indiqué une autorité municipale.' }
+      ]
     }
   ],
   "memo": [
@@ -1356,6 +1374,58 @@ window.SCOOP_DAYS['2026-12-25'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel est le dernier bilan de la coulée de boue survenue au Pérou le 21 décembre ?",
+          "c": ["73 morts", "7 morts", "Aucun mort", "730 morts"],
+          "a": 0,
+          "x": "Une autorité municipale a fait état de 73 morts vendredi, selon Ouest-France.",
+          "qv": ["Combien de morts compte-t-on après la coulée de boue au Pérou ?", "Quel bilan est avancé pour San Gabán ?"]
+        },
+        {
+          "t": "vf",
+          "q": "Le fleuve Paraguay a atteint un niveau record à Asunción.",
+          "a": true,
+          "x": "C'est ce que rapportent Le Monde et Ouest-France, jeudi 24 décembre dans la soirée.",
+          "vv": [{"q": "Les inondations ont fait 28 morts au Paraguay depuis le 8 décembre.", "a": true, "x": "Bilan donné par Ouest-France."}]
+        },
+        {
+          "t": "input",
+          "q": "Quel phénomène climatique est mis en cause dans ces pluies en Amérique du Sud ?",
+          "a": ["El Niño", "El Nino"],
+          "x": "Les rédactions relient ces pluies à El Niño, dont l'épisode 2026-2027 est le plus intense depuis 1950, selon l'OMM.",
+          "qv": ["Comment s'appelle le phénomène climatique lié à ces inondations ?"]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel organisme a annoncé début décembre que cet épisode El Niño est le plus intense jamais observé ?",
+          "c": ["L'Organisation météorologique mondiale", "L'ONU Femmes", "L'OMC", "L'OTAN"],
+          "a": 0,
+          "x": "Le Monde cite l'Organisation météorologique mondiale (OMM), depuis le début des relevés modernes en 1950.",
+          "qv": ["Qui a annoncé que l'épisode El Niño 2026-2027 est le plus intense depuis 1950 ?"]
+        },
+        {
+          "t": "vf",
+          "q": "Le bilan de 73 morts au Pérou est définitif.",
+          "a": false,
+          "x": "Il s'est de nouveau alourdi vendredi et une soixantaine de personnes sont portées disparues, selon Libération.",
+          "vv": [{"q": "La coulée de boue s'est produite dans les Andes péruviennes.", "a": true, "x": "Libération évoque les Andes, à San Gabán."}]
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nLe bilan de la coulée de boue du 21 décembre au Pérou, à San Gabán, atteint 73 morts selon une autorité municipale, et une soixantaine de personnes sont portées disparues dans les Andes, selon Libération. Au Paraguay, le fleuve Paraguay a atteint un niveau record à Asunción et les inondations ont fait 28 morts depuis le 8 décembre. Les rédactions relient ces pluies à El Niño.\n\nRédigez un **chapô** de 250 signes maximum.",
+          "max": 250,
+          "model": "La coulée de boue du 21 décembre au Pérou a fait 73 morts et une soixantaine de disparus. Au Paraguay, le fleuve atteint un niveau record à Asunción, avec 28 morts. Les pluies sont liées à El Niño, selon Le Monde.",
+          "crit": ["Donne le bilan (73 morts au Pérou)", "Mentionne le Paraguay ou le fleuve record", "Cite El Niño comme contexte", "Reste sous 250 signes"]
+        }
+      ]
     }
   ],
   "shorts": [],
@@ -1381,6 +1451,12 @@ window.SCOOP_DAYS['2026-12-25'] = {
       "stories": [
         15,
         16
+      ]
+    },
+    {
+      "at": "21:00",
+      "stories": [
+        17
       ]
     }
   ]
