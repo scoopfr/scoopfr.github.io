@@ -49,16 +49,28 @@ window.SCOOP_DAYS['2026-12-25'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-vladimir-poutine-n-envisage-pas-un-cessez-le-feu-plus-long-que-les-trois-treves-negociees-pour-noel-et-le-nouvel-an_6823647_3210.html", titre: 'EN DIRECT, guerre en Ukraine : Vladimir Poutine n’envisage pas un cessez-le-feu plus long que les trois trêves négociées pour Noël et le Nouvel An', extrait: 'Le premier des trois cessez-le-feu de quarante-huit heures prévus entre la Russie et l’Ukraine autour des festivités de fin d’année doit s’achever vendredi à 22 heures, heure de Paris. Le président russe a affirmé que Moscou n’avait reçu « ...' },
+          "url": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-vladimir-poutine-n-envisage-pas-un-cessez-le-feu-plus-long-que-les-trois-treves-negociees-pour-noel-et-le-nouvel-an_6823647_3210.html",
+          "titre": "EN DIRECT, guerre en Ukraine : Vladimir Poutine n’envisage pas un cessez-le-feu plus long que les trois trêves négociées pour Noël et le Nouvel An",
+          "extrait": "Le premier des trois cessez-le-feu de quarante-huit heures prévus entre la Russie et l’Ukraine autour des festivités de fin d’année doit s’achever vendredi à 22 heures, heure de Paris. Le président russe a affirmé que Moscou n’avait reçu « ..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261224-en-direct-ukraine-kiev-et-moscou-s-accusent-mutuellement-de-violer-la-tr%C3%AAve-de-no%C3%ABl-malgr%C3%A9-une-situation-calme", titre: 'Guerre en Ukraine: une première journée de trêve globalement respectée malgré des «violations»', extrait: 'Le président ukrainien a fait état jeudi 24 décembre d\'une situation « calme » dans l\'ensemble en Ukraine à l\'occasion du cessez-le-feu de Noël entre Moscou et Kiev, entrée en vigueur mercredi soir. Mais Volodymyr Zelensky évoque certaines ...' },
+          "url": "https://www.rfi.fr/fr/europe/20261224-en-direct-ukraine-kiev-et-moscou-s-accusent-mutuellement-de-violer-la-tr%C3%AAve-de-no%C3%ABl-malgr%C3%A9-une-situation-calme",
+          "titre": "Guerre en Ukraine: une première journée de trêve globalement respectée malgré des «violations»",
+          "extrait": "Le président ukrainien a fait état jeudi 24 décembre d'une situation « calme » dans l'ensemble en Ukraine à l'occasion du cessez-le-feu de Noël entre Moscou et Kiev, entrée en vigueur mercredi soir. Mais Volodymyr Zelensky évoque certaines ..."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/24/lukraine-et-ses-allies-appellent-la-russie-a-prolonger-la-treve-de-noel-jusquen-janvier", titre: 'L\'Ukraine et ses alliés appellent la Russie à prolonger la trêve de Noël jusqu\'en janvier', extrait: 'L\'Ukraine et la Russie ont convenu de trois cessez-le-feu distincts de 48 heures entre le 24 décembre et le Noël orthodoxe, le 6 janvier.' },
+          "url": "https://fr.euronews.com/2026/12/24/lukraine-et-ses-allies-appellent-la-russie-a-prolonger-la-treve-de-noel-jusquen-janvier",
+          "titre": "L'Ukraine et ses alliés appellent la Russie à prolonger la trêve de Noël jusqu'en janvier",
+          "extrait": "L'Ukraine et la Russie ont convenu de trois cessez-le-feu distincts de 48 heures entre le 24 décembre et le Noël orthodoxe, le 6 janvier."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve", titre: 'Le cessez-le-feu de Noël entre la Russie et l\'Ukraine globalement respecté, malgré des violations', extrait: 'La trêve temporaire entre la Russie et l\'Ukraine, mise en place à l\'occasion de Noël, semble tenir jeudi, selon les propos du président russe Vladimir Poutine qui affirme qu\'"elle est respectée par les deux parties" malgré quelques "violati...' }
+          "url": "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve",
+          "titre": "Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté, malgré des violations",
+          "extrait": "La trêve temporaire entre la Russie et l'Ukraine, mise en place à l'occasion de Noël, semble tenir jeudi, selon les propos du président russe Vladimir Poutine qui affirme qu'\"elle est respectée par les deux parties\" malgré quelques \"violati..."
+        }
       ]
     },
     {
@@ -70,10 +82,16 @@ window.SCOOP_DAYS['2026-12-25'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html", titre: 'Donald Trump ne mettra pas son veto à la loi restreignant les exportations de puces informatiques', extrait: 'Le président américain avait depuis longtemps exprimé des réserves sur la restriction des exportations de puces et laissé planer le doute sur un possible veto à cette loi, adoptée lundi par le Congrès.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html",
+          "titre": "Donald Trump ne mettra pas son veto à la loi restreignant les exportations de puces informatiques",
+          "extrait": "Le président américain avait depuis longtemps exprimé des réserves sur la restriction des exportations de puces et laissé planer le doute sur un possible veto à cette loi, adoptée lundi par le Congrès."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2309518/trump-loi-restriction-exportations-puces", titre: 'Trump n’opposera pas son veto à la loi sur la restriction des exportations de puces', extrait: 'Le président américain en a fait l’annonce jeudi, malgré ses réserves et le risque d’une riposte de Pékin.' },
+          "url": "https://ici.radio-canada.ca/article/info/2309518/trump-loi-restriction-exportations-puces",
+          "titre": "Trump n’opposera pas son veto à la loi sur la restriction des exportations de puces",
+          "extrait": "Le président américain en a fait l’annonce jeudi, malgré ses réserves et le risque d’une riposte de Pékin."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/economie/malgre-le-durcissement-des-exportations-de-puces-adopte-par-le-congres-washington-et-pekin-prolongent-une-treve-commerciale-fragilisee"
@@ -89,16 +107,28 @@ window.SCOOP_DAYS['2026-12-25'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html#xtor=RSS-3-[lestitres]", titre: 'Le paiement en ligne des contraventions est suspendu "à titre conservatoire" après une suspicion de cyberattaque, annonce le ministère de l\'Intérieur', extrait: 'Le paiement en ligne des contraventions est suspendu après une suspicion de fuite de données visant l’ANTAI. Jusqu’à 2,7 millions de références d’amendes pourraient être concernées.' },
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html#xtor=RSS-3-[lestitres]",
+          "titre": "Le paiement en ligne des contraventions est suspendu \"à titre conservatoire\" après une suspicion de cyberattaque, annonce le ministère de l'Intérieur",
+          "extrait": "Le paiement en ligne des contraventions est suspendu après une suspicion de fuite de données visant l’ANTAI. Jusqu’à 2,7 millions de références d’amendes pourraient être concernées."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/le-systeme-de-telepaiement-des-contraventions-probablement-victime-de-cyberattaque-l-acces-au-site-suspendu-20261224", titre: 'Le système de télépaiement des contraventions probablement victime d’une cyberattaque, l\'accès au site suspendu', extrait: 'Le ministère a précisé «que les données concernées sont abritées par le prestataire de l’Antai pour les démarches de télépaiement et non sur le site de l’Antai même».' },
+          "url": "https://www.lefigaro.fr/secteur/high-tech/le-systeme-de-telepaiement-des-contraventions-probablement-victime-de-cyberattaque-l-acces-au-site-suspendu-20261224",
+          "titre": "Le système de télépaiement des contraventions probablement victime d’une cyberattaque, l'accès au site suspendu",
+          "extrait": "Le ministère a précisé «que les données concernées sont abritées par le prestataire de l’Antai pour les démarches de télépaiement et non sur le site de l’Antai même»."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/societe/police-justice/cyberattaque-un-systeme-de-messagerie-du-ministere-de-linterieur-cible-20261224_ZDGGT6ZFV5HK3CQIPZ6GMEUHPA/", titre: 'Cyberattaque : un système de messagerie du ministère de l’Intérieur ciblé', extrait: 'Selon la place Beauvau, sur les 15 O00 comptes des agents administratifs utilisant la plateforme, «moins d’une vingtaine» auraient été touchés. La DGSI a été saisie de l’enquête, indique le parquet de Paris ce jeudi 24 décembre.' },
+          "url": "https://www.liberation.fr/societe/police-justice/cyberattaque-un-systeme-de-messagerie-du-ministere-de-linterieur-cible-20261224_ZDGGT6ZFV5HK3CQIPZ6GMEUHPA/",
+          "titre": "Cyberattaque : un système de messagerie du ministère de l’Intérieur ciblé",
+          "extrait": "Selon la place Beauvau, sur les 15 O00 comptes des agents administratifs utilisant la plateforme, «moins d’une vingtaine» auraient été touchés. La DGSI a été saisie de l’enquête, indique le parquet de Paris ce jeudi 24 décembre."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/societe/4272062-20261224-cyberattaque-service-paiement-ligne-contraventions-suspendu?at_medium=display&at_campaign=149", titre: 'Cyberattaque : Le service de paiement en ligne des contraventions suspendu', extrait: 'Le paiement en ligne des amendes a été suspendu par précaution, jeudi, en raison d’une suspicion de cyberattaque visant l’Antai. Le ministère de l’Intérieur assure qu’aucune donnée personnelle n’est concernée' }
+          "url": "https://www.20minutes.fr/societe/4272062-20261224-cyberattaque-service-paiement-ligne-contraventions-suspendu?at_medium=display&at_campaign=149",
+          "titre": "Cyberattaque : Le service de paiement en ligne des contraventions suspendu",
+          "extrait": "Le paiement en ligne des amendes a été suspendu par précaution, jeudi, en raison d’une suspicion de cyberattaque visant l’Antai. Le ministère de l’Intérieur assure qu’aucune donnée personnelle n’est concernée"
+        }
       ]
     },
     {
@@ -110,13 +140,22 @@ window.SCOOP_DAYS['2026-12-25'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/24/agression-raciste-a-lisieux-un-homme-en-detention-provisoire-soupconne-d-avoir-voulu-percuter-trois-enfants-noirs-avec-sa-voiture_6825093_3224.html", titre: 'Agression raciste à Lisieux : un homme en détention provisoire, soupçonné d’avoir voulu percuter trois enfants noirs avec sa voiture', extrait: 'Un homme de 33 ans a été interpellé le 17 décembre dans la ville normande, soupçonné de gestes racistes et d’avoir menacé de renverser avec sa voiture trois enfants noirs d’une même famille le 15 décembre. Il sera jugé le 15 février pour « ...' },
+          "url": "https://www.lemonde.fr/societe/article/2026/12/24/agression-raciste-a-lisieux-un-homme-en-detention-provisoire-soupconne-d-avoir-voulu-percuter-trois-enfants-noirs-avec-sa-voiture_6825093_3224.html",
+          "titre": "Agression raciste à Lisieux : un homme en détention provisoire, soupçonné d’avoir voulu percuter trois enfants noirs avec sa voiture",
+          "extrait": "Un homme de 33 ans a été interpellé le 17 décembre dans la ville normande, soupçonné de gestes racistes et d’avoir menacé de renverser avec sa voiture trois enfants noirs d’une même famille le 15 décembre. Il sera jugé le 15 février pour « ..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/societe/racisme/a-lisieux-un-homme-place-en-detention-provisoire-apres-une-agression-raciste-d-enfants_8343374.html#xtor=RSS-3-[lestitres]", titre: 'A Lisieux, un homme placé en détention provisoire après une agression raciste d\'enfants', extrait: 'Le trentenaire, "sans antécédents judiciaires", est aussi suspecté d\'avoir proféré des menaces de mort racistes sur un couple le 17 novembre.' },
+          "url": "https://www.franceinfo.fr/societe/racisme/a-lisieux-un-homme-place-en-detention-provisoire-apres-une-agression-raciste-d-enfants_8343374.html#xtor=RSS-3-[lestitres]",
+          "titre": "A Lisieux, un homme placé en détention provisoire après une agression raciste d'enfants",
+          "extrait": "Le trentenaire, \"sans antécédents judiciaires\", est aussi suspecté d'avoir proféré des menaces de mort racistes sur un couple le 17 novembre."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/faits-divers/imitation-de-singe-menaces-de-mort-suspecte-incarcere-ce-que-l-on-sait-de-l-agression-raciste-d-enfants-a-lisieux-20261224", titre: 'Imitation de singe, menaces de mort, suspecté incarcéré… Ce que l’on sait de l’agression raciste d’enfants à Lisieux', extrait: 'Un homme de 33 ans, soupçonné d’avoir agressé des enfants en proférant des insultes racistes à Lisieux le 15 décembre, a été placé en détention provisoire. Le suspect est également mis en cause dans deux autres affaires à caractère raciste.' }
+          "url": "https://www.lefigaro.fr/faits-divers/imitation-de-singe-menaces-de-mort-suspecte-incarcere-ce-que-l-on-sait-de-l-agression-raciste-d-enfants-a-lisieux-20261224",
+          "titre": "Imitation de singe, menaces de mort, suspecté incarcéré… Ce que l’on sait de l’agression raciste d’enfants à Lisieux",
+          "extrait": "Un homme de 33 ans, soupçonné d’avoir agressé des enfants en proférant des insultes racistes à Lisieux le 15 décembre, a été placé en détention provisoire. Le suspect est également mis en cause dans deux autres affaires à caractère raciste."
+        }
       ]
     },
     {
@@ -128,16 +167,28 @@ window.SCOOP_DAYS['2026-12-25'] = {
       "sources": [
         {
           "name": "Le Figaro (AFP)",
-          "url": "https://www.lefigaro.fr/flash-actu/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repande-sur-toute-la-terre-20261224", titre: 'Le pape Léon XIV espère que «la paix de Noël» se répande sur toute la terre', extrait: '«Que cette paix de Noël croisse et se répande aujourd’hui dans le monde entier», a déclaré le pape dans son homélie lors de la messe de la veille de Noël à la basilique Saint-Pierre de Rome.' },
+          "url": "https://www.lefigaro.fr/flash-actu/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repande-sur-toute-la-terre-20261224",
+          "titre": "Le pape Léon XIV espère que «la paix de Noël» se répande sur toute la terre",
+          "extrait": "«Que cette paix de Noël croisse et se répande aujourd’hui dans le monde entier», a déclaré le pape dans son homélie lors de la messe de la veille de Noël à la basilique Saint-Pierre de Rome."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/monde/20261225-de-rome-%C3%A0-bethl%C3%A9em-les-appels-%C3%A0-la-paix-au-c%C5%93ur-des-pri%C3%A8res-de-no%C3%ABl", titre: 'De Rome à Bethléem, les appels à la paix au cœur des prières de Noël', extrait: 'À Rome comme à Bethléem, les célébrations du réveillon de Noël ont été l\'occasion d\'appels à la paix et à l\'espérance dans un monde meurtri par les conflits. Le pape Léon XIV, qui célèbre le deuxième Noël de son pontificat, doit prononcer c...' },
+          "url": "https://www.rfi.fr/fr/monde/20261225-de-rome-%C3%A0-bethl%C3%A9em-les-appels-%C3%A0-la-paix-au-c%C5%93ur-des-pri%C3%A8res-de-no%C3%ABl",
+          "titre": "De Rome à Bethléem, les appels à la paix au cœur des prières de Noël",
+          "extrait": "À Rome comme à Bethléem, les célébrations du réveillon de Noël ont été l'occasion d'appels à la paix et à l'espérance dans un monde meurtri par les conflits. Le pape Léon XIV, qui célèbre le deuxième Noël de son pontificat, doit prononcer c..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/decouverte/noel/bethleem-a-donne-le-coup-d-envoi-des-celebrations-de-noel-dans-l-espoir-de-jours-meilleurs_8343407.html#xtor=RSS-3-[lestitres]", titre: 'Bethléem a donné le coup d\'envoi des célébrations de Noël, dans l\'espoir de jours meilleurs', extrait: 'Le patriarche latin de Jérusalem doit célébrer la messe de minuit en l\'église de la Nativité, où, selon la tradition, Jésus est né.' },
+          "url": "https://www.franceinfo.fr/decouverte/noel/bethleem-a-donne-le-coup-d-envoi-des-celebrations-de-noel-dans-l-espoir-de-jours-meilleurs_8343407.html#xtor=RSS-3-[lestitres]",
+          "titre": "Bethléem a donné le coup d'envoi des célébrations de Noël, dans l'espoir de jours meilleurs",
+          "extrait": "Le patriarche latin de Jérusalem doit célébrer la messe de minuit en l'église de la Nativité, où, selon la tradition, Jésus est né."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2309545/pape-leon-paix-noel-messe", titre: 'Le pape espère que « la paix de Noël » se répandra sur toute la Terre', extrait: 'En Ukraine, Noël a été marqué par une trêve temporaire fragile entre Moscou et Kiev.' }
+          "url": "https://ici.radio-canada.ca/article/info/2309545/pape-leon-paix-noel-messe",
+          "titre": "Le pape espère que « la paix de Noël » se répandra sur toute la Terre",
+          "extrait": "En Ukraine, Noël a été marqué par une trêve temporaire fragile entre Moscou et Kiev."
+        }
       ]
     },
     {
@@ -149,10 +200,16 @@ window.SCOOP_DAYS['2026-12-25'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/24/au-yemen-les-houthistes-s-emparent-du-mont-al-arous-surplombant-la-ville-cle-de-taez_6825118_3210.html", titre: 'Au Yémen, les houthistes s’emparent du mont Al-Arous, surplombant la ville-clé de Taëz', extrait: 'Depuis octobre, les combattants pro-iraniens, qui contrôlent depuis des années de larges pans du Yémen, ont renforcé leur siège de Taëz, troisième ville la plus peuplée du pays, l’isolant d’Aden (Sud), siège du gouvernement depuis 2014.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/au-yemen-les-houthistes-s-emparent-du-mont-al-arous-surplombant-la-ville-cle-de-taez_6825118_3210.html",
+          "titre": "Au Yémen, les houthistes s’emparent du mont Al-Arous, surplombant la ville-clé de Taëz",
+          "extrait": "Depuis octobre, les combattants pro-iraniens, qui contrôlent depuis des années de larges pans du Yémen, ont renforcé leur siège de Taëz, troisième ville la plus peuplée du pays, l’isolant d’Aden (Sud), siège du gouvernement depuis 2014."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261225-y%C3%A9men-les-houthis-s-emparent-d-un-sommet-surplombant-la-ville-cl%C3%A9-de-ta%C3%ABz", titre: 'Yémen: les Houthis s\'emparent d\'un sommet surplombant la ville clé de Taëz', extrait: 'Les combattants pro-iraniens houthis ont pris le contrôle d\'un sommet surplombant Taëz, resserrant l\'étau autour de cette ville yéménite clé qu\'ils assiègent depuis des mois, ont indiqué jeudi 24 décembre des sources gouvernementales.' }
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261225-y%C3%A9men-les-houthis-s-emparent-d-un-sommet-surplombant-la-ville-cl%C3%A9-de-ta%C3%ABz",
+          "titre": "Yémen: les Houthis s'emparent d'un sommet surplombant la ville clé de Taëz",
+          "extrait": "Les combattants pro-iraniens houthis ont pris le contrôle d'un sommet surplombant Taëz, resserrant l'étau autour de cette ville yéménite clé qu'ils assiègent depuis des mois, ont indiqué jeudi 24 décembre des sources gouvernementales."
+        }
       ]
     },
     {
@@ -164,10 +221,16 @@ window.SCOOP_DAYS['2026-12-25'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-l-intensification-des-combats-fait-fuir-soignants-et-patients-dans-le-sud-kivu_6825163_3212.html", titre: 'RDC : l’intensification des combats fait fuir soignants et patients dans le Sud-Kivu', extrait: 'Médecins sans frontières dénonce les violences, ainsi que les attaques répétées contre les structures de santé, qui réduisent considérablement l’accès aux soins pour les populations touchées.' },
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-l-intensification-des-combats-fait-fuir-soignants-et-patients-dans-le-sud-kivu_6825163_3212.html",
+          "titre": "RDC : l’intensification des combats fait fuir soignants et patients dans le Sud-Kivu",
+          "extrait": "Médecins sans frontières dénonce les violences, ainsi que les attaques répétées contre les structures de santé, qui réduisent considérablement l’accès aux soins pour les populations touchées."
+        },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/monde/republique-democratique-du-congo/en-rdc-des-patients-et-des-soignants-fuient-les-combats-dans-le-sud-kivu-selon-medecin-sans-frontieres-1b4403ee-ffe3-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'En RDC, des patients et des soignants fuient les combats dans le Sud-Kivu, selon Médecin sans frontières', extrait: 'Les combats et les attaques répétées contre les structures de santé en République démocratique du Congo, dans le cadre des violences que vit le pays, menacent les habitants et les patients, indique MSF, jeudi 24 décembre 2026.' }
+          "url": "https://www.ouest-france.fr/monde/republique-democratique-du-congo/en-rdc-des-patients-et-des-soignants-fuient-les-combats-dans-le-sud-kivu-selon-medecin-sans-frontieres-1b4403ee-ffe3-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "En RDC, des patients et des soignants fuient les combats dans le Sud-Kivu, selon Médecin sans frontières",
+          "extrait": "Les combats et les attaques répétées contre les structures de santé en République démocratique du Congo, dans le cadre des violences que vit le pays, menacent les habitants et les patients, indique MSF, jeudi 24 décembre 2026."
+        }
       ]
     },
     {
@@ -179,10 +242,16 @@ window.SCOOP_DAYS['2026-12-25'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/24/mohamed-mounir-el-king-de-la-pop-egyptienne-et-voix-engagee-est-mort_6825107_3382.html", titre: 'Mohamed Mounir, « El-King » de la pop égyptienne et voix engagée, est mort', extrait: 'Le chanteur très populaire, mort à Gizeh à 72 ans, était l’une des voix qui a pressenti le mouvement de colère de la révolution égyptienne de 2011. Sa musique a réussi a réconcilié les cultures du Moyen-Orient, du continent africain et de l...' },
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/24/mohamed-mounir-el-king-de-la-pop-egyptienne-et-voix-engagee-est-mort_6825107_3382.html",
+          "titre": "Mohamed Mounir, « El-King » de la pop égyptienne et voix engagée, est mort",
+          "extrait": "Le chanteur très populaire, mort à Gizeh à 72 ans, était l’une des voix qui a pressenti le mouvement de colère de la révolution égyptienne de 2011. Sa musique a réussi a réconcilié les cultures du Moyen-Orient, du continent africain et de l..."
+        },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies", titre: 'King of Egyptian pop Mohamed Mounir dies aged 72', extrait: 'Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Ar...' }
+          "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+          "titre": "King of Egyptian pop Mohamed Mounir dies aged 72",
+          "extrait": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Ar..."
+        }
       ]
     },
     {
@@ -194,10 +263,77 @@ window.SCOOP_DAYS['2026-12-25'] = {
       "sources": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss", titre: 'As Bangladesh\'s ousted leader says she\'ll return any minute, people fear violence', extrait: 'Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.' },
+          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+          "titre": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+          "extrait": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html", titre: 'Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return', extrait: 'Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.' }
+          "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+          "titre": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+          "extrait": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland."
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Cuba : la Chine demande aux États-Unis de cesser leurs menaces de recours à la force",
+      "sujet": "Les tensions entre Washington et La Havane après les propos de Donald Trump",
+      "text": "La **Chine** a appelé vendredi les **États-Unis** à « **cesser leurs menaces de recours à la force** » contre **Cuba** et assure qu'elle continuera à « soutenir fermement » l'île face à toute atteinte à sa souveraineté. Pékin réclame aussi la fin des sanctions et du blocus visant La Havane. Cette réaction fait suite aux propos de **Donald Trump**, qui a déclaré jeudi qu'il déciderait « **au cours des prochaines semaines** » de la nécessité ou non d'une opération armée contre l'île. Selon Le Temps, le blocus pétrolier américain paralyse déjà l'économie cubaine depuis janvier.",
+      "why": "Une prise de position diplomatique comme celle de Pékin ne dit rien d'une action militaire : elle réagit à des déclarations. Les articles distinguent ce que Trump a dit (une décision dans les semaines à venir) de ce qui est décidé (rien à ce stade).",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/25/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_6825242_3210.html", titre: 'La Chine appelle les Etats-Unis à « cesser leurs menaces de recours à la force » contre Cuba', extrait: 'Le président américain, Donald Trump, a déclaré jeudi qu’il déciderait « au cours des prochaines semaines » de la nécessité ou non d’une opération armée contre l’Etat insulaire des Caraïbes.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261225-cuba-la-chine-met-en-garde-washington-contre-toute-intervention-militaire", titre: 'Cuba : la Chine met en garde Washington contre toute intervention militaire', extrait: 'Face aux menaces de Donald Trump d\'une possible intervention militaire sur Cuba, Pékin a dénoncé vendredi la politique de Washington et appelé à mettre fin aux sanctions et au blocus visant La Havane. La Chine a réaffirmé son soutien à la s...' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/monde/cuba/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba-af4aab26-0040-11f2-a58a-82dd8596aa49", titre: 'La Chine appelle les États-Unis à « cesser leurs menaces de recours à la force » contre Cuba', extrait: 'La Chine appelle les États-Unis à mettre fin à leurs menaces d’intervention militaire contre Cuba et promis qu’elle continuera à « soutenir fermement » l’île face à toute atteinte à sa souveraineté.' },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/monde/ameriques/la-chine-exhorte-les-etats-unis-a-cesser-leurs-menaces-militaires-contre-cuba-et-promet-son-soutien-a-la-havane"
+        }
+      ]
+    },
+    {
+      "tag": "Sciences",
+      "title": "Cancer du pancréas : accès accéléré en France au traitement Rasonque, annoncé par Macron",
+      "sujet": "L'accès précoce en France à un nouveau traitement contre le cancer du pancréas",
+      "text": "**Emmanuel Macron** a annoncé jeudi que le laboratoire américain **Revolution Medicines** acceptait de déposer une demande d'**accès précoce** en France pour son traitement **Rasonque**, présenté par France 24 comme la première avancée significative contre le cancer du pancréas. Invitée de franceinfo vendredi, **Valérie Paecht**, patiente de **65 ans** qui avait lancé début décembre une pétition contre les lenteurs administratives, a salué « le plus beau cadeau de Noël que j'aie pu recevoir ».",
+      "why": "L'accès précoce permet à des patients de recevoir un médicament avant sa mise sur le marché définitive, sous conditions. Ici, c'est le laboratoire qui doit d'abord déposer la demande : l'annonce n'ouvre pas encore le traitement à tous.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-[lestitres]", titre: 'Cancer du pancréas : l\'accès au Rasonque "est le plus beau cadeau de Noël que j\'aie pu recevoir", déclare Valérie Paecht', extrait: 'Valérie Paecht, invitée de franceinfo vendredi, a lancé début décembre une pétition pour dénoncer les lenteurs administratives sur l\'accès au traitement.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-lacces-au-rasonque-cest-le-plus-cadeau-de-noel-que-jai-pu-recevoir-se-rejouit-valerie-paecht-20261225_JN6NAU3BAJBQDB4LYKIXDIJDYQ/", titre: 'Cancer du pancréas : l’accès au Rasonque, «c’est le plus beau cadeau de Noël que j’ai pu recevoir», se réjouit Valérie Paecht', extrait: 'Ce vendredi 25 décembre, la patiente de 65 ans a exprimé sa joie sur France Info. Jeudi, Emmanuel Macron avait annoncé que le laboratoire américain acceptait de déposer une demande d’accès précoce à son traitement en France.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque", titre: 'France to get accelerated access to pancreatic cancer treatment Rasonque', extrait: 'US startup Revolution Medicines has agreed to speed up access in France to the pancreatic cancer treatment Rasonque, President Emmanuel Macron said Thursday. The drug, which marked the first significant breakthrough against pancreatic cance...' }
+      ]
+    },
+    {
+      "tag": "Culture",
+      "title": "« Harry Potter » : la série HBO arrive le 25 décembre, entre ferveur et appels au boycott",
+      "sujet": "Le lancement de la série adaptée de la saga de J. K. Rowling",
+      "text": "La série **« Harry Potter »** de **HBO Max** est mise en ligne ce **25 décembre** avec ses deux premiers épisodes ; la première saison, qui reprend le premier roman, en comptera **huit**. Le lancement divise : des fans boycottent le programme à cause des positions de l'autrice **J. K. Rowling** contre les femmes trans, et le choix d'un acteur noir pour jouer **Severus Rogue** ulcère une partie des spectateurs, selon Le Monde. Libération note que la plateforme a invité la presse à produire du « contenu » plus que de la critique.",
+      "why": "Entre un lancement publicitaire et la critique, les rédactions n'ont pas le même rôle : les marques s'emparent de la licence, la presse évalue la série. Le débat sur l'autrice est traité comme un fait de société, pas comme un avis sur la qualité des épisodes.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/24/serie-harry-potter-avant-meme-sa-sortie-des-polemiques-en-pagaille_6825033_4408996.html", titre: 'Série « Harry Potter » : avant même sa sortie, des polémiques en pagaille', extrait: 'Le programme de HBO est boycotté par des fans de la saga à cause des positions de l’autrice, J. K. Rowling, contre les femmes trans, tandis que le choix d’un acteur noir pour interpréter le personnage de Severus Rogue ulcère une partie des ...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/culture/20261225-harry-potter-regarder-la-s%C3%A9rie-ou-boycotter-le-casse-t%C3%AAte-des-fans", titre: '«Harry Potter»: regarder la série ou boycotter, le casse-tête des fans', extrait: 'Ce vendredi 25 décembre, Poudlard rouvre ses portes pour une nouvelle génération de spectateurs. Mais entre ferveur planétaire et rejet des prises de position de J.K. Rowling sur le genre, le lancement de la série confronte les fans à un di...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/culture/series/harry-potter-la-serie-avec-hbo-max-une-com-magique-et-la-critique-au-placard-20261225_GATZSMBMVVC5PIZHCL2TAUSWWI/", titre: '«Harry Potter», la série : beaucoup de com et la critique au placard pour un «cadeau de Noël» promis au succès', extrait: 'Lors de la projection de deux premiers épisodes très enfantins, disponibles ce vendredi 25 décembre, HBO Max invitait la presse à produire du «contenu» plus que de la «critique». Le signe d’une certaine fébrilité et de l’identité diluée de ...' },
+        {
+          "name": "Ouest-France",
+          "url": "https://programmetv.ouest-france.fr/plateformes/max/harry-potter-on-a-vu-les-premiers-episodes-de-la-serie-hbo-max-qui-recycle-le-premier-roman-de-la-saga-voici-ce-quon-en-a-pense-c78c2152-ffb8-11f1-83ca-55352d6cd7ec", titre: '« Harry Potter » : on a vu les premiers épisodes de la série HBO Max, qui recycle le premier roman de la saga, voici ce qu’on en a pensé', extrait: 'La plateforme du groupe Warner Bros diffuse ce vendredi 25 décembre les deux premiers épisodes qui ouvrent sa série sur l’apprenti sorcier, dont la première saison en comptera huit. Une entrée en matière convenue, qui n’apporte finalement p...' }
       ]
     }
   ],
@@ -690,7 +826,124 @@ window.SCOOP_DAYS['2026-12-25'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Que réclame la Chine aux États-Unis à propos de Cuba ?",
+          "c": [
+            "Cesser leurs menaces de recours à la force",
+            "Lever leur veto sur les puces",
+            "Organiser un référendum à La Havane",
+            "Retirer leurs navires de l'Atlantique"
+          ],
+          "a": 0,
+          "x": "La Chine appelle les États-Unis à « cesser leurs menaces de recours à la force » contre Cuba.",
+          "qv": [
+            "Quel appel Pékin lance-t-il à Washington au sujet de Cuba ?",
+            "Quelle demande la Chine adresse-t-elle aux États-Unis vendredi ?",
+            "Que demande Pékin face aux propos de Donald Trump sur Cuba ?",
+            "Quelle exigence la Chine formule-t-elle à propos de l'île caribéenne ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Donald Trump a déclaré qu'il déciderait « au cours des prochaines semaines » d'une éventuelle opération armée contre Cuba.",
+          "a": true,
+          "x": "Le Monde et Le Figaro rapportent ces propos tenus jeudi.",
+          "vv": [
+            {
+              "q": "Donald Trump a annoncé jeudi le lancement d'une opération militaire contre Cuba.",
+              "a": false,
+              "x": "Il a seulement dit qu'il déciderait dans les prochaines semaines."
+            },
+            {
+              "q": "La Chine a affirmé qu'elle continuerait à « soutenir fermement » Cuba.",
+              "a": true,
+              "x": "Ouest-France et France 24 le rapportent."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel est le nom du traitement contre le cancer du pancréas dont l'accès accéléré en France a été annoncé ?",
+          "a": [
+            "Rasonque"
+          ],
+          "x": "Emmanuel Macron a annoncé que le laboratoire acceptait de déposer une demande d'accès précoce pour le Rasonque.",
+          "qv": [
+            "Comment s'appelle le traitement du cancer du pancréas pour lequel Macron a annoncé un accès précoce ?",
+            "Quel médicament contre le cancer du pancréas Valérie Paecht a-t-elle salué sur franceinfo ?",
+            "Quel traitement de Revolution Medicines bénéficiera d'une demande d'accès précoce en France ?",
+            "Quel nom porte le traitement dont parle l'annonce du président sur le cancer du pancréas ?"
+          ],
+          "hint": "un nom de 8 lettres"
+        },
+        {
+          "t": "qcm",
+          "q": "Qui a lancé début décembre une pétition contre les lenteurs d'accès au traitement ?",
+          "c": [
+            "Valérie Paecht, patiente de 65 ans",
+            "Emmanuel Macron",
+            "Un collectif de médecins",
+            "Le laboratoire Revolution Medicines"
+          ],
+          "a": 0,
+          "x": "Valérie Paecht, invitée de franceinfo, a lancé début décembre une pétition.",
+          "qv": [
+            "Quelle patiente avait lancé une pétition contre les lenteurs administratives ?",
+            "Qui a dénoncé début décembre les délais d'accès au nouveau traitement ?",
+            "Quelle invitée de franceinfo a salué « le plus beau cadeau de Noël » ?",
+            "Quel âge et quel nom pour la patiente à l'origine de la pétition ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Combien d'épisodes comptera la première saison de la série « Harry Potter » de HBO Max ?",
+          "c": [
+            "Huit",
+            "Quatre",
+            "Dix",
+            "Douze"
+          ],
+          "a": 0,
+          "x": "Ouest-France précise que la première saison comptera huit épisodes.",
+          "qv": [
+            "Quelle est la taille de la première saison de la série HBO « Harry Potter » ?",
+            "Combien d'épisodes ouvre la saison 1 de la série adaptée du premier roman ?",
+            "Selon Ouest-France, de combien d'épisodes la première saison est-elle faite ?",
+            "Combien d'épisodes composent la première saison de la nouvelle série sur le sorcier ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nLa Chine a appelé vendredi les États-Unis à cesser leurs menaces de recours à la force contre Cuba et promet de soutenir fermement l'île. Donald Trump a déclaré jeudi qu'il déciderait dans les prochaines semaines d'une éventuelle opération armée.\n\nRédigez un **chapô** de 250 signes maximum.",
+          "max": 250,
+          "model": "La Chine demande aux États-Unis de cesser leurs menaces de recours à la force contre Cuba. Donald Trump a dit jeudi qu'il déciderait dans les prochaines semaines d'une éventuelle opération armée.",
+          "crit": [
+            "Identifie les acteurs (Chine, États-Unis, Cuba)",
+            "Rapporte la déclaration de Trump et son délai",
+            "Reste factuel, sans prédire une intervention",
+            "Reste sous 250 signes"
+          ]
+        }
+      ]
     }
   ],
-  "shorts": []
+  "shorts": [],
+  "updates": [
+    {
+      "at": "11:00",
+      "stories": [
+        9,
+        10,
+        11
+      ]
+    }
+  ]
 };
