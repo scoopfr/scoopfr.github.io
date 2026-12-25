@@ -1,0 +1,696 @@
+/* Scoop — édition du 2026-12-25 */
+window.SCOOP_DAYS = window.SCOOP_DAYS || {};
+window.SCOOP_DAYS['2026-12-25'] = {
+  "date": "2026-12-25",
+  "title": "Trêve de Noël : Poutine refuse de la prolonger, veto évité sur les puces, cyberattaques",
+  "intro": "La trêve de Noël tient en Ukraine, mais Vladimir Poutine n'envisage pas de la prolonger au-delà des trois cessez-le-feu prévus. Aux États-Unis, Donald Trump renonce à son veto sur la loi encadrant les exportations de puces, et en France, deux cyberattaques visent le ministère de l'Intérieur.",
+  "word": {
+    "term": "Veto",
+    "def": "Le veto est le droit, pour une autorité, de **refuser de promulguer** ou de bloquer une décision. Aux États-Unis, le président peut opposer son veto à une loi votée par le Congrès, qui peut le surmonter à la majorité des deux tiers dans chaque chambre. Donald Trump ne l'utilisera pas sur la loi encadrant les exportations de puces."
+  },
+  "tagColors": {
+    "Politique": "#3A86FF",
+    "Climat": "#2B9348",
+    "Monde": "#0FA3B1",
+    "Économie": "#F4A261",
+    "Médias": "#E63946",
+    "Justice": "#8E44AD",
+    "Europe": "#4361EE",
+    "Société": "#D6336C",
+    "Culture": "#B5179E",
+    "Sciences": "#2A9D8F"
+  },
+  "glossary": [
+    {
+      "term": "ANTAI",
+      "def": "Agence nationale de traitement automatisé des infractions : l'organisme public qui gère le traitement des amendes, notamment celles relevées par les radars.",
+      "cat": "Institutions",
+      "aliases": [
+        "ANTAI",
+        "Antai"
+      ]
+    },
+    {
+      "term": "DGSI",
+      "def": "Direction générale de la sécurité intérieure : le service de renseignement intérieur français, chargé de la lutte contre le terrorisme, l'espionnage et les atteintes à la sécurité de l'État.",
+      "cat": "Institutions",
+      "aliases": [
+        "DGSI"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "tag": "Monde",
+      "title": "Ukraine : Poutine n'envisage pas de cessez-le-feu plus long que les trois trêves de fin d'année",
+      "sujet": "La trêve de fin d'année entre Moscou et Kiev et la question de sa prolongation",
+      "text": "Le premier des **trois cessez-le-feu de 48 heures** négociés par les États-Unis entre la Russie et l'Ukraine est entré en vigueur mercredi 23 décembre au soir. Il a été **globalement respecté** jeudi, malgré des violations dénoncées par les deux camps, au lendemain de frappes aériennes russes. Il doit s'achever vendredi à **22 heures**, heure de Paris ; les trois trêves courent jusqu'au Noël orthodoxe, le **6 janvier**. **Volodymyr Zelensky** et ses alliés demandent de les prolonger, mais **Vladimir Poutine** n'envisage pas de cessez-le-feu plus long que les trois trêves négociées.",
+      "why": "Un cessez-le-feu suspend les combats sans y mettre fin : ce n'est ni un armistice ni un traité de paix. Ici, trois trêves courtes laissent ouverte la question d'une prolongation, que l'Ukraine réclame et que le Kremlin refuse pour l'instant.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-vladimir-poutine-n-envisage-pas-un-cessez-le-feu-plus-long-que-les-trois-treves-negociees-pour-noel-et-le-nouvel-an_6823647_3210.html", titre: 'EN DIRECT, guerre en Ukraine : Vladimir Poutine n’envisage pas un cessez-le-feu plus long que les trois trêves négociées pour Noël et le Nouvel An', extrait: 'Le premier des trois cessez-le-feu de quarante-huit heures prévus entre la Russie et l’Ukraine autour des festivités de fin d’année doit s’achever vendredi à 22 heures, heure de Paris. Le président russe a affirmé que Moscou n’avait reçu « ...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261224-en-direct-ukraine-kiev-et-moscou-s-accusent-mutuellement-de-violer-la-tr%C3%AAve-de-no%C3%ABl-malgr%C3%A9-une-situation-calme", titre: 'Guerre en Ukraine: une première journée de trêve globalement respectée malgré des «violations»', extrait: 'Le président ukrainien a fait état jeudi 24 décembre d\'une situation « calme » dans l\'ensemble en Ukraine à l\'occasion du cessez-le-feu de Noël entre Moscou et Kiev, entrée en vigueur mercredi soir. Mais Volodymyr Zelensky évoque certaines ...' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/24/lukraine-et-ses-allies-appellent-la-russie-a-prolonger-la-treve-de-noel-jusquen-janvier", titre: 'L\'Ukraine et ses alliés appellent la Russie à prolonger la trêve de Noël jusqu\'en janvier', extrait: 'L\'Ukraine et la Russie ont convenu de trois cessez-le-feu distincts de 48 heures entre le 24 décembre et le Noël orthodoxe, le 6 janvier.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve", titre: 'Le cessez-le-feu de Noël entre la Russie et l\'Ukraine globalement respecté, malgré des violations', extrait: 'La trêve temporaire entre la Russie et l\'Ukraine, mise en place à l\'occasion de Noël, semble tenir jeudi, selon les propos du président russe Vladimir Poutine qui affirme qu\'"elle est respectée par les deux parties" malgré quelques "violati...' }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Puces : Trump ne mettra pas son veto à la loi restreignant les exportations",
+      "sujet": "Le sort d'une loi américaine sur les puces informatiques",
+      "text": "Donald Trump ne mettra **pas son veto** à la loi restreignant les **exportations de puces informatiques**, adoptée lundi par le Congrès. Le président américain avait longtemps exprimé des réserves sur ces restrictions et laissé planer le doute sur un possible veto. Le texte durcit les exportations de puces, alors que Washington et Pékin prolongent une **trêve commerciale** fragilisée.",
+      "why": "Le veto est le droit du président de refuser de promulguer une loi votée par le Congrès. Les puces sont un enjeu central de la rivalité technologique entre les États-Unis et la Chine.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html", titre: 'Donald Trump ne mettra pas son veto à la loi restreignant les exportations de puces informatiques', extrait: 'Le président américain avait depuis longtemps exprimé des réserves sur la restriction des exportations de puces et laissé planer le doute sur un possible veto à cette loi, adoptée lundi par le Congrès.' },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2309518/trump-loi-restriction-exportations-puces", titre: 'Trump n’opposera pas son veto à la loi sur la restriction des exportations de puces', extrait: 'Le président américain en a fait l’annonce jeudi, malgré ses réserves et le risque d’une riposte de Pékin.' },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/economie/malgre-le-durcissement-des-exportations-de-puces-adopte-par-le-congres-washington-et-pekin-prolongent-une-treve-commerciale-fragilisee"
+        }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Cyberattaques : paiement des amendes suspendu et messagerie du ministère de l'Intérieur visée",
+      "sujet": "Deux incidents informatiques au ministère de l'Intérieur",
+      "text": "Le ministère de l'Intérieur a fait état jeudi 24 décembre de deux incidents informatiques. Le **paiement en ligne des contraventions** est suspendu « à titre conservatoire » après une suspicion de cyberattaque visant l'**ANTAI**, l'agence chargée du traitement des amendes : jusqu'à **2,7 millions de références d'amendes** pourraient être concernées, mais le ministère précise que ces données ne se trouvent pas sur le site de l'agence lui-même : elles sont hébergées chez le prestataire de l'Antai, ce qui limite la portée de l'incident. Par ailleurs, la **messagerie des agents administratifs** du ministère a été visée : selon la place Beauvau, **moins d'une vingtaine de comptes** sur 15 000 auraient été touchés. La **DGSI** a été saisie de l'enquête, a indiqué le parquet de Paris.",
+      "why": "La DGSI est le service de renseignement intérieur de la France. Distinguer une intrusion dans une messagerie et une fuite de données chez un prestataire aide à lire ces incidents, qui sont deux cas de figure différents.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html#xtor=RSS-3-[lestitres]", titre: 'Le paiement en ligne des contraventions est suspendu "à titre conservatoire" après une suspicion de cyberattaque, annonce le ministère de l\'Intérieur', extrait: 'Le paiement en ligne des contraventions est suspendu après une suspicion de fuite de données visant l’ANTAI. Jusqu’à 2,7 millions de références d’amendes pourraient être concernées.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/le-systeme-de-telepaiement-des-contraventions-probablement-victime-de-cyberattaque-l-acces-au-site-suspendu-20261224", titre: 'Le système de télépaiement des contraventions probablement victime d’une cyberattaque, l\'accès au site suspendu', extrait: 'Le ministère a précisé «que les données concernées sont abritées par le prestataire de l’Antai pour les démarches de télépaiement et non sur le site de l’Antai même».' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/police-justice/cyberattaque-un-systeme-de-messagerie-du-ministere-de-linterieur-cible-20261224_ZDGGT6ZFV5HK3CQIPZ6GMEUHPA/", titre: 'Cyberattaque : un système de messagerie du ministère de l’Intérieur ciblé', extrait: 'Selon la place Beauvau, sur les 15 O00 comptes des agents administratifs utilisant la plateforme, «moins d’une vingtaine» auraient été touchés. La DGSI a été saisie de l’enquête, indique le parquet de Paris ce jeudi 24 décembre.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/societe/4272062-20261224-cyberattaque-service-paiement-ligne-contraventions-suspendu?at_medium=display&at_campaign=149", titre: 'Cyberattaque : Le service de paiement en ligne des contraventions suspendu', extrait: 'Le paiement en ligne des amendes a été suspendu par précaution, jeudi, en raison d’une suspicion de cyberattaque visant l’Antai. Le ministère de l’Intérieur assure qu’aucune donnée personnelle n’est concernée' }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Lisieux : un suspect en détention provisoire après une agression raciste d'enfants",
+      "sujet": "Une affaire d'agression raciste dans une ville normande",
+      "text": "Un homme de **33 ans**, interpellé le 17 décembre à **Lisieux**, a été placé en **détention provisoire**. Il est soupçonné de gestes racistes et d'avoir menacé de renverser avec sa voiture **trois enfants noirs d'une même famille**, le 15 décembre. Sans antécédents judiciaires, il est aussi suspecté d'avoir proféré des menaces de mort racistes sur un couple le 17 novembre. Il sera jugé le **15 février**.",
+      "why": "La détention provisoire est une incarcération décidée avant le jugement. Elle ne préjuge pas de la culpabilité : la présomption d'innocence s'applique, d'où l'emploi de « soupçonné de » dans les articles.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/24/agression-raciste-a-lisieux-un-homme-en-detention-provisoire-soupconne-d-avoir-voulu-percuter-trois-enfants-noirs-avec-sa-voiture_6825093_3224.html", titre: 'Agression raciste à Lisieux : un homme en détention provisoire, soupçonné d’avoir voulu percuter trois enfants noirs avec sa voiture', extrait: 'Un homme de 33 ans a été interpellé le 17 décembre dans la ville normande, soupçonné de gestes racistes et d’avoir menacé de renverser avec sa voiture trois enfants noirs d’une même famille le 15 décembre. Il sera jugé le 15 février pour « ...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/racisme/a-lisieux-un-homme-place-en-detention-provisoire-apres-une-agression-raciste-d-enfants_8343374.html#xtor=RSS-3-[lestitres]", titre: 'A Lisieux, un homme placé en détention provisoire après une agression raciste d\'enfants', extrait: 'Le trentenaire, "sans antécédents judiciaires", est aussi suspecté d\'avoir proféré des menaces de mort racistes sur un couple le 17 novembre.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/faits-divers/imitation-de-singe-menaces-de-mort-suspecte-incarcere-ce-que-l-on-sait-de-l-agression-raciste-d-enfants-a-lisieux-20261224", titre: 'Imitation de singe, menaces de mort, suspecté incarcéré… Ce que l’on sait de l’agression raciste d’enfants à Lisieux', extrait: 'Un homme de 33 ans, soupçonné d’avoir agressé des enfants en proférant des insultes racistes à Lisieux le 15 décembre, a été placé en détention provisoire. Le suspect est également mis en cause dans deux autres affaires à caractère raciste.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Noël : le pape Léon XIV appelle à la paix, Bethléem fête le réveillon",
+      "sujet": "Les messages de paix des célébrations de Noël",
+      "text": "Le pape **Léon XIV**, qui célèbre le **deuxième Noël de son pontificat**, a dit espérer, lors de la messe de la veille de Noël à la basilique Saint-Pierre de Rome, que « cette paix de Noël croisse et se répande aujourd'hui dans le monde entier ». À **Bethléem**, en Cisjordanie, la ville a donné jeudi le coup d'envoi des célébrations dans l'espoir de jours meilleurs ; le patriarche latin de Jérusalem doit célébrer la messe de minuit en l'**église de la Nativité**. En Ukraine, Noël est marqué par une trêve temporaire fragile entre Moscou et Kiev.",
+      "why": "Le pape est le chef de l'Église catholique et du Vatican : ses homélies de Noël sont un rendez-vous classique de la presse internationale, et leurs appels à la paix résonnent avec l'actualité des conflits.",
+      "sources": [
+        {
+          "name": "Le Figaro (AFP)",
+          "url": "https://www.lefigaro.fr/flash-actu/le-pape-leon-xiv-espere-que-la-paix-de-noel-se-repande-sur-toute-la-terre-20261224", titre: 'Le pape Léon XIV espère que «la paix de Noël» se répande sur toute la terre', extrait: '«Que cette paix de Noël croisse et se répande aujourd’hui dans le monde entier», a déclaré le pape dans son homélie lors de la messe de la veille de Noël à la basilique Saint-Pierre de Rome.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/monde/20261225-de-rome-%C3%A0-bethl%C3%A9em-les-appels-%C3%A0-la-paix-au-c%C5%93ur-des-pri%C3%A8res-de-no%C3%ABl", titre: 'De Rome à Bethléem, les appels à la paix au cœur des prières de Noël', extrait: 'À Rome comme à Bethléem, les célébrations du réveillon de Noël ont été l\'occasion d\'appels à la paix et à l\'espérance dans un monde meurtri par les conflits. Le pape Léon XIV, qui célèbre le deuxième Noël de son pontificat, doit prononcer c...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/decouverte/noel/bethleem-a-donne-le-coup-d-envoi-des-celebrations-de-noel-dans-l-espoir-de-jours-meilleurs_8343407.html#xtor=RSS-3-[lestitres]", titre: 'Bethléem a donné le coup d\'envoi des célébrations de Noël, dans l\'espoir de jours meilleurs', extrait: 'Le patriarche latin de Jérusalem doit célébrer la messe de minuit en l\'église de la Nativité, où, selon la tradition, Jésus est né.' },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2309545/pape-leon-paix-noel-messe", titre: 'Le pape espère que « la paix de Noël » se répandra sur toute la Terre', extrait: 'En Ukraine, Noël a été marqué par une trêve temporaire fragile entre Moscou et Kiev.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Yémen : les houthistes s'emparent d'un sommet qui surplombe Taëz",
+      "sujet": "Le siège d'une grande ville yéménite",
+      "text": "Les combattants pro-iraniens **houthistes** ont pris le contrôle du **mont Al-Arous**, un sommet qui surplombe **Taëz**, ville clé du Yémen qu'ils assiègent depuis des mois, ont indiqué jeudi 24 décembre des sources gouvernementales. Depuis octobre, ils ont renforcé leur siège de Taëz, **troisième ville la plus peuplée du pays**, l'isolant d'**Aden**, siège du gouvernement depuis 2014. Les houthistes contrôlent depuis des années de larges pans du Yémen.",
+      "why": "Le Yémen est partagé : les houthistes, proches de l'Iran, tiennent une grande partie du pays tandis que le gouvernement siège à Aden. Un siège vise à isoler une ville, avec des conséquences humanitaires autant que militaires.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/24/au-yemen-les-houthistes-s-emparent-du-mont-al-arous-surplombant-la-ville-cle-de-taez_6825118_3210.html", titre: 'Au Yémen, les houthistes s’emparent du mont Al-Arous, surplombant la ville-clé de Taëz', extrait: 'Depuis octobre, les combattants pro-iraniens, qui contrôlent depuis des années de larges pans du Yémen, ont renforcé leur siège de Taëz, troisième ville la plus peuplée du pays, l’isolant d’Aden (Sud), siège du gouvernement depuis 2014.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261225-y%C3%A9men-les-houthis-s-emparent-d-un-sommet-surplombant-la-ville-cl%C3%A9-de-ta%C3%ABz", titre: 'Yémen: les Houthis s\'emparent d\'un sommet surplombant la ville clé de Taëz', extrait: 'Les combattants pro-iraniens houthis ont pris le contrôle d\'un sommet surplombant Taëz, resserrant l\'étau autour de cette ville yéménite clé qu\'ils assiègent depuis des mois, ont indiqué jeudi 24 décembre des sources gouvernementales.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "RDC : les combats font fuir soignants et patients dans le Sud-Kivu",
+      "sujet": "Les violences et l'accès aux soins dans l'est d'un pays d'Afrique centrale",
+      "text": "**Médecins sans frontières** (MSF) dénonce, jeudi 24 décembre, l'intensification des combats dans le **Sud-Kivu**, en République démocratique du Congo. Les violences et les **attaques répétées contre les structures de santé** réduisent considérablement l'accès aux soins pour les populations touchées : soignants et patients fuient les combats.",
+      "why": "MSF est une ONG médicale internationale. Attaquer des structures de santé est interdit par le droit international humanitaire (les conventions de Genève).",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-l-intensification-des-combats-fait-fuir-soignants-et-patients-dans-le-sud-kivu_6825163_3212.html", titre: 'RDC : l’intensification des combats fait fuir soignants et patients dans le Sud-Kivu', extrait: 'Médecins sans frontières dénonce les violences, ainsi que les attaques répétées contre les structures de santé, qui réduisent considérablement l’accès aux soins pour les populations touchées.' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/monde/republique-democratique-du-congo/en-rdc-des-patients-et-des-soignants-fuient-les-combats-dans-le-sud-kivu-selon-medecin-sans-frontieres-1b4403ee-ffe3-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'En RDC, des patients et des soignants fuient les combats dans le Sud-Kivu, selon Médecin sans frontières', extrait: 'Les combats et les attaques répétées contre les structures de santé en République démocratique du Congo, dans le cadre des violences que vit le pays, menacent les habitants et les patients, indique MSF, jeudi 24 décembre 2026.' }
+      ]
+    },
+    {
+      "tag": "Culture",
+      "title": "Mohamed Mounir, « El-King » de la pop égyptienne, est mort à 72 ans",
+      "sujet": "Disparition d'une figure de la musique du monde arabe",
+      "text": "Le chanteur égyptien **Mohamed Mounir**, surnommé **« El-King »**, est mort à **Gizeh** à 72 ans. Très populaire, il mêlait des mélodies **nubiennes** à la pop, au jazz et au reggae. Voix engagée, il avait pressenti le mouvement de colère de la **révolution égyptienne de 2011**.",
+      "why": "Un artiste engagé peut devenir un témoin de son époque : à l'oral, une nécrologie culturelle mêle parcours artistique et contexte politique.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/24/mohamed-mounir-el-king-de-la-pop-egyptienne-et-voix-engagee-est-mort_6825107_3382.html", titre: 'Mohamed Mounir, « El-King » de la pop égyptienne et voix engagée, est mort', extrait: 'Le chanteur très populaire, mort à Gizeh à 72 ans, était l’une des voix qui a pressenti le mouvement de colère de la révolution égyptienne de 2011. Sa musique a réussi a réconcilié les cultures du Moyen-Orient, du continent africain et de l...' },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies", titre: 'King of Egyptian pop Mohamed Mounir dies aged 72', extrait: 'Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Ar...' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Bangladesh : Sheikh Hasina promet de rentrer, le pays renforce sa sécurité",
+      "sujet": "Le retour annoncé d'une ancienne dirigeante en exil",
+      "text": "L'ancienne dirigeante **Sheikh Hasina**, qui a fui en **Inde** en **2024** après une révolution menée par des étudiants, assure qu'elle rentrera bientôt dans son pays. Condamnée à mort après avoir été reconnue coupable de **crimes contre l'humanité**, elle encourt la peine capitale au Bangladesh. Le pays renforce sa sécurité et la population craint des violences.",
+      "why": "L'exil d'un ancien dirigeant condamné pose la question de l'extradition. Le crime contre l'humanité est une qualification du droit pénal international.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss", titre: 'As Bangladesh\'s ousted leader says she\'ll return any minute, people fear violence', extrait: 'Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.' },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html", titre: 'Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return', extrait: 'Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.' }
+      ]
+    }
+  ],
+  "memo": [
+    "Trêve de Noël en Ukraine : **3 cessez-le-feu de 48 heures** jusqu'au **6 janvier** ; Poutine n'envisage pas plus long.",
+    "Puces : **Trump** ne mettra pas son **veto** à la loi adoptée lundi par le **Congrès**.",
+    "Cyberattaques : paiement des amendes suspendu, jusqu'à **2,7 millions** de références d'amendes ; **moins d'une vingtaine** de comptes touchés sur 15 000.",
+    "Lisieux : suspect de **33 ans** en détention provisoire, jugé le **15 février**.",
+    "**Mohamed Mounir**, « El-King » de la pop égyptienne, est mort à **72 ans**."
+  ],
+  "lessons": [
+    {
+      "title": "Le quiz de la une",
+      "icon": "☕",
+      "desc": "France",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Pourquoi le paiement en ligne des contraventions a-t-il été suspendu ?",
+          "c": [
+            "Par précaution, après une suspicion de cyberattaque visant l'ANTAI",
+            "À cause d'une panne technique pendant les fêtes",
+            "Sur décision d'un juge",
+            "À la suite d'une grève des agents"
+          ],
+          "a": 0,
+          "x": "Le ministère de l'Intérieur parle d'une suspension « à titre conservatoire » après une suspicion de cyberattaque.",
+          "qv": [
+            "Quelle raison le ministère de l'Intérieur donne-t-il à la suspension du télépaiement des amendes ?",
+            "Qu'est-ce qui a poussé à bloquer le paiement en ligne des amendes jeudi ?",
+            "Pourquoi les automobilistes ne peuvent-ils plus régler leurs contraventions en ligne ?",
+            "Quel soupçon explique la mesure « à titre conservatoire » visant le paiement des amendes ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel service de renseignement a été saisi de l'enquête sur la messagerie du ministère de l'Intérieur ?",
+          "a": [
+            "DGSI",
+            "Direction générale de la sécurité intérieure"
+          ],
+          "x": "Le parquet de Paris a indiqué que la DGSI était saisie de l'enquête.",
+          "qv": [
+            "Quel service a reçu l'enquête sur la cyberattaque visant la messagerie des agents administratifs ?",
+            "Qui enquête sur l'intrusion dans la messagerie du ministère de l'Intérieur ?",
+            "Quelle direction du renseignement intérieur a été chargée de l'enquête annoncée par le parquet de Paris ?",
+            "À quel service le parquet de Paris a-t-il confié l'enquête sur la messagerie piratée ?"
+          ],
+          "hint": "un sigle de 4 lettres"
+        },
+        {
+          "t": "vf",
+          "q": "Jusqu'à 2,7 millions de références d'amendes pourraient être concernées par la suspicion de fuite visant l'ANTAI.",
+          "a": true,
+          "x": "C'est le chiffre avancé par franceinfo : jusqu'à 2,7 millions de références d'amendes.",
+          "vv": [
+            {
+              "q": "Le chiffre de 2,7 millions renvoie à des références d'amendes potentiellement concernées.",
+              "a": true,
+              "x": "Jusqu'à 2,7 millions de références pourraient être touchées."
+            },
+            {
+              "q": "La suspicion de fuite visant l'ANTAI concerne jusqu'à 27 millions de références d'amendes.",
+              "a": false,
+              "x": "Le chiffre avancé est de 2,7 millions."
+            },
+            {
+              "q": "La messagerie du ministère compte 15 000 comptes d'agents administratifs, dont moins d'une vingtaine auraient été touchés.",
+              "a": true,
+              "x": "Selon la place Beauvau, moins d'une vingtaine de comptes sur 15 000."
+            },
+            {
+              "q": "Plus de la moitié des 15 000 comptes de la messagerie du ministère auraient été touchés.",
+              "a": false,
+              "x": "Selon la place Beauvau, moins d'une vingtaine de comptes seulement."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi le ministère précise-t-il que les données sont hébergées chez le prestataire de l'Antai ?",
+          "c": [
+            "Pour indiquer qu'elles ne se trouvent pas sur le site de l'agence lui-même",
+            "Pour exonérer le ministère de toute responsabilité",
+            "Pour annoncer que les données ont été supprimées",
+            "Pour justifier la réouverture du site"
+          ],
+          "a": 0,
+          "x": "Le ministère précise que les données concernées sont abritées par le prestataire de l'Antai et non sur le site de l'Antai même.",
+          "qv": [
+            "Que signifie la précision selon laquelle les données se trouvent chez un prestataire ?",
+            "Où se situent, selon le ministère, les données concernées par la suspicion de cyberattaque ?",
+            "Quelle nuance le ministère apporte-t-il sur l'hébergement des données des amendes ?",
+            "En quoi le prestataire de l'Antai est-il mis en avant par le ministère de l'Intérieur ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle mesure a été prise contre l'homme de 33 ans soupçonné de l'agression raciste de Lisieux ?",
+          "c": [
+            "Placement en détention provisoire",
+            "Placement sous contrôle judiciaire",
+            "Assignation à résidence avec bracelet",
+            "Simple convocation devant le tribunal"
+          ],
+          "a": 0,
+          "x": "Interpellé le 17 décembre, il a été placé en détention provisoire et sera jugé le 15 février.",
+          "qv": [
+            "Que décide la justice à l'égard du suspect de l'agression raciste d'enfants à Lisieux ?",
+            "Dans quelle situation se trouve l'homme de 33 ans interpellé à Lisieux le 17 décembre ?",
+            "Quel sort le suspect de Lisieux connaît-il avant son jugement ?",
+            "Comment qualifie-t-on l'incarcération du suspect de Lisieux avant son procès ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "À quelle date le suspect de l'agression raciste de Lisieux doit-il être jugé ?",
+          "a": [
+            "15 février",
+            "le 15 février"
+          ],
+          "x": "Il sera jugé le 15 février, d'après Le Monde.",
+          "qv": [
+            "Quel jour le procès du suspect de Lisieux est-il fixé ?",
+            "Quand l'homme de 33 ans placé en détention provisoire à Lisieux comparaîtra-t-il ?",
+            "Quelle est la date de l'audience du suspect de l'agression raciste de Lisieux ?",
+            "Pour quel jour le jugement du suspect de Lisieux est-il prévu ?"
+          ],
+          "hint": "jour et mois"
+        },
+        {
+          "t": "vf",
+          "q": "Les faits reprochés à Lisieux visaient trois enfants noirs d'une même famille.",
+          "a": true,
+          "x": "Il est soupçonné d'avoir menacé de renverser avec sa voiture trois enfants noirs d'une même famille, le 15 décembre.",
+          "vv": [
+            {
+              "q": "Le suspect de Lisieux est soupçonné d'avoir menacé de renverser des enfants avec sa voiture.",
+              "a": true,
+              "x": "Il aurait menacé de les écraser avec son véhicule."
+            },
+            {
+              "q": "Les enfants visés à Lisieux appartenaient à trois familles différentes.",
+              "a": false,
+              "x": "Ils appartenaient à une même famille."
+            },
+            {
+              "q": "Le suspect de Lisieux avait déjà été condamné à plusieurs reprises.",
+              "a": false,
+              "x": "Il est présenté « sans antécédents judiciaires »."
+            },
+            {
+              "q": "Le suspect de Lisieux est aussi soupçonné de menaces de mort racistes sur un couple, le 17 novembre.",
+              "a": true,
+              "x": "franceinfo le précise."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi écrit-on « soupçonné de » à propos du suspect de Lisieux ?",
+          "c": [
+            "Parce que la présomption d'innocence s'applique avant le jugement",
+            "Parce que le suspect a avoué",
+            "Parce que l'affaire est classée",
+            "Parce que le suspect est mineur"
+          ],
+          "a": 0,
+          "x": "La détention provisoire précède le jugement et ne préjuge pas de la culpabilité.",
+          "qv": [
+            "Quel principe impose au journaliste de parler d'un « suspect » avant le procès ?",
+            "Pourquoi un article parle-t-il d'un homme « soupçonné » et non « coupable » ?",
+            "Qu'est-ce qui justifie la prudence de vocabulaire dans l'affaire de Lisieux ?",
+            "Quel principe juridique explique le choix de « suspecté d'avoir » dans les titres ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe paiement en ligne des contraventions est suspendu « à titre conservatoire » après une suspicion de cyberattaque visant l'ANTAI, a annoncé jeudi le ministère de l'Intérieur. Jusqu'à 2,7 millions de références d'amendes pourraient être concernées. Les données sont hébergées chez le prestataire de l'agence et non sur son site.\n\nÉcrivez un **titre** de 80 signes maximum.",
+          "max": 80,
+          "model": "Amendes : le paiement en ligne suspendu après une cyberattaque présumée",
+          "crit": [
+            "Contient le fait principal (suspension du paiement)",
+            "Mentionne la cause (suspicion de cyberattaque)",
+            "Reste sous 80 signes",
+            "Évite le jargon et reste neutre"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Le tour du monde",
+      "icon": "🌍",
+      "desc": "International",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Combien de cessez-le-feu de 48 heures ont été négociés entre la Russie et l'Ukraine pour les fêtes ?",
+          "c": [
+            "Trois",
+            "Un",
+            "Deux",
+            "Cinq"
+          ],
+          "a": 0,
+          "x": "Trois cessez-le-feu de 48 heures sont prévus jusqu'au Noël orthodoxe, le 6 janvier.",
+          "qv": [
+            "Quel nombre de trêves de 48 heures prévoit l'accord de fin d'année en Ukraine ?",
+            "Jusqu'à quelle date courent les trêves de fin d'année et combien sont-elles ?",
+            "Combien de cessez-le-feu courts ont été négociés par les États-Unis entre Moscou et Kiev ?",
+            "Combien de trêves de deux jours le Kremlin a-t-il acceptées autour de Noël et du Nouvel An ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi la prolongation de la trêve de Noël reste-t-elle incertaine ?",
+          "c": [
+            "Poutine n'envisage pas de cessez-le-feu plus long que les trois trêves négociées",
+            "Il propose une trêve de un mois",
+            "Il exige un traité de paix immédiat",
+            "Il accepte de prolonger jusqu'en février"
+          ],
+          "a": 0,
+          "x": "Le Monde : Vladimir Poutine n'envisage pas de cessez-le-feu plus long ; Zelensky et ses alliés demandent une prolongation.",
+          "qv": [
+            "Que répond le Kremlin à la demande de Zelensky de prolonger la trêve ?",
+            "Quelle limite Vladimir Poutine fixe-t-il à la durée des cessez-le-feu ?",
+            "Pourquoi la demande de prolongation de l'Ukraine et de ses alliés est-elle mal engagée ?",
+            "Qui s'oppose à l'allongement de la trêve de Noël, et sur quelle base ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Donald Trump ne mettra pas son veto à la loi restreignant les exportations de puces.",
+          "a": true,
+          "x": "Le président américain avait longtemps laissé planer le doute, mais ne mettra pas son veto.",
+          "vv": [
+            {
+              "q": "La loi sur les exportations de puces a été adoptée lundi par le Congrès.",
+              "a": true,
+              "x": "Le Monde : adoptée lundi par le Congrès."
+            },
+            {
+              "q": "Donald Trump a mis son veto à la loi restreignant les exportations de puces.",
+              "a": false,
+              "x": "Il ne mettra pas son veto."
+            },
+            {
+              "q": "Trump n'avait jamais exprimé de réserves sur les restrictions d'exportation de puces.",
+              "a": false,
+              "x": "Il avait longtemps exprimé des réserves."
+            },
+            {
+              "q": "Washington et Pékin prolongent une trêve commerciale fragilisée.",
+              "a": true,
+              "x": "Le Temps le rapporte."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi un veto de Trump était-il envisageable sur la loi sur les puces ?",
+          "c": [
+            "Il avait longtemps exprimé des réserves sur la restriction des exportations",
+            "Il voulait augmenter les exportations vers l'Europe",
+            "Il jugeait le Congrès illégitime",
+            "Il avait signé une loi contraire"
+          ],
+          "a": 0,
+          "x": "Le Monde : le président avait longtemps exprimé des réserves et laissé planer le doute sur un possible veto.",
+          "qv": [
+            "Qu'est-ce qui faisait craindre un veto du président américain sur la loi sur les puces ?",
+            "Quel doute entourait la position de Trump sur la loi adoptée lundi ?",
+            "Pourquoi le suspense existait-il avant la décision de Trump sur la loi sur les puces ?",
+            "Quelle attitude passée de Trump alimentait l'hypothèse d'un veto ?"
+          ]
+        },
+        {
+          "t": "match",
+          "q": "Associez chaque acteur à son lieu ou à son sujet :",
+          "pairs": [
+            [
+              "Léon XIV",
+              "Messe de la veille de Noël à Saint-Pierre"
+            ],
+            [
+              "Houthistes",
+              "Mont Al-Arous, près de Taëz"
+            ],
+            [
+              "MSF",
+              "Sud-Kivu"
+            ],
+            [
+              "Sheikh Hasina",
+              "Exil en Inde"
+            ]
+          ],
+          "x": "Léon XIV a célébré la messe à Saint-Pierre ; les houthistes ont pris le mont Al-Arous ; MSF alerte sur le Sud-Kivu ; Sheikh Hasina a fui en Inde en 2024."
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi l'accès aux soins recule-t-il dans le Sud-Kivu ?",
+          "c": [
+            "Les combats et les attaques répétées contre les structures de santé font fuir soignants et patients",
+            "Les médicaments y sont interdits",
+            "Les hôpitaux ont été privatisés",
+            "Une épidémie a fermé les écoles de médecine"
+          ],
+          "a": 0,
+          "x": "MSF dénonce les violences et les attaques répétées contre les structures de santé.",
+          "qv": [
+            "Qu'est-ce qui, selon MSF, réduit l'accès aux soins dans le Sud-Kivu ?",
+            "Quel phénomène pousse soignants et patients à fuir au Sud-Kivu ?",
+            "Quelle ONG alerte et sur quelle cause de la baisse de l'accès aux soins en RDC ?",
+            "Pourquoi les populations du Sud-Kivu sont-elles privées de soins ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Sheikh Hasina a fui en Inde en 2024 après une révolution menée par des étudiants.",
+          "a": true,
+          "x": "Le New York Times : elle a fui en Inde en 2024 après une révolution menée par des étudiants.",
+          "vv": [
+            {
+              "q": "Sheikh Hasina a été condamnée à mort pour crimes contre l'humanité.",
+              "a": true,
+              "x": "La BBC rapporte sa condamnation à mort."
+            },
+            {
+              "q": "Sheikh Hasina vit en exil au Pakistan.",
+              "a": false,
+              "x": "Elle a fui en Inde."
+            },
+            {
+              "q": "Sheikh Hasina a fui son pays en 2014.",
+              "a": false,
+              "x": "C'est en 2024."
+            },
+            {
+              "q": "Le Bangladesh renforce sa sécurité après l'annonce de son retour.",
+              "a": true,
+              "x": "Le New York Times : le pays renforce sa sécurité."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "📝 Résumé",
+          "src": "Dépêche :\n\nMédecins sans frontières dénonce jeudi l'intensification des combats dans le Sud-Kivu, en RDC. Les violences et les attaques répétées contre les structures de santé réduisent considérablement l'accès aux soins : soignants et patients fuient les combats.\n\nRésumez la dépêche en **deux phrases** de 250 signes maximum.",
+          "max": 250,
+          "model": "MSF alerte sur l'intensification des combats dans le Sud-Kivu, en RDC. Les attaques répétées contre les structures de santé font fuir soignants et patients et réduisent l'accès aux soins.",
+          "crit": [
+            "Cite MSF et le Sud-Kivu",
+            "Donne la cause (combats et attaques)",
+            "Donne la conséquence (accès aux soins réduit)",
+            "Tient en deux phrases"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Médias & atelier",
+      "icon": "🎙️",
+      "desc": "Culture, médias et atelier",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Où le chanteur Mohamed Mounir est-il mort ?",
+          "c": [
+            "À Gizeh",
+            "Au Caire",
+            "À Alexandrie",
+            "À Assouan"
+          ],
+          "a": 0,
+          "x": "Le Monde : mort à Gizeh à 72 ans.",
+          "qv": [
+            "Dans quelle ville égyptienne la mort de Mohamed Mounir a-t-elle eu lieu ?",
+            "À quel endroit le chanteur surnommé « El-King » est-il décédé ?",
+            "Quelle ville est citée par Le Monde pour le décès de la star de la pop égyptienne ?",
+            "Où est mort, à 72 ans, le chanteur nubien Mohamed Mounir ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel surnom portait Mohamed Mounir ?",
+          "a": [
+            "El-King",
+            "El King"
+          ],
+          "x": "Le Monde l'appelle « El-King » de la pop égyptienne.",
+          "qv": [
+            "Comment surnomme-t-on le chanteur égyptien mort à 72 ans ?",
+            "Quel titre Le Monde donne-t-il à Mohamed Mounir ?",
+            "Quel surnom royal désigne la star de la pop égyptienne ?",
+            "Sous quel surnom l'artiste de Gizeh était-il connu ?"
+          ],
+          "hint": "2 mots"
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi qualifie-t-on Mohamed Mounir de « voix engagée » ?",
+          "c": [
+            "Il avait pressenti le mouvement de colère de la révolution égyptienne de 2011",
+            "Il a été ministre de la Culture",
+            "Il a fondé un parti politique",
+            "Il a dirigé une radio nationale"
+          ],
+          "a": 0,
+          "x": "Le Monde le présente comme l'une des voix qui ont pressenti la révolution égyptienne de 2011.",
+          "qv": [
+            "Quel événement politique son œuvre avait-elle pressenti ?",
+            "Qu'est-ce qui fait de lui un artiste politiquement engagé ?",
+            "Quel mouvement de 2011 son travail annonçait-il ?",
+            "Pourquoi Le Monde souligne-t-il son rôle dans la révolution égyptienne ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Le pape Léon XIV célèbre le deuxième Noël de son pontificat.",
+          "a": true,
+          "x": "RFI le précise.",
+          "vv": [
+            {
+              "q": "Léon XIV a prononcé son homélie de la veille de Noël à la basilique Saint-Pierre de Rome.",
+              "a": true,
+              "x": "Le Figaro (AFP) le rapporte."
+            },
+            {
+              "q": "Léon XIV célèbre son premier Noël de pape.",
+              "a": false,
+              "x": "C'est son deuxième."
+            },
+            {
+              "q": "La messe de minuit à Bethléem se tient dans l'église de la Nativité.",
+              "a": true,
+              "x": "franceinfo : la messe de minuit est prévue à l'église de la Nativité."
+            },
+            {
+              "q": "Bethléem se trouve en Israël, selon les dépêches.",
+              "a": false,
+              "x": "Ouest-France et franceinfo la situent en Cisjordanie."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel message principal le pape Léon XIV a-t-il adressé pour Noël ?",
+          "c": [
+            "Que la « paix de Noël » se répande dans le monde entier",
+            "Un appel à un nouveau concile",
+            "Une critique des marchés de Noël",
+            "Une annonce de voyage en Ukraine"
+          ],
+          "a": 0,
+          "x": "Dans son homélie : « Que cette paix de Noël croisse et se répande aujourd'hui dans le monde entier ».",
+          "qv": [
+            "Quel souhait le pape a-t-il formulé lors de la messe de la veille de Noël ?",
+            "Que demande Léon XIV dans son homélie de Noël ?",
+            "Quel thème l'homélie du pape à Saint-Pierre a-t-elle porté ?",
+            "Quelle espérance exprime le pape au sujet du monde dans son homélie de Noël ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nLe chanteur égyptien Mohamed Mounir, surnommé « El-King », est mort à Gizeh à 72 ans. Très populaire, il mêlait des mélodies nubiennes à la pop, au jazz et au reggae. Voix engagée, il avait pressenti le mouvement de colère de la révolution égyptienne de 2011.\n\nRédigez un **chapô** de 250 signes maximum.",
+          "max": 250,
+          "model": "Le chanteur Mohamed Mounir, « El-King » de la pop égyptienne, est mort à Gizeh à 72 ans. Voix engagée, il mêlait mélodies nubiennes, pop et jazz.",
+          "crit": [
+            "Donne l'identité et la cause de l'info (mort)",
+            "Précise lieu et âge",
+            "Résume l'apport artistique",
+            "Reste sous 250 signes"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe pape Léon XIV a dit espérer, lors de la messe de la veille de Noël à Saint-Pierre de Rome, que « la paix de Noël » se répande dans le monde entier. À Bethléem, les célébrations ont débuté dans l'espoir de jours meilleurs.\n\nÉcrivez un **titre** de 70 signes maximum.",
+          "max": 70,
+          "model": "Noël : le pape appelle à la paix, Bethléem fête le réveillon",
+          "crit": [
+            "Mentionne le pape ou Noël",
+            "Évoque l'appel à la paix",
+            "Reste sous 70 signes",
+            "Style de titre de presse (verbe, concis)"
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": []
+};
