@@ -1,5 +1,5 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-25T18:23:52.571Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-25T23:17:03.892Z' }, /*DATA*/{
  "date": "2026-12-25",
  "videos": [
   {
@@ -35,19 +35,75 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-25T18:23:52.571Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "1MIoZNeBSCg",
-   "source": "France Culture",
-   "title": "Comment être fan de Harry Potter malgré la transphobie de son autrice",
-   "published": "2026-12-25T06:00:03+00:00",
+   "id": "xSy1WHK7ijM",
+   "source": "France Inter",
+   "title": "Comment le compositeur d'Harry Potter s'est-il pris de passion pour la musique de film ?",
+   "published": "2026-12-25T21:30:24+00:00",
    "story": 11,
    "curated": false
   },
   {
-   "id": "GapqNEaDL0E",
-   "source": "Le Monde",
-   "title": "Kinshasa : les images des inondations mortelles provoquées par les fortes pluies",
-   "published": "2026-12-25T14:30:49+00:00",
+   "id": "L0_KtD3cVeg",
+   "source": "TV5MONDE Info",
+   "title": "RD Congo: Kinshasa meurtrie par des inondations",
+   "published": "2026-12-25T19:37:30+00:00",
    "story": 15,
+   "curated": false
+  },
+  {
+   "id": "eJdJCglNtCE",
+   "source": "France 24",
+   "title": "Pérou : le bilan de la coulée de boue s’alourdit à 61 morts",
+   "published": "2026-12-24T15:00:07+00:00",
+   "story": 17,
+   "curated": false
+  },
+  {
+   "id": "T6XRMBFb5Xo",
+   "source": "franceinfo",
+   "title": "L'A69 boudée par les automobilistes",
+   "published": "2026-12-25T21:00:50+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "FQmZvH3oFMU",
+   "source": "TF1 INFO",
+   "title": "🚨🚚 Camion volé : deux heures de course-poursuite à 145km/h !",
+   "published": "2026-12-25T20:20:27+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "YLqsHHpFduc",
+   "source": "TF1 INFO",
+   "title": "Val-de-Marne : un homme t*é et un autre blessé dans une fus*llade en pleine rue à Villejuif",
+   "published": "2026-12-25T19:45:38+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "95DGJHPMy1c",
+   "source": "TF1 INFO",
+   "title": "⛷️ Avalanche en Savoie : l'incroyable sauvetage de Noël",
+   "published": "2026-12-25T19:23:55+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "VmnpK8FAQ9g",
+   "source": "euronews",
+   "title": "Des nageurs bravent le froid à Berlin, Sydney connaît son Noël le plus froid depuis 2012",
+   "published": "2026-12-25T18:48:33+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "JmDDNrp0LPM",
+   "source": "TF1 INFO",
+   "title": "Présidentielle : un candidat gagne-t-il 1M d'euros après avoir récolté 500 parrainages ?",
+   "published": "2026-12-25T18:30:03+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -171,14 +227,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-25T18:23:52.571Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "B8LUztDQMwA",
-   "source": "Le Parisien",
-   "title": "À bord d’un camion volé, il se lance dans une course-poursuite avec la police",
-   "published": "2026-12-25T14:13:10+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
    "id": "M_H5SPQ3p9U",
    "source": "franceinfo",
    "title": "L'ANTAI cycberattaqué et mis à l'arrêt",
@@ -261,7 +309,7 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-25T18:23:52.571Z' }, /*DAT
   {
    "id": "N9TXYiU8b7w",
    "source": "RFI",
-   "title": "Retour sur les grands événements de l'année 2026",
+   "title": "Les grands événements de l'année 2026 • RFI #actu #retro2026 #bilan2026",
    "published": "2026-12-25T11:05:17+00:00",
    "story": null,
    "curated": false
@@ -271,54 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-25T18:23:52.571Z' }, /*DAT
    "source": "euronews",
    "title": "Tempête hivernale aux États-Unis : des centaines de vols annulés en pleine période de Noël",
    "published": "2026-12-25T11:00:50+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "aSismKiSkt8",
-   "source": "France Inter",
-   "title": "Noël moins cher : remplacer le saumon par de la truite française",
-   "published": "2026-12-25T11:00:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "TFf-9CE2lM4",
-   "source": "Libération",
-   "title": "L'année 2026 par les Unes de Libération - Partie 2",
-   "published": "2026-12-25T11:00:26+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "hwl3Ew4FYOg",
-   "source": "France Culture",
-   "title": "Qui a vraiment payé les autoroutes françaises ?",
-   "published": "2026-12-25T11:00:01+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Bf4a6le9jiI",
-   "source": "TF1 INFO",
-   "title": "1.000 euros distribués pour chaque nouveau bébé dans ce village de Moselle",
-   "published": "2026-12-25T10:30:17+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "MI4Se9UPWl8",
-   "source": "Le Parisien",
-   "title": "À Sydney, un Noël dans un froid inhabituel",
-   "published": "2026-12-25T10:13:21+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "0KZWjAF9RkI",
-   "source": "AFP",
-   "title": "Les Iraniens étranglés par la vie chère",
-   "published": "2026-12-25T10:05:50+00:00",
    "story": null,
    "curated": false
   }
