@@ -1,6 +1,6 @@
 /* Scoop — index des éditions (le plus récent en premier). Mis à jour automatiquement. */
 window.SCOOP_DAYS_INDEX = [
-  {"date": "2026-12-26", "title": "Fin de la trêve de Noël, Finlande, Al Jazeera interdite au Pakistan", "lessons": 5},
+  {"date": "2026-12-26", "title": "Fin de la trêve de Noël, Finlande, Al Jazeera interdite au Pakistan", "lessons": 6},
   {"date": "2026-12-25", "title": "Trêve de Noël : Poutine refuse de la prolonger, veto évité sur les puces, cyberattaques", "lessons": 7},
   {"date": "2026-12-24", "title": "Présidentielle avancée aux 11 et 25 avril, trêve de Noël, trêve douanière", "lessons": 6},
   {"date": "2026-12-23", "title": "Eastwood est mort, Eisenkot reçu par Trump, Starship rattrapé, trêve en Ukraine", "lessons": 7},

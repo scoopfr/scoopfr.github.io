@@ -1,6 +1,7 @@
 /* Scoop — édition du 2026-12-26 */
 window.SCOOP_DAYS = window.SCOOP_DAYS || {};
 window.SCOOP_DAYS['2026-12-26'] = {
+
   "date": "2026-12-26",
   "title": "Fin de la trêve de Noël, Finlande, Al Jazeera interdite au Pakistan",
   "intro": "La première trêve de Noël s'achève en Ukraine : des missiles russes frappent Kiev environ une heure plus tard, tandis que la Finlande soupçonne une nouvelle violation de son espace aérien. Côté médias, le Pakistan retire ses licences à Al Jazeera, et en France le BHV Marais va fermer définitivement.",
@@ -172,6 +173,16 @@ window.SCOOP_DAYS['2026-12-26'] = {
         {
           "name": "France 24",
           "url": "https://www.france24.com/fr/asie-pacifique/20261225-interdite-au-pakistan-al-jazeera-d%C3%A9nonce-une-grave-escalade-contre-la-libert%C3%A9-de-la-presse"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+          "ajout": "18:00"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+          "ajout": "18:00"
         }
       ]
     },
@@ -329,22 +340,41 @@ window.SCOOP_DAYS['2026-12-26'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html", titre: 'Tchad : 56 militaires tués lors d’une attaque de Boko Haram, Emmanuel Macron dénonce un nouvel acte de « terrorisme »', extrait: 'Près de 150 soldats ont également été blessés, a annoncé l’armée, qui a aussi affirmé que plus de 200 combattants du groupe djihadiste avaient été tués, dont quatre hauts responsables.' },
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html",
+          "titre": "Tchad : 56 militaires tués lors d’une attaque de Boko Haram, Emmanuel Macron dénonce un nouvel acte de « terrorisme »",
+          "extrait": "Près de 150 soldats ont également été blessés, a annoncé l’armée, qui a aussi affirmé que plus de 200 combattants du groupe djihadiste avaient été tués, dont quatre hauts responsables."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/afrique/20261226-tchad-56-militaires-morts-et-145-bless%C3%A9s-lors-d-une-attaque-de-boko-haram", titre: 'Tchad : au moins 56 militaires morts et 145 blessés lors d\'une attaque de Boko Haram', extrait: 'Au moins 56 soldats de l\'armée tchadienne ont été tués et 145 blessés lors d\'une attaque de Boko Haram perpétrée le 24 décembre dans la région du lac Tchad, dans un contexte de recrudescence des attaques jihadistes dans la région.' },
+          "url": "https://www.france24.com/fr/afrique/20261226-tchad-56-militaires-morts-et-145-bless%C3%A9s-lors-d-une-attaque-de-boko-haram",
+          "titre": "Tchad : au moins 56 militaires morts et 145 blessés lors d'une attaque de Boko Haram",
+          "extrait": "Au moins 56 soldats de l'armée tchadienne ont été tués et 145 blessés lors d'une attaque de Boko Haram perpétrée le 24 décembre dans la région du lac Tchad, dans un contexte de recrudescence des attaques jihadistes dans la région."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/afrique/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-20261226_UEKKJCZ6PFHVJIHEYHUBS3VYUY/", titre: 'Au Tchad, 56 militaires tués dans des combats avec Boko Haram', extrait: 'L’armée affirme avoir tué plus de 200 jihadistes dans des combats jeudi 24 décembre dans la région du lac Tchad. Emmanuel Macron a exprimé sur X sa «solidarité» avec le pays frappé par le «terrorisme».' },
+          "url": "https://www.liberation.fr/international/afrique/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-20261226_UEKKJCZ6PFHVJIHEYHUBS3VYUY/",
+          "titre": "Au Tchad, 56 militaires tués dans des combats avec Boko Haram",
+          "extrait": "L’armée affirme avoir tué plus de 200 jihadistes dans des combats jeudi 24 décembre dans la région du lac Tchad. Emmanuel Macron a exprimé sur X sa «solidarité» avec le pays frappé par le «terrorisme»."
+        },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military", titre: 'Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence', extrait: 'Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said lat...' },
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+          "titre": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+          "extrait": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said lat..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss", titre: 'Boko Haram kills 56 Chad soldiers near Niger border, army says', extrait: 'The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.' },
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "titre": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "extrait": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+        },
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/terrorisme-au-tchad-une-attaque-de-boko-haram-fait-56-morts-dans-les-rangs-de-l-armee_298059", titre: 'Au Tchad, une attaque de Boko Haram fait 56 morts dans les rangs de l’armée', extrait: '', ajout: '14:00' }
+          "url": "https://www.courrierinternational.com/article/terrorisme-au-tchad-une-attaque-de-boko-haram-fait-56-morts-dans-les-rangs-de-l-armee_298059",
+          "titre": "Au Tchad, une attaque de Boko Haram fait 56 morts dans les rangs de l’armée",
+          "extrait": "",
+          "ajout": "14:00"
+        }
       ]
     },
     {
@@ -356,19 +386,34 @@ window.SCOOP_DAYS['2026-12-26'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/26/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_6825478_3210.html", titre: 'Au Brésil, au moins 14 morts dans l’incendie d’une maison de retraite', extrait: 'Les flammes, éteintes depuis, ont gagné le premier étage du bâtiment, vendredi. La municipalité de Porto Belo n’a pas précisé si les victimes étaient toutes des pensionnaires de l’établissement.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/26/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_6825478_3210.html",
+          "titre": "Au Brésil, au moins 14 morts dans l’incendie d’une maison de retraite",
+          "extrait": "Les flammes, éteintes depuis, ont gagné le premier étage du bâtiment, vendredi. La municipalité de Porto Belo n’a pas précisé si les victimes étaient toutes des pensionnaires de l’établissement."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/bresil/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_8345045.html#xtor=RSS-3-[lestitres]", titre: 'Au Brésil, au moins 14 morts dans l\'incendie d\'une maison de retraite', extrait: 'La commune de Porto Belo où se trouvait la maison de retraite, localité portuaire située dans le sud du Brésil, a immédiatement déclaré sept jours de deuil après ce qui a été qualifié de tragédie.' },
+          "url": "https://www.franceinfo.fr/monde/bresil/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_8345045.html#xtor=RSS-3-[lestitres]",
+          "titre": "Au Brésil, au moins 14 morts dans l'incendie d'une maison de retraite",
+          "extrait": "La commune de Porto Belo où se trouvait la maison de retraite, localité portuaire située dans le sud du Brésil, a immédiatement déclaré sept jours de deuil après ce qui a été qualifié de tragédie."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss", titre: 'At least 14 elderly killed in retirement home fire in southern Brazil', extrait: 'A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.' },
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+          "titre": "At least 14 elderly killed in retirement home fire in southern Brazil",
+          "extrait": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say."
+        },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil", titre: 'At least 14 die in retirement home fire in Brazil', extrait: 'Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa...' },
+          "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+          "titre": "At least 14 die in retirement home fire in Brazil",
+          "extrait": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa..."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss", titre: 'At least 14 people killed in retirement home fire in southern Brazil', extrait: 'At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.' }
+          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+          "titre": "At least 14 people killed in retirement home fire in southern Brazil",
+          "extrait": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover."
+        }
       ]
     },
     {
@@ -380,13 +425,22 @@ window.SCOOP_DAYS['2026-12-26'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/26/ebola-en-republique-democratique-du-congo-l-epidemie-a-fait-plus-de-7-000-morts-malgre-des-signes-positifs-dans-quatre-provinces_6825496_3212.html", titre: 'Ebola en République démocratique du Congo : l’épidémie a fait plus de 7 000 morts, malgré des « signes positifs » dans quatre provinces', extrait: '« Nous avons les connaissances, les outils, et la détermination nécessaires pour mettre fin à cette épidémie », mais « nous avons besoin de la paix », a martelé le directeur général de l’OMS, Tedros Adhanom Ghebreyesus.' },
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/26/ebola-en-republique-democratique-du-congo-l-epidemie-a-fait-plus-de-7-000-morts-malgre-des-signes-positifs-dans-quatre-provinces_6825496_3212.html",
+          "titre": "Ebola en République démocratique du Congo : l’épidémie a fait plus de 7 000 morts, malgré des « signes positifs » dans quatre provinces",
+          "extrait": "« Nous avons les connaissances, les outils, et la détermination nécessaires pour mettre fin à cette épidémie », mais « nous avons besoin de la paix », a martelé le directeur général de l’OMS, Tedros Adhanom Ghebreyesus."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/afrique/20261226-%C3%A9pid%C3%A9mie-ebola-plus-7-000-morts-14-000-cas-confirm%C3%A9s-r%C3%A9publique-d%C3%A9mocratique-du-congo", titre: "Épidémie d'Ebola : plus de 7 000 morts et 14 000 cas confirmés en République démocratique du Congo", extrait: "L'épidémie d'Ebola qui frappe la République démocratique du Congo a fait plus de 7 000 morts, selon un bilan publié samedi par le gouvernement. Il s'agit de la pire épidémie jamais enregistrée dans le pays." },
+          "url": "https://www.france24.com/fr/afrique/20261226-%C3%A9pid%C3%A9mie-ebola-plus-7-000-morts-14-000-cas-confirm%C3%A9s-r%C3%A9publique-d%C3%A9mocratique-du-congo",
+          "titre": "Épidémie d'Ebola : plus de 7 000 morts et 14 000 cas confirmés en République démocratique du Congo",
+          "extrait": "L'épidémie d'Ebola qui frappe la République démocratique du Congo a fait plus de 7 000 morts, selon un bilan publié samedi par le gouvernement. Il s'agit de la pire épidémie jamais enregistrée dans le pays."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2309615/epidemie-ebola-7000-morts-republique-democratique-congo", titre: 'L’épidémie d’Ebola a fait plus de 7000 morts en République démocratique du Congo', extrait: 'Cette épidémie connaît la croissance la plus rapide jamais enregistrée.' }
+          "url": "https://ici.radio-canada.ca/article/info/2309615/epidemie-ebola-7000-morts-republique-democratique-congo",
+          "titre": "L’épidémie d’Ebola a fait plus de 7000 morts en République démocratique du Congo",
+          "extrait": "Cette épidémie connaît la croissance la plus rapide jamais enregistrée."
+        }
       ]
     },
     {
@@ -398,13 +452,82 @@ window.SCOOP_DAYS['2026-12-26'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html", titre: 'Renault immobilise plus de 1 100 Alpine A390, un défaut faisant courir un risque d’incendie du moteur', extrait: 'Les propriétaires de ces voitures électriques à quatre roues motrices ont été prévenus jeudi et vendredi. « Nous sommes conscients du désagrément, en cette période de fêtes ».' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html",
+          "titre": "Renault immobilise plus de 1 100 Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
+          "extrait": "Les propriétaires de ces voitures électriques à quatre roues motrices ont été prévenus jeudi et vendredi. « Nous sommes conscients du désagrément, en cette période de fêtes »."
+        },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/economie/entreprises/renault/risque-dincendie-renault-immobilise-plus-de-1-100-voitures-alpine-en-raison-dun-defaut-moteur-9211de52-0122-11f2-8655-5e6c9321deed", titre: 'Risque d’incendie : Renault immobilise plus de 1 100 voitures Alpine en raison d’un défaut moteur', extrait: 'Renault appelle à la plus grande prudence : 1 152 Alpine A390 électriques doivent être immobilisées en raison d’un défaut de l’onduleur du moteur arrière, susceptible de provoquer une surchauffe et un départ d’incendie.' },
+          "url": "https://www.ouest-france.fr/economie/entreprises/renault/risque-dincendie-renault-immobilise-plus-de-1-100-voitures-alpine-en-raison-dun-defaut-moteur-9211de52-0122-11f2-8655-5e6c9321deed",
+          "titre": "Risque d’incendie : Renault immobilise plus de 1 100 voitures Alpine en raison d’un défaut moteur",
+          "extrait": "Renault appelle à la plus grande prudence : 1 152 Alpine A390 électriques doivent être immobilisées en raison d’un défaut de l’onduleur du moteur arrière, susceptible de provoquer une surchauffe et un départ d’incendie."
+        },
         {
           "name": "Le Temps (Suisse)",
-          "url": "https://www.letemps.ch/economie/renault-immobilise-plus-de-1100-vehicules-alpine-a390-pour-un-risque-d-incendie", titre: 'Renault immobilise plus de 1100 véhicules Alpine A390 pour un risque d’incendie', extrait: 'La marque automobile française demande aux propriétaires de ce modèle électrique de ne plus l’utiliser. Une pièce du moteur présente un risque de surchauffe.' }
+          "url": "https://www.letemps.ch/economie/renault-immobilise-plus-de-1100-vehicules-alpine-a390-pour-un-risque-d-incendie",
+          "titre": "Renault immobilise plus de 1100 véhicules Alpine A390 pour un risque d’incendie",
+          "extrait": "La marque automobile française demande aux propriétaires de ce modèle électrique de ne plus l’utiliser. Une pièce du moteur présente un risque de surchauffe."
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Liban : le Hezbollah bloque de nouveau les accès à l'aéroport de Beyrouth",
+      "sujet": "Le blocage de l'aéroport de Beyrouth par le Hezbollah",
+      "text": "Après une courte trêve pour **Noël**, le **Hezbollah** est retourné samedi 26 décembre bloquer les routes menant à l'**aéroport de Beyrouth**. Le mouvement proteste contre la décision du gouvernement libanais de porter devant la plus haute juridiction pénale d'exception du pays l'affaire de la saisie d'une **demi-tonne d'explosifs** lui appartenant. Les manifestations avaient débuté début décembre.",
+      "why": "Les médias parlent de « trêve » : le mot désigne ici une interruption des blocages pour Noël, pas un accord de paix. Le fait qui déclenche tout (la saisie d'explosifs) est rappelé dans le chapô : c'est l'information qui explique la colère du mouvement.",
+      "sources": [
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-le-hezbollah-bloque-%C3%A0-nouveau-les-acc%C3%A8s-menant-%C3%A0-l-a%C3%A9roport-de-beyrouth-apr%C3%A8s-une-tr%C3%AAve-%C3%A0-no%C3%ABl", titre: 'Liban: le Hezbollah bloque à nouveau les accès menant à l\'aéroport de Beyrouth après une trêve à Noël', extrait: 'L\'interruption des manifestations a été de courte durée. Samedi 26 décembre, les membres du Hezbollah sont retournés bloquer les routes menant à l\'aéroport de la capitale, afin de protester contre la décision du gouvernement de porter devan...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html#xtor=RSS-3-[lestitres]", titre: 'Après une trêve à Noël, le Hezbollah bloque les accès à l\'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais', extrait: 'L\'organisation libanaise proche du régime iranien réagit à la confiscation d\'une demi-tonne d\'explosifs lui appartenant.' },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/26/au-liban-le-hezbollah-reprend-sa-mobilisation-et-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-la-treve-de-noel_6825501_3210.html", titre: 'Au Liban, le Hezbollah reprend sa mobilisation et bloque les accès à l’aéroport de Beyrouth après la trêve de Noël', extrait: 'Les manifestations avaient débuté début décembre, après la décision du gouvernement de porter devant la plus haute juridiction pénale d’exception du pays l’affaire de la saisie d’une demi-tonne d’explosifs du mouvement chiite.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/monde/4272154-20261226-liban-apres-treve-noel-hezbollah-bloque-nouveau-aeroport-beyrouth?at_medium=display&at_campaign=149", titre: 'Liban : Après une trêve de Noël, le Hezbollah bloque à nouveau l’aéroport de Beyrouth', extrait: 'Après une courte trêve, la contestation du Hezbollah contre le gouvernement libanais a repris ce samedi' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Arabie saoudite : deux morts et 24 blessés à Riyad après l'interception d'un missile houthiste",
+      "sujet": "L'attaque houthiste sur Riyad",
+      "text": "Deux femmes ont été tuées et **24 personnes** blessées samedi 26 décembre à **Riyad** par des débris, après l'interception d'un **missile** tiré par les **Houthis** pro-iraniens. Les Houthis disent riposter aux bombardements menés par le royaume au Yémen. C'est la première attaque meurtrière dans la capitale saoudienne depuis la frappe contre l'aéroport en octobre, qui avait fait 14 morts.",
+      "why": "Le missile a été intercepté : les victimes sont causées par la chute de débris. Le journaliste précise donc la cause exacte des morts plutôt que d'écrire que le missile a « frappé » la ville.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/26/en-arabie-saoudite-deux-morts-et-24-blesses-a-riyad-apres-l-interception-d-un-missile-houthiste_6825508_3210.html", titre: 'En Arabie saoudite, deux morts et 24 blessés à Riyad après l’interception d’un missile houthiste', extrait: 'Il s’agit de la première attaque meurtrière dans la capitale saoudienne depuis la frappe menée par le mouvement pro-iranien contre l’aéroport, en octobre, qui avait fait 14 morts.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-arabie-saoudite-riyad-cible-d-une-nouvelle-attaque-houthie-deux-morts-et-24-bless%C3%A9s", titre: 'Arabie saoudite: Riyad cible d\'une nouvelle attaque houthie, deux morts et 24 blessés', extrait: 'Deux femmes ont été tuées samedi 26 décembre à Riyad après la chute de débris provoquée par l\'interception d\'un missile tiré par les Houthis pro-iraniens, qui disent riposter aux bombardements menés par le royaume au Yémen.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/flash-actu/arabie-saoudite-deux-femmes-tuees-et-24-personnes-blessees-a-riyad-suite-a-l-interception-d-un-missile-houthi-20261226", titre: 'Arabie saoudite : deux femmes tuées et 24 personnes blessées à Riyad suite à l’interception d’un missile houthi', extrait: 'Il s’agit de la première attaque meurtrière dans la capitale saoudienne depuis la frappe menée par le mouvement pro-iranien contre l’aéroport en octobre.' }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Bébés défenestrés à Pantin : le suspect mis en examen pour meurtre et tentatives de meurtre",
+      "sujet": "L'affaire des bébés défenestrés à Pantin",
+      "text": "L'homme de **48 ans**, ex-compagnon de la mère des deux jumelles de **3 mois** défenestrées à **Pantin** (Seine-Saint-Denis), a été **mis en examen** samedi pour meurtre et tentatives de meurtre. Il conteste les faits malgré des témoignages convergents et encourt la **réclusion criminelle à perpétuité**. L'une des jumelles est morte mercredi soir ; l'autre est toujours en soins intensifs.",
+      "why": "Le suspect est « mis en examen » : il est présumé innocent. Les médias écrivent « le suspect » ou « le mis en cause » et rappellent qu'il nie les faits, ce qui évite de le présenter comme coupable.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/26/bebes-defenestres-a-pantin-le-suspect-ex-conjoint-de-la-mere-des-deux-enfants-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_6825503_3224.html", titre: 'Bébés défenestrés à Pantin : le suspect, ex-conjoint de la mère des deux enfants, mis en examen pour meurtre et tentatives de meurtre', extrait: 'Le mis en cause, Aboubacar G., risque la réclusion criminelle à perpétuité. L’une des jumelles, âgées d’à peine 3 mois, est morte, mercredi soir. Le deuxième nourrisson est toujours en soins intensifs.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html#xtor=RSS-3-[lestitres]", titre: 'L\'homme suspecté d\'avoir défenestré deux bébés à Pantin mis en examen pour meurtre et tentatives de meurtre', extrait: 'L\'homme de 48 ans est soupçonné d\'avoir tenté de projeter son ex-compagne par la fenêtre de l\'appartement, avant de s\'en prendre aux deux nourrissons, âgés d\'à peine 3 mois et dont il n\'est pas le père.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/police-justice/jumelles-defenestrees-a-pantin-le-mis-en-cause-va-etre-mis-en-examen-dans-la-journee-20261226_PQCUGRCFJNFN3HEANL3D4QOFOM/", titre: 'Jumelles défenestrées à Pantin : le mis en cause mis en examen pour meurtre et tentatives de meurtre', extrait: 'L’ex-compagnon de la mère des deux bébés, dont l’une est morte de ses blessures, risque la réclusion criminelle à perpétuité.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/faits_divers/4272151-20261226-bebes-defenestres-pantin-suspect-mis-examen-meurtre-tentatives-meurtre?at_medium=display&at_campaign=149", titre: 'Bébés défenestrés à Pantin : Le suspect mis en examen pour meurtre et tentatives de meurtre', extrait: 'Présenté à un juge d’instruction ce samedi, l’homme de 48 ans nie les faits malgré des témoignages convergents. L’une des jumelles de trois mois est décédée et sa sœur toujours en réanimation' }
       ]
     }
   ],
@@ -1195,6 +1318,127 @@ window.SCOOP_DAYS['2026-12-26'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Pourquoi le Hezbollah bloque-t-il les accès à l'aéroport de Beyrouth ?",
+          "c": [
+            "Il proteste contre la décision de porter l'affaire de la saisie d'explosifs devant une juridiction d'exception",
+            "Il réclame la réouverture de l'aéroport",
+            "Il proteste contre une hausse du prix du carburant",
+            "Il soutient une grève des pilotes"
+          ],
+          "a": 0,
+          "x": "Les manifestations répondent à la décision du gouvernement libanais de saisir la plus haute juridiction pénale d'exception.",
+          "qv": [
+            "Quelle décision du gouvernement libanais déclenche les blocages ?",
+            "Quel motif le Hezbollah avance-t-il pour bloquer les routes de l'aéroport ?",
+            "Qu'est-ce qui a provoqué les manifestations du Hezbollah ?",
+            "Contre quoi le Hezbollah manifeste-t-il à Beyrouth ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quelle quantité d'explosifs appartenant au Hezbollah a été saisie ? (ex. : « un quart de tonne »)",
+          "a": [
+            "une demi-tonne",
+            "demi-tonne",
+            "une demi tonne",
+            "500 kg",
+            "0,5 tonne"
+          ],
+          "hint": "Une moitié de tonne",
+          "x": "Les médias parlent d'une demi-tonne d'explosifs.",
+          "qv": [
+            "Quel poids d'explosifs a été confisqué au Hezbollah ?",
+            "Quelle quantité d'explosifs est à l'origine de l'affaire ?",
+            "Combien d'explosifs ont été saisis ?",
+            "Quel volume d'explosifs le gouvernement a-t-il confisqué ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Combien de personnes ont été blessées à Riyad après l'interception du missile houthiste ?",
+          "c": [
+            "24",
+            "2",
+            "14",
+            "240"
+          ],
+          "a": 0,
+          "x": "Deux femmes sont mortes et 24 personnes ont été blessées.",
+          "qv": [
+            "Quel est le nombre de blessés à Riyad ?",
+            "Combien de blessés fait l'attaque houthiste à Riyad ?",
+            "Quel bilan de blessés annoncent les médias pour Riyad ?",
+            "Combien de personnes sont blessées par les débris du missile ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Les deux morts à Riyad ont été causées par la chute de débris après l'interception du missile.",
+          "a": true,
+          "x": "Le missile a été intercepté : ce sont des débris qui ont tué deux femmes.",
+          "vv": [
+            {
+              "q": "Le missile a atteint directement l'aéroport de Riyad samedi.",
+              "a": false,
+              "x": "Il a été intercepté ; l'attaque sur l'aéroport date d'octobre."
+            },
+            {
+              "q": "L'attaque d'octobre contre l'aéroport de Riyad avait fait 14 morts.",
+              "a": true,
+              "x": "C'est la dernière attaque meurtrière avant celle de samedi."
+            },
+            {
+              "q": "Les Houthis disent riposter aux bombardements saoudiens au Yémen.",
+              "a": true,
+              "x": "C'est la justification avancée par le mouvement."
+            },
+            {
+              "q": "Les deux victimes sont deux hommes.",
+              "a": false,
+              "x": "Il s'agit de deux femmes."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle peine encourt le suspect de l'affaire des bébés défenestrés à Pantin ?",
+          "c": [
+            "La réclusion criminelle à perpétuité",
+            "Dix ans de prison",
+            "Vingt ans de prison",
+            "Une amende"
+          ],
+          "a": 0,
+          "x": "Mis en examen pour meurtre et tentatives de meurtre, il encourt la perpétuité.",
+          "qv": [
+            "Quelle peine maximale risque l'homme mis en examen à Pantin ?",
+            "À quoi s'expose le suspect de Pantin ?",
+            "Quelle sanction encourt le mis en cause ?",
+            "Que risque l'ex-compagnon de la mère des jumelles ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "✍️ Titre",
+          "src": "Dépêche :\n\nAprès une trêve pour Noël, le Hezbollah est retourné samedi bloquer les routes menant à l'aéroport de Beyrouth. Il proteste contre la décision du gouvernement de porter devant une juridiction d'exception l'affaire de la saisie d'une demi-tonne d'explosifs.\n\nRédigez un **titre** de 90 signes maximum.",
+          "max": 90,
+          "model": "Liban : le Hezbollah bloque à nouveau l'aéroport de Beyrouth après la trêve de Noël",
+          "crit": [
+            "Nomme le Hezbollah et l'aéroport de Beyrouth",
+            "Indique que le blocage reprend (« à nouveau »)",
+            "Mentionne la trêve de Noël ou le motif",
+            "Reste sous 90 signes"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [],
@@ -1211,6 +1455,14 @@ window.SCOOP_DAYS['2026-12-26'] = {
       "stories": [
         11,
         12
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        13,
+        14,
+        15
       ]
     }
   ]
