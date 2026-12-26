@@ -1,7 +1,6 @@
-/* Scoop — édition du 2026-12-26 */
+/* Scoop — édition du 2026-12-26 (mise à jour de secours sans IA) */
 window.SCOOP_DAYS = window.SCOOP_DAYS || {};
 window.SCOOP_DAYS['2026-12-26'] = {
-
   "date": "2026-12-26",
   "title": "Fin de la trêve de Noël, Finlande, Al Jazeera interdite au Pakistan",
   "intro": "La première trêve de Noël s'achève en Ukraine : des missiles russes frappent Kiev environ une heure plus tard, tandis que la Finlande soupçonne une nouvelle violation de son espace aérien. Côté médias, le Pakistan retire ses licences à Al Jazeera, et en France le BHV Marais va fermer définitivement.",
@@ -479,16 +478,28 @@ window.SCOOP_DAYS['2026-12-26'] = {
       "sources": [
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-le-hezbollah-bloque-%C3%A0-nouveau-les-acc%C3%A8s-menant-%C3%A0-l-a%C3%A9roport-de-beyrouth-apr%C3%A8s-une-tr%C3%AAve-%C3%A0-no%C3%ABl", titre: 'Liban: le Hezbollah bloque à nouveau les accès menant à l\'aéroport de Beyrouth après une trêve à Noël', extrait: 'L\'interruption des manifestations a été de courte durée. Samedi 26 décembre, les membres du Hezbollah sont retournés bloquer les routes menant à l\'aéroport de la capitale, afin de protester contre la décision du gouvernement de porter devan...' },
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-le-hezbollah-bloque-%C3%A0-nouveau-les-acc%C3%A8s-menant-%C3%A0-l-a%C3%A9roport-de-beyrouth-apr%C3%A8s-une-tr%C3%AAve-%C3%A0-no%C3%ABl",
+          "titre": "Liban: le Hezbollah bloque à nouveau les accès menant à l'aéroport de Beyrouth après une trêve à Noël",
+          "extrait": "L'interruption des manifestations a été de courte durée. Samedi 26 décembre, les membres du Hezbollah sont retournés bloquer les routes menant à l'aéroport de la capitale, afin de protester contre la décision du gouvernement de porter devan..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html#xtor=RSS-3-[lestitres]", titre: 'Après une trêve à Noël, le Hezbollah bloque les accès à l\'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais', extrait: 'L\'organisation libanaise proche du régime iranien réagit à la confiscation d\'une demi-tonne d\'explosifs lui appartenant.' },
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html#xtor=RSS-3-[lestitres]",
+          "titre": "Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais",
+          "extrait": "L'organisation libanaise proche du régime iranien réagit à la confiscation d'une demi-tonne d'explosifs lui appartenant."
+        },
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/26/au-liban-le-hezbollah-reprend-sa-mobilisation-et-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-la-treve-de-noel_6825501_3210.html", titre: 'Au Liban, le Hezbollah reprend sa mobilisation et bloque les accès à l’aéroport de Beyrouth après la trêve de Noël', extrait: 'Les manifestations avaient débuté début décembre, après la décision du gouvernement de porter devant la plus haute juridiction pénale d’exception du pays l’affaire de la saisie d’une demi-tonne d’explosifs du mouvement chiite.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/26/au-liban-le-hezbollah-reprend-sa-mobilisation-et-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-la-treve-de-noel_6825501_3210.html",
+          "titre": "Au Liban, le Hezbollah reprend sa mobilisation et bloque les accès à l’aéroport de Beyrouth après la trêve de Noël",
+          "extrait": "Les manifestations avaient débuté début décembre, après la décision du gouvernement de porter devant la plus haute juridiction pénale d’exception du pays l’affaire de la saisie d’une demi-tonne d’explosifs du mouvement chiite."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/monde/4272154-20261226-liban-apres-treve-noel-hezbollah-bloque-nouveau-aeroport-beyrouth?at_medium=display&at_campaign=149", titre: 'Liban : Après une trêve de Noël, le Hezbollah bloque à nouveau l’aéroport de Beyrouth', extrait: 'Après une courte trêve, la contestation du Hezbollah contre le gouvernement libanais a repris ce samedi' }
+          "url": "https://www.20minutes.fr/monde/4272154-20261226-liban-apres-treve-noel-hezbollah-bloque-nouveau-aeroport-beyrouth?at_medium=display&at_campaign=149",
+          "titre": "Liban : Après une trêve de Noël, le Hezbollah bloque à nouveau l’aéroport de Beyrouth",
+          "extrait": "Après une courte trêve, la contestation du Hezbollah contre le gouvernement libanais a repris ce samedi"
+        }
       ]
     },
     {
@@ -500,13 +511,22 @@ window.SCOOP_DAYS['2026-12-26'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/26/en-arabie-saoudite-deux-morts-et-24-blesses-a-riyad-apres-l-interception-d-un-missile-houthiste_6825508_3210.html", titre: 'En Arabie saoudite, deux morts et 24 blessés à Riyad après l’interception d’un missile houthiste', extrait: 'Il s’agit de la première attaque meurtrière dans la capitale saoudienne depuis la frappe menée par le mouvement pro-iranien contre l’aéroport, en octobre, qui avait fait 14 morts.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/26/en-arabie-saoudite-deux-morts-et-24-blesses-a-riyad-apres-l-interception-d-un-missile-houthiste_6825508_3210.html",
+          "titre": "En Arabie saoudite, deux morts et 24 blessés à Riyad après l’interception d’un missile houthiste",
+          "extrait": "Il s’agit de la première attaque meurtrière dans la capitale saoudienne depuis la frappe menée par le mouvement pro-iranien contre l’aéroport, en octobre, qui avait fait 14 morts."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-arabie-saoudite-riyad-cible-d-une-nouvelle-attaque-houthie-deux-morts-et-24-bless%C3%A9s", titre: 'Arabie saoudite: Riyad cible d\'une nouvelle attaque houthie, deux morts et 24 blessés', extrait: 'Deux femmes ont été tuées samedi 26 décembre à Riyad après la chute de débris provoquée par l\'interception d\'un missile tiré par les Houthis pro-iraniens, qui disent riposter aux bombardements menés par le royaume au Yémen.' },
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-arabie-saoudite-riyad-cible-d-une-nouvelle-attaque-houthie-deux-morts-et-24-bless%C3%A9s",
+          "titre": "Arabie saoudite: Riyad cible d'une nouvelle attaque houthie, deux morts et 24 blessés",
+          "extrait": "Deux femmes ont été tuées samedi 26 décembre à Riyad après la chute de débris provoquée par l'interception d'un missile tiré par les Houthis pro-iraniens, qui disent riposter aux bombardements menés par le royaume au Yémen."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/flash-actu/arabie-saoudite-deux-femmes-tuees-et-24-personnes-blessees-a-riyad-suite-a-l-interception-d-un-missile-houthi-20261226", titre: 'Arabie saoudite : deux femmes tuées et 24 personnes blessées à Riyad suite à l’interception d’un missile houthi', extrait: 'Il s’agit de la première attaque meurtrière dans la capitale saoudienne depuis la frappe menée par le mouvement pro-iranien contre l’aéroport en octobre.' }
+          "url": "https://www.lefigaro.fr/flash-actu/arabie-saoudite-deux-femmes-tuees-et-24-personnes-blessees-a-riyad-suite-a-l-interception-d-un-missile-houthi-20261226",
+          "titre": "Arabie saoudite : deux femmes tuées et 24 personnes blessées à Riyad suite à l’interception d’un missile houthi",
+          "extrait": "Il s’agit de la première attaque meurtrière dans la capitale saoudienne depuis la frappe menée par le mouvement pro-iranien contre l’aéroport en octobre."
+        }
       ]
     },
     {
@@ -518,16 +538,89 @@ window.SCOOP_DAYS['2026-12-26'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/26/bebes-defenestres-a-pantin-le-suspect-ex-conjoint-de-la-mere-des-deux-enfants-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_6825503_3224.html", titre: 'Bébés défenestrés à Pantin : le suspect, ex-conjoint de la mère des deux enfants, mis en examen pour meurtre et tentatives de meurtre', extrait: 'Le mis en cause, Aboubacar G., risque la réclusion criminelle à perpétuité. L’une des jumelles, âgées d’à peine 3 mois, est morte, mercredi soir. Le deuxième nourrisson est toujours en soins intensifs.' },
+          "url": "https://www.lemonde.fr/societe/article/2026/12/26/bebes-defenestres-a-pantin-le-suspect-ex-conjoint-de-la-mere-des-deux-enfants-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_6825503_3224.html",
+          "titre": "Bébés défenestrés à Pantin : le suspect, ex-conjoint de la mère des deux enfants, mis en examen pour meurtre et tentatives de meurtre",
+          "extrait": "Le mis en cause, Aboubacar G., risque la réclusion criminelle à perpétuité. L’une des jumelles, âgées d’à peine 3 mois, est morte, mercredi soir. Le deuxième nourrisson est toujours en soins intensifs."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html#xtor=RSS-3-[lestitres]", titre: 'L\'homme suspecté d\'avoir défenestré deux bébés à Pantin mis en examen pour meurtre et tentatives de meurtre', extrait: 'L\'homme de 48 ans est soupçonné d\'avoir tenté de projeter son ex-compagne par la fenêtre de l\'appartement, avant de s\'en prendre aux deux nourrissons, âgés d\'à peine 3 mois et dont il n\'est pas le père.' },
+          "url": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html#xtor=RSS-3-[lestitres]",
+          "titre": "L'homme suspecté d'avoir défenestré deux bébés à Pantin mis en examen pour meurtre et tentatives de meurtre",
+          "extrait": "L'homme de 48 ans est soupçonné d'avoir tenté de projeter son ex-compagne par la fenêtre de l'appartement, avant de s'en prendre aux deux nourrissons, âgés d'à peine 3 mois et dont il n'est pas le père."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/societe/police-justice/jumelles-defenestrees-a-pantin-le-mis-en-cause-va-etre-mis-en-examen-dans-la-journee-20261226_PQCUGRCFJNFN3HEANL3D4QOFOM/", titre: 'Jumelles défenestrées à Pantin : le mis en cause mis en examen pour meurtre et tentatives de meurtre', extrait: 'L’ex-compagnon de la mère des deux bébés, dont l’une est morte de ses blessures, risque la réclusion criminelle à perpétuité.' },
+          "url": "https://www.liberation.fr/societe/police-justice/jumelles-defenestrees-a-pantin-le-mis-en-cause-va-etre-mis-en-examen-dans-la-journee-20261226_PQCUGRCFJNFN3HEANL3D4QOFOM/",
+          "titre": "Jumelles défenestrées à Pantin : le mis en cause mis en examen pour meurtre et tentatives de meurtre",
+          "extrait": "L’ex-compagnon de la mère des deux bébés, dont l’une est morte de ses blessures, risque la réclusion criminelle à perpétuité."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/faits_divers/4272151-20261226-bebes-defenestres-pantin-suspect-mis-examen-meurtre-tentatives-meurtre?at_medium=display&at_campaign=149", titre: 'Bébés défenestrés à Pantin : Le suspect mis en examen pour meurtre et tentatives de meurtre', extrait: 'Présenté à un juge d’instruction ce samedi, l’homme de 48 ans nie les faits malgré des témoignages convergents. L’une des jumelles de trois mois est décédée et sa sœur toujours en réanimation' }
+          "url": "https://www.20minutes.fr/faits_divers/4272151-20261226-bebes-defenestres-pantin-suspect-mis-examen-meurtre-tentatives-meurtre?at_medium=display&at_campaign=149",
+          "titre": "Bébés défenestrés à Pantin : Le suspect mis en examen pour meurtre et tentatives de meurtre",
+          "extrait": "Présenté à un juge d’instruction ce samedi, l’homme de 48 ans nie les faits malgré des témoignages convergents. L’une des jumelles de trois mois est décédée et sa sœur toujours en réanimation"
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Cuba : un navire militaire américain a été aperçu au large de l’île",
+      "text": "Le Monde : « Le jeudi 24 décembre, un navire de guerre américain a été aperçu au large de Cuba. Cette présence militaire intervient alors que la tension monte entre Washington et La Havane depuis quelques jours. » France 24 : « Les passagers d'un bateau de croisière naviguant dans les Caraïbes ont repéré vendredi un navire de guerre américain au large de Cuba, à 12 km d'une plage située à dix heures de route de La Havane. » Information également rapportée par Euronews, L'Humanité.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/cuba-un-navire-militaire-americain-a-ete-apercu-au-large-de-l-ile_6825500_6717263.html", titre: 'Cuba : un navire militaire américain a été aperçu au large de l’île', extrait: 'Le jeudi 24 décembre, un navire de guerre américain a été aperçu au large de Cuba. Cette présence militaire intervient alors que la tension monte entre Washington et La Havane depuis quelques jours.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba", titre: 'Menace d\'intervention militaire à Cuba : un navire de guerre américain repéré au large de l\'île', extrait: 'Les passagers d\'un bateau de croisière naviguant dans les Caraïbes ont repéré vendredi un navire de guerre américain au large de Cuba, à 12 km d\'une plage située à dix heures de route de La Havane. Les exercices militaires américains se mul...' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/26/au-large-de-cuba-un-navire-de-guerre-americain-surprend-des-croisieristes", titre: 'Au large de Cuba, un navire de guerre américain surprend des croisiéristes', extrait: 'La pression de Washington sur Cuba s\'accentue. Un navire de guerre américain, l\'USS Hershel "Woody" Williams, a été aperçu au large de l\'île, à quelques kilomètres des côtes, par des passagers d\'un paquebot de croisière.' },
+        {
+          "name": "L'Humanité",
+          "url": "https://www.humanite.fr/monde/blocus-de-cuba/un-navire-de-guerre-americain-a-12-km-de-cuba-le-silence-genant-de-la-france", titre: 'Un navire de guerre américain à 12 km de Cuba : le silence gênant de la France', extrait: 'Un navire de guerre états-unien a été filmé à 12 kilomètres des côtes cubaines, jeudi 24 décembre. Alors que Donald Trump se donne quelques semaines pour décider d’une éventuelle intervention militaire, les communistes français exhortent Em...' }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Enquête ouverte, battue organisée, téléphone et trottinette retrouvés... Ce que l'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle",
+      "text": "franceinfo : « L'adolescente a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi. Ses parents ont signalé son absence jeudi matin et une enquête pour disparition inquiétante a été ouverte. » Le Figaro : « La jeune fille a disparu dans la nuit du 23 au 24 décembre. Sa trottinette et sa cigarette électronique ont été retrouvées. À proximité, les gendarmes ont découvert son téléphone «immergé». » Information également rapportée par L'Humanité, BFMTV.",
+      "why": "",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]", titre: 'Enquête ouverte, battue organisée, téléphone et trottinette retrouvés... Ce que l\'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle', extrait: 'L\'adolescente a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi. Ses parents ont signalé son absence jeudi matin et une enquête pour disparition inquiétante a été ouverte.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/faits-divers/meurthe-et-moselle-une-enquete-ouverte-apres-la-disparition-inquietante-de-joy-valentin-15-ans-20261226", titre: 'Disparition de Joy en Meurthe-et-Moselle : le portable de l’adolescente retrouvé «immergé» près de sa trottinette', extrait: 'La jeune fille a disparu dans la nuit du 23 au 24 décembre. Sa trottinette et sa cigarette électronique ont été retrouvées. À proximité, les gendarmes ont découvert son téléphone «immergé».' },
+        {
+          "name": "L'Humanité",
+          "url": "https://www.humanite.fr/societe/adolescents/en-meurthe-et-moselle-linquietude-apres-la-disparition-dune-adolescente", titre: 'En Meurthe-et-Moselle, l’inquiétude après la disparition d’une adolescente', extrait: 'Joy Valentin, une jeune fille de 15 ans, a disparu de son domicile, dans le village de Bauzemont, depuis la nuit du 23 décembre. D\'intenses recherches sont mises en place pour la retrouver.' },
+        {
+          "name": "BFMTV",
+          "url": "https://www.bfmtv.com/police-justice/trottinette-retrouvee-recherches-autour-du-canal-ce-que-l-on-sait-de-la-disparition-inquietante-de-joy-valentin-15-ans-en-meurthe-et-moselle_AV-202612260079.html", titre: 'Trottinette retrouvée, recherches autour du canal... Ce que l\'on sait de la disparition inquiétante de Joy Valentin, 15 ans, en Meurthe-et-Moselle', extrait: 'Joy Valentin, 15 ans est portée disparue depuis le jeudi 24 décembre. Une enquête a été ouverte par le parquet de Nancy. D\'importants moyens ont été engagés par la gendarmerie pour la retrouver.' }
+      ]
+    },
+    {
+      "tag": "Climat",
+      "title": "Pérou, Equateur, Paraguay, Bolivie... L'Amérique latine frappée par des intempéries meurtrières aggravées par le phénomène El Niño",
+      "text": "franceinfo : « Des pluies diluviennes, des inondations et des glissements de terrain ont fait plus d'une centaine de morts dans plusieurs pays du continent sud-américain. » RFI : « Ce phénomène naturel, qui survient de manière particulièrement forte aux alentours de Noël, accable une partie du continent depuis plusieurs semaines. Cette année, il est extrêmement intense et atteint des records selon les météorologues. » Information également rapportée par Ouest-France, Le Temps.",
+      "why": "",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-perou-equateur-paraguay-bolivie-l-amerique-latine-frappee-par-des-intemperies-meurtrieres-aggravees-par-le-phenomene-el-nino_8345024.html#xtor=RSS-3-[lestitres]", titre: 'Pérou, Equateur, Paraguay, Bolivie... L\'Amérique latine frappée par des intempéries meurtrières aggravées par le phénomène El Niño', extrait: 'Des pluies diluviennes, des inondations et des glissements de terrain ont fait plus d\'une centaine de morts dans plusieurs pays du continent sud-américain.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/environnement/20261226-le-ph%C3%A9nom%C3%A8ne-climatique-el-ni%C3%B1o-accable-de-nombreux-pays-d-am%C3%A9rique-latine", titre: 'Le phénomène climatique El Niño accable de nombreux pays d\'Amérique latine', extrait: 'Ce phénomène naturel, qui survient de manière particulièrement forte aux alentours de Noël, accable une partie du continent depuis plusieurs semaines. Cette année, il est extrêmement intense et atteint des records selon les météorologues. S...' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/environnement/climat/les-intemperies-liees-au-phenomene-meteorologique-el-nino-submergent-lamerique-du-sud-6642fd5a-013c-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Les intempéries liées au phénomène météorologique El Niño submergent l’Amérique du Sud', extrait: 'Chaleurs accablantes, pluies diluviennes, glissements de terrains… Le dérèglement climatique lié à El Niño, phénomène cyclique particulièrement intense cette année, provoque des intempéries meurtrières en Amérique du Sud.' },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/monde/ameriques/chaleur-extreme-et-intemperies-meurtrieres-le-phenomene-el-nino-frappe-durement-l-amerique-du-sud"
+        }
       ]
     }
   ],
@@ -1439,6 +1532,90 @@ window.SCOOP_DAYS['2026-12-26'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 20 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "vf",
+          "q": "Le Monde a publié ce titre : « Cuba : un navire militaire américain a été aperçu au large de l’île »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Cuba : un navire militaire américain a été aperçu au large de l’île » ?",
+          "c": [
+            "Le Monde",
+            "Le Temps (Suisse)",
+            "Radio-Canada",
+            "BBC News"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Monde."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par franceinfo : « Pérou, Equateur, Paraguay, Bolivie... L'Amérique latine frappée par des intempéries meurtrières aggravées par le phénomène El _____ »",
+          "a": [
+            "Niño"
+          ],
+          "x": "Titre exact : « Pérou, Equateur, Paraguay, Bolivie... L'Amérique latine frappée par des intempéries meurtrières aggravées par le phénomène El Niño »"
+        },
+        {
+          "t": "vf",
+          "q": "franceinfo a publié ce titre : « Pérou, Equateur, Paraguay, Bolivie... L'Amérique latine frappée par des intempéries meurtrières aggravées par le phénomène El Niño »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Pérou, Equateur, Paraguay, Bolivie... L'Amérique latine frappée par des intempéries meurtrières aggravées par le phénomène El Niño » ?",
+          "c": [
+            "franceinfo",
+            "France 24 English",
+            "Le Monde",
+            "The Guardian"
+          ],
+          "a": 0,
+          "x": "Titre publié par franceinfo."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par franceinfo : « Enquête ouverte, battue organisée, téléphone et trottinette retrouvés... Ce que l'on sait de la disparition de Joy, une adolescente de _____ ans, en Meurthe-et-Moselle »",
+          "a": [
+            "15"
+          ],
+          "x": "Titre exact : « Enquête ouverte, battue organisée, téléphone et trottinette retrouvés... Ce que l'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Enquête ouverte, battue organisée, téléphone et trottinette retrouvés... Ce que l'on sait de la disparition de Joy, une adolescente de 15 » ?",
+          "c": [
+            "franceinfo",
+            "Le Temps (Suisse)",
+            "Le Monde",
+            "Libération"
+          ],
+          "a": 0,
+          "x": "Titre publié par franceinfo."
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Cuba : un navire militaire américain a été aperçu au large de l’île\n\nLe Monde : « Le jeudi 24 décembre, un navire de guerre américain a été aperçu au large de Cuba. Cette présence militaire intervient alors que la tension monte entre Washington et La Havane depuis quelques jours. » France 24 : « Les passagers d'un bateau de croisière naviguant dans les Caraïbes ont repéré vendredi un navire de guerre américain au large de Cuba, à 12 km d'une plage située à dix heures de route de La Havane. » Information également rapportée par Euronews, L'Humanité.",
+          "model": "**Chapô publié par Le Monde :** Le jeudi 24 décembre, un navire de guerre américain a été aperçu au large de Cuba. Cette présence militaire intervient alors que la tension monte entre Washington et La Havane depuis quelques jours.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [],
@@ -1463,6 +1640,14 @@ window.SCOOP_DAYS['2026-12-26'] = {
         13,
         14,
         15
+      ]
+    },
+    {
+      "at": "20:00",
+      "stories": [
+        16,
+        17,
+        18
       ]
     }
   ]
