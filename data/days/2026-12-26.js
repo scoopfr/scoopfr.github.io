@@ -341,7 +341,10 @@ window.SCOOP_DAYS['2026-12-26'] = {
           "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military", titre: 'Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence', extrait: 'Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said lat...' },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss", titre: 'Boko Haram kills 56 Chad soldiers near Niger border, army says', extrait: 'The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.' }
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss", titre: 'Boko Haram kills 56 Chad soldiers near Niger border, army says', extrait: 'The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.' },
+        {
+          "name": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/terrorisme-au-tchad-une-attaque-de-boko-haram-fait-56-morts-dans-les-rangs-de-l-armee_298059", titre: 'Au Tchad, une attaque de Boko Haram fait 56 morts dans les rangs de l’armée', extrait: '', ajout: '14:00' }
       ]
     },
     {
@@ -366,6 +369,42 @@ window.SCOOP_DAYS['2026-12-26'] = {
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss", titre: 'At least 14 people killed in retirement home fire in southern Brazil', extrait: 'At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "RD Congo : l'épidémie d'Ebola a fait plus de 7 000 morts",
+      "sujet": "L'épidémie d'Ebola en République démocratique du Congo",
+      "text": "L'épidémie d'**Ebola** a fait plus de **7 000 morts** et compte plus de **14 000 cas confirmés** en **République démocratique du Congo**, selon un bilan publié samedi **26 décembre** par le gouvernement. Il s'agit de la pire épidémie jamais enregistrée dans le pays. Le directeur général de l'**OMS**, **Tedros Adhanom Ghebreyesus**, évoque des « signes positifs » dans quatre provinces, mais insiste : « nous avons besoin de la paix » pour mettre fin à l'épidémie.",
+      "why": "Ici, le bilan est publié par le gouvernement congolais : les médias précisent d'où vient le chiffre. Les mots « cas confirmés » comptent aussi : ils désignent les malades dont l'infection a été prouvée par un test, pas toutes les personnes probablement touchées.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/26/ebola-en-republique-democratique-du-congo-l-epidemie-a-fait-plus-de-7-000-morts-malgre-des-signes-positifs-dans-quatre-provinces_6825496_3212.html", titre: 'Ebola en République démocratique du Congo : l’épidémie a fait plus de 7 000 morts, malgré des « signes positifs » dans quatre provinces', extrait: '« Nous avons les connaissances, les outils, et la détermination nécessaires pour mettre fin à cette épidémie », mais « nous avons besoin de la paix », a martelé le directeur général de l’OMS, Tedros Adhanom Ghebreyesus.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/afrique/20261226-%C3%A9pid%C3%A9mie-ebola-plus-7-000-morts-14-000-cas-confirm%C3%A9s-r%C3%A9publique-d%C3%A9mocratique-du-congo", titre: "Épidémie d'Ebola : plus de 7 000 morts et 14 000 cas confirmés en République démocratique du Congo", extrait: "L'épidémie d'Ebola qui frappe la République démocratique du Congo a fait plus de 7 000 morts, selon un bilan publié samedi par le gouvernement. Il s'agit de la pire épidémie jamais enregistrée dans le pays." },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2309615/epidemie-ebola-7000-morts-republique-democratique-congo", titre: 'L’épidémie d’Ebola a fait plus de 7000 morts en République démocratique du Congo', extrait: 'Cette épidémie connaît la croissance la plus rapide jamais enregistrée.' }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Renault immobilise plus de 1 100 Alpine A390 pour un risque d'incendie",
+      "sujet": "L'immobilisation des Alpine A390 par Renault",
+      "text": "**Renault** immobilise **1 152** voitures électriques **Alpine A390** en raison d'un défaut de l'**onduleur** du moteur arrière, susceptible de provoquer une surchauffe et un départ d'incendie. Les propriétaires ont été prévenus jeudi et vendredi et il leur est demandé de ne plus utiliser leur véhicule. Le constructeur dit avoir conscience du « désagrément, en cette période de fêtes » et chercher des solutions pour les personnes concernées.",
+      "why": "Les journalistes citent ici la déclaration de l'entreprise entre guillemets : c'est Renault elle-même qui reconnaît le défaut. Le chiffre exact (1 152 véhicules) est plus précis que « plus de 1 100 » : le titre arrondit, le texte détaille.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html", titre: 'Renault immobilise plus de 1 100 Alpine A390, un défaut faisant courir un risque d’incendie du moteur', extrait: 'Les propriétaires de ces voitures électriques à quatre roues motrices ont été prévenus jeudi et vendredi. « Nous sommes conscients du désagrément, en cette période de fêtes ».' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/economie/entreprises/renault/risque-dincendie-renault-immobilise-plus-de-1-100-voitures-alpine-en-raison-dun-defaut-moteur-9211de52-0122-11f2-8655-5e6c9321deed", titre: 'Risque d’incendie : Renault immobilise plus de 1 100 voitures Alpine en raison d’un défaut moteur', extrait: 'Renault appelle à la plus grande prudence : 1 152 Alpine A390 électriques doivent être immobilisées en raison d’un défaut de l’onduleur du moteur arrière, susceptible de provoquer une surchauffe et un départ d’incendie.' },
+        {
+          "name": "Le Temps (Suisse)",
+          "url": "https://www.letemps.ch/economie/renault-immobilise-plus-de-1100-vehicules-alpine-a390-pour-un-risque-d-incendie", titre: 'Renault immobilise plus de 1100 véhicules Alpine A390 pour un risque d’incendie', extrait: 'La marque automobile française demande aux propriétaires de ce modèle électrique de ne plus l’utiliser. Une pièce du moteur présente un risque de surchauffe.' }
       ]
     }
   ],
@@ -1041,6 +1080,121 @@ window.SCOOP_DAYS['2026-12-26'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Combien de morts l'épidémie d'Ebola a-t-elle faits en RD Congo, selon le gouvernement ?",
+          "c": [
+            "Plus de 7 000",
+            "Plus de 700",
+            "Plus de 14 000",
+            "Plus de 70 000"
+          ],
+          "a": 0,
+          "x": "Le bilan publié samedi dépasse 7 000 morts, pour plus de 14 000 cas confirmés.",
+          "qv": [
+            "Quel bilan humain le gouvernement congolais annonce-t-il pour Ebola ?",
+            "Combien de personnes sont mortes d'Ebola en RD Congo ?",
+            "Quel nombre de décès est publié samedi 26 décembre ?",
+            "Où en est le bilan de l'épidémie d'Ebola ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Que dit le directeur général de l'OMS pour mettre fin à l'épidémie ?",
+          "c": [
+            "« Nous avons besoin de la paix »",
+            "« Nous avons besoin de vaccins »",
+            "« Il faut fermer les frontières »",
+            "« L'épidémie est terminée »"
+          ],
+          "a": 0,
+          "x": "Tedros Adhanom Ghebreyesus évoque des signes positifs dans quatre provinces mais réclame la paix.",
+          "qv": [
+            "Quelle condition l'OMS met-elle à la fin de l'épidémie ?",
+            "Que martèle Tedros Adhanom Ghebreyesus ?",
+            "De quoi l'OMS dit-elle avoir besoin ?",
+            "Quel message le patron de l'OMS adresse-t-il en RD Congo ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Il s'agit de la pire épidémie d'Ebola jamais enregistrée en RD Congo.",
+          "a": true,
+          "x": "France 24 le rapporte d'après le bilan du gouvernement.",
+          "vv": [
+            {
+              "q": "C'est la première épidémie d'Ebola enregistrée en RD Congo.",
+              "a": false,
+              "x": "C'est la pire épidémie, pas la première."
+            },
+            {
+              "q": "L'épidémie compte plus de 14 000 cas confirmés.",
+              "a": true,
+              "x": "C'est le chiffre publié par le gouvernement."
+            },
+            {
+              "q": "L'OMS évoque des signes positifs dans quatre provinces.",
+              "a": true,
+              "x": "Tout en restant prudente sur la suite."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Combien d'Alpine A390 Renault immobilise-t-il ?",
+          "c": [
+            "1 152",
+            "115",
+            "11 520",
+            "152"
+          ],
+          "a": 0,
+          "x": "Renault immobilise 1 152 véhicules, d'où le titre « plus de 1 100 ».",
+          "qv": [
+            "Quel est le nombre exact d'Alpine A390 immobilisées ?",
+            "Combien de voitures Alpine sont concernées ?",
+            "Quel chiffre précis donne Ouest-France pour les Alpine ?",
+            "Combien de voitures électriques Renault demande-t-il de ne plus utiliser ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel est le défaut à l'origine de l'immobilisation des Alpine A390 ?",
+          "c": [
+            "Un défaut de l'onduleur du moteur arrière",
+            "Un défaut de freins",
+            "Un défaut de batterie avant",
+            "Un défaut d'airbag"
+          ],
+          "a": 0,
+          "x": "L'onduleur peut surchauffer et provoquer un départ d'incendie.",
+          "qv": [
+            "Quelle pièce pose problème sur l'Alpine A390 ?",
+            "Quel risque fait courir le défaut de l'onduleur ?",
+            "Pourquoi Renault immobilise-t-il ces voitures ?",
+            "Quelle pièce du moteur arrière est en cause ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "✍️ Titre",
+          "src": "Dépêche :\n\nRenault immobilise 1 152 Alpine A390 électriques en raison d'un défaut de l'onduleur du moteur arrière, qui peut surchauffer et provoquer un incendie. Les propriétaires ont été prévenus jeudi et vendredi.\n\nRédigez un **titre** de 90 signes maximum.",
+          "max": 90,
+          "model": "Risque d'incendie : Renault immobilise plus de 1 100 Alpine A390",
+          "crit": [
+            "Nomme Renault et l'Alpine A390",
+            "Mentionne le risque d'incendie ou le défaut",
+            "Donne un ordre de grandeur exact (1 100 ou 1 152)",
+            "Reste sous 90 signes"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [],
@@ -1050,6 +1204,13 @@ window.SCOOP_DAYS['2026-12-26'] = {
       "stories": [
         9,
         10
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        11,
+        12
       ]
     }
   ]
