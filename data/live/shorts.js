@@ -1,37 +1,157 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-25T23:17:03.892Z' }, /*DATA*/{
- "date": "2026-12-25",
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-26T11:26:01.320Z' }, /*DATA*/{
+ "date": "2026-12-26",
  "videos": [
-  {
-   "id": "LNQ0R49Qr78",
-   "source": "franceinfo",
-   "title": "En Ukraine, la trêve de Noël menacée",
-   "published": "2026-12-25T09:08:49+00:00",
-   "story": 0,
-   "curated": false
-  },
   {
    "id": "JTbC4GIvLZg",
    "source": "euronews",
    "title": "Léon XIV prie pour Gaza, l'Ukraine et le Soudan lors de sa bénédiction de Noël",
    "published": "2026-12-25T17:09:03+00:00",
-   "story": 4,
+   "story": 0,
    "curated": false
   },
   {
-   "id": "PHWqGq2jM3E",
+   "id": "OsPdz2C51NU",
    "source": "TF1 INFO",
-   "title": "😲 Bientôt un brie 100% américain ? Les menaces de Donald Trump",
-   "published": "2026-12-25T16:00:10+00:00",
-   "story": 9,
+   "title": "Sydney : des promeneurs secoués par de fortes vagues le jour de Noël !",
+   "published": "2026-12-26T11:05:15+00:00",
+   "story": null,
    "curated": false
   },
   {
-   "id": "ZjcGV7nBUds",
+   "id": "lsToOVnncEY",
    "source": "franceinfo",
-   "title": "Cancer du pancréas : Emmanuel Macron annonce l’accès accéléré au Rasonque",
-   "published": "2026-12-25T11:26:09+00:00",
-   "story": 10,
+   "title": "Meurthe-et-Moselle : une battue organisée pour retrouver une adolescente de 15 ans",
+   "published": "2026-12-26T11:00:41+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "92pXe_36roI",
+   "source": "France Inter",
+   "title": "Ce qui inquiète l'historien Antoine Lilti dans l'IA : qui la possède",
+   "published": "2026-12-26T11:00:16+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "r4pT-WEiw2Y",
+   "source": "France Culture",
+   "title": "L'individualisme est-il seulement un égoïsme ?",
+   "published": "2026-12-26T11:00:15+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "aaIk0hsqIGI",
+   "source": "TV5MONDE Info",
+   "title": "Detty December: Lagos à l'heure de la fête",
+   "published": "2026-12-26T10:46:37+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "QasQiu1dsu4",
+   "source": "franceinfo",
+   "title": "Eure : un enfant et sa mère grièvement blessés après avoir été percutés par deux trains",
+   "published": "2026-12-26T10:36:53+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "y7M0VVL_cro",
+   "source": "franceinfo",
+   "title": "Pantin : l’homme suspecté d’avoir défenestré deux bébés nie les faits",
+   "published": "2026-12-26T10:01:01+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Z-ic1klHuxM",
+   "source": "euronews",
+   "title": "L'aéroport de Philadelphie ouvre un comptoir de « bagages émotionnels » pour les fêtes",
+   "published": "2026-12-26T09:56:51+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "FrCKbIKk6Q4",
+   "source": "Le Parisien",
+   "title": "Une aurore boréale filmée depuis l'espace",
+   "published": "2026-12-26T09:49:44+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "dWoTXvrm4L0",
+   "source": "France Inter",
+   "title": "Spécial séries au Masque et la Plume !",
+   "published": "2026-12-26T09:30:10+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "rNxop6yEy2E",
+   "source": "franceinfo",
+   "title": "C'est Benjamin... en boîte de nuit à Kirrwiller",
+   "published": "2026-12-26T09:01:31+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Ojh1X1Evwf4",
+   "source": "Libération",
+   "title": "Les trois piliers de la méthode Mélenchon - Partie 8",
+   "published": "2026-12-26T09:00:34+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "0HFoFN8CH6Q",
+   "source": "AFP",
+   "title": "2026 : une année en images",
+   "published": "2026-12-26T08:01:25+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "gdJcwo-WnkQ",
+   "source": "Le Figaro",
+   "title": "Accord UE-Mercosur : «Nous voulons avoir la même agriculture que celle qu'on impose à nos",
+   "published": "2026-12-26T07:45:05+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Bi2QxQ8T4GQ",
+   "source": "France 24",
+   "title": "Religion et thérapie : faut-il choisir ?",
+   "published": "2026-12-26T07:15:30+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "KLt0RllHTOs",
+   "source": "TV5MONDE Info",
+   "title": "Serbie: les étudiants, de la rue au pouvoir",
+   "published": "2026-12-26T06:00:29+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "3XzBWMMlm_s",
+   "source": "France Culture",
+   "title": "Assistons-nous à un retour de l'impérialisme sur la scène internationale ?",
+   "published": "2026-12-26T06:00:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "9-qegwWZN4E",
+   "source": "franceinfo",
+   "title": "Estonie : des cours de drone dans les lycées",
+   "published": "2026-12-26T05:01:36+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -39,23 +159,7 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-25T23:17:03.892Z' }, /*DAT
    "source": "France Inter",
    "title": "Comment le compositeur d'Harry Potter s'est-il pris de passion pour la musique de film ?",
    "published": "2026-12-25T21:30:24+00:00",
-   "story": 11,
-   "curated": false
-  },
-  {
-   "id": "L0_KtD3cVeg",
-   "source": "TV5MONDE Info",
-   "title": "RD Congo: Kinshasa meurtrie par des inondations",
-   "published": "2026-12-25T19:37:30+00:00",
-   "story": 15,
-   "curated": false
-  },
-  {
-   "id": "eJdJCglNtCE",
-   "source": "France 24",
-   "title": "Pérou : le bilan de la coulée de boue s’alourdit à 61 morts",
-   "published": "2026-12-24T15:00:07+00:00",
-   "story": 17,
+   "story": null,
    "curated": false
   },
   {
@@ -83,6 +187,14 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-25T23:17:03.892Z' }, /*DAT
    "curated": false
   },
   {
+   "id": "L0_KtD3cVeg",
+   "source": "TV5MONDE Info",
+   "title": "RD Congo: Kinshasa meurtrie par des inondations",
+   "published": "2026-12-25T19:37:30+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
    "id": "95DGJHPMy1c",
    "source": "TF1 INFO",
    "title": "⛷️ Avalanche en Savoie : l'incroyable sauvetage de Noël",
@@ -91,10 +203,10 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-25T23:17:03.892Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "VmnpK8FAQ9g",
-   "source": "euronews",
-   "title": "Des nageurs bravent le froid à Berlin, Sydney connaît son Noël le plus froid depuis 2012",
-   "published": "2026-12-25T18:48:33+00:00",
+   "id": "33AoXGDsR_Y",
+   "source": "AFP",
+   "title": "Des habitants mobilisés contre un centre de données",
+   "published": "2026-12-25T19:01:40+00:00",
    "story": null,
    "curated": false
   },
@@ -179,6 +291,14 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-25T23:17:03.892Z' }, /*DAT
    "curated": false
   },
   {
+   "id": "PHWqGq2jM3E",
+   "source": "TF1 INFO",
+   "title": "😲 Bientôt un brie 100% américain ? Les menaces de Donald Trump",
+   "published": "2026-12-25T16:00:10+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
    "id": "0e7xdLuFiYg",
    "source": "TF1 INFO",
    "title": "Suspicion de cyberattaque du système de télépaiement des contraventions, l'accès au site suspendu",
@@ -199,126 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-25T23:17:03.892Z' }, /*DAT
    "source": "Brut",
    "title": "François Damiens raconte ce qu'il adore faire avec Benoît Poelvoorde.",
    "published": "2026-12-25T15:02:36+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "6kWph0jxxcQ",
-   "source": "franceinfo",
-   "title": "Qu'est-ce qu'on mange quand il fait froid ?",
-   "published": "2026-12-25T15:00:29+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "93ZbatEJIs4",
-   "source": "TF1 INFO",
-   "title": "🥹 Séparés depuis 40 ans, ces deux frères se retrouvent par hasard dans la même résidence",
-   "published": "2026-12-25T15:00:00+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "FkZMSs_a3tU",
-   "source": "France 24",
-   "title": "RD Congo : un Père Noël redonne le sourire aux enfants de Goma malgré la guerre",
-   "published": "2026-12-25T14:48:42+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "M_H5SPQ3p9U",
-   "source": "franceinfo",
-   "title": "L'ANTAI cycberattaqué et mis à l'arrêt",
-   "published": "2026-12-25T14:01:49+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "2nJfWF599IE",
-   "source": "TF1 INFO",
-   "title": "Deux frères sauvent des skieurs ensevelis sous 2 mètres de neige après une avalanche !",
-   "published": "2026-12-25T13:50:05+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "S8KaM5UlQXI",
-   "source": "TF1 INFO",
-   "title": "Drame dans le Morbihan : une femme et son sauveteur de 26 ans meu*ent noyés",
-   "published": "2026-12-25T13:19:01+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "DrVtC3lUCI0",
-   "source": "France 24",
-   "title": "Sénégal : l'OFNAC ouvre une enquête suite aux révélations d'Ousmane Sonko",
-   "published": "2026-12-25T13:18:04+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ErvErfiagOQ",
-   "source": "franceinfo",
-   "title": "Les goodies des candidats à la présidentielle made in France ??",
-   "published": "2026-12-25T13:15:54+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "hNrxLv06nS0",
-   "source": "France Inter",
-   "title": "Fêtes de fin d’année : un moment d’inégalités femmes-hommes plus flagrantes ?",
-   "published": "2026-12-25T12:00:12+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "hZc-od6dwzs",
-   "source": "TV5MONDE Info",
-   "title": "Sahel-UE : un dialogue au point mort",
-   "published": "2026-12-25T11:40:15+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "plqWmNgzRww",
-   "source": "HugoDécrypte",
-   "title": "Le Français Cédric Doumbè a mis KO le youtubeur et boxeur americain Jake Paul",
-   "published": "2026-12-25T11:30:55+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "wQSLoTZBE08",
-   "source": "France Inter",
-   "title": "Une adaptation doit-elle forcément être fidèle à l'oeuvre originale pour être réussie ?",
-   "published": "2026-12-25T11:30:21+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "zREQMP8FOpI",
-   "source": "TF1 INFO",
-   "title": "Barbelés, chaînes tendues : attention, danger m0rtel en forêt",
-   "published": "2026-12-25T11:15:34+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "N9TXYiU8b7w",
-   "source": "RFI",
-   "title": "Les grands événements de l'année 2026 • RFI #actu #retro2026 #bilan2026",
-   "published": "2026-12-25T11:05:17+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "jrR_Tw4kIBs",
-   "source": "euronews",
-   "title": "Tempête hivernale aux États-Unis : des centaines de vols annulés en pleine période de Noël",
-   "published": "2026-12-25T11:00:50+00:00",
    "story": null,
    "curated": false
   }
