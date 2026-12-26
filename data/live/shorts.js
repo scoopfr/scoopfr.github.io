@@ -1,5 +1,5 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-26T17:19:07.474Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-26T21:23:42.333Z' }, /*DATA*/{
  "date": "2026-12-26",
  "videos": [
   {
@@ -11,10 +11,18 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-26T17:19:07.474Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "lD-MPgpwgH4",
-   "source": "TF1 INFO",
-   "title": "Le phénomène climatique El Niño frappe encore l'Amérique du Sud",
-   "published": "2026-12-26T15:20:07+00:00",
+   "id": "TsaerjB2XxA",
+   "source": "euronews",
+   "title": "Après l'incident du missile, la Finlande signale une nouvelle incursion présumée d'un avion...",
+   "published": "2026-12-26T18:36:56+00:00",
+   "story": 1,
+   "curated": false
+  },
+  {
+   "id": "zuhlOF3tXjk",
+   "source": "euronews",
+   "title": "Équateur : au moins 17 morts dans des inondations et des glissements de terrain",
+   "published": "2026-12-26T18:06:19+00:00",
    "story": 5,
    "curated": false
   },
@@ -35,18 +43,114 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-26T17:19:07.474Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "bxVAqPyWeIo",
+   "id": "J2lYDSLdP1c",
+   "source": "Le Monde",
+   "title": "Cuba : un navire militaire américain a été aperçu au large de l’île",
+   "published": "2026-12-26T13:32:07+00:00",
+   "story": 16,
+   "curated": false
+  },
+  {
+   "id": "nwvYFTnwJS4",
+   "source": "HugoDécrypte",
+   "title": "Joy Valentin, une adolescente de 15 ans, est portée disparue en Meurthe-et-moselle",
+   "published": "2026-12-26T19:32:48+00:00",
+   "story": 17,
+   "curated": false
+  },
+  {
+   "id": "DSS46cKIsME",
    "source": "franceinfo",
-   "title": "Teddy Riner s'interpose dans une bagarre à Saint-Ouen",
-   "published": "2026-12-26T17:13:36+00:00",
+   "title": "Le défi de Mattéo Lutun",
+   "published": "2026-12-26T21:00:54+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "RQrdDWoGAvE",
+   "id": "mp_49LDkHlE",
+   "source": "France Inter",
+   "title": "Présidentielle : Cédric Klapisch porte \"un regard déçu\" sur l'élection à venir",
+   "published": "2026-12-26T21:00:00+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "UwnNFZVOrXk",
+   "source": "France Inter",
+   "title": "Quand les métayers togolais goûtent à la fêve de cacao qu'ils produisent. #chocolate #food",
+   "published": "2026-12-26T20:30:23+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "zaWRereVAxI",
    "source": "TF1 INFO",
-   "title": "Une adolescente de 15 ans recherchée par 250 bénévoles en Meurthe-et-Moselle",
-   "published": "2026-12-26T16:25:18+00:00",
+   "title": "Une mère et son fils percutés par deux trains : le pronostic vital de l'enfant est toujours engagé",
+   "published": "2026-12-26T20:20:57+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "68_sZH-JSlc",
+   "source": "TF1 INFO",
+   "title": "Disparition d'une adolescente de 15 ans : les recherches pour retrouver Joy se poursuivent",
+   "published": "2026-12-26T19:52:23+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "PSsmfm0VtJ4",
+   "source": "franceinfo",
+   "title": "Les jumeaux du groupe Tokio Hotel reviennent sur leur adolescence",
+   "published": "2026-12-26T19:01:25+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "n4y_jtgN6LA",
+   "source": "France Inter",
+   "title": "L'album grunge caché de Mariah Carey",
+   "published": "2026-12-26T19:00:08+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "mQK-vWHjV10",
+   "source": "TV5MONDE Info",
+   "title": "Russie-Ukraine: nouvelles frappes dès la fin de la trêve",
+   "published": "2026-12-26T18:17:07+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "LIDmXk_Qs0w",
+   "source": "France Inter",
+   "title": "[Rediffusion] Comment les images nourrissent la honte",
+   "published": "2026-12-26T18:15:27+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "DkD-oieXYNA",
+   "source": "Le Monde",
+   "title": "Au Bangladesh, le retour de l’ancienne première ministre Sheikh Hasina ravive des tensions",
+   "published": "2026-12-26T17:32:26+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "IcStUeG7VNI",
+   "source": "France Inter",
+   "title": "[Rediffusion] Comment apprendre à lire à ses enfants dès 3 ans ? #lecture #books",
+   "published": "2026-12-26T17:30:21+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "bxVAqPyWeIo",
+   "source": "franceinfo",
+   "title": "Teddy Riner s'interpose dans une bagarre à Saint-Ouen",
+   "published": "2026-12-26T17:13:36+00:00",
    "story": null,
    "curated": false
   },
@@ -99,26 +203,10 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-26T17:19:07.474Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "mspvZdXr6pI",
-   "source": "TF1 INFO",
-   "title": "Eure : un enfant et sa mère grièvement blessés, percutés par deux trains",
-   "published": "2026-12-26T14:32:56+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
    "id": "axbFsVgJrFc",
    "source": "Mediapart",
    "title": "Barbe Bleue est parmi nous, par Jennifer Tamas",
    "published": "2026-12-26T13:46:45+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "J2lYDSLdP1c",
-   "source": "Le Monde",
-   "title": "Cuba : un navire militaire américain a été aperçu au large de l’île",
-   "published": "2026-12-26T13:32:07+00:00",
    "story": null,
    "curated": false
   },
@@ -231,94 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-26T17:19:07.474Z' }, /*DAT
    "source": "Libération",
    "title": "Les trois piliers de la méthode Mélenchon - Partie 8",
    "published": "2026-12-26T09:00:34+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "0HFoFN8CH6Q",
-   "source": "AFP",
-   "title": "2026 : une année en images",
-   "published": "2026-12-26T08:01:25+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "gdJcwo-WnkQ",
-   "source": "Le Figaro",
-   "title": "Accord UE-Mercosur : «Nous voulons avoir la même agriculture que celle qu'on impose à nos",
-   "published": "2026-12-26T07:45:05+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Bi2QxQ8T4GQ",
-   "source": "France 24",
-   "title": "Religion et thérapie : faut-il choisir ?",
-   "published": "2026-12-26T07:15:30+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "KLt0RllHTOs",
-   "source": "TV5MONDE Info",
-   "title": "Serbie: les étudiants, de la rue au pouvoir",
-   "published": "2026-12-26T06:00:29+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "3XzBWMMlm_s",
-   "source": "France Culture",
-   "title": "Assistons-nous à un retour de l'impérialisme sur la scène internationale ?",
-   "published": "2026-12-26T06:00:28+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "9-qegwWZN4E",
-   "source": "franceinfo",
-   "title": "Estonie : des cours de drone dans les lycées",
-   "published": "2026-12-26T05:01:36+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "xSy1WHK7ijM",
-   "source": "France Inter",
-   "title": "Comment le compositeur d'Harry Potter s'est-il pris de passion pour la musique de film ?",
-   "published": "2026-12-25T21:30:24+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "T6XRMBFb5Xo",
-   "source": "franceinfo",
-   "title": "L'A69 boudée par les automobilistes",
-   "published": "2026-12-25T21:00:50+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "FQmZvH3oFMU",
-   "source": "TF1 INFO",
-   "title": "🚨🚚 Camion volé : deux heures de course-poursuite à 145km/h !",
-   "published": "2026-12-25T20:20:27+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "YLqsHHpFduc",
-   "source": "TF1 INFO",
-   "title": "Val-de-Marne : un homme t*é et un autre blessé dans une fus*llade en pleine rue à Villejuif",
-   "published": "2026-12-25T19:45:38+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "L0_KtD3cVeg",
-   "source": "TV5MONDE Info",
-   "title": "RD Congo: Kinshasa meurtrie par des inondations",
-   "published": "2026-12-25T19:37:30+00:00",
    "story": null,
    "curated": false
   }
