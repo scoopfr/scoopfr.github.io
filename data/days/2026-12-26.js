@@ -1,0 +1,771 @@
+/* Scoop — édition du 2026-12-26 */
+window.SCOOP_DAYS = window.SCOOP_DAYS || {};
+window.SCOOP_DAYS['2026-12-26'] = {
+  "date": "2026-12-26",
+  "title": "Fin de la trêve de Noël, Finlande, Al Jazeera interdite au Pakistan",
+  "intro": "La première trêve de Noël s'achève en Ukraine : des missiles russes frappent Kiev environ une heure plus tard, tandis que la Finlande soupçonne une nouvelle violation de son espace aérien. Côté médias, le Pakistan retire ses licences à Al Jazeera, et en France le BHV Marais va fermer définitivement.",
+  "word": {
+    "term": "Convocation d'un ambassadeur",
+    "def": "Convoquer un ambassadeur est un geste diplomatique : le ministère des Affaires étrangères d'un État demande à l'ambassadeur d'un autre pays de venir s'expliquer sur un fait jugé grave. Sans rompre les relations, c'est une protestation officielle. La Finlande l'a fait pour obtenir des explications de la Russie après une violation de son espace aérien."
+  },
+  "tagColors": {
+    "Politique": "#3A86FF",
+    "Climat": "#2B9348",
+    "Monde": "#0FA3B1",
+    "Économie": "#F4A261",
+    "Médias": "#E63946",
+    "Justice": "#8E44AD",
+    "Europe": "#4361EE",
+    "Société": "#D6336C",
+    "Culture": "#B5179E",
+    "Sciences": "#2A9D8F",
+    "Sport": "#FF7F50"
+  },
+  "glossary": [
+    {
+      "term": "espace aérien",
+      "def": "Portion du ciel située au-dessus du territoire et des eaux territoriales d'un État, sur laquelle il exerce sa souveraineté. Y pénétrer sans autorisation constitue une violation.",
+      "cat": "International",
+      "aliases": [
+        "espace aérien",
+        "espaces aériens"
+      ]
+    },
+    {
+      "term": "redressement judiciaire",
+      "def": "Procédure ouverte devant un tribunal pour une entreprise en cessation de paiements mais qui peut encore être sauvée : elle poursuit son activité pendant qu'un plan de redressement ou de reprise est recherché.",
+      "cat": "Économie",
+      "aliases": [
+        "redressement judiciaire"
+      ]
+    },
+    {
+      "term": "FSR",
+      "def": "Forces de soutien rapide : groupe paramilitaire soudanais, opposé à l'armée régulière dans la guerre civile au Soudan.",
+      "cat": "Monde",
+      "aliases": [
+        "FSR",
+        "Forces de soutien rapide"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "tag": "Monde",
+      "title": "Ukraine : la première trêve de Noël s'achève, Kiev visée par des missiles balistiques",
+      "sujet": "La fin de la première trêve de fin d'année dans la guerre en Ukraine",
+      "text": "Le premier des trois cessez-le-feu de **48 heures** entre l'Ukraine et la Russie a pris fin vendredi 25 décembre à **21 h 01** (TU), sur fond de violations signalées par les deux camps. **Moscou** avait refusé de répondre aux appels de Kiev et de ses partenaires européens à prolonger la trêve. Environ **une heure** après son expiration, des missiles balistiques russes ont frappé **Kiev** : l'administration militaire de la ville a fait état de **11 blessés**, et le maire **Vitali Klitschko** a rapporté qu'une infrastructure avait été touchée, provoquant des coupures d'eau. Deux autres trêves sont prévues pour le **Nouvel An** et le **Noël orthodoxe**.",
+      "why": "Un cessez-le-feu suspend les combats sans y mettre fin : ce n'est ni un armistice ni un traité de paix. Comme chaque trêve est limitée à 48 heures, les frappes peuvent reprendre dès son expiration, ce qui s'est produit ici après le refus de Moscou de la prolonger.",
+      "sources": [
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou", titre: 'Guerre en Ukraine: fin de la trêve de Noël, Kiev visée par une «attaque de missiles balistiques»', extrait: 'Le cessez-le-feu de 48 heures entre l\'Ukraine et la Russie a pris fin ce vendredi 25 décembre à 21h01 (TU), sur fond de violations signalées par les deux camps et de refus de Moscou de répondre aux appels à sa prolongation. Un peu plus d\'un...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-fin-de-la-treve-de-noel-apres-48-heures-de-calme-relatif-sur-le-front-20261225", titre: 'Kiev : des explosions une heure après la fin de la trêve de Noël entre la Russie et l’Ukraine', extrait: 'Malgré les appels de Kiev et de ses partenaires européens, Moscou a refusé de prolonger le cessez-le-feu. Deux autres trêves sont prévues pour le Nouvel An et le Noël orthodoxe.' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-fin-des-48-heures-de-treve-de-noel-les-tirs-de-missiles-russes-reprennent-de-plus-belle-le-point-sur-la-nuit-8720a906-00c3-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Guerre en Ukraine : fin des 48 heures de trêve de Noël, les tirs de missiles russes reprennent de plus belle… le point sur la nuit', extrait: 'La trêve de Noël s’est terminée après 48 heures, plusieurs morts ukrainiens dans ce cessez-le-feu peu respecté, la Russie profite de la fin de la trêve pour bombarder Kiev… Le point sur la nuit du 25 au 26 décembre.' },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss", titre: 'Kyiv attacked by missiles as Christmas ceasefire ends', extrait: 'Kyiv came under missile attack shortly after a 48-hour Christmas ceasefire between Russia and Ukraine ended.' },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2309566/attaque-russe-deux-moscou-kiev-treve", titre: 'Fin de la trêve de Noël entre la Russie et l’Ukraine, des explosions entendues à Kiev', extrait: 'La première de trois trêves pour les Fêtes a pris fin vendredi soir.' }
+      ]
+    },
+    {
+      "tag": "Europe",
+      "title": "Finlande : un avion militaire russe soupçonné d'une nouvelle violation de l'espace aérien",
+      "sujet": "Un nouvel incident aérien, deux jours après la destruction d'un engin",
+      "text": "Un **avion militaire russe** est soupçonné d'avoir violé l'**espace aérien** finlandais vendredi soir, le soir de Noël, au large de **Porvoo**, en mer **Baltique**, selon le ministère finlandais de la Défense. Cette incursion présumée intervient **deux jours** après la destruction, mercredi 23 décembre, d'un engin qui était « très probablement » un **missile de croisière russe** transportant des explosifs. Le président **Alexander Stubb** a assuré que son pays n'était pas « spécifiquement » visé, et la ministre des Affaires étrangères **Elina Valtonen** a convoqué l'ambassadeur de Russie.",
+      "why": "Chaque État est souverain sur son espace aérien : le survoler sans autorisation est une violation. La convocation de l'ambassadeur est un moyen diplomatique de protester ; la Finlande, membre de l'Otan, est ici le premier pays de l'Alliance à avoir détruit un missile de croisière russe ayant franchi sa frontière, selon Le Monde.",
+      "sources": [
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/un-avion-militaire-russe-soupconne-d-avoir-viole-l-espace-aerien-finlandais-le-soir-de-noel-deux-jours-apres-un-premier-incident-20261225", titre: 'Un avion militaire russe soupçonné d’avoir violé l’espace aérien finlandais le soir de Noël, deux jours après un premier incident', extrait: 'Cette nouvelle incursion présumée en mer Baltique intervient deux jours après la destruction d’un engin qui était «très probablement» un missile de croisière russe, selon Helsinki.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261226-la-finlande-suspecte-une-nouvelle-violation-de-son-espace-a%C3%A9rien-par-un-avion-militaire-russe", titre: 'La Finlande suspecte une nouvelle violation de son espace aérien par un avion militaire russe', extrait: 'Quelques heures seulement après avoir déclaré que l\' « engin volant » abattu mercredi 23 décembre dans le centre de la Finlande était « très probablement » un missile de croisière russe transportant des explosifs, le gouvernement finlandais...' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/monde/ukraine/4272117-20261225-finlande-pays-soupconne-avion-militaire-russe-avoir-viole-espace-aerien-soir-noel?at_medium=display&at_campaign=149", titre: 'Finlande : Le pays soupçonne un avion militaire russe d’avoir violé son espace aérien le soir de Noël', extrait: 'Un avion militaire russe est soupçonné d’avoir violé l’espace aérien de Finlande ce vendredi soir au large de Porvoo, en mer Baltique, selon le ministère de la défense finlandais' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/europe/lengin-volant-abattu-en-finlande-est-probablement-un-missile-de-croisiere-russe-charge-dexplosifs-selon-helsinki-20261225_KDXJ4R5BQZGZ5BGJPQ65TYNKBY/", titre: 'L’engin volant abattu en Finlande est «probablement» un missile russe chargé d’explosifs, selon Helsinki', extrait: 'Lors d’une conférence de presse ce vendredi 25 décembre, le président finlandais a assuré que son pays n’était pas «spécifiquement» visé. Cette violation de l’espace aérien finlandais a suscité une vague d’indignation, de la France à l’Otan...' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine", titre: 'La Finlande convoque l\'ambassadeur russe après une "grave violation" de son espace aérien', extrait: 'L\'ambassadeur de la Russie en Finlande a été convoqué, vendredi, par la ministre finlandaise des Affaires étrangères Elina Valtonen, deux jours après qu\'un engin volant ait été abattu dans son espace aérien. L\'engin était "probablement" un ...' }
+      ]
+    },
+    {
+      "tag": "Médias",
+      "title": "Pakistan : Al Jazeera n'a plus le droit de travailler après sa couverture d'une attaque",
+      "sujet": "Une chaîne d'information internationale sanctionnée pour sa couverture d'une attaque",
+      "text": "Le **Pakistan** a invalidé vendredi 25 décembre les **licences** permettant à **Al Jazeera** de travailler dans le pays. Le ministère de l'Information pakistanais avait sommé la chaîne de publier des **excuses** et de « corriger » ses versions de la couverture d'une attaque dans les **soixante-douze heures**, selon une lettre datée du 9 décembre. La chaîne qatarie dénonce « une grave escalade » contre la **liberté de la presse**.",
+      "why": "Une licence est l'autorisation administrative qui permet à un média d'exercer dans un pays : la retirer à une chaîne étrangère revient à l'empêcher de travailler sur place. Les États qui sanctionnent la couverture d'un événement sont régulièrement accusés d'atteinte à la liberté de la presse.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/actualite-medias/article/2026/12/25/al-jazira-n-a-plus-le-droit-de-travailler-au-pakistan-apres-sa-couverture-d-une-attaque_6825293_3236.html"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261225-interdite-au-pakistan-al-jazeera-d%C3%A9nonce-une-grave-escalade-contre-la-libert%C3%A9-de-la-presse"
+        }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "BHV Marais : le grand magasin fermera définitivement le 27 décembre",
+      "sujet": "L'avenir d'un grand magasin parisien en grande difficulté",
+      "text": "Le **BHV Marais** et son antenne de **Parly 2** vont définitivement fermer leurs portes le **27 décembre** au soir. Le grand magasin parisien, placé en **redressement judiciaire** début novembre, s'apprête à être placé en **liquidation judiciaire**, faute d'offre de reprise en mesure de remplir toutes les conditions nécessaires à sa survie.",
+      "why": "En redressement judiciaire, l'entreprise tente de se réorganiser sous le contrôle d'un tribunal pour poursuivre son activité ; en liquidation judiciaire, l'activité cesse et les actifs sont vendus pour payer les créanciers. Faute de repreneur, le passage de l'une à l'autre est ici acté.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html", titre: 'Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir', extrait: 'Le grand magasin parisien, qui a connu de nombreux revers ces derniers mois, avait été placé en redressement judiciaire début novembre. Il s’apprête à être placé en liquidation judiciaire.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/societes/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-20261224", titre: 'Le BHV fermera définitivement ses portes le 27 décembre au soir', extrait: 'L’annonce intervient alors que le BHV s’apprête à être placé en liquidation judiciaire, faute d’offre de reprise en mesure de remplir toutes les conditions nécessaires à sa survie.' }
+      ]
+    },
+    {
+      "tag": "Sport",
+      "title": "NBA : Wembanyama et les Spurs battent les Knicks 93-91 le jour de Noël",
+      "sujet": "Des retrouvailles en NBA six mois après les Finales",
+      "text": "Les **San Antonio Spurs** de **Victor Wembanyama** ont battu les **New York Knicks** **93-91** vendredi 25 décembre, lors du « match de Noël » de la saison régulière, au **Madison Square Garden**. C'était le remake des **Finales NBA** de juin, remportées par New York : plus de six mois après, San Antonio prend sa revanche. Les Knicks avaient égalisé à trois minutes de la fin, mais Wembanyama a fait la différence.",
+      "why": "Les matchs du 25 décembre, les « Christmas Games », sont une tradition de la NBA, la ligue nord-américaine de basket. Une rencontre de saison régulière compte pour le classement, mais n'a pas la valeur d'un titre : la « revanche » est surtout symbolique.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/sport/article/2026/12/25/victor-wembanyama-et-les-spurs-s-imposent-pour-leurs-retrouvailles-avec-les-knicks-en-nba_6825306_3242.html", titre: 'Victor Wembanyama et les Spurs s’imposent pour leurs retrouvailles avec les Knicks en NBA', extrait: 'Six mois après leur défaite face aux New-Yorkais lors des Finales de la grande ligue nord-américaine de basket, les joueurs de San Antonio se sont offert une victoire symbolique au Madison Square Garden.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sports/basket/nba/les-spurs-de-victor-wembanyama-s-imposent-face-aux-new-york-knicks-dans-le-remake-des-finales-nba_8344646.html#xtor=RSS-3-[lestitres]", titre: 'Les Spurs de Victor Wembanyama s\'imposent face aux New York Knicks dans le remake des finales NBA', extrait: 'Plus de six mois après avoir vu le titre leur échapper, les joueurs de San Antonio ont remporté le "match de Noël" (93-91), comptant pour la saison régulière, vendredi.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks", titre: 'NBA : Wembanyama et les Spurs prennent leur revanche face aux Knicks', extrait: 'Les San Antonio Spurs ont remporté leur match contre les Knicks lors du célèbre Christmas Day de la NBA, vendredi. Malgré une belle égalisation des New-Yorkais à trois minutes de la fin, Victor Wembanyama a scellé l\'écart. Il offre sa revan...' }
+      ]
+    },
+    {
+      "tag": "Climat",
+      "title": "Équateur : au moins 17 morts dans des glissements de terrain liés à El Niño",
+      "sujet": "Des pluies meurtrières dans une province côtière d'Amérique du Sud",
+      "text": "Au moins **17 personnes** sont mortes dans des inondations et des **glissements de terrain** dans la province côtière d'**Esmeraldas**, au nord-ouest de l'**Équateur**, a annoncé le gouvernement vendredi 25 décembre. Les pluies diluviennes, commencées jeudi, ont détruit des maisons et enseveli leurs habitants. Le Monde relie ces intempéries au phénomène **El Niño**.",
+      "why": "El Niño est un phénomène climatique naturel : un réchauffement de l'océan Pacifique tropical qui bouleverse les pluies dans le monde, avec des inondations fréquentes sur la côte pacifique de l'Amérique du Sud. Il s'ajoute au réchauffement climatique, qui aggrave les extrêmes.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html", titre: 'En Equateur, au moins dix-sept morts après des inondations et des glissements de terrain liés à El Niño', extrait: 'Les précipitations, commencées jeudi, ont provoqué des glissements de terrain qui ont détruit des maisons et enseveli leurs habitants dans la zone côtière d’Esmeraldas, dans le nord-ouest du pays.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-en-%C3%A9quateur-des-glissements-de-terrain-caus%C3%A9s-par-des-pluies-diluviennes-font-plusieurs-morts", titre: 'En Équateur, des glissements de terrain causés par des pluies diluviennes font plusieurs morts', extrait: 'La nuit de Noël a été tragique dans la province côtière d’Esmeraldas, au nord de l’Équateur, touchée par des inondations en raison de pluies diluviennes. Le gouvernement a annoncé ce vendredi 25 décembre la mort de 17 personnes dans des gli...' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Soudan : trois morts à la frontière éthiopienne, l'armée accuse les paramilitaires",
+      "sujet": "Des affrontements à la frontière entre deux pays d'Afrique de l'Est",
+      "text": "Des affrontements à la frontière entre le **Soudan** et l'**Éthiopie** ont fait **trois morts**, d'après une source médicale. L'armée soudanaise accuse les paramilitaires des **FSR** (Forces de soutien rapide) d'avoir lancé une attaque depuis le territoire éthiopien. Ces combats surviennent au lendemain d'une déclaration du premier ministre éthiopien **Abiy Ahmed**, qui affirmait avoir ordonné aux FSR de « se tenir à l'écart » de la frontière.",
+      "why": "Au Soudan, la guerre oppose l'armée régulière aux paramilitaires des FSR. Des combats à la frontière éthiopienne posent la question du rôle des pays voisins et d'une extension régionale du conflit.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/25/au-soudan-l-armee-accuse-les-paramilitaires-d-avoir-lance-leur-attaque-de-l-ethiopie-les-affrontements-ont-fait-trois-morts_6825284_3210.html", titre: 'Au Soudan, l’armée accuse les paramilitaires d’avoir lancé une attaque de l’Ethiopie voisine, les affrontements ont fait trois morts', extrait: 'Ces combats surviennent au lendemain d’une déclaration du premier ministre éthiopien, Abiy Ahmed, affirmant que son gouvernement avait ordonné aux combattants des FSR de « se tenir à l’écart » de la frontière entre le Soudan et son pays.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba", titre: 'Trois morts dans des affrontements à la frontière entre le Soudan et Addis Abeba', extrait: 'L\'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ? La tension monte entre Khartoum et Addis Abeba, à tel point que des affrontements ont éclaté à la frontière. D’après une source médicale, trois personnes ont été tuées. Les Forces ar...' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Israël : Eisenkot veut rétablir les réunions régulières avec le chef de l'opposition Netanyahou",
+      "sujet": "Les relations entre le chef du gouvernement israélien et le chef de l'opposition",
+      "text": "Le Premier ministre israélien **Gadi Eisenkot** veut rétablir des **réunions régulières** avec le chef de l'opposition, **Benyamin Netanyahou**. Les deux hommes se sont entretenus vendredi 25 décembre, à la veille d'une nouvelle **manifestation antigouvernementale** à l'appel de l'ancien Premier ministre, qui conteste la légitimité de son successeur.",
+      "why": "Dans une démocratie parlementaire, le chef de l'opposition est tenu informé des dossiers sensibles par le chef du gouvernement. Rétablir ces rencontres relève de la tradition démocratique, alors que l'opposition conteste la légitimité du pouvoir en place.",
+      "sources": [
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/international/israel-gadi-eisenkot-veut-retablir-les-reunions-regulieres-avec-le-chef-de-l-opposition-benyamin-netanyahou-20261225"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss", titre: 'Eisenkot to restore regular briefings for opposition head Netanyahu', extrait: 'The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests.' }
+      ]
+    },
+    {
+      "tag": "Europe",
+      "title": "Noël : le roi Charles III met en garde contre les dangers de l'intelligence artificielle",
+      "sujet": "Le message annuel de Noël du souverain britannique",
+      "text": "Dans son message annuel de Noël, le roi **Charles III**, chef de l'**Église d'Angleterre**, a mis en garde contre les effets possibles des nouvelles technologies et de l'**intelligence artificielle**. Au cours d'un discours d'environ **huit minutes**, il a estimé que la technologie ne doit jamais « éclipser » la lumière d'humanité qui est en chacun de nous, et vanté la générosité désintéressée et le désir d'aider les autres.",
+      "why": "Le roi n'a pas de pouvoir politique : son message de Noël est un exercice d'influence morale, où il peut aborder un sujet de société comme l'intelligence artificielle, au cœur des débats sur la régulation du numérique.",
+      "sources": [
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html", titre: 'King Charles Warns of A.I. Dangers in Christmas Address', extrait: 'The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”' },
+        {
+          "name": "France 24 English",
+          "url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message", titre: 'King Charles III says technology must not \'eclipse\' humanity in annual Christmas message', extrait: 'Britain\'s King Charles III, who is also head of the Church of England, warned of the possible negative effects of new technology on humanity\'s "light" and the virtues of "selfless humanity, the desire ... to help others in need" in his annu...' }
+      ]
+    }
+  ],
+  "memo": [
+    "Ukraine : la première trêve de **48 heures** a pris fin à **21 h 01 (TU)** ; frappes sur Kiev environ **une heure** après, **11 blessés**.",
+    "Finlande : nouvelle violation présumée de l'espace aérien, **deux jours** après l'engin abattu le **23 décembre** ; la ministre **Elina Valtonen** a convoqué l'ambassadeur de Russie.",
+    "Pakistan : licences d'**Al Jazeera** invalidées ; la chaîne avait **soixante-douze heures** pour s'excuser (lettre du **9 décembre**).",
+    "**BHV Marais** : fermeture définitive le **27 décembre** au soir, après un redressement judiciaire ouvert début novembre.",
+    "NBA : **Spurs 93, Knicks 91** le jour de Noël, remake des Finales de juin."
+  ],
+  "lessons": [
+    {
+      "title": "Le quiz de la une",
+      "icon": "☕",
+      "desc": "France",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle durée avait le premier cessez-le-feu des fêtes entre la Russie et l'Ukraine ?",
+          "c": [
+            "48 heures",
+            "24 heures",
+            "72 heures",
+            "Une semaine"
+          ],
+          "a": 0,
+          "x": "Trois cessez-le-feu de 48 heures sont prévus ; le premier a pris fin vendredi à 21 h 01 (TU).",
+          "qv": [
+            "Pendant combien d'heures la première trêve devait-elle suspendre les combats ?",
+            "Combien d'heures durait chacune des trois trêves de fin d'année ?",
+            "Quelle est la durée de la trêve qui a expiré vendredi 25 décembre ?",
+            "Quelle durée les négociateurs ont-ils retenue pour chaque cessez-le-feu des fêtes ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel refus de Moscou a précédé la reprise des frappes sur Kiev ?",
+          "c": [
+            "Prolonger la trêve malgré les appels de Kiev et de ses alliés",
+            "Participer aux négociations avec Washington",
+            "Libérer des prisonniers de guerre",
+            "Reconnaître les violations signalées"
+          ],
+          "a": 0,
+          "x": "Moscou avait refusé de répondre aux appels de Kiev et de ses partenaires européens à prolonger la trêve.",
+          "qv": [
+            "Qu'est-ce que la Russie n'a pas accepté avant l'expiration du cessez-le-feu ?",
+            "Quelle demande de Kiev et de ses partenaires européens Moscou a-t-il écartée ?",
+            "Pourquoi la trêve n'a-t-elle pas été prolongée au-delà des 48 heures ?",
+            "Quel appel est resté sans réponse du côté russe vendredi 25 décembre ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Des missiles balistiques russes ont frappé Kiev environ une heure après la fin de la trêve.",
+          "a": true,
+          "x": "Le Figaro et RFI : des explosions une heure après l'expiration du cessez-le-feu, avec une attaque de missiles balistiques.",
+          "vv": [
+            {
+              "q": "La capitale ukrainienne a été touchée plusieurs heures avant la fin de la trêve.",
+              "a": false,
+              "x": "Les explosions ont eu lieu environ une heure après son expiration."
+            },
+            {
+              "q": "L'administration militaire de Kiev a fait état de 11 blessés.",
+              "a": true,
+              "x": "Le premier bilan fait état de 11 blessés."
+            },
+            {
+              "q": "Le premier bilan des frappes sur Kiev faisait état de 110 blessés.",
+              "a": false,
+              "x": "Le premier bilan était de 11 blessés."
+            },
+            {
+              "q": "Deux autres trêves sont prévues, pour le Nouvel An et le Noël orthodoxe.",
+              "a": true,
+              "x": "Le premier cessez-le-feu n'est que le premier des trois."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel maire a rapporté qu'une infrastructure avait été touchée à Kiev, provoquant des coupures d'eau ?",
+          "a": [
+            "Vitali Klitschko",
+            "Klitschko"
+          ],
+          "hint": "Maire de la capitale ukrainienne",
+          "x": "Le maire de Kiev, Vitali Klitschko, a rapporté qu'une infrastructure avait été touchée, provoquant des coupures d'eau.",
+          "qv": [
+            "Qui est le maire de Kiev cité à propos des coupures d'eau ?",
+            "Quel responsable municipal a évoqué une infrastructure endommagée dans la capitale ukrainienne ?",
+            "Quel nom porte le maire de Kiev qui a décrit les conséquences des frappes ?",
+            "Qui, à la tête de la mairie de Kiev, a annoncé des coupures d'eau ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Où l'avion militaire russe est-il soupçonné d'avoir violé l'espace aérien finlandais ?",
+          "c": [
+            "Au large de Porvoo, en mer Baltique",
+            "Au-dessus de la capitale Helsinki",
+            "À la frontière terrestre avec la Norvège",
+            "Dans le golfe de Botnie"
+          ],
+          "a": 0,
+          "x": "Selon le ministère finlandais de la Défense, au large de Porvoo, en mer Baltique, vendredi soir.",
+          "qv": [
+            "Dans quel secteur maritime le ministère finlandais de la Défense situe-t-il l'incident ?",
+            "Où se serait produite l'incursion présumée du soir de Noël ?",
+            "Quel endroit est cité pour le survol suspect par un appareil russe vendredi soir ?",
+            "Au large de quelle localité finlandaise la violation a-t-elle été signalée ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Que souligne le président Alexander Stubb à propos du missile abattu mercredi ?",
+          "c": [
+            "Que la Finlande n'était pas « spécifiquement » visée",
+            "Que la Finlande répondra par une frappe militaire",
+            "Que Moscou a présenté ses excuses",
+            "Qu'il s'agissait d'un drone civil"
+          ],
+          "a": 0,
+          "x": "Alexander Stubb a assuré que son pays n'était pas « spécifiquement » visé.",
+          "qv": [
+            "Quelle précision le chef de l'État finlandais apporte-t-il sur la cible de l'engin ?",
+            "Comment le président finlandais écarte-t-il l'idée d'une attaque délibérée contre son pays ?",
+            "Quel message Alexander Stubb adresse-t-il aux Finlandais après la destruction de l'engin ?",
+            "Que dit Alexander Stubb de l'intention derrière le tir du missile de croisière ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "La ministre Elina Valtonen a convoqué l'ambassadeur de Russie en Finlande.",
+          "a": true,
+          "x": "La ministre finlandaise des Affaires étrangères a convoqué l'ambassadeur de Russie vendredi.",
+          "vv": [
+            {
+              "q": "Le premier incident a eu lieu deux semaines avant la nouvelle incursion.",
+              "a": false,
+              "x": "L'engin a été abattu mercredi 23 décembre, soit deux jours avant."
+            },
+            {
+              "q": "L'engin abattu mercredi était « très probablement » un missile de croisière russe transportant des explosifs.",
+              "a": true,
+              "x": "C'est la description donnée par Helsinki."
+            },
+            {
+              "q": "La Finlande a conclu que l'engin abattu mercredi était un drone civil ukrainien.",
+              "a": false,
+              "x": "Il s'agissait très probablement d'un missile de croisière russe."
+            },
+            {
+              "q": "La ministre des Affaires étrangères finlandaise s'appelle Elina Valtonen.",
+              "a": true,
+              "x": "Elle a convoqué l'ambassadeur russe."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi le BHV Marais doit-il fermer définitivement ?",
+          "c": [
+            "Faute d'offre de reprise remplissant les conditions nécessaires à sa survie",
+            "Parce que son propriétaire a choisi de déménager",
+            "À la suite d'un incendie",
+            "Par décision du ministre du Commerce"
+          ],
+          "a": 0,
+          "x": "Aucune offre de reprise ne remplissait toutes les conditions nécessaires à la survie du magasin.",
+          "qv": [
+            "Quelle raison explique la fermeture annoncée du grand magasin parisien ?",
+            "Qu'est-ce qui manque au BHV pour poursuivre son activité ?",
+            "Pourquoi le BHV va-t-il être placé en liquidation judiciaire ?",
+            "À défaut de quoi le BHV Marais et son antenne de Parly 2 disparaissent-ils ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Que change le passage du BHV en liquidation judiciaire ?",
+          "c": [
+            "L'activité s'arrête et les actifs sont vendus pour payer les créanciers",
+            "Le tribunal laisse l'entreprise se réorganiser",
+            "Un repreneur garde tous les salariés",
+            "Le magasin change de nom"
+          ],
+          "a": 0,
+          "x": "En liquidation judiciaire, l'activité cesse et les actifs sont vendus pour payer les créanciers.",
+          "qv": [
+            "Qu'implique une liquidation judiciaire pour une entreprise ?",
+            "Quelle différence avec le redressement judiciaire dans lequel se trouvait le BHV ?",
+            "Que devient l'activité d'un grand magasin placé en liquidation judiciaire ?",
+            "À quoi servent les actifs vendus lors de la liquidation judiciaire du BHV ?"
+          ]
+        },
+        {
+          "t": "match",
+          "q": "Associe chaque information à son détail.",
+          "pairs": [
+            [
+              "Kiev",
+              "11 blessés"
+            ],
+            [
+              "Finlande",
+              "Porvoo"
+            ],
+            [
+              "BHV Marais",
+              "Parly 2"
+            ],
+            [
+              "Elina Valtonen",
+              "Ambassadeur de Russie convoqué"
+            ]
+          ],
+          "x": "Kiev : 11 blessés ; Finlande : Porvoo ; BHV Marais : antenne de Parly 2 ; Elina Valtonen a convoqué l'ambassadeur de Russie."
+        }
+      ]
+    },
+    {
+      "title": "Le tour du monde",
+      "icon": "🌍",
+      "desc": "International",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Dans quelle province équatorienne les glissements de terrain ont-ils fait au moins 17 morts ?",
+          "c": [
+            "Esmeraldas",
+            "Guayas",
+            "Pichincha",
+            "Manabí"
+          ],
+          "a": 0,
+          "x": "La province côtière d'Esmeraldas, au nord-ouest de l'Équateur.",
+          "qv": [
+            "Quelle province côtière du nord-ouest de l'Équateur est touchée par les pluies meurtrières ?",
+            "Où les inondations et glissements de terrain ont-ils enseveli des habitants ?",
+            "Quelle province équatorienne le gouvernement cite-t-il pour le bilan de 17 morts ?",
+            "Dans quelle province de l'Équateur les maisons ont-elles été détruites par les pluies de jeudi ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "À quel phénomène climatique Le Monde relie-t-il les pluies meurtrières en Équateur ?",
+          "c": [
+            "El Niño",
+            "La Niña",
+            "La mousson",
+            "L'oscillation nord-atlantique"
+          ],
+          "a": 0,
+          "x": "Le Monde relie ces intempéries au phénomène El Niño.",
+          "qv": [
+            "Quel phénomène est cité comme cause des intempéries en Équateur ?",
+            "Qu'est-ce qui, selon Le Monde, explique ces pluies diluviennes sur la côte ?",
+            "Comment s'appelle le phénomène climatique associé aux glissements de terrain d'Esmeraldas ?",
+            "Quel réchauffement de l'océan Pacifique tropical est mis en avant dans cette info ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Les pluies à l'origine du drame en Équateur ont commencé jeudi.",
+          "a": true,
+          "x": "Les pluies diluviennes ont commencé jeudi, avant le bilan annoncé vendredi.",
+          "vv": [
+            {
+              "q": "Le gouvernement a annoncé 17 morts vendredi 25 décembre.",
+              "a": true,
+              "x": "Le gouvernement a annoncé 17 morts."
+            },
+            {
+              "q": "Le bilan annoncé par le gouvernement équatorien est de 71 morts.",
+              "a": false,
+              "x": "Le bilan est de 17 morts."
+            },
+            {
+              "q": "Esmeraldas est une province côtière du nord-ouest du pays.",
+              "a": true,
+              "x": "C'est ce que précisent les sources."
+            },
+            {
+              "q": "Les glissements de terrain ont frappé une province de l'intérieur des terres, loin de la côte.",
+              "a": false,
+              "x": "La province d'Esmeraldas est côtière."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Qui l'armée soudanaise accuse-t-elle d'avoir lancé une attaque depuis l'Éthiopie ?",
+          "c": [
+            "Les paramilitaires des FSR",
+            "L'armée éthiopienne",
+            "Les forces de l'ONU",
+            "Une milice du Soudan du Sud"
+          ],
+          "a": 0,
+          "x": "L'armée accuse les paramilitaires des FSR (Forces de soutien rapide).",
+          "qv": [
+            "Quel groupe armé l'armée du Soudan désigne-t-elle après les trois morts à la frontière ?",
+            "Qui est accusé d'avoir attaqué depuis le territoire éthiopien ?",
+            "Quelle force paramilitaire est mise en cause à la frontière soudano-éthiopienne ?",
+            "Que signifie le sigle FSR cité dans l'accusation de l'armée soudanaise ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Qu'avait affirmé le premier ministre éthiopien Abiy Ahmed la veille de ces combats ?",
+          "c": [
+            "Avoir ordonné aux FSR de se tenir à l'écart de la frontière",
+            "Retirer ses troupes du Soudan",
+            "Soutenir l'armée soudanaise",
+            "Fermer la frontière avec le Soudan"
+          ],
+          "a": 0,
+          "x": "Abiy Ahmed affirmait avoir ordonné aux FSR de « se tenir à l'écart » de la frontière.",
+          "qv": [
+            "Quelle déclaration d'Abiy Ahmed précède les affrontements frontaliers ?",
+            "Quel ordre le gouvernement éthiopien dit-il avoir donné aux FSR ?",
+            "Que demande Addis-Abeba aux paramilitaires soudanais près de la frontière ?",
+            "Quelle position le premier ministre éthiopien a-t-il exprimée à propos des FSR ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Que veut rétablir Gadi Eisenkot avec Benyamin Netanyahou ?",
+          "c": [
+            "Des réunions régulières avec le chef de l'opposition",
+            "Un gouvernement d'union nationale",
+            "Un accord sur le calendrier des élections",
+            "Une coalition parlementaire"
+          ],
+          "a": 0,
+          "x": "Le Premier ministre veut rétablir des réunions régulières avec le chef de l'opposition.",
+          "qv": [
+            "Quelle pratique le chef du gouvernement israélien souhaite-t-il relancer ?",
+            "Que propose Gadi Eisenkot au chef de l'opposition ?",
+            "Quel type de rencontres le Premier ministre israélien veut-il instaurer à nouveau ?",
+            "Quelle initiative Gadi Eisenkot a-t-il annoncée vis-à-vis de son prédécesseur ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Benyamin Netanyahou conteste la légitimité de son successeur.",
+          "a": true,
+          "x": "L'ancien Premier ministre conteste la légitimité de son successeur, Gadi Eisenkot.",
+          "vv": [
+            {
+              "q": "Benyamin Netanyahou dirige actuellement le gouvernement israélien.",
+              "a": false,
+              "x": "Il est chef de l'opposition ; le Premier ministre est Gadi Eisenkot."
+            },
+            {
+              "q": "L'entretien a eu lieu à la veille d'une manifestation antigouvernementale.",
+              "a": true,
+              "x": "Une nouvelle manifestation est lancée à l'appel de Netanyahou."
+            },
+            {
+              "q": "Benyamin Netanyahou a appelé à soutenir le gouvernement lors de la manifestation.",
+              "a": false,
+              "x": "La manifestation est antigouvernementale."
+            },
+            {
+              "q": "Gadi Eisenkot est Premier ministre et Benyamin Netanyahou est le chef de l'opposition.",
+              "a": true,
+              "x": "C'est la configuration décrite par les sources."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Qu'a affirmé le roi Charles III à propos de la technologie dans son message de Noël ?",
+          "c": [
+            "Qu'elle ne doit jamais « éclipser » la lumière d'humanité en nous",
+            "Qu'elle doit remplacer les services publics",
+            "Qu'elle est sans danger pour la société",
+            "Qu'elle devrait être interdite aux jeunes"
+          ],
+          "a": 0,
+          "x": "Il a mis en garde : la technologie ne doit jamais « éclipser » la lumière d'humanité.",
+          "qv": [
+            "Quelle mise en garde le roi britannique a-t-il formulée sur l'intelligence artificielle ?",
+            "Que dit le souverain de la place des nouvelles technologies face à l'humanité ?",
+            "Quel risque le chef de l'Église d'Angleterre a-t-il évoqué à Noël ?",
+            "Quelle idée le roi Charles III a-t-il défendue dans son discours d'environ huit minutes ?"
+          ]
+        },
+        {
+          "t": "match",
+          "q": "Associe chaque pays ou territoire à l'événement.",
+          "pairs": [
+            [
+              "Équateur",
+              "Glissements de terrain à Esmeraldas"
+            ],
+            [
+              "Soudan",
+              "Affrontements à la frontière éthiopienne"
+            ],
+            [
+              "Royaume-Uni",
+              "Message de Noël du roi Charles III"
+            ],
+            [
+              "Israël",
+              "Entretien entre Eisenkot et Netanyahou"
+            ]
+          ],
+          "x": "Équateur : Esmeraldas ; Soudan : frontière éthiopienne ; Royaume-Uni : message de Noël de Charles III ; Israël : Eisenkot et Netanyahou."
+        }
+      ]
+    },
+    {
+      "title": "Médias & atelier",
+      "icon": "🎙️",
+      "desc": "Culture, médias et atelier",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle sanction le Pakistan a-t-il prise contre Al Jazeera ?",
+          "c": [
+            "Il a invalidé les licences permettant à la chaîne de travailler",
+            "Il a gelé les comptes bancaires de la chaîne",
+            "Il a emprisonné ses journalistes",
+            "Il a coupé l'accès à Internet"
+          ],
+          "a": 0,
+          "x": "Le Pakistan a invalidé les licences d'Al Jazeera vendredi 25 décembre.",
+          "qv": [
+            "Que le Pakistan a-t-il retiré à Al Jazeera ?",
+            "Quelle décision empêche désormais la chaîne qatarie de travailler au Pakistan ?",
+            "Comment le Pakistan a-t-il empêché Al Jazeera d'exercer sur son sol ?",
+            "Quelle mesure administrative frappe Al Jazeera depuis vendredi 25 décembre ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Que demandait le ministère de l'Information pakistanais à Al Jazeera ?",
+          "c": [
+            "Publier des excuses et corriger sa couverture d'une attaque",
+            "Réduire sa diffusion en langue ourdoue",
+            "Payer une amende record",
+            "Diffuser des programmes d'État"
+          ],
+          "a": 0,
+          "x": "Il l'avait sommée de publier des excuses et de « corriger » ses versions de la couverture d'une attaque.",
+          "qv": [
+            "Quelle exigence figurait dans la lettre du 9 décembre ?",
+            "Qu'attendait Islamabad de la chaîne qatarie à propos de sa couverture ?",
+            "Pourquoi le ministère pakistanais a-t-il sommé Al Jazeera d'agir sous soixante-douze heures ?",
+            "Quelle correction le ministère réclamait-il à Al Jazeera ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Al Jazeera disposait de soixante-douze heures pour publier des excuses.",
+          "a": true,
+          "x": "Le délai fixé par le ministère était de soixante-douze heures.",
+          "vv": [
+            {
+              "q": "La lettre du ministère pakistanais est datée du 9 décembre.",
+              "a": true,
+              "x": "C'est la date de la lettre citée par Le Monde."
+            },
+            {
+              "q": "Le délai fixé à la chaîne était de vingt-quatre heures.",
+              "a": false,
+              "x": "Il était de soixante-douze heures."
+            },
+            {
+              "q": "Al Jazeera a salué la décision comme une mesure équilibrée.",
+              "a": false,
+              "x": "La chaîne dénonce « une grave escalade » contre la liberté de la presse."
+            },
+            {
+              "q": "La chaîne qualifie la décision de « grave escalade » contre la liberté de la presse.",
+              "a": true,
+              "x": "C'est la réaction d'Al Jazeera, selon France 24."
+            }
+          ]
+        },
+        {
+          "t": "order",
+          "q": "Remets dans l'ordre les étapes de l'affaire Al Jazeera au Pakistan.",
+          "items": [
+            "Le ministère somme la chaîne de corriger sa couverture",
+            "La chaîne dispose de soixante-douze heures pour s'excuser",
+            "Le Pakistan invalide les licences de la chaîne",
+            "La chaîne dénonce « une grave escalade »"
+          ],
+          "x": "Lettre du 9 décembre, délai de soixante-douze heures, licences invalidées le 25 décembre, puis dénonciation par la chaîne."
+        },
+        {
+          "t": "qcm",
+          "q": "Quel est le score du match de Noël remporté par les Spurs face aux Knicks ?",
+          "c": [
+            "93-91",
+            "99-91",
+            "93-81",
+            "91-93"
+          ],
+          "a": 0,
+          "x": "Les Spurs ont gagné 93-91 au Madison Square Garden.",
+          "qv": [
+            "Quel résultat le match de Noël a-t-il donné entre San Antonio et New York ?",
+            "Quel score franceinfo indique-t-il pour la victoire de Wembanyama et des Spurs ?",
+            "Avec quel écart minimal les Spurs se sont-ils imposés face aux Knicks vendredi ?",
+            "Quel est le score final du remake des Finales NBA joué le 25 décembre ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi le match Spurs-Knicks est-il qualifié de « remake » des Finales NBA ?",
+          "c": [
+            "Parce qu'il rejouait la finale de juin, remportée par New York",
+            "Parce qu'il opposait les deux mêmes joueurs vedettes en équipe nationale",
+            "Parce qu'il avait été rejoué après une réclamation",
+            "Parce qu'il se jouait dans la même salle qu'en 2025"
+          ],
+          "a": 0,
+          "x": "Les deux équipes s'étaient affrontées en Finales en juin, remportées par New York.",
+          "qv": [
+            "Qu'est-ce qui fait des retrouvailles Spurs-Knicks un remake ?",
+            "Quel enjeu symbolique la victoire de San Antonio avait-elle ?",
+            "Pourquoi parle-t-on de « revanche » pour les Spurs de Wembanyama ?",
+            "Que s'était-il passé en juin entre les Spurs et les Knicks ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir. Placé en redressement judiciaire début novembre, le grand magasin parisien s'apprête à être placé en liquidation judiciaire, faute d'offre de reprise.\n\nRédigez un **titre** de 80 signes maximum.",
+          "max": 80,
+          "model": "BHV Marais : fermeture définitive le 27 décembre, faute de repreneur",
+          "crit": [
+            "Nomme le BHV Marais",
+            "Donne la date de fermeture ou le caractère définitif",
+            "Indique la cause (absence de repreneur)",
+            "Reste sous 80 signes"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nLe Pakistan a invalidé vendredi les licences d'Al Jazeera, après avoir sommé la chaîne de publier des excuses et de corriger sa couverture d'une attaque. La chaîne qatarie dénonce « une grave escalade » contre la liberté de la presse.\n\nRédigez un **chapô** de 250 signes maximum.",
+          "max": 250,
+          "model": "Le Pakistan a retiré à Al Jazeera ses licences de travail après sa couverture d'une attaque. La chaîne qatarie dénonce « une grave escalade » contre la liberté de la presse.",
+          "crit": [
+            "Dit qui sanctionne qui (le Pakistan, Al Jazeera)",
+            "Précise la sanction (licences invalidées)",
+            "Rappelle la réaction de la chaîne",
+            "Reste sous 250 signes"
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": []
+};
