@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2026-12-25T09:05:00+01:00",
-  "from": "2026-12-25",
-  "to": "2027-01-01",
+  "updated": "2026-12-26T09:20:00+01:00",
+  "from": "2026-12-26",
+  "to": "2027-01-02",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -46,6 +46,10 @@ window.SCOOP_AGENDA = {
           {
             "name": "Quoi faire à Bordeaux (vacances de Noël 2026)",
             "url": "https://quoifaireabordeaux.com/que-faire-a-bordeaux-vacances-de-noel-2026/"
+          },
+          {
+            "name": "JDS Bordeaux (24 décembre)",
+            "url": "https://www.jds.fr/bordeaux/agenda/10-idees-sympa-pour-ce-week-end-de-noel-a-bordeaux-du-25-au-27-decembre-2026-1908258_A"
           }
         ],
         "note": "Horaires : 11 h - 21 h selon la fiche de la Ville, 11 h - 22 h selon le programme « Bordeaux fête Noël » et Quoi faire à Bordeaux : à vérifier. Ouvert les 24 et 25 décembre."
@@ -134,6 +138,54 @@ window.SCOOP_AGENDA = {
             "url": "https://quoifaireabordeaux.com/que-faire-a-bordeaux-vacances-de-noel-2026/"
           }
         ]
+      },
+      {
+        "id": "bdx-2026-12-27-ballet-4-saisons",
+        "date": "2026-12-27",
+        "heure": "16:00",
+        "titre": "Ballet « Les 4 Saisons » sur la musique de Vivaldi",
+        "lieu": "Arkéa Arena, Floirac",
+        "type": "culture",
+        "note": "Dès 6 ans, de 46 à 68 €.",
+        "sources": [
+          {
+            "name": "JDS Bordeaux (24 décembre)",
+            "url": "https://www.jds.fr/bordeaux/agenda/10-idees-sympa-pour-ce-week-end-de-noel-a-bordeaux-du-25-au-27-decembre-2026-1908258_A"
+          },
+          {
+            "name": "JDS (fiche du ballet)",
+            "url": "https://www.jds.fr/bordeaux/spectacles/danse/les-4-saisons-un-ballet-sur-la-musique-d-antonio-vivaldi-1372263_A"
+          }
+        ]
+      },
+      {
+        "id": "bdx-2026-12-29-harry-potter-cine-concert",
+        "date": "2026-12-29",
+        "titre": "Ciné-concert « Harry Potter et le Prince de Sang-Mêlé »",
+        "lieu": "Arkéa Arena, Floirac",
+        "type": "culture",
+        "note": "Horaire et prix non précisés dans la source.",
+        "sources": [
+          {
+            "name": "JDS Bordeaux (24 décembre)",
+            "url": "https://www.jds.fr/bordeaux/agenda/10-idees-sympa-pour-ce-week-end-de-noel-a-bordeaux-du-25-au-27-decembre-2026-1908258_A"
+          }
+        ]
+      },
+      {
+        "id": "bdx-2027-01-01-shen-yun",
+        "date": "2027-01-01",
+        "fin": "2027-01-06",
+        "titre": "Spectacle Shen Yun",
+        "lieu": "Arkéa Arena, Floirac",
+        "type": "culture",
+        "note": "Du 1er au 6 janvier ; horaires et prix non précisés dans la source.",
+        "sources": [
+          {
+            "name": "JDS Bordeaux (24 décembre)",
+            "url": "https://www.jds.fr/bordeaux/agenda/10-idees-sympa-pour-ce-week-end-de-noel-a-bordeaux-du-25-au-27-decembre-2026-1908258_A"
+          }
+        ]
       }
     ],
     "Paris": [
@@ -155,12 +207,16 @@ window.SCOOP_AGENDA = {
       {
         "id": "par-2026-12-19-rer-b-antony-orsay",
         "date": "2026-12-19",
-        "fin": "2026-12-31",
+        "fin": "2027-01-02",
         "titre": "RER B interrompu entre Antony et Le Guichet (Orsay) après un incendie à Massy-Palaiseau",
         "lieu": "RER B, entre Antony et Le Guichet (bus de remplacement avec changement à Massy-Palaiseau)",
         "type": "autre",
-        "note": "Incendie le 19 décembre dans un local technique de la gare de Massy-Palaiseau. Selon la RATP (mise à jour du 23 décembre, 23 h), le trafic entre Antony et Le Guichet « ne reprendra pas cette semaine » et la remise en état complète prendra « plusieurs semaines » ; aucune date de reprise annoncée. Mise à jour de Stéphane Larue (24 décembre, 12 h 21) : les dégâts sont « plus importants qu'estimé au départ » et la reprise devrait d'abord se faire avec une offre réduite (la date de fin indiquée ici n'est que celle de la fenêtre de l'agenda). Bus de remplacement entre La Croix-de-Berny et Le Guichet, avec changement à Massy-Palaiseau ; Orlyval sans supplément depuis Antony pour les passes Navigo annuels ou mensuels (hors Liberté +), durée non précisée. Le 23 décembre : deux trains sur trois au centre de la ligne, trois sur quatre au nord, un toutes les 20 minutes entre Le Guichet et Saint-Rémy-lès-Chevreuse. Par ailleurs, en semaine dès 22 h 45, le RER B est coupé entre Châtelet-Les Halles et Aéroport CDG 2 / Mitry-Claye jusqu'au 31 décembre.",
+        "note": "Incendie le 19 décembre dans un local technique de la gare de Massy-Palaiseau. Selon la RATP (mise à jour du 23 décembre, 23 h), le trafic entre Antony et Le Guichet « ne reprendra pas cette semaine » et la remise en état complète prendra « plusieurs semaines » ; aucune date de reprise annoncée. Selon Stéphane Larue (24 décembre) : les dégâts sont « plus importants qu'estimé au départ » et la reprise devrait d'abord se faire avec une offre réduite (la date de fin indiquée ici n'est que celle de la fenêtre de l'agenda). Bus de remplacement entre La Croix-de-Berny et Le Guichet, avec changement à Massy-Palaiseau ; Orlyval sans supplément depuis Antony pour les passes Navigo annuels ou mensuels (hors Liberté +), durée non précisée. Le 23 décembre : deux trains sur trois au centre de la ligne, trois sur quatre au nord, un toutes les 20 minutes entre Le Guichet et Saint-Rémy-lès-Chevreuse. Par ailleurs, en semaine dès 22 h 45, le RER B est coupé entre Châtelet-Les Halles et Aéroport CDG 2 / Mitry-Claye jusqu'au 31 décembre. Gares sans train : Fontaine-Michalon, Les Baconnets, Massy-Verrières, Massy-Palaiseau, Palaiseau, Palaiseau-Villebon et Lozère ; bus environ toutes les 5 à 6 minutes en heure de pointe, 10 à 15 minutes en heure creuse (arrêt de Massy-Palaiseau : 36 avenue Carnot).",
         "sources": [
+          {
+            "name": "Stéphane Larue (24 décembre : plusieurs semaines de réparations)",
+            "url": "https://stephanelarue.com/rer-b-coupe-a-massy-la-ratp-annonce-plusieurs-semaines-de-reparations/"
+          },
           {
             "name": "RATP (incident RER B, mis à jour le 23 décembre)",
             "url": "https://www.bonjour-ratp.fr/en/actualites/articles/incident-rerb-dec2026/"
@@ -251,13 +307,12 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "par-2026-12-30-choeurs-saint-sulpice",
+        "id": "par-2026-12-30-ordinary-hero",
         "date": "2026-12-30",
-        "heure": "15:00",
-        "titre": "Concert gratuit de chœurs américains (chants de Noël, musique sacrée, spirituals)",
-        "lieu": "Église Saint-Sulpice (6e), entrée libre",
+        "titre": "Projection gratuite de « Ordinary Hero » (VOSTFR)",
+        "lieu": "Centre culturel de Chine à Paris",
         "type": "culture",
-        "note": "Près de 50 chanteurs. Article signalé comme sponsorisé par Sortir à Paris.",
+        "note": "Réservation obligatoire ; horaire non précisé dans la source.",
         "sources": [
           {
             "name": "Sortir à Paris (30 décembre)",
@@ -266,12 +321,13 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "par-2026-12-30-ordinary-hero",
+        "id": "par-2026-12-30-choeurs-saint-sulpice",
         "date": "2026-12-30",
-        "titre": "Projection gratuite de « Ordinary Hero » (VOSTFR)",
-        "lieu": "Centre culturel de Chine à Paris",
+        "heure": "15:00",
+        "titre": "Concert gratuit de chœurs américains (chants de Noël, musique sacrée, spirituals)",
+        "lieu": "Église Saint-Sulpice (6e), entrée libre",
         "type": "culture",
-        "note": "Réservation obligatoire ; horaire non précisé dans la source.",
+        "note": "Près de 50 chanteurs. Article signalé comme sponsorisé par Sortir à Paris.",
         "sources": [
           {
             "name": "Sortir à Paris (30 décembre)",
@@ -307,8 +363,12 @@ window.SCOOP_AGENDA = {
         "titre": "Marché de Noël",
         "lieu": "Place Rihour (jusqu'au 30 décembre, entrée libre)",
         "type": "culture",
-        "note": "Lundi-jeudi et dimanche 11 h - 20 h 30, vendredi-samedi 11 h - 22 h ; fermeture à 18 h le 24 décembre, fermé le 25.",
+        "note": "Lundi-jeudi et dimanche 11 h - 20 h 30, vendredi-samedi 11 h - 22 h ; fermeture à 18 h le 24 décembre, fermé le 25. Selon JDS : le 26 décembre 11 h - 22 h, le 27 décembre 11 h - 20 h 30.",
         "sources": [
+          {
+            "name": "JDS Lille (24 décembre)",
+            "url": "https://www.jds.fr/lille/agenda/9-idees-sorties-pour-ce-week-end-de-noel-a-lille-du-25-au-27-decembre-2026-1908253_A"
+          },
           {
             "name": "Lille Addict (21-27 décembre)",
             "url": "https://lilleaddict.fr/actus-lille/que-faire-a-lille-et-aux-alentours-du-21-au-27-decembre-2026.html"
@@ -365,11 +425,45 @@ window.SCOOP_AGENDA = {
         "titre": "« Ballet of Lights : La Belle au bois dormant »",
         "lieu": "Théâtre Sébastopol, Lille",
         "type": "culture",
-        "note": "Horaires non précisés dans la source (dès 25 €).",
+        "note": "Horaires non précisés dans les sources. 60 minutes, dès 5 ans, de 25 à 44 € selon JDS.",
         "sources": [
           {
             "name": "Info-Lux (que faire à Lille cet hiver)",
             "url": "https://www.info-lux.com/que-faire-a-lille-hiver-2026-2027-sorties-expos-concerts/pays/france/haut-de-france/nord/lille/"
+          },
+          {
+            "name": "JDS Lille (24 décembre)",
+            "url": "https://www.jds.fr/lille/agenda/9-idees-sorties-pour-ce-week-end-de-noel-a-lille-du-25-au-27-decembre-2026-1908253_A"
+          }
+        ]
+      },
+      {
+        "id": "lil-2026-luminiscence",
+        "date": "2026-12-26",
+        "fin": "2027-01-02",
+        "titre": "« Luminiscence : l'Odyssée céleste », mapping vidéo et orchestre",
+        "lieu": "Cathédrale Notre-Dame-de-la-Treille, Lille",
+        "type": "culture",
+        "note": "Du 23 décembre au 2 janvier, du mercredi au samedi (séances concernées ici : 26, 30, 31 décembre, 1er et 2 janvier). 45 minutes, dès 15 €. Horaires non précisés dans la source.",
+        "sources": [
+          {
+            "name": "JDS Lille (24 décembre)",
+            "url": "https://www.jds.fr/lille/agenda/9-idees-sorties-pour-ce-week-end-de-noel-a-lille-du-25-au-27-decembre-2026-1908253_A"
+          }
+        ]
+      },
+      {
+        "id": "lil-2026-12-27-hans-zimmer",
+        "date": "2026-12-27",
+        "heure": "20:00",
+        "titre": "Concert « The Music of Hans Zimmer & Others »",
+        "lieu": "Théâtre Sébastopol, Lille",
+        "type": "culture",
+        "note": "De 39 à 69 €.",
+        "sources": [
+          {
+            "name": "JDS Lille (24 décembre)",
+            "url": "https://www.jds.fr/lille/agenda/9-idees-sorties-pour-ce-week-end-de-noel-a-lille-du-25-au-27-decembre-2026-1908253_A"
           }
         ]
       },
@@ -439,8 +533,12 @@ window.SCOOP_AGENDA = {
         "titre": "Grève perlée CGT sur le réseau TCL (métros, funiculaires) : coupures quotidiennes par créneaux",
         "lieu": "Réseau TCL (métro exploité par RATP Dev Lyon)",
         "type": "greve",
-        "note": "Depuis le 14 décembre, « grève perlée reconductible » avec interruptions quotidiennes sur les métros et funiculaires. Mercredi 23 : métro B arrêté 12 h 30 - 14 h, 18 h 45 - 19 h et 20 h 30 - 22 h ; métros A et D et funiculaires interrompus en soirée jusqu'à 22 h. Préavis CGT jusqu'au 31 décembre selon Stéphane Larue ; selon DéplacementsPros (21 décembre), « un préavis couvrant le mois de janvier a d'ores et déjà été déposé ». Créneaux des jours suivants annoncés la veille sur tcl.fr. Métro C fermé pour panne technique (bus relais Cuire - Hôtel de Ville), sans lien avec la grève. Revendication : 200 euros brut de plus par mois. Selon Stéphane Larue (19 décembre), RATP Dev renvoie les hausses de salaire aux négociations annuelles de février 2027 et aucune réunion n'est prévue avant la fin du préavis. Aucun créneau publié dans nos sources pour les 25 décembre et jours suivants.",
+        "note": "Depuis le 14 décembre, « grève perlée reconductible » avec interruptions quotidiennes sur les métros et funiculaires. Mercredi 23 : métro B arrêté 12 h 30 - 14 h, 18 h 45 - 19 h et 20 h 30 - 22 h ; métros A et D et funiculaires interrompus en soirée jusqu'à 22 h. Préavis CGT jusqu'au 31 décembre selon Stéphane Larue ; selon DéplacementsPros (21 décembre), « un préavis couvrant le mois de janvier a d'ores et déjà été déposé ». Créneaux des jours suivants annoncés la veille sur tcl.fr. Métro C fermé pour panne technique (bus relais Cuire - Hôtel de Ville), sans lien avec la grève. Revendication : 200 euros brut de plus par mois. Selon Stéphane Larue (19 décembre), RATP Dev renvoie les hausses de salaire aux négociations annuelles de février 2027 et aucune réunion n'est prévue avant la fin du préavis. Samedi 26 décembre (prévisions TCL relayées le 25) : métro B à l'arrêt de 11 h 10 à 22 h, métro A 12 h - 14 h et 20 h - 22 h, métro D 12 h 30 - 14 h et 20 h 30 - 22 h, funiculaires 13 h - 14 h ; trams et bus normaux. Préavis de janvier : « déjà déposé » selon DéplacementsPros, « en préparation » selon Stéphane Larue (d'après Lyon Mag), à vérifier. Créneaux des jours suivants non publiés dans nos sources.",
         "sources": [
+          {
+            "name": "Stéphane Larue (mis à jour le 25 décembre : samedi 26)",
+            "url": "https://stephanelarue.com/greve-tcl-samedi-26-le-metro-b-a-larret-de-11-h-10-a-22-h-a-lyon/"
+          },
           {
             "name": "Stéphane Larue (mis à jour le 22 décembre)",
             "url": "https://stephanelarue.com/greve-tcl-mercredi-23-le-metro-b-coupe-trois-fois-a-et-d-le-soir/"
@@ -513,6 +611,40 @@ window.SCOOP_AGENDA = {
           {
             "name": "Ville de Lyon (carte Lyon Culture)",
             "url": "https://www.lyon.fr/actualite/culture/une-fin-dannee-festive-avec-la-carte-lyon-culture"
+          }
+        ]
+      },
+      {
+        "id": "lyo-2026-biennale-art-contemporain",
+        "date": "2026-12-26",
+        "fin": "2027-01-03",
+        "titre": "Biennale d'art contemporain de Lyon 2026 (derniers jours)",
+        "lieu": "Anciennes usines Fagor, Lyon-Gerland, et autres lieux",
+        "type": "culture",
+        "note": "En cours, jusqu'au 3 janvier ; date d'ouverture non reprise ici. Horaires non précisés dans la source.",
+        "sources": [
+          {
+            "name": "JDS Lyon (24 décembre)",
+            "url": "https://www.jds.fr/lyon/agenda/lyon-notre-selection-de-sorties-du-week-end-de-noel-du-25-au-27-decembre-2026-1908249_A"
+          }
+        ]
+      },
+      {
+        "id": "lyo-2026-12-27-kpop-forever",
+        "date": "2026-12-27",
+        "heure": "16:00",
+        "titre": "« K-Pop Forever ! », tournée",
+        "lieu": "LDLC Arena, Décines-Charpieu",
+        "type": "culture",
+        "note": "De 45,50 à 75,50 €.",
+        "sources": [
+          {
+            "name": "JDS Lyon (24 décembre)",
+            "url": "https://www.jds.fr/lyon/agenda/lyon-notre-selection-de-sorties-du-week-end-de-noel-du-25-au-27-decembre-2026-1908249_A"
+          },
+          {
+            "name": "JDS (fiche K-Pop Forever)",
+            "url": "https://www.jds.fr/lyon/spectacles/k-pop-forever-tournee-1279469_A"
           }
         ]
       },
@@ -626,6 +758,24 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
+        "id": "mrs-2026-12-31-friche-belle-de-mai",
+        "date": "2026-12-31",
+        "titre": "Réveillon à la Friche la Belle de Mai : 8 heures de musique non-stop",
+        "lieu": "Friche la Belle de Mai, 41 rue Jobin (3e)",
+        "type": "culture",
+        "note": "Horaire non indiqué dans la source. Aucun feu d'artifice municipal annoncé au Vieux-Port pour le 31 décembre ; le spectacle de drones du 20 décembre a été annulé sans report.",
+        "sources": [
+          {
+            "name": "Marseille Tourisme (mis à jour le 22 décembre)",
+            "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/ou-feter-le-jour-de-lan/"
+          },
+          {
+            "name": "Fréquence Sud",
+            "url": "https://www.frequence-sud.fr/art-107567-drones_et_feu_d_artifice_sur_le_vieux-port__rendez-vous_le_dimanche_20_decembre_a_19h_a_marseille_marseille"
+          }
+        ]
+      },
+      {
         "id": "mrs-2026-12-31-perichole",
         "date": "2026-12-31",
         "heure": "20:00",
@@ -641,20 +791,17 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "mrs-2026-12-31-friche-belle-de-mai",
+        "id": "mrs-2026-12-31-palais-bourse",
         "date": "2026-12-31",
-        "titre": "Réveillon à la Friche la Belle de Mai : 8 heures de musique non-stop",
-        "lieu": "Friche la Belle de Mai, 41 rue Jobin (3e)",
+        "heure": "20:00",
+        "titre": "Réveillon : soirée disco au Palais de la Bourse",
+        "lieu": "Palais de la Bourse (1er)",
         "type": "culture",
-        "note": "Horaire non indiqué dans la source. Aucun feu d'artifice municipal annoncé au Vieux-Port pour le 31 décembre ; le spectacle de drones du 20 décembre a été annulé sans report.",
+        "note": "Avec le Cabaret-Théâtre L'étoile bleue ; prix non indiqué dans la source.",
         "sources": [
           {
-            "name": "Marseille Tourisme (mis à jour le 22 décembre)",
-            "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/ou-feter-le-jour-de-lan/"
-          },
-          {
-            "name": "Fréquence Sud",
-            "url": "https://www.frequence-sud.fr/art-107567-drones_et_feu_d_artifice_sur_le_vieux-port__rendez-vous_le_dimanche_20_decembre_a_19h_a_marseille_marseille"
+            "name": "Stéphane Larue (réveillon à Marseille, 18 décembre)",
+            "url": "https://stephanelarue.com/reveillon-du-nouvel-an-2026-a-marseille-les-soirees-et-sorties-du-31-decembre/"
           }
         ]
       }
@@ -757,6 +904,20 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
+        "id": "tls-2026-12-26-candlelight-noel",
+        "date": "2026-12-26",
+        "titre": "Concert Candlelight « Les classiques de Noël » (quatuor)",
+        "lieu": "Chapelle de l'Hôtel-Dieu Saint-Jacques",
+        "type": "culture",
+        "note": "Environ 60 minutes ; heure de début et prix non précisés dans la source.",
+        "sources": [
+          {
+            "name": "JDS Toulouse (24 décembre)",
+            "url": "https://www.jds.fr/toulouse/agenda/que-faire-a-toulouse-ce-week-end-de-noel-du-25-au-27-decembre-2026-7-idees-pour-en-profiter-a-fond-1908255_A"
+          }
+        ]
+      },
+      {
         "id": "tls-2026-12-27-stade-toulousain-toulon",
         "date": "2026-12-27",
         "heure": "21:05",
@@ -767,6 +928,68 @@ window.SCOOP_AGENDA = {
           {
             "name": "Actu Alt Plus (Boxing Day du Top 14)",
             "url": "https://www.actu-alt-plus.com/le-cri-joyeux/boxing-day-2026-top-14-programme-horaires-chaine/48687/"
+          }
+        ]
+      },
+      {
+        "id": "tls-2026-12-28-harry-potter-cine-concert",
+        "date": "2026-12-28",
+        "titre": "Ciné-concert « Harry Potter et le Prince de Sang-Mêlé »",
+        "lieu": "Zénith Toulouse Métropole",
+        "type": "culture",
+        "note": "Horaire et prix non précisés dans les sources.",
+        "sources": [
+          {
+            "name": "Toulouse Métropole (vacances de Noël)",
+            "url": "https://metropole.toulouse.fr/actualites/le-plein-de-sorties-pour-les-vacances-de-noel"
+          },
+          {
+            "name": "JDS Toulouse (24 décembre)",
+            "url": "https://www.jds.fr/toulouse/agenda/que-faire-a-toulouse-ce-week-end-de-noel-du-25-au-27-decembre-2026-7-idees-pour-en-profiter-a-fond-1908255_A"
+          }
+        ]
+      },
+      {
+        "id": "tls-2026-12-29-kpop-forever",
+        "date": "2026-12-29",
+        "titre": "« K-Pop Forever », tournée",
+        "lieu": "Zénith Toulouse Métropole",
+        "type": "culture",
+        "note": "Horaire et prix non précisés dans la source.",
+        "sources": [
+          {
+            "name": "JDS Toulouse (24 décembre)",
+            "url": "https://www.jds.fr/toulouse/agenda/que-faire-a-toulouse-ce-week-end-de-noel-du-25-au-27-decembre-2026-7-idees-pour-en-profiter-a-fond-1908255_A"
+          }
+        ]
+      },
+      {
+        "id": "tls-2026-12-30-banquise-emotions",
+        "date": "2026-12-30",
+        "fin": "2027-01-03",
+        "titre": "Conte « La banquise aux émotions » (jeune public)",
+        "lieu": "Théâtre de la Violette",
+        "type": "culture",
+        "note": "Horaires non précisés dans la source.",
+        "sources": [
+          {
+            "name": "Toulouse Métropole (vacances de Noël)",
+            "url": "https://metropole.toulouse.fr/actualites/le-plein-de-sorties-pour-les-vacances-de-noel"
+          }
+        ]
+      },
+      {
+        "id": "tls-2026-12-31-tisseo-nuit",
+        "date": "2026-12-31",
+        "fin": "2027-01-01",
+        "titre": "Nuit du réveillon : métros A et B toute la nuit",
+        "lieu": "Réseau Tisséo",
+        "type": "autre",
+        "note": "Selon Évous : métros A et B toute la nuit, tram T1 jusque vers 2 h, Linéo et bus jusque vers 1 h.",
+        "sources": [
+          {
+            "name": "Évous (Nouvel An 2027 en France)",
+            "url": "https://www.evous.fr/Guides-France/nouvel-an-en-France-les-meilleurs-reveillons-villes-par-villes/"
           }
         ]
       },
@@ -791,21 +1014,10 @@ window.SCOOP_AGENDA = {
           {
             "name": "Stéphane Larue (réveillon à Toulouse, 18 décembre)",
             "url": "https://stephanelarue.com/reveillon-du-nouvel-an-2026-a-toulouse-les-soirees-et-sorties-du-31-decembre/"
-          }
-        ]
-      },
-      {
-        "id": "tls-2026-12-31-tisseo-nuit",
-        "date": "2026-12-31",
-        "fin": "2027-01-01",
-        "titre": "Nuit du réveillon : métros A et B toute la nuit",
-        "lieu": "Réseau Tisséo",
-        "type": "autre",
-        "note": "Selon Évous : métros A et B toute la nuit, tram T1 jusque vers 2 h, Linéo et bus jusque vers 1 h.",
-        "sources": [
+          },
           {
-            "name": "Évous (Nouvel An 2027 en France)",
-            "url": "https://www.evous.fr/Guides-France/nouvel-an-en-France-les-meilleurs-reveillons-villes-par-villes/"
+            "name": "Toulouse Métropole (vacances de Noël, mis à jour le 16 décembre)",
+            "url": "https://metropole.toulouse.fr/actualites/le-plein-de-sorties-pour-les-vacances-de-noel"
           }
         ]
       }
