@@ -59,19 +59,49 @@ window.SCOOP_DAYS['2026-12-26'] = {
       "sources": [
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou", titre: 'Guerre en Ukraine: fin de la trêve de Noël, Kiev visée par une «attaque de missiles balistiques»', extrait: 'Le cessez-le-feu de 48 heures entre l\'Ukraine et la Russie a pris fin ce vendredi 25 décembre à 21h01 (TU), sur fond de violations signalées par les deux camps et de refus de Moscou de répondre aux appels à sa prolongation. Un peu plus d\'un...' },
+          "url": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou",
+          "titre": "Guerre en Ukraine: fin de la trêve de Noël, Kiev visée par une «attaque de missiles balistiques»",
+          "extrait": "Le cessez-le-feu de 48 heures entre l'Ukraine et la Russie a pris fin ce vendredi 25 décembre à 21h01 (TU), sur fond de violations signalées par les deux camps et de refus de Moscou de répondre aux appels à sa prolongation. Un peu plus d'un..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-fin-de-la-treve-de-noel-apres-48-heures-de-calme-relatif-sur-le-front-20261225", titre: 'Kiev : des explosions une heure après la fin de la trêve de Noël entre la Russie et l’Ukraine', extrait: 'Malgré les appels de Kiev et de ses partenaires européens, Moscou a refusé de prolonger le cessez-le-feu. Deux autres trêves sont prévues pour le Nouvel An et le Noël orthodoxe.' },
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-fin-de-la-treve-de-noel-apres-48-heures-de-calme-relatif-sur-le-front-20261225",
+          "titre": "Kiev : des explosions une heure après la fin de la trêve de Noël entre la Russie et l’Ukraine",
+          "extrait": "Malgré les appels de Kiev et de ses partenaires européens, Moscou a refusé de prolonger le cessez-le-feu. Deux autres trêves sont prévues pour le Nouvel An et le Noël orthodoxe."
+        },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-fin-des-48-heures-de-treve-de-noel-les-tirs-de-missiles-russes-reprennent-de-plus-belle-le-point-sur-la-nuit-8720a906-00c3-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Guerre en Ukraine : fin des 48 heures de trêve de Noël, les tirs de missiles russes reprennent de plus belle… le point sur la nuit', extrait: 'La trêve de Noël s’est terminée après 48 heures, plusieurs morts ukrainiens dans ce cessez-le-feu peu respecté, la Russie profite de la fin de la trêve pour bombarder Kiev… Le point sur la nuit du 25 au 26 décembre.' },
+          "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-fin-des-48-heures-de-treve-de-noel-les-tirs-de-missiles-russes-reprennent-de-plus-belle-le-point-sur-la-nuit-8720a906-00c3-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Guerre en Ukraine : fin des 48 heures de trêve de Noël, les tirs de missiles russes reprennent de plus belle… le point sur la nuit",
+          "extrait": "La trêve de Noël s’est terminée après 48 heures, plusieurs morts ukrainiens dans ce cessez-le-feu peu respecté, la Russie profite de la fin de la trêve pour bombarder Kiev… Le point sur la nuit du 25 au 26 décembre."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss", titre: 'Kyiv attacked by missiles as Christmas ceasefire ends', extrait: 'Kyiv came under missile attack shortly after a 48-hour Christmas ceasefire between Russia and Ukraine ended.' },
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+          "titre": "Kyiv attacked by missiles as Christmas ceasefire ends",
+          "extrait": "Kyiv came under missile attack shortly after a 48-hour Christmas ceasefire between Russia and Ukraine ended."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2309566/attaque-russe-deux-moscou-kiev-treve", titre: 'Fin de la trêve de Noël entre la Russie et l’Ukraine, des explosions entendues à Kiev', extrait: 'La première de trois trêves pour les Fêtes a pris fin vendredi soir.' }
+          "url": "https://ici.radio-canada.ca/article/info/2309566/attaque-russe-deux-moscou-kiev-treve",
+          "titre": "Fin de la trêve de Noël entre la Russie et l’Ukraine, des explosions entendues à Kiev",
+          "extrait": "La première de trois trêves pour les Fêtes a pris fin vendredi soir."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]",
+          "ajout": "11:00"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/europe/guerre-en-ukraine-kyiv-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-20261226_DGOZ7T66SZFJHI77U4QTVSCRI4/",
+          "ajout": "11:00"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/26/la-russie-frappe-kyiv-avec-des-missiles-balistiques-a-lexpiration-de-la-treve-de-noel",
+          "ajout": "11:00"
+        }
       ]
     },
     {
@@ -83,19 +113,49 @@ window.SCOOP_DAYS['2026-12-26'] = {
       "sources": [
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/un-avion-militaire-russe-soupconne-d-avoir-viole-l-espace-aerien-finlandais-le-soir-de-noel-deux-jours-apres-un-premier-incident-20261225", titre: 'Un avion militaire russe soupçonné d’avoir violé l’espace aérien finlandais le soir de Noël, deux jours après un premier incident', extrait: 'Cette nouvelle incursion présumée en mer Baltique intervient deux jours après la destruction d’un engin qui était «très probablement» un missile de croisière russe, selon Helsinki.' },
+          "url": "https://www.lefigaro.fr/international/un-avion-militaire-russe-soupconne-d-avoir-viole-l-espace-aerien-finlandais-le-soir-de-noel-deux-jours-apres-un-premier-incident-20261225",
+          "titre": "Un avion militaire russe soupçonné d’avoir violé l’espace aérien finlandais le soir de Noël, deux jours après un premier incident",
+          "extrait": "Cette nouvelle incursion présumée en mer Baltique intervient deux jours après la destruction d’un engin qui était «très probablement» un missile de croisière russe, selon Helsinki."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261226-la-finlande-suspecte-une-nouvelle-violation-de-son-espace-a%C3%A9rien-par-un-avion-militaire-russe", titre: 'La Finlande suspecte une nouvelle violation de son espace aérien par un avion militaire russe', extrait: 'Quelques heures seulement après avoir déclaré que l\' « engin volant » abattu mercredi 23 décembre dans le centre de la Finlande était « très probablement » un missile de croisière russe transportant des explosifs, le gouvernement finlandais...' },
+          "url": "https://www.rfi.fr/fr/europe/20261226-la-finlande-suspecte-une-nouvelle-violation-de-son-espace-a%C3%A9rien-par-un-avion-militaire-russe",
+          "titre": "La Finlande suspecte une nouvelle violation de son espace aérien par un avion militaire russe",
+          "extrait": "Quelques heures seulement après avoir déclaré que l' « engin volant » abattu mercredi 23 décembre dans le centre de la Finlande était « très probablement » un missile de croisière russe transportant des explosifs, le gouvernement finlandais..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/monde/ukraine/4272117-20261225-finlande-pays-soupconne-avion-militaire-russe-avoir-viole-espace-aerien-soir-noel?at_medium=display&at_campaign=149", titre: 'Finlande : Le pays soupçonne un avion militaire russe d’avoir violé son espace aérien le soir de Noël', extrait: 'Un avion militaire russe est soupçonné d’avoir violé l’espace aérien de Finlande ce vendredi soir au large de Porvoo, en mer Baltique, selon le ministère de la défense finlandais' },
+          "url": "https://www.20minutes.fr/monde/ukraine/4272117-20261225-finlande-pays-soupconne-avion-militaire-russe-avoir-viole-espace-aerien-soir-noel?at_medium=display&at_campaign=149",
+          "titre": "Finlande : Le pays soupçonne un avion militaire russe d’avoir violé son espace aérien le soir de Noël",
+          "extrait": "Un avion militaire russe est soupçonné d’avoir violé l’espace aérien de Finlande ce vendredi soir au large de Porvoo, en mer Baltique, selon le ministère de la défense finlandais"
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/europe/lengin-volant-abattu-en-finlande-est-probablement-un-missile-de-croisiere-russe-charge-dexplosifs-selon-helsinki-20261225_KDXJ4R5BQZGZ5BGJPQ65TYNKBY/", titre: 'L’engin volant abattu en Finlande est «probablement» un missile russe chargé d’explosifs, selon Helsinki', extrait: 'Lors d’une conférence de presse ce vendredi 25 décembre, le président finlandais a assuré que son pays n’était pas «spécifiquement» visé. Cette violation de l’espace aérien finlandais a suscité une vague d’indignation, de la France à l’Otan...' },
+          "url": "https://www.liberation.fr/international/europe/lengin-volant-abattu-en-finlande-est-probablement-un-missile-de-croisiere-russe-charge-dexplosifs-selon-helsinki-20261225_KDXJ4R5BQZGZ5BGJPQ65TYNKBY/",
+          "titre": "L’engin volant abattu en Finlande est «probablement» un missile russe chargé d’explosifs, selon Helsinki",
+          "extrait": "Lors d’une conférence de presse ce vendredi 25 décembre, le président finlandais a assuré que son pays n’était pas «spécifiquement» visé. Cette violation de l’espace aérien finlandais a suscité une vague d’indignation, de la France à l’Otan..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine", titre: 'La Finlande convoque l\'ambassadeur russe après une "grave violation" de son espace aérien', extrait: 'L\'ambassadeur de la Russie en Finlande a été convoqué, vendredi, par la ministre finlandaise des Affaires étrangères Elina Valtonen, deux jours après qu\'un engin volant ait été abattu dans son espace aérien. L\'engin était "probablement" un ...' }
+          "url": "https://www.france24.com/fr/europe/20261225-finlande-convoque-ambassadeur-russe-apr%C3%A8s-grave-violation-espace-a%C3%A9rien-guerre-ukraine",
+          "titre": "La Finlande convoque l'ambassadeur russe après une \"grave violation\" de son espace aérien",
+          "extrait": "L'ambassadeur de la Russie en Finlande a été convoqué, vendredi, par la ministre finlandaise des Affaires étrangères Elina Valtonen, deux jours après qu'un engin volant ait été abattu dans son espace aérien. L'engin était \"probablement\" un ..."
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/europe/russie/missile-russe-nouvel-incident-aerien-ce-que-lon-sait-des-violations-presumees-de-lespace-aerien-finlandais-ca3e7a20-00fe-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "ajout": "11:00"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/26/apres-lincident-du-missile-la-finlande-signale-une-nouvelle-incursion-presumee-dun-avion-m",
+          "ajout": "11:00"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-[lestitres]",
+          "ajout": "11:00"
+        }
       ]
     },
     {
@@ -124,10 +184,16 @@ window.SCOOP_DAYS['2026-12-26'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html", titre: 'Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir', extrait: 'Le grand magasin parisien, qui a connu de nombreux revers ces derniers mois, avait été placé en redressement judiciaire début novembre. Il s’apprête à être placé en liquidation judiciaire.' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html",
+          "titre": "Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir",
+          "extrait": "Le grand magasin parisien, qui a connu de nombreux revers ces derniers mois, avait été placé en redressement judiciaire début novembre. Il s’apprête à être placé en liquidation judiciaire."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/societes/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-20261224", titre: 'Le BHV fermera définitivement ses portes le 27 décembre au soir', extrait: 'L’annonce intervient alors que le BHV s’apprête à être placé en liquidation judiciaire, faute d’offre de reprise en mesure de remplir toutes les conditions nécessaires à sa survie.' }
+          "url": "https://www.lefigaro.fr/societes/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-20261224",
+          "titre": "Le BHV fermera définitivement ses portes le 27 décembre au soir",
+          "extrait": "L’annonce intervient alors que le BHV s’apprête à être placé en liquidation judiciaire, faute d’offre de reprise en mesure de remplir toutes les conditions nécessaires à sa survie."
+        }
       ]
     },
     {
@@ -139,13 +205,27 @@ window.SCOOP_DAYS['2026-12-26'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/sport/article/2026/12/25/victor-wembanyama-et-les-spurs-s-imposent-pour-leurs-retrouvailles-avec-les-knicks-en-nba_6825306_3242.html", titre: 'Victor Wembanyama et les Spurs s’imposent pour leurs retrouvailles avec les Knicks en NBA', extrait: 'Six mois après leur défaite face aux New-Yorkais lors des Finales de la grande ligue nord-américaine de basket, les joueurs de San Antonio se sont offert une victoire symbolique au Madison Square Garden.' },
+          "url": "https://www.lemonde.fr/sport/article/2026/12/25/victor-wembanyama-et-les-spurs-s-imposent-pour-leurs-retrouvailles-avec-les-knicks-en-nba_6825306_3242.html",
+          "titre": "Victor Wembanyama et les Spurs s’imposent pour leurs retrouvailles avec les Knicks en NBA",
+          "extrait": "Six mois après leur défaite face aux New-Yorkais lors des Finales de la grande ligue nord-américaine de basket, les joueurs de San Antonio se sont offert une victoire symbolique au Madison Square Garden."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/sports/basket/nba/les-spurs-de-victor-wembanyama-s-imposent-face-aux-new-york-knicks-dans-le-remake-des-finales-nba_8344646.html#xtor=RSS-3-[lestitres]", titre: 'Les Spurs de Victor Wembanyama s\'imposent face aux New York Knicks dans le remake des finales NBA', extrait: 'Plus de six mois après avoir vu le titre leur échapper, les joueurs de San Antonio ont remporté le "match de Noël" (93-91), comptant pour la saison régulière, vendredi.' },
+          "url": "https://www.franceinfo.fr/sports/basket/nba/les-spurs-de-victor-wembanyama-s-imposent-face-aux-new-york-knicks-dans-le-remake-des-finales-nba_8344646.html#xtor=RSS-3-[lestitres]",
+          "titre": "Les Spurs de Victor Wembanyama s'imposent face aux New York Knicks dans le remake des finales NBA",
+          "extrait": "Plus de six mois après avoir vu le titre leur échapper, les joueurs de San Antonio ont remporté le \"match de Noël\" (93-91), comptant pour la saison régulière, vendredi."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks", titre: 'NBA : Wembanyama et les Spurs prennent leur revanche face aux Knicks', extrait: 'Les San Antonio Spurs ont remporté leur match contre les Knicks lors du célèbre Christmas Day de la NBA, vendredi. Malgré une belle égalisation des New-Yorkais à trois minutes de la fin, Victor Wembanyama a scellé l\'écart. Il offre sa revan...' }
+          "url": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
+          "titre": "NBA : Wembanyama et les Spurs prennent leur revanche face aux Knicks",
+          "extrait": "Les San Antonio Spurs ont remporté leur match contre les Knicks lors du célèbre Christmas Day de la NBA, vendredi. Malgré une belle égalisation des New-Yorkais à trois minutes de la fin, Victor Wembanyama a scellé l'écart. Il offre sa revan..."
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/sports/basket/nba/nba-avec-un-victor-wembanyama-ultra-decisif-les-spurs-prennent-leur-revanche-sur-les-knicks-20261226",
+          "ajout": "11:00"
+        }
       ]
     },
     {
@@ -157,10 +237,26 @@ window.SCOOP_DAYS['2026-12-26'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html", titre: 'En Equateur, au moins dix-sept morts après des inondations et des glissements de terrain liés à El Niño', extrait: 'Les précipitations, commencées jeudi, ont provoqué des glissements de terrain qui ont détruit des maisons et enseveli leurs habitants dans la zone côtière d’Esmeraldas, dans le nord-ouest du pays.' },
+          "url": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
+          "titre": "En Equateur, au moins dix-sept morts après des inondations et des glissements de terrain liés à El Niño",
+          "extrait": "Les précipitations, commencées jeudi, ont provoqué des glissements de terrain qui ont détruit des maisons et enseveli leurs habitants dans la zone côtière d’Esmeraldas, dans le nord-ouest du pays."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-en-%C3%A9quateur-des-glissements-de-terrain-caus%C3%A9s-par-des-pluies-diluviennes-font-plusieurs-morts", titre: 'En Équateur, des glissements de terrain causés par des pluies diluviennes font plusieurs morts', extrait: 'La nuit de Noël a été tragique dans la province côtière d’Esmeraldas, au nord de l’Équateur, touchée par des inondations en raison de pluies diluviennes. Le gouvernement a annoncé ce vendredi 25 décembre la mort de 17 personnes dans des gli...' }
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-en-%C3%A9quateur-des-glissements-de-terrain-caus%C3%A9s-par-des-pluies-diluviennes-font-plusieurs-morts",
+          "titre": "En Équateur, des glissements de terrain causés par des pluies diluviennes font plusieurs morts",
+          "extrait": "La nuit de Noël a été tragique dans la province côtière d’Esmeraldas, au nord de l’Équateur, touchée par des inondations en raison de pluies diluviennes. Le gouvernement a annoncé ce vendredi 25 décembre la mort de 17 personnes dans des gli..."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-17-morts-en-equateur-dans-des-glissements-de-terrain-lies-au-phenomene-el-nino_8344994.html#xtor=RSS-3-[lestitres]",
+          "ajout": "11:00"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261226-des-glissements-de-terrain-caus%C3%A9s-par-el-nino-font-17-morts-en-equateur",
+          "ajout": "11:00"
+        }
       ]
     },
     {
@@ -172,10 +268,16 @@ window.SCOOP_DAYS['2026-12-26'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/25/au-soudan-l-armee-accuse-les-paramilitaires-d-avoir-lance-leur-attaque-de-l-ethiopie-les-affrontements-ont-fait-trois-morts_6825284_3210.html", titre: 'Au Soudan, l’armée accuse les paramilitaires d’avoir lancé une attaque de l’Ethiopie voisine, les affrontements ont fait trois morts', extrait: 'Ces combats surviennent au lendemain d’une déclaration du premier ministre éthiopien, Abiy Ahmed, affirmant que son gouvernement avait ordonné aux combattants des FSR de « se tenir à l’écart » de la frontière entre le Soudan et son pays.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/25/au-soudan-l-armee-accuse-les-paramilitaires-d-avoir-lance-leur-attaque-de-l-ethiopie-les-affrontements-ont-fait-trois-morts_6825284_3210.html",
+          "titre": "Au Soudan, l’armée accuse les paramilitaires d’avoir lancé une attaque de l’Ethiopie voisine, les affrontements ont fait trois morts",
+          "extrait": "Ces combats surviennent au lendemain d’une déclaration du premier ministre éthiopien, Abiy Ahmed, affirmant que son gouvernement avait ordonné aux combattants des FSR de « se tenir à l’écart » de la frontière entre le Soudan et son pays."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba", titre: 'Trois morts dans des affrontements à la frontière entre le Soudan et Addis Abeba', extrait: 'L\'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ? La tension monte entre Khartoum et Addis Abeba, à tel point que des affrontements ont éclaté à la frontière. D’après une source médicale, trois personnes ont été tuées. Les Forces ar...' }
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba",
+          "titre": "Trois morts dans des affrontements à la frontière entre le Soudan et Addis Abeba",
+          "extrait": "L'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ? La tension monte entre Khartoum et Addis Abeba, à tel point que des affrontements ont éclaté à la frontière. D’après une source médicale, trois personnes ont été tuées. Les Forces ar..."
+        }
       ]
     },
     {
@@ -191,7 +293,10 @@ window.SCOOP_DAYS['2026-12-26'] = {
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss", titre: 'Eisenkot to restore regular briefings for opposition head Netanyahu', extrait: 'The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests.' }
+          "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
+          "titre": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+          "extrait": "The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests."
+        }
       ]
     },
     {
@@ -203,10 +308,64 @@ window.SCOOP_DAYS['2026-12-26'] = {
       "sources": [
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html", titre: 'King Charles Warns of A.I. Dangers in Christmas Address', extrait: 'The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”' },
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+          "titre": "King Charles Warns of A.I. Dangers in Christmas Address",
+          "extrait": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”"
+        },
         {
           "name": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message", titre: 'King Charles III says technology must not \'eclipse\' humanity in annual Christmas message', extrait: 'Britain\'s King Charles III, who is also head of the Church of England, warned of the possible negative effects of new technology on humanity\'s "light" and the virtues of "selfless humanity, the desire ... to help others in need" in his annu...' }
+          "url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
+          "titre": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
+          "extrait": "Britain's King Charles III, who is also head of the Church of England, warned of the possible negative effects of new technology on humanity's \"light\" and the virtues of \"selfless humanity, the desire ... to help others in need\" in his annu..."
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Tchad : 56 militaires tués dans une attaque de Boko Haram",
+      "sujet": "L'attaque de Boko Haram contre l'armée tchadienne",
+      "text": "Au moins **56 militaires** tchadiens ont été tués et **145** blessés lors d'une attaque de **Boko Haram** menée jeudi **24 décembre** contre une patrouille dans la région du **lac Tchad**, près de la frontière avec le Niger, selon l'armée. Celle-ci affirme avoir tué plus de **200 combattants** du groupe djihadiste, dont quatre hauts responsables. Le président français **Emmanuel Macron** a exprimé sa « solidarité » avec le Tchad, frappé par le « terrorisme ». L'attaque survient dans un contexte de recrudescence des violences djihadistes en Afrique de l'Ouest.",
+      "why": "Les bilans de combat sont ici fournis par l'armée tchadienne elle-même : ils ne sont pas vérifiés de façon indépendante. Les journalistes écrivent donc « selon l'armée » ou « affirme avoir tué » pour signaler l'origine du chiffre.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html", titre: 'Tchad : 56 militaires tués lors d’une attaque de Boko Haram, Emmanuel Macron dénonce un nouvel acte de « terrorisme »', extrait: 'Près de 150 soldats ont également été blessés, a annoncé l’armée, qui a aussi affirmé que plus de 200 combattants du groupe djihadiste avaient été tués, dont quatre hauts responsables.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/afrique/20261226-tchad-56-militaires-morts-et-145-bless%C3%A9s-lors-d-une-attaque-de-boko-haram", titre: 'Tchad : au moins 56 militaires morts et 145 blessés lors d\'une attaque de Boko Haram', extrait: 'Au moins 56 soldats de l\'armée tchadienne ont été tués et 145 blessés lors d\'une attaque de Boko Haram perpétrée le 24 décembre dans la région du lac Tchad, dans un contexte de recrudescence des attaques jihadistes dans la région.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/afrique/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-20261226_UEKKJCZ6PFHVJIHEYHUBS3VYUY/", titre: 'Au Tchad, 56 militaires tués dans des combats avec Boko Haram', extrait: 'L’armée affirme avoir tué plus de 200 jihadistes dans des combats jeudi 24 décembre dans la région du lac Tchad. Emmanuel Macron a exprimé sur X sa «solidarité» avec le pays frappé par le «terrorisme».' },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military", titre: 'Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence', extrait: 'Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said lat...' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss", titre: 'Boko Haram kills 56 Chad soldiers near Niger border, army says', extrait: 'The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Brésil : au moins 14 morts dans l'incendie d'une maison de retraite",
+      "sujet": "L'incendie d'une maison de retraite dans le sud du Brésil",
+      "text": "Au moins **14 personnes** sont mortes et **huit** autres ont été blessées vendredi **25 décembre** dans l'incendie d'une maison de retraite à **Porto Belo**, dans l'État de **Santa Catarina**, au sud du Brésil. Les flammes, éteintes depuis, ont gagné le premier étage du bâtiment. La commune a décrété **sept jours de deuil**, et les circonstances de l'incendie font l'objet d'une enquête des autorités locales.",
+      "why": "Le bilan d'une catastrophe évolue souvent dans les heures qui suivent : les rédactions écrivent « au moins » tant que les secours n'ont pas terminé leur décompte. La cause du sinistre reste ici à établir par l'enquête.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/26/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_6825478_3210.html", titre: 'Au Brésil, au moins 14 morts dans l’incendie d’une maison de retraite', extrait: 'Les flammes, éteintes depuis, ont gagné le premier étage du bâtiment, vendredi. La municipalité de Porto Belo n’a pas précisé si les victimes étaient toutes des pensionnaires de l’établissement.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/bresil/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_8345045.html#xtor=RSS-3-[lestitres]", titre: 'Au Brésil, au moins 14 morts dans l\'incendie d\'une maison de retraite', extrait: 'La commune de Porto Belo où se trouvait la maison de retraite, localité portuaire située dans le sud du Brésil, a immédiatement déclaré sept jours de deuil après ce qui a été qualifié de tragédie.' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss", titre: 'At least 14 elderly killed in retirement home fire in southern Brazil', extrait: 'A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.' },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil", titre: 'At least 14 die in retirement home fire in Brazil', extrait: 'Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa...' },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss", titre: 'At least 14 people killed in retirement home fire in southern Brazil', extrait: 'At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.' }
       ]
     }
   ],
@@ -215,7 +374,9 @@ window.SCOOP_DAYS['2026-12-26'] = {
     "Finlande : nouvelle violation présumée de l'espace aérien, **deux jours** après l'engin abattu le **23 décembre** ; la ministre **Elina Valtonen** a convoqué l'ambassadeur de Russie.",
     "Pakistan : licences d'**Al Jazeera** invalidées ; la chaîne avait **soixante-douze heures** pour s'excuser (lettre du **9 décembre**).",
     "**BHV Marais** : fermeture définitive le **27 décembre** au soir, après un redressement judiciaire ouvert début novembre.",
-    "NBA : **Spurs 93, Knicks 91** le jour de Noël, remake des Finales de juin."
+    "NBA : **Spurs 93, Knicks 91** le jour de Noël, remake des Finales de juin.",
+    "Tchad : **56 militaires** tués et **145 blessés** dans une attaque de Boko Haram le **24 décembre**, selon l'armée.",
+    "Brésil : au moins **14 morts** dans l'incendie d'une maison de retraite à **Porto Belo** (Santa Catarina)."
   ],
   "lessons": [
     {
@@ -765,7 +926,131 @@ window.SCOOP_DAYS['2026-12-26'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Combien de militaires tchadiens ont été tués dans l'attaque de Boko Haram ?",
+          "c": [
+            "56",
+            "14",
+            "145",
+            "200"
+          ],
+          "a": 0,
+          "x": "Selon l'armée, 56 militaires ont été tués et 145 blessés.",
+          "qv": [
+            "Quel est le nombre de soldats tchadiens tués selon l'armée ?",
+            "Quel bilan humain l'armée du Tchad donne-t-elle pour ses propres pertes ?",
+            "Combien de militaires tchadiens sont morts jeudi 24 décembre ?",
+            "Quel est le bilan des morts dans les rangs de l'armée tchadienne ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Dans quelle région l'attaque de Boko Haram a-t-elle eu lieu ?",
+          "c": [
+            "Dans la région du lac Tchad, près de la frontière avec le Niger",
+            "Dans la capitale N'Djamena",
+            "Dans le désert du Tibesti",
+            "À la frontière avec le Soudan"
+          ],
+          "a": 0,
+          "x": "La patrouille a été attaquée dans la région du lac Tchad, près du Niger.",
+          "qv": [
+            "Où la patrouille tchadienne a-t-elle été attaquée ?",
+            "Quelle région est visée par l'attaque du 24 décembre ?",
+            "Près de quelle frontière l'attaque a-t-elle eu lieu ?",
+            "Quelle zone du Tchad connaît une recrudescence d'attaques djihadistes ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Le bilan de plus de 200 djihadistes tués vient de l'armée tchadienne.",
+          "a": true,
+          "x": "C'est l'armée qui l'affirme : les médias écrivent « selon l'armée ».",
+          "vv": [
+            {
+              "q": "Le chiffre de 200 combattants tués a été confirmé de façon indépendante.",
+              "a": false,
+              "x": "Il est avancé par l'armée tchadienne, sans vérification indépendante."
+            },
+            {
+              "q": "L'armée tchadienne affirme avoir tué plus de 200 combattants de Boko Haram.",
+              "a": true,
+              "x": "C'est ce que rapportent toutes les rédactions."
+            },
+            {
+              "q": "Emmanuel Macron a exprimé sa solidarité avec le Tchad.",
+              "a": true,
+              "x": "Il a dénoncé le « terrorisme » dans un message sur X."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Combien de personnes sont mortes dans l'incendie de la maison de retraite au Brésil, au moins ?",
+          "c": [
+            "14",
+            "8",
+            "22",
+            "56"
+          ],
+          "a": 0,
+          "x": "Au moins 14 personnes sont mortes et huit ont été blessées.",
+          "qv": [
+            "Quel est le bilan minimal de l'incendie de Porto Belo ?",
+            "Combien de morts compte-t-on au moins dans le sud du Brésil ?",
+            "Quel nombre de victimes est annoncé après l'incendie du 25 décembre ?",
+            "Quel bilan les autorités locales donnent-elles pour l'incendie de la maison de retraite ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle mesure la commune de Porto Belo a-t-elle prise après l'incendie ?",
+          "c": [
+            "Sept jours de deuil",
+            "Un jour de deuil",
+            "La fermeture de toutes les maisons de retraite",
+            "Un couvre-feu"
+          ],
+          "a": 0,
+          "x": "La commune a immédiatement déclaré sept jours de deuil.",
+          "qv": [
+            "Combien de jours de deuil ont été décrétés ?",
+            "Comment la municipalité a-t-elle réagi à la tragédie ?",
+            "Quelle décision de deuil la commune brésilienne a-t-elle annoncée ?",
+            "Que la commune a-t-elle déclaré après l'incendie ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nAu moins 56 militaires tchadiens ont été tués et 145 blessés jeudi 24 décembre dans une attaque de Boko Haram contre une patrouille, dans la région du lac Tchad, près du Niger, selon l'armée. Celle-ci affirme avoir tué plus de 200 combattants.\n\nRédigez un **chapô** de 250 signes maximum.",
+          "max": 250,
+          "model": "Au moins 56 soldats tchadiens ont été tués et 145 blessés dans une attaque de Boko Haram près du lac Tchad, selon l'armée, qui affirme avoir tué plus de 200 djihadistes.",
+          "crit": [
+            "Donne le bilan humain (56 tués, 145 blessés)",
+            "Nomme Boko Haram et le lieu (lac Tchad)",
+            "Attribue le bilan à l'armée",
+            "Reste sous 250 signes"
+          ]
+        }
+      ]
     }
   ],
-  "shorts": []
+  "shorts": [],
+  "updates": [
+    {
+      "at": "11:00",
+      "stories": [
+        9,
+        10
+      ]
+    }
+  ]
 };
