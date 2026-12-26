@@ -1,13 +1,157 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-26T11:26:01.320Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-26T17:19:07.474Z' }, /*DATA*/{
  "date": "2026-12-26",
  "videos": [
   {
-   "id": "JTbC4GIvLZg",
+   "id": "pUIhG1ZcG_Y",
    "source": "euronews",
-   "title": "Léon XIV prie pour Gaza, l'Ukraine et le Soudan lors de sa bénédiction de Noël",
-   "published": "2026-12-25T17:09:03+00:00",
+   "title": "La Russie frappe Kyiv avec des missiles balistiques à l'expiration de la trêve de Noël",
+   "published": "2026-12-26T13:52:14+00:00",
    "story": 0,
+   "curated": false
+  },
+  {
+   "id": "lD-MPgpwgH4",
+   "source": "TF1 INFO",
+   "title": "Le phénomène climatique El Niño frappe encore l'Amérique du Sud",
+   "published": "2026-12-26T15:20:07+00:00",
+   "story": 5,
+   "curated": false
+  },
+  {
+   "id": "qdrN2H6kvQY",
+   "source": "franceinfo",
+   "title": "Charles III rompt avec la tradition pour Noël",
+   "published": "2026-12-26T13:55:53+00:00",
+   "story": 8,
+   "curated": false
+  },
+  {
+   "id": "B204gn-2PIk",
+   "source": "franceinfo",
+   "title": "Bébés défenestrés : le suspect mis en examen",
+   "published": "2026-12-26T14:24:30+00:00",
+   "story": 15,
+   "curated": false
+  },
+  {
+   "id": "bxVAqPyWeIo",
+   "source": "franceinfo",
+   "title": "Teddy Riner s'interpose dans une bagarre à Saint-Ouen",
+   "published": "2026-12-26T17:13:36+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "RQrdDWoGAvE",
+   "source": "TF1 INFO",
+   "title": "Une adolescente de 15 ans recherchée par 250 bénévoles en Meurthe-et-Moselle",
+   "published": "2026-12-26T16:25:18+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Z5RqFLEKwNc",
+   "source": "Le Parisien",
+   "title": "Un homme violent arrêté grâce au signal d'appel au secours",
+   "published": "2026-12-26T16:10:51+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "8DkMhGsNPrM",
+   "source": "Brut",
+   "title": "Ce prof a rencontré les chefs des plus puissantes organisations criminelles du monde",
+   "published": "2026-12-26T16:00:57+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "FjAueA4bJts",
+   "source": "franceinfo",
+   "title": "Kim Jong-un inaugure une nouvelle station de ski",
+   "published": "2026-12-26T16:00:50+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "rhkbBpfDAGc",
+   "source": "TV5MONDE Info",
+   "title": "Sarah Lélé : son rêve, une tournée en Afrique",
+   "published": "2026-12-26T16:00:04+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "FGUpCoWKdVY",
+   "source": "franceinfo",
+   "title": "Les carpes qui défient le vieillissement",
+   "published": "2026-12-26T15:01:39+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "toTEJ9H7d5A",
+   "source": "Brut",
+   "title": "Que pense Brad Bird du streaming ?",
+   "published": "2026-12-26T15:00:39+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "mspvZdXr6pI",
+   "source": "TF1 INFO",
+   "title": "Eure : un enfant et sa mère grièvement blessés, percutés par deux trains",
+   "published": "2026-12-26T14:32:56+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "axbFsVgJrFc",
+   "source": "Mediapart",
+   "title": "Barbe Bleue est parmi nous, par Jennifer Tamas",
+   "published": "2026-12-26T13:46:45+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "J2lYDSLdP1c",
+   "source": "Le Monde",
+   "title": "Cuba : un navire militaire américain a été aperçu au large de l’île",
+   "published": "2026-12-26T13:32:07+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "2nJHTZfEkdM",
+   "source": "franceinfo",
+   "title": "Une adolescente de 15 ans portée disparue depuis jeudi",
+   "published": "2026-12-26T13:26:48+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "svjbRomKQSM",
+   "source": "Le Parisien",
+   "title": "Maes de nouveau arrêté au Maroc, accusé d'avoir commandité deux assassinats",
+   "published": "2026-12-26T12:46:13+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "JgogvdSiKFo",
+   "source": "TV5MONDE Info",
+   "title": "Australie : une Française élève des escargots",
+   "published": "2026-12-26T12:00:07+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "bITH0ii7Xoc",
+   "source": "France Inter",
+   "title": "[Rediffusion] Courir après le bonheur, c'est se rendre malheureux",
+   "published": "2026-12-26T11:30:28+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -15,14 +159,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-26T11:26:01.320Z' }, /*DAT
    "source": "TF1 INFO",
    "title": "Sydney : des promeneurs secoués par de fortes vagues le jour de Noël !",
    "published": "2026-12-26T11:05:15+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "lsToOVnncEY",
-   "source": "franceinfo",
-   "title": "Meurthe-et-Moselle : une battue organisée pour retrouver une adolescente de 15 ans",
-   "published": "2026-12-26T11:00:41+00:00",
    "story": null,
    "curated": false
   },
@@ -51,14 +187,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-26T11:26:01.320Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "QasQiu1dsu4",
-   "source": "franceinfo",
-   "title": "Eure : un enfant et sa mère grièvement blessés après avoir été percutés par deux trains",
-   "published": "2026-12-26T10:36:53+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
    "id": "y7M0VVL_cro",
    "source": "franceinfo",
    "title": "Pantin : l’homme suspecté d’avoir défenestré deux bébés nie les faits",
@@ -69,7 +197,7 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-26T11:26:01.320Z' }, /*DAT
   {
    "id": "Z-ic1klHuxM",
    "source": "euronews",
-   "title": "L'aéroport de Philadelphie ouvre un comptoir de « bagages émotionnels » pour les fêtes",
+   "title": "L'aéroport de Philadelphie ouvre un comptoir de \"bagages émotionnels\" pour les fêtes",
    "published": "2026-12-26T09:56:51+00:00",
    "story": null,
    "curated": false
@@ -191,134 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-26T11:26:01.320Z' }, /*DAT
    "source": "TV5MONDE Info",
    "title": "RD Congo: Kinshasa meurtrie par des inondations",
    "published": "2026-12-25T19:37:30+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "95DGJHPMy1c",
-   "source": "TF1 INFO",
-   "title": "⛷️ Avalanche en Savoie : l'incroyable sauvetage de Noël",
-   "published": "2026-12-25T19:23:55+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "33AoXGDsR_Y",
-   "source": "AFP",
-   "title": "Des habitants mobilisés contre un centre de données",
-   "published": "2026-12-25T19:01:40+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "JmDDNrp0LPM",
-   "source": "TF1 INFO",
-   "title": "Présidentielle : un candidat gagne-t-il 1M d'euros après avoir récolté 500 parrainages ?",
-   "published": "2026-12-25T18:30:03+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "-5YRtcjBGHM",
-   "source": "France 24",
-   "title": "Madagascar : une task force mise en place pour fêter Noël en sécurité",
-   "published": "2026-12-25T18:12:59+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "aAHT6a1q3Rw",
-   "source": "euronews",
-   "title": "Hongrie : les retraités précarisés de plus en plus nombreux à l'aide alimentaire de Noël",
-   "published": "2026-12-25T18:11:08+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Wq28aJ8jTVk",
-   "source": "Brut",
-   "title": "Les doudounes - Nous les Français livre",
-   "published": "2026-12-25T17:30:45+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "UHXh6CnOnzE",
-   "source": "franceinfo",
-   "title": "Avoir 30 ans il y a 30 ans et aujourd'hui",
-   "published": "2026-12-25T17:01:36+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "2KEydBNwOOQ",
-   "source": "TF1 INFO",
-   "title": "🥶 Un bain de Noël berlinois à 3,5°C !",
-   "published": "2026-12-25T17:00:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "psBQ_mY0JkE",
-   "source": "France Inter",
-   "title": "Du hamster au \"gauchiasse\" : les messages reçus par Benjamin Duhamel",
-   "published": "2026-12-25T17:00:33+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "YlHJbwzZeLg",
-   "source": "France Inter",
-   "title": "Clint Eastwood : \"un physique à part\"",
-   "published": "2026-12-25T16:45:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "fEalOzBzC5s",
-   "source": "franceinfo",
-   "title": "Coups de feu à Villejuif",
-   "published": "2026-12-25T16:30:09+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "x5XMHyskaoE",
-   "source": "TF1 INFO",
-   "title": "Naissance d'un bébé requin-pyjama : c'est une première en France !",
-   "published": "2026-12-25T16:30:05+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "PHWqGq2jM3E",
-   "source": "TF1 INFO",
-   "title": "😲 Bientôt un brie 100% américain ? Les menaces de Donald Trump",
-   "published": "2026-12-25T16:00:10+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "0e7xdLuFiYg",
-   "source": "TF1 INFO",
-   "title": "Suspicion de cyberattaque du système de télépaiement des contraventions, l'accès au site suspendu",
-   "published": "2026-12-25T15:40:57+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "709f7DUFlZ0",
-   "source": "franceinfo",
-   "title": "Grandes marées : deux personnes meu*ent noyées",
-   "published": "2026-12-25T15:15:13+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ySPqnP8Mjgg",
-   "source": "Brut",
-   "title": "François Damiens raconte ce qu'il adore faire avec Benoît Poelvoorde.",
-   "published": "2026-12-25T15:02:36+00:00",
    "story": null,
    "curated": false
   }
