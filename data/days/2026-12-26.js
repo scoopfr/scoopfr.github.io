@@ -570,16 +570,28 @@ window.SCOOP_DAYS['2026-12-26'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/cuba-un-navire-militaire-americain-a-ete-apercu-au-large-de-l-ile_6825500_6717263.html", titre: 'Cuba : un navire militaire américain a été aperçu au large de l’île', extrait: 'Le jeudi 24 décembre, un navire de guerre américain a été aperçu au large de Cuba. Cette présence militaire intervient alors que la tension monte entre Washington et La Havane depuis quelques jours.' },
+          "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/26/cuba-un-navire-militaire-americain-a-ete-apercu-au-large-de-l-ile_6825500_6717263.html",
+          "titre": "Cuba : un navire militaire américain a été aperçu au large de l’île",
+          "extrait": "Le jeudi 24 décembre, un navire de guerre américain a été aperçu au large de Cuba. Cette présence militaire intervient alors que la tension monte entre Washington et La Havane depuis quelques jours."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba", titre: 'Menace d\'intervention militaire à Cuba : un navire de guerre américain repéré au large de l\'île', extrait: 'Les passagers d\'un bateau de croisière naviguant dans les Caraïbes ont repéré vendredi un navire de guerre américain au large de Cuba, à 12 km d\'une plage située à dix heures de route de La Havane. Les exercices militaires américains se mul...' },
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba",
+          "titre": "Menace d'intervention militaire à Cuba : un navire de guerre américain repéré au large de l'île",
+          "extrait": "Les passagers d'un bateau de croisière naviguant dans les Caraïbes ont repéré vendredi un navire de guerre américain au large de Cuba, à 12 km d'une plage située à dix heures de route de La Havane. Les exercices militaires américains se mul..."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/26/au-large-de-cuba-un-navire-de-guerre-americain-surprend-des-croisieristes", titre: 'Au large de Cuba, un navire de guerre américain surprend des croisiéristes', extrait: 'La pression de Washington sur Cuba s\'accentue. Un navire de guerre américain, l\'USS Hershel "Woody" Williams, a été aperçu au large de l\'île, à quelques kilomètres des côtes, par des passagers d\'un paquebot de croisière.' },
+          "url": "https://fr.euronews.com/2026/12/26/au-large-de-cuba-un-navire-de-guerre-americain-surprend-des-croisieristes",
+          "titre": "Au large de Cuba, un navire de guerre américain surprend des croisiéristes",
+          "extrait": "La pression de Washington sur Cuba s'accentue. Un navire de guerre américain, l'USS Hershel \"Woody\" Williams, a été aperçu au large de l'île, à quelques kilomètres des côtes, par des passagers d'un paquebot de croisière."
+        },
         {
           "name": "L'Humanité",
-          "url": "https://www.humanite.fr/monde/blocus-de-cuba/un-navire-de-guerre-americain-a-12-km-de-cuba-le-silence-genant-de-la-france", titre: 'Un navire de guerre américain à 12 km de Cuba : le silence gênant de la France', extrait: 'Un navire de guerre états-unien a été filmé à 12 kilomètres des côtes cubaines, jeudi 24 décembre. Alors que Donald Trump se donne quelques semaines pour décider d’une éventuelle intervention militaire, les communistes français exhortent Em...' }
+          "url": "https://www.humanite.fr/monde/blocus-de-cuba/un-navire-de-guerre-americain-a-12-km-de-cuba-le-silence-genant-de-la-france",
+          "titre": "Un navire de guerre américain à 12 km de Cuba : le silence gênant de la France",
+          "extrait": "Un navire de guerre états-unien a été filmé à 12 kilomètres des côtes cubaines, jeudi 24 décembre. Alors que Donald Trump se donne quelques semaines pour décider d’une éventuelle intervention militaire, les communistes français exhortent Em..."
+        }
       ]
     },
     {
@@ -590,16 +602,28 @@ window.SCOOP_DAYS['2026-12-26'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]", titre: 'Enquête ouverte, battue organisée, téléphone et trottinette retrouvés... Ce que l\'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle', extrait: 'L\'adolescente a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi. Ses parents ont signalé son absence jeudi matin et une enquête pour disparition inquiétante a été ouverte.' },
+          "url": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]",
+          "titre": "Enquête ouverte, battue organisée, téléphone et trottinette retrouvés... Ce que l'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle",
+          "extrait": "L'adolescente a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi. Ses parents ont signalé son absence jeudi matin et une enquête pour disparition inquiétante a été ouverte."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/faits-divers/meurthe-et-moselle-une-enquete-ouverte-apres-la-disparition-inquietante-de-joy-valentin-15-ans-20261226", titre: 'Disparition de Joy en Meurthe-et-Moselle : le portable de l’adolescente retrouvé «immergé» près de sa trottinette', extrait: 'La jeune fille a disparu dans la nuit du 23 au 24 décembre. Sa trottinette et sa cigarette électronique ont été retrouvées. À proximité, les gendarmes ont découvert son téléphone «immergé».' },
+          "url": "https://www.lefigaro.fr/faits-divers/meurthe-et-moselle-une-enquete-ouverte-apres-la-disparition-inquietante-de-joy-valentin-15-ans-20261226",
+          "titre": "Disparition de Joy en Meurthe-et-Moselle : le portable de l’adolescente retrouvé «immergé» près de sa trottinette",
+          "extrait": "La jeune fille a disparu dans la nuit du 23 au 24 décembre. Sa trottinette et sa cigarette électronique ont été retrouvées. À proximité, les gendarmes ont découvert son téléphone «immergé»."
+        },
         {
           "name": "L'Humanité",
-          "url": "https://www.humanite.fr/societe/adolescents/en-meurthe-et-moselle-linquietude-apres-la-disparition-dune-adolescente", titre: 'En Meurthe-et-Moselle, l’inquiétude après la disparition d’une adolescente', extrait: 'Joy Valentin, une jeune fille de 15 ans, a disparu de son domicile, dans le village de Bauzemont, depuis la nuit du 23 décembre. D\'intenses recherches sont mises en place pour la retrouver.' },
+          "url": "https://www.humanite.fr/societe/adolescents/en-meurthe-et-moselle-linquietude-apres-la-disparition-dune-adolescente",
+          "titre": "En Meurthe-et-Moselle, l’inquiétude après la disparition d’une adolescente",
+          "extrait": "Joy Valentin, une jeune fille de 15 ans, a disparu de son domicile, dans le village de Bauzemont, depuis la nuit du 23 décembre. D'intenses recherches sont mises en place pour la retrouver."
+        },
         {
           "name": "BFMTV",
-          "url": "https://www.bfmtv.com/police-justice/trottinette-retrouvee-recherches-autour-du-canal-ce-que-l-on-sait-de-la-disparition-inquietante-de-joy-valentin-15-ans-en-meurthe-et-moselle_AV-202612260079.html", titre: 'Trottinette retrouvée, recherches autour du canal... Ce que l\'on sait de la disparition inquiétante de Joy Valentin, 15 ans, en Meurthe-et-Moselle', extrait: 'Joy Valentin, 15 ans est portée disparue depuis le jeudi 24 décembre. Une enquête a été ouverte par le parquet de Nancy. D\'importants moyens ont été engagés par la gendarmerie pour la retrouver.' }
+          "url": "https://www.bfmtv.com/police-justice/trottinette-retrouvee-recherches-autour-du-canal-ce-que-l-on-sait-de-la-disparition-inquietante-de-joy-valentin-15-ans-en-meurthe-et-moselle_AV-202612260079.html",
+          "titre": "Trottinette retrouvée, recherches autour du canal... Ce que l'on sait de la disparition inquiétante de Joy Valentin, 15 ans, en Meurthe-et-Moselle",
+          "extrait": "Joy Valentin, 15 ans est portée disparue depuis le jeudi 24 décembre. Une enquête a été ouverte par le parquet de Nancy. D'importants moyens ont été engagés par la gendarmerie pour la retrouver."
+        }
       ]
     },
     {
@@ -610,16 +634,51 @@ window.SCOOP_DAYS['2026-12-26'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-perou-equateur-paraguay-bolivie-l-amerique-latine-frappee-par-des-intemperies-meurtrieres-aggravees-par-le-phenomene-el-nino_8345024.html#xtor=RSS-3-[lestitres]", titre: 'Pérou, Equateur, Paraguay, Bolivie... L\'Amérique latine frappée par des intempéries meurtrières aggravées par le phénomène El Niño', extrait: 'Des pluies diluviennes, des inondations et des glissements de terrain ont fait plus d\'une centaine de morts dans plusieurs pays du continent sud-américain.' },
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-perou-equateur-paraguay-bolivie-l-amerique-latine-frappee-par-des-intemperies-meurtrieres-aggravees-par-le-phenomene-el-nino_8345024.html#xtor=RSS-3-[lestitres]",
+          "titre": "Pérou, Equateur, Paraguay, Bolivie... L'Amérique latine frappée par des intempéries meurtrières aggravées par le phénomène El Niño",
+          "extrait": "Des pluies diluviennes, des inondations et des glissements de terrain ont fait plus d'une centaine de morts dans plusieurs pays du continent sud-américain."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/environnement/20261226-le-ph%C3%A9nom%C3%A8ne-climatique-el-ni%C3%B1o-accable-de-nombreux-pays-d-am%C3%A9rique-latine", titre: 'Le phénomène climatique El Niño accable de nombreux pays d\'Amérique latine', extrait: 'Ce phénomène naturel, qui survient de manière particulièrement forte aux alentours de Noël, accable une partie du continent depuis plusieurs semaines. Cette année, il est extrêmement intense et atteint des records selon les météorologues. S...' },
+          "url": "https://www.rfi.fr/fr/environnement/20261226-le-ph%C3%A9nom%C3%A8ne-climatique-el-ni%C3%B1o-accable-de-nombreux-pays-d-am%C3%A9rique-latine",
+          "titre": "Le phénomène climatique El Niño accable de nombreux pays d'Amérique latine",
+          "extrait": "Ce phénomène naturel, qui survient de manière particulièrement forte aux alentours de Noël, accable une partie du continent depuis plusieurs semaines. Cette année, il est extrêmement intense et atteint des records selon les météorologues. S..."
+        },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/environnement/climat/les-intemperies-liees-au-phenomene-meteorologique-el-nino-submergent-lamerique-du-sud-6642fd5a-013c-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Les intempéries liées au phénomène météorologique El Niño submergent l’Amérique du Sud', extrait: 'Chaleurs accablantes, pluies diluviennes, glissements de terrains… Le dérèglement climatique lié à El Niño, phénomène cyclique particulièrement intense cette année, provoque des intempéries meurtrières en Amérique du Sud.' },
+          "url": "https://www.ouest-france.fr/environnement/climat/les-intemperies-liees-au-phenomene-meteorologique-el-nino-submergent-lamerique-du-sud-6642fd5a-013c-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Les intempéries liées au phénomène météorologique El Niño submergent l’Amérique du Sud",
+          "extrait": "Chaleurs accablantes, pluies diluviennes, glissements de terrains… Le dérèglement climatique lié à El Niño, phénomène cyclique particulièrement intense cette année, provoque des intempéries meurtrières en Amérique du Sud."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/ameriques/chaleur-extreme-et-intemperies-meurtrieres-le-phenomene-el-nino-frappe-durement-l-amerique-du-sud"
+        }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Israël : Liberman saisit la procureure générale contre Netanyahou",
+      "text": "France 24 : « Le nouveau ministre israélien de la Défense Avigdor Liberman accuse l’ancien Premier ministre d’avoir tenté de réengager Israël dans la guerre contre l’Iran, à quelques heures de son départ. » RFI : « Le nouveau ministre israélien de la Défense Avigdor Liberman a annoncé avoir saisi la procureure générale, lui demandant d’ouvrir une enquête pénale contre Benyamin Netanyahu. » Information également rapportée par franceinfo.",
+      "why": "",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-liberman-accuse-netanyahu-d-avoir-envisag%C3%A9-de-frapper-%C3%A0-nouveau-l-iran",
+          "titre": "Israël : la justice saisie par Liberman contre Benyamin Netanyahu",
+          "extrait": "Le nouveau ministre israélien de la Défense Avigdor Liberman accuse l’ancien Premier ministre d’avoir tenté de réengager Israël dans la guerre contre l’Iran, à quelques heures de son départ."
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-isra%C3%ABl-la-justice-saisie-contre-benyamin-netanyahu-et-ses-ordres-de-relancer-la-guerre-contre-l-iran",
+          "titre": "Israël: la justice saisie contre Benyamin Netanyahu et ses ordres de relancer la guerre contre l'Iran",
+          "extrait": "Le nouveau ministre israélien de la Défense Avigdor Liberman a annoncé avoir saisi la procureure générale, lui demandant d’ouvrir une enquête pénale contre Benyamin Netanyahu."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/israel/benyamin-netanyahou-appelle-a-une-nouvelle-manifestation-contre-le-nouveau-gouvernement-israelien_8345264.html#xtor=RSS-3-[lestitres]",
+          "titre": "En Israël, Benyamin Nétanyahou appelle à une nouvelle manifestation contre le gouvernement de Gadi Eisenkot",
+          "extrait": "L'ancien Premier ministre donne rendez-vous à ses partisans pour protester contre le soutien de députés arabes israéliens à la coalition conduite par Gadi Eisenkot."
         }
       ]
     }
@@ -1616,6 +1675,70 @@ window.SCOOP_DAYS['2026-12-26'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "vf",
+          "q": "France 24 a publié ce titre : « Israël : la justice saisie par Liberman contre Benyamin Netanyahu »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Israël : la justice saisie par Liberman contre Benyamin Netanyahu » ?",
+          "c": [
+            "France 24",
+            "Le Temps (Suisse)",
+            "Radio-Canada",
+            "BBC News"
+          ],
+          "a": 0,
+          "x": "Titre publié par France 24."
+        },
+        {
+          "t": "input",
+          "q": "Complète l'extrait publié par RFI : « Le nouveau ministre israélien de la Défense Avigdor Liberman a annoncé avoir saisi la procureure _____, lui demandant d’ouvrir une enquête pénale contre Benyamin Netanyahu. »",
+          "a": [
+            "générale"
+          ],
+          "x": "Extrait exact : « Le nouveau ministre israélien de la Défense Avigdor Liberman a annoncé avoir saisi la procureure générale, lui demandant d’ouvrir une enquête pénale contre Benyamin Netanyahu. »"
+        },
+        {
+          "t": "vf",
+          "q": "RFI a publié ce titre : « Israël: la justice saisie contre Benyamin Netanyahu et ses ordres de relancer la guerre contre l'Iran »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Israël: la justice saisie contre Benyamin Netanyahu et ses ordres de relancer la guerre contre l'Iran » ?",
+          "c": [
+            "RFI",
+            "Le Monde",
+            "Libération",
+            "The Guardian"
+          ],
+          "a": 0,
+          "x": "Titre publié par RFI."
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Israël : Liberman saisit la procureure générale contre Netanyahou\n\nFrance 24 : « Le nouveau ministre israélien de la Défense Avigdor Liberman accuse l’ancien Premier ministre d’avoir tenté de réengager Israël dans la guerre contre l’Iran, à quelques heures de son départ. » RFI : « Le nouveau ministre israélien de la Défense Avigdor Liberman a annoncé avoir saisi la procureure générale, lui demandant d’ouvrir une enquête pénale contre Benyamin Netanyahu. » Information également rapportée par franceinfo.",
+          "model": "**Chapô publié par RFI :** Le nouveau ministre israélien de la Défense Avigdor Liberman a annoncé avoir saisi la procureure générale, lui demandant d’ouvrir une enquête pénale contre Benyamin Netanyahu.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [],
@@ -1648,6 +1771,12 @@ window.SCOOP_DAYS['2026-12-26'] = {
         16,
         17,
         18
+      ]
+    },
+    {
+      "at": "21:00",
+      "stories": [
+        19
       ]
     }
   ]
