@@ -329,6 +329,60 @@ window.SCOOP_DAYS['2026-12-27'] = {
           "extrait": "Faute de repreneurs, le BHV ferme ses portes après 170 ans d’existence. Entre difficultés financières et tensions avec son propriétaire, le grand magasin parisien n’a pas trouvé d’issue"
         }
       ]
+    },
+    {
+      "tag": "Culture",
+      "title": "La maison du général de Gaulle à Colombey classée monument historique",
+      "sujet": "Le domaine familial est protégé, mais reste la propriété des petits-fils du général",
+      "text": "Le ministère de la Culture a obtenu le classement au titre des **monuments historiques** du domaine de la **Boisserie**, la maison de **Charles de Gaulle** à **Colombey-les-Deux-Églises** (Haute-Marne), a indiqué la ministre dimanche 27 décembre. Le classement concerne aussi le parc, la prairie et les murs. Après plusieurs années de discussions avec les héritiers, le domaine **reste la propriété des trois petits-fils** du général.",
+      "why": "Retiens ce que change un classement : il protège un bien patrimonial et encadre les travaux, sans en transférer la propriété à l'État.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/27/la-maison-du-general-de-gaulle-a-colombey-les-deux-eglises-classee-monument-historique_6825876_3246.html",
+          "titre": "La maison du général de Gaulle à Colombey-les-Deux-Eglises, classée monument historique",
+          "extrait": "Après plusieurs années de discussions avec les héritiers de Charles de Gaulle, le ministère de la culture a obtenu le classement du domaine de la Boisserie, qui restera la propriété des trois petits-fils du général."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/culture/patrimoine/l-ancienne-maison-du-general-de-gaulle-classee-monument-historique_8345969.html",
+          "titre": "L'ancienne maison du général de Gaulle classée monument historique",
+          "extrait": "Le classement concerne également le parc, la prairie et les murs du domaine situé à Colombey-les-Deux-Églises, a indiqué dimanche la ministre de la Culture."
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/culture/patrimoine/charles-de-gaulle-la-maison-du-general-a-colombey-classee-monument-historique-20261227",
+          "titre": "Charles de Gaulle : la maison du général à Colombey classée monument historique",
+          "extrait": "Le domaine de la Boisserie, en Haute-Marne, faisait jusqu’alors l’objet de tractations en vue de son rachat par l’État ou le département."
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Moldavie : trois drones détectés, une partie de l'espace aérien brièvement fermée",
+      "sujet": "Des fragments retrouvés ressembleraient à ceux d'un drone d'attaque russe",
+      "text": "Trois drones ont été détectés en **Moldavie** dimanche 27 décembre, selon franceinfo et l'AFP ; une partie de l'espace aérien, au nord du pays, a été fermée une quinzaine de minutes. Selon les autorités, certains fragments retrouvés **« ressemblent »** à ceux d'un drone **Geran**, un drone d'attaque russe dérivé du Shahed iranien. Plus de **120 incidents** impliquant des missiles ou des drones ont été enregistrés depuis le début de la guerre en Ukraine, dont 20 en novembre.",
+      "why": "Les débordements de la guerre en Ukraine touchent les pays voisins : retiens que la Moldavie, frontalière de l'Ukraine, subit régulièrement des incursions de drones.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme_8345939.html#xtor=RSS-3-[lestitres]",
+          "titre": "Trois drones détectés en Moldavie, une partie de l'espace aérien brièvement fermé",
+          "extrait": "Selon les autorités, certains fragments retrouvés dimanche \"ressemblent\" à ceux d'un drone de type Geran, un drone d'attaque russe dérivé du Shahed iranien."
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/3-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme-20261227",
+          "titre": "3 drones détectés en Moldavie, une partie de l'espace aérien brièvement fermé",
+          "extrait": "Plus de 120 incidents impliquant des missiles ou des drones ont été enregistrés depuis le début de la guerre en Ukraine, dont 20 pour le seul mois de novembre."
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/europe/moldavie/trois-drones-detectes-en-moldavie-une-partie-de-lespace-aerien-de-ce-pays-membre-de-lotan-brievement-ferme-8a4db4d6-01e3-11f2-a58a-82dd8596aa49",
+          "titre": "Trois drones détectés en Moldavie, une partie de l’espace aérien brièvement fermé",
+          "extrait": "L’espace aérien du nord de la Moldavie a été fermé une quinzaine de minutes ce dimanche 27 décembre, des drones ayant été détectés depuis l’Ukraine voisine."
+        }
+      ]
     }
   ],
   "shorts": [],
@@ -936,9 +990,117 @@ window.SCOOP_DAYS['2026-12-27'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel domaine lié au général de Gaulle vient d'être classé monument historique ?",
+          "c": [
+            "La Boisserie",
+            "Chambord",
+            "Malmaison",
+            "Vincennes"
+          ],
+          "a": 0,
+          "x": "Le domaine de la Boisserie, à Colombey-les-Deux-Églises.",
+          "qv": [
+            "Comment s'appelle la maison de Colombey-les-Deux-Églises classée dimanche ?",
+            "Quel domaine de Haute-Marne a obtenu le classement ?",
+            "Quelle propriété de Charles de Gaulle est désormais protégée ?",
+            "Quel nom porte le domaine classé par le ministère de la Culture ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Après le classement, l'État devient propriétaire de la Boisserie.",
+          "a": false,
+          "x": "Le domaine reste la propriété des trois petits-fils du général.",
+          "vv": [
+            {
+              "q": "Le classement concerne aussi le parc, la prairie et les murs du domaine.",
+              "a": true,
+              "x": "Franceinfo le précise."
+            },
+            {
+              "q": "Le domaine de la Boisserie est situé en Haute-Marne.",
+              "a": true,
+              "x": "À Colombey-les-Deux-Églises."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Dans quel pays voisin de l'Ukraine trois drones ont-ils été détectés dimanche ?",
+          "a": [
+            "Moldavie",
+            "La Moldavie"
+          ],
+          "x": "Une partie de l'espace aérien de la Moldavie a été brièvement fermée.",
+          "qv": [
+            "Quel pays a fermé brièvement son espace aérien dimanche après la détection de drones ?",
+            "Dans quel pays des fragments ressemblant à un drone Geran ont-ils été retrouvés ?",
+            "Quel État frontalier de l'Ukraine a détecté trois drones le 27 décembre ?",
+            "Quel pays dont la capitale est Chisinau a signalé des drones ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "À quel drone russe les fragments retrouvés ressembleraient-ils ?",
+          "c": [
+            "Geran",
+            "Orlan",
+            "Bayraktar",
+            "Predator"
+          ],
+          "a": 0,
+          "x": "Un Geran, dérivé du Shahed iranien.",
+          "qv": [
+            "Quel type de drone d'attaque russe est évoqué par les autorités ?",
+            "De quel drone dérivé du Shahed les fragments se rapprochent-ils ?",
+            "Quel drone russe les autorités moldaves citent-elles ?",
+            "Comment s'appelle le drone dérivé du Shahed iranien ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "L'espace aérien du nord de la Moldavie a été fermé une quinzaine de minutes.",
+          "a": true,
+          "x": "Ouest-France le rapporte.",
+          "vv": [
+            {
+              "q": "Plus de 120 incidents de missiles ou drones ont été recensés depuis le début de la guerre.",
+              "a": true,
+              "x": "Dont 20 pour le seul mois de novembre."
+            },
+            {
+              "q": "La fermeture de l'espace aérien a duré plusieurs jours.",
+              "a": false,
+              "x": "Elle a duré environ quinze minutes."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe ministère de la Culture a obtenu le classement monument historique du domaine de la Boisserie, la maison du général de Gaulle à Colombey-les-Deux-Églises, en Haute-Marne. Le parc, la prairie et les murs sont aussi classés. Le domaine reste la propriété des trois petits-fils du général.\n\nTitre cette dépêche en **12 mots maximum**.",
+          "max": 90,
+          "model": "La maison du général de Gaulle à Colombey classée monument historique",
+          "crit": [
+            "12 mots maximum",
+            "Le classement monument historique est clair",
+            "La maison de Gaulle ou Colombey est mentionnée",
+            "Aucun détail inventé"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
-    { "at": "11:00", "stories": [10, 11] }
+    { "at": "11:00", "stories": [10, 11] },
+    { "at": "14:00", "stories": [12, 13] }
   ]
 };
