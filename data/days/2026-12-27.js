@@ -32,16 +32,28 @@ window.SCOOP_DAYS['2026-12-27'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html", titre: 'Présidentielle 2027 : Teddy Riner en Guadeloupe pour relancer sa campagne', extrait: 'Le candidat à l’Elysée a tenu son premier meeting de campagne dans son archipel natal, samedi soir, où il espère récolter de nombreux parrainages.' },
+          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html",
+          "titre": "Présidentielle 2027 : Teddy Riner en Guadeloupe pour relancer sa campagne",
+          "extrait": "Le candidat à l’Elysée a tenu son premier meeting de campagne dans son archipel natal, samedi soir, où il espère récolter de nombreux parrainages."
+        },
         {
           "name": "franceinfo (La 1ère)",
-          "url": "https://la1ere.franceinfo.fr/guadeloupe/vie-chere-eau-insecurite-au-programme-de-la-visite-de-teddy-riner-en-guadeloupe-ce-week-end-1770848.html#xtor=RSS-3-[lestitres]", titre: 'Vie chère, eau, insécurité... au programme de la visite de Teddy Riner en Guadeloupe ce week-end', extrait: 'Attendu en Guadeloupe ce samedi 26 décembre 2026, Teddy Riner entame une visite de deux jours dans le cadre de sa campagne pour l’élection présidentielle de 2027. Au-delà de son meeting au Gosier, le champion olympique de judo doit multipli...' },
+          "url": "https://la1ere.franceinfo.fr/guadeloupe/vie-chere-eau-insecurite-au-programme-de-la-visite-de-teddy-riner-en-guadeloupe-ce-week-end-1770848.html#xtor=RSS-3-[lestitres]",
+          "titre": "Vie chère, eau, insécurité... au programme de la visite de Teddy Riner en Guadeloupe ce week-end",
+          "extrait": "Attendu en Guadeloupe ce samedi 26 décembre 2026, Teddy Riner entame une visite de deux jours dans le cadre de sa campagne pour l’élection présidentielle de 2027. Au-delà de son meeting au Gosier, le champion olympique de judo doit multipli..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/politique/en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting-20261227", titre: 'En Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting', extrait: 'À moins de quatre mois du premier tour, le champion olympique de judo s’est exprimé devant plus de 400 personnes à Bouliqui, aux Abymes, au moment où il cherche à relancer sa campagne.' },
+          "url": "https://www.lefigaro.fr/politique/en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting-20261227",
+          "titre": "En Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
+          "extrait": "À moins de quatre mois du premier tour, le champion olympique de judo s’est exprimé devant plus de 400 personnes à Bouliqui, aux Abymes, au moment où il cherche à relancer sa campagne."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/26/presidentielle-francaise-teddy-riner-veut-relancer-sa-campagne-a-6-000-kilometres-de-paris", titre: 'Présidentielle française : Teddy Riner veut relancer sa campagne à 6 000 kilomètres de Paris', extrait: 'Crédité de moins de 2 % des intentions de vote à la présidentielle de 2027, le candidat sans étiquette tient son premier meeting en Guadeloupe. En novembre, il avait créé la polémique en estimant que l\'Ukraine "n\'est pas notre guerre".' }
+          "url": "https://fr.euronews.com/2026/12/26/presidentielle-francaise-teddy-riner-veut-relancer-sa-campagne-a-6-000-kilometres-de-paris",
+          "titre": "Présidentielle française : Teddy Riner veut relancer sa campagne à 6 000 kilomètres de Paris",
+          "extrait": "Crédité de moins de 2 % des intentions de vote à la présidentielle de 2027, le candidat sans étiquette tient son premier meeting en Guadeloupe. En novembre, il avait créé la polémique en estimant que l'Ukraine \"n'est pas notre guerre\"."
+        }
       ]
     },
     {
@@ -53,10 +65,16 @@ window.SCOOP_DAYS['2026-12-27'] = {
       "sources": [
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/economie/economie-numerique/le-cabinet-davocat-de-nicolas-sarkozy-et-de-pavel-durov-victime-dune-cyberattaque-20261226_N5RKD7M2NNGIZOJUB6T3GTXS4Y/", titre: 'Le cabinet d’avocat de Nicolas Sarkozy et de Pavel Durov victime d’une cyberattaque', extrait: 'Spécialisé dans les fusions acquisitions, le cabinet parisien Darrois Villey Maillot Brochier a été attaqué par des cybercriminels. Ces derniers affirment avoir notamment récupéré des données confidentielles.' },
+          "url": "https://www.liberation.fr/economie/economie-numerique/le-cabinet-davocat-de-nicolas-sarkozy-et-de-pavel-durov-victime-dune-cyberattaque-20261226_N5RKD7M2NNGIZOJUB6T3GTXS4Y/",
+          "titre": "Le cabinet d’avocat de Nicolas Sarkozy et de Pavel Durov victime d’une cyberattaque",
+          "extrait": "Spécialisé dans les fusions acquisitions, le cabinet parisien Darrois Villey Maillot Brochier a été attaqué par des cybercriminels. Ces derniers affirment avoir notamment récupéré des données confidentielles."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/societe/4272158-20261226-paris-grand-cabinet-avocats-compte-sarkozy-parmi-clients-victime-cyberattaque?at_medium=display&at_campaign=149", titre: 'Paris : Un grand cabinet d’avocats, qui compte Sarkozy parmi ses clients, victime d’une cyberattaque', extrait: 'Les hackers disent avoir volé jeudi des documents confidentiels et menacent de les publier mardi 29 décembre' },
+          "url": "https://www.20minutes.fr/societe/4272158-20261226-paris-grand-cabinet-avocats-compte-sarkozy-parmi-clients-victime-cyberattaque?at_medium=display&at_campaign=149",
+          "titre": "Paris : Un grand cabinet d’avocats, qui compte Sarkozy parmi ses clients, victime d’une cyberattaque",
+          "extrait": "Les hackers disent avoir volé jeudi des documents confidentiels et menacent de les publier mardi 29 décembre"
+        },
         {
           "name": "AFP (via Le Figaro)",
           "url": "https://www.lefigaro.fr/secteur/high-tech/un-grand-cabinet-d-avocats-parisien-avec-plusieurs-clients-de-renom-victime-d-une-cyberattaque-20261226"
@@ -72,22 +90,40 @@ window.SCOOP_DAYS['2026-12-27'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html", titre: 'Liban : le Hezbollah annonce la mort de son chef militaire dans une frappe d’Israël au sud de Beyrouth', extrait: 'Le mouvement islamiste a précisé que Bilal Abou Issa, 55 ans, avait rejoint ses rangs au milieu des années 1980 et en avait pris le commandement militaire en 2025.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html",
+          "titre": "Liban : le Hezbollah annonce la mort de son chef militaire dans une frappe d’Israël au sud de Beyrouth",
+          "extrait": "Le mouvement islamiste a précisé que Bilal Abou Issa, 55 ans, avait rejoint ses rangs au milieu des années 1980 et en avait pris le commandement militaire en 2025."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-au-sud-de-beyrouth-20261227", titre: 'Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne à Beyrouth', extrait: 'L’armée israélienne avait annoncé samedi soir avoir visé Bilal Abou Issa, présenté comme «le chef d’état-major» du mouvement islamiste pro-iranien, «afin d’éliminer une menace immédiate», sans confirmer sa mort.' },
+          "url": "https://www.lefigaro.fr/international/le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-israelienne-au-sud-de-beyrouth-20261227",
+          "titre": "Le Hezbollah confirme la mort de son chef militaire dans une frappe israélienne à Beyrouth",
+          "extrait": "L’armée israélienne avait annoncé samedi soir avoir visé Bilal Abou Issa, présenté comme «le chef d’état-major» du mouvement islamiste pro-iranien, «afin d’éliminer une menace immédiate», sans confirmer sa mort."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-le-hezbollah-bloque-%C3%A0-nouveau-les-acc%C3%A8s-menant-%C3%A0-l-a%C3%A9roport-de-beyrouth-apr%C3%A8s-une-tr%C3%AAve-%C3%A0-no%C3%ABl", titre: 'Liban: le Hezbollah bloque à nouveau les accès menant à l\'aéroport de Beyrouth après une trêve à Noël', extrait: 'L\'interruption des manifestations a été de courte durée. Samedi 26 décembre, les membres du Hezbollah sont retournés bloquer les routes menant à l\'aéroport de la capitale, afin de protester contre la décision du gouvernement de porter devan...' },
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-le-hezbollah-bloque-%C3%A0-nouveau-les-acc%C3%A8s-menant-%C3%A0-l-a%C3%A9roport-de-beyrouth-apr%C3%A8s-une-tr%C3%AAve-%C3%A0-no%C3%ABl",
+          "titre": "Liban: le Hezbollah bloque à nouveau les accès menant à l'aéroport de Beyrouth après une trêve à Noël",
+          "extrait": "L'interruption des manifestations a été de courte durée. Samedi 26 décembre, les membres du Hezbollah sont retournés bloquer les routes menant à l'aéroport de la capitale, afin de protester contre la décision du gouvernement de porter devan..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html#xtor=RSS-3-[lestitres]", titre: 'Après une trêve à Noël, le Hezbollah bloque les accès à l\'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais', extrait: 'L\'organisation libanaise proche du régime iranien réagit à la confiscation d\'une demi-tonne d\'explosifs lui appartenant.' },
+          "url": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html#xtor=RSS-3-[lestitres]",
+          "titre": "Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais",
+          "extrait": "L'organisation libanaise proche du régime iranien réagit à la confiscation d'une demi-tonne d'explosifs lui appartenant."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss", titre: 'Hezbollah\'s top military commander killed in Israeli air strike', extrait: 'It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.' },
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "titre": "Hezbollah's top military commander killed in Israeli air strike",
+          "extrait": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss", titre: 'Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut', extrait: 'The attack on Bilal Abu Issa was \'to remove an immediate threat\', Israel\'s military says.' }
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+          "titre": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+          "extrait": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israel's military says."
+        }
       ]
     },
     {
@@ -99,22 +135,40 @@ window.SCOOP_DAYS['2026-12-27'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]", titre: 'En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia', extrait: 'A Kiev, une personne est morte à l\'hôpital des suites de ses blessures dans cette attaque qui a fait 14 autres blessés dont quatre graves, selon le maire. Au moins 3 000 immeubles sont privés de chauffage.' },
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]",
+          "titre": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
+          "extrait": "A Kiev, une personne est morte à l'hôpital des suites de ses blessures dans cette attaque qui a fait 14 autres blessés dont quatre graves, selon le maire. Au moins 3 000 immeubles sont privés de chauffage."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort", titre: 'Guerre en Ukraine: de possibles frappes russes «massives» avant le Nouvel An, prévient Volodymyr Zelensky', extrait: 'La Russie a repris ses frappes sur Kiev avec des missiles balistiques dans la nuit du vendredi 25 au samedi 26 décembre, faisant au moins deux morts, dans la capitale, ainsi qu\'à Zaporijjia. Les frappes visent « le chauffage, l\'électricité ...' },
+          "url": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort",
+          "titre": "Guerre en Ukraine: de possibles frappes russes «massives» avant le Nouvel An, prévient Volodymyr Zelensky",
+          "extrait": "La Russie a repris ses frappes sur Kiev avec des missiles balistiques dans la nuit du vendredi 25 au samedi 26 décembre, faisant au moins deux morts, dans la capitale, ainsi qu'à Zaporijjia. Les frappes visent « le chauffage, l'électricité ..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/europe/guerre-en-ukraine-kyiv-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-20261226_DGOZ7T66SZFJHI77U4QTVSCRI4/", titre: 'Guerre en Ukraine : Kyiv frappée par des missiles russes dès la fin de la trêve de Noël, un mort et 3 000 immeubles privés de chauffage', extrait: 'La capitale ukrainienne a été touchée par des frappes de Moscou dans la nuit du vendredi 25 au samedi 26 décembre, une heure après l’expiration du cessez-le-feu. Volodymyr Zelensky demande une «aide d’urgence supplémentaire» à l’Union europ...' },
+          "url": "https://www.liberation.fr/international/europe/guerre-en-ukraine-kyiv-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-20261226_DGOZ7T66SZFJHI77U4QTVSCRI4/",
+          "titre": "Guerre en Ukraine : Kyiv frappée par des missiles russes dès la fin de la trêve de Noël, un mort et 3 000 immeubles privés de chauffage",
+          "extrait": "La capitale ukrainienne a été touchée par des frappes de Moscou dans la nuit du vendredi 25 au samedi 26 décembre, une heure après l’expiration du cessez-le-feu. Volodymyr Zelensky demande une «aide d’urgence supplémentaire» à l’Union europ..."
+        },
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html", titre: 'EN DIRECT, guerre en Ukraine : un drone « très probablement russe » s’est écrasé en Pologne', extrait: 'L’appareil a terminé sa course dans un champ, dans le sud-est du pays, samedi soir, selon le ministre de la défense polonais, Wladyslaw Kosiniak-Kamysz. L’incident s’est produit au lendemain de l’expiration d’une trêve de Noël de 48 heures ...' },
+          "url": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_6825724_3210.html",
+          "titre": "EN DIRECT, guerre en Ukraine : un drone « très probablement russe » s’est écrasé en Pologne",
+          "extrait": "L’appareil a terminé sa course dans un champ, dans le sud-est du pays, samedi soir, selon le ministre de la défense polonais, Wladyslaw Kosiniak-Kamysz. L’incident s’est produit au lendemain de l’expiration d’une trêve de Noël de 48 heures ..."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html", titre: 'Russia Hammers Kyiv After Christmas Cease-Fire Ends', extrait: 'The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.' },
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+          "titre": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+          "extrait": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season."
+        },
         {
           "name": "France 24 English",
-          "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends", titre: 'Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends', extrait: 'Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed...' }
+          "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+          "titre": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+          "extrait": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed..."
+        }
       ]
     },
     {
@@ -126,19 +180,34 @@ window.SCOOP_DAYS['2026-12-27'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html", titre: 'Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel-Aviv, contre le gouvernement Eisenkot', extrait: 'Plusieurs milliers de personnes ont répondu au nouvel appel à descendre dans la rue lancé par l’ancien premier ministre, Benyamin Nétanyahou. La police a annoncé que 31 de ses agents avaient été blessés et que 29 émeutiers avaient été inter...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html",
+          "titre": "Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel-Aviv, contre le gouvernement Eisenkot",
+          "extrait": "Plusieurs milliers de personnes ont répondu au nouvel appel à descendre dans la rue lancé par l’ancien premier ministre, Benyamin Nétanyahou. La police a annoncé que 31 de ses agents avaient été blessés et que 29 émeutiers avaient été inter..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html#xtor=RSS-3-[lestitres]", titre: 'Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l\'appel de Benyamin Nétanyahou', extrait: 'L\'ancien Premier ministre israélien proteste contre la coalition conduite par son successeur Gadi Eisenkot et soutenu par des députés arabes israéliens.' },
+          "url": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html#xtor=RSS-3-[lestitres]",
+          "titre": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou",
+          "extrait": "L'ancien Premier ministre israélien proteste contre la coalition conduite par son successeur Gadi Eisenkot et soutenu par des députés arabes israéliens."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-isra%C3%ABl-des-milliers-de-manifestants-%C3%A0-tel-aviv-lors-d-une-nouvelle-mobilisation-antigouvernementale", titre: 'Israël: la manifestation antigouvernementale à Tel-Aviv dégénère en violents heurts, sous fond de slogans racistes', extrait: 'Des milliers de personnes ont manifesté pour protester contre le nouveau gouvernement dans la soirée du samedi 26 décembre. Tel-Aviv a été le théâtre de heurts violents entre les forces de l\'ordre et les manifestants : 31 policiers ont été ...' },
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261226-isra%C3%ABl-des-milliers-de-manifestants-%C3%A0-tel-aviv-lors-d-une-nouvelle-mobilisation-antigouvernementale",
+          "titre": "Israël: la manifestation antigouvernementale à Tel-Aviv dégénère en violents heurts, sous fond de slogans racistes",
+          "extrait": "Des milliers de personnes ont manifesté pour protester contre le nouveau gouvernement dans la soirée du samedi 26 décembre. Tel-Aviv a été le théâtre de heurts violents entre les forces de l'ordre et les manifestants : 31 policiers ont été ..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss", titre: 'Scores injured as Pro-Netanyahu protesters clash with Israeli police', extrait: 'Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv\'s main highway.' },
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "titre": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+          "extrait": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html", titre: 'Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government', extrait: 'Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.' }
+          "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+          "titre": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+          "extrait": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government."
+        }
       ]
     },
     {
@@ -150,19 +219,34 @@ window.SCOOP_DAYS['2026-12-27'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html", titre: 'Cuba : l’armée américaine repositionne une vingtaine d’avions ravitailleurs en Floride', extrait: 'Ces mouvements interviennent alors que les spéculations se multiplient sur une possible opération américaine à Cuba.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
+          "titre": "Cuba : l’armée américaine repositionne une vingtaine d’avions ravitailleurs en Floride",
+          "extrait": "Ces mouvements interviennent alors que les spéculations se multiplient sur une possible opération américaine à Cuba."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-cuba-l-arm%C3%A9e-am%C3%A9ricaine-repositionne-des-avions-ravitailleurs-en-floride", titre: 'Cuba: l\'armée américaine repositionne des avions ravitailleurs en Floride', extrait: 'Des avions ont été déployés samedi 26 décembre sur la base aérienne de MacDill en Floride, non loin de Cuba, sur lequel Donald Trump fait peser la menace d\'une opération militaire. La semaine dernière, le président avait déclaré lors d\'une ...' },
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-cuba-l-arm%C3%A9e-am%C3%A9ricaine-repositionne-des-avions-ravitailleurs-en-floride",
+          "titre": "Cuba: l'armée américaine repositionne des avions ravitailleurs en Floride",
+          "extrait": "Des avions ont été déployés samedi 26 décembre sur la base aérienne de MacDill en Floride, non loin de Cuba, sur lequel Donald Trump fait peser la menace d'une opération militaire. La semaine dernière, le président avait déclaré lors d'une ..."
+        },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/monde/etats-unis/washington-repositionne-plus-de-vingt-avions-ravitailleurs-en-floride-letat-americain-le-plus-proche-de-cuba-11b453b0-0169-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Washington repositionne plus de vingt avions ravitailleurs en Floride, l’État américain le plus proche de Cuba', extrait: 'L’armée américaine a redéployé plus de vingt avions ravitailleurs en Floride au cours des dernières vingt-quatre heures, rapporte l’Agence France-Presse (AFP), ce samedi 26 décembre. La pointe de cet État est située à seulement 145 km de Cu...' },
+          "url": "https://www.ouest-france.fr/monde/etats-unis/washington-repositionne-plus-de-vingt-avions-ravitailleurs-en-floride-letat-americain-le-plus-proche-de-cuba-11b453b0-0169-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Washington repositionne plus de vingt avions ravitailleurs en Floride, l’État américain le plus proche de Cuba",
+          "extrait": "L’armée américaine a redéployé plus de vingt avions ravitailleurs en Floride au cours des dernières vingt-quatre heures, rapporte l’Agence France-Presse (AFP), ce samedi 26 décembre. La pointe de cet État est située à seulement 145 km de Cu..."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2309637/armee-americaine-avions-cuba", titre: 'L’armée américaine repositionne des avions plus près de Cuba', extrait: 'Vingt-deux avions ravitailleurs ont été repositionnés en Floride depuis vendredi.' },
+          "url": "https://ici.radio-canada.ca/article/info/2309637/armee-americaine-avions-cuba",
+          "titre": "L’armée américaine repositionne des avions plus près de Cuba",
+          "extrait": "Vingt-deux avions ravitailleurs ont été repositionnés en Floride depuis vendredi."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/cuba-ne-se-rendra-pas-face-a-une-agression-americaine-affirme-son-president-20261227", titre: 'Cuba ne se rendra pas face à une agression américaine, affirme son président', extrait: 'L’armée américaine a déployé au cours des dernières 24 heures plus de 20 avions ravitailleurs provenant de tout le pays vers des bases situées en Floride, près de Cuba.' }
+          "url": "https://www.lefigaro.fr/international/cuba-ne-se-rendra-pas-face-a-une-agression-americaine-affirme-son-president-20261227",
+          "titre": "Cuba ne se rendra pas face à une agression américaine, affirme son président",
+          "extrait": "L’armée américaine a déployé au cours des dernières 24 heures plus de 20 avions ravitailleurs provenant de tout le pays vers des bases situées en Floride, près de Cuba."
+        }
       ]
     },
     {
@@ -174,22 +258,40 @@ window.SCOOP_DAYS['2026-12-27'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html", titre: 'En Serbie, une présidentielle sans suspense, mais un premier test pour le mouvement étudiant', extrait: 'Deux mois après sa victoire historique aux législatives, le mouvement étudiant aborde le scrutin du dimanche 27 décembre en grand favori avec la candidature du professeur Radomir Saicic. L’enjeu principal de cette élection à cette fonction ...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
+          "titre": "En Serbie, une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
+          "extrait": "Deux mois après sa victoire historique aux législatives, le mouvement étudiant aborde le scrutin du dimanche 27 décembre en grand favori avec la candidature du professeur Radomir Saicic. L’enjeu principal de cette élection à cette fonction ..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-une-pr%C3%A9sidentielle-sous-le-choc-des-explosions-meurtri%C3%A8res", titre: 'Serbie : une présidentielle sous le choc des explosions meurtrières', extrait: 'Les Serbes élisent dimanche leur président lors d\'un scrutin qui doit confirmer la Liste étudiante, majoritaire au Parlement depuis octobre, malgré les explosions encore inexpliquées du 12 décembre dans une usine d\'armement ayant fait au mo...' },
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-une-pr%C3%A9sidentielle-sous-le-choc-des-explosions-meurtri%C3%A8res",
+          "titre": "Serbie : une présidentielle sous le choc des explosions meurtrières",
+          "extrait": "Les Serbes élisent dimanche leur président lors d'un scrutin qui doit confirmer la Liste étudiante, majoritaire au Parlement depuis octobre, malgré les explosions encore inexpliquées du 12 décembre dans une usine d'armement ayant fait au mo..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261227-serbie-la-transition-d%C3%A9mocratique-du-pays-au-c%C5%93ur-de-l-%C3%A9lection-pr%C3%A9sidentielle", titre: 'Serbie: la transition démocratique du pays au cœur de l\'élection présidentielle', extrait: 'Une élection présidentielle se tient dimanche 27 décembre en Serbie. Le scrutin fait suite à la démission de l\'ancien président Aleksandar Vucic juste avant les législatives du 25 octobre, largement perdues par son parti. Avec un Parlement ...' },
+          "url": "https://www.rfi.fr/fr/europe/20261227-serbie-la-transition-d%C3%A9mocratique-du-pays-au-c%C5%93ur-de-l-%C3%A9lection-pr%C3%A9sidentielle",
+          "titre": "Serbie: la transition démocratique du pays au cœur de l'élection présidentielle",
+          "extrait": "Une élection présidentielle se tient dimanche 27 décembre en Serbie. Le scrutin fait suite à la démission de l'ancien président Aleksandar Vucic juste avant les législatives du 25 octobre, largement perdues par son parti. Avec un Parlement ..."
+        },
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/politique-en-serbie-une-election-presidentielle-jouee-d-avance_294858", titre: 'En Serbie, une élection présidentielle jouée d’avance', extrait: 'Radomir Saicic, candidat de la Liste étudiante, fait figure de grand favori de l’élection présidentielle serbe du 27 décembre. Peu importe que le scrutin s’apparente à une simple formalité : il constitue une nouvelle étape dans la prise en ...' },
+          "url": "https://www.courrierinternational.com/article/politique-en-serbie-une-election-presidentielle-jouee-d-avance_294858",
+          "titre": "En Serbie, une élection présidentielle jouée d’avance",
+          "extrait": "Radomir Saicic, candidat de la Liste étudiante, fait figure de grand favori de l’élection présidentielle serbe du 27 décembre. Peu importe que le scrutin s’apparente à une simple formalité : il constitue une nouvelle étape dans la prise en ..."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/26/serbie-une-presidentielle-dans-un-climat-de-bouleversement-politique", titre: 'Serbie : une présidentielle dans un climat de bouleversement politique', extrait: 'Trois candidats sont en lice pour la présidentielle de ce dimanche, éclipsée par l\'explosion meurtrière d\'une usine. Le parti du président sortant Aleksandar Vučić n\'a pas présenté de candidat après sa large défaite aux élections législativ...' },
+          "url": "https://fr.euronews.com/2026/12/26/serbie-une-presidentielle-dans-un-climat-de-bouleversement-politique",
+          "titre": "Serbie : une présidentielle dans un climat de bouleversement politique",
+          "extrait": "Trois candidats sont en lice pour la présidentielle de ce dimanche, éclipsée par l'explosion meurtrière d'une usine. Le parti du président sortant Aleksandar Vučić n'a pas présenté de candidat après sa large défaite aux élections législativ..."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2309649/presidentielle-elections-serbie-liste-etudiante", titre: 'Présidentielle en Serbie : le candidat du mouvement étudiant en position de force', extrait: 'Radomir Saicic, professeur de chimie adoubé par les étudiants, est donné grand favori.' }
+          "url": "https://ici.radio-canada.ca/article/info/2309649/presidentielle-elections-serbie-liste-etudiante",
+          "titre": "Présidentielle en Serbie : le candidat du mouvement étudiant en position de force",
+          "extrait": "Radomir Saicic, professeur de chimie adoubé par les étudiants, est donné grand favori."
+        }
       ]
     },
     {
@@ -201,23 +303,38 @@ window.SCOOP_DAYS['2026-12-27'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/climat/article/2026/12/27/el-nino-le-paraguay-evacue-des-habitants-cernes-par-les-eaux-17-morts-dans-un-eboulement-en-equateur-et-13-victimes-de-la-chaleur-en-bolivie_6825328_1652613.html", titre: 'El Niño : le Paraguay évacue des habitants cernés par les eaux ; au moins 17 morts dans un éboulement en Equateur', extrait: 'Asuncion a décrété mercredi l’état de « catastrophe climatique », autorisant ainsi le déploiement des forces armées et leur participation aux opérations de secours. Les intempéries ont fait au moins 28 morts, dans le pays, depuis le 8 décem...' },
+          "url": "https://www.lemonde.fr/climat/article/2026/12/27/el-nino-le-paraguay-evacue-des-habitants-cernes-par-les-eaux-17-morts-dans-un-eboulement-en-equateur-et-13-victimes-de-la-chaleur-en-bolivie_6825328_1652613.html",
+          "titre": "El Niño : le Paraguay évacue des habitants cernés par les eaux ; au moins 17 morts dans un éboulement en Equateur",
+          "extrait": "Asuncion a décrété mercredi l’état de « catastrophe climatique », autorisant ainsi le déploiement des forces armées et leur participation aux opérations de secours. Les intempéries ont fait au moins 28 morts, dans le pays, depuis le 8 décem..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/perou-equateur-paraguay-les-ravages-d-el-nino-en-amerique-du-sud_8345465.html#xtor=RSS-3-[lestitres]", titre: 'Pérou, Équateur, Paraguay : les ravages d\'El Niño en Amérique du Sud', extrait: 'L\'Amérique du Sud est durement frappée par le phénomène climatique El Niño, particulièrement violent en cette fin d\'année 2026. Après la coulée de boue qui a fait 73 morts au Pérou, un glissement de terrain a tué au moins 17 personnes en Éq...' },
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/perou-equateur-paraguay-les-ravages-d-el-nino-en-amerique-du-sud_8345465.html#xtor=RSS-3-[lestitres]",
+          "titre": "Pérou, Équateur, Paraguay : les ravages d'El Niño en Amérique du Sud",
+          "extrait": "L'Amérique du Sud est durement frappée par le phénomène climatique El Niño, particulièrement violent en cette fin d'année 2026. Après la coulée de boue qui a fait 73 morts au Pérou, un glissement de terrain a tué au moins 17 personnes en Éq..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/amerique/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino-20261225_2A2QZJGKXZAPZA5LTDYJTLZPBM/", titre: 'Le fleuve Paraguay atteint un niveau record à Asunción du fait des pluies liées à El Niño, le bilan humain s’alourdit', extrait: 'Au moment où les inondations ont déjà fait 28 morts dans ce pays d’Amérique du Sud depuis le 8 décembre, le niveau relevé dans la capitale jeudi 24 décembre a dépassé d’un centimètre les 9,01 mètres enregistrés en mai 1983.' },
+          "url": "https://www.liberation.fr/international/amerique/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino-20261225_2A2QZJGKXZAPZA5LTDYJTLZPBM/",
+          "titre": "Le fleuve Paraguay atteint un niveau record à Asunción du fait des pluies liées à El Niño, le bilan humain s’alourdit",
+          "extrait": "Au moment où les inondations ont déjà fait 28 morts dans ce pays d’Amérique du Sud depuis le 8 décembre, le niveau relevé dans la capitale jeudi 24 décembre a dépassé d’un centimètre les 9,01 mètres enregistrés en mai 1983."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/26/equateur-au-moins-17-morts-dans-des-inondations-et-des-glissements-de-terrain", titre: 'Équateur : au moins 17 morts dans des inondations et des glissements de terrain', extrait: 'Les fortes pluies ont entraîné la suspension des activités de la plus grande raffinerie du pays. Le Pérou et le Paraguay sont également confrontés à de graves inondations.' },
+          "url": "https://fr.euronews.com/2026/12/26/equateur-au-moins-17-morts-dans-des-inondations-et-des-glissements-de-terrain",
+          "titre": "Équateur : au moins 17 morts dans des inondations et des glissements de terrain",
+          "extrait": "Les fortes pluies ont entraîné la suspension des activités de la plus grande raffinerie du pays. Le Pérou et le Paraguay sont également confrontés à de graves inondations."
+        },
         {
           "name": "AFP (via Le Figaro)",
           "url": "https://www.lefigaro.fr/international/bolivie-13-morts-en-trois-jours-en-raison-de-la-chaleur-liee-a-el-nino-20261227"
         },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru", titre: 'Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70', extrait: 'El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73. Th...' }
+          "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+          "titre": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+          "extrait": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73. Th..."
+        }
       ]
     },
     {
@@ -229,23 +346,38 @@ window.SCOOP_DAYS['2026-12-27'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-d%C3%A9by-promet-de-poursuivre-les-op%C3%A9rations-contre-boko-haram", titre: 'Tchad : Déby promet de poursuivre les opérations contre Boko Haram', extrait: 'Cinquante-six militaires tchadiens ont été tués et 145 blessés lors d\'une attaque jeudi du groupe jihadiste Boko Haram contre une patrouille, dans la région du lac Tchad, et des combats qui ont suivi, a annoncé vendredi soir l\'armée tchadie...' },
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-d%C3%A9by-promet-de-poursuivre-les-op%C3%A9rations-contre-boko-haram",
+          "titre": "Tchad : Déby promet de poursuivre les opérations contre Boko Haram",
+          "extrait": "Cinquante-six militaires tchadiens ont été tués et 145 blessés lors d'une attaque jeudi du groupe jihadiste Boko Haram contre une patrouille, dans la région du lac Tchad, et des combats qui ont suivi, a annoncé vendredi soir l'armée tchadie..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/afrique/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-20261226_UEKKJCZ6PFHVJIHEYHUBS3VYUY/", titre: 'Au Tchad, 56 militaires tués dans des combats contre Boko Haram', extrait: 'L’armée affirme avoir tué plus de 200 jihadistes dans des affrontements jeudi 24 décembre dans la région du lac Tchad. Les assaillants sont «venus du Niger», selon le président tchadien.' },
+          "url": "https://www.liberation.fr/international/afrique/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-20261226_UEKKJCZ6PFHVJIHEYHUBS3VYUY/",
+          "titre": "Au Tchad, 56 militaires tués dans des combats contre Boko Haram",
+          "extrait": "L’armée affirme avoir tué plus de 200 jihadistes dans des affrontements jeudi 24 décembre dans la région du lac Tchad. Les assaillants sont «venus du Niger», selon le président tchadien."
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/international/261226/tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-selon-l-armee", titre: 'Tchad: 56 militaires tués dans des combats avec Boko Haram, selon l’armée', extrait: 'L’attaque d’une patrouille, jeudi 24 décembre près de la frontière avec le Niger, a aussi fait 145 blessés. L’armée tchadienne affirme avoir tué plus de 200 jihadistes. En octobre 2024, une quarantaine de soldats étaient morts dans l’assaut...' },
+          "url": "https://www.mediapart.fr/journal/international/261226/tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-selon-l-armee",
+          "titre": "Tchad: 56 militaires tués dans des combats avec Boko Haram, selon l’armée",
+          "extrait": "L’attaque d’une patrouille, jeudi 24 décembre près de la frontière avec le Niger, a aussi fait 145 blessés. L’armée tchadienne affirme avoir tué plus de 200 jihadistes. En octobre 2024, une quarantaine de soldats étaient morts dans l’assaut..."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/afrique/tchad-lourd-bilan-apres-une-attaque-de-boko-haram"
         },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss", titre: 'Boko Haram kills 56 Chad soldiers near Niger border, army says', extrait: 'The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.' },
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "titre": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "extrait": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+        },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military", titre: 'Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence', extrait: 'Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said lat...' }
+          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+          "titre": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+          "extrait": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said lat..."
+        }
       ]
     },
     {
@@ -257,7 +389,10 @@ window.SCOOP_DAYS['2026-12-27'] = {
       "sources": [
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/serie-harry-potter-sur-hbo-le-dilemme-moral-des-fans-de-la-franchise_296917", titre: '“Harry Potter”, sur HBO : le dilemme moral des fans de la franchise', extrait: 'La nouvelle série “Harry Potter” a débarqué sur HBO ce 25 décembre. De nombreux fans se demandent si la regarder est éthique, alors que l’autrice J.K. Rowling, qui participe à la production, est ouvertement transphobe. La presse anglophone ...' },
+          "url": "https://www.courrierinternational.com/article/serie-harry-potter-sur-hbo-le-dilemme-moral-des-fans-de-la-franchise_296917",
+          "titre": "“Harry Potter”, sur HBO : le dilemme moral des fans de la franchise",
+          "extrait": "La nouvelle série “Harry Potter” a débarqué sur HBO ce 25 décembre. De nombreux fans se demandent si la regarder est éthique, alors que l’autrice J.K. Rowling, qui participe à la production, est ouvertement transphobe. La presse anglophone ..."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/culture/ecrans/dans-la-serie-harry-potter-contre-toutes-attentes-la-magie-opere-encore"
@@ -300,6 +435,21 @@ window.SCOOP_DAYS['2026-12-27'] = {
           "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
           "titre": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
           "extrait": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on."
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/flash-actu/cameroun-le-bilan-d-une-bousculade-avant-un-concert-du-rappeur-francais-tiakola-s-alourdit-a-21-morts-et-31-blesses-20261227",
+          "ajout": "18:00"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/arts-stars/culture/musique/4272194-20261227-cameroun-concert-tiakola-vire-drame-moins-neufs-morts-bousculade?at_medium=display&at_campaign=149",
+          "ajout": "18:00"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/27/au-cameroun-au-moins-neuf-morts-dans-une-bousculade-devant-un-stade-avant-un-concert",
+          "ajout": "18:00"
         }
       ]
     },
@@ -354,6 +504,11 @@ window.SCOOP_DAYS['2026-12-27'] = {
           "url": "https://www.lefigaro.fr/culture/patrimoine/charles-de-gaulle-la-maison-du-general-a-colombey-classee-monument-historique-20261227",
           "titre": "Charles de Gaulle : la maison du général à Colombey classée monument historique",
           "extrait": "Le domaine de la Boisserie, en Haute-Marne, faisait jusqu’alors l’objet de tractations en vue de son rachat par l’État ou le département."
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/france/20261227-la-maison-de-de-gaulle-%C3%A0-colombey-class%C3%A9e-monument-historique-avec-l-accord-des-h%C3%A9ritiers",
+          "ajout": "18:00"
         }
       ]
     },
@@ -381,6 +536,44 @@ window.SCOOP_DAYS['2026-12-27'] = {
           "url": "https://www.ouest-france.fr/europe/moldavie/trois-drones-detectes-en-moldavie-une-partie-de-lespace-aerien-de-ce-pays-membre-de-lotan-brievement-ferme-8a4db4d6-01e3-11f2-a58a-82dd8596aa49",
           "titre": "Trois drones détectés en Moldavie, une partie de l’espace aérien brièvement fermé",
           "extrait": "L’espace aérien du nord de la Moldavie a été fermé une quinzaine de minutes ce dimanche 27 décembre, des drones ayant été détectés depuis l’Ukraine voisine."
+        }
+      ]
+    },
+    {
+      "tag": "Sciences",
+      "title": "ISS : deux astronautes effectuent une 2e sortie pour réparer le refroidissement",
+      "sujet": "Une première sortie de 6 h 20, le 24 décembre, n'avait pas suffi",
+      "text": "L'Américain **Anil Menon** et le Canadien **Joshua Kutryk** ont effectué dimanche 27 décembre une nouvelle sortie dans l'espace, trois jours après une première de **six heures et 20 minutes**, le 24 décembre. Leur objectif : réparer un **système de refroidissement défectueux** de la Station spatiale internationale (ISS), ce qu'ils n'avaient pas pu terminer la première fois.",
+      "why": "Une sortie dans l'espace sert à réparer ou entretenir la station : retiens que le refroidissement est vital pour les équipements de l'ISS et que cette réparation a demandé deux sorties.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sciences/espace/nouvelle-sortie-spatiale-de-deux-astronautes-de-l-iss-pour-effectuer-une-reparation-du-systeme-de-refroidissement_8346047.html#xtor=RSS-3-[lestitres]", titre: 'Nouvelle sortie spatiale de deux astronautes de l\'ISS pour effectuer une réparation du système de refroidissement', extrait: 'Après une première tentative de six heures, la veille de Noël, Anil Meson et Joshua Kutryk poursuivent leurs essais pour trouver une solution' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/sciences/les-images-de-la-nouvelle-sortie-de-deux-astronautes-dans-l-espace-pour-reparer-l-iss-20261227", titre: 'Les images de la nouvelle sortie de deux astronautes dans l’espace pour réparer l’ISS', extrait: 'L’Américain Anil Menon et le Canadien Joshua Kutryk ont poursuivi ce dimanche 27 décembre des travaux de réparation d’un système de refroidissement défectueux du laboratoire de la Station spatiale internationale.' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/27/deux-astronautes-effectuent-une-2e-sortie-spatiale-pour-reparer-le-refroidissement-de-liss", titre: 'ISS : deux astronautes dans l’espace pour réparer le système de refroidissement', extrait: 'Le duo avait déjà effectué une sortie dans l\'espace de six heures et 20 minutes le 24 décembre pour tenter d\'effectuer les réparations mais n\'avait pas pu les terminer.' },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/sciences/deux-astronautes-se-rendent-deux-fois-en-trois-jours-dans-l-espace-pour-une-reparation-technique-sur-l-iss"
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Ukraine : Kiev dit avoir frappé une usine en Russie avec son missile balistique FP-7",
+      "sujet": "Une première pour ce missile, alors que Kiev cherche des alternatives aux missiles occidentaux",
+      "text": "Le président ukrainien **Volodymyr Zelensky** affirme que l'Ukraine a frappé une **usine en Russie** pour la première fois avec son missile balistique **FP-7**, selon franceinfo. Kiev est à la recherche d'**alternatives aux missiles occidentaux** et à son système **Flamingo**, facilement abattable. Selon l'AFP, une personne a aussi été tuée en plein jour dans une attaque russe en Ukraine.",
+      "why": "L'Ukraine développe ses propres armes : retiens le nom du missile FP-7 et le fait qu'il s'agit de réduire la dépendance aux missiles occidentaux.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html#xtor=RSS-3-[lestitres]", titre: 'Volodymyr Zelensky affirme que l\'Ukraine a frappé une usine en Russie pour la première fois avec son missile balistique FP-7', extrait: 'Kiev est à la recherche d\'alternatives aux missiles occidentaux et à son système Flamingo facilement abattable.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/en-ukraine-une-personne-a-ete-tuee-en-plein-jour-dans-une-attaque-russe-20261227"
         }
       ]
     }
@@ -1097,10 +1290,138 @@ window.SCOOP_DAYS['2026-12-27'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quels astronautes ont effectué une 2e sortie dans l'espace dimanche 27 décembre ?",
+          "c": [
+            "Anil Menon et Joshua Kutryk",
+            "Anil Menon et Thomas Pesquet",
+            "Joshua Kutryk et Sophie Adenot",
+            "Anil Menon et Jessica Meir"
+          ],
+          "a": 0,
+          "x": "L'Américain Anil Menon et le Canadien Joshua Kutryk.",
+          "qv": [
+            "Quel duo d'astronautes a réparé le refroidissement de l'ISS dimanche ?",
+            "Quels astronautes sont sortis de l'ISS le 27 décembre ?",
+            "Qui a effectué une nouvelle sortie spatiale trois jours après le 24 décembre ?",
+            "De quelles nationalités sont les deux astronautes sortis de l'ISS ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "La première sortie des astronautes, le 24 décembre, a duré 6 heures et 20 minutes.",
+          "a": true,
+          "x": "Euronews le rapporte : elle n'avait pas permis de terminer la réparation.",
+          "vv": [
+            {
+              "q": "La première sortie a permis de terminer toute la réparation.",
+              "a": false,
+              "x": "Elle n'avait pas pu être terminée."
+            },
+            {
+              "q": "La réparation concerne un système de refroidissement de l'ISS.",
+              "a": true,
+              "x": "Il est défectueux."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel système de la Station spatiale internationale les astronautes réparent-ils ?",
+          "a": [
+            "refroidissement",
+            "Le refroidissement",
+            "système de refroidissement",
+            "Le système de refroidissement"
+          ],
+          "x": "Un système de refroidissement défectueux.",
+          "qv": [
+            "Quel système défectueux de l'ISS est en cours de réparation ?",
+            "Quelle panne a motivé deux sorties spatiales en trois jours ?",
+            "Que réparent Anil Menon et Joshua Kutryk ?",
+            "Quel équipement de l'ISS est réparé depuis le 24 décembre ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel missile balistique ukrainien a frappé une usine en Russie pour la première fois ?",
+          "c": [
+            "FP-7",
+            "Flamingo",
+            "Storm Shadow",
+            "ATACMS"
+          ],
+          "a": 0,
+          "x": "Le FP-7, selon Zelensky.",
+          "qv": [
+            "Comment s'appelle le missile balistique cité par Zelensky ?",
+            "Quel missile ukrainien a été utilisé pour la première fois contre une usine russe ?",
+            "Quel missile balistique Kiev a-t-il employé dimanche ?",
+            "Quel est le nom du missile ukrainien dont parle franceinfo ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Le système Flamingo est présenté comme facilement abattable.",
+          "a": true,
+          "x": "Kiev cherche des alternatives aux missiles occidentaux et à Flamingo.",
+          "vv": [
+            {
+              "q": "Le FP-7 est un missile occidental.",
+              "a": false,
+              "x": "Kiev cherche des alternatives aux missiles occidentaux."
+            },
+            {
+              "q": "Le FP-7 a visé une usine en Russie.",
+              "a": true,
+              "x": "Selon Zelensky."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nL'Américain Anil Menon et le Canadien Joshua Kutryk ont effectué dimanche 27 décembre une deuxième sortie dans l'espace, trois jours après une première de six heures et 20 minutes, pour réparer un système de refroidissement défectueux de l'ISS.\n\nTitre cette dépêche en **12 mots maximum**.",
+          "max": 90,
+          "model": "ISS : deuxième sortie spatiale en trois jours pour réparer le refroidissement",
+          "crit": [
+            "12 mots maximum",
+            "L'ISS ou la sortie spatiale est mentionnée",
+            "La réparation du refroidissement est claire",
+            "Aucun détail inventé"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
-    { "at": "11:00", "stories": [10, 11] },
-    { "at": "14:00", "stories": [12, 13] }
+    {
+      "at": "11:00",
+      "stories": [
+        10,
+        11
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        12,
+        13
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        14,
+        15
+      ]
+    }
   ]
 };
