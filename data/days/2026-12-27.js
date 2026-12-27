@@ -263,6 +263,72 @@ window.SCOOP_DAYS['2026-12-27'] = {
           "url": "https://www.letemps.ch/culture/ecrans/dans-la-serie-harry-potter-contre-toutes-attentes-la-magie-opere-encore"
         }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Cameroun : au moins neuf morts dans une bousculade avant un concert de Tiakola",
+      "sujet": "Un mouvement de foule meurtrier, une semaine après un premier incident en Côte d'Ivoire",
+      "text": "Au moins **neuf personnes**, majoritairement de jeunes filles selon les autorités sanitaires, sont mortes samedi 26 décembre dans une **bousculade** à l'entrée du stade militaire de **Yaoundé**, au Cameroun, avant un concert du rappeur français **Tiakola**. Des milliers de spectateurs tentaient d'accéder au stade, dont l'affluence aurait dépassé les prévisions, et le chanteur n'est finalement pas monté sur scène. Le ministre de l'Administration territoriale a évoqué lors d'un point presse nocturne « des événements tristes ». Le concert avait déjà été interrompu une semaine plus tôt à **Abidjan**, en Côte d'Ivoire.",
+      "why": "Les mouvements de foule lors d'événements de masse posent la question de la sécurité et de la responsabilité des organisateurs. Pour traiter ce genre de drame, vérifie toujours le bilan auprès des autorités : il évolue souvent dans les premières heures.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/27/au-cameroun-une-bousculade-avant-un-concert-de-tiakola-provoque-la-mort-d-au-moins-neuf-personnes_6825862_3212.html",
+          "titre": "Au Cameroun, une bousculade avant un concert de Tiakola provoque la mort d’au moins neuf personnes",
+          "extrait": "Le concert du rappeur français a de nouveau fait l’objet d’un mouvement de foule, samedi à Yaoundé, une semaine après l’interruption de son précédent spectacle à Abidjan."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html",
+          "titre": "Au moins neuf morts au Cameroun dans une bousculade avant un concert du rappeur Tiakola",
+          "extrait": "Le ministre de l'Administration territoriale du Cameroun a confirmé lors d'un point presse organisé en pleine nuit \"des bousculades à l'entrée\" du concert de l'artiste français, évoquant \"des événements tristes\"."
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9",
+          "titre": "Cameroun : une bousculade fait au moins neuf morts avant un concert du rappeur Tiakola à Yaoundé",
+          "extrait": "Neuf personnes, majoritairement des jeunes filles selon les autorités sanitaires, sont mortes à la suite d'une bousculade à l'entrée d'un concert du rappeur Tiakola à Yaoundé, au Cameroun."
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/afrique/concert-de-tiakola-au-cameroun-une-bousculade-fait-au-moins-neuf-morts-20261227_KSHSZWHGANACXHA6AHIXWXLXUQ/",
+          "titre": "Concert de Tiakola au Cameroun : une bousculade fait au moins neuf morts",
+          "extrait": "Les faits ont eu lieu dans un stade militaire de la capitale Yaoundé, alors que l’affluence aurait dépassé les prévisions. Le rappeur français n’est finalement pas monté sur scène."
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
+          "titre": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+          "extrait": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on."
+        }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Le BHV, grand magasin parisien, ferme définitivement après 170 ans d'histoire",
+      "sujet": "Faute de repreneur, l'enseigne du Marais baisse le rideau ce dimanche à 19 heures",
+      "text": "Le **BHV**, héritier du Bazar de l'Hôtel de Ville fondé en **1856** au 52 rue de Rivoli, à Paris, ferme définitivement ses portes **dimanche 27 décembre à 19 heures**, après **170 ans** d'existence. La succursale **BHV Parly 2**, dans les Yvelines, ferme en même temps. Faute de repreneurs, le grand magasin, confronté à des difficultés financières et à des tensions avec son propriétaire, n'a pas trouvé d'issue.",
+      "why": "La fermeture d'une enseigne historique illustre les difficultés du commerce de centre-ville et des grands magasins. Retiens la différence entre une cessation d'activité faute de repreneur et un redressement judiciaire.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
+          "titre": "Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire",
+          "extrait": "L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, fermeront définitivement leurs portes dimanche à 19 heures."
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261227-france-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-d%C3%A9finitivement-ses-portes",
+          "titre": "France: le BHV, emblématique grand magasin parisien, ferme définitivement ses portes",
+          "extrait": "Le Bazar de l'Hôtel de Ville (BHV) et ses deux locaux ferment définitivement leurs portes dimanche 27 décembre à 19h (18h TU), après 170 ans."
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/economie/4272192-20261227-paris-clap-fin-dimanche-mythique-grand-magasin-bhv",
+          "titre": "Paris : Clap de fin ce dimanche pour le mythique grand magasin BHV",
+          "extrait": "Faute de repreneurs, le BHV ferme ses portes après 170 ans d’existence. Entre difficultés financières et tensions avec son propriétaire, le grand magasin parisien n’a pas trouvé d’issue"
+        }
+      ]
     }
   ],
   "shorts": [],
@@ -735,6 +801,144 @@ window.SCOOP_DAYS['2026-12-27'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Dans quelle ville a eu lieu la bousculade avant le concert de Tiakola ?",
+          "c": [
+            "Yaoundé",
+            "Abidjan",
+            "Douala",
+            "Dakar"
+          ],
+          "a": 0,
+          "x": "Au stade militaire de Yaoundé, au Cameroun, samedi 26 décembre.",
+          "qv": [
+            "Quelle capitale a été le théâtre du drame avant le concert du rappeur français ?",
+            "Où se trouve le stade militaire où des spectateurs sont morts samedi ?",
+            "Dans quelle ville camerounaise le concert de Tiakola devait-il se tenir ?",
+            "Quelle ville accueillait le concert de Tiakola le 26 décembre ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Le rappeur Tiakola est monté sur scène malgré la bousculade.",
+          "a": false,
+          "x": "Selon Libération, il n'est finalement pas monté sur scène.",
+          "vv": [
+            {
+              "q": "Au moins neuf personnes sont mortes dans la bousculade à Yaoundé.",
+              "a": true,
+              "x": "C'est le bilan donné par plusieurs rédactions."
+            },
+            {
+              "q": "Le concert de Tiakola avait déjà été interrompu une semaine plus tôt à Abidjan.",
+              "a": true,
+              "x": "Le Monde rappelle cet incident précédent."
+            },
+            {
+              "q": "Les victimes sont majoritairement des hommes d'âge mûr.",
+              "a": false,
+              "x": "Selon les autorités sanitaires, il s'agit majoritairement de jeunes filles."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "En quelle année a été fondé le Bazar de l'Hôtel de Ville, dont le BHV est l'héritier ?",
+          "c": [
+            "1856",
+            "1789",
+            "1900",
+            "1946"
+          ],
+          "a": 0,
+          "x": "Il a été fondé en 1856 au 52 rue de Rivoli, d'où les 170 ans d'histoire.",
+          "qv": [
+            "Quelle année marque la création du Bazar de l'Hôtel de Ville ?",
+            "Depuis quelle date le BHV existe-t-il, au 52 rue de Rivoli ?",
+            "À quelle date remonte la fondation du grand magasin parisien qui ferme ?",
+            "En quelle année le magasin du Marais a-t-il ouvert ses portes ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quelle succursale du BHV, située dans les Yvelines, ferme aussi définitivement ?",
+          "a": [
+            "Parly 2",
+            "BHV Parly 2"
+          ],
+          "x": "Le BHV Parly 2 ferme en même temps que le magasin du Marais.",
+          "qv": [
+            "Quel centre commercial des Yvelines abrite le second magasin BHV qui ferme ?",
+            "Comment s'appelle la succursale yvelinoise du BHV ?",
+            "Quel autre magasin BHV, hors de Paris, baisse le rideau dimanche ?",
+            "Quelle succursale accompagne le magasin du Marais dans la fermeture ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Le BHV ferme ses portes faute de repreneurs.",
+          "a": true,
+          "x": "20 Minutes évoque aussi des difficultés financières et des tensions avec le propriétaire.",
+          "vv": [
+            {
+              "q": "La fermeture du BHV est prévue dimanche 27 décembre à 19 heures.",
+              "a": true,
+              "x": "Le Monde et RFI donnent cette heure."
+            },
+            {
+              "q": "Un repreneur a sauvé le BHV in extremis.",
+              "a": false,
+              "x": "Faute de repreneurs, la fermeture est définitive."
+            }
+          ]
+        },
+        {
+          "t": "match",
+          "q": "Associe chaque nom à son rôle dans l'actualité",
+          "pairs": [
+            [
+              "Tiakola",
+              "Rappeur français dont le concert à Yaoundé a tourné au drame"
+            ],
+            [
+              "Yaoundé",
+              "Capitale du Cameroun où a eu lieu la bousculade"
+            ],
+            [
+              "BHV",
+              "Grand magasin parisien fermé après 170 ans"
+            ],
+            [
+              "Parly 2",
+              "Succursale des Yvelines fermée en même temps"
+            ]
+          ],
+          "x": "Deux informations du week-end : un drame au Cameroun et la fin d'une enseigne historique."
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nAu moins neuf personnes sont mortes samedi 26 décembre dans une bousculade à l'entrée du stade militaire de Yaoundé, au Cameroun, avant un concert du rappeur français Tiakola. Des milliers de spectateurs tentaient d'entrer. Le chanteur n'est pas monté sur scène.\n\nTitre cette dépêche en **12 mots maximum**.",
+          "max": 90,
+          "model": "Cameroun : au moins neuf morts dans une bousculade avant un concert de Tiakola",
+          "crit": [
+            "12 mots maximum",
+            "Le bilan (au moins neuf morts) est clair",
+            "Yaoundé ou le Cameroun et le concert sont mentionnés",
+            "Aucun détail inventé"
+          ]
+        }
+      ]
     }
+  ],
+  "updates": [
+    { "at": "11:00", "stories": [10, 11] }
   ]
 };
