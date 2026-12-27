@@ -548,13 +548,22 @@ window.SCOOP_DAYS['2026-12-27'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/sciences/espace/nouvelle-sortie-spatiale-de-deux-astronautes-de-l-iss-pour-effectuer-une-reparation-du-systeme-de-refroidissement_8346047.html#xtor=RSS-3-[lestitres]", titre: 'Nouvelle sortie spatiale de deux astronautes de l\'ISS pour effectuer une réparation du système de refroidissement', extrait: 'Après une première tentative de six heures, la veille de Noël, Anil Meson et Joshua Kutryk poursuivent leurs essais pour trouver une solution' },
+          "url": "https://www.franceinfo.fr/sciences/espace/nouvelle-sortie-spatiale-de-deux-astronautes-de-l-iss-pour-effectuer-une-reparation-du-systeme-de-refroidissement_8346047.html#xtor=RSS-3-[lestitres]",
+          "titre": "Nouvelle sortie spatiale de deux astronautes de l'ISS pour effectuer une réparation du système de refroidissement",
+          "extrait": "Après une première tentative de six heures, la veille de Noël, Anil Meson et Joshua Kutryk poursuivent leurs essais pour trouver une solution"
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/sciences/les-images-de-la-nouvelle-sortie-de-deux-astronautes-dans-l-espace-pour-reparer-l-iss-20261227", titre: 'Les images de la nouvelle sortie de deux astronautes dans l’espace pour réparer l’ISS', extrait: 'L’Américain Anil Menon et le Canadien Joshua Kutryk ont poursuivi ce dimanche 27 décembre des travaux de réparation d’un système de refroidissement défectueux du laboratoire de la Station spatiale internationale.' },
+          "url": "https://www.lefigaro.fr/sciences/les-images-de-la-nouvelle-sortie-de-deux-astronautes-dans-l-espace-pour-reparer-l-iss-20261227",
+          "titre": "Les images de la nouvelle sortie de deux astronautes dans l’espace pour réparer l’ISS",
+          "extrait": "L’Américain Anil Menon et le Canadien Joshua Kutryk ont poursuivi ce dimanche 27 décembre des travaux de réparation d’un système de refroidissement défectueux du laboratoire de la Station spatiale internationale."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/27/deux-astronautes-effectuent-une-2e-sortie-spatiale-pour-reparer-le-refroidissement-de-liss", titre: 'ISS : deux astronautes dans l’espace pour réparer le système de refroidissement', extrait: 'Le duo avait déjà effectué une sortie dans l\'espace de six heures et 20 minutes le 24 décembre pour tenter d\'effectuer les réparations mais n\'avait pas pu les terminer.' },
+          "url": "https://fr.euronews.com/2026/12/27/deux-astronautes-effectuent-une-2e-sortie-spatiale-pour-reparer-le-refroidissement-de-liss",
+          "titre": "ISS : deux astronautes dans l’espace pour réparer le système de refroidissement",
+          "extrait": "Le duo avait déjà effectué une sortie dans l'espace de six heures et 20 minutes le 24 décembre pour tenter d'effectuer les réparations mais n'avait pas pu les terminer."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/sciences/deux-astronautes-se-rendent-deux-fois-en-trois-jours-dans-l-espace-pour-une-reparation-technique-sur-l-iss"
@@ -570,11 +579,47 @@ window.SCOOP_DAYS['2026-12-27'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html#xtor=RSS-3-[lestitres]", titre: 'Volodymyr Zelensky affirme que l\'Ukraine a frappé une usine en Russie pour la première fois avec son missile balistique FP-7', extrait: 'Kiev est à la recherche d\'alternatives aux missiles occidentaux et à son système Flamingo facilement abattable.' },
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-affirme-que-l-ukraine-a-frappe-une-usine-en-russie-pour-la-premiere-fois-avec-son-missile-balistique-fp-7_8346053.html#xtor=RSS-3-[lestitres]",
+          "titre": "Volodymyr Zelensky affirme que l'Ukraine a frappé une usine en Russie pour la première fois avec son missile balistique FP-7",
+          "extrait": "Kiev est à la recherche d'alternatives aux missiles occidentaux et à son système Flamingo facilement abattable."
+        },
         {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/international/en-ukraine-une-personne-a-ete-tuee-en-plein-jour-dans-une-attaque-russe-20261227"
         }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Bangladesh : Sheikh Hasina menacée d'arrestation si elle rentre d'exil, des manifestations rivales éclatent",
+      "sujet": "L'ex-Première ministre, condamnée à mort par contumace, veut revenir après plus de deux ans d'exil",
+      "text": "Le procureur général du **Bangladesh** a déclaré dimanche que l'ex-Première ministre **Sheikh Hasina** serait **immédiatement arrêtée** si elle rentrait au pays. Elle vit depuis plus de deux ans en **exil en Inde** et a été **condamnée à mort par contumace**. Son parti affirme qu'elle prévoit de passer la frontière lundi 28 décembre, au poste de **Petrapole**, où la sécurité est renforcée. Des **manifestants rivaux** se sont mobilisés au Bangladesh à l'annonce de ce retour.",
+      "why": "Une dirigeante en exil, condamnée par contumace, veut rentrer malgré la menace d'arrestation : retiens les mots « exil », « par contumace » et la date du lundi 28 décembre.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/asie-pacifique/20261227-sheikh-hasina-ex-premi%C3%A8re-ministre-du-bangladesh-menac%C3%A9e-d-arrestation-%C3%A0-son-retour", titre: 'Sheikh Hasina, ex-Première ministre du Bangladesh, menacée d\'arrestation à son retour', extrait: 'L\'ex-Première ministre bangladaise en fuite, Sheikh Hasina, sera immédiatement arrêtée si elle rentre au pays, a déclaré dimanche le procureur général du Bangladesh. Elle vit depuis deux ans en exil en Inde, condamnée à mort par contumace p...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261227-bangladesh-%C3%A0-la-fronti%C3%A8re-des-soutiens-en-nombre-pour-le-retour-de-sheikh-hasina-et-la-s%C3%A9curit%C3%A9-renforc%C3%A9e", titre: 'Bangladesh: à la frontière, des soutiens en nombre pour le retour de Sheikh Hasina et la sécurité renforcée', extrait: 'En Inde, les préparatifs s\'accélèrent au poste-frontière de Petrapole, où l\'ex-Première ministre prévoit de rentrer lundi 28 décembre. La femme politique veut revenir après plus de deux ans d\'exil en Inde, où elle s\'était réfugiée depuis le...' },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss", titre: 'Rival protests erupt in Bangladesh over Hasina’s return plans', extrait: 'Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.' }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Mistral AI confirme avoir subi une cyberattaque en novembre",
+      "sujet": "Le champion français de l'intelligence artificielle reconnaît des intrusions dans certains de ses espaces de travail",
+      "text": "**Mistral AI** a confirmé dimanche avoir été victime d'une **cyberattaque** survenue au mois de **novembre**, avec des **intrusions** dans certains de ses espaces de travail. L'entreprise parle d'un « accès non autorisé de tiers » à « une part très mineure de son infrastructure » et précise que les **clients concernés** ont tous été prévenus par mail.",
+      "why": "Même les champions de l'IA sont ciblés : retiens que l'attaque date de novembre, qu'elle a été annoncée dimanche et que les clients concernés ont été informés par mail.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html#xtor=RSS-3-[lestitres]", titre: 'Mistral AI confirme avoir été victime d\'une cyberattaque, avec des intrusions dans certains de ses espaces de travail', extrait: 'La cyberattaque a eu lieu au mois de novembre, annonce Mistral AI dimanche. Le groupe précise que les clients concernés ont tous été tenus au courant par mail.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/economie/economie-numerique/le-champion-francais-de-lintelligence-artificielle-mistral-ai-victime-dune-cyberattaque-20261227_RJ4GHAD7QZELFAG5DJ5K47J3FM/", titre: 'Le champion français de l’intelligence artificielle Mistral AI victime d’une cyberattaque', extrait: 'L’entreprise a reconnu ce dimanche auprès de «Libération» «l’accès non autorisé de tiers» à «une part très mineure de son infrastructure». Selon le site spécialisé «FrenchBreaches», la faille pourrait remonter à plusieurs semaines et avoir ...' }
       ]
     }
   ],
@@ -1399,6 +1444,109 @@ window.SCOOP_DAYS['2026-12-27'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Que risque Sheikh Hasina si elle rentre au Bangladesh, selon le procureur général ?",
+          "c": [
+            "Une arrestation immédiate",
+            "Une expulsion vers l'Inde",
+            "Une assignation à résidence",
+            "Rien, elle est graciée"
+          ],
+          "a": 0,
+          "x": "Le procureur général a déclaré qu'elle serait immédiatement arrêtée.",
+          "qv": [
+            "Que dit le procureur général du Bangladesh à propos du retour de Sheikh Hasina ?",
+            "Quelle menace pèse sur Sheikh Hasina si elle rentre d'exil ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Sheikh Hasina vit en exil en Inde depuis plus de deux ans.",
+          "a": true,
+          "x": "France 24 et RFI le rapportent.",
+          "vv": [
+            {
+              "q": "Sheikh Hasina vit en exil en France.",
+              "a": false,
+              "x": "Elle est exilée en Inde."
+            },
+            {
+              "q": "Sheikh Hasina a été condamnée à mort par contumace.",
+              "a": true,
+              "x": "Elle a été condamnée en son absence."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel jour Sheikh Hasina prévoit-elle de rentrer au Bangladesh (jour de la semaine) ?",
+          "a": [
+            "lundi",
+            "Lundi",
+            "le lundi",
+            "lundi 28 décembre"
+          ],
+          "x": "Lundi 28 décembre, via le poste-frontière de Petrapole.",
+          "qv": [
+            "Quel jour de la semaine Sheikh Hasina veut-elle passer la frontière ?",
+            "Quel jour son parti annonce-t-il son retour ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quand la cyberattaque contre Mistral AI a-t-elle eu lieu ?",
+          "c": [
+            "En novembre",
+            "En décembre, dimanche",
+            "En octobre",
+            "En janvier"
+          ],
+          "a": 0,
+          "x": "Elle a eu lieu en novembre et a été annoncée dimanche.",
+          "qv": [
+            "À quel mois remonte l'attaque subie par Mistral AI ?",
+            "Quand Mistral AI a-t-elle été piratée ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Mistral AI affirme que les clients concernés ont tous été prévenus par mail.",
+          "a": true,
+          "x": "Selon franceinfo.",
+          "vv": [
+            {
+              "q": "Mistral AI n'a prévenu aucun client.",
+              "a": false,
+              "x": "Tous les clients concernés ont été prévenus par mail."
+            },
+            {
+              "q": "Mistral AI parle d'une part très mineure de son infrastructure touchée.",
+              "a": true,
+              "x": "Selon Libération."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe procureur général du Bangladesh a déclaré dimanche que l'ex-Première ministre Sheikh Hasina, en exil en Inde et condamnée à mort par contumace, serait immédiatement arrêtée si elle rentrait au pays, alors que son parti annonce son retour lundi.\n\nTitre cette dépêche en **12 mots maximum**.",
+          "max": 90,
+          "model": "Bangladesh : Sheikh Hasina menacée d'arrestation si elle rentre d'exil",
+          "crit": [
+            "12 mots maximum",
+            "Sheikh Hasina ou le Bangladesh est mentionné",
+            "La menace d'arrestation est claire",
+            "Aucun détail inventé"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1421,6 +1569,13 @@ window.SCOOP_DAYS['2026-12-27'] = {
       "stories": [
         14,
         15
+      ]
+    },
+    {
+      "at": "21:00",
+      "stories": [
+        16,
+        17
       ]
     }
   ]
