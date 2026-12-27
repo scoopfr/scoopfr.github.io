@@ -1,5 +1,5 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-27T17:47:11.911Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-27T21:52:53.703Z' }, /*DATA*/{
  "date": "2026-12-27",
  "videos": [
   {
@@ -43,10 +43,10 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-27T17:47:11.911Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "mp-Pr-IwrvA",
-   "source": "Le Monde",
-   "title": "Au concert de Tiakola, au moins 21 personnes décèdent dans une bousculade",
-   "published": "2026-12-27T16:31:36+00:00",
+   "id": "yTJn0u3hBb0",
+   "source": "euronews",
+   "title": "Au moins 21 morts dans une bousculade avant un concert du rappeur Tiakola au Cameroun",
+   "published": "2026-12-27T18:27:32+00:00",
    "story": 10,
    "curated": false
   },
@@ -56,6 +56,110 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-27T17:47:11.911Z' }, /*DAT
    "title": "La Russie frappe Kyiv avec des missiles balistiques à l'expiration de la trêve de Noël",
    "published": "2026-12-26T13:52:14+00:00",
    "story": 15,
+   "curated": false
+  },
+  {
+   "id": "DkD-oieXYNA",
+   "source": "Le Monde",
+   "title": "Au Bangladesh, le retour de l’ancienne première ministre Sheikh Hasina ravive des tensions",
+   "published": "2026-12-26T17:32:26+00:00",
+   "story": 16,
+   "curated": false
+  },
+  {
+   "id": "zabmbtiNmF8",
+   "source": "TF1 INFO",
+   "title": "Crans-Montana : la parole d'un survivant, Hugo, brûlé au 3e degré",
+   "published": "2026-12-27T21:39:17+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "m_OJx_AhVMI",
+   "source": "Le Parisien",
+   "title": "Incendies, arrestation de Maduro, Céline Dion... les images marquantes de 2026",
+   "published": "2026-12-27T20:03:41+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "qU0IjghT2DI",
+   "source": "France Inter",
+   "title": "Qui pour incarner les combats féministes aujourd’hui ?",
+   "published": "2026-12-27T20:00:07+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "JwisLahBYPc",
+   "source": "TF1 INFO",
+   "title": "Une statue de la Vierge vandalisée à la Seyne-sur-Mer",
+   "published": "2026-12-27T19:37:42+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "9ikceCC4lYI",
+   "source": "TF1 INFO",
+   "title": "La Grande Motte : une fillette décède après une chute dans un manège",
+   "published": "2026-12-27T19:05:16+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "y_NEtKEZ26Q",
+   "source": "franceinfo",
+   "title": "Peter Gabriel raconte sa vision de la musique",
+   "published": "2026-12-27T19:01:54+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "aQoPqeXjyio",
+   "source": "France Culture",
+   "title": "1939 : cette machine s'est mise à rire toute seule",
+   "published": "2026-12-27T19:01:49+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "gW7aqfsRlPc",
+   "source": "Brut",
+   "title": "Cet auteur a été arrêté car il est soupçonné d’avoir écrit un livre qui aurait inspiré un meurtre.",
+   "published": "2026-12-27T19:00:47+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "rVEnghWZ0lE",
+   "source": "TV5MONDE Info",
+   "title": "Liban: de nouvelles frappes israéliennes",
+   "published": "2026-12-27T18:58:59+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ZiJeIXWFjRA",
+   "source": "France Inter",
+   "title": "[Rediffusion] Femmes dans la mythologie : \"On les rend mauvaises\"",
+   "published": "2026-12-27T18:15:00+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ObNx5e76T88",
+   "source": "TF1 INFO",
+   "title": "Un chien coincé entre deux murs finalement sauvé par les pompiers",
+   "published": "2026-12-27T18:05:30+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "fJZxQ3XdOiY",
+   "source": "Le Parisien",
+   "title": "Un nouvel an sous la neige ?",
+   "published": "2026-12-27T18:04:58+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -139,6 +243,14 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-27T17:47:11.911Z' }, /*DAT
    "curated": false
   },
   {
+   "id": "52PM8n0W6dc",
+   "source": "euronews",
+   "title": "Présidentielle en Serbie : le mouvement étudiant veut transformer l’essai",
+   "published": "2026-12-27T16:13:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
    "id": "jw5BnSoBmpE",
    "source": "RFI",
    "title": "Xénophobie : L'identité nationale ne nous résume pas",
@@ -207,118 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-27T17:47:11.911Z' }, /*DAT
    "source": "France Inter",
    "title": "2026, une année marquée par l'accélération des progrès de l'IA",
    "published": "2026-12-27T12:00:03+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "GybCo365Nq8",
-   "source": "France Inter",
-   "title": "Écrire sans les autres : l'échec du Splendid",
-   "published": "2026-12-27T11:30:17+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "OaVLcQXR9fQ",
-   "source": "France Culture",
-   "title": "La viande a-t-elle fait grossir notre cerveau ?",
-   "published": "2026-12-27T11:00:16+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "igfoU3WeXT8",
-   "source": "France Inter",
-   "title": "Maxime Chattam : l'étude scientifique qui a débloqué son roman de requin blanc",
-   "published": "2026-12-27T11:00:12+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "y64nccKxthU",
-   "source": "TF1 INFO",
-   "title": "Comment des escrocs soutirent de l'argent aux propriétaires d'animaux disparus",
-   "published": "2026-12-27T09:47:57+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "BSM64nBFrWU",
-   "source": "franceinfo",
-   "title": "Disparition de Joy : la piste accidentelle privilégiée",
-   "published": "2026-12-27T09:04:40+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "wV1RkTOzwQA",
-   "source": "France Inter",
-   "title": "[Rediffusion] Mahaut Drama : les jeans slim, ennemis de la fertilité ?",
-   "published": "2026-12-27T09:00:35+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "mPVZlXlny-A",
-   "source": "Libération",
-   "title": "Les trois piliers de la méthode Mélenchon - Partie 9",
-   "published": "2026-12-27T09:00:30+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "_UNjQvDUOTA",
-   "source": "AFP",
-   "title": "Les Iraniens étranglés par la vie chère",
-   "published": "2026-12-27T08:02:07+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "R14puMc9Epo",
-   "source": "franceinfo",
-   "title": "1 000 par naissance dans cette commune de Moselle",
-   "published": "2026-12-27T07:01:20+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "iktjcOWo65w",
-   "source": "TF1 INFO",
-   "title": "Une photographe la tête dans les étoiles",
-   "published": "2026-12-26T21:49:07+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "DSS46cKIsME",
-   "source": "franceinfo",
-   "title": "Le défi de Mattéo Lutun",
-   "published": "2026-12-26T21:00:54+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "mp_49LDkHlE",
-   "source": "France Inter",
-   "title": "Présidentielle : Cédric Klapisch porte \"un regard déçu\" sur l'élection à venir",
-   "published": "2026-12-26T21:00:00+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "UwnNFZVOrXk",
-   "source": "France Inter",
-   "title": "Quand les métayers togolais goûtent à la fêve de cacao qu'ils produisent. #chocolate #food",
-   "published": "2026-12-26T20:30:23+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "zaWRereVAxI",
-   "source": "TF1 INFO",
-   "title": "Une mère et son fils percutés par deux trains : le pronostic vital de l'enfant est toujours engagé",
-   "published": "2026-12-26T20:20:57+00:00",
    "story": null,
    "curated": false
   }
