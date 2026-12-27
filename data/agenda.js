@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2026-12-26T09:20:00+01:00",
-  "from": "2026-12-26",
-  "to": "2027-01-02",
+  "updated": "2026-12-27T09:05:00+01:00",
+  "from": "2026-12-27",
+  "to": "2027-01-03",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -307,6 +307,25 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
+        "id": "par-2026-12-27-greve-opera",
+        "date": "2026-12-27",
+        "fin": "2026-12-31",
+        "titre": "Grève à l'Opéra de Paris (Sud Spectacle) : préavis jusqu'au 31 décembre, représentation de « Turandot » du 27 décembre incertaine",
+        "lieu": "Opéra national de Paris (Palais Garnier et Opéra Bastille)",
+        "type": "greve",
+        "note": "11 représentations annulées depuis le 27 novembre selon Stéphane Larue (21 décembre). Horaire de « Turandot » non précisé ; la source ne dit pas si le préavis est prolongé après le 31 décembre.",
+        "sources": [
+          {
+            "name": "Stéphane Larue",
+            "url": "https://stephanelarue.com/opera-de-paris-la-greve-touche-une-neuvieme-journee-11-spectacles-annules/"
+          },
+          {
+            "name": "Sortir à Paris",
+            "url": "https://www.sortiraparis.com/en/news/in-paris/guides/360011-things-to-do-in-paris-on-thursday-december-31-2026-outings-and-events-of-the-day"
+          }
+        ]
+      },
+      {
         "id": "par-2026-12-30-ordinary-hero",
         "date": "2026-12-30",
         "titre": "Projection gratuite de « Ordinary Hero » (VOSTFR)",
@@ -479,6 +498,20 @@ window.SCOOP_AGENDA = {
           {
             "name": "Évous (Nouvel An 2027 en France)",
             "url": "https://www.evous.fr/Guides-France/nouvel-an-en-France-les-meilleurs-reveillons-villes-par-villes/"
+          }
+        ]
+      },
+      {
+        "id": "lil-2026-12-31-pere-noel-ordure",
+        "date": "2026-12-31",
+        "titre": "« Le père Noël est une ordure » au Théâtre Sébastopol",
+        "lieu": "Théâtre Sébastopol, Lille",
+        "type": "culture",
+        "note": "Horaire et prix non précisés dans la source.",
+        "sources": [
+          {
+            "name": "Info-Lux",
+            "url": "https://www.info-lux.com/que-faire-a-lille-ce-mois-ci-agenda-evenements/pays/france/haut-de-france/nord/lille/"
           }
         ]
       }
@@ -729,21 +762,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "mrs-2026-village-noel-palais",
-        "date": "2026-12-19",
-        "fin": "2026-12-26",
-        "titre": "Village de Noël au Palais Longchamp, nocturne du solstice le 21 décembre",
-        "lieu": "Plateau du parc Longchamp (4e)",
-        "type": "culture",
-        "note": "Fermé le 25 décembre. Lundi 21, nocturne jusqu'à 19 h pour voir le soleil couchant s'aligner avec le Palais Longchamp. Horaires d'ouverture non précisés. Le feu d'artifice et le spectacle de drones du week-end précédent ont été annulés (pluie et vent), sans nouvelle date connue.",
-        "sources": [
-          {
-            "name": "Fréquence Sud",
-            "url": "https://www.frequence-sud.fr/art-24100-les_festivites_de_noel_a_marseille__marche_de_noel__patinoire__feu_d_artifice_et_drones____decouvrez_le_programme_2026_marseille"
-          }
-        ]
-      },
-      {
         "id": "mrs-2026-12-30-hockey-spartiates-nice",
         "date": "2026-12-30",
         "titre": "Hockey sur glace : Spartiates de Marseille - Nice",
@@ -772,6 +790,10 @@ window.SCOOP_AGENDA = {
           {
             "name": "Fréquence Sud",
             "url": "https://www.frequence-sud.fr/art-107567-drones_et_feu_d_artifice_sur_le_vieux-port__rendez-vous_le_dimanche_20_decembre_a_19h_a_marseille_marseille"
+          },
+          {
+            "name": "Le Bonbon Marseille",
+            "url": "https://lebonbon.fr/marseille/news/nouvel-an-2027-a-marseille-8-meilleures-soirees-31-decembre/"
           }
         ]
       },
@@ -802,6 +824,36 @@ window.SCOOP_AGENDA = {
           {
             "name": "Stéphane Larue (réveillon à Marseille, 18 décembre)",
             "url": "https://stephanelarue.com/reveillon-du-nouvel-an-2026-a-marseille-les-soirees-et-sorties-du-31-decembre/"
+          }
+        ]
+      },
+      {
+        "id": "mrs-2026-12-31-station-des-amis",
+        "date": "2026-12-31",
+        "heure": "20:00",
+        "titre": "Réveillon avec DJ et food trucks à La Station des Amis",
+        "lieu": "La Station des Amis, Pointe-Rouge (8e)",
+        "type": "culture",
+        "note": "De 20 h à 6 h selon Le Bonbon (30 à 35 €).",
+        "sources": [
+          {
+            "name": "Le Bonbon Marseille",
+            "url": "https://lebonbon.fr/marseille/news/nouvel-an-2027-a-marseille-8-meilleures-soirees-31-decembre/"
+          }
+        ]
+      },
+      {
+        "id": "mrs-2026-12-31-frequence-rnb",
+        "date": "2026-12-31",
+        "heure": "22:00",
+        "titre": "« R&B 31 Party » pour le réveillon",
+        "lieu": "Fréquence, 31-33 rue d'Endoume (7e)",
+        "type": "culture",
+        "note": "De 22 h à 2 h, entrée 15 €.",
+        "sources": [
+          {
+            "name": "Le Bonbon Marseille",
+            "url": "https://lebonbon.fr/marseille/news/nouvel-an-2027-a-marseille-8-meilleures-soirees-31-decembre/"
           }
         ]
       }
@@ -855,21 +907,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "tls-2026-12-23-miro-abattoirs",
-        "date": "2026-12-23",
-        "fin": "2026-12-26",
-        "titre": "Visite guidée de l'exposition « Joan Miró – Protestation »",
-        "lieu": "Les Abattoirs (musée d'art moderne et contemporain)",
-        "type": "culture",
-        "note": "Visites les 23 et 26 décembre ; horaire non précisé dans la source.",
-        "sources": [
-          {
-            "name": "Toulouse Tourisme (agenda)",
-            "url": "https://www.toulouse-tourisme.com/sortir-a-toulouse/"
-          }
-        ]
-      },
-      {
         "id": "tls-2026-serge-pey",
         "date": "2026-12-23",
         "fin": "2026-12-31",
@@ -900,20 +937,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Toulouse Tourisme (agenda)",
             "url": "https://www.toulouse-tourisme.com/sortir-a-toulouse/"
-          }
-        ]
-      },
-      {
-        "id": "tls-2026-12-26-candlelight-noel",
-        "date": "2026-12-26",
-        "titre": "Concert Candlelight « Les classiques de Noël » (quatuor)",
-        "lieu": "Chapelle de l'Hôtel-Dieu Saint-Jacques",
-        "type": "culture",
-        "note": "Environ 60 minutes ; heure de début et prix non précisés dans la source.",
-        "sources": [
-          {
-            "name": "JDS Toulouse (24 décembre)",
-            "url": "https://www.jds.fr/toulouse/agenda/que-faire-a-toulouse-ce-week-end-de-noel-du-25-au-27-decembre-2026-7-idees-pour-en-profiter-a-fond-1908255_A"
           }
         ]
       },
@@ -960,6 +983,21 @@ window.SCOOP_AGENDA = {
           {
             "name": "JDS Toulouse (24 décembre)",
             "url": "https://www.jds.fr/toulouse/agenda/que-faire-a-toulouse-ce-week-end-de-noel-du-25-au-27-decembre-2026-7-idees-pour-en-profiter-a-fond-1908255_A"
+          }
+        ]
+      },
+      {
+        "id": "tls-2026-12-29-jeux-aquatiques",
+        "date": "2026-12-29",
+        "fin": "2026-12-30",
+        "heure": "10:00",
+        "titre": "Jeux aquatiques gonflables dans les piscines municipales",
+        "lieu": "Piscine Alban-Minville (29 et 30 décembre, 10 h - 16 h 30) et piscine Alex-Jany (29 décembre, 14 h - 16 h)",
+        "type": "autre",
+        "sources": [
+          {
+            "name": "Toulouse Métropole",
+            "url": "https://metropole.toulouse.fr/actualites/le-plein-de-sorties-pour-les-vacances-de-noel"
           }
         ]
       },
