@@ -1,29 +1,21 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-27T11:36:03.978Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-27T17:47:11.911Z' }, /*DATA*/{
  "date": "2026-12-27",
  "videos": [
   {
-   "id": "bxVAqPyWeIo",
+   "id": "tQZMDL08vNU",
    "source": "franceinfo",
-   "title": "Teddy Riner s'interpose dans une bagarre à Saint-Ouen",
-   "published": "2026-12-26T17:13:36+00:00",
+   "title": "Premier meeting de Teddy Riner",
+   "published": "2026-12-27T14:36:04+00:00",
    "story": 0,
    "curated": false
   },
   {
-   "id": "To3ioGE1fPI",
-   "source": "franceinfo",
-   "title": "Liban : un chef militaire du Hezbollah t*é dans une frappe israélienne",
-   "published": "2026-12-27T11:31:43+00:00",
-   "story": 2,
-   "curated": false
-  },
-  {
-   "id": "pUIhG1ZcG_Y",
+   "id": "xAYlPiNdcjo",
    "source": "euronews",
-   "title": "La Russie frappe Kyiv avec des missiles balistiques à l'expiration de la trêve de Noël",
-   "published": "2026-12-26T13:52:14+00:00",
-   "story": 3,
+   "title": "Liban : Israël élimine le chef d'état-major du Hezbollah",
+   "published": "2026-12-27T15:04:34+00:00",
+   "story": 2,
    "curated": false
   },
   {
@@ -48,6 +40,174 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-27T11:36:03.978Z' }, /*DAT
    "title": "Tchad: l'armée frappée par Boko Haram",
    "published": "2026-12-27T09:30:17+00:00",
    "story": 8,
+   "curated": false
+  },
+  {
+   "id": "mp-Pr-IwrvA",
+   "source": "Le Monde",
+   "title": "Au concert de Tiakola, au moins 21 personnes décèdent dans une bousculade",
+   "published": "2026-12-27T16:31:36+00:00",
+   "story": 10,
+   "curated": false
+  },
+  {
+   "id": "pUIhG1ZcG_Y",
+   "source": "euronews",
+   "title": "La Russie frappe Kyiv avec des missiles balistiques à l'expiration de la trêve de Noël",
+   "published": "2026-12-26T13:52:14+00:00",
+   "story": 15,
+   "curated": false
+  },
+  {
+   "id": "i9Q9JM-z3AQ",
+   "source": "Brut",
+   "title": "Les dix \"c’est quoi ?\" les plus recherchés sur Google en France en 2026.",
+   "published": "2026-12-27T17:30:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Ad9J9dvgnUA",
+   "source": "France Inter",
+   "title": "La personnalité d'Adjani a été une sorte d'amoureuse secrète, selon Cyril Brody #fans #film",
+   "published": "2026-12-27T17:30:24+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "dqMgCXXUNzo",
+   "source": "Le Parisien",
+   "title": "Parisiens et touristes disent au revoir au BHV",
+   "published": "2026-12-27T17:04:33+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "G5pegfIt6B8",
+   "source": "franceinfo",
+   "title": "La marche contre le racisme arrive à son terme",
+   "published": "2026-12-27T17:01:55+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "9EiQVbG-CYU",
+   "source": "Le Monde",
+   "title": "D'où vient ce célèbre surnom d'Emmanuel Macron ?",
+   "published": "2026-12-27T17:00:36+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "_sxY5fOI7dA",
+   "source": "TV5MONDE Info",
+   "title": "Éthiopie: lutter contre le tabou des règles",
+   "published": "2026-12-27T17:00:29+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ex2TnIY5uys",
+   "source": "France Inter",
+   "title": "Aldebert : \"La nostalgie, c'est une espèce de pinceau qui enlumine tout ce qu'on a vécu\"",
+   "published": "2026-12-27T17:00:10+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "5erNq7XGeTI",
+   "source": "TF1 INFO",
+   "title": "Faut-il craindre une attaque imminente des États-Unis sur Cuba ?",
+   "published": "2026-12-27T16:54:17+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "um4fWOxY8s0",
+   "source": "France Inter",
+   "title": "Il n'y a aucun monde où vous n'allez pas aimer cette vidéo",
+   "published": "2026-12-27T16:45:05+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "IsGzSGHQjYs",
+   "source": "Le Parisien",
+   "title": "La face sombre de Sylvain Durif, le « Christ cosmique »",
+   "published": "2026-12-27T16:26:42+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "jw5BnSoBmpE",
+   "source": "RFI",
+   "title": "Xénophobie : L'identité nationale ne nous résume pas",
+   "published": "2026-12-27T16:00:04+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "_bLBNe4YSDM",
+   "source": "TF1 INFO",
+   "title": "Adolescente de 15 ans disparue : opération de pompage du canal en cours",
+   "published": "2026-12-27T15:50:22+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "twRjR5u4gy0",
+   "source": "Le Parisien",
+   "title": "Un passager filme le déraillement de son train à Taïwan",
+   "published": "2026-12-27T15:16:13+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "bDhiKlDouoA",
+   "source": "Brut",
+   "title": "David Fincher et la violence au cinéma",
+   "published": "2026-12-27T15:02:03+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "NvQKBZQ1j0Q",
+   "source": "franceinfo",
+   "title": "Sept conseils pour bien préparer son Dry January",
+   "published": "2026-12-27T15:00:33+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "16e5PkSJF5w",
+   "source": "TV5MONDE Info",
+   "title": "Maroc: le festival Zamane aux portes du désert",
+   "published": "2026-12-27T14:30:58+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "mrDI_nouT0Q",
+   "source": "Le Parisien",
+   "title": "La foule devant le BHV à quelques heures de sa fermeture définitive",
+   "published": "2026-12-27T12:41:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "7hcNBoYk8Dk",
+   "source": "Brut",
+   "title": "Qui est l’athlète de l’année 2026 ?",
+   "published": "2026-12-27T12:30:31+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "6ptxJEFsb9s",
+   "source": "France Inter",
+   "title": "2026, une année marquée par l'accélération des progrès de l'IA",
+   "published": "2026-12-27T12:00:03+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -159,166 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-27T11:36:03.978Z' }, /*DAT
    "source": "TF1 INFO",
    "title": "Une mère et son fils percutés par deux trains : le pronostic vital de l'enfant est toujours engagé",
    "published": "2026-12-26T20:20:57+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "68_sZH-JSlc",
-   "source": "TF1 INFO",
-   "title": "Disparition d'une adolescente de 15 ans : les recherches pour retrouver Joy se poursuivent",
-   "published": "2026-12-26T19:52:23+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "nwvYFTnwJS4",
-   "source": "HugoDécrypte",
-   "title": "Joy Valentin, une adolescente de 15 ans, est portée disparue en Meurthe-et-moselle",
-   "published": "2026-12-26T19:32:48+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "PSsmfm0VtJ4",
-   "source": "franceinfo",
-   "title": "Les jumeaux du groupe Tokio Hotel reviennent sur leur adolescence",
-   "published": "2026-12-26T19:01:25+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "n4y_jtgN6LA",
-   "source": "France Inter",
-   "title": "L'album grunge caché de Mariah Carey",
-   "published": "2026-12-26T19:00:08+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "TsaerjB2XxA",
-   "source": "euronews",
-   "title": "Après l'incident du missile, la Finlande signale une nouvelle incursion présumée d'un avion...",
-   "published": "2026-12-26T18:36:56+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "mQK-vWHjV10",
-   "source": "TV5MONDE Info",
-   "title": "Russie-Ukraine: nouvelles frappes dès la fin de la trêve",
-   "published": "2026-12-26T18:17:07+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "LIDmXk_Qs0w",
-   "source": "France Inter",
-   "title": "[Rediffusion] Comment les images nourrissent la honte",
-   "published": "2026-12-26T18:15:27+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "DkD-oieXYNA",
-   "source": "Le Monde",
-   "title": "Au Bangladesh, le retour de l’ancienne première ministre Sheikh Hasina ravive des tensions",
-   "published": "2026-12-26T17:32:26+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "IcStUeG7VNI",
-   "source": "France Inter",
-   "title": "[Rediffusion] Comment apprendre à lire à ses enfants dès 3 ans ? #lecture #books",
-   "published": "2026-12-26T17:30:21+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Z5RqFLEKwNc",
-   "source": "Le Parisien",
-   "title": "Un homme violent arrêté grâce au signal d'appel au secours",
-   "published": "2026-12-26T16:10:51+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "8DkMhGsNPrM",
-   "source": "Brut",
-   "title": "Ce prof a rencontré les chefs des plus puissantes organisations criminelles du monde",
-   "published": "2026-12-26T16:00:57+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "FjAueA4bJts",
-   "source": "franceinfo",
-   "title": "Kim Jong-un inaugure une nouvelle station de ski",
-   "published": "2026-12-26T16:00:50+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "rhkbBpfDAGc",
-   "source": "TV5MONDE Info",
-   "title": "Sarah Lélé : son rêve, une tournée en Afrique",
-   "published": "2026-12-26T16:00:04+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "FGUpCoWKdVY",
-   "source": "franceinfo",
-   "title": "Les carpes qui défient le vieillissement",
-   "published": "2026-12-26T15:01:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "toTEJ9H7d5A",
-   "source": "Brut",
-   "title": "Que pense Brad Bird du streaming ?",
-   "published": "2026-12-26T15:00:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "B204gn-2PIk",
-   "source": "franceinfo",
-   "title": "Bébés défenestrés : le suspect mis en examen",
-   "published": "2026-12-26T14:24:30+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "qdrN2H6kvQY",
-   "source": "franceinfo",
-   "title": "Charles III rompt avec la tradition pour Noël",
-   "published": "2026-12-26T13:55:53+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "axbFsVgJrFc",
-   "source": "Mediapart",
-   "title": "Barbe Bleue est parmi nous, par Jennifer Tamas",
-   "published": "2026-12-26T13:46:45+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "J2lYDSLdP1c",
-   "source": "Le Monde",
-   "title": "Cuba : un navire militaire américain a été aperçu au large de l’île",
-   "published": "2026-12-26T13:32:07+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "svjbRomKQSM",
-   "source": "Le Parisien",
-   "title": "Maes de nouveau arrêté au Maroc, accusé d'avoir commandité deux assassinats",
-   "published": "2026-12-26T12:46:13+00:00",
    "story": null,
    "curated": false
   }
