@@ -1,21 +1,37 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-26T21:23:42.333Z' }, /*DATA*/{
- "date": "2026-12-26",
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-27T11:36:03.978Z' }, /*DATA*/{
+ "date": "2026-12-27",
  "videos": [
+  {
+   "id": "bxVAqPyWeIo",
+   "source": "franceinfo",
+   "title": "Teddy Riner s'interpose dans une bagarre à Saint-Ouen",
+   "published": "2026-12-26T17:13:36+00:00",
+   "story": 0,
+   "curated": false
+  },
+  {
+   "id": "To3ioGE1fPI",
+   "source": "franceinfo",
+   "title": "Liban : un chef militaire du Hezbollah t*é dans une frappe israélienne",
+   "published": "2026-12-27T11:31:43+00:00",
+   "story": 2,
+   "curated": false
+  },
   {
    "id": "pUIhG1ZcG_Y",
    "source": "euronews",
    "title": "La Russie frappe Kyiv avec des missiles balistiques à l'expiration de la trêve de Noël",
    "published": "2026-12-26T13:52:14+00:00",
-   "story": 0,
+   "story": 3,
    "curated": false
   },
   {
-   "id": "TsaerjB2XxA",
-   "source": "euronews",
-   "title": "Après l'incident du missile, la Finlande signale une nouvelle incursion présumée d'un avion...",
-   "published": "2026-12-26T18:36:56+00:00",
-   "story": 1,
+   "id": "CHDhTaOJfvw",
+   "source": "franceinfo",
+   "title": "Une nouvelle manifestation à Tel-Aviv",
+   "published": "2026-12-27T10:31:01+00:00",
+   "story": 4,
    "curated": false
   },
   {
@@ -23,39 +39,95 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-26T21:23:42.333Z' }, /*DAT
    "source": "euronews",
    "title": "Équateur : au moins 17 morts dans des inondations et des glissements de terrain",
    "published": "2026-12-26T18:06:19+00:00",
-   "story": 5,
+   "story": 7,
    "curated": false
   },
   {
-   "id": "qdrN2H6kvQY",
-   "source": "franceinfo",
-   "title": "Charles III rompt avec la tradition pour Noël",
-   "published": "2026-12-26T13:55:53+00:00",
+   "id": "TAtrEOfjaNk",
+   "source": "TV5MONDE Info",
+   "title": "Tchad: l'armée frappée par Boko Haram",
+   "published": "2026-12-27T09:30:17+00:00",
    "story": 8,
    "curated": false
   },
   {
-   "id": "B204gn-2PIk",
+   "id": "GybCo365Nq8",
+   "source": "France Inter",
+   "title": "Écrire sans les autres : l'échec du Splendid",
+   "published": "2026-12-27T11:30:17+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "OaVLcQXR9fQ",
+   "source": "France Culture",
+   "title": "La viande a-t-elle fait grossir notre cerveau ?",
+   "published": "2026-12-27T11:00:16+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "igfoU3WeXT8",
+   "source": "France Inter",
+   "title": "Maxime Chattam : l'étude scientifique qui a débloqué son roman de requin blanc",
+   "published": "2026-12-27T11:00:12+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "y64nccKxthU",
+   "source": "TF1 INFO",
+   "title": "Comment des escrocs soutirent de l'argent aux propriétaires d'animaux disparus",
+   "published": "2026-12-27T09:47:57+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "BSM64nBFrWU",
    "source": "franceinfo",
-   "title": "Bébés défenestrés : le suspect mis en examen",
-   "published": "2026-12-26T14:24:30+00:00",
-   "story": 15,
+   "title": "Disparition de Joy : la piste accidentelle privilégiée",
+   "published": "2026-12-27T09:04:40+00:00",
+   "story": null,
    "curated": false
   },
   {
-   "id": "J2lYDSLdP1c",
-   "source": "Le Monde",
-   "title": "Cuba : un navire militaire américain a été aperçu au large de l’île",
-   "published": "2026-12-26T13:32:07+00:00",
-   "story": 16,
+   "id": "wV1RkTOzwQA",
+   "source": "France Inter",
+   "title": "[Rediffusion] Mahaut Drama : les jeans slim, ennemis de la fertilité ?",
+   "published": "2026-12-27T09:00:35+00:00",
+   "story": null,
    "curated": false
   },
   {
-   "id": "nwvYFTnwJS4",
-   "source": "HugoDécrypte",
-   "title": "Joy Valentin, une adolescente de 15 ans, est portée disparue en Meurthe-et-moselle",
-   "published": "2026-12-26T19:32:48+00:00",
-   "story": 17,
+   "id": "mPVZlXlny-A",
+   "source": "Libération",
+   "title": "Les trois piliers de la méthode Mélenchon - Partie 9",
+   "published": "2026-12-27T09:00:30+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "_UNjQvDUOTA",
+   "source": "AFP",
+   "title": "Les Iraniens étranglés par la vie chère",
+   "published": "2026-12-27T08:02:07+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "R14puMc9Epo",
+   "source": "franceinfo",
+   "title": "1 000 par naissance dans cette commune de Moselle",
+   "published": "2026-12-27T07:01:20+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "iktjcOWo65w",
+   "source": "TF1 INFO",
+   "title": "Une photographe la tête dans les étoiles",
+   "published": "2026-12-26T21:49:07+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -99,6 +171,14 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-26T21:23:42.333Z' }, /*DAT
    "curated": false
   },
   {
+   "id": "nwvYFTnwJS4",
+   "source": "HugoDécrypte",
+   "title": "Joy Valentin, une adolescente de 15 ans, est portée disparue en Meurthe-et-moselle",
+   "published": "2026-12-26T19:32:48+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
    "id": "PSsmfm0VtJ4",
    "source": "franceinfo",
    "title": "Les jumeaux du groupe Tokio Hotel reviennent sur leur adolescence",
@@ -111,6 +191,14 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-26T21:23:42.333Z' }, /*DAT
    "source": "France Inter",
    "title": "L'album grunge caché de Mariah Carey",
    "published": "2026-12-26T19:00:08+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "TsaerjB2XxA",
+   "source": "euronews",
+   "title": "Après l'incident du missile, la Finlande signale une nouvelle incursion présumée d'un avion...",
+   "published": "2026-12-26T18:36:56+00:00",
    "story": null,
    "curated": false
   },
@@ -143,14 +231,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-26T21:23:42.333Z' }, /*DAT
    "source": "France Inter",
    "title": "[Rediffusion] Comment apprendre à lire à ses enfants dès 3 ans ? #lecture #books",
    "published": "2026-12-26T17:30:21+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "bxVAqPyWeIo",
-   "source": "franceinfo",
-   "title": "Teddy Riner s'interpose dans une bagarre à Saint-Ouen",
-   "published": "2026-12-26T17:13:36+00:00",
    "story": null,
    "curated": false
   },
@@ -203,6 +283,22 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-26T21:23:42.333Z' }, /*DAT
    "curated": false
   },
   {
+   "id": "B204gn-2PIk",
+   "source": "franceinfo",
+   "title": "Bébés défenestrés : le suspect mis en examen",
+   "published": "2026-12-26T14:24:30+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "qdrN2H6kvQY",
+   "source": "franceinfo",
+   "title": "Charles III rompt avec la tradition pour Noël",
+   "published": "2026-12-26T13:55:53+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
    "id": "axbFsVgJrFc",
    "source": "Mediapart",
    "title": "Barbe Bleue est parmi nous, par Jennifer Tamas",
@@ -211,10 +307,10 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-26T21:23:42.333Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "2nJHTZfEkdM",
-   "source": "franceinfo",
-   "title": "Une adolescente de 15 ans portée disparue depuis jeudi",
-   "published": "2026-12-26T13:26:48+00:00",
+   "id": "J2lYDSLdP1c",
+   "source": "Le Monde",
+   "title": "Cuba : un navire militaire américain a été aperçu au large de l’île",
+   "published": "2026-12-26T13:32:07+00:00",
    "story": null,
    "curated": false
   },
@@ -223,102 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-26T21:23:42.333Z' }, /*DAT
    "source": "Le Parisien",
    "title": "Maes de nouveau arrêté au Maroc, accusé d'avoir commandité deux assassinats",
    "published": "2026-12-26T12:46:13+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "JgogvdSiKFo",
-   "source": "TV5MONDE Info",
-   "title": "Australie : une Française élève des escargots",
-   "published": "2026-12-26T12:00:07+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "bITH0ii7Xoc",
-   "source": "France Inter",
-   "title": "[Rediffusion] Courir après le bonheur, c'est se rendre malheureux",
-   "published": "2026-12-26T11:30:28+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "OsPdz2C51NU",
-   "source": "TF1 INFO",
-   "title": "Sydney : des promeneurs secoués par de fortes vagues le jour de Noël !",
-   "published": "2026-12-26T11:05:15+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "92pXe_36roI",
-   "source": "France Inter",
-   "title": "Ce qui inquiète l'historien Antoine Lilti dans l'IA : qui la possède",
-   "published": "2026-12-26T11:00:16+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "r4pT-WEiw2Y",
-   "source": "France Culture",
-   "title": "L'individualisme est-il seulement un égoïsme ?",
-   "published": "2026-12-26T11:00:15+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "aaIk0hsqIGI",
-   "source": "TV5MONDE Info",
-   "title": "Detty December: Lagos à l'heure de la fête",
-   "published": "2026-12-26T10:46:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "y7M0VVL_cro",
-   "source": "franceinfo",
-   "title": "Pantin : l’homme suspecté d’avoir défenestré deux bébés nie les faits",
-   "published": "2026-12-26T10:01:01+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Z-ic1klHuxM",
-   "source": "euronews",
-   "title": "L'aéroport de Philadelphie ouvre un comptoir de \"bagages émotionnels\" pour les fêtes",
-   "published": "2026-12-26T09:56:51+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "FrCKbIKk6Q4",
-   "source": "Le Parisien",
-   "title": "Une aurore boréale filmée depuis l'espace",
-   "published": "2026-12-26T09:49:44+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "dWoTXvrm4L0",
-   "source": "France Inter",
-   "title": "Spécial séries au Masque et la Plume !",
-   "published": "2026-12-26T09:30:10+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "rNxop6yEy2E",
-   "source": "franceinfo",
-   "title": "C'est Benjamin... en boîte de nuit à Kirrwiller",
-   "published": "2026-12-26T09:01:31+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Ojh1X1Evwf4",
-   "source": "Libération",
-   "title": "Les trois piliers de la méthode Mélenchon - Partie 8",
-   "published": "2026-12-26T09:00:34+00:00",
    "story": null,
    "curated": false
   }
