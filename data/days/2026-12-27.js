@@ -1,4 +1,4 @@
-/* Scoop — édition du 2026-12-27 (actualité du samedi 26 décembre) */
+/* Scoop — édition du 2026-12-27 (mise à jour de secours sans IA) */
 window.SCOOP_DAYS = window.SCOOP_DAYS || {};
 window.SCOOP_DAYS['2026-12-27'] = {
   "date": "2026-12-27",
@@ -598,13 +598,22 @@ window.SCOOP_DAYS['2026-12-27'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/asie-pacifique/20261227-sheikh-hasina-ex-premi%C3%A8re-ministre-du-bangladesh-menac%C3%A9e-d-arrestation-%C3%A0-son-retour", titre: 'Sheikh Hasina, ex-Première ministre du Bangladesh, menacée d\'arrestation à son retour', extrait: 'L\'ex-Première ministre bangladaise en fuite, Sheikh Hasina, sera immédiatement arrêtée si elle rentre au pays, a déclaré dimanche le procureur général du Bangladesh. Elle vit depuis deux ans en exil en Inde, condamnée à mort par contumace p...' },
+          "url": "https://www.france24.com/fr/asie-pacifique/20261227-sheikh-hasina-ex-premi%C3%A8re-ministre-du-bangladesh-menac%C3%A9e-d-arrestation-%C3%A0-son-retour",
+          "titre": "Sheikh Hasina, ex-Première ministre du Bangladesh, menacée d'arrestation à son retour",
+          "extrait": "L'ex-Première ministre bangladaise en fuite, Sheikh Hasina, sera immédiatement arrêtée si elle rentre au pays, a déclaré dimanche le procureur général du Bangladesh. Elle vit depuis deux ans en exil en Inde, condamnée à mort par contumace p..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/asie-pacifique/20261227-bangladesh-%C3%A0-la-fronti%C3%A8re-des-soutiens-en-nombre-pour-le-retour-de-sheikh-hasina-et-la-s%C3%A9curit%C3%A9-renforc%C3%A9e", titre: 'Bangladesh: à la frontière, des soutiens en nombre pour le retour de Sheikh Hasina et la sécurité renforcée', extrait: 'En Inde, les préparatifs s\'accélèrent au poste-frontière de Petrapole, où l\'ex-Première ministre prévoit de rentrer lundi 28 décembre. La femme politique veut revenir après plus de deux ans d\'exil en Inde, où elle s\'était réfugiée depuis le...' },
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261227-bangladesh-%C3%A0-la-fronti%C3%A8re-des-soutiens-en-nombre-pour-le-retour-de-sheikh-hasina-et-la-s%C3%A9curit%C3%A9-renforc%C3%A9e",
+          "titre": "Bangladesh: à la frontière, des soutiens en nombre pour le retour de Sheikh Hasina et la sécurité renforcée",
+          "extrait": "En Inde, les préparatifs s'accélèrent au poste-frontière de Petrapole, où l'ex-Première ministre prévoit de rentrer lundi 28 décembre. La femme politique veut revenir après plus de deux ans d'exil en Inde, où elle s'était réfugiée depuis le..."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss", titre: 'Rival protests erupt in Bangladesh over Hasina’s return plans', extrait: 'Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.' }
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+          "titre": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+          "extrait": "Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India."
+        }
       ]
     },
     {
@@ -616,10 +625,57 @@ window.SCOOP_DAYS['2026-12-27'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html#xtor=RSS-3-[lestitres]", titre: 'Mistral AI confirme avoir été victime d\'une cyberattaque, avec des intrusions dans certains de ses espaces de travail', extrait: 'La cyberattaque a eu lieu au mois de novembre, annonce Mistral AI dimanche. Le groupe précise que les clients concernés ont tous été tenus au courant par mail.' },
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html#xtor=RSS-3-[lestitres]",
+          "titre": "Mistral AI confirme avoir été victime d'une cyberattaque, avec des intrusions dans certains de ses espaces de travail",
+          "extrait": "La cyberattaque a eu lieu au mois de novembre, annonce Mistral AI dimanche. Le groupe précise que les clients concernés ont tous été tenus au courant par mail."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/economie/economie-numerique/le-champion-francais-de-lintelligence-artificielle-mistral-ai-victime-dune-cyberattaque-20261227_RJ4GHAD7QZELFAG5DJ5K47J3FM/", titre: 'Le champion français de l’intelligence artificielle Mistral AI victime d’une cyberattaque', extrait: 'L’entreprise a reconnu ce dimanche auprès de «Libération» «l’accès non autorisé de tiers» à «une part très mineure de son infrastructure». Selon le site spécialisé «FrenchBreaches», la faille pourrait remonter à plusieurs semaines et avoir ...' }
+          "url": "https://www.liberation.fr/economie/economie-numerique/le-champion-francais-de-lintelligence-artificielle-mistral-ai-victime-dune-cyberattaque-20261227_RJ4GHAD7QZELFAG5DJ5K47J3FM/",
+          "titre": "Le champion français de l’intelligence artificielle Mistral AI victime d’une cyberattaque",
+          "extrait": "L’entreprise a reconnu ce dimanche auprès de «Libération» «l’accès non autorisé de tiers» à «une part très mineure de son infrastructure». Selon le site spécialisé «FrenchBreaches», la faille pourrait remonter à plusieurs semaines et avoir ..."
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique",
+      "text": "Le Monde : « Le 23 décembre, ce missile chargé d’explosifs avait pénétré dans l’espace aérien finlandais depuis la Russie, et avait été traqué pendant trente-cinq minutes par des avions de chasse F/A-18 Hornet avant d’être intercepté dans le centre du p […] » franceinfo : « Les enquêteurs cherchent désormais à établir quelle était la destination finale de ce missile et quelle était la quantité d'explosifs. » Information également rapportée par AFP (via Le Figaro), Ouest-France.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/27/finlande-l-engin-volant-abattu-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_6825904_3210.html", titre: 'Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique', extrait: 'Le 23 décembre, ce missile chargé d’explosifs avait pénétré dans l’espace aérien finlandais depuis la Russie, et avait été traqué pendant trente-cinq minutes par des avions de chasse F/A-18 Hornet avant d’être intercepté dans le centre du p...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-engin-volant-abattu-en-finlande-etait-bien-un-missile-russe-kh-101-confirme-l-enquete-technique_8346299.html#xtor=RSS-3-[lestitres]", titre: 'L\'engin volant abattu en Finlande était bien un missile russe Kh-101, confirme l\'enquête technique', extrait: 'Les enquêteurs cherchent désormais à établir quelle était la destination finale de ce missile et quelle était la quantité d\'explosifs.' },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/international/finlande-l-engin-volant-abattu-mercredi-etait-bien-un-missile-de-croisiere-russe-kh-101-confirme-la-police-20261227"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/europe/finlande/lengin-volant-abattu-en-finlande-etait-bien-un-missile-russe-selon-lenquete-technique-menee-par-helsinki-3aa81e18-022d-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'L’engin volant abattu en Finlande était bien un missile russe, selon l’enquête technique menée par Helsinki', extrait: 'Le 23 décembre, ce missile chargé d’explosifs avait pénétré dans l’espace aérien finlandais depuis la Russie, et avait été traqué pendant trente-cinq minutes par des avions de chasse « F/A-18 Hornet » avant d’être intercepté dans le centre ...' }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Disparition de Joy Valentin en Meurthe-et-Moselle : les recherches se poursuivent avec une vaste opération de vidange d’un canal",
+      "text": "Le Monde : « Le canal traversant la commune de Bauzemont, où les gendarmes ont découvert la trottinette électrique, la cigarette électronique ainsi que le téléphone portable de la mineure de 15 ans, est au centre de l’attention des enquêteurs. » Libération : « L’adolescente de 15 ans a quitté son domicile la veille de Noël. Ses affaires ont été retrouvées dans un canal près de chez elle. Les autorités disent privilégier «la piste accidentelle», tandis que son père «ne croit pas à une fugue». » Information également rapportée par Ouest-France, BFMTV.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/27/disparition-de-joy-valentin-en-meurthe-et-moselle-les-recherches-se-poursuivent-avec-une-vaste-operation-de-vidange-d-un-canal_6825864_3225.html", titre: 'Disparition de Joy Valentin en Meurthe-et-Moselle : les recherches se poursuivent avec une vaste opération de vidange d’un canal', extrait: 'Le canal traversant la commune de Bauzemont, où les gendarmes ont découvert la trottinette électrique, la cigarette électronique ainsi que le téléphone portable de la mineure de 15 ans, est au centre de l’attention des enquêteurs.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/police-justice/meurthe-et-moselle-mobilisation-pour-retrouver-joy-une-adolescente-disparue-la-nuit-de-noel-20261226_HSVFRAXVTVA3ZCD6UEKE5VAIOA/", titre: 'Disparition de Joy Valentin : affaires retrouvées, canal vidé… Ce que l’on sait des recherches en Meurthe-et-Moselle', extrait: 'L’adolescente de 15 ans a quitté son domicile la veille de Noël. Ses affaires ont été retrouvées dans un canal près de chez elle. Les autorités disent privilégier «la piste accidentelle», tandis que son père «ne croit pas à une fugue».' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/faits-divers/disparition/disparition-de-joy-en-meurthe-et-moselle-apres-une-nouvelle-journee-de-recherches-toujours-aucune-trace-de-ladolescente-a3a7fa70-0226-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Disparition de Joy en Meurthe-et-Moselle : après une nouvelle journée de recherches, toujours aucune trace de l’adolescente', extrait: 'Ce dimanche 27 décembre, la gendarmerie a poursuivi les opérations pour tenter de retrouver Joy Valentin, adolescente de 15 ans portée disparue en Meurthe-et-Moselle depuis jeudi matin, sans succès. Les recherches reprendront lundi.' },
+        {
+          "name": "BFMTV",
+          "url": "https://www.bfmtv.com/police-justice/video-disparition-de-joy-le-canal-est-en-cours-de-vidange-tandis-que-les-enqueteurs-continuent-leurs-investigations_VN-202612270286.html", titre: 'Disparition de Joy: le canal est en cours de vidange tandis que les enquêteurs continuent leurs investigations', extrait: 'Cela fait maintenant des dizaines de jours que Luka Gaugein est porté disparu. Le jeune homme de 21 ans n\'a plus donné signe de vie depuis la nuit du 11 au 12 décembre à Kehl, première commune allemande après le passage de la frontière depu...' }
       ]
     }
   ],
@@ -1547,6 +1603,64 @@ window.SCOOP_DAYS['2026-12-27'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 23 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Monde : « Disparition de Joy _____ en Meurthe-et-Moselle : les recherches se poursuivent avec une vaste opération de vidange d’un canal »",
+          "a": [
+            "Valentin"
+          ],
+          "x": "Titre exact : « Disparition de Joy Valentin en Meurthe-et-Moselle : les recherches se poursuivent avec une vaste opération de vidange d’un canal »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Disparition de Joy Valentin en Meurthe-et-Moselle : les recherches se poursuivent avec une vaste opération de vidange d’un canal » ?",
+          "c": [
+            "Le Monde",
+            "Euronews",
+            "Al Jazeera",
+            "Radio-Canada"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Monde."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique » ?",
+          "c": [
+            "Le Monde",
+            "BBC News",
+            "Le Temps",
+            "BFMTV"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Monde."
+        },
+        {
+          "t": "vf",
+          "q": "Le Monde a publié ce titre : « Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Finlande : l’engin volant abattu était bien un « missile russe Kh-101 », confirme l’enquête technique\n\nLe Monde : « Le 23 décembre, ce missile chargé d’explosifs avait pénétré dans l’espace aérien finlandais depuis la Russie, et avait été traqué pendant trente-cinq minutes par des avions de chasse F/A-18 Hornet avant d’être intercepté dans le centre du p […] » franceinfo : « Les enquêteurs cherchent désormais à établir quelle était la destination finale de ce missile et quelle était la quantité d'explosifs. » Information également rapportée par AFP (via Le Figaro), Ouest-France.",
+          "model": "**Chapô publié par Le Monde :** Le 23 décembre, ce missile chargé d’explosifs avait pénétré dans l’espace aérien finlandais depuis la Russie, et avait été traqué pendant trente-cinq minutes par des avions de chasse F/A-18 Hornet avant d’être intercepté dans le centre du p […]",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "updates": [
@@ -1576,6 +1690,13 @@ window.SCOOP_DAYS['2026-12-27'] = {
       "stories": [
         16,
         17
+      ]
+    },
+    {
+      "at": "23:00",
+      "stories": [
+        18,
+        19
       ]
     }
   ]
