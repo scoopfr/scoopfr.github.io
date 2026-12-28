@@ -257,7 +257,9 @@ window.SCOOP_DAYS['2026-12-28'] = {
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/ameriques/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba"
-        }
+        },
+        {"name": "Libération", "url": "https://www.liberation.fr/international/amerique/frappes-americaines-trump-peut-difficilement-presenter-cuba-comme-une-menace-aussi-grande-que-liran-20261228_4UTCETM35NFO5PS6ZJBHAGPHQ4/", "ajout": "21:00"},
+        {"name": "Euronews", "url": "https://fr.euronews.com/2026/12/28/frappes-americaines-sur-cuba-lue-appelle-trump-a-la-retenue", "ajout": "21:00"}
       ]
     },
     {
@@ -278,7 +280,8 @@ window.SCOOP_DAYS['2026-12-28'] = {
           "url": "https://www.liberation.fr/societe/sante/du-paracetamol-made-in-france-disponible-en-pharmacie-des-juillet-2027-20261228_DP426SKH5BD7LNY2OMPFGHAFGE/", titre: 'Du paracétamol «made in France» disponible en pharmacie dès juillet 2027', extrait: 'Un accord a été finalisé vendredi entre l’Etat et les laboratoires Opella et Upsa, a confirmé le gouvernement ce lundi 28 décembre, qui précise qu’il n’y aura pas d’augmentation du prix pour le patient.' },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/sante/4272374-20261228-medicament-boites-paracetamol-made-in-france-pharmacie-partir-juillet?at_medium=display&at_campaign=149", titre: 'Médicaments : Des boîtes de paracétamol « Made in France » disponibles en pharmacie à partir de juillet', extrait: 'Après le Covid-19, un retour de la production nationale de certains médicaments avaient été décidé. Et ça commence par le paracétamol' }
+          "url": "https://www.20minutes.fr/sante/4272374-20261228-medicament-boites-paracetamol-made-in-france-pharmacie-partir-juillet?at_medium=display&at_campaign=149", titre: 'Médicaments : Des boîtes de paracétamol « Made in France » disponibles en pharmacie à partir de juillet', extrait: 'Après le Covid-19, un retour de la production nationale de certains médicaments avaient été décidé. Et ça commence par le paracétamol' },
+        {"name": "Ouest-France", "url": "https://sante.ouest-france.fr/medicament/il-est-au-cur-des-medicaments-doliprane-ou-efferalgan-5-questions-sur-le-paracetamol-made-in-france-annonce-par-le-gouvernement-761ba1a8-02d8-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", "ajout": "21:00"}
       ]
     },
     {
@@ -363,7 +366,9 @@ window.SCOOP_DAYS['2026-12-28'] = {
           "url": "https://www.liberation.fr/international/europe/missile-abattu-en-finlande-poutine-reconnait-la-responsabilite-de-la-russie-et-evoque-une-defaillance-technique-20261228_YAKI6NGM75DTHNU7EAOPUJPNSU/",
           "titre": "Missile abattu en Finlande : Poutine reconnaît la responsabilité de la Russie et évoque une «défaillance technique»",
           "extrait": "Lors d’un entretien téléphonique avec son homologue finlandais, ce lundi 28 décembre, le chef du Kremlin a reconnu l’origine russe du projectile intercepté cinq jours plus tôt. Une enquête est toujours en cours en Finlande."
-        }
+        },
+        {"name": "RFI", "url": "https://www.rfi.fr/fr/europe/20261228-missile-abattu-en-finlande-vladimir-poutine-reconna%C3%AEt-la-responsabilit%C3%A9-de-la-russie", "ajout": "21:00"},
+        {"name": "Euronews", "url": "https://fr.euronews.com/2026/12/28/incursion-dun-missile-de-croisiere-en-finlande-poutine-reconnait-la-responsabilite-de-la-r", "ajout": "21:00"}
       ]
     },
     {
@@ -397,6 +402,46 @@ window.SCOOP_DAYS['2026-12-28'] = {
           "titre": "Cubans in Miami celebrate US strikes on Cuba",
           "extrait": "Cubans in Miami celebrate US strikes on Cuba"
         }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Cyberattaque : Bercy annonce un nouveau vol de données sur le site du cadastre",
+      "sujet": "Les données de l'État, cibles de pirates",
+      "text": "Le ministère de l'Économie a annoncé lundi 28 décembre avoir été victime d'un **vol de données** après une intrusion sur le site de consultation du plan cadastral, cadastre.gouv.fr. L'accès au site est interrompu depuis le **24 décembre**. Selon Libération, la cyberattaque a eu lieu dans la nuit du 23 au 24 décembre. Le nombre de contribuables concernés est encore inconnu : Bercy met en garde contre de possibles tentatives d'escroquerie par hameçonnage ou des appels frauduleux.",
+      "why": "L'État est la cible répétée de cyberattaques : Le Monde parle d'un « nouveau » vol de données. Quand des données personnelles sont dérobées, le risque pour les citoyens est surtout l'escroquerie.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html", titre: 'Bercy annonce avoir été victime d’un nouveau « vol de données » après une intrusion sur son service de consultation du plan cadastral', extrait: 'L’accès au site « cadastre.gouv.fr » est interrompu par les services du ministère depuis le 24 décembre. L’ampleur des informations dérobées et le nombre de personnes concernées sont toujours en cours d’analyse.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/bercy-annonce-un-vol-de-donnees-apres-une-intrusion-sur-le-site-de-consultation-du-cadastre-20261228"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/police-justice/le-fisc-a-nouveau-victime-dun-vol-de-donnees-20261228_5MES3ZZ2UZFLDGPINRTCS5PHPA/", titre: 'Le fisc à nouveau victime d’un vol de données', extrait: 'Le service de consultation du plan cadastral a subi une cyberattaque dans la nuit du 23 au 24 décembre a annoncé le ministère de l’Economie.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/high-tech/4272483-20261228-cyberattaque-bercy-annonce-vol-donnees-service-consultation-plan-cadastral?at_medium=display&at_campaign=149", titre: 'Cyberattaque : Bercy annonce un vol de données au service de consultation du plan cadastral', extrait: 'Bercy a annoncé lundi un vol de données personnelles sur le site du cadastre. Des informations sur les propriétaires immobiliers ont été dérobées' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Cuba : la Russie et la Chine condamnent les frappes américaines, Trump tacle Macron",
+      "sujet": "La tension monte autour d'une île des Caraïbes",
+      "text": "Après les frappes américaines sur La Havane, la **Russie** et la **Chine** condamnent fermement l'opération et dénoncent une atteinte à la souveraineté cubaine, selon France 24. Le **Brésil** et l'**Afrique du Sud** critiquent aussi Washington. Selon Libération, le président de la Colombie, d'extrême droite, fait partie des rares soutiens des États-Unis. Sur son réseau Truth Social, **Donald Trump** a écrit qu'« Emmanuel Macron, qui sera bientôt l'ancien président français, n'a absolument rien à voir avec Cuba ».",
+      "why": "Les frappes américaines sur Cuba provoquent des réactions très contrastées dans le monde. Elles montrent aussi que la crise cubaine tend les relations diplomatiques entre Washington et ses partenaires, dont la France.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba-la-communaut%C3%A9-internationale-appelle-%C3%A0-la-d%C3%A9sescalade", titre: 'Cuba : la communauté internationale appelle à la désescalade', extrait: 'Après les frappes américaines contre Cuba, la Russie et la Chine condamnent fermement l\'opération et dénoncent une atteinte à la souveraineté cubaine. Le Brésil et l\'Afrique du Sud critiquent également Washington, tandis que les Européens a...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/amerique/diktat-de-la-force-contre-cuba-et-programme-imperialiste-la-communaute-internationale-condamne-lagression-des-etats-unis-20261228_2N6WPP3V3JABZETTCNPWBYTX2M/", titre: '«Diktat de la force» contre Cuba et «programme impérialiste» : la communauté internationale condamne «l’agression» des Etats-Unis', extrait: 'Les frappes ordonnées par Donald Trump ce lundi 28 décembre suscitent de vives inquiétudes à travers le monde. Parmi les rares soutiens de Washington, le président d’extrême droite de Colombie, qui a salué l’intervention militaire.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/trump-tacle-macron-et-l-appelle-a-se-concentrer-sur-la-revolution-francaise-plutot-que-sur-cuba-20261228", titre: '«Contrairement à Emmanuel, je fais ce qu’il faut» : Trump tacle Macron et l’appelle à se concentrer sur la France plutôt que sur Cuba', extrait: '«Emmanuel Macron, qui sera bientôt l’ancien président français, n’a absolument rien à voir avec Cuba», a écrit le président américain sur son réseau Truth Social' }
       ]
     }
   ],
@@ -1128,7 +1173,76 @@ window.SCOOP_DAYS['2026-12-28'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel site public a subi une intrusion annoncée par Bercy le 28 décembre ?",
+          "c": [
+            "Le site de consultation du plan cadastral",
+            "Le site des impôts sur le revenu",
+            "Le site de la Sécurité sociale",
+            "Le site de la carte d'identité"
+          ],
+          "a": 0,
+          "x": "L'accès à cadastre.gouv.fr est interrompu depuis le 24 décembre, selon Le Monde."
+        },
+        {
+          "t": "vf",
+          "q": "Bercy dit que le nombre de contribuables concernés est déjà connu.",
+          "a": false,
+          "x": "Selon Le Figaro, ce nombre demeure inconnu."
+        },
+        {
+          "t": "qcm",
+          "q": "Contre quel risque Bercy met-il en garde les personnes concernées ?",
+          "c": [
+            "Des tentatives d'escroquerie par hameçonnage ou appels frauduleux",
+            "Une hausse des impôts locaux",
+            "Une coupure d'électricité",
+            "Un changement de cadastre"
+          ],
+          "a": 0,
+          "x": "Bercy évoque de « possibles tentatives d'escroquerie »."
+        },
+        {
+          "t": "qcm",
+          "q": "Quels pays condamnent fermement les frappes américaines sur Cuba, selon France 24 ?",
+          "c": [
+            "La Russie et la Chine",
+            "L'Allemagne et l'Italie",
+            "Le Japon et la Corée du Sud",
+            "Le Canada et le Mexique"
+          ],
+          "a": 0,
+          "x": "Ils dénoncent une atteinte à la souveraineté cubaine."
+        },
+        {
+          "t": "input",
+          "q": "Sur quel réseau Donald Trump a-t-il critiqué Emmanuel Macron à propos de Cuba ?",
+          "a": [
+            "Truth Social"
+          ],
+          "x": "Il a écrit que Macron « n'a absolument rien à voir avec Cuba »."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nLundi 28 décembre, le ministère de l'Économie a annoncé un vol de données après une intrusion sur le site de consultation du cadastre, inaccessible depuis le 24 décembre. Le nombre de contribuables concernés est inconnu.\n\nRédige un **chapô** de moins de 200 signes.",
+          "max": 200,
+          "model": "Bercy annonce un vol de données sur le site du cadastre, fermé depuis le 24 décembre ; le nombre de contribuables touchés reste inconnu.",
+          "crit": [
+            "Moins de 200 signes",
+            "Qui, quoi, où, quand",
+            "Aucun fait inventé"
+          ]
+        }
+      ]
     }
   ],
-  "updates": [{ "at": "11:00", "stories": [9, 10] }, { "at": "14:00", "stories": [11, 12, 13] }, { "at": "18:00", "stories": [14, 15] }]
+  "updates": [{ "at": "11:00", "stories": [9, 10] }, { "at": "14:00", "stories": [11, 12, 13] }, { "at": "18:00", "stories": [14, 15] }, { "at": "21:00", "stories": [16, 17] }]
 };
