@@ -231,6 +231,55 @@ window.SCOOP_DAYS['2026-12-28'] = {
           "name": "Mediapart",
           "url": "https://www.mediapart.fr/journal/economie-et-social/271226/les-dangers-de-la-retraite-par-capitalisation-la-lumiere-des-experiences-etrangeres", titre: 'Les dangers de la retraite par capitalisation à la lumière des expériences étrangères', extrait: 'Pour les candidats de droite et d’extrême droite, la retraite par capitalisation est la formule magique qui permet de résoudre tous les problèmes. De nombreux pays européens ont pourtant emprunté ce chemin auparavant, menant au même constat...' }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Cuba : Trump annonce une frappe américaine contre le port de La Havane",
+      "sujet": "La tension monte autour d'une île des Caraïbes",
+      "text": "Lundi 28 décembre, Donald Trump a annoncé une **frappe « de précision »** contre Cuba : l'armée américaine a « détruit » une installation militaire et un chantier naval dans le port de La Havane. Selon Le Monde, c'est la **première offensive américaine contre l'île depuis 1961**. Marco Rubio justifie l'opération par le programme de drones cubain, « une menace pour la sécurité nationale ». Donald Trump menace Cuba d'une « attaque beaucoup plus puissante » en cas de riposte ; selon RFI, il dit ne prévoir ni autres frappes ni envoi de troupes au sol. Le gouvernement cubain dénonce une violation du droit international, le Kremlin une « agression flagrante ».",
+      "why": "La veille encore, des élus américains rappelaient que c'est au Congrès de déclarer la guerre. Une frappe sans feu vert affiché du Congrès pose la question de l'équilibre des pouvoirs, et celle du droit international que Cuba invoque.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/28/cuba-les-etats-unis-bombardent-le-port-de-la-havane-la-premiere-offensive-americaine-depuis-1961_6826044_3210.html", titre: 'Cuba : les Etats-Unis bombardent le port de La Havane, la première offensive américaine contre l’île depuis 1961', extrait: 'Donald Trump a lancé, lundi 28 décembre, des frappes contre des installations militaires, qu’il justifie par la menace de drones cubains. Cette attaque survient après des mois de pressions sur le régime.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261228-cuba-etats-unis-frappe-precision-trump-rubio", titre: 'Les États-Unis ont lancé une frappe "de précision" contre Cuba', extrait: 'Donald Trump a annoncé, lundi, que les États-Unis avaient lancé une frappe militaire contre Cuba, une escalade spectaculaire après avoir menacé son gouvernement pendant des mois et asphyxié économiquement l’île. Le chef de la diplomatie amé...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/cuba-donald-trump-affirme-que-les-etats-unis-ont-detruit-une-installation-militaire-dans-le-port-de-la-havane-20261228", titre: 'Cuba : Donald Trump affirme que les États-Unis ont «détruit» une installation militaire dans le port de La Havane', extrait: 'Le président américain a annoncé lundi que les forces armées des États-Unis avaient mené une frappe de précision contre une installation militaire et un chantier naval à La Havane.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html#xtor=RSS-3-[lestitres]", titre: 'Une installation militaire et un chantier naval visés par des chasseurs F-35… Ce que l\'on sait des frappes américaines menées sur Cuba', extrait: 'Le programme de drones de Cuba représente "une menace pour la sécurité nationale" des Etats-Unis, a justifié lundi le chef la diplomatie américaine, Marco Rubio, quelques instants après l\'annonce de cette intervention.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-les-%C3%A9tats-unis-ont-lanc%C3%A9-une-frappe-de-pr%C3%A9cision-contre-cuba-selon-le-pr%C3%A9sident-donald-trump", titre: 'DIRECT - Frappes américaines sur Cuba: Donald Trump assure ne pas prévoir d\'autres frappes, ni d\'envoi de troupes au sol', extrait: 'Le président ⁠états-unien Donald Trump a annoncé lundi que l\'armée ⁠américaine ​a mené ​une frappe « de précision » contre Cuba, détruisant toutes ​les ‌armes offensives ⁠de l\'île. Alors que le chef de l\'État américain a dit ne pas prévoir ...' },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/monde/ameriques/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba"
+        }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Paracétamol : les premières boîtes fabriquées en France en pharmacie dès juillet 2027",
+      "sujet": "Relocaliser la production de médicaments",
+      "text": "Un accord a été finalisé vendredi entre l'État et les laboratoires **Opella** et **UPSA** : les premières boîtes de **paracétamol fabriqué en France** arriveront en pharmacie en **juillet 2027**. Les deux laboratoires s'engagent à acheter pendant cinq ans le principe actif produit en France, afin de garantir des débouchés à la production nationale ; d'ici à 2028, **80 %** du paracétamol vendu contiendra un principe actif français. Le prix sera revalorisé de « 6 centimes d'euros » pour les industriels, « sans augmentation de prix pour le patient », assure le ministre délégué à l'industrie.",
+      "why": "Depuis le Covid-19, la France veut relocaliser la production de médicaments essentiels pour limiter sa dépendance et les pénuries. Le « principe actif » est la substance qui soigne, distincte de l'excipient.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/28/paracetamol-les-premieres-boites-du-medicament-fabrique-en-france-arriveront-dans-les-pharmacies-en-juillet-2027_6826043_3234.html", titre: 'Paracétamol : les premières boîtes du médicament fabriqué en France arriveront dans les pharmacies en juillet 2027', extrait: 'Son prix sera revalorisé de « 6 centimes d’euros » pour les industriels, « sans augmentation de prix pour le patient », a assuré le ministre délégué à l’industrie.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sante/medicament/info-franceinfo-d-ici-a-2028-80-du-paracetamol-vendu-en-france-contiendra-un-principe-actif-francais_8346338.html#xtor=RSS-3-[lestitres]", titre: 'D\'ici à 2028, 80% du paracétamol vendu en France contiendra un principe actif français', extrait: 'À l\'issue de négociations menées sous l\'autorité du gouvernement, les laboratoires UPSA et Opella se sont engagés à acheter pendant cinq ans le principe actif fabriqué en France, afin de garantir des débouchés à la production nationale. La ...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/sante/du-paracetamol-made-in-france-disponible-en-pharmacie-des-juillet-2027-20261228_DP426SKH5BD7LNY2OMPFGHAFGE/", titre: 'Du paracétamol «made in France» disponible en pharmacie dès juillet 2027', extrait: 'Un accord a été finalisé vendredi entre l’Etat et les laboratoires Opella et Upsa, a confirmé le gouvernement ce lundi 28 décembre, qui précise qu’il n’y aura pas d’augmentation du prix pour le patient.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/sante/4272374-20261228-medicament-boites-paracetamol-made-in-france-pharmacie-partir-juillet?at_medium=display&at_campaign=149", titre: 'Médicaments : Des boîtes de paracétamol « Made in France » disponibles en pharmacie à partir de juillet', extrait: 'Après le Covid-19, un retour de la production nationale de certains médicaments avaient été décidé. Et ça commence par le paracétamol' }
+      ]
     }
   ],
   "shorts": [],
@@ -762,6 +811,70 @@ window.SCOOP_DAYS['2026-12-28'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle cible Donald Trump dit-il avoir frappée à Cuba ?",
+          "c": [
+            "Une installation militaire et un chantier naval du port de La Havane",
+            "Le palais présidentiel cubain",
+            "Une centrale électrique",
+            "Une base américaine à Guantánamo"
+          ],
+          "a": 0,
+          "x": "Il parle d'une frappe « de précision » dans le port de La Havane."
+        },
+        {
+          "t": "vf",
+          "q": "D'après Le Monde, c'est la première offensive américaine contre Cuba depuis 1961.",
+          "a": true,
+          "x": "Le titre le dit explicitement."
+        },
+        {
+          "t": "qcm",
+          "q": "Comment Marco Rubio justifie-t-il la frappe ?",
+          "c": [
+            "Le programme de drones cubain serait une menace pour la sécurité nationale",
+            "Cuba aurait attaqué la Floride",
+            "Cuba aurait fermé son espace aérien",
+            "Un accord avec le Congrès l'exige"
+          ],
+          "a": 0,
+          "x": "Il évoque « une menace pour la sécurité nationale » des États-Unis."
+        },
+        {
+          "t": "input",
+          "q": "En quel mois de 2027 les premières boîtes de paracétamol fabriqué en France arriveront-elles en pharmacie ?",
+          "a": [
+            "juillet"
+          ],
+          "x": "L'accord entre l'État, Opella et UPSA a été finalisé vendredi."
+        },
+        {
+          "t": "vf",
+          "q": "Le prix du paracétamol augmentera pour le patient.",
+          "a": false,
+          "x": "Il sera revalorisé de 6 centimes pour les industriels, « sans augmentation de prix pour le patient »."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nLundi 28 décembre, Donald Trump a annoncé une frappe de précision contre une installation militaire et un chantier naval du port de La Havane. Il menace Cuba d'une attaque plus puissante en cas de riposte ; Cuba dénonce une violation du droit international.\n\nRédige un **chapô** de 200 signes maximum.",
+          "max": 200,
+          "model": "Donald Trump annonce une frappe américaine contre le port de La Havane, la première depuis 1961. Il menace Cuba d'une attaque plus puissante en cas de riposte.",
+          "crit": [
+            "Moins de 200 signes",
+            "Qui, quoi, où, quand",
+            "Aucun fait inventé"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "updates": [{ "at": "11:00", "stories": [9, 10] }]
 };
