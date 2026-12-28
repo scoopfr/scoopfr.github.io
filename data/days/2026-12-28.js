@@ -326,11 +326,76 @@ window.SCOOP_DAYS['2026-12-28'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/28/en-allemagne-11-personnes-portees-disparues-apres-l-effondrement-d-un-immeuble_6826045_3210.html"
-        },
+          "url": "https://www.lemonde.fr/international/article/2026/12/28/en-allemagne-11-personnes-portees-disparues-apres-l-effondrement-d-un-immeuble_6826045_3210.html", titre: 'A Leverkusen, en Allemagne, deux morts et plusieurs personnes portées disparues après l’effondrement d’un immeuble', extrait: 'L’immeuble s’est écroulé tôt dans la matinée, et les secours ont pu sauver trois personnes des décombres. « Nous ne pouvons absolument rien dire sur la cause » de l’explosion, a déclaré le maire de Leverkusen.' },
         {
           "name": "Euronews",
           "url": "https://fr.euronews.com/2026/12/28/allemagne-au-moins-un-mort-et-une-dizaine-de-disparus-apres-leffondrement-dun-immeuble-a-l"
+        }
+      ]
+    },
+    {
+      "tag": "Europe",
+      "title": "Finlande : Poutine reconnaît un missile russe et invoque une « défaillance technique »",
+      "sujet": "Un missile russe abattu dans le ciel finlandais",
+      "text": "Lundi 28 décembre, **Vladimir Poutine** a appelé son homologue finlandais **Alexander Stubb** et reconnu que le missile de croisière abattu le 23 décembre en Finlande était **russe**. Il a attribué cette violation de l'espace aérien à une **« défaillance technique »**, selon la présidence finlandaise. Selon franceinfo, l'incident est inédit depuis la Seconde Guerre mondiale et avait été largement condamné par l'Otan et l'Union européenne ; Alexander Stubb a de nouveau souligné la « gravité » de l'intrusion. Selon Libération, une enquête est toujours en cours en Finlande.",
+      "why": "Après plusieurs jours sans réaction de Moscou, c'est la première reconnaissance par le Kremlin de l'origine du missile. Parler d'une « défaillance technique » revient à présenter l'incident comme un accident, pas comme une attaque.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/28/missile-russe-abattu-en-finlande-vladimir-poutine-a-reconnu-une-defaillance-technique-affirme-la-presidence-finlandaise_6826073_3210.html",
+          "titre": "Missile russe abattu en Finlande : Vladimir Poutine a reconnu une « défaillance technique », affirme la présidence finlandaise",
+          "extrait": "Lors d’un appel à son initiative, le président de la Russie en a informé son homologue finlandais Alexander Stubb, lundi. Le missile identifié comme russe par Helsinki, avait été abattu dans son espace aérien le 23 décembre."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/russie/vladimir-poutine-reconnait-qu-un-missile-russe-a-bien-viole-l-espace-aerien-de-la-finlande-avant-d-etre-abattu-et-defend-la-these-d-une-defaillance-technique_8347328.html#xtor=RSS-3-[lestitres]",
+          "titre": "Vladimir Poutine reconnaît qu'un missile russe a bien violé l'espace aérien de la Finlande et défend la thèse d'une \"défaillance technique\"",
+          "extrait": "L'incident, inédit depuis la Seconde Guerre mondiale, avait été largement condamné par l'Otan et les pays de l'Union européenne."
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261228-finlande-poutine-admet-d%C3%A9faillance-technique-apr%C3%A8s-missile-russe-abattu-russie-guerre",
+          "titre": "Finlande : Poutine admet une \"défaillance technique\" après qu'un missile russe a été abattu",
+          "extrait": "Le président russe, Vladimir Poutine, a échangé lundi par téléphone avec son homologue finlandais, Alexander Stubb."
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/europe/missile-abattu-en-finlande-poutine-reconnait-la-responsabilite-de-la-russie-et-evoque-une-defaillance-technique-20261228_YAKI6NGM75DTHNU7EAOPUJPNSU/",
+          "titre": "Missile abattu en Finlande : Poutine reconnaît la responsabilité de la Russie et évoque une «défaillance technique»",
+          "extrait": "Lors d’un entretien téléphonique avec son homologue finlandais, ce lundi 28 décembre, le chef du Kremlin a reconnu l’origine russe du projectile intercepté cinq jours plus tôt. Une enquête est toujours en cours en Finlande."
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Cuba : à Miami, des centaines de Cubains exilés célèbrent les frappes américaines",
+      "sujet": "La tension monte autour d'une île des Caraïbes",
+      "text": "Après les frappes américaines sur La Havane, des **centaines de personnes**, majoritairement issues de la diaspora cubaine, se sont rassemblées lundi 28 décembre dans le quartier de **Little Havana**, à Miami. Selon Euronews et The Guardian, elles brandissaient des bannières de soutien à **Donald Trump** et réclamaient la liberté pour Cuba. Pendant ce temps, selon Euronews, La Havane condamnait l'attaque.",
+      "why": "La Floride abrite une importante communauté d'exilés cubains, souvent hostile au régime de La Havane. Ces scènes montrent que les frappes divisent : célébrées par une partie de la diaspora, condamnées par le gouvernement cubain.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/video/2026/12/28/le-quartier-de-little-havana-a-miami-celebre-les-frappes-americaines-sur-cuba",
+          "titre": "Le quartier de Little Havana à Miami célèbre les frappes américaines sur Cuba",
+          "extrait": "Des centaines de personnes dans le quartier de Little Havana à Miami ont célébré les frappes américaines contre Cuba, soutenant Donald Trump et réclamant la liberté, tandis que La Havane condamnait l'attaque."
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
+          "titre": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+          "extrait": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack."
+        },
+        {
+          "name": "Courrier international",
+          "url": "https://www.courrierinternational.com/video/video-frappe-americaine-les-cubains-de-miami-exultent-ceux-de-la-havane-sont-incredules_298490",
+          "titre": "Frappes américaines à Cuba : à Miami, les Cubains de Floride exultent",
+          "extrait": "Des centaines de personnes, majoritairement issues de la diaspora cubaine, se sont rassemblées à Miami pour célébrer l’attaque américaine sur La Havane."
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss",
+          "titre": "Cubans in Miami celebrate US strikes on Cuba",
+          "extrait": "Cubans in Miami celebrate US strikes on Cuba"
         }
       ]
     }
@@ -999,7 +1064,71 @@ window.SCOOP_DAYS['2026-12-28'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Comment Vladimir Poutine a-t-il qualifié l'entrée du missile russe en Finlande ?",
+          "c": [
+            "Une « défaillance technique »",
+            "Une provocation de l'Otan",
+            "Un exercice militaire prévu",
+            "Une erreur de l'armée finlandaise"
+          ],
+          "a": 0,
+          "x": "Il l'a dit au président finlandais Alexander Stubb lors d'un appel, selon la présidence finlandaise."
+        },
+        {
+          "t": "input",
+          "q": "Quel président finlandais a reçu l'appel de Vladimir Poutine ?",
+          "a": [
+            "Alexander Stubb",
+            "Stubb"
+          ],
+          "x": "L'appel a eu lieu lundi 28 décembre, à l'initiative de Moscou."
+        },
+        {
+          "t": "vf",
+          "q": "Selon franceinfo, l'incident du missile en Finlande est inédit depuis la Seconde Guerre mondiale.",
+          "a": true,
+          "x": "franceinfo précise qu'il avait été largement condamné par l'Otan et l'Union européenne."
+        },
+        {
+          "t": "qcm",
+          "q": "Dans quelle ville américaine des centaines de Cubains ont-ils célébré les frappes sur La Havane ?",
+          "c": [
+            "Miami",
+            "Houston",
+            "New York",
+            "Washington"
+          ],
+          "a": 0,
+          "x": "Dans le quartier de Little Havana, selon Euronews et The Guardian."
+        },
+        {
+          "t": "vf",
+          "q": "Les personnes rassemblées à Little Havana soutenaient Donald Trump.",
+          "a": true,
+          "x": "Elles brandissaient des bannières de soutien à Donald Trump, selon Euronews et The Guardian."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nLundi 28 décembre, Vladimir Poutine a reconnu auprès du président finlandais Alexander Stubb que le missile de croisière abattu le 23 décembre en Finlande était russe, évoquant une « défaillance technique ». Une enquête est toujours en cours en Finlande.\n\nRédige un **chapô** de moins de 200 signes.",
+          "max": 200,
+          "model": "Vladimir Poutine reconnaît que le missile abattu en Finlande était russe et parle d'une « défaillance technique », selon la présidence finlandaise.",
+          "crit": [
+            "Moins de 200 signes",
+            "Qui, quoi, où, quand",
+            "Aucun fait inventé"
+          ]
+        }
+      ]
     }
   ],
-  "updates": [{ "at": "11:00", "stories": [9, 10] }, { "at": "14:00", "stories": [11, 12, 13] }]
+  "updates": [{ "at": "11:00", "stories": [9, 10] }, { "at": "14:00", "stories": [11, 12, 13] }, { "at": "18:00", "stories": [14, 15] }]
 };
