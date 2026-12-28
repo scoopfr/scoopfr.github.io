@@ -280,6 +280,59 @@ window.SCOOP_DAYS['2026-12-28'] = {
           "name": "20 Minutes",
           "url": "https://www.20minutes.fr/sante/4272374-20261228-medicament-boites-paracetamol-made-in-france-pharmacie-partir-juillet?at_medium=display&at_campaign=149", titre: 'Médicaments : Des boîtes de paracétamol « Made in France » disponibles en pharmacie à partir de juillet', extrait: 'Après le Covid-19, un retour de la production nationale de certains médicaments avaient été décidé. Et ça commence par le paracétamol' }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Iran : Téhéran confirme avoir reçu un « message » de J.D. Vance sur des négociations directes",
+      "sujet": "Un échange diplomatique inattendu dans la guerre au Moyen-Orient",
+      "text": "Lundi 28 décembre, l'Iran a confirmé avoir reçu un **« message »** du vice-président américain **J.D. Vance** proposant d'instaurer des **négociations directes**, après dix mois de guerre. Selon 20 Minutes, Vance et le secrétaire au Trésor **Scott Bessent** y écrivent que « des contacts directs doivent être établis dans les prochains jours » si les deux parties veulent éviter une escalade et sortir du statu quo. Téhéran a dénoncé une manœuvre relevant de « la guerre cognitive et psychologique », jugeant que les Américains suggèrent chercher la diplomatie « alors que l'Iran refuse », ce qu'il décrit comme « une inversion de la réalité ».",
+      "why": "Une offre de dialogue rendue publique, aussitôt contestée par l'autre camp, montre que la diplomatie sert aussi à se positionner face à l'opinion : la lire demande de distinguer les faits (le message existe) de leur interprétation.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/apres-10-mois-de-guerre-l-iran-confirme-avoir-recu-un-message-du-vice-president-americain-j-d-vance-pour-des-negociations-directes_8347100.html"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4272385-20261228-guerre-moyen-orient-iran-affirme-etats-unis-veulent-entamer-negociations-directes"
+        }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Présidentielle 2027 : David Lisnard veut rétablir le septennat, renouvelable une fois",
+      "sujet": "Un candidat à l'Élysée détaille ses projets de réforme des institutions",
+      "text": "Dans un entretien publié lundi 28 décembre dans la revue **Le Grand Continent**, le candidat **David Lisnard** (Nouvelle Énergie) propose de **rétablir le septennat, renouvelable une fois**. Selon Libération, sa feuille de route prévoit aussi d'interdire le **Syndicat de la magistrature** et le port du voile pour les jeunes. Le Figaro rapporte par ailleurs qu'il veut s'inspirer du « modèle canadien » d'immigration, avec un système de quotas visant à diviser « par huit » le nombre de titres de séjour accordés.",
+      "sources": [
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-veut-retablir-le-septennat-renouvelable-une-fois-20261228"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-david-lisnard-propose-le-retour-du-septennat-renouvelable-une-fois-20261228_ZUIGGIKKEJB55FDLWSIZNQN2YU/"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/politique/4272378-20261228-direct-presidentielle-2027-lisnard-veut-retour-septennat-macron-prepare-derniers-voeux-francais"
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Allemagne : un mort et des disparus après l'effondrement d'un immeuble à Leverkusen",
+      "sujet": "Un bâtiment s'écroule tôt le matin dans une ville allemande",
+      "text": "Lundi 28 décembre, un immeuble s'est **effondré** tôt le matin à **Leverkusen**, en Allemagne. Selon Le Monde et Euronews, il y a **au moins un mort** et plusieurs personnes portées disparues ; les secours ont déjà pu sauver **trois personnes** des décombres et un important dispositif de recherche est en cours. Le maire de Leverkusen a déclaré que l'on ne peut « absolument rien dire sur la cause » de l'explosion à ce stade.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/28/en-allemagne-11-personnes-portees-disparues-apres-l-effondrement-d-un-immeuble_6826045_3210.html"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/28/allemagne-au-moins-un-mort-et-une-dizaine-de-disparus-apres-leffondrement-dun-immeuble-a-l"
+        }
+      ]
     }
   ],
   "shorts": [],
@@ -874,7 +927,79 @@ window.SCOOP_DAYS['2026-12-28'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Qui a envoyé à l'Iran le message proposant des négociations directes ?",
+          "c": [
+            "Le vice-président américain J.D. Vance",
+            "Le président Donald Trump seul",
+            "Le secrétaire d'État Marco Rubio",
+            "Le Premier ministre israélien"
+          ],
+          "a": 0,
+          "x": "Téhéran a confirmé avoir reçu un « message » du vice-président J.D. Vance, signé avec Scott Bessent selon 20 Minutes."
+        },
+        {
+          "t": "vf",
+          "q": "Téhéran a dénoncé le message américain comme une manœuvre de « guerre cognitive et psychologique ».",
+          "a": false,
+          "x": "Téhéran a dénoncé une manœuvre relevant de « la guerre cognitive et psychologique »."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle réforme des institutions David Lisnard propose-t-il ?",
+          "c": [
+            "Rétablir le septennat, renouvelable une fois",
+            "Supprimer le poste de Premier ministre",
+            "Instaurer un mandat unique de six ans",
+            "Passer à un régime parlementaire"
+          ],
+          "a": 0,
+          "x": "Il l'a annoncé dans un entretien au Grand Continent."
+        },
+        {
+          "t": "input",
+          "q": "Par combien David Lisnard veut-il diviser le nombre de titres de séjour accordés ?",
+          "a": [
+            "huit",
+            "8"
+          ],
+          "x": "Il veut diviser « par huit » le nombre de titres de séjour, avec un système de quotas inspiré du Canada."
+        },
+        {
+          "t": "vf",
+          "q": "À Leverkusen, les secours n'ont pu sauver personne des décombres.",
+          "a": false,
+          "x": "Trois personnes ont été sauvées des décombres, selon Le Monde."
+        },
+        {
+          "t": "input",
+          "q": "Dans quelle ville allemande un immeuble s'est-il effondré lundi 28 décembre ?",
+          "a": [
+            "Leverkusen"
+          ],
+          "x": "Au moins un mort et plusieurs disparus selon Le Monde et Euronews."
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nLundi 28 décembre, l'Iran a confirmé avoir reçu un message du vice-président américain J.D. Vance proposant des négociations directes, après dix mois de guerre. Téhéran a dénoncé une manœuvre relevant de « la guerre cognitive et psychologique ».\n\nRédige un **chapô** de moins de 200 signes.",
+          "max": 200,
+          "model": "L'Iran confirme avoir reçu un message de J.D. Vance proposant des négociations directes après dix mois de guerre, mais dénonce une manœuvre de « guerre cognitive ».",
+          "crit": [
+            "Moins de 200 signes",
+            "Qui, quoi, quand",
+            "Aucun fait inventé"
+          ]
+        }
+      ]
     }
   ],
-  "updates": [{ "at": "11:00", "stories": [9, 10] }]
+  "updates": [{ "at": "11:00", "stories": [9, 10] }, { "at": "14:00", "stories": [11, 12, 13] }]
 };
