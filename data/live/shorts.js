@@ -1,12 +1,12 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-28T13:54:33.869Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-28T23:39:05.718Z' }, /*DATA*/{
  "date": "2026-12-28",
  "videos": [
   {
-   "id": "oQtlbPt5jUA",
-   "source": "euronews",
-   "title": "Des avions de chasse américains larguent 32 bombes sur Cuba, affirme Trump",
-   "published": "2026-12-28T12:05:26+00:00",
+   "id": "I6hGYd6SXwo",
+   "source": "franceinfo",
+   "title": "Cuba prêt \"à s'effondrer\" selon Trump",
+   "published": "2026-12-28T19:30:45+00:00",
    "story": 0,
    "curated": false
   },
@@ -27,35 +27,283 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-28T13:54:33.869Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "TsaerjB2XxA",
-   "source": "euronews",
-   "title": "Après l'incident du missile, la Finlande signale une nouvelle incursion présumée d'un avion...",
-   "published": "2026-12-26T18:36:56+00:00",
-   "story": 5,
-   "curated": false
-  },
-  {
-   "id": "WwSuSKtmzWM",
-   "source": "France 24",
-   "title": "Cameroun : 21 morts et plusieurs blessés dans une bousculade lors d'un concert",
-   "published": "2026-12-28T13:16:16+00:00",
+   "id": "SDswklfXkec",
+   "source": "franceinfo",
+   "title": "Bousculade avant un concert de Tiakola",
+   "published": "2026-12-28T18:00:42+00:00",
    "story": 6,
    "curated": false
   },
   {
-   "id": "DkD-oieXYNA",
-   "source": "Le Monde",
-   "title": "Au Bangladesh, le retour de l’ancienne première ministre Sheikh Hasina ravive des tensions",
-   "published": "2026-12-26T17:32:26+00:00",
-   "story": 7,
+   "id": "sxYQKU1FU5w",
+   "source": "franceinfo",
+   "title": "Rassemblement en soutien à Cuba : un drapeau américain brûlé à Paris",
+   "published": "2026-12-28T21:23:40+00:00",
+   "story": 9,
    "curated": false
   },
   {
-   "id": "MVd_WGgX4ic",
-   "source": "Le Monde",
-   "title": "Bombardements des Etats-Unis à Cuba : les images vérifiées",
-   "published": "2026-12-28T13:23:56+00:00",
-   "story": 9,
+   "id": "LeCDtLW7NEo",
+   "source": "France Inter",
+   "title": "David Lisnard renonce à la privatisation de France 2",
+   "published": "2026-12-28T19:00:06+00:00",
+   "story": 12,
+   "curated": false
+  },
+  {
+   "id": "oK1xMChBzh4",
+   "source": "HugoDécrypte",
+   "title": "Plusieurs centaines de personnes réunies à Paris ce lundi soir en soutien à Cuba",
+   "published": "2026-12-28T20:16:12+00:00",
+   "story": 15,
+   "curated": false
+  },
+  {
+   "id": "rOdCylBcLuc",
+   "source": "LCI",
+   "title": "Frappes sur Cuba : \"Ces frappes sont une réussite\", déclare Donald Trump",
+   "published": "2026-12-28T17:54:37+00:00",
+   "story": 17,
+   "curated": false
+  },
+  {
+   "id": "eLg3TPBd3UY",
+   "source": "franceinfo",
+   "title": "Partout dans le monde, des rassemblements en soutien à Cuba",
+   "published": "2026-12-28T22:07:50+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "aM3IhGLf2vU",
+   "source": "France Inter",
+   "title": "Fermeture du BHV : quel avenir pour les grands magasins parisiens ?",
+   "published": "2026-12-28T21:30:15+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ilsGlYrBQy0",
+   "source": "Brut",
+   "title": "Top 10 du box-office en France en 2026.",
+   "published": "2026-12-28T21:00:54+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "7_wG12PvggU",
+   "source": "France Inter",
+   "title": "La guerre des fromages aura-t-elle lieu ?",
+   "published": "2026-12-28T21:00:29+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "5baKEKym5NY",
+   "source": "TF1 INFO",
+   "title": "Une importante foule rassemblée à Paris en soutien au peuple cubain après les frappes américaines",
+   "published": "2026-12-28T20:45:56+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "nCPhnCwSXp8",
+   "source": "France Inter",
+   "title": "Anti-stress, avec magnésium et fibres, le chocolat à plein de qualités. #chocolate #antistress",
+   "published": "2026-12-28T20:30:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "WXRsLyYC4n0",
+   "source": "France Inter",
+   "title": "Gaëtan Dussausaye sur le procès de Marine Le Pen",
+   "published": "2026-12-28T20:00:10+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "vnsHeQzzeIk",
+   "source": "France 24",
+   "title": "Enfants placés : comment changer notre regard ?",
+   "published": "2026-12-28T20:00:07+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "lPfUfapNdbc",
+   "source": "France Inter",
+   "title": "[Rediffusion] “Il faudrait arriver à faire son deuil du climat du passé”⁠ #climatechange #climate",
+   "published": "2026-12-28T19:30:06+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "-9-e7HxrHAc",
+   "source": "TF1 INFO",
+   "title": "Ils ne sont pas d'accord mais fêtent Noël ensemble",
+   "published": "2026-12-28T19:17:59+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "PWzwWDSVJsQ",
+   "source": "franceinfo",
+   "title": "Suppression de 900 postes à France Travail",
+   "published": "2026-12-28T19:01:18+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "2Yrn2_GPevw",
+   "source": "France 24",
+   "title": "Guinée : les familles réticentes à confier leurs manuscrits au musée",
+   "published": "2026-12-28T18:21:03+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "-ZFnAPVSSJI",
+   "source": "France 24",
+   "title": "Une marche contre le racisme peut-elle être apolitique ?",
+   "published": "2026-12-28T18:00:32+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "jav61kv3s8U",
+   "source": "France Culture",
+   "title": "Cybersécurité : la France a-t-elle une dette technologique ?",
+   "published": "2026-12-28T17:30:33+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Qo_G7lwAfZs",
+   "source": "euronews",
+   "title": "À Moscou, le Premier ministre slovaque dénonce les sanctions de l’UE contre la Russie",
+   "published": "2026-12-28T17:09:48+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "wIm3SsURm-o",
+   "source": "France Inter",
+   "title": "Les sondages peuvent-ils avoir des effets politiques réels ?",
+   "published": "2026-12-28T17:00:06+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "06fmt5mqjWQ",
+   "source": "Le Parisien",
+   "title": "Nîmes : un touriste indien se jette à l'eau pour sauver un chien",
+   "published": "2026-12-28T16:57:57+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "9vwBbXnn_T4",
+   "source": "franceinfo",
+   "title": "La course à la présidentielle des petits candidats",
+   "published": "2026-12-28T16:35:58+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "cPC-lT1s1hw",
+   "source": "France 24",
+   "title": "Tchad : une attaque de Boko Haram fait 56 morts parmi les militaires",
+   "published": "2026-12-28T16:12:24+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "cUYQCoVwxq8",
+   "source": "Le Parisien",
+   "title": "Paris : des personnes âgées sauvées d'un incendie dans le XVIIIe",
+   "published": "2026-12-28T16:10:53+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "D6Fmkw7OwZU",
+   "source": "franceinfo",
+   "title": "Crans-Montana, le combat des survivants",
+   "published": "2026-12-28T15:57:06+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Ry5Orn4ht60",
+   "source": "Brut",
+   "title": "POV : t’es un joueur du PSG",
+   "published": "2026-12-28T15:01:02+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "6W2CEdzfOxs",
+   "source": "France 24",
+   "title": "Ebola en RDC : un centre de santé vandalisé à Beni",
+   "published": "2026-12-28T15:00:57+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "SDXWRfXo4ks",
+   "source": "HugoDécrypte",
+   "title": "Le corps d’une adolescente a été repêché dans un canal en Meurthe-et-Moselle ce lundi",
+   "published": "2026-12-28T14:54:05+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Y41BTyjXeyE",
+   "source": "France 24",
+   "title": "Cuba : l'ambassadrice de Cuba en France dénonce une agression militaire",
+   "published": "2026-12-28T14:32:59+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "CpkOWihN2dE",
+   "source": "euronews",
+   "title": "De Diderot à Dalí : un vieux moulin du Moyen Âge traverse les siècles et produit toujours son papier",
+   "published": "2026-12-28T14:30:55+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Ib9r6tUNf-s",
+   "source": "euronews",
+   "title": "La prochaine crise migratoire de l'UE pourrait venir de sa frontière orientale, selon des experts",
+   "published": "2026-12-28T14:17:51+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "r3ivWGEXmmc",
+   "source": "Le Parisien",
+   "title": "Un immeuble en cours de démolition s’effondre sur une autoroute",
+   "published": "2026-12-28T14:16:18+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "HHF2sTV5e_U",
+   "source": "franceinfo",
+   "title": "Disparition de Joy : un corps retrouvé",
+   "published": "2026-12-28T14:07:39+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "KI_qKtZ8leA",
+   "source": "TF1 INFO",
+   "title": "Patrouilles : la gendarmerie mobilisée contre les vols d'huîtres sur le bassin d'Arcachon",
+   "published": "2026-12-28T14:00:24+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -71,254 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-28T13:54:33.869Z' }, /*DAT
    "source": "Brut",
    "title": "Top 10 des artistes les plus écoutés en France en 2026.",
    "published": "2026-12-28T13:19:31+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "byiWjxTgLso",
-   "source": "franceinfo",
-   "title": "Les Cubains de Miami fêtent les frappes US",
-   "published": "2026-12-28T13:16:26+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "FrKyogzsUm8",
-   "source": "TF1 INFO",
-   "title": "Disparition de Joy : un corps retrouvé dans le canal",
-   "published": "2026-12-28T13:06:33+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ETaFxou7LJA",
-   "source": "Le Parisien",
-   "title": "Sylvain Durif et l'alliance improbable avec Dieudonné",
-   "published": "2026-12-28T12:59:34+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "rNW098il4hI",
-   "source": "TV5MONDE Info",
-   "title": "Serbie : victoire étudiante à la présidentielle",
-   "published": "2026-12-28T12:23:38+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "wi6sGPqVKhg",
-   "source": "France Inter",
-   "title": "Incendie de Crans-Montana : \"Je vois une scène de guerre\"",
-   "published": "2026-12-28T12:00:32+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "pjbIyQ3uDpw",
-   "source": "franceinfo",
-   "title": "Un match de basket féminin dégénère en Turquie",
-   "published": "2026-12-28T11:59:06+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ZHvkBji3KM8",
-   "source": "franceinfo",
-   "title": "Une fille de 6 ans meurt dans un accident de manège à La Grande-Motte",
-   "published": "2026-12-28T11:52:26+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "gzs3A7LiOxo",
-   "source": "Le Parisien",
-   "title": "Une voiture fonce dans des policiers lors d'une course-poursuite",
-   "published": "2026-12-28T11:20:17+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "6EY95CIh6QU",
-   "source": "Mediapart",
-   "title": "Plongée dans les manuels qui forment les militants néonazis d’Audace Lyon #shorts #mediapart #lyon",
-   "published": "2026-12-28T11:15:21+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "1hsKRr8Lb_U",
-   "source": "TF1 INFO",
-   "title": "Les premières images des frappes américaines à Cuba",
-   "published": "2026-12-28T11:14:54+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "_E_8CM2Iorc",
-   "source": "franceinfo",
-   "title": "Prisca Thevenot, invitée du 8.30 franceinfo",
-   "published": "2026-12-28T11:05:31+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "RgFSCyb8Nc4",
-   "source": "AFP",
-   "title": "Entre colère et tristesse : le BHV a fermé définitivement ses portes",
-   "published": "2026-12-28T11:04:54+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "MaUPJPAuAv4",
-   "source": "France Inter",
-   "title": "Lola Lafon : \"On confond le dialogue avec des monologues qui s'affrontent\"",
-   "published": "2026-12-28T11:00:03+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "FElwwsSCi9Q",
-   "source": "TF1 INFO",
-   "title": "Commerces cambriolés : d'énormes dégâts pour de petits butins",
-   "published": "2026-12-28T10:30:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "yIU_H0Pm93k",
-   "source": "France Inter",
-   "title": "Comment une erreur de copyright a fait de \"La vie est belle\" un classique de Noël",
-   "published": "2026-12-28T10:30:36+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "JIqEHX_J7jk",
-   "source": "franceinfo",
-   "title": "IMMERSION RARE À CUBA : une île en survie",
-   "published": "2026-12-28T10:18:24+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ubpHf96zskA",
-   "source": "France Inter",
-   "title": "La Russie, une “menace multidimensionnelle pour la France” selon Gaëtan Dussausaye",
-   "published": "2026-12-28T09:30:28+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "f3IlTE4PzOE",
-   "source": "Brut",
-   "title": "Quel a été le plus grand moment de sport en 2026 ?",
-   "published": "2026-12-28T07:00:45+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "PxnRVd4RTSk",
-   "source": "TF1 INFO",
-   "title": "Gaz, timbres, assurances... Ce qui vous coûtera plus cher en 2027",
-   "published": "2026-12-28T07:00:38+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ildYir7hz5M",
-   "source": "France Culture",
-   "title": "Abd al Malik quand la fiction permet de faire date dans l'histoire",
-   "published": "2026-12-28T06:00:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "I1A98vPzw7I",
-   "source": "TV5MONDE Info",
-   "title": "Charbon: record de demande dû à la guerre",
-   "published": "2026-12-28T06:00:10+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ylo9G_ceKcc",
-   "source": "euronews",
-   "title": "Deux astronautes ont effectué une sortie dans l’espace pour terminer la réparation d’une panne...",
-   "published": "2026-12-28T05:45:29+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "8XHGi9ZrsTU",
-   "source": "franceinfo",
-   "title": "Franceinfood : En Italie, pour les fêtes, on ne mange pas \"maigre\" !",
-   "published": "2026-12-28T05:01:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "zabmbtiNmF8",
-   "source": "TF1 INFO",
-   "title": "Crans-Montana : la parole d'un survivant, Hugo, brûlé au 3e degré",
-   "published": "2026-12-27T21:39:17+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "m_OJx_AhVMI",
-   "source": "Le Parisien",
-   "title": "Incendies, arrestation de Maduro, Céline Dion... les images marquantes de 2026",
-   "published": "2026-12-27T20:03:41+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "qU0IjghT2DI",
-   "source": "France Inter",
-   "title": "Qui pour incarner les combats féministes aujourd’hui ?",
-   "published": "2026-12-27T20:00:07+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "JwisLahBYPc",
-   "source": "TF1 INFO",
-   "title": "Une statue de la Vierge vandalisée à la Seyne-sur-Mer",
-   "published": "2026-12-27T19:37:42+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "9ikceCC4lYI",
-   "source": "TF1 INFO",
-   "title": "La Grande Motte : une fillette décède après une chute dans un manège",
-   "published": "2026-12-27T19:05:16+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "y_NEtKEZ26Q",
-   "source": "franceinfo",
-   "title": "Peter Gabriel raconte sa vision de la musique",
-   "published": "2026-12-27T19:01:54+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "aQoPqeXjyio",
-   "source": "France Culture",
-   "title": "1939 : cette machine s'est mise à rire toute seule",
-   "published": "2026-12-27T19:01:49+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "gW7aqfsRlPc",
-   "source": "Brut",
-   "title": "Cet auteur a été arrêté car il est soupçonné d’avoir écrit un livre qui aurait inspiré un meurtre.",
-   "published": "2026-12-27T19:00:47+00:00",
    "story": null,
    "curated": false
   }
