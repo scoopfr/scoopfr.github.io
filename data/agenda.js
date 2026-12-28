@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2026-12-27T09:05:00+01:00",
-  "from": "2026-12-27",
-  "to": "2027-01-03",
+  "updated": "2026-12-28T09:05:00+01:00",
+  "from": "2026-12-28",
+  "to": "2027-01-04",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -23,36 +23,24 @@ window.SCOOP_AGENDA = {
   "events": {
     "Bordeaux": [
       {
-        "id": "bdx-2026-marche-noel",
-        "date": "2026-11-30",
-        "fin": "2026-12-27",
-        "heure": "11:00",
-        "titre": "Marché de Noël",
-        "lieu": "Place des Quinconces (tous les jours, 11 h - 21 h, jusqu'au 27 décembre)",
+        "id": "bdx-2026-patinoire-pey-berland",
+        "date": "2026-11-27",
+        "fin": "2027-01-03",
+        "heure": "10:00",
+        "titre": "Patinoire de Noël",
+        "lieu": "Place Pey-Berland (10 h - 22 h, jusqu'à 23 h le week-end, 5 € la séance)",
         "type": "culture",
+        "note": "Ouverte du 27 novembre au 3 janvier selon la Ville de Bordeaux, tous les jours 10 h - 22 h, jusqu'à 23 h le week-end. Tarif : 5 € la séance selon Quoi faire à Bordeaux, payante sans montant indiqué selon la Ville.",
         "sources": [
-          {
-            "name": "Ville de Bordeaux",
-            "url": "https://www.bordeaux.fr/agenda/marche-de-noel-de-bordeaux"
-          },
           {
             "name": "Ville de Bordeaux (programme de Noël)",
             "url": "https://www.bordeaux.fr/agenda/bordeaux-fete-noel-cest-tout-un-programme"
           },
           {
-            "name": "Bouger à Bordeaux (21-27 décembre)",
-            "url": "https://www.bougerabordeaux.com/actu/news/ou-bouger-bordeaux-21-27-decembre-2026/"
-          },
-          {
             "name": "Quoi faire à Bordeaux (vacances de Noël 2026)",
             "url": "https://quoifaireabordeaux.com/que-faire-a-bordeaux-vacances-de-noel-2026/"
-          },
-          {
-            "name": "JDS Bordeaux (24 décembre)",
-            "url": "https://www.jds.fr/bordeaux/agenda/10-idees-sympa-pour-ce-week-end-de-noel-a-bordeaux-du-25-au-27-decembre-2026-1908258_A"
           }
-        ],
-        "note": "Horaires : 11 h - 21 h selon la fiche de la Ville, 11 h - 22 h selon le programme « Bordeaux fête Noël » et Quoi faire à Bordeaux : à vérifier. Ouvert les 24 et 25 décembre."
+        ]
       },
       {
         "id": "bdx-2026-nuit-lumieres",
@@ -71,22 +59,6 @@ window.SCOOP_AGENDA = {
             "name": "Bouger à Bordeaux (21-27 décembre)",
             "url": "https://www.bougerabordeaux.com/actu/news/ou-bouger-bordeaux-21-27-decembre-2026/"
           },
-          {
-            "name": "Quoi faire à Bordeaux (vacances de Noël 2026)",
-            "url": "https://quoifaireabordeaux.com/que-faire-a-bordeaux-vacances-de-noel-2026/"
-          }
-        ]
-      },
-      {
-        "id": "bdx-2026-patinoire-pey-berland",
-        "date": "2026-12-22",
-        "fin": "2027-01-03",
-        "heure": "10:00",
-        "titre": "Patinoire de Noël",
-        "lieu": "Place Pey-Berland (10 h - 22 h, jusqu'à 23 h le week-end, 5 € la séance)",
-        "type": "culture",
-        "note": "Date d'ouverture non précisée dans la source ; ouverte jusqu'au 3 janvier.",
-        "sources": [
           {
             "name": "Quoi faire à Bordeaux (vacances de Noël 2026)",
             "url": "https://quoifaireabordeaux.com/que-faire-a-bordeaux-vacances-de-noel-2026/"
@@ -126,35 +98,32 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "bdx-2026-12-27-quatre-saisons",
-        "date": "2026-12-27",
-        "heure": "15:30",
-        "titre": "Concert « Les Quatre Saisons » de Vivaldi",
-        "lieu": "Église Notre-Dame, place du Chapelet",
+        "id": "bdx-2026-cap-sciences-noel",
+        "date": "2026-12-28",
+        "fin": "2027-01-03",
+        "titre": "Vacances de Noël à Cap Sciences",
+        "lieu": "Cap Sciences, Bordeaux",
         "type": "culture",
+        "note": "Programme en cours jusqu'au 3 janvier ; horaires non précisés dans la source.",
         "sources": [
           {
-            "name": "Quoi faire à Bordeaux (vacances de Noël 2026)",
-            "url": "https://quoifaireabordeaux.com/que-faire-a-bordeaux-vacances-de-noel-2026/"
+            "name": "Ville de Bordeaux (programme de Noël)",
+            "url": "https://www.bordeaux.fr/agenda/bordeaux-fete-noel-cest-tout-un-programme"
           }
         ]
       },
       {
-        "id": "bdx-2026-12-27-ballet-4-saisons",
-        "date": "2026-12-27",
-        "heure": "16:00",
-        "titre": "Ballet « Les 4 Saisons » sur la musique de Vivaldi",
-        "lieu": "Arkéa Arena, Floirac",
+        "id": "bdx-2026-guignol-guerin",
+        "date": "2026-12-28",
+        "fin": "2027-02-10",
+        "titre": "« Guignol Guérin » : exposition et marionnettes",
+        "lieu": "Hôtel de Ragueneau, Bordeaux",
         "type": "culture",
-        "note": "Dès 6 ans, de 46 à 68 €.",
+        "note": "En cours, jusqu'au 10 février ; date d'ouverture et horaires non repris ici.",
         "sources": [
           {
-            "name": "JDS Bordeaux (24 décembre)",
-            "url": "https://www.jds.fr/bordeaux/agenda/10-idees-sympa-pour-ce-week-end-de-noel-a-bordeaux-du-25-au-27-decembre-2026-1908258_A"
-          },
-          {
-            "name": "JDS (fiche du ballet)",
-            "url": "https://www.jds.fr/bordeaux/spectacles/danse/les-4-saisons-un-ballet-sur-la-musique-d-antonio-vivaldi-1372263_A"
+            "name": "Ville de Bordeaux (programme de Noël)",
+            "url": "https://www.bordeaux.fr/agenda/bordeaux-fete-noel-cest-tout-un-programme"
           }
         ]
       },
@@ -169,6 +138,21 @@ window.SCOOP_AGENDA = {
           {
             "name": "JDS Bordeaux (24 décembre)",
             "url": "https://www.jds.fr/bordeaux/agenda/10-idees-sympa-pour-ce-week-end-de-noel-a-bordeaux-du-25-au-27-decembre-2026-1908258_A"
+          }
+        ]
+      },
+      {
+        "id": "bdx-2026-12-31-improvidence",
+        "date": "2026-12-31",
+        "fin": "2027-01-01",
+        "titre": "« Le Réveillon de l'Improvidence », spectacle d'improvisation",
+        "lieu": "Théâtre Improvidence, Bordeaux",
+        "type": "culture",
+        "note": "Heure et prix non indiqués dans la source.",
+        "sources": [
+          {
+            "name": "Ville de Bordeaux (programme de Noël)",
+            "url": "https://www.bordeaux.fr/agenda/bordeaux-fete-noel-cest-tout-un-programme"
           }
         ]
       },
@@ -207,19 +191,23 @@ window.SCOOP_AGENDA = {
       {
         "id": "par-2026-12-19-rer-b-antony-orsay",
         "date": "2026-12-19",
-        "fin": "2027-01-02",
+        "fin": "2027-01-04",
         "titre": "RER B interrompu entre Antony et Le Guichet (Orsay) après un incendie à Massy-Palaiseau",
         "lieu": "RER B, entre Antony et Le Guichet (bus de remplacement avec changement à Massy-Palaiseau)",
         "type": "autre",
-        "note": "Incendie le 19 décembre dans un local technique de la gare de Massy-Palaiseau. Selon la RATP (mise à jour du 23 décembre, 23 h), le trafic entre Antony et Le Guichet « ne reprendra pas cette semaine » et la remise en état complète prendra « plusieurs semaines » ; aucune date de reprise annoncée. Selon Stéphane Larue (24 décembre) : les dégâts sont « plus importants qu'estimé au départ » et la reprise devrait d'abord se faire avec une offre réduite (la date de fin indiquée ici n'est que celle de la fenêtre de l'agenda). Bus de remplacement entre La Croix-de-Berny et Le Guichet, avec changement à Massy-Palaiseau ; Orlyval sans supplément depuis Antony pour les passes Navigo annuels ou mensuels (hors Liberté +), durée non précisée. Le 23 décembre : deux trains sur trois au centre de la ligne, trois sur quatre au nord, un toutes les 20 minutes entre Le Guichet et Saint-Rémy-lès-Chevreuse. Par ailleurs, en semaine dès 22 h 45, le RER B est coupé entre Châtelet-Les Halles et Aéroport CDG 2 / Mitry-Claye jusqu'au 31 décembre. Gares sans train : Fontaine-Michalon, Les Baconnets, Massy-Verrières, Massy-Palaiseau, Palaiseau, Palaiseau-Villebon et Lozère ; bus environ toutes les 5 à 6 minutes en heure de pointe, 10 à 15 minutes en heure creuse (arrêt de Massy-Palaiseau : 36 avenue Carnot).",
+        "note": "Incendie le 19 décembre dans un local technique de la gare de Massy-Palaiseau. Selon la RATP (mise à jour du 26 décembre, 20 h), la circulation « ne pourra pas reprendre en début de semaine prochaine », aucune date de reprise n'est annoncée et un nouveau point sera fait en début de semaine ; la reprise se fera d'abord avec une offre réduite, la remise en état complète prendra « plusieurs semaines ». Stéphane Larue (mise à jour du 25 décembre) évoquait une reprise « au plus tôt » le lundi 28 décembre, d'après France 3 : information dépassée par l'annonce de la RATP. Bus de remplacement entre La Croix-de-Berny et Le Guichet avec changement à Massy-Palaiseau (toutes les 5 à 6 minutes en heure de pointe, 10 à 15 minutes en heure creuse) ; Orlyval sans surcoût depuis Antony pour les passes Navigo. La date de fin indiquée ici n'est que celle de la fenêtre de l'agenda.",
         "sources": [
+          {
+            "name": "Bonjour RATP",
+            "url": "https://www.bonjour-ratp.fr/actualites/articles/incident-rerb-dec2026/"
+          },
+          {
+            "name": "Stéphane Larue",
+            "url": "https://stephanelarue.com/rer-b-les-trains-ne-reviendront-pas-entre-antony-et-orsay-avant-lundi-au-moins/"
+          },
           {
             "name": "Stéphane Larue (24 décembre : plusieurs semaines de réparations)",
             "url": "https://stephanelarue.com/rer-b-coupe-a-massy-la-ratp-annonce-plusieurs-semaines-de-reparations/"
-          },
-          {
-            "name": "RATP (incident RER B, mis à jour le 23 décembre)",
-            "url": "https://www.bonjour-ratp.fr/en/actualites/articles/incident-rerb-dec2026/"
           },
           {
             "name": "Stéphane Larue (21 décembre, mis à jour le 23)",
@@ -293,16 +281,17 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "par-2026-12-27-corrida-houilles",
-        "date": "2026-12-27",
-        "titre": "Corrida de Houilles (courses de 5 et 10 km)",
-        "lieu": "Houilles (Yvelines), lieu de départ non précisé dans la source",
-        "type": "sport",
-        "note": "Inscriptions closes selon Sortir à Paris.",
+        "id": "par-2026-12-26-simon-superlapin",
+        "date": "2026-12-26",
+        "fin": "2027-01-03",
+        "titre": "Spectacle « Simon Superlapin »",
+        "lieu": "Casino de Paris (9e)",
+        "type": "culture",
+        "note": "Horaires non précisés dans la source.",
         "sources": [
           {
-            "name": "Sortir à Paris (semaine du 21 au 27 décembre)",
-            "url": "https://www.sortiraparis.com/actualites/a-paris/guides/53380-que-faire-cette-semaine-a-paris-du-21-au-27-decembre-2026-les-sorties-incontournables"
+            "name": "Sortir à Paris",
+            "url": "https://www.sortiraparis.com/en/news/in-paris/guides/361690-what-to-do-in-paris-on-friday-january-1-2027-events-and-outings-on-the-day"
           }
         ]
       },
@@ -310,11 +299,15 @@ window.SCOOP_AGENDA = {
         "id": "par-2026-12-27-greve-opera",
         "date": "2026-12-27",
         "fin": "2026-12-31",
-        "titre": "Grève à l'Opéra de Paris (Sud Spectacle) : préavis jusqu'au 31 décembre, représentation de « Turandot » du 27 décembre incertaine",
+        "titre": "Grève à l'Opéra de Paris (Sud Spectacle) : préavis jusqu'au 31 décembre",
         "lieu": "Opéra national de Paris (Palais Garnier et Opéra Bastille)",
         "type": "greve",
-        "note": "11 représentations annulées depuis le 27 novembre selon Stéphane Larue (21 décembre). Horaire de « Turandot » non précisé ; la source ne dit pas si le préavis est prolongé après le 31 décembre.",
+        "note": "L'Opéra prévient que « les spectacles sont susceptibles d'être impactés » jusqu'au 31 décembre. 11 représentations annulées depuis le 27 novembre selon Stéphane Larue (21 décembre). Les représentations de « Turandot » étaient prévues jusqu'au 27 décembre selon The Violin Channel. Les sources ne disent pas si le préavis est prolongé après le 31 décembre.",
         "sources": [
+          {
+            "name": "Opéra national de Paris",
+            "url": "https://www.operadeparis.fr/info/message-aux-spectateurs-de-turandot"
+          },
           {
             "name": "Stéphane Larue",
             "url": "https://stephanelarue.com/opera-de-paris-la-greve-touche-une-neuvieme-journee-11-spectacles-annules/"
@@ -322,6 +315,25 @@ window.SCOOP_AGENDA = {
           {
             "name": "Sortir à Paris",
             "url": "https://www.sortiraparis.com/en/news/in-paris/guides/360011-things-to-do-in-paris-on-thursday-december-31-2026-outings-and-events-of-the-day"
+          },
+          {
+            "name": "The Violin Channel",
+            "url": "https://theviolinchannel.com/opera-de-paris-cancels-turandot-after-further-strike-action/"
+          }
+        ]
+      },
+      {
+        "id": "par-2026-odyssee-lumineuse",
+        "date": "2026-12-28",
+        "fin": "2027-01-04",
+        "titre": "« L'Odyssée lumineuse », parcours illuminé",
+        "lieu": "Parc floral de Paris (bois de Vincennes, 12e)",
+        "type": "culture",
+        "note": "Du 14 novembre 2026 au 24 janvier 2027 selon Sortir à Paris ; horaires non précisés dans la source.",
+        "sources": [
+          {
+            "name": "Sortir à Paris",
+            "url": "https://www.sortiraparis.com/en/news/in-paris/guides/361690-what-to-do-in-paris-on-friday-january-1-2027-events-and-outings-on-the-day"
           }
         ]
       },
@@ -406,34 +418,42 @@ window.SCOOP_AGENDA = {
         "id": "lil-2026-jury-experience",
         "date": "2026-12-19",
         "fin": "2027-01-09",
-        "titre": "« The Jury Experience » : un procès fictif où le public juge un braquage",
+        "titre": "« The Jury Experience : Braquage à 20 millions de dollars », un procès fictif où le public juge",
         "lieu": "Le 1894, Lille",
         "type": "culture",
-        "note": "Horaires non précisés dans la source. Info-Lux (relu le 24 décembre) annonce « The Jury Experience : L'IA meurtrière », du 17 octobre au 10 janvier, dès 20,40 € : intitulé, dates et prix à vérifier.",
+        "note": "Du 19 décembre au 9 janvier, dès 25 € selon Info-Lux ; horaires non précisés. Le 1894 joue aussi « L'IA meurtrière » (jusqu'au 10 janvier) et « Une sortie en mer fatale » (jusqu'au 24 janvier).",
         "sources": [
           {
-            "name": "Info-Lux (que faire à Lille cet hiver)",
+            "name": "Info-Lux (hiver 2026-2027)",
             "url": "https://www.info-lux.com/que-faire-a-lille-hiver-2026-2027-sorties-expos-concerts/pays/france/haut-de-france/nord/lille/"
+          },
+          {
+            "name": "Info-Lux",
+            "url": "https://www.info-lux.com/que-faire-a-lille-ce-mois-ci-agenda-evenements/pays/france/haut-de-france/nord/lille/"
           }
         ]
       },
       {
         "id": "lil-2026-eclats-du-rire",
         "date": "2026-12-21",
-        "fin": "2027-01-03",
+        "fin": "2027-01-08",
         "heure": "11:00",
         "titre": "Exposition « Éclats du rire ! » (lille3000) : 154 œuvres de 103 artistes",
         "lieu": "Tripostal, 22 avenue Willy-Brandt (11 h - 18 h)",
         "type": "culture",
-        "note": "Exposition en cours. Fin : 3 janvier selon la fiche suivie jusqu'ici, 8 janvier selon Info-Lux (article du 16 octobre) : à vérifier.",
+        "note": "Exposition en cours, jusqu'au 8 janvier selon les deux pages d'Info-Lux (3 janvier selon la fiche suivie jusqu'ici : à vérifier).",
         "sources": [
           {
             "name": "Lille Addict (21-27 décembre)",
             "url": "https://lilleaddict.fr/actus-lille/que-faire-a-lille-et-aux-alentours-du-21-au-27-decembre-2026.html"
           },
           {
-            "name": "Info-Lux (que faire à Lille cet hiver)",
+            "name": "Info-Lux (hiver 2026-2027)",
             "url": "https://www.info-lux.com/que-faire-a-lille-hiver-2026-2027-sorties-expos-concerts/pays/france/haut-de-france/nord/lille/"
+          },
+          {
+            "name": "Info-Lux",
+            "url": "https://www.info-lux.com/que-faire-a-lille-ce-mois-ci-agenda-evenements/pays/france/haut-de-france/nord/lille/"
           }
         ]
       },
@@ -472,17 +492,21 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "lil-2026-12-27-hans-zimmer",
-        "date": "2026-12-27",
-        "heure": "20:00",
-        "titre": "Concert « The Music of Hans Zimmer & Others »",
-        "lieu": "Théâtre Sébastopol, Lille",
+        "id": "lil-2026-candlelight-beatles",
+        "date": "2026-12-28",
+        "fin": "2027-01-03",
+        "titre": "Concert « Candlelight » : hommage aux Beatles",
+        "lieu": "Hôtel Carlton, Lille",
         "type": "culture",
-        "note": "De 39 à 69 €.",
+        "note": "Du 5 décembre au 3 janvier, dès 22 € ; dates et horaires des séances non précisés.",
         "sources": [
           {
-            "name": "JDS Lille (24 décembre)",
-            "url": "https://www.jds.fr/lille/agenda/9-idees-sorties-pour-ce-week-end-de-noel-a-lille-du-25-au-27-decembre-2026-1908253_A"
+            "name": "Info-Lux (hiver 2026-2027)",
+            "url": "https://www.info-lux.com/que-faire-a-lille-hiver-2026-2027-sorties-expos-concerts/pays/france/haut-de-france/nord/lille/"
+          },
+          {
+            "name": "Info-Lux",
+            "url": "https://www.info-lux.com/que-faire-a-lille-ce-mois-ci-agenda-evenements/pays/france/haut-de-france/nord/lille/"
           }
         ]
       },
@@ -562,12 +586,16 @@ window.SCOOP_AGENDA = {
       {
         "id": "lyo-2026-12-14-preavis-tcl",
         "date": "2026-12-14",
-        "fin": "2026-12-31",
+        "fin": "2027-01-04",
         "titre": "Grève perlée CGT sur le réseau TCL (métros, funiculaires) : coupures quotidiennes par créneaux",
         "lieu": "Réseau TCL (métro exploité par RATP Dev Lyon)",
         "type": "greve",
-        "note": "Depuis le 14 décembre, « grève perlée reconductible » avec interruptions quotidiennes sur les métros et funiculaires. Mercredi 23 : métro B arrêté 12 h 30 - 14 h, 18 h 45 - 19 h et 20 h 30 - 22 h ; métros A et D et funiculaires interrompus en soirée jusqu'à 22 h. Préavis CGT jusqu'au 31 décembre selon Stéphane Larue ; selon DéplacementsPros (21 décembre), « un préavis couvrant le mois de janvier a d'ores et déjà été déposé ». Créneaux des jours suivants annoncés la veille sur tcl.fr. Métro C fermé pour panne technique (bus relais Cuire - Hôtel de Ville), sans lien avec la grève. Revendication : 200 euros brut de plus par mois. Selon Stéphane Larue (19 décembre), RATP Dev renvoie les hausses de salaire aux négociations annuelles de février 2027 et aucune réunion n'est prévue avant la fin du préavis. Samedi 26 décembre (prévisions TCL relayées le 25) : métro B à l'arrêt de 11 h 10 à 22 h, métro A 12 h - 14 h et 20 h - 22 h, métro D 12 h 30 - 14 h et 20 h 30 - 22 h, funiculaires 13 h - 14 h ; trams et bus normaux. Préavis de janvier : « déjà déposé » selon DéplacementsPros, « en préparation » selon Stéphane Larue (d'après Lyon Mag), à vérifier. Créneaux des jours suivants non publiés dans nos sources.",
+        "note": "Depuis le 14 décembre, « grève perlée reconductible » de la CGT avec interruptions quotidiennes sur les métros et funiculaires. Selon DéplacementsPros (21 décembre), un préavis couvrant janvier 2027 a déjà été déposé et la perturbation durera « au moins » jusqu'à fin janvier ; préavis CGT jusqu'au 31 décembre selon Stéphane Larue. Revendication : 200 euros brut de plus par mois (la CGT refuse l'accord NAO à 0,9 %) ; prochaines NAO en février 2027. Créneaux des 28 au 31 décembre non publiés dans nos sources : ils sont annoncés la veille sur tcl.fr. Métro C hors service pour panne technique, sans lien avec la grève (reprise pas attendue avant fin mars selon DéplacementsPros).",
         "sources": [
+          {
+            "name": "DéplacementsPros",
+            "url": "https://www.deplacementspros.com/transport/greve-tcl-a-lyon-le-metro-perturbe-jusqu-a-fin-janvier"
+          },
           {
             "name": "Stéphane Larue (mis à jour le 25 décembre : samedi 26)",
             "url": "https://stephanelarue.com/greve-tcl-samedi-26-le-metro-b-a-larret-de-11-h-10-a-22-h-a-lyon/"
@@ -575,10 +603,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Stéphane Larue (mis à jour le 22 décembre)",
             "url": "https://stephanelarue.com/greve-tcl-mercredi-23-le-metro-b-coupe-trois-fois-a-et-d-le-soir/"
-          },
-          {
-            "name": "DéplacementsPros (21 décembre)",
-            "url": "https://www.deplacementspros.com/transport/greve-tcl-a-lyon-le-metro-perturbe-jusqu-a-fin-janvier"
           },
           {
             "name": "Stéphane Larue (14 décembre)",
@@ -633,21 +657,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "lyo-2026-12-23-dark-circus",
-        "date": "2026-12-23",
-        "fin": "2026-12-31",
-        "titre": "« Dark Circus » et « Antichambre » (Stereoptik), dès 8 ans",
-        "lieu": "Théâtre des Célestins",
-        "type": "culture",
-        "note": "Horaires non précisés dans la source.",
-        "sources": [
-          {
-            "name": "Ville de Lyon (carte Lyon Culture)",
-            "url": "https://www.lyon.fr/actualite/culture/une-fin-dannee-festive-avec-la-carte-lyon-culture"
-          }
-        ]
-      },
-      {
         "id": "lyo-2026-biennale-art-contemporain",
         "date": "2026-12-26",
         "fin": "2027-01-03",
@@ -663,21 +672,36 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "lyo-2026-12-27-kpop-forever",
-        "date": "2026-12-27",
-        "heure": "16:00",
-        "titre": "« K-Pop Forever ! », tournée",
-        "lieu": "LDLC Arena, Décines-Charpieu",
+        "id": "lyo-2026-12-28-rikiki-contes",
+        "date": "2026-12-28",
+        "fin": "2027-01-02",
+        "titre": "« Contes d'hiver » (4-10 ans) et « Riquiquis » (1-5 ans)",
+        "lieu": "Théâtre Rikiki, Lyon",
         "type": "culture",
-        "note": "De 45,50 à 75,50 €.",
+        "note": "Horaires non précisés dans les sources.",
         "sources": [
           {
-            "name": "JDS Lyon (24 décembre)",
-            "url": "https://www.jds.fr/lyon/agenda/lyon-notre-selection-de-sorties-du-week-end-de-noel-du-25-au-27-decembre-2026-1908249_A"
+            "name": "Ville de Lyon",
+            "url": "https://www.lyon.fr/actualite/culture/les-vacances-de-noel-cote-culture"
           },
           {
-            "name": "JDS (fiche K-Pop Forever)",
-            "url": "https://www.jds.fr/lyon/spectacles/k-pop-forever-tournee-1279469_A"
+            "name": "ONlyon Tourisme",
+            "url": "https://www.visiterlyon.com/sortir/l-agenda/bon-plan/que-faire-pendant-les-vacances-de-noel-a-lyon"
+          }
+        ]
+      },
+      {
+        "id": "lyo-2026-airt-de-famille",
+        "date": "2026-12-28",
+        "fin": "2027-01-03",
+        "titre": "Exposition « Airt de famille »",
+        "lieu": "Toits de Perrache, Lyon",
+        "type": "culture",
+        "note": "En cours, jusqu'au 3 janvier ; dès 3 ans. Horaires non précisés.",
+        "sources": [
+          {
+            "name": "Ville de Lyon",
+            "url": "https://www.lyon.fr/actualite/culture/les-vacances-de-noel-cote-culture"
           }
         ]
       },
@@ -692,6 +716,36 @@ window.SCOOP_AGENDA = {
           {
             "name": "Ville de Lyon (carte Lyon Culture)",
             "url": "https://www.lyon.fr/actualite/culture/une-fin-dannee-festive-avec-la-carte-lyon-culture"
+          }
+        ]
+      },
+      {
+        "id": "lyo-2026-12-29-antichambre",
+        "date": "2026-12-29",
+        "fin": "2026-12-31",
+        "titre": "« Antichambre » (Stereoptik), dès 8 ans",
+        "lieu": "Théâtre des Célestins",
+        "type": "culture",
+        "note": "Horaires non précisés dans la source.",
+        "sources": [
+          {
+            "name": "Ville de Lyon",
+            "url": "https://www.lyon.fr/actualite/culture/les-vacances-de-noel-cote-culture"
+          }
+        ]
+      },
+      {
+        "id": "lyo-2026-12-30-soierie-vivante",
+        "date": "2026-12-30",
+        "fin": "2026-12-31",
+        "titre": "Séances de tissage de Noël (dès 7 ans)",
+        "lieu": "Soierie Vivante, Lyon (Croix-Rousse)",
+        "type": "culture",
+        "note": "Horaires non précisés dans la source.",
+        "sources": [
+          {
+            "name": "ONlyon Tourisme",
+            "url": "https://www.visiterlyon.com/sortir/l-agenda/bon-plan/que-faire-pendant-les-vacances-de-noel-a-lyon"
           }
         ]
       }
@@ -762,6 +816,20 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
+        "id": "mrs-2026-12-29-safaris-petits",
+        "date": "2026-12-29",
+        "titre": "« Safaris des petits » : parcours « Terre d'évolution » à la lampe torche",
+        "lieu": "Muséum d'histoire naturelle (4e)",
+        "type": "culture",
+        "note": "Horaire non précisé dans la source.",
+        "sources": [
+          {
+            "name": "Marseille Tourisme",
+            "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/idees-de-sorties-pour-les-vacances-de-noel-a-marseille/"
+          }
+        ]
+      },
+      {
         "id": "mrs-2026-12-30-hockey-spartiates-nice",
         "date": "2026-12-30",
         "titre": "Hockey sur glace : Spartiates de Marseille - Nice",
@@ -771,6 +839,34 @@ window.SCOOP_AGENDA = {
         "sources": [
           {
             "name": "Office de tourisme de Marseille (vacances de Noël)",
+            "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/idees-de-sorties-pour-les-vacances-de-noel-a-marseille/"
+          }
+        ]
+      },
+      {
+        "id": "mrs-2026-12-30-borely",
+        "date": "2026-12-30",
+        "titre": "Visite en famille « Les routes de l'exotisme »",
+        "lieu": "Musée Borély (8e)",
+        "type": "culture",
+        "note": "Horaire non précisé dans la source.",
+        "sources": [
+          {
+            "name": "Marseille Tourisme",
+            "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/idees-de-sorties-pour-les-vacances-de-noel-a-marseille/"
+          }
+        ]
+      },
+      {
+        "id": "mrs-2026-12-30-cantini",
+        "date": "2026-12-30",
+        "titre": "Balade contée « Se souvenir des contours »",
+        "lieu": "Musée Cantini (6e)",
+        "type": "culture",
+        "note": "Horaire non précisé dans la source.",
+        "sources": [
+          {
+            "name": "Marseille Tourisme",
             "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/idees-de-sorties-pour-les-vacances-de-noel-a-marseille/"
           }
         ]
@@ -860,37 +956,6 @@ window.SCOOP_AGENDA = {
     ],
     "Toulouse": [
       {
-        "id": "tls-2026-marche-noel",
-        "date": "2026-11-26",
-        "fin": "2026-12-27",
-        "titre": "Marché de Noël",
-        "lieu": "Place du Capitole, square Charles-de-Gaulle, allées Jean-Jaurès (jusqu'au 27 décembre)",
-        "type": "culture",
-        "sources": [
-          {
-            "name": "Le Bonbon Toulouse",
-            "url": "https://lebonbon.fr/toulouse/news/dates-marche-noel-toulouse-2026/"
-          },
-          {
-            "name": "Toulouse Métropole",
-            "url": "https://metropole.toulouse.fr/actualites/les-marches-et-villages-de-noel-toulouse"
-          },
-          {
-            "name": "Toulouse Évous",
-            "url": "https://toulouse.evous.fr/fetes-et-festivals/le-grand-marche-de-noel/"
-          },
-          {
-            "name": "Toulouse Tourisme",
-            "url": "https://www.toulouse-tourisme.com/noel-a-toulouse/les-marches-de-noel/"
-          },
-          {
-            "name": "Toulouse Métropole (animations de Noël)",
-            "url": "https://metropole.toulouse.fr/actualites/les-animations-de-noel-toulouse"
-          }
-        ],
-        "note": "10 h 30 - 21 h, jusqu'à 22 h les vendredis et samedis ; le 24 décembre 10 h 30 - 19 h, le 25 décembre 14 h - 21 h. Horaires du 24 sur les allées Jean-Jaurès divergents : 11 h - 17 h selon Toulouse Évous, 10 h 30 - 19 h selon l'office de tourisme."
-      },
-      {
         "id": "tls-2026-patinoire-capitole",
         "date": "2026-11-26",
         "fin": "2027-01-03",
@@ -924,12 +989,16 @@ window.SCOOP_AGENDA = {
       {
         "id": "tls-2026-cirque-noel",
         "date": "2026-12-23",
-        "fin": "2026-12-30",
+        "fin": "2027-01-03",
         "titre": "Cirque de Noël",
         "lieu": "Hippodrome de la Cépière",
         "type": "culture",
-        "note": "Selon la Mairie, du 1er décembre au 15 janvier ; selon Toulouse Tourisme, « Grand Cirque de Noël » à partir du 23 décembre, avec de nombreuses dates jusqu'au 31. Horaires non précisés.",
+        "note": "Selon Toulouse Tourisme, « Grand Cirque de Noël » avec des séances du 28 décembre au 3 janvier (4-12 ans) ; selon la Mairie, du 1er décembre au 15 janvier. Horaires non précisés.",
         "sources": [
+          {
+            "name": "Toulouse Tourisme",
+            "url": "https://www.toulouse-tourisme.com/agenda/grand-cirque-de-noel-de-toulouse/"
+          },
           {
             "name": "Mairie de Toulouse",
             "url": "https://metropole.toulouse.fr/actualites/les-animations-de-noel-toulouse"
@@ -937,20 +1006,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Toulouse Tourisme (agenda)",
             "url": "https://www.toulouse-tourisme.com/sortir-a-toulouse/"
-          }
-        ]
-      },
-      {
-        "id": "tls-2026-12-27-stade-toulousain-toulon",
-        "date": "2026-12-27",
-        "heure": "21:05",
-        "titre": "Top 14 (13e journée) : Stade toulousain - RC Toulon",
-        "lieu": "Stadium de Toulouse (et non Ernest-Wallon)",
-        "type": "sport",
-        "sources": [
-          {
-            "name": "Actu Alt Plus (Boxing Day du Top 14)",
-            "url": "https://www.actu-alt-plus.com/le-cri-joyeux/boxing-day-2026-top-14-programme-horaires-chaine/48687/"
           }
         ]
       },
@@ -969,6 +1024,21 @@ window.SCOOP_AGENDA = {
           {
             "name": "JDS Toulouse (24 décembre)",
             "url": "https://www.jds.fr/toulouse/agenda/que-faire-a-toulouse-ce-week-end-de-noel-du-25-au-27-decembre-2026-7-idees-pour-en-profiter-a-fond-1908255_A"
+          }
+        ]
+      },
+      {
+        "id": "tls-2026-12-28-augustins",
+        "date": "2026-12-28",
+        "fin": "2026-12-29",
+        "titre": "Musée des Augustins : « Petits pas au musée » (28) et ateliers 6-12 ans (29)",
+        "lieu": "Musée des Augustins",
+        "type": "culture",
+        "note": "Horaires non précisés dans la source.",
+        "sources": [
+          {
+            "name": "Mairie de Toulouse",
+            "url": "https://metropole.toulouse.fr/actualites/le-plein-de-sorties-pour-les-vacances-de-noel"
           }
         ]
       },
@@ -1056,6 +1126,47 @@ window.SCOOP_AGENDA = {
           {
             "name": "Toulouse Métropole (vacances de Noël, mis à jour le 16 décembre)",
             "url": "https://metropole.toulouse.fr/actualites/le-plein-de-sorties-pour-les-vacances-de-noel"
+          }
+        ]
+      },
+      {
+        "id": "tls-2026-12-31-bikini",
+        "date": "2026-12-31",
+        "titre": "Réveillon du Nouvel An au Bikini (concert)",
+        "lieu": "Le Bikini, Ramonville-Saint-Agne",
+        "type": "culture",
+        "note": "Horaire et prix non précisés dans la source.",
+        "sources": [
+          {
+            "name": "Toulouse Tourisme",
+            "url": "https://www.toulouse-tourisme.com/agenda/reveillon-du-nouvel-an-au-bikini/"
+          }
+        ]
+      },
+      {
+        "id": "tls-2027-01-03-musees-gratuits",
+        "date": "2027-01-03",
+        "titre": "Musées et monuments gratuits (premier dimanche du mois)",
+        "lieu": "Musées et monuments municipaux de Toulouse",
+        "type": "culture",
+        "sources": [
+          {
+            "name": "Toulouse Tourisme",
+            "url": "https://www.toulouse-tourisme.com/agenda/les-musees-et-monuments-sont-gratuits/"
+          }
+        ]
+      },
+      {
+        "id": "tls-2027-01-03-divaddy",
+        "date": "2027-01-03",
+        "titre": "Le Div'Addy Quartet : soul et gospel",
+        "lieu": "Église Saint-Aubin",
+        "type": "culture",
+        "note": "Horaire et prix non précisés dans la source.",
+        "sources": [
+          {
+            "name": "Toulouse Tourisme",
+            "url": "https://www.toulouse-tourisme.com/agenda/le-divaddy-quartet-chants-de-la-musique-soul-et-gospel/"
           }
         ]
       }
