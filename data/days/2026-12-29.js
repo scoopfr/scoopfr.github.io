@@ -1,4 +1,4 @@
-/* Scoop — édition du 2026-12-29 */
+/* Scoop — édition du 2026-12-29 (mise à jour de secours sans IA) */
 window.SCOOP_DAYS = window.SCOOP_DAYS || {};
 window.SCOOP_DAYS['2026-12-29'] = {
   "date": "2026-12-29",
@@ -38,21 +38,44 @@ window.SCOOP_DAYS['2026-12-29'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/29/frappes-americaines-a-cuba-en-europe-des-reactions-prudentes-a-moscou-et-pekin-des-condamnations-non-denuees-d-arriere-pensees_6826187_3210.html", titre: 'Frappes américaines à Cuba : en Europe, des réactions prudentes ; à Moscou et Pékin, des condamnations non dénuées d’arrière-pensées', extrait: 'Tout en appelant au respect du droit international, Paris, Berlin et Londres se sont gardés de condamner explicitement, lundi, l’attaque menée par Washington contre La Havane. La Chine et la Russie ont, de leur côté, dénoncé cette nouvelle ...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/29/frappes-americaines-a-cuba-en-europe-des-reactions-prudentes-a-moscou-et-pekin-des-condamnations-non-denuees-d-arriere-pensees_6826187_3210.html",
+          "titre": "Frappes américaines à Cuba : en Europe, des réactions prudentes ; à Moscou et Pékin, des condamnations non dénuées d’arrière-pensées",
+          "extrait": "Tout en appelant au respect du droit international, Paris, Berlin et Londres se sont gardés de condamner explicitement, lundi, l’attaque menée par Washington contre La Havane. La Chine et la Russie ont, de leur côté, dénoncé cette nouvelle ..."
+        },
         {
           "name": "Le Figaro (AFP)",
-          "url": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-reunion-d-urgence-du-conseil-de-securite-de-l-onu-ce-mardi-20261229", titre: 'Frappes américaines à Cuba : réunion d\'urgence du Conseil de sécurité de l\'ONU ce mardi', extrait: 'La Chine et la Russie ont réclamé lundi une réunion d’urgence du Conseil de sécurité de l’ONU «au sujet de la frappe illégale menée par les États-Unis contre Cuba», selon le porte-parole de la mission russe à l’ONU Evgueni Ouspenski.' },
+          "url": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-reunion-d-urgence-du-conseil-de-securite-de-l-onu-ce-mardi-20261229",
+          "titre": "Frappes américaines à Cuba : réunion d'urgence du Conseil de sécurité de l'ONU ce mardi",
+          "extrait": "La Chine et la Russie ont réclamé lundi une réunion d’urgence du Conseil de sécurité de l’ONU «au sujet de la frappe illégale menée par les États-Unis contre Cuba», selon le porte-parole de la mission russe à l’ONU Evgueni Ouspenski."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-frappes-am%C3%A9ricaines-sur-cuba-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-tiendra-une-r%C3%A9union-d-urgence", titre: 'DIRECT - Frappes américaines sur Cuba: le Conseil de sécurité de l\'ONU tiendra une réunion d\'urgence', extrait: 'Le président ⁠états-unien Donald Trump a annoncé lundi 28 décembre que l\'armée ⁠américaine ​avait mené ​une frappe « de précision » contre Cuba, détruisant toutes ​les ‌armes offensives ⁠de l\'île. Alors que le chef de l\'État américain a dit...' },
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-frappes-am%C3%A9ricaines-sur-cuba-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-tiendra-une-r%C3%A9union-d-urgence",
+          "titre": "DIRECT - Frappes américaines sur Cuba: le Conseil de sécurité de l'ONU tiendra une réunion d'urgence",
+          "extrait": "Le président ⁠états-unien Donald Trump a annoncé lundi 28 décembre que l'armée ⁠américaine ​avait mené ​une frappe « de précision » contre Cuba, détruisant toutes ​les ‌armes offensives ⁠de l'île. Alors que le chef de l'État américain a dit..."
+        },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes", titre: 'Cuba’s leader says country will not surrender as Trump issues threats after US strike', extrait: 'China and EU among those condemning strikes as a violation of international law as Trump leaves door open to further attacks Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after president Donald Tru...' },
+          "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
+          "titre": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
+          "extrait": "China and EU among those condemning strikes as a violation of international law as Trump leaves door open to further attacks Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after president Donald Tru..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba", titre: 'Brazil, Canada and Mexico urge US to halt further strikes on Cuba', extrait: 'Brazil, Canada and Mexico called on the United States on Monday to avoid further military action against Cuba, urging Washington to respect the island\'s sovereignty and pursue diplomacy after President Donald Trump announced a strike on a H...' },
-        { "name": "Euronews", "url": "https://fr.euronews.com/2026/12/29/frappes-sur-cuba-26-etats-membres-de-lue-saccordent-sur-un-appel-a-la-retenue", ajout: '11:00' },
-        { "name": "Libération", "url": "https://www.liberation.fr/international/amerique/en-direct-frappes-americaines-sur-cuba-le-conseil-de-securite-de-lonu-doit-se-reunir-ce-mardi-29-decembre-20261229_C2SYVSYJMZFVPAR2DD5EBFF7SM/", ajout: '11:00' }
+          "url": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba",
+          "titre": "Brazil, Canada and Mexico urge US to halt further strikes on Cuba",
+          "extrait": "Brazil, Canada and Mexico called on the United States on Monday to avoid further military action against Cuba, urging Washington to respect the island's sovereignty and pursue diplomacy after President Donald Trump announced a strike on a H..."
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/29/frappes-sur-cuba-26-etats-membres-de-lue-saccordent-sur-un-appel-a-la-retenue",
+          "ajout": "11:00"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/amerique/en-direct-frappes-americaines-sur-cuba-le-conseil-de-securite-de-lonu-doit-se-reunir-ce-mardi-29-decembre-20261229_C2SYVSYJMZFVPAR2DD5EBFF7SM/",
+          "ajout": "11:00"
+        }
       ]
     },
     {
@@ -68,16 +91,28 @@ window.SCOOP_DAYS['2026-12-29'] = {
         },
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/operation-militaire-a-la-conference-de-presse-sur-cuba-une-justification-des-frappes-qui-suscite-le-scepticisme-et-pas-de-j-d-vance_298653", titre: 'À la conférence de presse sur Cuba, une justification des frappes qui “suscite le scepticisme” et pas de J. D. Vance', extrait: 'Donald Trump affirme que les drones cubains représentaient une menace pour les États-Unis alors que les photos diffusées révèlent des armes plutôt rudimentaires. Son vice-président n’a pas participé à la conférence de presse, à l’inverse de...' },
+          "url": "https://www.courrierinternational.com/article/operation-militaire-a-la-conference-de-presse-sur-cuba-une-justification-des-frappes-qui-suscite-le-scepticisme-et-pas-de-j-d-vance_298653",
+          "titre": "À la conférence de presse sur Cuba, une justification des frappes qui “suscite le scepticisme” et pas de J. D. Vance",
+          "extrait": "Donald Trump affirme que les drones cubains représentaient une menace pour les États-Unis alors que les photos diffusées révèlent des armes plutôt rudimentaires. Son vice-président n’a pas participé à la conférence de presse, à l’inverse de..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes", titre: 'Trump gives shifting justifications for Cuba strikes', extrait: 'President Donald Trump justified US strikes on Cuba by saying the Communist-run island posed a threat to America, but left a host of questions unanswered on Monday about his third major military operation of the year.' },
+          "url": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes",
+          "titre": "Trump gives shifting justifications for Cuba strikes",
+          "extrait": "President Donald Trump justified US strikes on Cuba by saying the Communist-run island posed a threat to America, but left a host of questions unanswered on Monday about his third major military operation of the year."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss", titre: 'Democrats push war powers measure after Trump\'s strikes on Cuba', extrait: 'Top Democrats say they are unsatisfied with the Trump administration\'s justification for the strikes and threatened to curb military funding.' },
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+          "titre": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "extrait": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2309982/washington-politique-cuba-congres-maison-blanche", titre: 'Vers un bras de fer sur Cuba entre le Congrès et la Maison-Blanche', extrait: 'Les démocrates promettent de limiter le recours à la force par Donald Trump.' }
+          "url": "https://ici.radio-canada.ca/article/info/2309982/washington-politique-cuba-congres-maison-blanche",
+          "titre": "Vers un bras de fer sur Cuba entre le Congrès et la Maison-Blanche",
+          "extrait": "Les démocrates promettent de limiter le recours à la force par Donald Trump."
+        }
       ]
     },
     {
@@ -89,16 +124,28 @@ window.SCOOP_DAYS['2026-12-29'] = {
       "sources": [
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/societe/pourquoi-laisse-t-on-faire-trump-a-paris-des-centaines-de-soutiens-a-cuba-apres-les-frappes-americaines-20261228_6L6UEPBXFJHMBMIPSZ2FTCN7M4/", titre: '«Pourquoi laisse-t-on faire Trump ?» : à Paris, des centaines de soutiens à Cuba après les frappes américaines', extrait: 'Ce lundi 28 décembre, la place de la République s’est remplie de drapeaux de l’île et des partis de gauche, quelques heures après les bombardements sur La Havane. Les manifestants condamnent le président américain mais aussi la réponse fran...' },
+          "url": "https://www.liberation.fr/societe/pourquoi-laisse-t-on-faire-trump-a-paris-des-centaines-de-soutiens-a-cuba-apres-les-frappes-americaines-20261228_6L6UEPBXFJHMBMIPSZ2FTCN7M4/",
+          "titre": "«Pourquoi laisse-t-on faire Trump ?» : à Paris, des centaines de soutiens à Cuba après les frappes américaines",
+          "extrait": "Ce lundi 28 décembre, la place de la République s’est remplie de drapeaux de l’île et des partis de gauche, quelques heures après les bombardements sur La Havane. Les manifestants condamnent le président américain mais aussi la réponse fran..."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/video/2026/12/28/de-nombreux-manifestants-a-rome-et-a-berlin-contre-les-frappes-americaines-sur-cuba", titre: 'De nombreux manifestants à Rome et à Berlin contre les frappes américaines sur Cuba', extrait: 'Des manifestants se sont rassemblés devant les ambassades des États-Unis à Rome et à Berlin, ce lundi 28 décembre 2026, pour protester contre les frappes américaines menées sur Cuba. Ces mobilisations s’inscrivent dans un climat de rupture ...' },
+          "url": "https://fr.euronews.com/video/2026/12/28/de-nombreux-manifestants-a-rome-et-a-berlin-contre-les-frappes-americaines-sur-cuba",
+          "titre": "De nombreux manifestants à Rome et à Berlin contre les frappes américaines sur Cuba",
+          "extrait": "Des manifestants se sont rassemblés devant les ambassades des États-Unis à Rome et à Berlin, ce lundi 28 décembre 2026, pour protester contre les frappes américaines menées sur Cuba. Ces mobilisations s’inscrivent dans un climat de rupture ..."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss", titre: 'Thousands march in Havana to condemn US military strikes', extrait: 'Thousands of Cubans have marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country.' },
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
+          "titre": "Thousands march in Havana to condemn US military strikes",
+          "extrait": "Thousands of Cubans have marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba", titre: 'Thousands rally in Europe against US strikes on Cuba', extrait: 'Thousands of people rallied Monday in European capitals against US strikes on Havana with banners proclaiming "Hands off Cuba!" and "Yankee go home".' }
+          "url": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
+          "titre": "Thousands rally in Europe against US strikes on Cuba",
+          "extrait": "Thousands of people rallied Monday in European capitals against US strikes on Havana with banners proclaiming \"Hands off Cuba!\" and \"Yankee go home\"."
+        }
       ]
     },
     {
@@ -110,16 +157,28 @@ window.SCOOP_DAYS['2026-12-29'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html", titre: 'EN DIRECT, guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine', extrait: 'Sur sa chaîne Telegram, Volodymyr Zelensky a déclaré lundi soir que la Russie préparait une offensive de grande ampleur, à la veille d’une deuxième trêve.' },
+          "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html",
+          "titre": "EN DIRECT, guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
+          "extrait": "Sur sa chaîne Telegram, Volodymyr Zelensky a déclaré lundi soir que la Russie préparait une offensive de grande ampleur, à la veille d’une deuxième trêve."
+        },
         {
           "name": "Le Figaro (AFP)",
-          "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html", titre: 'EN DIRECT, guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine', extrait: 'Sur sa chaîne Telegram, Volodymyr Zelensky a déclaré lundi soir que la Russie préparait une offensive de grande ampleur, à la veille d’une deuxième trêve.' },
+          "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html",
+          "titre": "EN DIRECT, guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine",
+          "extrait": "Sur sa chaîne Telegram, Volodymyr Zelensky a déclaré lundi soir que la Russie préparait une offensive de grande ampleur, à la veille d’une deuxième trêve."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261229-ukraine-la-russie-poursuit-ses-frappes-avant-la-tr%C3%AAve-du-nouvel-an-et-fait-plusieurs-morts", titre: 'Ukraine: la Russie poursuit ses frappes avant la trêve du Nouvel An et fait plusieurs morts', extrait: 'Des frappes russes aux drones dans le nord-est de l\'Ukraine ont tué trois personnes, ont indiqué les autorités lundi 28 décembre au soir. Cela alors que Kiev redoute une attaque importante avant une trêve prévue pour le Nouvel An et que d\'a...' },
+          "url": "https://www.rfi.fr/fr/europe/20261229-ukraine-la-russie-poursuit-ses-frappes-avant-la-tr%C3%AAve-du-nouvel-an-et-fait-plusieurs-morts",
+          "titre": "Ukraine: la Russie poursuit ses frappes avant la trêve du Nouvel An et fait plusieurs morts",
+          "extrait": "Des frappes russes aux drones dans le nord-est de l'Ukraine ont tué trois personnes, ont indiqué les autorités lundi 28 décembre au soir. Cela alors que Kiev redoute une attaque importante avant une trêve prévue pour le Nouvel An et que d'a..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/monde/ukraine/4272472-20261228-guerre-ukraine-poutine-rencontre-premier-ministre-slovaque-zelensky-craint-nouvelles-frappes-massives?at_medium=display&at_campaign=149", titre: 'Guerre en Ukraine : Poutine rencontre le Premier ministre slovaque, Zelensky craint de nouvelles frappes massives', extrait: '« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce lundi, Poutine a reçu à Moscou le Premier ministre slovaque pour évoquer, entre autres, les sanctions européennes contre la Russie' }
+          "url": "https://www.20minutes.fr/monde/ukraine/4272472-20261228-guerre-ukraine-poutine-rencontre-premier-ministre-slovaque-zelensky-craint-nouvelles-frappes-massives?at_medium=display&at_campaign=149",
+          "titre": "Guerre en Ukraine : Poutine rencontre le Premier ministre slovaque, Zelensky craint de nouvelles frappes massives",
+          "extrait": "« 20 Minutes » fait le point pour vous tous les soirs sur le conflit. Ce lundi, Poutine a reçu à Moscou le Premier ministre slovaque pour évoquer, entre autres, les sanctions européennes contre la Russie"
+        }
       ]
     },
     {
@@ -131,10 +190,16 @@ window.SCOOP_DAYS['2026-12-29'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9", titre: 'Gaza : le bilan de la guerre a atteint 75 000 morts, selon le ministère de la Santé', extrait: 'Le ministère de la Santé de Gaza, placé sous l\'autorité du Hamas, a annoncé lundi que 75 000 personnes avaient été tuées dans le territoire palestinien depuis le début de la guerre déclenchée par l\'attaque du 7 octobre 2023. Selon la Défens...' },
+          "url": "https://www.france24.com/fr/moyen-orient/20261228-gaza-le-bilan-de-la-guerre-a-atteint-75-000-morts-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
+          "titre": "Gaza : le bilan de la guerre a atteint 75 000 morts, selon le ministère de la Santé",
+          "extrait": "Le ministère de la Santé de Gaza, placé sous l'autorité du Hamas, a annoncé lundi que 75 000 personnes avaient été tuées dans le territoire palestinien depuis le début de la guerre déclenchée par l'attaque du 7 octobre 2023. Selon la Défens..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20261228-palestine-le-bilan-des-morts-%C3%A0-gaza-atteint-75-000-personnes-selon-le-minist%C3%A8re-de-la-sant%C3%A9", titre: 'Palestine: le bilan des morts à Gaza atteint les 75 000 personnes, selon le ministère de la Santé', extrait: 'Plus d\'un an après l\'entrée en vigueur du cessez-le-feu, le décompte continue de s\'alourdir dans l\'enclave palestinienne. Il reste incomplet : des milliers de personnes sont portées disparues, et les secours manquent de moyens pour fouiller...' },
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261228-palestine-le-bilan-des-morts-%C3%A0-gaza-atteint-75-000-personnes-selon-le-minist%C3%A8re-de-la-sant%C3%A9",
+          "titre": "Palestine: le bilan des morts à Gaza atteint les 75 000 personnes, selon le ministère de la Santé",
+          "extrait": "Plus d'un an après l'entrée en vigueur du cessez-le-feu, le décompte continue de s'alourdir dans l'enclave palestinienne. Il reste incomplet : des milliers de personnes sont portées disparues, et les secours manquent de moyens pour fouiller..."
+        },
         {
           "name": "Le Figaro (AFP)",
           "url": "https://www.lefigaro.fr/flash-actu/guerre-a-gaza-le-seuil-des-75-000-morts-atteint-selon-le-ministere-de-la-sante-20261228"
@@ -150,13 +215,22 @@ window.SCOOP_DAYS['2026-12-29'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/27/en-images-au-concert-de-tiakola-au-moins-21-personnes-decedent-dans-une-bousculade_6825893_6717263.html", titre: 'En images. Au concert de Tiakola à Yaoundé, au moins 21 personnes décèdent dans une bousculade', extrait: 'Au moins 21 personnes sont mortes et 31 autres, blessées dans un mouvement de foule samedi 26 décembre, à Yaoundé, avant le concert du rappeur français Tiakola.' },
+          "url": "https://www.lemonde.fr/flux-video-immersif/video/2026/12/27/en-images-au-concert-de-tiakola-au-moins-21-personnes-decedent-dans-une-bousculade_6825893_6717263.html",
+          "titre": "En images. Au concert de Tiakola à Yaoundé, au moins 21 personnes décèdent dans une bousculade",
+          "extrait": "Au moins 21 personnes sont mortes et 31 autres, blessées dans un mouvement de foule samedi 26 décembre, à Yaoundé, avant le concert du rappeur français Tiakola."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/afrique/20261228-cameroun-apr%C3%A8s-le-drame-du-concert-de-tiakola-la-soci%C3%A9t%C3%A9-civile-exige-une-enqu%C3%AAte-transparente", titre: 'Cameroun: après le drame du concert de Tiakola, la société civile exige une enquête transparente', extrait: 'Capacité du stade dépassée, sécurité insuffisante, soupçons de corruption : des ONG et des professionnels de la culture dénoncent les failles qui ont, selon eux, conduit à la mort d\'au moins 21 personnes à Yaoundé. Ils veulent que toutes le...' },
+          "url": "https://www.rfi.fr/fr/afrique/20261228-cameroun-apr%C3%A8s-le-drame-du-concert-de-tiakola-la-soci%C3%A9t%C3%A9-civile-exige-une-enqu%C3%AAte-transparente",
+          "titre": "Cameroun: après le drame du concert de Tiakola, la société civile exige une enquête transparente",
+          "extrait": "Capacité du stade dépassée, sécurité insuffisante, soupçons de corruption : des ONG et des professionnels de la culture dénoncent les failles qui ont, selon eux, conduit à la mort d'au moins 21 personnes à Yaoundé. Ils veulent que toutes le..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss", titre: 'Organisers detained after 21 die at Tiakola concert crush in Cameroon', extrait: 'Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.' },
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+          "titre": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+          "extrait": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says."
+        },
         {
           "name": "France 24",
           "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-cameroun-les-organisateurs-du-concert-de-tiakola-interpell%C3%A9s",
@@ -173,10 +247,16 @@ window.SCOOP_DAYS['2026-12-29'] = {
       "sources": [
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/societe/mort-a-114-ans-de-madeleine-dellamonica-doyenne-des-francais-20261228_UIHTZVT2PNC7LK6QCP3J5DEAII/", titre: 'Mort à 114 ans de Madeleine Dellamonica, doyenne des Français', extrait: 'L’égyptologue s’est éteinte au Vésinet, dans les Yvelines, où elle vivait depuis quelques années. Les centenaires sont de plus en plus nombreux en France.' },
+          "url": "https://www.liberation.fr/societe/mort-a-114-ans-de-madeleine-dellamonica-doyenne-des-francais-20261228_UIHTZVT2PNC7LK6QCP3J5DEAII/",
+          "titre": "Mort à 114 ans de Madeleine Dellamonica, doyenne des Français",
+          "extrait": "L’égyptologue s’est éteinte au Vésinet, dans les Yvelines, où elle vivait depuis quelques années. Les centenaires sont de plus en plus nombreux en France."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/societe/4272481-20261228-yvelines-doyenne-francais-morte-age-114-ans?at_medium=display&at_campaign=149", titre: 'Yvelines : La doyenne des Français est morte à l’âge de 114 ans', extrait: 'Née en 1912, Madeleine Dellamonica est décédée à l’âge de 114 ans et était la doyenne de France depuis le mois de février' }
+          "url": "https://www.20minutes.fr/societe/4272481-20261228-yvelines-doyenne-francais-morte-age-114-ans?at_medium=display&at_campaign=149",
+          "titre": "Yvelines : La doyenne des Français est morte à l’âge de 114 ans",
+          "extrait": "Née en 1912, Madeleine Dellamonica est décédée à l’âge de 114 ans et était la doyenne de France depuis le mois de février"
+        }
       ]
     },
     {
@@ -188,13 +268,22 @@ window.SCOOP_DAYS['2026-12-29'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/28/disparition-de-joy-valentin-le-corps-retrouve-dans-un-canal-est-tres-probablement-celui-de-l-adolescente-annonce-le-parquet-de-nancy-qui-privilegie-la-these-de-l-accident_6826048_3225.html", titre: 'Disparition de Joy Valentin : le corps retrouvé dans un canal est « très probablement » celui de l’adolescente, annonce le parquet de Nancy, qui privilégie la thèse de l’accident', extrait: 'La jeune fille avait disparu dans la nuit du 23 au 24 décembre de son domicile de Bauzemont, un village proche de Nancy.' },
+          "url": "https://www.lemonde.fr/societe/article/2026/12/28/disparition-de-joy-valentin-le-corps-retrouve-dans-un-canal-est-tres-probablement-celui-de-l-adolescente-annonce-le-parquet-de-nancy-qui-privilegie-la-these-de-l-accident_6826048_3225.html",
+          "titre": "Disparition de Joy Valentin : le corps retrouvé dans un canal est « très probablement » celui de l’adolescente, annonce le parquet de Nancy, qui privilégie la thèse de l’accident",
+          "extrait": "La jeune fille avait disparu dans la nuit du 23 au 24 décembre de son domicile de Bauzemont, un village proche de Nancy."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/disparition-de-joy-valentin-un-corps-a-ete-retrouve-lors-de-fouilles-dans-le-canal-de-la-marne_8347073.html#xtor=RSS-3-[lestitres]", titre: 'Disparition de Joy Valentin : un corps, "très probablement" celui de l\'adolescente, a été retrouvé lors de fouilles dans le canal de la Marne', extrait: 'Pour des raisons encore inconnues, l\'adolescente de 15 ans avait quitté la maison familiale à Bauzemont (Meurthe-et-Moselle), près de Nancy, dans la nuit du 23 au 24 décembre. Un corps a été repêché lundi dans le canal de la Marne au Rhin l...' },
+          "url": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/disparition-de-joy-valentin-un-corps-a-ete-retrouve-lors-de-fouilles-dans-le-canal-de-la-marne_8347073.html#xtor=RSS-3-[lestitres]",
+          "titre": "Disparition de Joy Valentin : un corps, \"très probablement\" celui de l'adolescente, a été retrouvé lors de fouilles dans le canal de la Marne",
+          "extrait": "Pour des raisons encore inconnues, l'adolescente de 15 ans avait quitté la maison familiale à Bauzemont (Meurthe-et-Moselle), près de Nancy, dans la nuit du 23 au 24 décembre. Un corps a été repêché lundi dans le canal de la Marne au Rhin l..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle-un-corps-decouvert-dans-le-canal-20261228", titre: 'Disparition de Joy Valentin en Meurthe-et-Moselle : le corps découvert dans le canal est « très probablement » celui de l’adolescente', extrait: 'La jeune fille de 15 ans était portée disparue depuis la veille de Noël. Pour des raisons inconnues, elle a quitté son domicile en pleine nuit. D’importants moyens de recherche sont depuis mobilisés.' }
+          "url": "https://www.lefigaro.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle-un-corps-decouvert-dans-le-canal-20261228",
+          "titre": "Disparition de Joy Valentin en Meurthe-et-Moselle : le corps découvert dans le canal est « très probablement » celui de l’adolescente",
+          "extrait": "La jeune fille de 15 ans était portée disparue depuis la veille de Noël. Pour des raisons inconnues, elle a quitté son domicile en pleine nuit. D’importants moyens de recherche sont depuis mobilisés."
+        }
       ]
     },
     {
@@ -206,10 +295,16 @@ window.SCOOP_DAYS['2026-12-29'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/societe/justice/le-narcotrafiquant-mouez-kattoursi-remis-en-liberte-a-la-suite-d-une-erreur-de-la-justice-a-disparu_8347511.html#xtor=RSS-3-[lestitres]", titre: 'Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d\'une erreur des magistrats, a disparu', extrait: 'Le bracelet électronique de Mouez Kattoursi, condamné à 12 ans de prison pour trafic de stupéfiants en récidive, ne fonctionne plus depuis la soirée du 24 décembre.' },
+          "url": "https://www.franceinfo.fr/societe/justice/le-narcotrafiquant-mouez-kattoursi-remis-en-liberte-a-la-suite-d-une-erreur-de-la-justice-a-disparu_8347511.html#xtor=RSS-3-[lestitres]",
+          "titre": "Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d'une erreur des magistrats, a disparu",
+          "extrait": "Le bracelet électronique de Mouez Kattoursi, condamné à 12 ans de prison pour trafic de stupéfiants en récidive, ne fonctionne plus depuis la soirée du 24 décembre."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/faits-divers/libere-en-raison-d-une-erreur-des-juges-le-narcotrafiquant-mouez-kattoursi-s-est-volatilise-20261229", titre: 'Libéré en raison d’une erreur des juges, le narcotrafiquant Mouez Kattoursi s’est volatilisé', extrait: 'Figure du narcotrafic, Mouez Kattoursi a disparu depuis le 25 décembre. Un mandat d’arrêt a été délivré à son encontre, selon des informations du Figaro.' },
+          "url": "https://www.lefigaro.fr/faits-divers/libere-en-raison-d-une-erreur-des-juges-le-narcotrafiquant-mouez-kattoursi-s-est-volatilise-20261229",
+          "titre": "Libéré en raison d’une erreur des juges, le narcotrafiquant Mouez Kattoursi s’est volatilisé",
+          "extrait": "Figure du narcotrafic, Mouez Kattoursi a disparu depuis le 25 décembre. Un mandat d’arrêt a été délivré à son encontre, selon des informations du Figaro."
+        },
         {
           "name": "Libération",
           "url": "https://www.liberation.fr/societe/police-justice/un-narcotrafiquant-francais-remis-en-liberte-apres-une-erreur-des-magistrats-desormais-introuvable-20261229_35QVD2BURFCTBDIB4PHPDWTCIA/"
@@ -230,14 +325,20 @@ window.SCOOP_DAYS['2026-12-29'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/societe/justice/proces-jouanneau/disparition-de-mathis-en-2011-a-caen-son-pere-renvoye-devant-la-cour-d-assises-pour-meurtre-sur-mineur_8348516.html#xtor=RSS-3-[lestitres]", titre: 'Disparition de Mathis en 2011 à Caen : son père renvoyé devant la cour d\'assises pour meurtre sur mineur', extrait: 'Sylvain Jouanneau a déjà été condamné, en 2015, à 20 ans de réclusion criminelle pour enlèvement et séquestration. Le parquet de Caen avait requis, en avril, un procès devant la cour d\'assises du Calvados.' },
+          "url": "https://www.franceinfo.fr/societe/justice/proces-jouanneau/disparition-de-mathis-en-2011-a-caen-son-pere-renvoye-devant-la-cour-d-assises-pour-meurtre-sur-mineur_8348516.html#xtor=RSS-3-[lestitres]",
+          "titre": "Disparition de Mathis en 2011 à Caen : son père renvoyé devant la cour d'assises pour meurtre sur mineur",
+          "extrait": "Sylvain Jouanneau a déjà été condamné, en 2015, à 20 ans de réclusion criminelle pour enlèvement et séquestration. Le parquet de Caen avait requis, en avril, un procès devant la cour d'assises du Calvados."
+        },
         {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/faits-divers/disparition-de-mathis-jouanneau-en-normandie-son-pere-sera-juge-pour-meurtre-20261229"
         },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/faits-divers/meurtres/disparition-de-mathis-en-2011-a-caen-son-pere-sylvain-jouanneau-tout-proche-dun-deuxieme-proces-pour-le-meurtre-de-son-fils-28d8f428-02d2-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Disparition de Mathis en 2011 à Caen : son père Sylvain Jouanneau renvoyé devant les assises pour meurtre, onze ans après avoir été condamné', extrait: 'La décision de la chambre de l’instruction de la cour d’appel de Caen (Calvados) est tombée ce mardi 29 décembre 2026. La juridiction a confirmé le renvoi de Sylvain Jouanneau pour meurtre aggravé sur mineur de 15 ans devant la cour d’assis...' }
+          "url": "https://www.ouest-france.fr/faits-divers/meurtres/disparition-de-mathis-en-2011-a-caen-son-pere-sylvain-jouanneau-tout-proche-dun-deuxieme-proces-pour-le-meurtre-de-son-fils-28d8f428-02d2-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Disparition de Mathis en 2011 à Caen : son père Sylvain Jouanneau renvoyé devant les assises pour meurtre, onze ans après avoir été condamné",
+          "extrait": "La décision de la chambre de l’instruction de la cour d’appel de Caen (Calvados) est tombée ce mardi 29 décembre 2026. La juridiction a confirmé le renvoi de Sylvain Jouanneau pour meurtre aggravé sur mineur de 15 ans devant la cour d’assis..."
+        }
       ]
     },
     {
@@ -249,17 +350,107 @@ window.SCOOP_DAYS['2026-12-29'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261229-au-vatican-le-pape-l%C3%A9on-xiv-accueille-max-un-chow-chow-%C3%A0-la-crini%C3%A8re-de-lion", titre: 'Au Vatican, le pape Léon XIV accueille Max, un chow-chow à la crinière de lion', extrait: 'Le pape Léon XIV a accueilli au Vatican un nouveau compagnon à quatre pattes : un chiot chow-chow blanc et duveteux, prénommé Max. Le bureau de presse du Saint-Siège a confirmé, mardi, que le chien était "un cadeau" et qu\'il a été confié au...' },
+          "url": "https://www.france24.com/fr/europe/20261229-au-vatican-le-pape-l%C3%A9on-xiv-accueille-max-un-chow-chow-%C3%A0-la-crini%C3%A8re-de-lion",
+          "titre": "Au Vatican, le pape Léon XIV accueille Max, un chow-chow à la crinière de lion",
+          "extrait": "Le pape Léon XIV a accueilli au Vatican un nouveau compagnon à quatre pattes : un chiot chow-chow blanc et duveteux, prénommé Max. Le bureau de presse du Saint-Siège a confirmé, mardi, que le chien était \"un cadeau\" et qu'il a été confié au..."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/29/le-pape-leon-xiv-accueille-le-chow-chow-max-au-vatican-un-cadeau-anonyme", titre: 'Le pape Léon XIV accueille le chow-chow Max au Vatican, un cadeau anonyme', extrait: 'Le Vatican a un nouveau résident, un chiot tout doux. Le pape Léon XIV a reçu en cadeau un chien Chow Chow nommé Max, qui l\'accompagnera lors de ses retraites hebdomadaires à Castel Gandolfo.' },
+          "url": "https://fr.euronews.com/2026/12/29/le-pape-leon-xiv-accueille-le-chow-chow-max-au-vatican-un-cadeau-anonyme",
+          "titre": "Le pape Léon XIV accueille le chow-chow Max au Vatican, un cadeau anonyme",
+          "extrait": "Le Vatican a un nouveau résident, un chiot tout doux. Le pape Léon XIV a reçu en cadeau un chien Chow Chow nommé Max, qui l'accompagnera lors de ses retraites hebdomadaires à Castel Gandolfo."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss", titre: 'Pope welcomes Chow Chow puppy Max to Vatican', extrait: 'The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.' }
+          "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+          "titre": "Pope welcomes Chow Chow puppy Max to Vatican",
+          "extrait": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift."
+        }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Disparition de Joy Valentin : l’autopsie confirme l’origine accidentelle de la mort de l’adolescente, annonce le parquet de Nancy",
+      "text": "Le Monde : « Pour des raisons encore inconnues, la jeune fille avait quitté la maison familiale située à Beauzemont, un village proche de Nancy, à 2 h 50 dans la nuit du 23 au 24 décembre, comme l’atteste une caméra de surveillance d’un voisin. » franceinfo : « Les analyses complémentaires permettront de \"confirmer de manière certaine que le corps retrouvé est bien celui de la jeune fille\", annonce le parquet de Nancy. » Information également rapportée par Le Figaro, 20 Minutes.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/29/disparition-de-joy-valentin-l-autopsie-confirme-l-origine-accidentelle-de-la-mort-de-l-adolescente-annonce-le-parquet-de-nancy_6826263_3224.html", titre: 'Disparition de Joy Valentin : l’autopsie confirme l’origine accidentelle de la mort de l’adolescente, annonce le parquet de Nancy', extrait: 'Pour des raisons encore inconnues, la jeune fille avait quitté la maison familiale située à Beauzemont, un village proche de Nancy, à 2 h 50 dans la nuit du 23 au 24 décembre, comme l’atteste une caméra de surveillance d’un voisin.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/disparition-de-joy-valentin-l-autopsie-confirme-l-origine-accidentelle-de-la-mort-des-analyses-biologiques-toujours-en-cours_8348651.html#xtor=RSS-3-[lestitres]", titre: 'Disparition de Joy Valentin : l\'autopsie confirme l\'origine accidentelle de la mort, des analyses biologiques toujours en cours', extrait: 'Les analyses complémentaires permettront de "confirmer de manière certaine que le corps retrouvé est bien celui de la jeune fille", annonce le parquet de Nancy.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/flash-actu/disparition-de-joy-valentin-l-autopsie-confirme-l-origine-accidentelle-de-la-mort-de-l-adolescente-20261229", titre: 'Disparition de Joy Valentin : l’autopsie confirme l’origine accidentelle de la mort de l’adolescente', extrait: 'Les enquêteurs ont retrouvé lundi dans un canal le corps de l’adolescente de 15 ans disparue du domicile familial à la veille de Noël en Meurthe-et-Moselle.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/societe/4272599-20261229-disparition-joy-valentin-autopsie-confirme-mort-adolescente-origine-accidentelle?at_medium=display&at_campaign=149", titre: 'Disparition de Joy Valentin : La mort de l’adolescente est bien d\'« origine accidentelle » selon l’autopsie', extrait: 'L’autopsie pratiquée mardi matin sur le corps de Joy Valentin, disparue la veille de Noël en Meurthe-et-Moselle, confirme que sa mort a une « origine accidentelle », a annoncé le parquet de Nancy' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Espagne : Alberto Nuñez Feijoo, dirigeant de droite actuellement en négociation avec l’extrême droite, est chargé de former un gouvernement",
+      "text": "Le Monde : « La date de la session d’investiture du dirigeant de droite, garantie grâce au parti d’extrême droite Vox, qui a déjà annoncé qu’il le soutiendrait, n’est pas encore connue. » AFP (via Le Figaro) : « Le 29 novembre dernier, les Espagnols se sont rendus aux urnes et ont placé le parti populaire, de droite, devant la majorité socialiste sortante. » Information également rapportée par Ouest-France, La Croix.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/29/espagne-le-chef-de-la-droite-alberto-nunez-feijoo-charge-de-former-un-gouvernement_6826265_3210.html", titre: 'Espagne : Alberto Nuñez Feijoo, dirigeant de droite actuellement en négociation avec l’extrême droite, est chargé de former un gouvernement', extrait: 'La date de la session d’investiture du dirigeant de droite, garantie grâce au parti d’extrême droite Vox, qui a déjà annoncé qu’il le soutiendrait, n’est pas encore connue.' },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/international/espagne-le-chef-de-la-droite-alberto-nunez-feijoo-officiellement-charge-de-former-un-gouvernement-par-le-roi-felipe-vi-20261229"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/europe/espagne/le-roi-despagne-felipe-vi-charge-le-chef-de-la-droite-alberto-nunez-feijoo-de-former-le-nouveau-gouvernement-2c606116-0396-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Le roi d’Espagne Felipe VI charge le chef de la droite, Alberto Núñez Feijóo, de former le nouveau gouvernement', extrait: 'Le 29 novembre, le Parti populaire de droite d’Alberto Núñez Feijóo a remporté les élections législatives en Espagne devant le Premier ministre sortant, le socialiste Pedro Sanchez. Ce mardi 29 décembre, le roi d’Espagne Felipe VI a chargé ...' },
+        {
+          "name": "La Croix",
+          "url": "https://www.la-croix.com/international/espagne-le-roi-felipe-vi-charge-le-chef-de-la-droite-de-former-un-gouvernement-20261229", titre: 'Espagne : le roi Felipe VI charge le chef de la droite de former un gouvernement', extrait: 'Le roi Felipe VI a officiellement mandaté Alberto Núñez Feijóo pour former un gouvernement, a annoncé mardi 29 décembre la présidente du Congrès des députés. La date de la session d’investiture du dirigeant de droite n’est pas encore connue...' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Guerre en Ukraine : des frappes russes sur la ville de Zaporijjia font au moins trois morts",
+      "text": "France 24 : « La Russie a frappé mardi la ville de Zaporijjia, située près du front en Ukraine. Les frappes ont fait au moins trois morts et huit blessés, selon les déclarations de la police ukrainienne. » AFP (via Le Figaro) : « Au moins quatre personnes ont été tuées et neuf autres blessées ce mardi 29 décembre à Zaporijjia, dans le sud de l’Ukraine. Les frappes russes ont notamment touché une habitation et une entreprise, à une vingtaine de kilomètres du front. » Information également rapportée par La Croix.",
+      "why": "",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261229-guerre-ukraine-frappes-russes-drones-lance-roquettes-ville-zaporijjia-font-trois-morts", titre: 'Guerre en Ukraine : des frappes russes sur la ville de Zaporijjia font au moins trois morts', extrait: 'La Russie a frappé mardi la ville de Zaporijjia, située près du front en Ukraine. Les frappes ont fait au moins trois morts et huit blessés, selon les déclarations de la police ukrainienne.' },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-des-frappes-russes-font-au-moins-quatre-morts-a-zaporijjia-20261229"
+        },
+        {
+          "name": "La Croix",
+          "url": "https://www.la-croix.com/international/ukraine-russie-jour-1770-point-conflit-ukrainien-poutine-aujourdhui-20261229", titre: 'Guerre en Ukraine : un échange de 1 400 prisonniers prévu ; frappes mortelles sur Zaporijjia', extrait: 'Donald Trump a confirmé qu’un échange de 1 400 prisonniers russes et ukrainiens aurait lieu. Des frappes russes sur Zaporijjia ont fait trois morts et huit blessés. Retrouvez l’actualité de la guerre en Ukraine du mardi 29 décembre.' }
       ]
     }
   ],
-  "updates": [{ "at": "11:00", "stories": [8] }, { "at": "14:00", "stories": [9, 10] }],
+  "updates": [
+    {
+      "at": "11:00",
+      "stories": [
+        8
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        9,
+        10
+      ]
+    },
+    {
+      "at": "16:00",
+      "stories": [
+        11,
+        12,
+        13
+      ]
+    }
+  ],
   "memo": [
     "Cuba : frappe américaine dans la nuit du **27 au 28 décembre** ; réunion d'urgence du **Conseil de sécurité** réclamée par la Russie et la Chine.",
     "Démocrates américains : résolution sur les **pouvoirs de guerre** et menace sur le financement militaire.",
@@ -787,12 +978,63 @@ window.SCOOP_DAYS['2026-12-29'] = {
       "icon": "⚡",
       "desc": "Mise à jour",
       "exercises": [
-        {"t":"qcm","q":"Qu'est-ce qui a permis la remise en liberté de Mouez Kattoursi mi-décembre ?","c":["Une erreur des magistrats","Une grâce présidentielle","La fin de sa peine","Un acquittement en appel"],"a":0,"x":"Les médias parlent d'une erreur des magistrats."},
-        {"t":"qcm","q":"À quelle peine Mouez Kattoursi avait-il été condamné ?","c":["12 ans de prison","5 ans de prison","20 ans de réclusion","3 ans avec sursis"],"a":0,"x":"Il a été condamné à 12 ans pour trafic de stupéfiants en récidive."},
-        {"t":"vf","q":"Selon franceinfo, le bracelet électronique de Mouez Kattoursi ne fonctionne plus depuis le 24 décembre.","a":true,"x":"franceinfo parle de la soirée du 24 décembre."},
-        {"t":"vf","q":"Aucun mandat d'arrêt n'a été délivré contre Mouez Kattoursi.","a":false,"x":"Le Figaro indique qu'un mandat d'arrêt a été délivré."},
-        {"t":"input","q":"Quel dispositif de surveillance de Mouez Kattoursi ne fonctionne plus ? (deux mots)","a":["bracelet électronique"],"x":"Son bracelet électronique ne fonctionne plus."},
-        {"t":"write","q":"🏷️ Titre","src":"Dépêche :\n\nFigure du narcotrafic, Mouez Kattoursi a disparu depuis le 25 décembre. Un mandat d'arrêt a été délivré à son encontre, selon des informations du Figaro.\n\nÉcris un **titre** de 70 signes maximum.","max":70,"model":"Le narcotrafiquant libéré par erreur a disparu, un mandat d'arrêt émis","crit":["Moins de 70 signes","Disparition et libération par erreur indiquées","Mandat d'arrêt mentionné","Aucun fait inventé"]}
+        {
+          "t": "qcm",
+          "q": "Qu'est-ce qui a permis la remise en liberté de Mouez Kattoursi mi-décembre ?",
+          "c": [
+            "Une erreur des magistrats",
+            "Une grâce présidentielle",
+            "La fin de sa peine",
+            "Un acquittement en appel"
+          ],
+          "a": 0,
+          "x": "Les médias parlent d'une erreur des magistrats."
+        },
+        {
+          "t": "qcm",
+          "q": "À quelle peine Mouez Kattoursi avait-il été condamné ?",
+          "c": [
+            "12 ans de prison",
+            "5 ans de prison",
+            "20 ans de réclusion",
+            "3 ans avec sursis"
+          ],
+          "a": 0,
+          "x": "Il a été condamné à 12 ans pour trafic de stupéfiants en récidive."
+        },
+        {
+          "t": "vf",
+          "q": "Selon franceinfo, le bracelet électronique de Mouez Kattoursi ne fonctionne plus depuis le 24 décembre.",
+          "a": true,
+          "x": "franceinfo parle de la soirée du 24 décembre."
+        },
+        {
+          "t": "vf",
+          "q": "Aucun mandat d'arrêt n'a été délivré contre Mouez Kattoursi.",
+          "a": false,
+          "x": "Le Figaro indique qu'un mandat d'arrêt a été délivré."
+        },
+        {
+          "t": "input",
+          "q": "Quel dispositif de surveillance de Mouez Kattoursi ne fonctionne plus ? (deux mots)",
+          "a": [
+            "bracelet électronique"
+          ],
+          "x": "Son bracelet électronique ne fonctionne plus."
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nFigure du narcotrafic, Mouez Kattoursi a disparu depuis le 25 décembre. Un mandat d'arrêt a été délivré à son encontre, selon des informations du Figaro.\n\nÉcris un **titre** de 70 signes maximum.",
+          "max": 70,
+          "model": "Le narcotrafiquant libéré par erreur a disparu, un mandat d'arrêt émis",
+          "crit": [
+            "Moins de 70 signes",
+            "Disparition et libération par erreur indiquées",
+            "Mandat d'arrêt mentionné",
+            "Aucun fait inventé"
+          ]
+        }
       ]
     },
     {
@@ -800,13 +1042,162 @@ window.SCOOP_DAYS['2026-12-29'] = {
       "icon": "⚡",
       "desc": "Mise à jour",
       "exercises": [
-        {"t":"qcm","q":"Quelle juridiction a confirmé le renvoi de Sylvain Jouanneau aux assises ?","c":["La chambre de l'instruction de la cour d'appel de Caen","La Cour de cassation","Le tribunal de Rouen","Le Conseil constitutionnel"],"a":0,"x":"Ouest-France et Le Figaro citent la cour d'appel de Caen."},
-        {"t":"qcm","q":"En quelle année Mathis a-t-il disparu ?","c":["2011","2015","2006","2020"],"a":0,"x":"Il avait 8 ans en 2011."},
-        {"t":"vf","q":"Sylvain Jouanneau avait déjà été condamné en 2015 à 20 ans de réclusion criminelle.","a":true,"x":"franceinfo et Le Figaro le rappellent."},
-        {"t":"qcm","q":"Comment s'appelle le chiot offert au pape Léon XIV ?","c":["Max","Rex","Léo","Castel"],"a":0,"x":"Le chow-chow s'appelle Max."},
-        {"t":"vf","q":"Selon Euronews, le cadeau offert au pape est anonyme.","a":true,"x":"Euronews parle d'un cadeau anonyme."},
-        {"t":"input","q":"Dans quelle résidence le chien accompagnera-t-il le pape lors de ses retraites hebdomadaires ? (deux mots)","a":["Castel Gandolfo","castelgandolfo"],"x":"Selon Euronews, à Castel Gandolfo."},
-        {"t":"write","q":"🏷️ Titre","src":"Dépêche :\n\nLa cour d'appel de Caen a confirmé mardi le renvoi aux assises de Sylvain Jouanneau pour le meurtre de son fils Mathis, disparu en 2011 à l'âge de 8 ans. Il avait déjà été condamné en 2015 à 20 ans de réclusion.\n\nÉcris un **titre** de 70 signes maximum.","max":70,"model":"Disparition de Mathis : son père renvoyé aux assises pour meurtre","crit":["Moins de 70 signes","Renvoi aux assises indiqué","Disparition de Mathis ou lien père-fils mentionné","Aucun fait inventé"]}
+        {
+          "t": "qcm",
+          "q": "Quelle juridiction a confirmé le renvoi de Sylvain Jouanneau aux assises ?",
+          "c": [
+            "La chambre de l'instruction de la cour d'appel de Caen",
+            "La Cour de cassation",
+            "Le tribunal de Rouen",
+            "Le Conseil constitutionnel"
+          ],
+          "a": 0,
+          "x": "Ouest-France et Le Figaro citent la cour d'appel de Caen."
+        },
+        {
+          "t": "qcm",
+          "q": "En quelle année Mathis a-t-il disparu ?",
+          "c": [
+            "2011",
+            "2015",
+            "2006",
+            "2020"
+          ],
+          "a": 0,
+          "x": "Il avait 8 ans en 2011."
+        },
+        {
+          "t": "vf",
+          "q": "Sylvain Jouanneau avait déjà été condamné en 2015 à 20 ans de réclusion criminelle.",
+          "a": true,
+          "x": "franceinfo et Le Figaro le rappellent."
+        },
+        {
+          "t": "qcm",
+          "q": "Comment s'appelle le chiot offert au pape Léon XIV ?",
+          "c": [
+            "Max",
+            "Rex",
+            "Léo",
+            "Castel"
+          ],
+          "a": 0,
+          "x": "Le chow-chow s'appelle Max."
+        },
+        {
+          "t": "vf",
+          "q": "Selon Euronews, le cadeau offert au pape est anonyme.",
+          "a": true,
+          "x": "Euronews parle d'un cadeau anonyme."
+        },
+        {
+          "t": "input",
+          "q": "Dans quelle résidence le chien accompagnera-t-il le pape lors de ses retraites hebdomadaires ? (deux mots)",
+          "a": [
+            "Castel Gandolfo",
+            "castelgandolfo"
+          ],
+          "x": "Selon Euronews, à Castel Gandolfo."
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLa cour d'appel de Caen a confirmé mardi le renvoi aux assises de Sylvain Jouanneau pour le meurtre de son fils Mathis, disparu en 2011 à l'âge de 8 ans. Il avait déjà été condamné en 2015 à 20 ans de réclusion.\n\nÉcris un **titre** de 70 signes maximum.",
+          "max": 70,
+          "model": "Disparition de Mathis : son père renvoyé aux assises pour meurtre",
+          "crit": [
+            "Moins de 70 signes",
+            "Renvoi aux assises indiqué",
+            "Disparition de Mathis ou lien père-fils mentionné",
+            "Aucun fait inventé"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "⚡ Flash de 16 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "input",
+          "q": "Complète le titre publié par France 24 : « Guerre en Ukraine : des frappes russes sur la ville de _____ font au moins trois morts »",
+          "a": [
+            "Zaporijjia"
+          ],
+          "x": "Titre exact : « Guerre en Ukraine : des frappes russes sur la ville de Zaporijjia font au moins trois morts »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Disparition de Joy Valentin : l’autopsie confirme l’origine accidentelle de la mort de l’adolescente, annonce le parquet de Nancy » ?",
+          "c": [
+            "Le Monde",
+            "Courrier international",
+            "BBC News",
+            "La Croix"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Monde."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Monde : « Disparition de Joy Valentin : l’autopsie confirme l’origine accidentelle de la mort de l’adolescente, annonce le parquet de _____ »",
+          "a": [
+            "Nancy"
+          ],
+          "x": "Titre exact : « Disparition de Joy Valentin : l’autopsie confirme l’origine accidentelle de la mort de l’adolescente, annonce le parquet de Nancy »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Espagne : Alberto Nuñez Feijoo, dirigeant de droite actuellement en négociation avec l’extrême droite, est chargé de former un gouvernement » ?",
+          "c": [
+            "Le Monde",
+            "Libération",
+            "The Guardian",
+            "RFI"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Monde."
+        },
+        {
+          "t": "vf",
+          "q": "Le Monde a publié ce titre : « Disparition de Joy Valentin : l’autopsie confirme l’origine accidentelle de la mort de l’adolescente, annonce le parquet de Nancy »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "vf",
+          "q": "Le Monde a publié ce titre : « Espagne : Alberto Nuñez Nancy, dirigeant de droite actuellement en négociation avec l’extrême droite, est chargé de former un gouvernement »",
+          "a": false,
+          "x": "Le titre exact est : « Espagne : Alberto Nuñez Feijoo, dirigeant de droite actuellement en négociation avec l’extrême droite, est chargé de former un gouvernement »"
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Monde : « Espagne : _____ Nuñez Feijoo, dirigeant de droite actuellement en négociation avec l’extrême droite, est chargé de former un gouvernement »",
+          "a": [
+            "Alberto"
+          ],
+          "x": "Titre exact : « Espagne : Alberto Nuñez Feijoo, dirigeant de droite actuellement en négociation avec l’extrême droite, est chargé de former un gouvernement »"
+        },
+        {
+          "t": "vf",
+          "q": "France 24 a publié ce titre : « Guerre en Ukraine : des frappes russes sur la ville de Zaporijjia font au moins trois morts »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Disparition de Joy Valentin : l’autopsie confirme l’origine accidentelle de la mort de l’adolescente, annonce le parquet de Nancy\n\nLe Monde : « Pour des raisons encore inconnues, la jeune fille avait quitté la maison familiale située à Beauzemont, un village proche de Nancy, à 2 h 50 dans la nuit du 23 au 24 décembre, comme l’atteste une caméra de surveillance d’un voisin. » franceinfo : « Les analyses complémentaires permettront de \"confirmer de manière certaine que le corps retrouvé est bien celui de la jeune fille\", annonce le parquet de Nancy. » Information également rapportée par Le Figaro, 20 Minutes.",
+          "model": "**Chapô publié par Le Monde :** Pour des raisons encore inconnues, la jeune fille avait quitté la maison familiale située à Beauzemont, un village proche de Nancy, à 2 h 50 dans la nuit du 23 au 24 décembre, comme l’atteste une caméra de surveillance d’un voisin.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
       ]
     }
   ],
