@@ -458,7 +458,74 @@ window.SCOOP_DAYS['2026-12-29'] = {
           "extrait": "NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile."
         }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "ISS : deux astronautes réparent le système de refroidissement après trois sorties dans l'espace",
+      "sujet": "Une réparation du système de refroidissement de la Station spatiale internationale",
+      "text": "franceinfo, sous le titre « Deux astronautes ont réussi une réparation à l'extérieur de l'ISS après cinq heures d'intervention » : « Après une troisième et dernière sortie dans l'espace en quelques jours, l'Américain Anil Menon et le Canadien Joshua Kutryk ont réparé le système de refroidissement de la Station spatiale internationale. » Le Figaro (AFP) : « Une nouvelle pompe de refroidissement a été installée avec succès sur la Station spatiale internationale (ISS) par deux astronautes. » 20 Minutes : « Après trois sorties dans l’espace, deux astronautes ont achevé ce mardi la réparation du système de refroidissement de la Station spatiale internationale (ISS), en panne depuis huit jours. » Radio-Canada : « Le Canadien Joshua Kutryk et l'Américain Anil Menon ont réparé un système de refroidissement défectueux. »",
+      "why": "",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sciences/espace/deux-astronautes-ont-reussi-une-reparation-a-l-exterieur-de-l-iss-apres-cinq-heures-d-intervention_8348963.html",
+          "titre": "Deux astronautes ont réussi une réparation à l'extérieur de l'ISS après cinq heures d'intervention",
+          "extrait": "Après une troisième et dernière sortie dans l'espace en quelques jours, l'Américain Anil Menon et le Canadien Joshua Kutryk ont réparé le système de refroidissement de la Station spatiale internationale."
+        },
+        {
+          "name": "Le Figaro (AFP)",
+          "url": "https://www.lefigaro.fr/sciences/panne-sur-l-iss-reparation-reussie-apres-la-troisieme-sortie-spatiale-d-astronautes-en-quelques-jours-20261229",
+          "titre": "Panne sur l'ISS : réparation réussie après la troisième sortie spatiale d'astronautes en quelques jours",
+          "extrait": "Une nouvelle pompe de refroidissement a été installée avec succès sur la Station spatiale internationale (ISS) par deux astronautes."
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/high-tech/sciences/4272649-20261229-iss-apres-cinq-heures-espace-deux-astronautes-repare-systeme-refroidissement",
+          "titre": "ISS : Après cinq heures dans l’espace, deux astronautes ont réparé le système de refroidissement",
+          "extrait": "Après trois sorties dans l’espace, deux astronautes ont achevé ce mardi la réparation du système de refroidissement de la Station spatiale internationale (ISS), en panne depuis huit jours."
+        },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2310101/nasa-joshua-kutryk-station-spatiale-internationale",
+          "titre": "Panne sur la SSI : les deux astronautes ont réussi la réparation à leur 3e sortie",
+          "extrait": "Le Canadien Joshua Kutryk et l'Américain Anil Menon ont réparé un système de refroidissement défectueux."
+        }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Mort d'une fillette sur un manège à La Grande-Motte : trois personnes mises en examen pour homicide involontaire",
+      "sujet": "Les suites judiciaires de l'accident mortel d'un manège dans l'Hérault",
+      "text": "Le Monde, sous le titre « Mort d’une fillette sur un manège à La Grande-Motte : trois personnes mises en examen pour « homicide involontaire » » : « La gérante du manège, son conjoint et une employée mineure ont été mis en examen à l’issue de leur garde à vue ; les deux adultes ont été placés sous contrôle judiciaire, selon le parquet de Montpellier. » franceinfo : « A l'issue de leur garde à vue, la gérante du manège, son conjoint et une employée mineure ont été mis en examen, annonce le parquet. Les deux adultes sont placés sous contrôle judiciaire. » Libération : « La gérante du manège et son conjoint ont été placés sous contrôle judiciaire, mais pas l’employée mineure également mise en examen, a annoncé ce mardi le parquet de Montpellier. » Ouest-France : « Deux jours après la mort de la fillette, la gérante du manège, son conjoint et une employée mineure ont été mis en examen pour homicide involontaire, rapportent « BFMTV » et « Le Figaro » ce mardi 29 décembre. »",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/29/mort-d-une-fillette-sur-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-pour-homicide-involontaire_6826294_3224.html",
+          "titre": "Mort d’une fillette sur un manège à La Grande-Motte : trois personnes mises en examen pour « homicide involontaire »",
+          "extrait": "La gérante du manège, son conjoint et une employée mineure ont été mis en examen à l’issue de leur garde à vue ; les deux adultes ont été placés sous contrôle judiciaire, selon le parquet de Montpellier."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/faits-divers/mort-d-une-fillette-sur-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-pour-homicide-involontaire_8348990.html",
+          "titre": "Mort d'une fillette sur un manège à La Grande-Motte : trois personnes mises en examen pour homicide involontaire",
+          "extrait": "A l'issue de leur garde à vue, la gérante du manège, son conjoint et une employée mineure ont été mis en examen, annonce le parquet. Les deux adultes sont placés sous contrôle judiciaire."
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/police-justice/apres-la-mort-dune-fillette-de-6-ans-dans-un-accident-de-manege-a-la-grande-motte-trois-personnes-mises-en-examen-20261229_6AQCZNKHEJG4XPOO2SJOYJ4JSA/",
+          "titre": "Après la mort d’une fillette de 6 ans dans un accident de manège à la Grande-Motte, trois personnes mises en examen",
+          "extrait": "La gérante du manège et son conjoint ont été placés sous contrôle judiciaire, mais pas l’employée mineure également mise en examen, a annoncé ce mardi le parquet de Montpellier."
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/societe/faits-divers/mort-dune-fillette-de-6-ans-dans-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-pour-homicide-involontaire-ab4b1d2e-03b7-11f2-9efb-48a3d252f214",
+          "titre": "Mort d’une fillette de 6 ans dans un manège à la Grande-Motte : trois personnes mises en examen pour homicide involontaire",
+          "extrait": "Deux jours après la mort de la fillette, la gérante du manège, son conjoint et une employée mineure ont été mis en examen pour homicide involontaire, rapportent « BFMTV » et « Le Figaro » ce mardi 29 décembre."
+        }
+      ]
     }
+
   ],
   "updates": [
     {
@@ -487,7 +554,15 @@ window.SCOOP_DAYS['2026-12-29'] = {
       "stories": [
         14
       ]
+    },
+    {
+      "at": "21:00",
+      "stories": [
+        15,
+        16
+      ]
     }
+
   ],
   "memo": [
     "Cuba : frappe américaine dans la nuit du **27 au 28 décembre** ; réunion d'urgence du **Conseil de sécurité** réclamée par la Russie et la Chine.",
@@ -1309,7 +1384,80 @@ window.SCOOP_DAYS['2026-12-29'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 21 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Deux astronautes ont réussi une réparation à l'extérieur de l'ISS après cinq heures d'intervention » ?",
+          "c": [
+            "franceinfo",
+            "Libération",
+            "Mediapart",
+            "RFI"
+          ],
+          "a": 0,
+          "x": "Titre publié par franceinfo."
+        },
+        {
+          "t": "vf",
+          "q": "Selon 20 Minutes, le système de refroidissement de l'ISS était en panne depuis huit jours.",
+          "a": true,
+          "x": "20 Minutes écrit : « en panne depuis huit jours »."
+        },
+        {
+          "t": "input",
+          "q": "Complète l'extrait de franceinfo : « l'Américain Anil Menon et le Canadien Joshua _____ ont réparé le système de refroidissement de la Station spatiale internationale »",
+          "a": [
+            "Kutryk"
+          ],
+          "x": "Le Canadien s'appelle Joshua Kutryk."
+        },
+        {
+          "t": "qcm",
+          "q": "Libération a publié ce titre : « Après la mort d’une fillette de ... ans dans un accident de manège à la Grande-Motte, trois personnes mises en examen ». Quel âge est cité ?",
+          "c": [
+            "4 ans",
+            "6 ans",
+            "8 ans",
+            "10 ans"
+          ],
+          "a": 1,
+          "x": "Titre exact : « fillette de 6 ans »."
+        },
+        {
+          "t": "vf",
+          "q": "Selon Le Monde, la gérante du manège, son conjoint et une employée majeure ont été mis en examen.",
+          "a": false,
+          "x": "Le Monde écrit « une employée mineure »."
+        },
+        {
+          "t": "input",
+          "q": "Complète l'extrait d'Ouest-France : « ... ont été mis en examen pour homicide _____ »",
+          "a": [
+            "involontaire"
+          ],
+          "x": "Extrait exact : « mis en examen pour homicide involontaire »."
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Mort d'une fillette sur un manège à La Grande-Motte : trois personnes mises en examen pour homicide involontaire\n\nLe Monde : « La gérante du manège, son conjoint et une employée mineure ont été mis en examen à l’issue de leur garde à vue ; les deux adultes ont été placés sous contrôle judiciaire, selon le parquet de Montpellier. » Libération : « La gérante du manège et son conjoint ont été placés sous contrôle judiciaire, mais pas l’employée mineure également mise en examen, a annoncé ce mardi le parquet de Montpellier. » Ouest-France : « Deux jours après la mort de la fillette, la gérante du manège, son conjoint et une employée mineure ont été mis en examen pour homicide involontaire, rapportent « BFMTV » et « Le Figaro » ce mardi 29 décembre. »",
+          "model": "**Chapô inspiré de Le Monde :** La gérante du manège, son conjoint et une employée mineure ont été mis en examen à l’issue de leur garde à vue pour homicide involontaire, après la mort d'une fillette de 6 ans à La Grande-Motte. Les deux adultes sont sous contrôle judiciaire, selon le parquet de Montpellier.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
+
   ],
   "shorts": []
 };
