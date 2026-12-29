@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2026-12-28T09:05:00+01:00",
-  "from": "2026-12-28",
-  "to": "2027-01-04",
+  "updated": "2026-12-29T08:49:00+01:00",
+  "from": "2026-12-29",
+  "to": "2027-01-05",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -228,29 +228,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "par-2026-12-21-rer-vacances",
-        "date": "2026-12-21",
-        "fin": "2026-12-28",
-        "titre": "Vacances de Noël : offre réduite sur les RER D et E, coupures de soirée sur les RER C et D et les lignes J et R",
-        "lieu": "Réseau RER et Transilien d'Île-de-France",
-        "type": "autre",
-        "note": "RER D : deux trains sur trois du 21 au 31 décembre sur plusieurs branches, coupures de soirée vers Creil, Corbeil et Melun du 21 au 24. RER E : un train sur deux de 9 h à 16 h en semaine du 21 décembre au 3 janvier. RER C coupé en soirée entre Austerlitz et Dourdan les 25 et 27 décembre. Bison Futé annonce des départs chargés jusqu'au jeudi 24 décembre. Ligne J : les deux derniers trains Saint-Lazare - Mantes supprimés dès 22 h 40 les 21, 22 et 23 décembre ; ligne R interrompue dès 23 h 15 du 21 au 24 décembre (travaux).",
-        "sources": [
-          {
-            "name": "Sortir à Paris (info trafic du 22 décembre)",
-            "url": "https://www.sortiraparis.com/actualites/a-paris/articles/229644-transports-paris-metro-rer-trains"
-          },
-          {
-            "name": "Sortir à Paris (perturbations du 21 au 27 décembre)",
-            "url": "https://www.sortiraparis.com/actualites/a-paris/articles/291320-metro-rer-les-perturbations-a-paris-et-ile-de-france-cette-semaine-du-21-au-27-decembre-2026"
-          },
-          {
-            "name": "Sortir à Paris (info trafic du 21 décembre)",
-            "url": "https://www.sortiraparis.com/actualites/a-paris/articles/229644-transports-paris-metro-rer-trains"
-          }
-        ]
-      },
-      {
         "id": "par-2026-marche-noel-tuileries",
         "date": "2026-12-23",
         "fin": "2027-01-03",
@@ -302,7 +279,7 @@ window.SCOOP_AGENDA = {
         "titre": "Grève à l'Opéra de Paris (Sud Spectacle) : préavis jusqu'au 31 décembre",
         "lieu": "Opéra national de Paris (Palais Garnier et Opéra Bastille)",
         "type": "greve",
-        "note": "L'Opéra prévient que « les spectacles sont susceptibles d'être impactés » jusqu'au 31 décembre. 11 représentations annulées depuis le 27 novembre selon Stéphane Larue (21 décembre). Les représentations de « Turandot » étaient prévues jusqu'au 27 décembre selon The Violin Channel. Les sources ne disent pas si le préavis est prolongé après le 31 décembre.",
+        "note": "L'Opéra prévient que « les spectacles sont susceptibles d'être impactés » jusqu'au 31 décembre. 11 représentations annulées depuis le 27 novembre selon Stéphane Larue (21 décembre). Les représentations de « Turandot » étaient prévues jusqu'au 27 décembre selon The Violin Channel. Les sources ne disent pas si le préavis est prolongé après le 31 décembre. Selon Sortir à Paris (mise à jour du 22 décembre), « Rituels » (Bastille) et « Pulsations » (Garnier) restent programmés les 28, 29, 30 et 31 décembre puis le 2 janvier, « prévus mais non garantis » ; pertes estimées à 3,6 millions d'euros par la direction, qui chiffre les grévistes à 2 à 5 % du personnel.",
         "sources": [
           {
             "name": "Opéra national de Paris",
@@ -319,6 +296,10 @@ window.SCOOP_AGENDA = {
           {
             "name": "The Violin Channel",
             "url": "https://theviolinchannel.com/opera-de-paris-cancels-turandot-after-further-strike-action/"
+          },
+          {
+            "name": "Sortir à Paris (grève à l'Opéra, 22 décembre)",
+            "url": "https://www.sortiraparis.com/de/nachricht/in-paris/articles/362105-streik-an-der-pariser-oper-reihenweise-absagen-im-palais-garnier-und-in-der-opera-bastille"
           }
         ]
       },
@@ -334,6 +315,22 @@ window.SCOOP_AGENDA = {
           {
             "name": "Sortir à Paris",
             "url": "https://www.sortiraparis.com/en/news/in-paris/guides/361690-what-to-do-in-paris-on-friday-january-1-2027-events-and-outings-on-the-day"
+          }
+        ]
+      },
+      {
+        "id": "par-2026-marche-noel-abbesses",
+        "date": "2026-12-29",
+        "fin": "2027-01-03",
+        "heure": "10:00",
+        "titre": "Marché de Noël de Montmartre (derniers jours)",
+        "lieu": "Place des Abbesses (18e), 10 h - 20 h",
+        "type": "culture",
+        "note": "Ouvert jusqu'au dimanche 3 janvier ; date d'ouverture non reprise ici.",
+        "sources": [
+          {
+            "name": "Sortir à Paris (janvier 2027)",
+            "url": "https://www.sortiraparis.com/en/news/in-paris/guides/196205-what-to-do-in-paris-and-ile-de-france-in-january-2027-your-guide-to-events"
           }
         ]
       },
@@ -382,6 +379,20 @@ window.SCOOP_AGENDA = {
           {
             "name": "Sortir à Paris (mis à jour le 21 décembre)",
             "url": "https://www.sortiraparis.com/en/news/christmas-and-holidays/articles/68304-new-year-s-eve-2027-on-the-champs-elysees-fireworks-and-projection-mapping-at-the-arc-de-triomphe"
+          }
+        ]
+      },
+      {
+        "id": "par-2027-01-03-musees-gratuits",
+        "date": "2027-01-03",
+        "titre": "Musées et monuments gratuits (premier dimanche du mois)",
+        "lieu": "Musées et châteaux participants, Paris et Île-de-France",
+        "type": "culture",
+        "note": "Liste des établissements et horaires non repris ici ; dernier jour des vacances scolaires (19 décembre - 3 janvier).",
+        "sources": [
+          {
+            "name": "Sortir à Paris (janvier 2027)",
+            "url": "https://www.sortiraparis.com/en/news/in-paris/guides/196205-what-to-do-in-paris-and-ile-de-france-in-january-2027-your-guide-to-events"
           }
         ]
       }
@@ -441,7 +452,7 @@ window.SCOOP_AGENDA = {
         "titre": "Exposition « Éclats du rire ! » (lille3000) : 154 œuvres de 103 artistes",
         "lieu": "Tripostal, 22 avenue Willy-Brandt (11 h - 18 h)",
         "type": "culture",
-        "note": "Exposition en cours, jusqu'au 8 janvier selon les deux pages d'Info-Lux (3 janvier selon la fiche suivie jusqu'ici : à vérifier).",
+        "note": "Exposition en cours, jusqu'au 8 janvier selon les deux pages d'Info-Lux (3 janvier selon la fiche suivie jusqu'ici : à vérifier). Info-Lux (article Nouvel An, d'après lille3000) donne le 3 janvier, mercredi-dimanche 11 h - 18 h, ouvert les 31 décembre et 1er janvier.",
         "sources": [
           {
             "name": "Lille Addict (21-27 décembre)",
@@ -454,6 +465,10 @@ window.SCOOP_AGENDA = {
           {
             "name": "Info-Lux",
             "url": "https://www.info-lux.com/que-faire-a-lille-ce-mois-ci-agenda-evenements/pays/france/haut-de-france/nord/lille/"
+          },
+          {
+            "name": "Info-Lux (Nouvel An à Lille)",
+            "url": "https://www.info-lux.com/que-faire-nouvel-an-lille/pays/france/haut-de-france/nord/lille/"
           }
         ]
       },
@@ -511,6 +526,35 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
+        "id": "lil-2026-12-31-pere-noel-ordure",
+        "date": "2026-12-31",
+        "titre": "« Le père Noël est une ordure » au Théâtre Sébastopol",
+        "lieu": "Théâtre Sébastopol, Lille",
+        "type": "culture",
+        "note": "Horaire et prix non précisés dans la source.",
+        "sources": [
+          {
+            "name": "Info-Lux",
+            "url": "https://www.info-lux.com/que-faire-a-lille-ce-mois-ci-agenda-evenements/pays/france/haut-de-france/nord/lille/"
+          }
+        ]
+      },
+      {
+        "id": "lil-2026-12-31-metro-nuit",
+        "date": "2026-12-31",
+        "fin": "2027-01-01",
+        "titre": "Nuit du réveillon : métro Ilévia toute la nuit",
+        "lieu": "Réseau Ilévia (métro, tramways R et T)",
+        "type": "autre",
+        "note": "Selon Info-Lux (d'après Ilévia) : métro et tramways toute la nuit du 31 décembre au 1er janvier, bus de nuit N1 hors service.",
+        "sources": [
+          {
+            "name": "Info-Lux (Nouvel An à Lille)",
+            "url": "https://www.info-lux.com/que-faire-nouvel-an-lille/pays/france/haut-de-france/nord/lille/"
+          }
+        ]
+      },
+      {
         "id": "lil-2026-12-31-saint-so",
         "date": "2026-12-31",
         "heure": "21:00",
@@ -526,16 +570,33 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "lil-2026-12-31-pere-noel-ordure",
-        "date": "2026-12-31",
-        "titre": "« Le père Noël est une ordure » au Théâtre Sébastopol",
-        "lieu": "Théâtre Sébastopol, Lille",
+        "id": "lil-2027-01-02-harry-potter-cine-concert",
+        "date": "2027-01-02",
+        "fin": "2027-01-03",
+        "heure": "20:00",
+        "titre": "Ciné-concert « Harry Potter et le Prince de Sang-Mêlé »",
+        "lieu": "Zénith de Lille",
         "type": "culture",
-        "note": "Horaire et prix non précisés dans la source.",
+        "note": "Samedi 2 janvier à 20 h, dimanche 3 janvier à 16 h ; de 25 à 89 €, avec le Yellow Socks Orchestra.",
         "sources": [
           {
-            "name": "Info-Lux",
-            "url": "https://www.info-lux.com/que-faire-a-lille-ce-mois-ci-agenda-evenements/pays/france/haut-de-france/nord/lille/"
+            "name": "Info-Lux (Nouvel An à Lille)",
+            "url": "https://www.info-lux.com/que-faire-nouvel-an-lille/pays/france/haut-de-france/nord/lille/"
+          }
+        ]
+      },
+      {
+        "id": "lil-2027-01-03-casse-noisette",
+        "date": "2027-01-03",
+        "heure": "15:00",
+        "titre": "Ballet « Casse-Noisette »",
+        "lieu": "Grand Théâtre du Lille Grand Palais (portes à 13 h 30)",
+        "type": "culture",
+        "note": "De 35 à 65 €.",
+        "sources": [
+          {
+            "name": "Info-Lux (Nouvel An à Lille)",
+            "url": "https://www.info-lux.com/que-faire-nouvel-an-lille/pays/france/haut-de-france/nord/lille/"
           }
         ]
       }
@@ -746,6 +807,21 @@ window.SCOOP_AGENDA = {
           {
             "name": "ONlyon Tourisme",
             "url": "https://www.visiterlyon.com/sortir/l-agenda/bon-plan/que-faire-pendant-les-vacances-de-noel-a-lyon"
+          }
+        ]
+      },
+      {
+        "id": "lyo-2027-01-04-voeux-maire",
+        "date": "2027-01-04",
+        "heure": "18:30",
+        "titre": "Vœux du maire de Lyon aux habitants : « Fêtez la nouvelle année à l'hôtel de ville ! »",
+        "lieu": "Hôtel de ville, entrée place des Terreaux (1er) ; portes à 17 h 30",
+        "type": "institution",
+        "note": "Discours du maire traduit en langue des signes, puis animations. Inscription obligatoire : la page indique « Complet ».",
+        "sources": [
+          {
+            "name": "Ville de Lyon",
+            "url": "https://www.lyon.fr/evenement/animation/fetez-la-nouvelle-annee-lhotel-de-ville"
           }
         ]
       }
@@ -1010,24 +1086,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "tls-2026-12-28-harry-potter-cine-concert",
-        "date": "2026-12-28",
-        "titre": "Ciné-concert « Harry Potter et le Prince de Sang-Mêlé »",
-        "lieu": "Zénith Toulouse Métropole",
-        "type": "culture",
-        "note": "Horaire et prix non précisés dans les sources.",
-        "sources": [
-          {
-            "name": "Toulouse Métropole (vacances de Noël)",
-            "url": "https://metropole.toulouse.fr/actualites/le-plein-de-sorties-pour-les-vacances-de-noel"
-          },
-          {
-            "name": "JDS Toulouse (24 décembre)",
-            "url": "https://www.jds.fr/toulouse/agenda/que-faire-a-toulouse-ce-week-end-de-noel-du-25-au-27-decembre-2026-7-idees-pour-en-profiter-a-fond-1908255_A"
-          }
-        ]
-      },
-      {
         "id": "tls-2026-12-28-augustins",
         "date": "2026-12-28",
         "fin": "2026-12-29",
@@ -1102,6 +1160,20 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
+        "id": "tls-2026-12-31-bikini",
+        "date": "2026-12-31",
+        "titre": "Réveillon du Nouvel An au Bikini (concert)",
+        "lieu": "Le Bikini, Ramonville-Saint-Agne",
+        "type": "culture",
+        "note": "Horaire et prix non précisés dans la source.",
+        "sources": [
+          {
+            "name": "Toulouse Tourisme",
+            "url": "https://www.toulouse-tourisme.com/agenda/reveillon-du-nouvel-an-au-bikini/"
+          }
+        ]
+      },
+      {
         "id": "tls-2026-12-31-concert-nouvel-an",
         "date": "2026-12-31",
         "fin": "2027-01-02",
@@ -1130,20 +1202,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "tls-2026-12-31-bikini",
-        "date": "2026-12-31",
-        "titre": "Réveillon du Nouvel An au Bikini (concert)",
-        "lieu": "Le Bikini, Ramonville-Saint-Agne",
-        "type": "culture",
-        "note": "Horaire et prix non précisés dans la source.",
-        "sources": [
-          {
-            "name": "Toulouse Tourisme",
-            "url": "https://www.toulouse-tourisme.com/agenda/reveillon-du-nouvel-an-au-bikini/"
-          }
-        ]
-      },
-      {
         "id": "tls-2027-01-03-musees-gratuits",
         "date": "2027-01-03",
         "titre": "Musées et monuments gratuits (premier dimanche du mois)",
@@ -1167,6 +1225,20 @@ window.SCOOP_AGENDA = {
           {
             "name": "Toulouse Tourisme",
             "url": "https://www.toulouse-tourisme.com/agenda/le-divaddy-quartet-chants-de-la-musique-soul-et-gospel/"
+          }
+        ]
+      },
+      {
+        "id": "tls-2027-01-05-one-night-queen",
+        "date": "2027-01-05",
+        "titre": "« One Night of Queen », concert hommage",
+        "lieu": "Zénith Toulouse Métropole",
+        "type": "culture",
+        "note": "Horaire et prix non précisés dans la source.",
+        "sources": [
+          {
+            "name": "Toulouse Tourisme",
+            "url": "https://www.toulouse-tourisme.com/sortir-a-toulouse/"
           }
         ]
       }
