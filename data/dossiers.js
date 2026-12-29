@@ -55,5 +55,6 @@ window.SCOOP_DOSSIERS = [
   {"id": "belgique", "titre": "Belgique : la démission de Bart De Wever", "infos": ["2026-12-12:11", "2026-12-13:5"]},
   {"id": "canada-inde", "titre": "Canada et Inde : la réconciliation commerciale", "infos": ["2026-12-12:10", "2026-12-13:9"]},
   {"id": "cuba", "titre": "Cuba et frappes américaines", "infos": ["2026-12-28:0", "2026-12-28:9", "2026-12-28:15", "2026-12-28:17", "2026-12-29:0", "2026-12-29:1", "2026-12-29:2"]},
+  {"id": "kattoursi", "titre": "Le narcotrafiquant Kattoursi libéré par erreur", "infos": ["2026-12-16:13", "2026-12-29:8"]},
   {"id": "periscolaire", "titre": "Paris : les violences dans le périscolaire", "infos": ["2026-12-04:19", "2026-12-10:14"]}
 ];

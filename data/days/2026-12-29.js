@@ -50,7 +50,9 @@ window.SCOOP_DAYS['2026-12-29'] = {
           "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes", titre: 'Cuba’s leader says country will not surrender as Trump issues threats after US strike', extrait: 'China and EU among those condemning strikes as a violation of international law as Trump leaves door open to further attacks Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after president Donald Tru...' },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba", titre: 'Brazil, Canada and Mexico urge US to halt further strikes on Cuba', extrait: 'Brazil, Canada and Mexico called on the United States on Monday to avoid further military action against Cuba, urging Washington to respect the island\'s sovereignty and pursue diplomacy after President Donald Trump announced a strike on a H...' }
+          "url": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba", titre: 'Brazil, Canada and Mexico urge US to halt further strikes on Cuba', extrait: 'Brazil, Canada and Mexico called on the United States on Monday to avoid further military action against Cuba, urging Washington to respect the island\'s sovereignty and pursue diplomacy after President Donald Trump announced a strike on a H...' },
+        { "name": "Euronews", "url": "https://fr.euronews.com/2026/12/29/frappes-sur-cuba-26-etats-membres-de-lue-saccordent-sur-un-appel-a-la-retenue", ajout: '11:00' },
+        { "name": "Libération", "url": "https://www.liberation.fr/international/amerique/en-direct-frappes-americaines-sur-cuba-le-conseil-de-securite-de-lonu-doit-se-reunir-ce-mardi-29-decembre-20261229_C2SYVSYJMZFVPAR2DD5EBFF7SM/", ajout: '11:00' }
       ]
     },
     {
@@ -189,8 +191,30 @@ window.SCOOP_DAYS['2026-12-29'] = {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle-un-corps-decouvert-dans-le-canal-20261228", titre: 'Disparition de Joy Valentin en Meurthe-et-Moselle : le corps découvert dans le canal est « très probablement » celui de l’adolescente', extrait: 'La jeune fille de 15 ans était portée disparue depuis la veille de Noël. Pour des raisons inconnues, elle a quitté son domicile en pleine nuit. D’importants moyens de recherche sont depuis mobilisés.' }
       ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Le narcotrafiquant Mouez Kattoursi, libéré par erreur, a disparu",
+      "sujet": "Les suites de la remise en liberté d'un narcotrafiquant après une erreur de délai judiciaire",
+      "text": "**Mouez Kattoursi**, condamné à **12 ans** de prison pour trafic de stupéfiants en récidive, avait été remis en liberté mi-décembre après une erreur des magistrats. Selon franceinfo, son **bracelet électronique** ne fonctionne plus depuis la soirée du 24 décembre. Le Figaro indique qu'il a disparu depuis le 25 décembre et qu'un **mandat d'arrêt** a été délivré contre lui.",
+      "why": "Un contrôle judiciaire avec bracelet électronique permet de surveiller une personne libre ; en cas de rupture du dispositif, un mandat d'arrêt peut être délivré pour la retrouver.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/justice/le-narcotrafiquant-mouez-kattoursi-remis-en-liberte-a-la-suite-d-une-erreur-de-la-justice-a-disparu_8347511.html#xtor=RSS-3-[lestitres]"
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/faits-divers/libere-en-raison-d-une-erreur-des-juges-le-narcotrafiquant-mouez-kattoursi-s-est-volatilise-20261229"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/police-justice/un-narcotrafiquant-francais-remis-en-liberte-apres-une-erreur-des-magistrats-desormais-introuvable-20261229_35QVD2BURFCTBDIB4PHPDWTCIA/"
+        }
+      ]
     }
   ],
+  "updates": [{ "at": "11:00", "stories": [8] }],
   "memo": [
     "Cuba : frappe américaine dans la nuit du **27 au 28 décembre** ; réunion d'urgence du **Conseil de sécurité** réclamée par la Russie et la Chine.",
     "Démocrates américains : résolution sur les **pouvoirs de guerre** et menace sur le financement militaire.",
@@ -711,6 +735,19 @@ window.SCOOP_DAYS['2026-12-29'] = {
             "Aucun fait inventé"
           ]
         }
+      ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {"t":"qcm","q":"Qu'est-ce qui a permis la remise en liberté de Mouez Kattoursi mi-décembre ?","c":["Une erreur des magistrats","Une grâce présidentielle","La fin de sa peine","Un acquittement en appel"],"a":0,"x":"Les médias parlent d'une erreur des magistrats."},
+        {"t":"qcm","q":"À quelle peine Mouez Kattoursi avait-il été condamné ?","c":["12 ans de prison","5 ans de prison","20 ans de réclusion","3 ans avec sursis"],"a":0,"x":"Il a été condamné à 12 ans pour trafic de stupéfiants en récidive."},
+        {"t":"vf","q":"Selon franceinfo, le bracelet électronique de Mouez Kattoursi ne fonctionne plus depuis le 24 décembre.","a":true,"x":"franceinfo parle de la soirée du 24 décembre."},
+        {"t":"vf","q":"Aucun mandat d'arrêt n'a été délivré contre Mouez Kattoursi.","a":false,"x":"Le Figaro indique qu'un mandat d'arrêt a été délivré."},
+        {"t":"input","q":"Quel dispositif de surveillance de Mouez Kattoursi ne fonctionne plus ? (deux mots)","a":["bracelet électronique"],"x":"Son bracelet électronique ne fonctionne plus."},
+        {"t":"write","q":"🏷️ Titre","src":"Dépêche :\n\nFigure du narcotrafic, Mouez Kattoursi a disparu depuis le 25 décembre. Un mandat d'arrêt a été délivré à son encontre, selon des informations du Figaro.\n\nÉcris un **titre** de 70 signes maximum.","max":70,"model":"Le narcotrafiquant libéré par erreur a disparu, un mandat d'arrêt émis","crit":["Moins de 70 signes","Disparition et libération par erreur indiquées","Mandat d'arrêt mentionné","Aucun fait inventé"]}
       ]
     }
   ],
