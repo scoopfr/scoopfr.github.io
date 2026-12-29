@@ -156,7 +156,12 @@ window.SCOOP_DAYS['2026-12-29'] = {
           "url": "https://www.rfi.fr/fr/afrique/20261228-cameroun-apr%C3%A8s-le-drame-du-concert-de-tiakola-la-soci%C3%A9t%C3%A9-civile-exige-une-enqu%C3%AAte-transparente", titre: 'Cameroun: après le drame du concert de Tiakola, la société civile exige une enquête transparente', extrait: 'Capacité du stade dépassée, sécurité insuffisante, soupçons de corruption : des ONG et des professionnels de la culture dénoncent les failles qui ont, selon eux, conduit à la mort d\'au moins 21 personnes à Yaoundé. Ils veulent que toutes le...' },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss", titre: 'Organisers detained after 21 die at Tiakola concert crush in Cameroon', extrait: 'Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.' }
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss", titre: 'Organisers detained after 21 die at Tiakola concert crush in Cameroon', extrait: 'Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-cameroun-les-organisateurs-du-concert-de-tiakola-interpell%C3%A9s",
+          "ajout": "14:00"
+        }
       ]
     },
     {
@@ -201,20 +206,60 @@ window.SCOOP_DAYS['2026-12-29'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/societe/justice/le-narcotrafiquant-mouez-kattoursi-remis-en-liberte-a-la-suite-d-une-erreur-de-la-justice-a-disparu_8347511.html#xtor=RSS-3-[lestitres]"
-        },
+          "url": "https://www.franceinfo.fr/societe/justice/le-narcotrafiquant-mouez-kattoursi-remis-en-liberte-a-la-suite-d-une-erreur-de-la-justice-a-disparu_8347511.html#xtor=RSS-3-[lestitres]", titre: 'Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d\'une erreur des magistrats, a disparu', extrait: 'Le bracelet électronique de Mouez Kattoursi, condamné à 12 ans de prison pour trafic de stupéfiants en récidive, ne fonctionne plus depuis la soirée du 24 décembre.' },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/faits-divers/libere-en-raison-d-une-erreur-des-juges-le-narcotrafiquant-mouez-kattoursi-s-est-volatilise-20261229"
-        },
+          "url": "https://www.lefigaro.fr/faits-divers/libere-en-raison-d-une-erreur-des-juges-le-narcotrafiquant-mouez-kattoursi-s-est-volatilise-20261229", titre: 'Libéré en raison d’une erreur des juges, le narcotrafiquant Mouez Kattoursi s’est volatilisé', extrait: 'Figure du narcotrafic, Mouez Kattoursi a disparu depuis le 25 décembre. Un mandat d’arrêt a été délivré à son encontre, selon des informations du Figaro.' },
         {
           "name": "Libération",
           "url": "https://www.liberation.fr/societe/police-justice/un-narcotrafiquant-francais-remis-en-liberte-apres-une-erreur-des-magistrats-desormais-introuvable-20261229_35QVD2BURFCTBDIB4PHPDWTCIA/"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/justice/4272542-20261229-libere-apres-erreur-judiciaire-important-narcotrafiquant-francais-disparu",
+          "ajout": "14:00"
         }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Disparition de Mathis en 2011 : son père, Sylvain Jouanneau, renvoyé aux assises pour meurtre",
+      "sujet": "Une nouvelle étape judiciaire dans une affaire de disparition d'enfant vieille de quinze ans",
+      "text": "La chambre de l'instruction de la cour d'appel de Caen a confirmé mardi 29 décembre le renvoi de **Sylvain Jouanneau** devant la cour d'assises pour le meurtre aggravé sur mineur de son fils Mathis, disparu en 2011 à l'âge de 8 ans. Selon franceinfo, l'homme avait déjà été condamné en 2015 à **20 ans** de réclusion criminelle pour enlèvement et séquestration.",
+      "why": "Une personne peut être jugée pour des faits différents liés à la même affaire : la chambre de l'instruction vérifie que les charges sont suffisantes avant de renvoyer l'accusé devant la cour d'assises.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/societe/justice/proces-jouanneau/disparition-de-mathis-en-2011-a-caen-son-pere-renvoye-devant-la-cour-d-assises-pour-meurtre-sur-mineur_8348516.html#xtor=RSS-3-[lestitres]", titre: 'Disparition de Mathis en 2011 à Caen : son père renvoyé devant la cour d\'assises pour meurtre sur mineur', extrait: 'Sylvain Jouanneau a déjà été condamné, en 2015, à 20 ans de réclusion criminelle pour enlèvement et séquestration. Le parquet de Caen avait requis, en avril, un procès devant la cour d\'assises du Calvados.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/faits-divers/disparition-de-mathis-jouanneau-en-normandie-son-pere-sera-juge-pour-meurtre-20261229"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/faits-divers/meurtres/disparition-de-mathis-en-2011-a-caen-son-pere-sylvain-jouanneau-tout-proche-dun-deuxieme-proces-pour-le-meurtre-de-son-fils-28d8f428-02d2-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Disparition de Mathis en 2011 à Caen : son père Sylvain Jouanneau renvoyé devant les assises pour meurtre, onze ans après avoir été condamné', extrait: 'La décision de la chambre de l’instruction de la cour d’appel de Caen (Calvados) est tombée ce mardi 29 décembre 2026. La juridiction a confirmé le renvoi de Sylvain Jouanneau pour meurtre aggravé sur mineur de 15 ans devant la cour d’assis...' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Le pape Léon XIV accueille un chow-chow nommé Max, cadeau anonyme",
+      "sujet": "Un nouveau compagnon à quatre pattes pour le pape",
+      "text": "Le pape Léon XIV a reçu en cadeau un chiot chow-chow blanc de six mois, prénommé **Max**, a confirmé mardi le bureau de presse du Saint-Siège. Selon Euronews, le cadeau est anonyme et le chien l'accompagnera lors de ses retraites hebdomadaires à Castel Gandolfo.",
+      "why": "Une brève légère montre comment les médias traitent la vie quotidienne d'une personnalité : l'information repose sur la confirmation officielle du bureau de presse du Vatican.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261229-au-vatican-le-pape-l%C3%A9on-xiv-accueille-max-un-chow-chow-%C3%A0-la-crini%C3%A8re-de-lion", titre: 'Au Vatican, le pape Léon XIV accueille Max, un chow-chow à la crinière de lion', extrait: 'Le pape Léon XIV a accueilli au Vatican un nouveau compagnon à quatre pattes : un chiot chow-chow blanc et duveteux, prénommé Max. Le bureau de presse du Saint-Siège a confirmé, mardi, que le chien était "un cadeau" et qu\'il a été confié au...' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/29/le-pape-leon-xiv-accueille-le-chow-chow-max-au-vatican-un-cadeau-anonyme", titre: 'Le pape Léon XIV accueille le chow-chow Max au Vatican, un cadeau anonyme', extrait: 'Le Vatican a un nouveau résident, un chiot tout doux. Le pape Léon XIV a reçu en cadeau un chien Chow Chow nommé Max, qui l\'accompagnera lors de ses retraites hebdomadaires à Castel Gandolfo.' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss", titre: 'Pope welcomes Chow Chow puppy Max to Vatican', extrait: 'The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.' }
       ]
     }
   ],
-  "updates": [{ "at": "11:00", "stories": [8] }],
+  "updates": [{ "at": "11:00", "stories": [8] }, { "at": "14:00", "stories": [9, 10] }],
   "memo": [
     "Cuba : frappe américaine dans la nuit du **27 au 28 décembre** ; réunion d'urgence du **Conseil de sécurité** réclamée par la Russie et la Chine.",
     "Démocrates américains : résolution sur les **pouvoirs de guerre** et menace sur le financement militaire.",
@@ -748,6 +793,20 @@ window.SCOOP_DAYS['2026-12-29'] = {
         {"t":"vf","q":"Aucun mandat d'arrêt n'a été délivré contre Mouez Kattoursi.","a":false,"x":"Le Figaro indique qu'un mandat d'arrêt a été délivré."},
         {"t":"input","q":"Quel dispositif de surveillance de Mouez Kattoursi ne fonctionne plus ? (deux mots)","a":["bracelet électronique"],"x":"Son bracelet électronique ne fonctionne plus."},
         {"t":"write","q":"🏷️ Titre","src":"Dépêche :\n\nFigure du narcotrafic, Mouez Kattoursi a disparu depuis le 25 décembre. Un mandat d'arrêt a été délivré à son encontre, selon des informations du Figaro.\n\nÉcris un **titre** de 70 signes maximum.","max":70,"model":"Le narcotrafiquant libéré par erreur a disparu, un mandat d'arrêt émis","crit":["Moins de 70 signes","Disparition et libération par erreur indiquées","Mandat d'arrêt mentionné","Aucun fait inventé"]}
+      ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {"t":"qcm","q":"Quelle juridiction a confirmé le renvoi de Sylvain Jouanneau aux assises ?","c":["La chambre de l'instruction de la cour d'appel de Caen","La Cour de cassation","Le tribunal de Rouen","Le Conseil constitutionnel"],"a":0,"x":"Ouest-France et Le Figaro citent la cour d'appel de Caen."},
+        {"t":"qcm","q":"En quelle année Mathis a-t-il disparu ?","c":["2011","2015","2006","2020"],"a":0,"x":"Il avait 8 ans en 2011."},
+        {"t":"vf","q":"Sylvain Jouanneau avait déjà été condamné en 2015 à 20 ans de réclusion criminelle.","a":true,"x":"franceinfo et Le Figaro le rappellent."},
+        {"t":"qcm","q":"Comment s'appelle le chiot offert au pape Léon XIV ?","c":["Max","Rex","Léo","Castel"],"a":0,"x":"Le chow-chow s'appelle Max."},
+        {"t":"vf","q":"Selon Euronews, le cadeau offert au pape est anonyme.","a":true,"x":"Euronews parle d'un cadeau anonyme."},
+        {"t":"input","q":"Dans quelle résidence le chien accompagnera-t-il le pape lors de ses retraites hebdomadaires ? (deux mots)","a":["Castel Gandolfo","castelgandolfo"],"x":"Selon Euronews, à Castel Gandolfo."},
+        {"t":"write","q":"🏷️ Titre","src":"Dépêche :\n\nLa cour d'appel de Caen a confirmé mardi le renvoi aux assises de Sylvain Jouanneau pour le meurtre de son fils Mathis, disparu en 2011 à l'âge de 8 ans. Il avait déjà été condamné en 2015 à 20 ans de réclusion.\n\nÉcris un **titre** de 70 signes maximum.","max":70,"model":"Disparition de Mathis : son père renvoyé aux assises pour meurtre","crit":["Moins de 70 signes","Renvoi aux assises indiqué","Disparition de Mathis ou lien père-fils mentionné","Aucun fait inventé"]}
       ]
     }
   ],
