@@ -426,6 +426,38 @@ window.SCOOP_DAYS['2026-12-29'] = {
           "name": "La Croix",
           "url": "https://www.la-croix.com/international/ukraine-russie-jour-1770-point-conflit-ukrainien-poutine-aujourdhui-20261229", titre: 'Guerre en Ukraine : un échange de 1 400 prisonniers prévu ; frappes mortelles sur Zaporijjia', extrait: 'Donald Trump a confirmé qu’un échange de 1 400 prisonniers russes et ukrainiens aurait lieu. Des frappes russes sur Zaporijjia ont fait trois morts et huit blessés. Retrouvez l’actualité de la guerre en Ukraine du mardi 29 décembre.' }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Missile russe abattu en Finlande : Moscou reconnaît une violation de l'espace aérien, Helsinki investit dans un radar antidrones",
+      "text": "Le Figaro (dépêche AFP), sous le titre « Missile russe abattu en Finlande : une «violation» de l'accord frontalier, selon les deux pays » : « Réunis ce mardi 29 décembre à Nuijamaa, les gardes-frontières russes et finlandais ont reconnu que le missile russe abattu le 23 décembre avait violé l’espace aérien finlandais. Les représentants de Moscou ont présenté leurs excuses. » BBC News : « The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb. » Euronews : « Après l'incursion d'un missile russe, la Finlande investit 80 millions d'euros dans un radar antidrones. » Information également rapportée par Al Jazeera.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Figaro (AFP)",
+          "url": "https://www.lefigaro.fr/international/missile-russe-abattu-en-finlande-une-violation-de-l-accord-frontalier-selon-les-deux-pays-20261229",
+          "titre": "Missile russe abattu en Finlande : une «violation» de l'accord frontalier, selon les deux pays",
+          "extrait": "Réunis ce mardi 29 décembre à Nuijamaa, les gardes-frontières russes et finlandais ont reconnu que le missile russe abattu le 23 décembre avait violé l’espace aérien finlandais. Les représentants de Moscou ont présenté leurs excuses."
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
+          "titre": "Putin admits Russian cruise missile entered Finnish airspace",
+          "extrait": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/29/apres-lincursion-dun-missile-russe-la-finlande-investit-80-millions-deuros-dans-un-radar-a",
+          "titre": "Après l'incursion d'un missile russe, la Finlande investit 80 millions d'euros dans un radar antidrones",
+          "extrait": "Longue de 1 340 kilomètres, la frontière finlandaise avec la Russie est au cœur des préoccupations sécuritaires du pays, qui a rompu avec des décennies de neutralité en rejoignant l'OTAN en 2023."
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile",
+          "titre": "Finland boosts air defences after shooting down Russian missile",
+          "extrait": "NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile."
+        }
+      ]
     }
   ],
   "updates": [
@@ -448,6 +480,12 @@ window.SCOOP_DAYS['2026-12-29'] = {
         11,
         12,
         13
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        14
       ]
     }
   ],
@@ -1191,6 +1229,78 @@ window.SCOOP_DAYS['2026-12-29'] = {
           "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
           "src": "Titre : Disparition de Joy Valentin : l’autopsie confirme l’origine accidentelle de la mort de l’adolescente, annonce le parquet de Nancy\n\nLe Monde : « Pour des raisons encore inconnues, la jeune fille avait quitté la maison familiale située à Beauzemont, un village proche de Nancy, à 2 h 50 dans la nuit du 23 au 24 décembre, comme l’atteste une caméra de surveillance d’un voisin. » franceinfo : « Les analyses complémentaires permettront de \"confirmer de manière certaine que le corps retrouvé est bien celui de la jeune fille\", annonce le parquet de Nancy. » Information également rapportée par Le Figaro, 20 Minutes.",
           "model": "**Chapô publié par Le Monde :** Pour des raisons encore inconnues, la jeune fille avait quitté la maison familiale située à Beauzemont, un village proche de Nancy, à 2 h 50 dans la nuit du 23 au 24 décembre, comme l’atteste une caméra de surveillance d’un voisin.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Après l'incursion d'un missile russe, la Finlande investit 80 millions d'euros dans un radar antidrones » ?",
+          "c": [
+            "Euronews",
+            "Le Monde",
+            "Libération",
+            "RFI"
+          ],
+          "a": 0,
+          "x": "Titre publié par Euronews."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Euronews : « Après l'incursion d'un missile russe, la Finlande investit 80 millions d'euros dans un radar _____ »",
+          "a": [
+            "antidrones"
+          ],
+          "x": "Titre exact : « Après l'incursion d'un missile russe, la Finlande investit 80 millions d'euros dans un radar antidrones »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Putin admits Russian cruise missile entered Finnish airspace » ?",
+          "c": [
+            "BBC News",
+            "Euronews",
+            "Le Figaro",
+            "La Croix"
+          ],
+          "a": 0,
+          "x": "Titre publié par BBC News."
+        },
+        {
+          "t": "vf",
+          "q": "Le Figaro (dépêche AFP) a publié ce titre : « Missile russe abattu en Finlande : une «violation» de l'accord frontalier, selon les deux pays »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "vf",
+          "q": "Euronews a publié ce titre : « Après l'incursion d'un missile russe, la Finlande investit 800 millions d'euros dans un radar antidrones »",
+          "a": false,
+          "x": "Le titre exact est : « Après l'incursion d'un missile russe, la Finlande investit 80 millions d'euros dans un radar antidrones »"
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Figaro : « Missile russe abattu en Finlande : une «violation» de l'accord _____, selon les deux pays »",
+          "a": [
+            "frontalier"
+          ],
+          "x": "Titre exact : « Missile russe abattu en Finlande : une «violation» de l'accord frontalier, selon les deux pays »"
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Missile russe abattu en Finlande : Moscou reconnaît une violation de l'espace aérien, Helsinki investit dans un radar antidrones\n\nLe Figaro (dépêche AFP) : « Réunis ce mardi 29 décembre à Nuijamaa, les gardes-frontières russes et finlandais ont reconnu que le missile russe abattu le 23 décembre avait violé l’espace aérien finlandais. Les représentants de Moscou ont présenté leurs excuses. » BBC News : « The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb. » Euronews : « Après l'incursion d'un missile russe, la Finlande investit 80 millions d'euros dans un radar antidrones. » Information également rapportée par Al Jazeera.",
+          "model": "**Chapô publié par Le Figaro (AFP) :** Réunis ce mardi 29 décembre à Nuijamaa, les gardes-frontières russes et finlandais ont reconnu que le missile russe abattu le 23 décembre avait violé l’espace aérien finlandais. Les représentants de Moscou ont présenté leurs excuses.",
           "crit": [
             "Il donne l'essentiel (qui, quoi, où, quand)",
             "Il fait moins de 300 signes",
