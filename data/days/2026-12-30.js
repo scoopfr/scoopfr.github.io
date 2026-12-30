@@ -1,4 +1,4 @@
-/* Scoop — édition du 2026-12-30 (édition du matin) */
+/* Scoop — édition du 2026-12-30 (mise à jour de secours sans IA) */
 window.SCOOP_DAYS = window.SCOOP_DAYS || {};
 window.SCOOP_DAYS['2026-12-30'] = {
   "date": "2026-12-30",
@@ -439,13 +439,22 @@ window.SCOOP_DAYS['2026-12-30'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/alain-jerome-presentateur-emblematique-des-dossiers-de-l-ecran-est-mort_6826583_3382.html", titre: 'Alain Jérôme, présentateur emblématique des « Dossiers de l’écran », est mort', extrait: 'Le journaliste, devenu une figure populaire du petit écran en animant l’émission de débat de 1967 à 1995, est mort le 29 décembre, à l’âge de 90 ans.' },
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/alain-jerome-presentateur-emblematique-des-dossiers-de-l-ecran-est-mort_6826583_3382.html",
+          "titre": "Alain Jérôme, présentateur emblématique des « Dossiers de l’écran », est mort",
+          "extrait": "Le journaliste, devenu une figure populaire du petit écran en animant l’émission de débat de 1967 à 1995, est mort le 29 décembre, à l’âge de 90 ans."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/economie/medias/alain-jerome-le-presentateur-emblematique-des-dossiers-de-lecran-est-mort-20261230_UAHTAO63JBAWVB7U3QFHBIZP7Q/", titre: 'Alain Jérôme, le présentateur emblématique des «Dossiers de l’écran», est mort', extrait: 'Le journaliste est mort le 29 décembre à 90 ans. Il était surtout connu pour avoir animé, pendant vingt ans, cette émission de débats devenue culte.' },
+          "url": "https://www.liberation.fr/economie/medias/alain-jerome-le-presentateur-emblematique-des-dossiers-de-lecran-est-mort-20261230_UAHTAO63JBAWVB7U3QFHBIZP7Q/",
+          "titre": "Alain Jérôme, le présentateur emblématique des «Dossiers de l’écran», est mort",
+          "extrait": "Le journaliste est mort le 29 décembre à 90 ans. Il était surtout connu pour avoir animé, pendant vingt ans, cette émission de débats devenue culte."
+        },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/culture/people/le-journaliste-alain-jerome-presentateur-emblematique-de-lemission-les-dossiers-de-lecran-est-decede-e2d0ef84-043f-11f2-a857-f1736a6d7287", titre: 'Le journaliste Alain Jérôme, présentateur emblématique de l’émission « Les Dossiers de l’écran », est mort à l’âge de 90 ans', extrait: 'Journaliste, producteur et présentateur de télévision Alain Jérôme est décédé mardi 29 décembre, à Paris, à l’âge de 90 ans. De 1967 à 1991, il avait présenté une émission culte de la télévision, « Les dossiers de l’écran », diffusée sur la...' }
+          "url": "https://www.ouest-france.fr/culture/people/le-journaliste-alain-jerome-presentateur-emblematique-de-lemission-les-dossiers-de-lecran-est-decede-e2d0ef84-043f-11f2-a857-f1736a6d7287",
+          "titre": "Le journaliste Alain Jérôme, présentateur emblématique de l’émission « Les Dossiers de l’écran », est mort à l’âge de 90 ans",
+          "extrait": "Journaliste, producteur et présentateur de télévision Alain Jérôme est décédé mardi 29 décembre, à Paris, à l’âge de 90 ans. De 1967 à 1991, il avait présenté une émission culte de la télévision, « Les dossiers de l’écran », diffusée sur la..."
+        }
       ]
     },
     {
@@ -457,10 +466,16 @@ window.SCOOP_DAYS['2026-12-30'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/societe/article/2026/12/30/l-archeveque-de-rabat-le-cardinal-cristobal-lopez-romero-demissionne-apres-des-accusations-de-violences-sexuelles_6826587_3224.html", titre: 'L’archevêque de Rabat, le cardinal Cristobal Lopez Romero, démissionne après des accusations de violences sexuelles', extrait: 'La démission du cardinal, qui nie les violences, suit sa mise en retrait après la publication de premiers témoignages en juillet. Lors du conclave de mai 2025, il figurait parmi les possibles successeurs au pape François, mais s’était retir...' },
+          "url": "https://www.lemonde.fr/societe/article/2026/12/30/l-archeveque-de-rabat-le-cardinal-cristobal-lopez-romero-demissionne-apres-des-accusations-de-violences-sexuelles_6826587_3224.html",
+          "titre": "L’archevêque de Rabat, le cardinal Cristobal Lopez Romero, démissionne après des accusations de violences sexuelles",
+          "extrait": "La démission du cardinal, qui nie les violences, suit sa mise en retrait après la publication de premiers témoignages en juillet. Lors du conclave de mai 2025, il figurait parmi les possibles successeurs au pape François, mais s’était retir..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/societe/religions/vatican-larcheveque-de-rabat-demissionne-apres-des-accusations-de-violences-sexuelles-20261230_2HYTGPKJOZEODLR6ZNTNMD6FZM/", titre: 'Vatican : l’archevêque de Rabat démissionne après des accusations de violences sexuelles', extrait: 'Le cardinal espagnol Cristóbal López Romero, 74 ans, est accusé par au moins cinq femmes de violences sexuelles et de comportements inappropriés.' },
+          "url": "https://www.liberation.fr/societe/religions/vatican-larcheveque-de-rabat-demissionne-apres-des-accusations-de-violences-sexuelles-20261230_2HYTGPKJOZEODLR6ZNTNMD6FZM/",
+          "titre": "Vatican : l’archevêque de Rabat démissionne après des accusations de violences sexuelles",
+          "extrait": "Le cardinal espagnol Cristóbal López Romero, 74 ans, est accusé par au moins cinq femmes de violences sexuelles et de comportements inappropriés."
+        },
         {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/international/maroc-l-archeveque-de-rabat-accuse-de-violences-sexuelles-demissionne-20261230"
@@ -476,13 +491,83 @@ window.SCOOP_DAYS['2026-12-30'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-ampleur-et-une-intensite-sans-precedent-face-a-la-vague-de-cyberattaques-en-france-sebastien-lecornu-promet-d-accelerer-la-securisation-des-systemes-informatiques-existants-de-l-etat_8349866.html", titre: 'Face à la "vague de cyberattaques" en France, Sébastien Lecornu promet d\'"accélérer" la "sécurisation des systèmes informatiques existants de l\'Etat"', extrait: 'Le Premier ministre a reconnu mercredi que "l\'intelligence artificielle permet désormais une industrialisation des attaques qui met à rude épreuve nos capacités de cyberdéfense, comme celles de nos partenaires étrangers".' },
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-ampleur-et-une-intensite-sans-precedent-face-a-la-vague-de-cyberattaques-en-france-sebastien-lecornu-promet-d-accelerer-la-securisation-des-systemes-informatiques-existants-de-l-etat_8349866.html",
+          "titre": "Face à la \"vague de cyberattaques\" en France, Sébastien Lecornu promet d'\"accélérer\" la \"sécurisation des systèmes informatiques existants de l'Etat\"",
+          "extrait": "Le Premier ministre a reconnu mercredi que \"l'intelligence artificielle permet désormais une industrialisation des attaques qui met à rude épreuve nos capacités de cyberdéfense, comme celles de nos partenaires étrangers\"."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-sebastien-lecornu-va-sommer-ses-ministres-d-accelerer-la-securisation-des-systemes-informatiques-de-l-etat-20261230", titre: 'Cyberattaques : Sébastien Lecornu va sommer ses ministres d’accélérer la «sécurisation des systèmes informatiques de l’État»', extrait: 'Matignon va fixer pour chaque ministère, dès janvier, des priorités pour sécuriser les outils des administrations, qui doivent désormais passer avant le développement de nouvelles fonctionnalités.' },
+          "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-sebastien-lecornu-va-sommer-ses-ministres-d-accelerer-la-securisation-des-systemes-informatiques-de-l-etat-20261230",
+          "titre": "Cyberattaques : Sébastien Lecornu va sommer ses ministres d’accélérer la «sécurisation des systèmes informatiques de l’État»",
+          "extrait": "Matignon va fixer pour chaque ministère, dès janvier, des priorités pour sécuriser les outils des administrations, qui doivent désormais passer avant le développement de nouvelles fonctionnalités."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/economie/economie-numerique/cyberattaques-lecornu-previent-quil-va-falloir-accepter-des-interruptions-temporaires-de-services-de-letat-20261230_EMFJOWPNRJBW7FERBW25ARW2UE/", titre: 'Cyberattaques : Lecornu prévient qu’il va falloir «accepter des interruptions temporaires» de services de l’Etat', extrait: 'Face à la «vague de cyberattaques d’une ampleur sans précédent» subie par la France, le Premier ministre défend une stratégie consistant à désactiver les services numériques touchés afin d’éviter une propagation des dysfonctionnements.' }
+          "url": "https://www.liberation.fr/economie/economie-numerique/cyberattaques-lecornu-previent-quil-va-falloir-accepter-des-interruptions-temporaires-de-services-de-letat-20261230_EMFJOWPNRJBW7FERBW25ARW2UE/",
+          "titre": "Cyberattaques : Lecornu prévient qu’il va falloir «accepter des interruptions temporaires» de services de l’Etat",
+          "extrait": "Face à la «vague de cyberattaques d’une ampleur sans précédent» subie par la France, le Premier ministre défend une stratégie consistant à désactiver les services numériques touchés afin d’éviter une propagation des dysfonctionnements."
+        }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Médicament contre le cancer du pancréas : la Haute Autorité de santé favorable au remboursement par l’Assurance-maladie",
+      "text": "Le Monde : « Cet aval de la HAS va permettre à la molécule, le daraxonrasib, d’être disponible dès janvier et, si le gouvernement et l’Assurance-maladie en décident ainsi, d’être remboursée à 100 %. » franceinfo : « Après une forte mobilisation des patients et une pression de l'exécutif, le laboratoire américain Revolution Medicines a lancé une procédure accélérée pour permettre l'autorisation de ce médicament en France. » Information également rapportée par Le Figaro, La Croix.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/sante/article/2026/12/30/medicament-contre-le-cancer-du-pancreas-la-haute-autorite-de-sante-favorable-au-remboursement-par-l-assurance-maladie_6826605_1651302.html", titre: 'Médicament contre le cancer du pancréas : la Haute Autorité de santé favorable au remboursement par l’Assurance-maladie', extrait: 'Cet aval de la HAS va permettre à la molécule, le daraxonrasib, d’être disponible dès janvier et, si le gouvernement et l’Assurance-maladie en décident ainsi, d’être remboursée à 100 %.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/sante/cancer/prix-disponibilite-esperance-de-vie-quatre-questions-sur-le-rasonque-ce-traitement-contre-le-cancer-du-pancreas-qui-vient-d-obtenir-le-feu-vert-de-la-haute-autorite-de-sante_8349677.html#xtor=RSS-3-[lestitres]", titre: 'Prix, disponibilité, espérance de vie... Quatre questions sur le Rasonque, ce traitement contre le cancer du pancréas qui vient d\'obtenir le feu vert de la Haute Autorité de santé', extrait: 'Après une forte mobilisation des patients et une pression de l\'exécutif, le laboratoire américain Revolution Medicines a lancé une procédure accélérée pour permettre l\'autorisation de ce médicament en France. Il devrait donc être disponible...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://sante.lefigaro.fr/medecine/cancer-du-pancreas-la-haute-autorite-de-sante-doit-rendre-aujourd-hui-un-avis-tres-attendu-sur-le-rasonque-20261230", titre: 'Cancer du pancréas: la Haute autorité de Santé a rendu un avis favorable très attendu sur le Rasonque', extrait: 'Sous la pression des patients, le gouvernement a promis que ce médicament serait disponible en France «dès janvier», sans attendre qu’il ait accompli tout son chemin administratif.' },
+        {
+          "name": "La Croix",
+          "url": "https://www.la-croix.com/sante/cancer-du-pancreas-la-haute-autorite-de-sante-donne-son-feu-vert-au-remboursement-du-rasonque-20261230", titre: 'Cancer du pancréas : la Haute Autorité de santé donne son feu vert au remboursement du Rasonque', extrait: 'La Haute Autorité de santé s’est prononcée, mercredi 30 décembre, en faveur du remboursement du Rasonque. Très attendu par les malades atteints d’un cancer du pancréas, ce traitement pourrait bénéficier d’une prise en charge accélérée dès j...' }
+      ]
+    },
+    {
+      "tag": "Climat",
+      "title": "Cuba : la crainte de nouvelles frappes américaines assombrit le Nouvel An",
+      "text": "France 24 : « Dans le quartier de La Havane où les États-Unis ont bombardé une installation militaire le 28 décembre, les habitants peinent à reprendre le cours de leur vie et à préparer les festivités du réveillon du Nouvel An, dans un climat d'incertit […] » Le Figaro : « DÉCRYPTAGE - Mardi soir, au lendemain des attaques contre La Havane, le président américain a signé une déclaration commune sur Cuba avec plusieurs chefs d’État des Caraïbes et latino-américains. » Information également rapportée par Euronews, Le Parisien.",
+      "why": "",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-cuba-la-crainte-de-nouvelles-frappes-am%C3%A9ricaines-assombrit-le-nouvel-an", titre: 'Cuba : la crainte de nouvelles frappes américaines assombrit le Nouvel An', extrait: 'Dans le quartier de La Havane où les États-Unis ont bombardé une installation militaire le 28 décembre, les habitants peinent à reprendre le cours de leur vie et à préparer les festivités du réveillon du Nouvel An, dans un climat d\'incertit...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-qu-est-ce-que-le-bouclier-des-ameriques-qui-s-est-reuni-en-soutien-autour-de-donald-trump-20261230", titre: 'Frappes américaines à Cuba: qu’est-ce que le «Bouclier des Amériques», qui s’est réuni en soutien autour de Donald Trump ?', extrait: 'DÉCRYPTAGE - Mardi soir, au lendemain des attaques contre La Havane, le président américain a signé une déclaration commune sur Cuba avec plusieurs chefs d’État des Caraïbes et latino-américains.' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/30/air-europa-annule-ses-vols-madrid-la-havane-jusquau-4-janvier-apres-des-frappes-americaine", titre: 'Air Europa annule ses vols Madrid-La Havane jusqu\'au 4 janvier après des frappes américaines à Cuba', extrait: 'La compagnie, seule compagnie aérienne espagnole opérant encore vers Cuba, a annulé ses vols entre Madrid et La Havane du 30 décembre au 4 janvier 2027, après une recommandation de l\'Agence de l\'Union européenne pour la sécurité aérienne (E...' },
+        {
+          "name": "Le Parisien",
+          "url": "https://www.leparisien.fr/international/cuba/frappes-americaines-a-la-havane-le-president-de-cuba-affirme-que-son-pays-nest-pas-dispose-a-sagenouiller-devant-lempire-30-12-2026-PPGVGZOURBGMXAIV2VBJAOXDEM.php"
+        }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque",
+      "text": "Le Figaro : « Suspendu pendant plusieurs jours, le service de paiement en ligne des amendes et des forfaits de post-stationnement est de nouveau accessible depuis ce mercredi 30 décembre à minuit. » Libération : « Après la suspension du site la veille de Noël, les investigations concluent qu’aucune donnée personnelle des utilisateurs n’a fuité, assure le ministère de l’Intérieur ce mercredi. » Information également rapportée par La Croix, BFMTV.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/conjoncture/le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-apres-une-cyberattaque-20261230", titre: 'Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque', extrait: 'Suspendu pendant plusieurs jours, le service de paiement en ligne des amendes et des forfaits de post-stationnement est de nouveau accessible depuis ce mercredi 30 décembre à minuit.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/economie/apres-une-cyberattaque-le-service-de-paiement-des-amendes-en-ligne-de-nouveau-operationnel-20261230_YNZLCUKEWFFLLLMNSG3MFEKDFI/", titre: 'Après une cyberattaque, le service de paiement des amendes en ligne de nouveau opérationnel', extrait: 'Après la suspension du site la veille de Noël, les investigations concluent qu’aucune donnée personnelle des utilisateurs n’a fuité, assure le ministère de l’Intérieur ce mercredi. Un délai supplémentaire est accordé pour le paiement des am...' },
+        {
+          "name": "La Croix",
+          "url": "https://www.la-croix.com/economie/le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-apres-une-cyberattaque-20261230", titre: 'Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque', extrait: 'Victime d\'une cyberattaque le 24 décembre, le service de télépaiement des amendes Antai est de nouveau accessible, a annoncé mercredi 30 décembre le ministère de l’intérieur. Un délai de 12 jours est accordé aux usagers dont l\'échéance est ...' },
+        {
+          "name": "BFMTV",
+          "url": "https://www.bfmtv.com/tech/actualites/cybersecurite/aucune-donnee-personnelle-des-usagers-n-a-ete-compromise-le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-ses-portes-apres-une-suspicion-de-cyberattaque_AD-202612300375.html", titre: '"Aucune donnée personnelle des usagers n\'a été compromise": le service de paiement en ligne des amendes Antai a rouvert ses portes après une suspicion de cyberattaque', extrait: 'Le ministère de l\'Intérieur a annoncé la réouverture du site de l\'Agence nationale de traitement automatisé des infractions, qui était suspendu depuis le 24 décembre après une suspicion de cyberattaque.' }
       ]
     }
   ],
@@ -1276,6 +1361,117 @@ window.SCOOP_DAYS['2026-12-30'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 16 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Figaro : « Le service de paiement en ligne des amendes _____ a rouvert après une cyberattaque »",
+          "a": [
+            "Antai"
+          ],
+          "x": "Titre exact : « Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque »"
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par France 24 : « Cuba : la crainte de nouvelles frappes américaines assombrit le _____ An »",
+          "a": [
+            "Nouvel"
+          ],
+          "x": "Titre exact : « Cuba : la crainte de nouvelles frappes américaines assombrit le Nouvel An »"
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Monde : « Médicament contre le cancer du pancréas : la Haute _____ de santé favorable au remboursement par l’Assurance-maladie »",
+          "a": [
+            "Autorité"
+          ],
+          "x": "Titre exact : « Médicament contre le cancer du pancréas : la Haute Autorité de santé favorable au remboursement par l’Assurance-maladie »"
+        },
+        {
+          "t": "vf",
+          "q": "Le Monde a publié ce titre : « Médicament contre le cancer du pancréas : la Haute Autorité de santé favorable au remboursement par l’Assurance-maladie »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque » ?",
+          "c": [
+            "Le Figaro",
+            "Radio-Canada",
+            "Le Parisien",
+            "20 Minutes"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Figaro."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Cuba : la crainte de nouvelles frappes américaines assombrit le Nouvel An » ?",
+          "c": [
+            "France 24",
+            "BBC News",
+            "RFI",
+            "Radio-Canada"
+          ],
+          "a": 0,
+          "x": "Titre publié par France 24."
+        },
+        {
+          "t": "vf",
+          "q": "Le Figaro a publié ce titre : « Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Médicament contre le cancer du pancréas : la Haute Autorité de santé favorable au remboursement par l’Assurance-maladie » ?",
+          "c": [
+            "Le Monde",
+            "Radio-Canada",
+            "The Guardian",
+            "Ouest-France"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Monde."
+        },
+        {
+          "t": "match",
+          "q": "Associe chaque titre à la rédaction qui l'a publié",
+          "pairs": [
+            [
+              "Médicament contre le cancer du pancréas : la Haute Autorité de santé favorable",
+              "Le Monde"
+            ],
+            [
+              "Cuba : la crainte de nouvelles frappes américaines assombrit le Nouvel An",
+              "France 24"
+            ],
+            [
+              "Le service de paiement en ligne des amendes Antai a rouvert après",
+              "Le Figaro"
+            ]
+          ],
+          "x": "Chaque titre est cité tel qu'il a été publié."
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Médicament contre le cancer du pancréas : la Haute Autorité de santé favorable au remboursement par l’Assurance-maladie\n\nLe Monde : « Cet aval de la HAS va permettre à la molécule, le daraxonrasib, d’être disponible dès janvier et, si le gouvernement et l’Assurance-maladie en décident ainsi, d’être remboursée à 100 %. » franceinfo : « Après une forte mobilisation des patients et une pression de l'exécutif, le laboratoire américain Revolution Medicines a lancé une procédure accélérée pour permettre l'autorisation de ce médicament en France. » Information également rapportée par Le Figaro, La Croix.",
+          "model": "**Chapô publié par Le Monde :** Cet aval de la HAS va permettre à la molécule, le daraxonrasib, d’être disponible dès janvier et, si le gouvernement et l’Assurance-maladie en décident ainsi, d’être remboursée à 100 %.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [],
@@ -1293,6 +1489,14 @@ window.SCOOP_DAYS['2026-12-30'] = {
         12,
         13,
         14
+      ]
+    },
+    {
+      "at": "16:00",
+      "stories": [
+        15,
+        16,
+        17
       ]
     }
   ]
