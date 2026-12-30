@@ -1,0 +1,788 @@
+/* Scoop — édition du 2026-12-30 (édition du matin) */
+window.SCOOP_DAYS = window.SCOOP_DAYS || {};
+window.SCOOP_DAYS['2026-12-30'] = {
+  "date": "2026-12-30",
+  "title": "Cuba : pourparlers contestés, ONU, démocrates ; Kiev frappée avant la trêve",
+  "intro": "Au lendemain de la réunion d'urgence de l'ONU, Donald Trump affirme que Washington discute avec Cuba, ce que La Havane dément, pendant que les démocrates préparent leur riposte au Congrès. En Ukraine, Kiev est frappée quelques heures avant la trêve du Nouvel An.",
+  "word": {
+    "term": "Droit de veto",
+    "def": "Le droit de veto permet à l'un des cinq membres permanents du Conseil de sécurité de l'ONU (États-Unis, Russie, Chine, France, Royaume-Uni) de bloquer à lui seul une résolution, même si les autres membres la soutiennent. C'est pourquoi le Conseil peut débattre d'une frappe américaine sans pouvoir la sanctionner."
+  },
+  "glossary": [
+    {
+      "term": "Ingénierie sociale",
+      "def": "Technique d'attaque informatique qui consiste à tromper une personne (message, faux appel, faux site) pour obtenir d'elle un accès ou des identifiants, plutôt que de forcer un système.",
+      "cat": "Numérique",
+      "aliases": [
+        "ingénierie sociale"
+      ]
+    },
+    {
+      "term": "Déforestation importée",
+      "def": "Destruction de forêts dans un pays pour produire des marchandises (cacao, café, huile de palme…) ensuite vendues dans d'autres pays, notamment en Europe.",
+      "cat": "Climat",
+      "aliases": [
+        "déforestation importée"
+      ]
+    }
+  ],
+  "tagColors": {
+    "Politique": "#3A86FF",
+    "Climat": "#2B9348",
+    "Monde": "#0FA3B1",
+    "Économie": "#F4A261",
+    "Médias": "#E63946",
+    "Justice": "#8E44AD",
+    "Europe": "#4361EE",
+    "Société": "#D6336C",
+    "Culture": "#9B5DE5"
+  },
+  "stories": [
+    {
+      "tag": "Monde",
+      "title": "Cuba : Trump affirme que Washington est en pourparlers avec La Havane, Cuba dément",
+      "sujet": "Des échanges diplomatiques annoncés après une frappe militaire dans les Caraïbes",
+      "text": "Au lendemain du bombardement du port de La Havane, Donald Trump a assuré lors d'un dîner en Floride avec des dirigeants alliés d'Amérique latine que le secrétaire d'État **Marco Rubio** menait des « discussions extrêmement bonnes » avec Cuba. Selon Al Jazeera, il a précisé que Marco Rubio parlait aux responsables cubains toutes les heures pour leur transmettre les conditions américaines. La Havane dénonce un « acte criminel », dément toute discussion et rejette comme fausse l'accusation selon laquelle elle développait des armes offensives.",
+      "why": "Une annonce de négociations faite par un seul camp est à traiter avec prudence : un journaliste attribue l'information (« selon Donald Trump ») et signale le démenti de l'autre partie. Marco Rubio, secrétaire d'État, dirige la diplomatie américaine.",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-en-direct-marco-rubio-mene-discussions-extremement-bonnes-avec-cuba-assure-donald-trump-frappes", titre: 'En direct : les États-Unis en pourparlers avec Cuba après les frappes, affirme Donald Trump', extrait: 'À l\'occasion d\'un dîner en Floride avec des dirigeants alliés d\'Amérique latine, Donald Trump a assuré que le chef de la diplomatie américaine Marco Rubio menait des "discussions extrêmement bonnes" avec Cuba. Il a expliqué que le secrétair...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-direct-frappes-%C3%A9tats-uniennes-%C3%A0-cuba-washington-affirme-%C3%AAtre-en-pourparlers-avec-la-havane", titre: 'DIRECT - Frappes états-uniennes à Cuba: Washington affirme être en pourparlers avec La Havane', extrait: 'Le président états-unien Donald Trump a affirmé mardi 29 décembre que les États-Unis menaient des « discussions extrêmement bonnes » avec Cuba après avoir bombardé le port de La Havane. Cela alors que la majeure partie de la communauté inte...' },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss", titre: 'US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders', extrait: 'Cuba denies holding talks with US and rejects Trump\'s claims that it was developing offensive weapons as false.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/monde/etats-unis/4272491-20261229-direct-attaque-contre-cuba-reunion-conseil-securite-mardi-agression-injustifiee-inacceptable-havane?at_medium=display&at_campaign=149", titre: 'Attaque contre Cuba : La Havane dénonce un « acte criminel », Trump évoque des discussions « extrêmement bonnes »', extrait: 'Revivez avec nous les dernières informations concernant l’offensive américaine contre l’île de Cuba en ce mardi 29 décembre 2026' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/monde/cuba/donald-trump-affirme-que-les-etats-unis-sont-en-pourparlers-avec-cuba-apres-les-frappes-ded9434e-040e-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Donald Trump affirme que les États-Unis sont en pourparlers avec Cuba après les frappes', extrait: 'Le président souffle le chaud et le froid au sujet de Cuba. Au lendemain du bombardement du port de la Havane, Donald Trump a assuré que la diplomatie américaine menait des discussions avec les autorités cubaines.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Cuba : à l'ONU, les États-Unis isolés au Conseil de sécurité",
+      "sujet": "Une réunion d'urgence d'une instance internationale après une frappe américaine",
+      "text": "Le Conseil de sécurité de l'ONU s'est réuni en urgence mardi à New York, à la demande de Cuba, de la Russie et de la Chine. La quasi-totalité des pays membres ont condamné, en termes parfois vifs, les frappes américaines, et Washington apparaît isolé. Le représentant américain Mike Waltz a défendu l'opération, tandis que le secrétaire général **António Guterres** a appelé tous les acteurs à « reculer » et estimé que les frappes violent le droit international. Aucune mesure concrète n'est sortie de la réunion.",
+      "why": "Le Conseil de sécurité compte 15 membres dont 5 permanents (États-Unis, Russie, Chine, France, Royaume-Uni) dotés d'un **droit de veto** : il peut donc condamner en paroles une frappe américaine sans pouvoir la sanctionner si Washington s'y oppose.",
+      "sources": [
+        {
+          "name": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/geopolitique-les-etats-unis-isoles-a-l-onu-apres-leur-attaque-contre-cuba_298818", titre: 'Les États-Unis isolés à l’ONU après leur attaque contre Cuba', extrait: 'La quasi-totalité des pays siégeant au Conseil de sécurité de l’ONU ont condamné mardi, en termes parfois vifs, les frappes américaines contre Cuba. Entouré de dirigeants latino-américains alliés, Donald Trump a assuré dans la soirée que so...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/amerique/en-direct-frappes-americaines-sur-cuba-le-conseil-de-securite-de-lonu-doit-se-reunir-ce-mardi-29-decembre-20261229_C2SYVSYJMZFVPAR2DD5EBFF7SM/", titre: 'Frappes américaines sur La Havane : Trump a «fait son devoir» selon les Etats-Unis, Cuba appelle l’ONU à «empêcher toute nouvelle agression»', extrait: 'Au lendemain du bombardement du port de La Havane par les Etats-Unis, une réunion du Conseil de sécurité des Nations Unies s’est tenue ce mardi, à la demande de Cuba, de la Russie et de la Chine. Mais aucune mesure concrète n’en est sortie.' },
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/international/291226/attaque-des-etats-unis-cuba-demande-aux-nations-unies-de-defendre-le-droit-la-paix", titre: 'Attaque des États-Unis: Cuba demande aux Nations unies de «défendre le droit à la paix»', extrait: 'Notre fil du jour actualisé en direct. À la demande de la Russie et de la Chine, le Conseil de sécurité de l’ONU s’est réuni mardi 29 décembre à New York, au lendemain des frappes états-uniennes sur le port de La Havane. Le représentant de ...' },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump", titre: 'US isolated as UN security council members condemn attack on Cuba', extrait: 'Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a b...' },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-au-conseil-de-securite-de-l-onu-les-etats-unis-rejouent-de-maniere-peu-credible-la-crise-des-missiles-de-1962_6826556_3210.html", titre: 'Bombardements américains à Cuba : au Conseil de sécurité de l’ONU, les Etats-Unis rejouent, de manière peu crédible, la crise des missiles de 1962', extrait: 'Au cours d’une réunion d’urgence convoquée à la demande de La Havane par la Chine et la Russie, Washington a tenté de justifier, mardi, ses frappes contre l’île communiste. Une mise en scène qui évoque un remake désolant d’un célèbre épisod...' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-r%C3%A9union-d-urgence-au-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-sur-cuba", titre: 'Réunion d\'urgence au Conseil de sécurité de l\'ONU sur Cuba', extrait: 'Au lendemain des frappes américaines sur Cuba, le Conseil de sécurité de l\'ONU s\'est réuni en urgence à New York. À la tribune, le représentant américain Mike Waltz a affirmé que les frappes avaient pour objectif de "protéger le territoire ...' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Cuba : les démocrates veulent encadrer les frappes de Trump dès le 3 janvier",
+      "sujet": "L'opposition américaine prépare une riposte parlementaire à une opération militaire",
+      "text": "Au lendemain de l'attaque contre La Havane, la nouvelle majorité démocrate, qui doit s'installer le 3 janvier à la Chambre des représentants et au Sénat, semble décidée à brider les ambitions de la Maison-Blanche en matière d'intervention militaire. Les chefs démocrates se disent insatisfaits de la justification de l'administration et plusieurs d'entre eux défendent une mesure sur les **pouvoirs de guerre**, en menaçant de limiter les crédits militaires. Selon Le Figaro, ils reconnaissent toutefois disposer de peu d'options : « Nous n'avons pas de bouton d'arrêt. »",
+      "why": "Aux États-Unis, la Constitution donne au Congrès le pouvoir de déclarer la guerre et de voter les crédits, et au président celui de commander l'armée. Une loi de 1973 (War Powers Resolution) encadre l'usage de la force sans accord du Congrès : le « pouvoir de la bourse » est donc le levier du Congrès.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-les-democrates-comptent-mettre-la-pression-sur-donald-trump-au-congres_6826552_3210.html", titre: 'Bombardements américains à Cuba : les démocrates comptent mettre la pression sur Donald Trump au Congrès', extrait: 'Au lendemain de l’attaque contre La Havane, la nouvelle majorité démocrate, qui doit s’installer, le 3 janvier, à la Chambre des représentants et au Sénat, semble décidée à brider les ambitions de la Maison Blanche en matière d’intervention...' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss", titre: 'Democrats push war powers measure after Trump\'s strikes on Cuba', extrait: 'Top Democrats say they are unsatisfied with the Trump administration\'s justification for the strikes and threatened to curb military funding.' },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike", titre: 'Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes', extrait: '‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of Congress The Trump administration ’s military strikes on the port of Havana in Cuba have led to a deluge of criticism from Democratic law...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/nous-n-avons-pas-de-bouton-d-arret-les-options-limitees-des-democrates-pour-empecher-une-nouvelle-attaque-contre-cuba-20261229", titre: '«Nous n’avons pas de bouton d’arrêt» : les options limitées des démocrates pour empêcher une nouvelle attaque contre Cuba', extrait: 'DÉCRYPTAGE - Les démocrates espèrent contrecarrer l’offensive de Trump contre la dictature castriste dès la prise de serment du nouveau Congrès dimanche.' }
+      ]
+    },
+    {
+      "tag": "Europe",
+      "title": "Ukraine : Kiev frappée avant la trêve du Nouvel An, plus de 200 mineurs bloqués sous terre",
+      "sujet": "Des attaques de nuit à la veille d'une pause annoncée dans les combats",
+      "text": "Des explosions ont retenti à Kiev peu après minuit mercredi, quelques heures avant l'entrée en vigueur d'une pause de 48 heures dans les combats : la deuxième des trois trêves de Noël, du Nouvel An et de Noël orthodoxe négociées sous l'égide des États-Unis. Volodymyr Zelensky avait averti que Moscou avait préparé « environ 70 missiles ». Des frappes contre les infrastructures énergétiques ont provoqué d'importantes coupures d'électricité, notamment à Kryvy Rig et à Kharkiv, et plus de 200 mineurs sont restés bloqués sous terre. Un nouvel échange de prisonniers est attendu dans la semaine.",
+      "why": "Une trêve est une suspension temporaire des combats, à ne pas confondre avec un cessez-le-feu durable. Viser les centrales et le réseau électrique en hiver prive la population de chauffage et paralyse l'industrie : c'est un moyen de pression sur le moral et l'économie.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-un-mort-et-un-blesse-dans-de-nouvelles-attaques-contre-kiev_6825724_3210.html", titre: 'EN DIRECT, guerre en Ukraine : un mort et un blessé dans de nouvelles attaques contre Kiev', extrait: 'Une pause de quarante-huit heures dans les combats – la deuxième des trois trêves de Noël et du Nouvel An négociées sous l’égide des Etats-Unis – doit entrer en vigueur mercredi soir.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html#xtor=RSS-3-[lestitres]", titre: 'Guerre en Ukraine : Volodymyr Zelensky alerte sur une "attaque massive" russe avant la trêve du Nouvel An', extrait: 'Un nouveau cessez-le-feu est prévu du 31 décembre au 2 janvier pour le Nouvel An. Mais avant son entrée en vigueur, le président ukrainien affirme que Moscou a préparé "environ 70 missiles" pour frapper son voisin.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes", titre: 'DIRECT - Guerre en Ukraine: plus de 200 mineurs bloqués sous terre après des frappes russes, au moins un mort', extrait: 'Des frappes russes ont fait au moins un mort et plusieurs blessés en Ukraine dans la nuit du mardi 29 au mercredi 30 décembre 2026, à quelques heures de l\'entrée en vigueur de la trêve du Nouvel An. Plusieurs villes ukrainiennes sont égalem...' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-frappes-sur-kiev-crainte-dune-attaque-massive-cinq-morts-a-zaporijia-le-point-sur-la-nuit-b8c9a130-024c-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Guerre en Ukraine. Frappes sur Kiev, crainte d’une attaque massive, cinq morts à Zaporijia… Le point sur la nuit', extrait: 'La Russie a frappé la capitale ukrainienne quelques heures avant l’entrée en vigueur de la deuxième des trois trêves prévues durant les fêtes et alors qu’un échange de prisonniers entre les belligérants doit se tenir mercredi et jeudi. Au m...' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions", titre: 'La capitale ukrainienne attaquée quelques heures avant la trêve du Nouvel an', extrait: 'Au moins quatre fortes explosions ont retenti à Kiev, peu après minuit mercredi. Ces frappes interviennent avant une pause de 48 heures dans les combats entre l\'Ukraine et la Russie, la deuxième des trois trêves de Noël et du Nouvel An négo...' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/29/zelensky-met-en-garde-contre-une-frappe-massive-russe-avant-la-treve-du-nouvel-an", titre: 'Zelensky met en garde contre une frappe massive russe avant la trêve du Nouvel An', extrait: 'Les États-Unis ont négocié trois trêves de 48 heures entre la Russie et l\'Ukraine, à l\'occasion de Noël, du Nouvel An et de Noël orthodoxe, début janvier.' }
+      ]
+    },
+    {
+      "tag": "Justice",
+      "title": "Cannes : la figure du grand banditisme corse Joseph Menconi abattue au volant de sa voiture",
+      "sujet": "Un règlement de comptes en plein centre-ville d'une cité balnéaire de la Côte d'Azur",
+      "text": "Joseph Menconi, que Le Monde nomme José, figure du grand banditisme corse surnommée le « roi de l'évasion », a été abattu mardi vers 17 heures au volant de sa voiture, sur un rond-point situé à 200 mètres de la Croisette, à Cannes. Neuf tirs ont été entendus. Son passager, Johann Carta, a été blessé et transporté à l'hôpital sous escorte, selon Le Figaro. Le procureur de Grasse, Éric Camous, évoque un règlement de comptes, et Le Monde indique qu'un suspect a été interpellé. Proche de la bande de la Brise de mer, Menconi avait été mis en cause dans une dizaine d'affaires criminelles.",
+      "why": "Les journalistes judiciaires parlent d'un « suspect » et d'une « enquête » tant qu'il n'y a ni mise en examen ni jugement : la présomption d'innocence s'applique. Le parquet de Grasse dirige l'enquête, car la ville de Cannes relève de son ressort.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/jose-menconi-figure-du-banditisme-et-roi-de-l-evasion-abattu-dans-le-centre-de-cannes-un-suspect-interpelle_6826483_3382.html", titre: 'José Menconi, figure du banditisme et « roi de l’évasion », abattu dans le centre de Cannes, un suspect interpellé', extrait: 'Le sexagénaire à l’abondante chevelure poivre et sel, proche de la bande criminelle de La Brise de mer, a été tué par balles, mardi, au volant de sa voiture.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/france/20261229-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes", titre: 'Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes', extrait: 'Joseph Menconi, figure du grand banditisme corse, a été abattu mardi au volant de sa voiture à Cannes dans un règlement de comptes qui a également fait un blessé, a-t-on appris auprès du procureur de Grasse, Eric Camous.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/nice/la-figure-du-grand-banditisme-corse-joseph-menconi-abattu-a-cannes-20261229", titre: 'Neuf tirs, passager blessé… Ce que l’on sait de l’assassinat de Joseph Menconi en plein centre-ville de Cannes', extrait: 'INFO LE FIGARO - Les tirs ont eu lieu aux alentours de 17 heures. La figure du grand banditisme corse a été tuée sur le coup au volant de son véhicule et son passager, Johann Carta, transporté à l’hôpital sous escorte. Une enquête pour assa...' },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/monde/france/une-figure-du-crime-organise-corse-a-ete-assassinee-a-cannes-a-deux-pas-de-la-croisette"
+        }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Google victime du vol de secrets de fabrication de ses modèles d'IA Gemini 4",
+      "sujet": "Une cyberattaque contre un géant du numérique pendant les fêtes",
+      "text": "Google a révélé mardi qu'un pirate avait copié, à Noël, « des copies de code » de deux modèles d'IA Gemini 4, dont le plus puissant du groupe : Gemini 4 Hydrogen et Gemini 4 Carbon. L'intrus a exploité « une vulnérabilité impliquant un identifiant d'employé » pour entrer dans un espace en ligne isolé, réservé aux tests. Google travaille avec le FBI pour identifier l'auteur et dit n'avoir relevé « aucun signe » d'altération des modèles. L'ampleur du vol reste inconnue.",
+      "why": "Le code d'un modèle d'IA est un secret industriel : sa copie profite à un concurrent ou à un État. Un identifiant d'employé volé est la porte d'entrée classique des cyberattaques (**ingénierie sociale**, vol de mots de passe).",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html", titre: 'Google victime d’un vol de secrets de fabrication de ses modèles d’IA Gemini 4', extrait: 'Le groupe travaille avec le FBI pour identifier l’auteur du vol, qui a exploité « une vulnérabilité impliquant un identifiant d’employé » pour s’introduire dans un espace en ligne isolé, réservé aux tests.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/high-tech/4272657-20261230-google-geant-tech-victime-cyberattaque-visant-secrets-fabrication-ia?at_medium=display&at_campaign=149", titre: 'Google : Le géant de la tech victime d’une cyberattaque visant les secrets de fabrication de son IA', extrait: 'Google a été victime d’une cyberattaque à Noël a révélé l’entreprise ce mardi. Un pirate a dérobé une partie du code de deux modèles d’IA Gemini, dont le plus puissant du géant américain' },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2310395/secrets-ia-google-copies-pirate-ampleur-inconnue", titre: 'Des secrets de l’IA de Google copiés par un pirate, l’ampleur du vol reste inconnue', extrait: 'L\'intrus a obtenu des instructions informatiques écrites pour deux modèles.' },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/cyber/google-revele-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia-gemini"
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Corée du Nord : 7 milliards de dollars de cryptomonnaies volés en 2026, un record selon Séoul",
+      "sujet": "Des piratages informatiques attribués à un régime par un pays voisin",
+      "text": "Les services de renseignement sud-coréens accusent la Corée du Nord d'avoir volé 7 milliards de dollars en cryptomonnaies en 2026, un record. Ils estiment que Pyongyang « exploite systématiquement le piratage comme moyen essentiel pour contourner les sanctions internationales et obtenir des devises étrangères ». Outre le piratage spectaculaire de Binance, le FBI accuse la Corée du Nord d'avoir « agressivement ciblé » les personnes travaillant dans les secteurs des cryptomonnaies et du Web3 par des techniques d'**ingénierie sociale**.",
+      "why": "Le chiffre vient d'une accusation de Séoul, pas d'un constat judiciaire : un journaliste écrit « selon Séoul ». Les sanctions internationales privent la Corée du Nord de devises, d'où l'intérêt du vol de cryptomonnaies, difficile à tracer.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html", titre: 'La Corée du Sud accuse la Corée du Nord d’avoir volé 7 milliards de dollars en cryptomonnaies en 2026, un record', extrait: 'Outre le piratage spectaculaire de Binance, le FBI accuse Pyongyang d’avoir « agressivement ciblé des personnes travaillant dans les secteurs des cryptomonnaies et du Web3, en recourant à des techniques trompeuses d’ingénierie sociale ».' },
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/cyber/la-coree-du-nord-aurait-vole-le-montant-record-de-7-milliards-de-dollars-en-cryptomonnaies-en-2026-selon-seoul"
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Congo-Brazzaville : deux opposants condamnés à vingt ans de prison libérés",
+      "sujet": "Des opposants politiques africains sortent de prison",
+      "text": "Le général **Jean-Marie Michel Mokoko**, ancien chef d'état-major, et **André Okombi Salissa**, ancien ministre, ont été libérés de prison mardi au Congo-Brazzaville, a confirmé l'un de leurs avocats, Me Yvon Éric Ibouanga. Ils avaient été condamnés en 2018 et 2019 à vingt ans de prison. Ils comptent parmi les principaux opposants au président Denis Sassou Nguesso.",
+      "why": "La libération d'opposants emprisonnés est un signal politique : elle peut annoncer une détente, ou répondre à une pression. Un journaliste précise toujours la source (ici un avocat des intéressés, relayé par l'AFP et RFI).",
+      "sources": [
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/afrique/20261230-congo-brazzaville-deux-figures-opposition-jean-marie-michel-mokoko-okombi-andre-okombi-salissa-liberees-sassou-guesso-prison", titre: 'Congo-Brazzaville : deux figures de l\'opposition, Mokoko et Okombi Salissa, libérées', extrait: 'L\'ex-chef d\'État-major Jean-Marie Michel Mokoko et l\'ancien ministre André Okombi Salissa, condamnés en 2018 et 2019 à vingt ans de prison, ont été libérés mardi au Congo-Brazzaville, rapporte l\'Agence France-Presse (AFP). Selon un de leurs...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/afrique/20261229-congo-brazzaville-les-opposants-jean-marie-michel-mokoko-et-andr%C3%A9-okombi-salissa-lib%C3%A9r%C3%A9s-de-prison", titre: 'Congo: les opposants Jean-Marie Michel Mokoko et André Okombi Salissa libérés de prison', extrait: 'Au Congo, le général Jean-Marie Michel Mokoko et André Okombi Salissa, deux des principaux opposants du pays, sont libres, a confirmé à RFI ce 29 décembre l\'un de leurs avocats, maître Yvon Éric Ibouanga. Détenus respectivement depuis juin ...' }
+      ]
+    },
+    {
+      "tag": "Climat",
+      "title": "Le règlement européen contre la « déforestation importée » entre en vigueur",
+      "sujet": "Un texte phare du pacte vert européen applicable à partir du 30 décembre",
+      "text": "Le règlement européen contre la « déforestation importée » entre en vigueur le 30 décembre, après deux ans de reports et d'allègements arrachés sous la pression de la droite européenne et de plusieurs pays producteurs. Ce texte, mesure phare du pacte vert, interdit l'importation de produits comme le cacao, le café ou l'huile de palme issus de terres déforestées. Libération cite des défenseurs qui y voient « une formidable avancée pour les forêts et les populations autochtones ».",
+      "why": "Un règlement européen s'applique directement dans tous les États membres, sans transposition, contrairement à une directive. Ici, l'UE utilise son poids commercial pour imposer une norme environnementale à ses fournisseurs.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/30/l-europe-ferme-une-partie-de-ses-marches-aux-produits-issus-de-terres-deforestees-une-mesure-phare-du-pacte-vert_6826484_3244.html"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/environnement/biodiversite/apres-des-annees-de-labeur-le-reglement-europeen-anti-deforestation-entre-en-vigueur-une-formidable-avancee-pour-les-forets-et-les-populations-autochtones-20261230_XVMVBJLS5FB5LOAHWVYRKCFTZM/"
+        }
+      ]
+    },
+    {
+      "tag": "Culture",
+      "title": "« You Can See Everything » : le documentaire sur Elizabeth Holmes sort en salles",
+      "sujet": "Un film documentaire sur la fondatrice d'une start-up tombée pour fraude",
+      "text": "Le documentaire « You Can See Everything », de Nathan Fielder et Lance Oppenheim, filme le quotidien d'**Elizabeth Holmes**, fondatrice de la start-up Theranos, trente-quatre jours avant son incarcération. Elle a été condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs : Theranos promettait de révolutionner l'analyse de sang. Le Monde y voit de « l'info-spectacle en pleine action », tandis que 20 Minutes se demande si l'on peut encore apprendre quelque chose sur elle après une série et un documentaire.",
+      "why": "Le film pose une question de déontologie : quelle distance garder quand le sujet filmé collabore et cherche à maîtriser son image ? Les critiques de cinéma de plusieurs rédactions donnent des points de vue différents sur une même œuvre.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/culture/article/2026/12/29/you-can-see-everything-une-immersion-dans-l-univers-d-elizabeth-holmes-l-info-spectacle-en-pleine-action_6826286_3246.html", titre: '« You Can See Everything », une immersion dans l’univers d’Elizabeth Holmes : l’info-spectacle en pleine action', extrait: 'Trente-quatre jours avant son incarcération, la fondatrice de la start-up Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite les réalisateurs Nathan Fielder et Lance Oppenheim à filmer son quotidi...' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/arts-stars/cinema/oscars/4271119-20261229-serie-documentaire-maintenant-film-encore-choses-apprendre-elizabeth-holmes?at_medium=display&at_campaign=149", titre: 'Une série, un documentaire et maintenant un film... A-t-on encore des choses à apprendre sur Elizabeth Holmes ?', extrait: '« You Can See Everything », véritable phénomène aux États-Unis, en révèle davantage sur l’ex star de biotechnologies, emprisonnée depuis 2023' },
+        {
+          "name": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/cinema-you-can-see-everything-le-documentaire-sur-elizabeth-holmes-qui-vous-rendra-parano_293887", titre: '“You Can See Everything”, le documentaire sur Elizabeth Holmes qui vous rendra parano', extrait: 'Tourné en grande partie chez Elizabeth Holmes et Billy Evans, “You Can See Everything” montre l’intimité de l’ex-patronne de Theranos peu avant son départ pour la prison. Le documentaire de Nathan Fielder et Lance Oppenheim sort en France l...' }
+      ]
+    }
+  ],
+  "memo": [
+    "Le Conseil de sécurité de l'ONU compte **5 membres permanents** dotés d'un **droit de veto** : États-Unis, Russie, Chine, France, Royaume-Uni.",
+    "La nouvelle majorité démocrate s'installe le **3 janvier** à la Chambre des représentants et au Sénat.",
+    "Les trois trêves de 48 heures (Noël, Nouvel An, Noël orthodoxe) sont négociées sous l'égide des **États-Unis**.",
+    "Corée du Nord : **7 milliards de dollars** de cryptomonnaies volés en 2026, un record selon Séoul.",
+    "Le règlement européen contre la **déforestation importée** entre en vigueur le 30 décembre."
+  ],
+  "lessons": [
+    {
+      "title": "Le quiz de la une",
+      "icon": "☕",
+      "desc": "Cuba, Ukraine, Cannes",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Dans quelle ville Joseph Menconi, figure du grand banditisme corse, a-t-il été abattu ?",
+          "c": [
+            "Cannes",
+            "Ajaccio",
+            "Marseille",
+            "Nice"
+          ],
+          "a": 0,
+          "x": "Il a été tué mardi au volant de sa voiture sur un rond-point à 200 mètres de la Croisette, selon Le Temps.",
+          "qv": [
+            "Où la figure du banditisme corse Joseph Menconi a-t-elle été assassinée mardi ?",
+            "Près de quelle célèbre avenue Joseph Menconi a-t-il été tué ?",
+            "Dans quelle commune du ressort du parquet de Grasse le règlement de comptes a-t-il eu lieu ?",
+            "Quelle ville de la Côte d'Azur est le théâtre de l'assassinat de Joseph Menconi ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Joseph Menconi a été abattu alors qu'il était au volant de sa voiture.",
+          "a": true,
+          "x": "Il a été tué sur le coup, au volant de son véhicule, selon Le Figaro.",
+          "vv": [
+            {
+              "q": "Joseph Menconi a été tué alors qu'il se trouvait à pied dans une rue de Cannes.",
+              "a": false,
+              "x": "Il était au volant de sa voiture."
+            },
+            {
+              "q": "Le passager de Joseph Menconi, Johann Carta, a été blessé.",
+              "a": true,
+              "x": "Il a été transporté à l'hôpital sous escorte, selon Le Figaro."
+            },
+            {
+              "q": "Le passager de Joseph Menconi a été tué avec lui.",
+              "a": false,
+              "x": "Le passager, Johann Carta, a été blessé et transporté à l'hôpital."
+            },
+            {
+              "q": "Le procureur de Grasse décrit un règlement de comptes.",
+              "a": true,
+              "x": "C'est la lecture du procureur Éric Camous, d'après France 24."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel surnom la presse donne-t-elle à Joseph Menconi, mis en cause dans une dizaine d'affaires criminelles ?",
+          "c": [
+            "Le « roi de l'évasion »",
+            "Le « parrain de Bastia »",
+            "Le « maître des braquages »",
+            "Le « fantôme de la Brise de mer »"
+          ],
+          "a": 0,
+          "x": "Le Temps le décrit comme réputé « roi de l'évasion » et proche de la bande de la Brise de mer.",
+          "qv": [
+            "Quel surnom désigne Joseph Menconi dans les articles du Monde et du Temps ?",
+            "Comment appelle-t-on Joseph Menconi, tué à Cannes, à cause de ses évasions ?",
+            "Joseph Menconi est réputé être le « roi » de quoi ?",
+            "Quelle réputation les journalistes attachent-ils à Joseph Menconi ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi plus de 200 mineurs sont-ils restés bloqués sous terre en Ukraine ?",
+          "c": [
+            "Des frappes russes sur le réseau électrique ont provoqué des coupures de courant",
+            "Un séisme a touché la région de Kharkiv",
+            "Une grève a immobilisé les mines",
+            "Les mineurs ont refusé de remonter pendant la trêve"
+          ],
+          "a": 0,
+          "x": "Les frappes contre les infrastructures énergétiques ont causé d'importantes coupures d'électricité, notamment à Kryvy Rig et à Kharkiv, selon l'AFP via Le Figaro.",
+          "qv": [
+            "Qu'est-ce qui a immobilisé plus de 200 mineurs sous terre en Ukraine ?",
+            "Quelle est la cause du blocage de mineurs ukrainiens dans la nuit de mardi à mercredi ?",
+            "Pourquoi les mineurs ukrainiens n'ont-ils pas pu remonter à la surface ?",
+            "À quoi sont dues les coupures d'électricité qui ont piégé des mineurs ukrainiens ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Combien de trêves de 48 heures les États-Unis ont-ils négociées entre la Russie et l'Ukraine pour les fêtes ?",
+          "c": [
+            "Trois",
+            "Une",
+            "Deux",
+            "Cinq"
+          ],
+          "a": 0,
+          "x": "Elles sont prévues pour Noël, le Nouvel An et Noël orthodoxe, début janvier, selon Euronews.",
+          "qv": [
+            "Quel est le nombre de pauses dans les combats négociées sous l'égide des États-Unis pour les fêtes ?",
+            "Noël, Nouvel An et Noël orthodoxe : combien de trêves cela représente-t-il ?",
+            "Combien de trêves la médiation américaine a-t-elle obtenues de Moscou et de Kiev ?",
+            "La trêve du Nouvel An est la deuxième d'une série de combien de trêves ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Selon Donald Trump, Cuba a confirmé des discussions avec les États-Unis, et La Havane les reconnaît.",
+          "a": false,
+          "x": "Cuba dément toute discussion et rejette les accusations américaines d'armes offensives, selon Al Jazeera.",
+          "vv": [
+            {
+              "q": "Cuba nie avoir engagé des discussions avec les États-Unis.",
+              "a": true,
+              "x": "La Havane dément, selon Al Jazeera."
+            },
+            {
+              "q": "La Havane a confirmé les propos de Donald Trump sur des discussions « extrêmement bonnes ».",
+              "a": false,
+              "x": "Cuba dément toute discussion."
+            },
+            {
+              "q": "Donald Trump a annoncé que Marco Rubio menait des discussions avec Cuba.",
+              "a": true,
+              "x": "Il l'a dit lors d'un dîner en Floride."
+            },
+            {
+              "q": "Cuba reconnaît avoir développé des armes offensives.",
+              "a": false,
+              "x": "Cuba rejette cette accusation comme fausse."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel responsable américain mènerait les discussions avec Cuba, selon Donald Trump ?",
+          "c": [
+            "Marco Rubio, secrétaire d'État",
+            "Mike Waltz, représentant à l'ONU",
+            "J.D. Vance, vice-président",
+            "Hakeem Jeffries, chef démocrate"
+          ],
+          "a": 0,
+          "x": "Marco Rubio est le chef de la diplomatie américaine ; Mike Waltz a défendu les frappes à l'ONU.",
+          "qv": [
+            "Qui, côté américain, parlerait « toutes les heures » aux responsables cubains selon Trump ?",
+            "Quel membre du gouvernement américain mène les discussions avec La Havane d'après Donald Trump ?",
+            "Le chef de la diplomatie américaine, chargé des discussions avec Cuba, s'appelle comment ?",
+            "Selon le président américain, qui transmet les conditions de Washington à Cuba ?"
+          ]
+        },
+        {
+          "t": "order",
+          "q": "Classe les trois trêves négociées pour les fêtes, de la première à la dernière.",
+          "items": [
+            "Trêve de Noël",
+            "Trêve du Nouvel An",
+            "Trêve de Noël orthodoxe"
+          ],
+          "x": "Les trois pauses de 48 heures sont négociées sous l'égide des États-Unis ; celle du Nouvel An est la deuxième."
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi Volodymyr Zelensky alerte-t-il sur une « attaque massive » russe avant la trêve du Nouvel An ?",
+          "c": [
+            "Moscou aurait préparé environ 70 missiles pour frapper l'Ukraine",
+            "Les États-Unis ont annulé la trêve",
+            "La Russie a quitté la table des négociations",
+            "Kiev a refusé l'échange de prisonniers"
+          ],
+          "a": 0,
+          "x": "Selon franceinfo, le président ukrainien affirme que Moscou a préparé « environ 70 missiles » avant l'entrée en vigueur du nouveau cessez-le-feu.",
+          "qv": [
+            "Quelle menace précise Zelensky dénonce-t-il à la veille de la trêve ?",
+            "Qu'est-ce qui inquiète Kiev avant l'entrée en vigueur de la pause du Nouvel An ?",
+            "Sur quoi repose l'alerte du président ukrainien avant la trêve ?",
+            "Quel danger Volodymyr Zelensky annonce-t-il avant le Nouvel An ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nDes explosions ont retenti à Kiev peu après minuit mercredi, quelques heures avant l'entrée en vigueur d'une pause de 48 heures dans les combats, la deuxième des trois trêves de Noël et du Nouvel An négociées sous l'égide des États-Unis. Volodymyr Zelensky avait averti que Moscou avait préparé « environ 70 missiles ».\n\nÉcris un **titre** de 70 signes maximum.",
+          "max": 70,
+          "model": "Kiev frappée quelques heures avant la trêve du Nouvel An",
+          "crit": [
+            "Moins de 70 signes",
+            "Kiev et la trêve identifiées",
+            "Le moment des frappes (avant la trêve) précisé",
+            "Aucun fait inventé"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Le tour du monde",
+      "icon": "🌍",
+      "desc": "International et Europe",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "À la demande de quels pays le Conseil de sécurité de l'ONU s'est-il réuni en urgence mardi sur Cuba ?",
+          "c": [
+            "Cuba, la Russie et la Chine",
+            "Les États-Unis et le Canada",
+            "La France et le Royaume-Uni",
+            "Le Brésil et le Mexique"
+          ],
+          "a": 0,
+          "x": "Libération indique que la réunion a eu lieu à la demande de Cuba, de la Russie et de la Chine.",
+          "qv": [
+            "Qui a obtenu la réunion d'urgence du Conseil de sécurité après la frappe sur La Havane ?",
+            "Quels États ont réclamé la réunion extraordinaire de l'ONU du mardi 29 décembre ?",
+            "La réunion d'urgence sur Cuba a été convoquée à l'initiative de qui ?",
+            "Quels pays, dont deux membres permanents, ont saisi le Conseil de sécurité après les frappes ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "À l'ONU, la quasi-totalité des pays du Conseil de sécurité ont condamné les frappes américaines contre Cuba.",
+          "a": true,
+          "x": "Courrier international parle de condamnations « en termes parfois vifs » et de Washington isolé.",
+          "vv": [
+            {
+              "q": "Les États-Unis ont obtenu le soutien de la quasi-totalité du Conseil de sécurité.",
+              "a": false,
+              "x": "C'est l'inverse : Washington est isolé."
+            },
+            {
+              "q": "Aucune mesure concrète n'est sortie de la réunion du Conseil de sécurité.",
+              "a": true,
+              "x": "Libération le souligne."
+            },
+            {
+              "q": "Le Conseil de sécurité a voté des sanctions contre les États-Unis.",
+              "a": false,
+              "x": "Aucune mesure concrète n'a été adoptée."
+            },
+            {
+              "q": "António Guterres a estimé que les frappes violaient le droit international.",
+              "a": true,
+              "x": "Euronews rapporte cette accusation du secrétaire général."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi le Conseil de sécurité peut-il condamner une frappe américaine sans pouvoir la sanctionner ?",
+          "c": [
+            "Les États-Unis, membre permanent, disposent d'un droit de veto",
+            "Cuba n'est pas membre de l'ONU",
+            "Le Conseil ne peut débattre que de conflits entre grandes puissances",
+            "Un vote de l'Assemblée générale est obligatoire"
+          ],
+          "a": 0,
+          "x": "Le Conseil compte 5 membres permanents (États-Unis, Russie, Chine, France, Royaume-Uni) dotés d'un droit de veto.",
+          "qv": [
+            "Quel mécanisme permet à Washington de bloquer toute sanction du Conseil de sécurité ?",
+            "Pourquoi aucune mesure concrète ne peut-elle être adoptée contre les États-Unis au Conseil de sécurité ?",
+            "Qu'est-ce qui explique les limites du Conseil de sécurité face à un membre permanent ?",
+            "Quel privilège de cinq pays protège les États-Unis d'une sanction de l'ONU ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "À quelle date la nouvelle majorité démocrate doit-elle s'installer au Congrès américain ?",
+          "a": [
+            "3 janvier",
+            "le 3 janvier"
+          ],
+          "x": "Le Monde indique que la nouvelle majorité s'installe le 3 janvier à la Chambre des représentants et au Sénat.",
+          "qv": [
+            "Quel jour les démocrates prennent-ils le contrôle des deux chambres du Congrès ?",
+            "Pour quelle date est prévue l'installation de la nouvelle majorité démocrate à la Chambre et au Sénat ?",
+            "Les démocrates comptent agir contre Trump dès quelle date ?",
+            "Quand la nouvelle majorité démocrate s'installe-t-elle à Washington ?"
+          ],
+          "hint": "jour et mois"
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi les démocrates préparent-ils une mesure sur les pouvoirs de guerre après les frappes sur Cuba ?",
+          "c": [
+            "Brider les ambitions de la Maison-Blanche en matière d'intervention militaire",
+            "Voter la reconnaissance du gouvernement cubain",
+            "Demander la démission du secrétaire d'État",
+            "Lever les sanctions contre La Havane"
+          ],
+          "a": 0,
+          "x": "Le Monde parle de « brider les ambitions de la Maison-Blanche » ; BBC et Guardian évoquent une mesure sur les pouvoirs de guerre.",
+          "qv": [
+            "Quel est l'objectif des démocrates dans leur bras de fer avec Donald Trump sur Cuba ?",
+            "Pourquoi les démocrates préparent-ils une mesure sur les pouvoirs de guerre ?",
+            "Quel levier les démocrates menacent-ils d'utiliser contre les opérations militaires de Trump ?",
+            "Que cherche à limiter la nouvelle majorité du Congrès ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel montant de cryptomonnaies Séoul accuse-t-elle la Corée du Nord d'avoir volé en 2026 ?",
+          "c": [
+            "7 milliards de dollars",
+            "700 millions de dollars",
+            "70 milliards de dollars",
+            "2 milliards de dollars"
+          ],
+          "a": 0,
+          "x": "Le Monde et Le Temps parlent d'un record, avec notamment le piratage de Binance.",
+          "qv": [
+            "Combien la Corée du Nord aurait-elle dérobé en cryptomonnaies cette année selon la Corée du Sud ?",
+            "Quel record Séoul attribue-t-elle à Pyongyang en matière de piratage ?",
+            "Le vol de cryptomonnaies attribué à la Corée du Nord s'élève à combien ?",
+            "Quelle somme record de cryptomonnaies Pyongyang aurait-elle piratée en 2026 ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi, selon les renseignements sud-coréens, Pyongyang pirate-t-elle des cryptomonnaies ?",
+          "c": [
+            "Pour contourner les sanctions internationales et obtenir des devises étrangères",
+            "Pour financer la campagne électorale de Donald Trump",
+            "Pour ruiner les marchés boursiers américains",
+            "Pour rembourser la dette du Congo"
+          ],
+          "a": 0,
+          "x": "Séoul estime que Pyongyang exploite systématiquement le piratage comme moyen essentiel de contourner les sanctions.",
+          "qv": [
+            "Quel intérêt Pyongyang trouve-t-elle au piratage selon Séoul ?",
+            "À quoi sert l'argent volé en cryptomonnaies selon les services sud-coréens ?",
+            "Quelle contrainte le piratage permet-il à la Corée du Nord de contourner ?",
+            "Pourquoi la Corée du Nord cible-t-elle les secteurs des cryptomonnaies et du Web3 ?"
+          ]
+        },
+        {
+          "t": "match",
+          "q": "Associe chaque personnalité congolaise à son profil",
+          "pairs": [
+            [
+              "Jean-Marie Michel Mokoko",
+              "Ancien chef d'état-major"
+            ],
+            [
+              "André Okombi Salissa",
+              "Ancien ministre"
+            ],
+            [
+              "Yvon Éric Ibouanga",
+              "Avocat des opposants"
+            ],
+            [
+              "Denis Sassou Nguesso",
+              "Président du Congo-Brazzaville"
+            ]
+          ],
+          "x": "Les deux opposants, condamnés à vingt ans de prison en 2018 et 2019, ont été libérés mardi."
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi le règlement européen contre la déforestation importée a-t-il été reporté et allégé pendant deux ans ?",
+          "c": [
+            "Sous la pression de la droite européenne et de pays producteurs",
+            "Parce que le Parlement européen l'avait rejeté",
+            "À cause d'un veto de la Cour de justice",
+            "Faute de produits concernés"
+          ],
+          "a": 0,
+          "x": "Le Monde précise que ces reports et allègements ont été arrachés sous la pression de la droite européenne et de plusieurs pays producteurs ; le texte vise le cacao, le café et l'huile de palme.",
+          "qv": [
+            "Qui a obtenu des reports et des allègements du texte anti-déforestation ?",
+            "Quelle pression explique les deux ans de reports du règlement européen ?",
+            "Qu'est-ce qui a affaibli le règlement européen contre la déforestation avant son entrée en vigueur ?",
+            "Quels acteurs ont fait pression pour alléger le texte phare du pacte vert ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "📝 Résumé en 2 phrases",
+          "src": "Dépêche :\n\nLe règlement européen contre la « déforestation importée » entre en vigueur le 30 décembre, après deux ans de reports et d'allègements arrachés sous la pression de la droite européenne et de plusieurs pays producteurs. Ce texte, mesure phare du pacte vert, interdit l'importation de cacao, de café ou d'huile de palme issus de terres déforestées.\n\n**Résume** cette dépêche en 2 phrases, 250 signes maximum.",
+          "max": 250,
+          "model": "Le règlement européen contre la déforestation importée entre en vigueur. Il interdit d'importer du cacao, du café ou de l'huile de palme issus de terres déforestées, après deux ans de reports.",
+          "crit": [
+            "Deux phrases, 250 signes maximum",
+            "Le règlement et la date d'entrée en vigueur identifiés",
+            "Les produits visés cités",
+            "Aucun fait inventé"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Médias & atelier",
+      "icon": "🎙️",
+      "desc": "Numérique, culture + écriture",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Combien de modèles d'IA Gemini 4 le pirate a-t-il copiés en partie chez Google ?",
+          "c": [
+            "Deux",
+            "Un seul",
+            "Trois",
+            "Aucun, il a seulement lu des e-mails"
+          ],
+          "a": 0,
+          "x": "Il s'agit de Gemini 4 Hydrogen et Gemini 4 Carbon, dont le plus puissant du groupe, selon 20 Minutes et Le Temps.",
+          "qv": [
+            "Combien de modèles de la gamme Gemini 4 sont concernés par le vol de code ?",
+            "Quels sont les deux modèles dont Google a perdu une partie du code ?",
+            "Le vol chez Google concerne combien de modèles d'IA ?",
+            "Hydrogen et Carbon : combien de modèles d'IA cela représente-t-il ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Comment le pirate est-il entré dans l'espace en ligne de test de Google ?",
+          "c": [
+            "En exploitant une vulnérabilité liée à un identifiant d'employé",
+            "En corrompant un dirigeant du groupe",
+            "En piratant le FBI",
+            "En attaquant les serveurs de Gemini grand public"
+          ],
+          "a": 0,
+          "x": "Google parle d'« une vulnérabilité impliquant un identifiant d'employé », dans un espace isolé réservé aux tests.",
+          "qv": [
+            "Quelle faille a servi de porte d'entrée à l'intrus chez Google ?",
+            "Par quel moyen le pirate a-t-il pénétré dans l'espace isolé de Google ?",
+            "Quel point faible de la sécurité Google l'attaquant a-t-il exploité ?",
+            "Qu'est-ce qui a permis au pirate d'accéder à l'espace de test des modèles Gemini ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Google dit n'avoir relevé aucun signe d'altération de ses modèles d'IA après le vol de code.",
+          "a": true,
+          "x": "Le Temps rapporte que Google n'a relevé « aucun signe » d'altération des modèles ; l'ampleur du vol reste inconnue.",
+          "vv": [
+            {
+              "q": "Google a confirmé que ses modèles Gemini 4 avaient été altérés par le pirate.",
+              "a": false,
+              "x": "Google n'a relevé aucun signe d'altération."
+            },
+            {
+              "q": "Google travaille avec le FBI pour identifier l'auteur du vol.",
+              "a": true,
+              "x": "Le Monde l'indique."
+            },
+            {
+              "q": "L'ampleur exacte du vol de code est déjà établie par Google.",
+              "a": false,
+              "x": "Radio-Canada écrit que l'ampleur du vol reste inconnue."
+            },
+            {
+              "q": "La cyberattaque contre Google a eu lieu à Noël.",
+              "a": true,
+              "x": "Le Temps parle d'un intrus à Noël."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi Elizabeth Holmes, fondatrice de Theranos, a-t-elle été condamnée à plus de onze ans de prison ?",
+          "c": [
+            "Pour avoir escroqué ses investisseurs",
+            "Pour avoir piraté un laboratoire",
+            "Pour espionnage industriel",
+            "Pour avoir copié le code d'une IA"
+          ],
+          "a": 0,
+          "x": "Theranos promettait de révolutionner l'analyse de sang ; Le Monde parle d'une des plus grandes escroqueries de la Silicon Valley.",
+          "qv": [
+            "Quel reproche vaut à la fondatrice de Theranos sa lourde peine de prison ?",
+            "De quoi Elizabeth Holmes a-t-elle été reconnue coupable à propos de sa start-up ?",
+            "Qu'est-ce qui a conduit à l'incarcération de la fondatrice de Theranos ?",
+            "Quelle fraude est à l'origine de la peine de plus de onze ans visant Elizabeth Holmes ?"
+          ]
+        },
+        {
+          "t": "match",
+          "q": "Associe chaque nom à son rôle dans l'actualité",
+          "pairs": [
+            [
+              "Gemini 4 Hydrogen et Carbon",
+              "Deux modèles d'IA dont le code a été copié"
+            ],
+            [
+              "FBI",
+              "Aide Google à identifier l'auteur du vol"
+            ],
+            [
+              "Theranos",
+              "Start-up fondée par Elizabeth Holmes"
+            ],
+            [
+              "Nathan Fielder et Lance Oppenheim",
+              "Réalisateurs de « You Can See Everything »"
+            ]
+          ],
+          "x": "Deux affaires de numérique : un vol de secrets d'IA, et un documentaire sur une fraude de la Silicon Valley."
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nGoogle a révélé mardi qu'un pirate avait copié, à Noël, du code de deux de ses modèles d'IA Gemini 4, dont le plus puissant du groupe. L'intrus a exploité une vulnérabilité liée à un identifiant d'employé. Google travaille avec le FBI.\n\nÉcris un **titre** de 70 signes maximum.",
+          "max": 70,
+          "model": "Google victime d'un vol de code de deux modèles d'IA Gemini 4",
+          "crit": [
+            "Moins de 70 signes",
+            "Google et le vol de code identifiés",
+            "L'IA Gemini mentionnée",
+            "Aucun fait inventé"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🎯 Attaque",
+          "src": "Dépêche :\n\nLe documentaire « You Can See Everything », de Nathan Fielder et Lance Oppenheim, filme le quotidien d'Elizabeth Holmes, fondatrice de Theranos, trente-quatre jours avant son incarcération. Elle a été condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs.\n\nRédige l'**attaque** d'un article de 200 signes maximum.",
+          "max": 200,
+          "model": "Trente-quatre jours avant la prison, Elizabeth Holmes, fondatrice de Theranos, a ouvert sa porte aux caméras de Nathan Fielder et Lance Oppenheim.",
+          "crit": [
+            "200 signes maximum",
+            "Une accroche qui donne envie de lire",
+            "Elizabeth Holmes et le documentaire identifiés",
+            "Aucun fait inventé"
+          ]
+        }
+      ]
+    }
+  ],
+  "shorts": []
+};
