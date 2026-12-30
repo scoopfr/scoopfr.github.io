@@ -1,85 +1,229 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-29T21:03:23.602Z' }, /*DATA*/{
- "date": "2026-12-29",
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-30T12:33:10.073Z' }, /*DATA*/{
+ "date": "2026-12-30",
  "videos": [
   {
-   "id": "3q1J0LSExHw",
-   "source": "France Inter",
-   "title": "Frappes des États-Unis à Cuba : pourquoi maintenant ?",
-   "published": "2026-12-29T20:00:03+00:00",
+   "id": "zz0k7O5-BzA",
+   "source": "France 24",
+   "title": "Trump, au côté d'alliés d'Amérique latine, promet de \"libérer\" Cuba",
+   "published": "2026-12-30T12:01:39+00:00",
    "story": 0,
    "curated": false
   },
   {
-   "id": "UxtsLGHFR4g",
-   "source": "euronews",
-   "title": "Cuba : Guterres accuse Washington de violer le droit international",
-   "published": "2026-12-29T19:42:24+00:00",
+   "id": "sKRkPu6kX6o",
+   "source": "franceinfo",
+   "title": "Réunion à l'ONU : le face à face tendu entre les États-Unis et Cuba",
+   "published": "2026-12-29T19:04:50+00:00",
    "story": 1,
    "curated": false
   },
   {
-   "id": "oK1xMChBzh4",
-   "source": "HugoDécrypte",
-   "title": "Plusieurs centaines de personnes réunies à Paris ce lundi soir en soutien à Cuba",
-   "published": "2026-12-28T20:16:12+00:00",
+   "id": "U-lIbp-idj0",
+   "source": "TV5MONDE Info",
+   "title": "Frappes à Cuba : Donald Trump réunit ses alliés d'Amérique",
+   "published": "2026-12-30T10:46:52+00:00",
    "story": 2,
    "curated": false
   },
   {
-   "id": "e701TYwSh5Y",
-   "source": "France 24",
-   "title": "Cameroun : les organisateurs du concert de Tiakola interpellés",
-   "published": "2026-12-29T12:24:30+00:00",
-   "story": 5,
-   "curated": false
-  },
-  {
-   "id": "SDXWRfXo4ks",
-   "source": "HugoDécrypte",
-   "title": "Le corps d’une adolescente a été repêché dans un canal en Meurthe-et-Moselle ce lundi",
-   "published": "2026-12-28T14:54:05+00:00",
-   "story": 7,
-   "curated": false
-  },
-  {
-   "id": "OY0fC1e4P3Q",
-   "source": "Brut",
-   "title": "Ce narcotrafiquant est introuvable après que la justice l’a remis en liberté par erreur.",
-   "published": "2026-12-29T15:16:38+00:00",
-   "story": 8,
-   "curated": false
-  },
-  {
-   "id": "NIRTZedQC9w",
-   "source": "Le Parisien",
-   "title": "Le Pape Léon XIV a-t-il adopté un chien ?",
-   "published": "2026-12-29T18:30:10+00:00",
-   "story": 10,
-   "curated": false
-  },
-  {
-   "id": "Obb82bBU6Eo",
-   "source": "Le Parisien",
-   "title": "L'autopsie de Joy Valentin confirme une mort accidentelle",
-   "published": "2026-12-29T14:18:01+00:00",
-   "story": 11,
-   "curated": false
-  },
-  {
-   "id": "MGgXmngmyB8",
-   "source": "franceinfo",
-   "title": "Missile russe abattu en Finlande : V. Poutine reconnaît les faits",
-   "published": "2026-12-29T20:30:33+00:00",
-   "story": 14,
-   "curated": false
-  },
-  {
-   "id": "ylo9G_ceKcc",
+   "id": "fw3hDg1nkgk",
    "source": "euronews",
-   "title": "Deux astronautes ont effectué une sortie dans l’espace pour terminer la réparation d’une panne...",
-   "published": "2026-12-28T05:45:29+00:00",
-   "story": 15,
+   "title": "Zelensky met en garde contre une frappe massive russe avant la trêve du Nouvel An",
+   "published": "2026-12-30T09:38:28+00:00",
+   "story": 3,
+   "curated": false
+  },
+  {
+   "id": "1J1HidXNQA0",
+   "source": "franceinfo",
+   "title": "Joseph Menconi, figure du grand banditisme corse, a été abattu",
+   "published": "2026-12-30T06:52:25+00:00",
+   "story": 4,
+   "curated": false
+  },
+  {
+   "id": "74wIopqDy0U",
+   "source": "franceinfo",
+   "title": "États-Unis : une voiture a traversé la devanture d'un magasin",
+   "published": "2026-12-30T12:06:56+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "aNg7QOqnV6A",
+   "source": "TV5MONDE Info",
+   "title": "Guerre : des Zimbabwéens capturés en Ukraine",
+   "published": "2026-12-30T11:56:50+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "H8WQ6fwADLA",
+   "source": "franceinfo",
+   "title": "Enfermées 6 jours chez elles à cause d'une serrure défectueuse",
+   "published": "2026-12-30T11:55:52+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "7aWSDfxYWPE",
+   "source": "TF1 INFO",
+   "title": "Haute-Corse : bloqués en pleine montagne, une intervention périlleuse pour les secourir !",
+   "published": "2026-12-30T11:39:18+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "__WlJN08Q-o",
+   "source": "franceinfo",
+   "title": "Les derniers vœux d'Emmanuel Macron aux Français",
+   "published": "2026-12-30T11:31:01+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "fiNJZ93yE8g",
+   "source": "Brut",
+   "title": "Ce lot de saumon est considéré comme dangereux, le gouvernement appelle à le “rapporter en magasin”.",
+   "published": "2026-12-30T11:16:40+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "IzKJRWm0cyM",
+   "source": "Libération",
+   "title": "Les armes de Cuba sont-elles \"redoutables\" ?",
+   "published": "2026-12-30T11:11:37+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "5xF0yy-wi7o",
+   "source": "franceinfo",
+   "title": "Florian Louis, invité du 8.30 franceinfo",
+   "published": "2026-12-30T11:05:12+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "izJStttpZ88",
+   "source": "France Inter",
+   "title": "La grâce présidentielle, dernière option pour libérer Christophe Gleizes de la prison en Algérie ?",
+   "published": "2026-12-30T10:23:32+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "6Wn4YWXowaQ",
+   "source": "Le Parisien",
+   "title": "Il saute en parachute depuis la tour de Pise et s'enfuit",
+   "published": "2026-12-30T09:28:20+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "q8hIBuUS_Us",
+   "source": "TV5MONDE Info",
+   "title": "Libye : Khalifa Haftar passe la main à son fils",
+   "published": "2026-12-30T09:00:22+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "iH7Se3MTgyE",
+   "source": "franceinfo",
+   "title": "Le site de l'Assemblée nationale piraté",
+   "published": "2026-12-30T07:46:19+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "EhTRJoMKd7A",
+   "source": "Brut",
+   "title": "10 mèmes qui ont marqué 2026",
+   "published": "2026-12-30T07:01:48+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "3HbNRlPx2vk",
+   "source": "RFI",
+   "title": "Irak : Il y a 20 ans, l'exécution de Saddam Hussein",
+   "published": "2026-12-30T07:00:34+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "SAGXV6tUdWY",
+   "source": "TF1 INFO",
+   "title": "Face aux excès de vitesse, cette commune mise sur l'humour noir",
+   "published": "2026-12-30T06:00:31+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "7plPRRWqyOk",
+   "source": "TV5MONDE Info",
+   "title": "Cuba : 60 ans de blocus américain",
+   "published": "2026-12-30T06:00:18+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "OW7i76S9sL4",
+   "source": "France Culture",
+   "title": "Adoption en France : les limites d'un système",
+   "published": "2026-12-30T06:00:18+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "NYde6xUNhys",
+   "source": "franceinfo",
+   "title": "Des momies toxiques vendues sur Internet",
+   "published": "2026-12-30T05:01:38+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "mWTfTiMHLXg",
+   "source": "franceinfo",
+   "title": "La Russie intensifie les frappes sur l'Ukraine à l'approche de la trêve",
+   "published": "2026-12-29T22:30:39+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "kxLJ4H2hD7k",
+   "source": "Brut",
+   "title": "Les 20 comptes qui ont gagné le plus d'abonnés sur Instagram en 2026",
+   "published": "2026-12-29T22:01:26+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "yj3qyBsqZyc",
+   "source": "franceinfo",
+   "title": "Les images spectaculaire de l'éruption du volcan Kilauea à Hawaï",
+   "published": "2026-12-29T22:00:33+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "KjMoSM9HF2c",
+   "source": "franceinfo",
+   "title": "Un narc0trafiquant introuvable après avoir été mis sous bracelet",
+   "published": "2026-12-29T21:30:51+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Chh-0IIURL8",
+   "source": "TF1 INFO",
+   "title": "Un TGV bloqué depuis 24 heures, la grande galère des passagers",
+   "published": "2026-12-29T21:06:00+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -103,6 +247,14 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-29T21:03:23.602Z' }, /*DAT
    "source": "euronews",
    "title": "Plus de 5 700 migrants morts en tentant de rejoindre l'Espagne en 2026, selon une ONG",
    "published": "2026-12-29T20:53:37+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "MGgXmngmyB8",
+   "source": "franceinfo",
+   "title": "Missile russe abattu en Finlande : V. Poutine reconnaît les faits",
+   "published": "2026-12-29T20:30:33+00:00",
    "story": null,
    "curated": false
   },
@@ -147,6 +299,14 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-29T21:03:23.602Z' }, /*DAT
    "curated": false
   },
   {
+   "id": "NIRTZedQC9w",
+   "source": "Le Parisien",
+   "title": "Le Pape Léon XIV a-t-il adopté un chien ?",
+   "published": "2026-12-29T18:30:10+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
    "id": "_wsysdflEW0",
    "source": "France 24",
    "title": "Côte d'Ivoire : plus de 700 soldats déployés en Haïti pour la lutte anti-gang",
@@ -159,166 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-29T21:03:23.602Z' }, /*DAT
    "source": "France Inter",
    "title": "Qu'a dit Sébastien Laudenbach pour convaincre Camélia Jordana de jouer Carmen ?",
    "published": "2026-12-29T18:15:09+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "HnB-kY_J8Wk",
-   "source": "franceinfo",
-   "title": "Un geste de la main lui sauve la vie",
-   "published": "2026-12-29T18:01:01+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "9okxo9CNQzs",
-   "source": "Brut",
-   "title": "La France prend la parole à l'ONU.",
-   "published": "2026-12-29T17:36:56+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "q661WlumAlQ",
-   "source": "France Inter",
-   "title": "[Rediffusion] Anna Ostasenko Bogdanoff évoque son premier roman \"Rappelle-moi, ma belle\".",
-   "published": "2026-12-29T17:30:08+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "iyelCqBWEz0",
-   "source": "France Inter",
-   "title": "Peut-on aimer un morceau composé par une intelligence artificielle ?",
-   "published": "2026-12-29T17:00:15+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "S0uavFti-Zs",
-   "source": "Brut",
-   "title": "Le secrétaire général des Nations unies, António Guterres.",
-   "published": "2026-12-29T16:55:53+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "4fqKv8lUHrg",
-   "source": "Le Parisien",
-   "title": "Un narcotrafiquant assigné à résidence a disparu depuis 5 jours",
-   "published": "2026-12-29T16:31:24+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "zKqJACggfOw",
-   "source": "France 24",
-   "title": "Afrique du Sud : le documentaire \"WireCar Grand Prix\" primé aux Emmy Awards",
-   "published": "2026-12-29T16:09:48+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Do101pbwrz8",
-   "source": "Le Parisien",
-   "title": "Serial killer à New York : la rumeur qui enfle sur les réseaux",
-   "published": "2026-12-29T16:05:51+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "YqHEt3IlFNQ",
-   "source": "franceinfo",
-   "title": "La doyenne connue des Français, est morte",
-   "published": "2026-12-29T16:00:51+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "JfwB6jsFkg0",
-   "source": "TF1 INFO",
-   "title": "Haute-Garonne : Attendue depuis 40 ans, cette nouvelle route ferme au bout de 10 jours",
-   "published": "2026-12-29T16:00:35+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "n0ZW-RnXMzc",
-   "source": "RFI",
-   "title": "Tchad : pourquoi l’attaque de Boko Haram a-t-elle été si meurtrière ? • RFI #tchad #niger",
-   "published": "2026-12-29T16:00:13+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "zeXXluYEgr0",
-   "source": "franceinfo",
-   "title": "Urgences, la colère des patients",
-   "published": "2026-12-29T15:57:23+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "XxYDtAfJYQw",
-   "source": "TV5MONDE Info",
-   "title": "Russie : \"la révolte du café\" face à la censure",
-   "published": "2026-12-29T15:33:09+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "vP6t0gtjHsg",
-   "source": "TF1 INFO",
-   "title": "Remis en liberté après une erreur, le trafiquant disparaît",
-   "published": "2026-12-29T15:13:25+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "6i6bySsMao0",
-   "source": "Libération",
-   "title": "Espèces protégées et ventes sous le manteau : dans les coulisses de Terraristika",
-   "published": "2026-12-29T15:10:16+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "e2tOoEEorBs",
-   "source": "franceinfo",
-   "title": "La solitude est mauvaise pour la santé",
-   "published": "2026-12-29T15:01:01+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "onvWYOdIVg8",
-   "source": "Brut",
-   "title": "Voici une liste d’épisodes clés à regarder pour commencer l'anime one Piece",
-   "published": "2026-12-29T14:56:16+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "2cbwC74gpns",
-   "source": "franceinfo",
-   "title": "Cuba : les réactions politiques aux frappes",
-   "published": "2026-12-29T14:53:21+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "O90W5OUobRs",
-   "source": "France 24",
-   "title": "L'Algérie se repositionne dans le Sahel",
-   "published": "2026-12-29T14:15:43+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "2_4wJYtYQQE",
-   "source": "Brut",
-   "title": "Des similitudes dans les discours de Donald Trump ?",
-   "published": "2026-12-29T14:01:45+00:00",
    "story": null,
    "curated": false
   }
