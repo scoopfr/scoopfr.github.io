@@ -1,6 +1,6 @@
 /* Scoop — index des éditions (le plus récent en premier). Mis à jour automatiquement. */
 window.SCOOP_DAYS_INDEX = [
-  {"date": "2026-12-30", "title": "Cuba : pourparlers contestés, ONU, démocrates ; Kiev frappée avant la trêve", "lessons": 3},
+  {"date": "2026-12-30", "title": "Cuba : pourparlers contestés, ONU, démocrates ; Kiev frappée avant la trêve", "lessons": 4},
   {"date": "2026-12-29", "title": "Cuba : l'ONU se réunit, démocrates et manifestants contre Trump ; Gaza 75 000 morts", "lessons": 8},
   {"date": "2026-12-28", "title": "Cuba sous pression, Saicic élu en Serbie, Megaspeed inculpée, Hezbollah", "lessons": 7},
   {"date": "2026-12-27", "title": "Hezbollah : son chef militaire tué, fin de la trêve de Noël, Riner en Guadeloupe", "lessons": 8},

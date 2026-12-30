@@ -47,19 +47,34 @@ window.SCOOP_DAYS['2026-12-30'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-en-direct-marco-rubio-mene-discussions-extremement-bonnes-avec-cuba-assure-donald-trump-frappes", titre: 'En direct : les États-Unis en pourparlers avec Cuba après les frappes, affirme Donald Trump', extrait: 'À l\'occasion d\'un dîner en Floride avec des dirigeants alliés d\'Amérique latine, Donald Trump a assuré que le chef de la diplomatie américaine Marco Rubio menait des "discussions extrêmement bonnes" avec Cuba. Il a expliqué que le secrétair...' },
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20261230-en-direct-marco-rubio-mene-discussions-extremement-bonnes-avec-cuba-assure-donald-trump-frappes",
+          "titre": "En direct : les États-Unis en pourparlers avec Cuba après les frappes, affirme Donald Trump",
+          "extrait": "À l'occasion d'un dîner en Floride avec des dirigeants alliés d'Amérique latine, Donald Trump a assuré que le chef de la diplomatie américaine Marco Rubio menait des \"discussions extrêmement bonnes\" avec Cuba. Il a expliqué que le secrétair..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-direct-frappes-%C3%A9tats-uniennes-%C3%A0-cuba-washington-affirme-%C3%AAtre-en-pourparlers-avec-la-havane", titre: 'DIRECT - Frappes états-uniennes à Cuba: Washington affirme être en pourparlers avec La Havane', extrait: 'Le président états-unien Donald Trump a affirmé mardi 29 décembre que les États-Unis menaient des « discussions extrêmement bonnes » avec Cuba après avoir bombardé le port de La Havane. Cela alors que la majeure partie de la communauté inte...' },
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-direct-frappes-%C3%A9tats-uniennes-%C3%A0-cuba-washington-affirme-%C3%AAtre-en-pourparlers-avec-la-havane",
+          "titre": "DIRECT - Frappes états-uniennes à Cuba: Washington affirme être en pourparlers avec La Havane",
+          "extrait": "Le président états-unien Donald Trump a affirmé mardi 29 décembre que les États-Unis menaient des « discussions extrêmement bonnes » avec Cuba après avoir bombardé le port de La Havane. Cela alors que la majeure partie de la communauté inte..."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss", titre: 'US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders', extrait: 'Cuba denies holding talks with US and rejects Trump\'s claims that it was developing offensive weapons as false.' },
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
+          "titre": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
+          "extrait": "Cuba denies holding talks with US and rejects Trump's claims that it was developing offensive weapons as false."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/monde/etats-unis/4272491-20261229-direct-attaque-contre-cuba-reunion-conseil-securite-mardi-agression-injustifiee-inacceptable-havane?at_medium=display&at_campaign=149", titre: 'Attaque contre Cuba : La Havane dénonce un « acte criminel », Trump évoque des discussions « extrêmement bonnes »', extrait: 'Revivez avec nous les dernières informations concernant l’offensive américaine contre l’île de Cuba en ce mardi 29 décembre 2026' },
+          "url": "https://www.20minutes.fr/monde/etats-unis/4272491-20261229-direct-attaque-contre-cuba-reunion-conseil-securite-mardi-agression-injustifiee-inacceptable-havane?at_medium=display&at_campaign=149",
+          "titre": "Attaque contre Cuba : La Havane dénonce un « acte criminel », Trump évoque des discussions « extrêmement bonnes »",
+          "extrait": "Revivez avec nous les dernières informations concernant l’offensive américaine contre l’île de Cuba en ce mardi 29 décembre 2026"
+        },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/monde/cuba/donald-trump-affirme-que-les-etats-unis-sont-en-pourparlers-avec-cuba-apres-les-frappes-ded9434e-040e-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Donald Trump affirme que les États-Unis sont en pourparlers avec Cuba après les frappes', extrait: 'Le président souffle le chaud et le froid au sujet de Cuba. Au lendemain du bombardement du port de la Havane, Donald Trump a assuré que la diplomatie américaine menait des discussions avec les autorités cubaines.' }
+          "url": "https://www.ouest-france.fr/monde/cuba/donald-trump-affirme-que-les-etats-unis-sont-en-pourparlers-avec-cuba-apres-les-frappes-ded9434e-040e-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Donald Trump affirme que les États-Unis sont en pourparlers avec Cuba après les frappes",
+          "extrait": "Le président souffle le chaud et le froid au sujet de Cuba. Au lendemain du bombardement du port de la Havane, Donald Trump a assuré que la diplomatie américaine menait des discussions avec les autorités cubaines."
+        }
       ]
     },
     {
@@ -71,22 +86,40 @@ window.SCOOP_DAYS['2026-12-30'] = {
       "sources": [
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/geopolitique-les-etats-unis-isoles-a-l-onu-apres-leur-attaque-contre-cuba_298818", titre: 'Les États-Unis isolés à l’ONU après leur attaque contre Cuba', extrait: 'La quasi-totalité des pays siégeant au Conseil de sécurité de l’ONU ont condamné mardi, en termes parfois vifs, les frappes américaines contre Cuba. Entouré de dirigeants latino-américains alliés, Donald Trump a assuré dans la soirée que so...' },
+          "url": "https://www.courrierinternational.com/article/geopolitique-les-etats-unis-isoles-a-l-onu-apres-leur-attaque-contre-cuba_298818",
+          "titre": "Les États-Unis isolés à l’ONU après leur attaque contre Cuba",
+          "extrait": "La quasi-totalité des pays siégeant au Conseil de sécurité de l’ONU ont condamné mardi, en termes parfois vifs, les frappes américaines contre Cuba. Entouré de dirigeants latino-américains alliés, Donald Trump a assuré dans la soirée que so..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/amerique/en-direct-frappes-americaines-sur-cuba-le-conseil-de-securite-de-lonu-doit-se-reunir-ce-mardi-29-decembre-20261229_C2SYVSYJMZFVPAR2DD5EBFF7SM/", titre: 'Frappes américaines sur La Havane : Trump a «fait son devoir» selon les Etats-Unis, Cuba appelle l’ONU à «empêcher toute nouvelle agression»', extrait: 'Au lendemain du bombardement du port de La Havane par les Etats-Unis, une réunion du Conseil de sécurité des Nations Unies s’est tenue ce mardi, à la demande de Cuba, de la Russie et de la Chine. Mais aucune mesure concrète n’en est sortie.' },
+          "url": "https://www.liberation.fr/international/amerique/en-direct-frappes-americaines-sur-cuba-le-conseil-de-securite-de-lonu-doit-se-reunir-ce-mardi-29-decembre-20261229_C2SYVSYJMZFVPAR2DD5EBFF7SM/",
+          "titre": "Frappes américaines sur La Havane : Trump a «fait son devoir» selon les Etats-Unis, Cuba appelle l’ONU à «empêcher toute nouvelle agression»",
+          "extrait": "Au lendemain du bombardement du port de La Havane par les Etats-Unis, une réunion du Conseil de sécurité des Nations Unies s’est tenue ce mardi, à la demande de Cuba, de la Russie et de la Chine. Mais aucune mesure concrète n’en est sortie."
+        },
         {
           "name": "Mediapart",
-          "url": "https://www.mediapart.fr/journal/international/291226/attaque-des-etats-unis-cuba-demande-aux-nations-unies-de-defendre-le-droit-la-paix", titre: 'Attaque des États-Unis: Cuba demande aux Nations unies de «défendre le droit à la paix»', extrait: 'Notre fil du jour actualisé en direct. À la demande de la Russie et de la Chine, le Conseil de sécurité de l’ONU s’est réuni mardi 29 décembre à New York, au lendemain des frappes états-uniennes sur le port de La Havane. Le représentant de ...' },
+          "url": "https://www.mediapart.fr/journal/international/291226/attaque-des-etats-unis-cuba-demande-aux-nations-unies-de-defendre-le-droit-la-paix",
+          "titre": "Attaque des États-Unis: Cuba demande aux Nations unies de «défendre le droit à la paix»",
+          "extrait": "Notre fil du jour actualisé en direct. À la demande de la Russie et de la Chine, le Conseil de sécurité de l’ONU s’est réuni mardi 29 décembre à New York, au lendemain des frappes états-uniennes sur le port de La Havane. Le représentant de ..."
+        },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump", titre: 'US isolated as UN security council members condemn attack on Cuba', extrait: 'Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a b...' },
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+          "titre": "US isolated as UN security council members condemn attack on Cuba",
+          "extrait": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a b..."
+        },
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-au-conseil-de-securite-de-l-onu-les-etats-unis-rejouent-de-maniere-peu-credible-la-crise-des-missiles-de-1962_6826556_3210.html", titre: 'Bombardements américains à Cuba : au Conseil de sécurité de l’ONU, les Etats-Unis rejouent, de manière peu crédible, la crise des missiles de 1962', extrait: 'Au cours d’une réunion d’urgence convoquée à la demande de La Havane par la Chine et la Russie, Washington a tenté de justifier, mardi, ses frappes contre l’île communiste. Une mise en scène qui évoque un remake désolant d’un célèbre épisod...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-au-conseil-de-securite-de-l-onu-les-etats-unis-rejouent-de-maniere-peu-credible-la-crise-des-missiles-de-1962_6826556_3210.html",
+          "titre": "Bombardements américains à Cuba : au Conseil de sécurité de l’ONU, les Etats-Unis rejouent, de manière peu crédible, la crise des missiles de 1962",
+          "extrait": "Au cours d’une réunion d’urgence convoquée à la demande de La Havane par la Chine et la Russie, Washington a tenté de justifier, mardi, ses frappes contre l’île communiste. Une mise en scène qui évoque un remake désolant d’un célèbre épisod..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-r%C3%A9union-d-urgence-au-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-sur-cuba", titre: 'Réunion d\'urgence au Conseil de sécurité de l\'ONU sur Cuba', extrait: 'Au lendemain des frappes américaines sur Cuba, le Conseil de sécurité de l\'ONU s\'est réuni en urgence à New York. À la tribune, le représentant américain Mike Waltz a affirmé que les frappes avaient pour objectif de "protéger le territoire ...' }
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-r%C3%A9union-d-urgence-au-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-sur-cuba",
+          "titre": "Réunion d'urgence au Conseil de sécurité de l'ONU sur Cuba",
+          "extrait": "Au lendemain des frappes américaines sur Cuba, le Conseil de sécurité de l'ONU s'est réuni en urgence à New York. À la tribune, le représentant américain Mike Waltz a affirmé que les frappes avaient pour objectif de \"protéger le territoire ..."
+        }
       ]
     },
     {
@@ -98,16 +131,28 @@ window.SCOOP_DAYS['2026-12-30'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-les-democrates-comptent-mettre-la-pression-sur-donald-trump-au-congres_6826552_3210.html", titre: 'Bombardements américains à Cuba : les démocrates comptent mettre la pression sur Donald Trump au Congrès', extrait: 'Au lendemain de l’attaque contre La Havane, la nouvelle majorité démocrate, qui doit s’installer, le 3 janvier, à la Chambre des représentants et au Sénat, semble décidée à brider les ambitions de la Maison Blanche en matière d’intervention...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-les-democrates-comptent-mettre-la-pression-sur-donald-trump-au-congres_6826552_3210.html",
+          "titre": "Bombardements américains à Cuba : les démocrates comptent mettre la pression sur Donald Trump au Congrès",
+          "extrait": "Au lendemain de l’attaque contre La Havane, la nouvelle majorité démocrate, qui doit s’installer, le 3 janvier, à la Chambre des représentants et au Sénat, semble décidée à brider les ambitions de la Maison Blanche en matière d’intervention..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss", titre: 'Democrats push war powers measure after Trump\'s strikes on Cuba', extrait: 'Top Democrats say they are unsatisfied with the Trump administration\'s justification for the strikes and threatened to curb military funding.' },
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+          "titre": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "extrait": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding."
+        },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike", titre: 'Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes', extrait: '‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of Congress The Trump administration ’s military strikes on the port of Havana in Cuba have led to a deluge of criticism from Democratic law...' },
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+          "titre": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
+          "extrait": "‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of Congress The Trump administration ’s military strikes on the port of Havana in Cuba have led to a deluge of criticism from Democratic law..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/nous-n-avons-pas-de-bouton-d-arret-les-options-limitees-des-democrates-pour-empecher-une-nouvelle-attaque-contre-cuba-20261229", titre: '«Nous n’avons pas de bouton d’arrêt» : les options limitées des démocrates pour empêcher une nouvelle attaque contre Cuba', extrait: 'DÉCRYPTAGE - Les démocrates espèrent contrecarrer l’offensive de Trump contre la dictature castriste dès la prise de serment du nouveau Congrès dimanche.' }
+          "url": "https://www.lefigaro.fr/international/nous-n-avons-pas-de-bouton-d-arret-les-options-limitees-des-democrates-pour-empecher-une-nouvelle-attaque-contre-cuba-20261229",
+          "titre": "«Nous n’avons pas de bouton d’arrêt» : les options limitées des démocrates pour empêcher une nouvelle attaque contre Cuba",
+          "extrait": "DÉCRYPTAGE - Les démocrates espèrent contrecarrer l’offensive de Trump contre la dictature castriste dès la prise de serment du nouveau Congrès dimanche."
+        }
       ]
     },
     {
@@ -119,22 +164,40 @@ window.SCOOP_DAYS['2026-12-30'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-un-mort-et-un-blesse-dans-de-nouvelles-attaques-contre-kiev_6825724_3210.html", titre: 'EN DIRECT, guerre en Ukraine : un mort et un blessé dans de nouvelles attaques contre Kiev', extrait: 'Une pause de quarante-huit heures dans les combats – la deuxième des trois trêves de Noël et du Nouvel An négociées sous l’égide des Etats-Unis – doit entrer en vigueur mercredi soir.' },
+          "url": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-un-mort-et-un-blesse-dans-de-nouvelles-attaques-contre-kiev_6825724_3210.html",
+          "titre": "EN DIRECT, guerre en Ukraine : un mort et un blessé dans de nouvelles attaques contre Kiev",
+          "extrait": "Une pause de quarante-huit heures dans les combats – la deuxième des trois trêves de Noël et du Nouvel An négociées sous l’égide des Etats-Unis – doit entrer en vigueur mercredi soir."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html#xtor=RSS-3-[lestitres]", titre: 'Guerre en Ukraine : Volodymyr Zelensky alerte sur une "attaque massive" russe avant la trêve du Nouvel An', extrait: 'Un nouveau cessez-le-feu est prévu du 31 décembre au 2 janvier pour le Nouvel An. Mais avant son entrée en vigueur, le président ukrainien affirme que Moscou a préparé "environ 70 missiles" pour frapper son voisin.' },
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html#xtor=RSS-3-[lestitres]",
+          "titre": "Guerre en Ukraine : Volodymyr Zelensky alerte sur une \"attaque massive\" russe avant la trêve du Nouvel An",
+          "extrait": "Un nouveau cessez-le-feu est prévu du 31 décembre au 2 janvier pour le Nouvel An. Mais avant son entrée en vigueur, le président ukrainien affirme que Moscou a préparé \"environ 70 missiles\" pour frapper son voisin."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes", titre: 'DIRECT - Guerre en Ukraine: plus de 200 mineurs bloqués sous terre après des frappes russes, au moins un mort', extrait: 'Des frappes russes ont fait au moins un mort et plusieurs blessés en Ukraine dans la nuit du mardi 29 au mercredi 30 décembre 2026, à quelques heures de l\'entrée en vigueur de la trêve du Nouvel An. Plusieurs villes ukrainiennes sont égalem...' },
+          "url": "https://www.rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes",
+          "titre": "DIRECT - Guerre en Ukraine: plus de 200 mineurs bloqués sous terre après des frappes russes, au moins un mort",
+          "extrait": "Des frappes russes ont fait au moins un mort et plusieurs blessés en Ukraine dans la nuit du mardi 29 au mercredi 30 décembre 2026, à quelques heures de l'entrée en vigueur de la trêve du Nouvel An. Plusieurs villes ukrainiennes sont égalem..."
+        },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-frappes-sur-kiev-crainte-dune-attaque-massive-cinq-morts-a-zaporijia-le-point-sur-la-nuit-b8c9a130-024c-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Guerre en Ukraine. Frappes sur Kiev, crainte d’une attaque massive, cinq morts à Zaporijia… Le point sur la nuit', extrait: 'La Russie a frappé la capitale ukrainienne quelques heures avant l’entrée en vigueur de la deuxième des trois trêves prévues durant les fêtes et alors qu’un échange de prisonniers entre les belligérants doit se tenir mercredi et jeudi. Au m...' },
+          "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-frappes-sur-kiev-crainte-dune-attaque-massive-cinq-morts-a-zaporijia-le-point-sur-la-nuit-b8c9a130-024c-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Guerre en Ukraine. Frappes sur Kiev, crainte d’une attaque massive, cinq morts à Zaporijia… Le point sur la nuit",
+          "extrait": "La Russie a frappé la capitale ukrainienne quelques heures avant l’entrée en vigueur de la deuxième des trois trêves prévues durant les fêtes et alors qu’un échange de prisonniers entre les belligérants doit se tenir mercredi et jeudi. Au m..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions", titre: 'La capitale ukrainienne attaquée quelques heures avant la trêve du Nouvel an', extrait: 'Au moins quatre fortes explosions ont retenti à Kiev, peu après minuit mercredi. Ces frappes interviennent avant une pause de 48 heures dans les combats entre l\'Ukraine et la Russie, la deuxième des trois trêves de Noël et du Nouvel An négo...' },
+          "url": "https://www.france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions",
+          "titre": "La capitale ukrainienne attaquée quelques heures avant la trêve du Nouvel an",
+          "extrait": "Au moins quatre fortes explosions ont retenti à Kiev, peu après minuit mercredi. Ces frappes interviennent avant une pause de 48 heures dans les combats entre l'Ukraine et la Russie, la deuxième des trois trêves de Noël et du Nouvel An négo..."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/29/zelensky-met-en-garde-contre-une-frappe-massive-russe-avant-la-treve-du-nouvel-an", titre: 'Zelensky met en garde contre une frappe massive russe avant la trêve du Nouvel An', extrait: 'Les États-Unis ont négocié trois trêves de 48 heures entre la Russie et l\'Ukraine, à l\'occasion de Noël, du Nouvel An et de Noël orthodoxe, début janvier.' }
+          "url": "https://fr.euronews.com/2026/12/29/zelensky-met-en-garde-contre-une-frappe-massive-russe-avant-la-treve-du-nouvel-an",
+          "titre": "Zelensky met en garde contre une frappe massive russe avant la trêve du Nouvel An",
+          "extrait": "Les États-Unis ont négocié trois trêves de 48 heures entre la Russie et l'Ukraine, à l'occasion de Noël, du Nouvel An et de Noël orthodoxe, début janvier."
+        }
       ]
     },
     {
@@ -146,13 +209,22 @@ window.SCOOP_DAYS['2026-12-30'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/jose-menconi-figure-du-banditisme-et-roi-de-l-evasion-abattu-dans-le-centre-de-cannes-un-suspect-interpelle_6826483_3382.html", titre: 'José Menconi, figure du banditisme et « roi de l’évasion », abattu dans le centre de Cannes, un suspect interpellé', extrait: 'Le sexagénaire à l’abondante chevelure poivre et sel, proche de la bande criminelle de La Brise de mer, a été tué par balles, mardi, au volant de sa voiture.' },
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/jose-menconi-figure-du-banditisme-et-roi-de-l-evasion-abattu-dans-le-centre-de-cannes-un-suspect-interpelle_6826483_3382.html",
+          "titre": "José Menconi, figure du banditisme et « roi de l’évasion », abattu dans le centre de Cannes, un suspect interpellé",
+          "extrait": "Le sexagénaire à l’abondante chevelure poivre et sel, proche de la bande criminelle de La Brise de mer, a été tué par balles, mardi, au volant de sa voiture."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/france/20261229-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes", titre: 'Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes', extrait: 'Joseph Menconi, figure du grand banditisme corse, a été abattu mardi au volant de sa voiture à Cannes dans un règlement de comptes qui a également fait un blessé, a-t-on appris auprès du procureur de Grasse, Eric Camous.' },
+          "url": "https://www.france24.com/fr/france/20261229-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes",
+          "titre": "Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
+          "extrait": "Joseph Menconi, figure du grand banditisme corse, a été abattu mardi au volant de sa voiture à Cannes dans un règlement de comptes qui a également fait un blessé, a-t-on appris auprès du procureur de Grasse, Eric Camous."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/nice/la-figure-du-grand-banditisme-corse-joseph-menconi-abattu-a-cannes-20261229", titre: 'Neuf tirs, passager blessé… Ce que l’on sait de l’assassinat de Joseph Menconi en plein centre-ville de Cannes', extrait: 'INFO LE FIGARO - Les tirs ont eu lieu aux alentours de 17 heures. La figure du grand banditisme corse a été tuée sur le coup au volant de son véhicule et son passager, Johann Carta, transporté à l’hôpital sous escorte. Une enquête pour assa...' },
+          "url": "https://www.lefigaro.fr/nice/la-figure-du-grand-banditisme-corse-joseph-menconi-abattu-a-cannes-20261229",
+          "titre": "Neuf tirs, passager blessé… Ce que l’on sait de l’assassinat de Joseph Menconi en plein centre-ville de Cannes",
+          "extrait": "INFO LE FIGARO - Les tirs ont eu lieu aux alentours de 17 heures. La figure du grand banditisme corse a été tuée sur le coup au volant de son véhicule et son passager, Johann Carta, transporté à l’hôpital sous escorte. Une enquête pour assa..."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/france/une-figure-du-crime-organise-corse-a-ete-assassinee-a-cannes-a-deux-pas-de-la-croisette"
@@ -168,13 +240,22 @@ window.SCOOP_DAYS['2026-12-30'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html", titre: 'Google victime d’un vol de secrets de fabrication de ses modèles d’IA Gemini 4', extrait: 'Le groupe travaille avec le FBI pour identifier l’auteur du vol, qui a exploité « une vulnérabilité impliquant un identifiant d’employé » pour s’introduire dans un espace en ligne isolé, réservé aux tests.' },
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html",
+          "titre": "Google victime d’un vol de secrets de fabrication de ses modèles d’IA Gemini 4",
+          "extrait": "Le groupe travaille avec le FBI pour identifier l’auteur du vol, qui a exploité « une vulnérabilité impliquant un identifiant d’employé » pour s’introduire dans un espace en ligne isolé, réservé aux tests."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/high-tech/4272657-20261230-google-geant-tech-victime-cyberattaque-visant-secrets-fabrication-ia?at_medium=display&at_campaign=149", titre: 'Google : Le géant de la tech victime d’une cyberattaque visant les secrets de fabrication de son IA', extrait: 'Google a été victime d’une cyberattaque à Noël a révélé l’entreprise ce mardi. Un pirate a dérobé une partie du code de deux modèles d’IA Gemini, dont le plus puissant du géant américain' },
+          "url": "https://www.20minutes.fr/high-tech/4272657-20261230-google-geant-tech-victime-cyberattaque-visant-secrets-fabrication-ia?at_medium=display&at_campaign=149",
+          "titre": "Google : Le géant de la tech victime d’une cyberattaque visant les secrets de fabrication de son IA",
+          "extrait": "Google a été victime d’une cyberattaque à Noël a révélé l’entreprise ce mardi. Un pirate a dérobé une partie du code de deux modèles d’IA Gemini, dont le plus puissant du géant américain"
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2310395/secrets-ia-google-copies-pirate-ampleur-inconnue", titre: 'Des secrets de l’IA de Google copiés par un pirate, l’ampleur du vol reste inconnue', extrait: 'L\'intrus a obtenu des instructions informatiques écrites pour deux modèles.' },
+          "url": "https://ici.radio-canada.ca/article/info/2310395/secrets-ia-google-copies-pirate-ampleur-inconnue",
+          "titre": "Des secrets de l’IA de Google copiés par un pirate, l’ampleur du vol reste inconnue",
+          "extrait": "L'intrus a obtenu des instructions informatiques écrites pour deux modèles."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/cyber/google-revele-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia-gemini"
@@ -190,7 +271,10 @@ window.SCOOP_DAYS['2026-12-30'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html", titre: 'La Corée du Sud accuse la Corée du Nord d’avoir volé 7 milliards de dollars en cryptomonnaies en 2026, un record', extrait: 'Outre le piratage spectaculaire de Binance, le FBI accuse Pyongyang d’avoir « agressivement ciblé des personnes travaillant dans les secteurs des cryptomonnaies et du Web3, en recourant à des techniques trompeuses d’ingénierie sociale ».' },
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html",
+          "titre": "La Corée du Sud accuse la Corée du Nord d’avoir volé 7 milliards de dollars en cryptomonnaies en 2026, un record",
+          "extrait": "Outre le piratage spectaculaire de Binance, le FBI accuse Pyongyang d’avoir « agressivement ciblé des personnes travaillant dans les secteurs des cryptomonnaies et du Web3, en recourant à des techniques trompeuses d’ingénierie sociale »."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/cyber/la-coree-du-nord-aurait-vole-le-montant-record-de-7-milliards-de-dollars-en-cryptomonnaies-en-2026-selon-seoul"
@@ -206,10 +290,16 @@ window.SCOOP_DAYS['2026-12-30'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/afrique/20261230-congo-brazzaville-deux-figures-opposition-jean-marie-michel-mokoko-okombi-andre-okombi-salissa-liberees-sassou-guesso-prison", titre: 'Congo-Brazzaville : deux figures de l\'opposition, Mokoko et Okombi Salissa, libérées', extrait: 'L\'ex-chef d\'État-major Jean-Marie Michel Mokoko et l\'ancien ministre André Okombi Salissa, condamnés en 2018 et 2019 à vingt ans de prison, ont été libérés mardi au Congo-Brazzaville, rapporte l\'Agence France-Presse (AFP). Selon un de leurs...' },
+          "url": "https://www.france24.com/fr/afrique/20261230-congo-brazzaville-deux-figures-opposition-jean-marie-michel-mokoko-okombi-andre-okombi-salissa-liberees-sassou-guesso-prison",
+          "titre": "Congo-Brazzaville : deux figures de l'opposition, Mokoko et Okombi Salissa, libérées",
+          "extrait": "L'ex-chef d'État-major Jean-Marie Michel Mokoko et l'ancien ministre André Okombi Salissa, condamnés en 2018 et 2019 à vingt ans de prison, ont été libérés mardi au Congo-Brazzaville, rapporte l'Agence France-Presse (AFP). Selon un de leurs..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/afrique/20261229-congo-brazzaville-les-opposants-jean-marie-michel-mokoko-et-andr%C3%A9-okombi-salissa-lib%C3%A9r%C3%A9s-de-prison", titre: 'Congo: les opposants Jean-Marie Michel Mokoko et André Okombi Salissa libérés de prison', extrait: 'Au Congo, le général Jean-Marie Michel Mokoko et André Okombi Salissa, deux des principaux opposants du pays, sont libres, a confirmé à RFI ce 29 décembre l\'un de leurs avocats, maître Yvon Éric Ibouanga. Détenus respectivement depuis juin ...' }
+          "url": "https://www.rfi.fr/fr/afrique/20261229-congo-brazzaville-les-opposants-jean-marie-michel-mokoko-et-andr%C3%A9-okombi-salissa-lib%C3%A9r%C3%A9s-de-prison",
+          "titre": "Congo: les opposants Jean-Marie Michel Mokoko et André Okombi Salissa libérés de prison",
+          "extrait": "Au Congo, le général Jean-Marie Michel Mokoko et André Okombi Salissa, deux des principaux opposants du pays, sont libres, a confirmé à RFI ce 29 décembre l'un de leurs avocats, maître Yvon Éric Ibouanga. Détenus respectivement depuis juin ..."
+        }
       ]
     },
     {
@@ -221,8 +311,7 @@ window.SCOOP_DAYS['2026-12-30'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/planete/article/2026/12/30/l-europe-ferme-une-partie-de-ses-marches-aux-produits-issus-de-terres-deforestees-une-mesure-phare-du-pacte-vert_6826484_3244.html"
-        },
+          "url": "https://www.lemonde.fr/planete/article/2026/12/30/l-europe-ferme-une-partie-de-ses-marches-aux-produits-issus-de-terres-deforestees-une-mesure-phare-du-pacte-vert_6826484_3244.html", titre: 'L’Europe ferme une partie de ses marchés aux produits issus de terres déforestées, une mesure phare du pacte vert', extrait: 'A compter du 30 décembre, le règlement européen contre la « déforestation importée » entre en vigueur, après deux ans de reports et d’allègements arrachés sous la pression de la droite européenne et de plusieurs pays producteurs.' },
         {
           "name": "Libération",
           "url": "https://www.liberation.fr/environnement/biodiversite/apres-des-annees-de-labeur-le-reglement-europeen-anti-deforestation-entre-en-vigueur-une-formidable-avancee-pour-les-forets-et-les-populations-autochtones-20261230_XVMVBJLS5FB5LOAHWVYRKCFTZM/"
@@ -238,13 +327,67 @@ window.SCOOP_DAYS['2026-12-30'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/culture/article/2026/12/29/you-can-see-everything-une-immersion-dans-l-univers-d-elizabeth-holmes-l-info-spectacle-en-pleine-action_6826286_3246.html", titre: '« You Can See Everything », une immersion dans l’univers d’Elizabeth Holmes : l’info-spectacle en pleine action', extrait: 'Trente-quatre jours avant son incarcération, la fondatrice de la start-up Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite les réalisateurs Nathan Fielder et Lance Oppenheim à filmer son quotidi...' },
+          "url": "https://www.lemonde.fr/culture/article/2026/12/29/you-can-see-everything-une-immersion-dans-l-univers-d-elizabeth-holmes-l-info-spectacle-en-pleine-action_6826286_3246.html",
+          "titre": "« You Can See Everything », une immersion dans l’univers d’Elizabeth Holmes : l’info-spectacle en pleine action",
+          "extrait": "Trente-quatre jours avant son incarcération, la fondatrice de la start-up Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite les réalisateurs Nathan Fielder et Lance Oppenheim à filmer son quotidi..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/arts-stars/cinema/oscars/4271119-20261229-serie-documentaire-maintenant-film-encore-choses-apprendre-elizabeth-holmes?at_medium=display&at_campaign=149", titre: 'Une série, un documentaire et maintenant un film... A-t-on encore des choses à apprendre sur Elizabeth Holmes ?', extrait: '« You Can See Everything », véritable phénomène aux États-Unis, en révèle davantage sur l’ex star de biotechnologies, emprisonnée depuis 2023' },
+          "url": "https://www.20minutes.fr/arts-stars/cinema/oscars/4271119-20261229-serie-documentaire-maintenant-film-encore-choses-apprendre-elizabeth-holmes?at_medium=display&at_campaign=149",
+          "titre": "Une série, un documentaire et maintenant un film... A-t-on encore des choses à apprendre sur Elizabeth Holmes ?",
+          "extrait": "« You Can See Everything », véritable phénomène aux États-Unis, en révèle davantage sur l’ex star de biotechnologies, emprisonnée depuis 2023"
+        },
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/cinema-you-can-see-everything-le-documentaire-sur-elizabeth-holmes-qui-vous-rendra-parano_293887", titre: '“You Can See Everything”, le documentaire sur Elizabeth Holmes qui vous rendra parano', extrait: 'Tourné en grande partie chez Elizabeth Holmes et Billy Evans, “You Can See Everything” montre l’intimité de l’ex-patronne de Theranos peu avant son départ pour la prison. Le documentaire de Nathan Fielder et Lance Oppenheim sort en France l...' }
+          "url": "https://www.courrierinternational.com/article/cinema-you-can-see-everything-le-documentaire-sur-elizabeth-holmes-qui-vous-rendra-parano_293887",
+          "titre": "“You Can See Everything”, le documentaire sur Elizabeth Holmes qui vous rendra parano",
+          "extrait": "Tourné en grande partie chez Elizabeth Holmes et Billy Evans, “You Can See Everything” montre l’intimité de l’ex-patronne de Theranos peu avant son départ pour la prison. Le documentaire de Nathan Fielder et Lance Oppenheim sort en France l..."
+        }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Cyberattaque : les sites de l'Assemblée nationale et des législatives piratés",
+      "sujet": "Un piratage visant des sites institutionnels, après celui du fisc",
+      "text": "Les sites internet de l'**Assemblée nationale** et des **élections législatives** ont été visés par une cyberattaque dans la nuit de mardi à mercredi et étaient toujours inaccessibles dans la matinée. Selon le site spécialisé FrenchBreaches, cité par Le Monde et Libération, il s'agirait du même pirate que celui qui a visé le fisc, via le service cadastral. 20 Minutes indique que le site affichait une page noire et le message « Defaced by 0xRuby ». Libération évoque des données personnelles de députés potentiellement dans la nature.",
+      "why": "Une attaque contre des sites officiels pose une question de vérification : l'information vient d'un site spécialisé, pas d'une autorité. Le journaliste doit dire qui affirme quoi et ce qui n'est pas confirmé, ici l'identité du pirate et le vol éventuel de données.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html", titre: 'Cyberattaque : les sites de l’Assemblée nationale et des élections législatives inaccessibles mercredi matin', extrait: 'Selon le site spécialisé dans les fuites de données FrenchBreaches, qui a repéré l’attaque, il s’agirait du même pirate qui a visé la direction générale des finances publiques lors d’un autre piratage, dans la nuit du 23 au 24 décembre.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s", titre: 'Des pirates informatiques frappent les sites de l\'Assemblée nationale et des législatives', extrait: 'Les sites internet de l\'Assemblée nationale et des élections législatives en France ont été visés par une cyberattaque dans la nuit de mardi à mercredi, selon l\'Agence Radio France, et étaient toujours inaccessibles dans la matinée. C\'est l...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261230-france-le-site-de-l-assembl%C3%A9e-nationale-inaccessible-apr%C3%A8s-une-cyberattaque", titre: 'France: le site de l\'Assemblée nationale inaccessible après une cyberattaque', extrait: 'Le site internet de l\'Assemblée nationale française a été victime d\'une cyberattaque dans la nuit du mardi 29 au mercredi 30 décembre et n\'était plus accessible mercredi 30 décembre matin. Ce hacking intervient après une très grande recrude...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/politique/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates-20261230", titre: 'Les sites de l’Assemblée nationale et des élections législatives à leur tour piratés', extrait: 'Les deux sites officiels sont inaccessibles. Le pirate serait le même que celui qui a revendiqué mardi le vol de données au cadastre français, selon le site spécialisé FrenchBreaches.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/le-site-de-lassemblee-nationale-vise-par-une-cyberattaque-quelques-jours-apres-celui-du-fisc-20261230_TQNMMS76YNBXLEQ7VF7ZRQTOKU/", titre: 'Cyberattaque : le site de l’Assemblée nationale visé, des données personnelles de députés potentiellement dans la nature', extrait: 'Selon le site spécialisé FrenchBreaches, le piratage est revendiqué par le même hacker qui s’en est pris au fisc – via le service cadastral – dans la nuit du 23 au 24 décembre.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/politique/4272680-20261230-site-assemblee-nationale-inaccessible-apres-cyberattaque?at_medium=display&at_campaign=149", titre: 'Cyberattaque : Le site de l’Assemblée nationale inaccessible après un (nouveau) piratage', extrait: 'Le site affichait mercredi matin une page noire et le message « Defaced by 0xRuby » ainsi qu’un dessin d’un personnage aux cheveux roses' }
+      ]
+    },
+    {
+      "tag": "Culture",
+      "title": "Cinéma : près de 190 millions d'entrées en France en 2026, une année record",
+      "sujet": "Les salles françaises connaissent leur meilleure année depuis la crise sanitaire",
+      "text": "Les salles de cinéma françaises ont enregistré près de **190 millions d'entrées** en 2026. Le Monde et 20 Minutes parlent du meilleur résultat depuis 2020, franceinfo de la meilleure année depuis 2019. Selon franceinfo, le top 10 du box-office compte une majorité de films américains, mais aussi trois productions françaises. 20 Minutes cite « Spiderman » et « Marsupilami » parmi les films qui portent l'année. Gaëtan Bruel, président du CNC, estime dans Le Monde que « le modèle français du cinéma n'a jamais été aussi utile ».",
+      "why": "Les trois rédactions donnent deux points de départ différents (2019 ou 2020) pour le même chiffre : un bon réflexe est de comparer les formulations avant de reprendre une comparaison dans un article.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/30/gaetan-bruel-president-du-cnc-le-modele-francais-du-cinema-n-a-jamais-ete-aussi-utile_6826562_3234.html", titre: 'Gaëtan Bruel, président du CNC : « Le modèle français du cinéma n’a jamais été aussi utile »', extrait: 'Les salles de cinéma françaises ont enregistré 190 millions d’entrées en 2026, leur meilleur résultat depuis 2020. Un motif de satisfaction pour le président du Centre national de la cinématographie et de l’image animé qui redoute néanmoins...' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/culture/cinema/cinema-pres-de-190-millions-d-entrees-vendues-en-2026-en-france-meilleure-annee-depuis-2019_8349533.html", titre: 'Près de 190 millions d’entrées au cinéma vendues en 2026 en France, meilleure année depuis 2019', extrait: 'Dans le top 10 du box-office français figurent une majorité de films américains, mais aussi trois productions françaises.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/arts-stars/cinema/4272689-20261230-porte-spiderman-marsupilami-cinema-connait-annee-record-france?at_medium=display&at_campaign=149", titre: 'Porté par « Spiderman » et « Marsupilami »… Le cinéma connaît une année record en France', extrait: 'En France, les salles de cinéma ont enregistré 190 millions d’entrées en 2026, leur meilleur résultat depuis 2020' }
       ]
     }
   ],
@@ -782,7 +925,144 @@ window.SCOOP_DAYS['2026-12-30'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quels sites ont été rendus inaccessibles par une cyberattaque dans la nuit de mardi à mercredi ?",
+          "c": [
+            "Ceux de l'Assemblée nationale et des élections législatives",
+            "Ceux du ministère de la Défense",
+            "Ceux de plusieurs grandes banques",
+            "Ceux de la présidence de la République"
+          ],
+          "a": 0,
+          "x": "Le Monde, France 24 et RFI parlent des sites de l'Assemblée nationale (et, pour deux d'entre eux, des législatives).",
+          "qv": [
+            "Quelles institutions ont vu leurs sites piratés dans la nuit de mardi à mercredi ?",
+            "Quels sites officiels étaient inaccessibles mercredi matin après un piratage ?",
+            "Quelle cible a visé le pirate dans la nuit du 29 au 30 décembre ?",
+            "Quels sites français ont été victimes d'une cyberattaque mercredi ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Selon FrenchBreaches, ce piratage serait l'œuvre du même pirate que celui qui a visé le fisc.",
+          "a": true,
+          "x": "Le Monde et Libération citent ce site spécialisé, qui évoque le même pirate.",
+          "vv": [
+            {
+              "q": "FrenchBreaches affirme que le pirate de l'Assemblée n'a aucun lien avec l'attaque contre le fisc.",
+              "a": false,
+              "x": "Le site spécialisé évoque au contraire le même pirate."
+            },
+            {
+              "q": "Le site de l'Assemblée affichait une page noire mercredi matin.",
+              "a": true,
+              "x": "20 Minutes décrit une page noire avec le message « Defaced by 0xRuby »."
+            },
+            {
+              "q": "Le site de l'Assemblée fonctionnait normalement mercredi matin.",
+              "a": false,
+              "x": "Il était inaccessible, selon France 24 et RFI."
+            },
+            {
+              "q": "Libération évoque des données personnelles de députés potentiellement dans la nature.",
+              "a": true,
+              "x": "C'est ce que titre Libération."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel message s'affichait sur le site de l'Assemblée nationale, selon 20 Minutes : « Defaced by … » ?",
+          "a": [
+            "0xRuby",
+            "0xruby"
+          ],
+          "x": "20 Minutes cite le message « Defaced by 0xRuby ».",
+          "qv": [
+            "Quelle signature apparaissait après « Defaced by » sur le site piraté ?",
+            "Quel pseudonyme figurait sur la page noire du site de l'Assemblée ?",
+            "Quel nom suit « Defaced by » dans le message affiché ?",
+            "Comment le message du pirate se terminait-il : « Defaced by … » ?"
+          ],
+          "hint": "pseudonyme"
+        },
+        {
+          "t": "qcm",
+          "q": "Combien d'entrées les salles de cinéma françaises ont-elles enregistrées en 2026 ?",
+          "c": [
+            "Près de 190 millions",
+            "Près de 120 millions",
+            "Près de 250 millions",
+            "Près de 90 millions"
+          ],
+          "a": 0,
+          "x": "Le Monde, franceinfo et 20 Minutes donnent ce chiffre.",
+          "qv": [
+            "Quel est le total d'entrées au cinéma en France en 2026 ?",
+            "Quel niveau de fréquentation les salles françaises atteignent-elles en 2026 ?",
+            "Quel chiffre d'entrées résume l'année 2026 des cinémas français ?",
+            "Combien de spectateurs ont fréquenté les salles françaises en 2026 ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Selon franceinfo, le top 10 du box-office français compte trois productions françaises.",
+          "a": true,
+          "x": "Franceinfo précise que la majorité des films sont américains, avec trois productions françaises.",
+          "vv": [
+            {
+              "q": "Le top 10 du box-office français ne compte aucun film français.",
+              "a": false,
+              "x": "Il en compte trois, selon franceinfo."
+            },
+            {
+              "q": "Le top 10 du box-office français compte une majorité de films américains.",
+              "a": true,
+              "x": "C'est ce que relève franceinfo."
+            },
+            {
+              "q": "Gaëtan Bruel préside le CNC.",
+              "a": true,
+              "x": "Le Monde l'interroge comme président du CNC."
+            },
+            {
+              "q": "Tous les films du top 10 sont français.",
+              "a": false,
+              "x": "La majorité sont américains."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLes sites de l'Assemblée nationale et des élections législatives ont été visés par une cyberattaque dans la nuit de mardi à mercredi et étaient toujours inaccessibles mercredi matin. Selon FrenchBreaches, il s'agirait du même pirate que celui qui a visé le fisc.\n\nÉcris un **titre** de 70 signes maximum.",
+          "max": 70,
+          "model": "Cyberattaque : les sites de l'Assemblée nationale inaccessibles",
+          "crit": [
+            "Moins de 70 signes",
+            "L'Assemblée nationale et la cyberattaque identifiées",
+            "Un titre informatif et factuel",
+            "Aucun fait inventé"
+          ]
+        }
+      ]
     }
   ],
-  "shorts": []
+  "shorts": [],
+  "updates": [
+    {
+      "at": "11:00",
+      "stories": [
+        10,
+        11
+      ]
+    }
+  ]
 };
