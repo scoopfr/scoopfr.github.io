@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2026-12-29T08:49:00+01:00",
-  "from": "2026-12-29",
-  "to": "2027-01-05",
+  "updated": "2026-12-30T09:05:00+01:00",
+  "from": "2026-12-30",
+  "to": "2027-01-06",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -66,38 +66,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "bdx-2026-12-22-sonarela",
-        "date": "2026-12-22",
-        "fin": "2026-12-29",
-        "heure": "18:00",
-        "titre": "« Sonarela : Dans les yeux de Mozart », création au Théâtre Femina",
-        "lieu": "Théâtre Femina, 10 rue de Grassi (séances à 18 h et 20 h)",
-        "type": "culture",
-        "note": "Représentations les 22, 23, 26, 27 et 29 décembre ; relâche les 24, 25 et 28.",
-        "sources": [
-          {
-            "name": "Quoi faire à Bordeaux (vacances de Noël 2026)",
-            "url": "https://quoifaireabordeaux.com/que-faire-a-bordeaux-vacances-de-noel-2026/"
-          }
-        ]
-      },
-      {
-        "id": "bdx-2026-12-23-lac-des-cygnes",
-        "date": "2026-12-23",
-        "fin": "2026-12-29",
-        "heure": "15:00",
-        "titre": "« Le Lac des Cygnes » au Grand-Théâtre (séances famille les 23 et 29 décembre)",
-        "lieu": "Grand-Théâtre, place de la Comédie",
-        "type": "culture",
-        "note": "Séances famille à 15 h les 23 et 29 décembre ; les autres dates ne sont pas détaillées dans la source.",
-        "sources": [
-          {
-            "name": "Quoi faire à Bordeaux (vacances de Noël 2026)",
-            "url": "https://quoifaireabordeaux.com/que-faire-a-bordeaux-vacances-de-noel-2026/"
-          }
-        ]
-      },
-      {
         "id": "bdx-2026-cap-sciences-noel",
         "date": "2026-12-28",
         "fin": "2027-01-03",
@@ -128,20 +96,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "bdx-2026-12-29-harry-potter-cine-concert",
-        "date": "2026-12-29",
-        "titre": "Ciné-concert « Harry Potter et le Prince de Sang-Mêlé »",
-        "lieu": "Arkéa Arena, Floirac",
-        "type": "culture",
-        "note": "Horaire et prix non précisés dans la source.",
-        "sources": [
-          {
-            "name": "JDS Bordeaux (24 décembre)",
-            "url": "https://www.jds.fr/bordeaux/agenda/10-idees-sympa-pour-ce-week-end-de-noel-a-bordeaux-du-25-au-27-decembre-2026-1908258_A"
-          }
-        ]
-      },
-      {
         "id": "bdx-2026-12-31-improvidence",
         "date": "2026-12-31",
         "fin": "2027-01-01",
@@ -163,13 +117,14 @@ window.SCOOP_AGENDA = {
         "titre": "Spectacle Shen Yun",
         "lieu": "Arkéa Arena, Floirac",
         "type": "culture",
-        "note": "Du 1er au 6 janvier ; horaires et prix non précisés dans la source.",
+        "note": "Sept séances selon JDS : 1er janvier à 17 h, 2 janvier à 14 h et 19 h, puis 14 h du 3 au 6 janvier. De 69 à 165 € selon les catégories.",
         "sources": [
           {
             "name": "JDS Bordeaux (24 décembre)",
             "url": "https://www.jds.fr/bordeaux/agenda/10-idees-sympa-pour-ce-week-end-de-noel-a-bordeaux-du-25-au-27-decembre-2026-1908258_A"
           }
-        ]
+        ],
+        "heure": "17:00"
       }
     ],
     "Paris": [
@@ -395,6 +350,34 @@ window.SCOOP_AGENDA = {
             "url": "https://www.sortiraparis.com/en/news/in-paris/guides/196205-what-to-do-in-paris-and-ile-de-france-in-january-2027-your-guide-to-events"
           }
         ]
+      },
+      {
+        "id": "par-2027-01-04-rentree",
+        "date": "2027-01-04",
+        "titre": "Rentrée scolaire après les vacances de Noël",
+        "lieu": "Écoles, collèges et lycées de Paris (zone C) et de toute la France",
+        "type": "autre",
+        "note": "Lundi 4 janvier selon The Local, qui liste aussi les changements du 1er janvier (budget 2027, gaz +3,9 %, La Poste +6,73 %, malus CO2 durci).",
+        "sources": [
+          {
+            "name": "The Local",
+            "url": "https://www.thelocal.fr/20261222/what-changes-in-france-in-2027"
+          }
+        ]
+      },
+      {
+        "id": "par-2027-01-06-soldes",
+        "date": "2027-01-06",
+        "titre": "Début des soldes d'hiver (jusqu'au 2 février)",
+        "lieu": "Commerces de Paris et de presque toute la France",
+        "type": "autre",
+        "note": "Du mercredi 6 janvier au mardi 2 février selon The Local ; dès le 4 janvier dans quatre départements frontaliers de l'Est.",
+        "sources": [
+          {
+            "name": "The Local",
+            "url": "https://www.thelocal.fr/20261222/what-changes-in-france-in-2027"
+          }
+        ]
       }
     ],
     "Lille": [
@@ -422,6 +405,21 @@ window.SCOOP_AGENDA = {
           {
             "name": "JDS Lille",
             "url": "https://www.jds.fr/lille/manifestations/marche-de-noel/marche-de-noel-de-lille-180131_A"
+          }
+        ]
+      },
+      {
+        "id": "lil-2026-jazz-room-marvin-gaye",
+        "date": "2026-12-04",
+        "fin": "2027-01-08",
+        "titre": "« The Jazz Room » : soirée soul en hommage à Marvin Gaye",
+        "lieu": "Bazaar St So, Lille",
+        "type": "culture",
+        "note": "Du 4 décembre au 8 janvier, dès 21 € ; dates et horaires des séances non précisés.",
+        "sources": [
+          {
+            "name": "Info-Lux",
+            "url": "https://www.info-lux.com/que-faire-a-lille-hiver-2026-2027-sorties-expos-concerts/pays/france/haut-de-france/nord/lille/"
           }
         ]
       },
@@ -522,6 +520,21 @@ window.SCOOP_AGENDA = {
           {
             "name": "Info-Lux",
             "url": "https://www.info-lux.com/que-faire-a-lille-ce-mois-ci-agenda-evenements/pays/france/haut-de-france/nord/lille/"
+          }
+        ]
+      },
+      {
+        "id": "lil-2026-villa-cavrois",
+        "date": "2026-12-30",
+        "fin": "2027-01-02",
+        "titre": "Villa Cavrois (Mallet-Stevens) : visites jusqu'au 2 janvier",
+        "lieu": "Villa Cavrois, Croix",
+        "type": "culture",
+        "note": "Accès coupe-file proposé jusqu'au 2 janvier, dès 11 € ; horaires non précisés.",
+        "sources": [
+          {
+            "name": "Info-Lux",
+            "url": "https://www.info-lux.com/que-faire-a-lille-hiver-2026-2027-sorties-expos-concerts/pays/france/haut-de-france/nord/lille/"
           }
         ]
       },
@@ -647,11 +660,11 @@ window.SCOOP_AGENDA = {
       {
         "id": "lyo-2026-12-14-preavis-tcl",
         "date": "2026-12-14",
-        "fin": "2027-01-04",
+        "fin": "2027-01-31",
         "titre": "Grève perlée CGT sur le réseau TCL (métros, funiculaires) : coupures quotidiennes par créneaux",
         "lieu": "Réseau TCL (métro exploité par RATP Dev Lyon)",
         "type": "greve",
-        "note": "Depuis le 14 décembre, « grève perlée reconductible » de la CGT avec interruptions quotidiennes sur les métros et funiculaires. Selon DéplacementsPros (21 décembre), un préavis couvrant janvier 2027 a déjà été déposé et la perturbation durera « au moins » jusqu'à fin janvier ; préavis CGT jusqu'au 31 décembre selon Stéphane Larue. Revendication : 200 euros brut de plus par mois (la CGT refuse l'accord NAO à 0,9 %) ; prochaines NAO en février 2027. Créneaux des 28 au 31 décembre non publiés dans nos sources : ils sont annoncés la veille sur tcl.fr. Métro C hors service pour panne technique, sans lien avec la grève (reprise pas attendue avant fin mars selon DéplacementsPros).",
+        "note": "Depuis le 14 décembre, « grève perlée reconductible » de la CGT avec interruptions quotidiennes sur les métros et funiculaires. Selon DéplacementsPros (21 décembre), un préavis couvrant janvier 2027 a déjà été déposé et la perturbation durera « au moins » jusqu'à fin janvier ; préavis CGT jusqu'au 31 décembre selon Stéphane Larue. Revendication : 200 euros brut de plus par mois (la CGT refuse l'accord NAO à 0,9 %) ; prochaines NAO en février 2027. Créneaux des 28 au 31 décembre non publiés dans nos sources : ils sont annoncés la veille sur tcl.fr. Métro C hors service pour panne technique, sans lien avec la grève (reprise pas attendue avant fin mars selon DéplacementsPros). Selon DéplacementsPros (21 décembre), un préavis couvre janvier : vigilance « jusqu'au moins fin janvier 2027 ». Revendication : 200 € bruts par mois (la CGT refuse l'accord NAO à 0,9 %). Ligne C hors service pour panne technique, pas avant fin mars.",
         "sources": [
           {
             "name": "DéplacementsPros",
@@ -684,6 +697,10 @@ window.SCOOP_AGENDA = {
           {
             "name": "Stéphane Larue (19 décembre)",
             "url": "https://stephanelarue.com/greve-tcl-ratp-dev-renvoie-les-hausses-de-salaire-a-fevrier-metros-coupes-samedi/"
+          },
+          {
+            "name": "DéplacementsPros",
+            "url": "https://www.deplacementspros.com/transport/greve-tcl-a-lyon-le-metro-perturbe-jusqu-a-fin-janvier"
           }
         ]
       },
@@ -763,20 +780,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Ville de Lyon",
             "url": "https://www.lyon.fr/actualite/culture/les-vacances-de-noel-cote-culture"
-          }
-        ]
-      },
-      {
-        "id": "lyo-2026-12-29-julia-roberts",
-        "date": "2026-12-29",
-        "titre": "Rétrospective Julia Roberts et comédies romantiques : soirée cinéma",
-        "lieu": "Institut Lumière (8e)",
-        "type": "culture",
-        "note": "Horaire non précisé dans la source.",
-        "sources": [
-          {
-            "name": "Ville de Lyon (carte Lyon Culture)",
-            "url": "https://www.lyon.fr/actualite/culture/une-fin-dannee-festive-avec-la-carte-lyon-culture"
           }
         ]
       },
@@ -892,20 +895,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "mrs-2026-12-29-safaris-petits",
-        "date": "2026-12-29",
-        "titre": "« Safaris des petits » : parcours « Terre d'évolution » à la lampe torche",
-        "lieu": "Muséum d'histoire naturelle (4e)",
-        "type": "culture",
-        "note": "Horaire non précisé dans la source.",
-        "sources": [
-          {
-            "name": "Marseille Tourisme",
-            "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/idees-de-sorties-pour-les-vacances-de-noel-a-marseille/"
-          }
-        ]
-      },
-      {
         "id": "mrs-2026-12-30-hockey-spartiates-nice",
         "date": "2026-12-30",
         "titre": "Hockey sur glace : Spartiates de Marseille - Nice",
@@ -953,7 +942,7 @@ window.SCOOP_AGENDA = {
         "titre": "Réveillon à la Friche la Belle de Mai : 8 heures de musique non-stop",
         "lieu": "Friche la Belle de Mai, 41 rue Jobin (3e)",
         "type": "culture",
-        "note": "Horaire non indiqué dans la source. Aucun feu d'artifice municipal annoncé au Vieux-Port pour le 31 décembre ; le spectacle de drones du 20 décembre a été annulé sans report.",
+        "note": "« New Year XXL Act II », entrée 31,99 € selon Le Bonbon ; horaire non indiqué. Aucun feu d'artifice annoncé à Marseille pour le réveillon selon Médiaterranée (27 décembre).",
         "sources": [
           {
             "name": "Marseille Tourisme (mis à jour le 22 décembre)",
@@ -966,6 +955,10 @@ window.SCOOP_AGENDA = {
           {
             "name": "Le Bonbon Marseille",
             "url": "https://lebonbon.fr/marseille/news/nouvel-an-2027-a-marseille-8-meilleures-soirees-31-decembre/"
+          },
+          {
+            "name": "Médiaterranée",
+            "url": "https://www.mediaterranee.com/2772026-ou-voir-un-feu-dartifice-pres-de-marseille-le-soir-du-31-decembre.html"
           }
         ]
       },
@@ -1028,6 +1021,36 @@ window.SCOOP_AGENDA = {
             "url": "https://lebonbon.fr/marseille/news/nouvel-an-2027-a-marseille-8-meilleures-soirees-31-decembre/"
           }
         ]
+      },
+      {
+        "id": "mrs-2026-12-31-chapiteau",
+        "date": "2026-12-31",
+        "heure": "22:00",
+        "titre": "Réveillon « Fête vos jeux » au Chapiteau",
+        "lieu": "Le Chapiteau (3e)",
+        "type": "culture",
+        "note": "De 22 h à 7 h, à partir de 26 € selon Le Bonbon.",
+        "sources": [
+          {
+            "name": "Le Bonbon Marseille",
+            "url": "https://lebonbon.fr/marseille/news/nouvel-an-2027-a-marseille-8-meilleures-soirees-31-decembre/"
+          }
+        ]
+      },
+      {
+        "id": "mrs-2027-01-04-imperial-heritage-ballet",
+        "date": "2027-01-04",
+        "heure": "20:00",
+        "titre": "Imperial Heritage Ballet",
+        "lieu": "Le Cepac Silo, 35 quai du Lazaret (2e)",
+        "type": "culture",
+        "note": "De 33 à 58 € selon l'office de tourisme ; programme non détaillé.",
+        "sources": [
+          {
+            "name": "Marseille Tourisme",
+            "url": "https://www.marseille-tourisme.com/de/erleben-sie-marseille/veranstaltungskalender-fuer-marseille/imperial-heritage-ballet-marseille-2eme-de-6476499/"
+          }
+        ]
       }
     ],
     "Toulouse": [
@@ -1082,35 +1105,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Toulouse Tourisme (agenda)",
             "url": "https://www.toulouse-tourisme.com/sortir-a-toulouse/"
-          }
-        ]
-      },
-      {
-        "id": "tls-2026-12-28-augustins",
-        "date": "2026-12-28",
-        "fin": "2026-12-29",
-        "titre": "Musée des Augustins : « Petits pas au musée » (28) et ateliers 6-12 ans (29)",
-        "lieu": "Musée des Augustins",
-        "type": "culture",
-        "note": "Horaires non précisés dans la source.",
-        "sources": [
-          {
-            "name": "Mairie de Toulouse",
-            "url": "https://metropole.toulouse.fr/actualites/le-plein-de-sorties-pour-les-vacances-de-noel"
-          }
-        ]
-      },
-      {
-        "id": "tls-2026-12-29-kpop-forever",
-        "date": "2026-12-29",
-        "titre": "« K-Pop Forever », tournée",
-        "lieu": "Zénith Toulouse Métropole",
-        "type": "culture",
-        "note": "Horaire et prix non précisés dans la source.",
-        "sources": [
-          {
-            "name": "JDS Toulouse (24 décembre)",
-            "url": "https://www.jds.fr/toulouse/agenda/que-faire-a-toulouse-ce-week-end-de-noel-du-25-au-27-decembre-2026-7-idees-pour-en-profiter-a-fond-1908255_A"
           }
         ]
       },
@@ -1239,6 +1233,25 @@ window.SCOOP_AGENDA = {
           {
             "name": "Toulouse Tourisme",
             "url": "https://www.toulouse-tourisme.com/sortir-a-toulouse/"
+          }
+        ]
+      },
+      {
+        "id": "tls-2027-01-06-voeux-moudenc",
+        "date": "2027-01-06",
+        "heure": "18:30",
+        "titre": "Vœux 2027 du maire Jean-Luc Moudenc aux habitants des quartiers Est (première des dix rencontres)",
+        "lieu": "Cité de l'espace, avenue Jean-Gonord",
+        "type": "institution",
+        "note": "Première d'une tournée de dix rencontres dans les quartiers du 6 au 29 janvier (prochaine le 8 janvier à Lafourguette), « à partir de 18 h 30 », discours interprété en LSF. La Ville précise que les dates peuvent être modifiées.",
+        "sources": [
+          {
+            "name": "Toulouse Métropole (agenda)",
+            "url": "https://metropole.toulouse.fr/agenda/voeux-2027-le-maire-votre-rencontre"
+          },
+          {
+            "name": "Toulouse Métropole (actualités)",
+            "url": "https://metropole.toulouse.fr/actualites/voeux-le-maire-la-rencontre-des-habitants"
           }
         ]
       }
