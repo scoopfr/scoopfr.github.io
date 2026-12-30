@@ -197,6 +197,16 @@ window.SCOOP_DAYS['2026-12-30'] = {
           "url": "https://fr.euronews.com/2026/12/29/zelensky-met-en-garde-contre-une-frappe-massive-russe-avant-la-treve-du-nouvel-an",
           "titre": "Zelensky met en garde contre une frappe massive russe avant la trêve du Nouvel An",
           "extrait": "Les États-Unis ont négocié trois trêves de 48 heures entre la Russie et l'Ukraine, à l'occasion de Noël, du Nouvel An et de Noël orthodoxe, début janvier."
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/europe/guerre-en-ukraine-kyiv-attaque-quelques-heures-avant-la-treve-du-nouvel-an-20261230_5WR2ZULIDVFEZGRIFEJ4SMT2SM/",
+          "ajout": "14:00"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/monde/ukraine/4272669-20261230-direct-guerre-ukraine-nouvel-echange-prisonniers-kiev-ciblee-frappes-nuit",
+          "ajout": "14:00"
         }
       ]
     },
@@ -311,7 +321,10 @@ window.SCOOP_DAYS['2026-12-30'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/planete/article/2026/12/30/l-europe-ferme-une-partie-de-ses-marches-aux-produits-issus-de-terres-deforestees-une-mesure-phare-du-pacte-vert_6826484_3244.html", titre: 'L’Europe ferme une partie de ses marchés aux produits issus de terres déforestées, une mesure phare du pacte vert', extrait: 'A compter du 30 décembre, le règlement européen contre la « déforestation importée » entre en vigueur, après deux ans de reports et d’allègements arrachés sous la pression de la droite européenne et de plusieurs pays producteurs.' },
+          "url": "https://www.lemonde.fr/planete/article/2026/12/30/l-europe-ferme-une-partie-de-ses-marches-aux-produits-issus-de-terres-deforestees-une-mesure-phare-du-pacte-vert_6826484_3244.html",
+          "titre": "L’Europe ferme une partie de ses marchés aux produits issus de terres déforestées, une mesure phare du pacte vert",
+          "extrait": "A compter du 30 décembre, le règlement européen contre la « déforestation importée » entre en vigueur, après deux ans de reports et d’allègements arrachés sous la pression de la droite européenne et de plusieurs pays producteurs."
+        },
         {
           "name": "Libération",
           "url": "https://www.liberation.fr/environnement/biodiversite/apres-des-annees-de-labeur-le-reglement-europeen-anti-deforestation-entre-en-vigueur-une-formidable-avancee-pour-les-forets-et-les-populations-autochtones-20261230_XVMVBJLS5FB5LOAHWVYRKCFTZM/"
@@ -354,22 +367,40 @@ window.SCOOP_DAYS['2026-12-30'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html", titre: 'Cyberattaque : les sites de l’Assemblée nationale et des élections législatives inaccessibles mercredi matin', extrait: 'Selon le site spécialisé dans les fuites de données FrenchBreaches, qui a repéré l’attaque, il s’agirait du même pirate qui a visé la direction générale des finances publiques lors d’un autre piratage, dans la nuit du 23 au 24 décembre.' },
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html",
+          "titre": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives inaccessibles mercredi matin",
+          "extrait": "Selon le site spécialisé dans les fuites de données FrenchBreaches, qui a repéré l’attaque, il s’agirait du même pirate qui a visé la direction générale des finances publiques lors d’un autre piratage, dans la nuit du 23 au 24 décembre."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s", titre: 'Des pirates informatiques frappent les sites de l\'Assemblée nationale et des législatives', extrait: 'Les sites internet de l\'Assemblée nationale et des élections législatives en France ont été visés par une cyberattaque dans la nuit de mardi à mercredi, selon l\'Agence Radio France, et étaient toujours inaccessibles dans la matinée. C\'est l...' },
+          "url": "https://www.france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s",
+          "titre": "Des pirates informatiques frappent les sites de l'Assemblée nationale et des législatives",
+          "extrait": "Les sites internet de l'Assemblée nationale et des élections législatives en France ont été visés par une cyberattaque dans la nuit de mardi à mercredi, selon l'Agence Radio France, et étaient toujours inaccessibles dans la matinée. C'est l..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261230-france-le-site-de-l-assembl%C3%A9e-nationale-inaccessible-apr%C3%A8s-une-cyberattaque", titre: 'France: le site de l\'Assemblée nationale inaccessible après une cyberattaque', extrait: 'Le site internet de l\'Assemblée nationale française a été victime d\'une cyberattaque dans la nuit du mardi 29 au mercredi 30 décembre et n\'était plus accessible mercredi 30 décembre matin. Ce hacking intervient après une très grande recrude...' },
+          "url": "https://www.rfi.fr/fr/france/20261230-france-le-site-de-l-assembl%C3%A9e-nationale-inaccessible-apr%C3%A8s-une-cyberattaque",
+          "titre": "France: le site de l'Assemblée nationale inaccessible après une cyberattaque",
+          "extrait": "Le site internet de l'Assemblée nationale française a été victime d'une cyberattaque dans la nuit du mardi 29 au mercredi 30 décembre et n'était plus accessible mercredi 30 décembre matin. Ce hacking intervient après une très grande recrude..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/politique/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates-20261230", titre: 'Les sites de l’Assemblée nationale et des élections législatives à leur tour piratés', extrait: 'Les deux sites officiels sont inaccessibles. Le pirate serait le même que celui qui a revendiqué mardi le vol de données au cadastre français, selon le site spécialisé FrenchBreaches.' },
+          "url": "https://www.lefigaro.fr/politique/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates-20261230",
+          "titre": "Les sites de l’Assemblée nationale et des élections législatives à leur tour piratés",
+          "extrait": "Les deux sites officiels sont inaccessibles. Le pirate serait le même que celui qui a revendiqué mardi le vol de données au cadastre français, selon le site spécialisé FrenchBreaches."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/politique/le-site-de-lassemblee-nationale-vise-par-une-cyberattaque-quelques-jours-apres-celui-du-fisc-20261230_TQNMMS76YNBXLEQ7VF7ZRQTOKU/", titre: 'Cyberattaque : le site de l’Assemblée nationale visé, des données personnelles de députés potentiellement dans la nature', extrait: 'Selon le site spécialisé FrenchBreaches, le piratage est revendiqué par le même hacker qui s’en est pris au fisc – via le service cadastral – dans la nuit du 23 au 24 décembre.' },
+          "url": "https://www.liberation.fr/politique/le-site-de-lassemblee-nationale-vise-par-une-cyberattaque-quelques-jours-apres-celui-du-fisc-20261230_TQNMMS76YNBXLEQ7VF7ZRQTOKU/",
+          "titre": "Cyberattaque : le site de l’Assemblée nationale visé, des données personnelles de députés potentiellement dans la nature",
+          "extrait": "Selon le site spécialisé FrenchBreaches, le piratage est revendiqué par le même hacker qui s’en est pris au fisc – via le service cadastral – dans la nuit du 23 au 24 décembre."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/politique/4272680-20261230-site-assemblee-nationale-inaccessible-apres-cyberattaque?at_medium=display&at_campaign=149", titre: 'Cyberattaque : Le site de l’Assemblée nationale inaccessible après un (nouveau) piratage', extrait: 'Le site affichait mercredi matin une page noire et le message « Defaced by 0xRuby » ainsi qu’un dessin d’un personnage aux cheveux roses' }
+          "url": "https://www.20minutes.fr/politique/4272680-20261230-site-assemblee-nationale-inaccessible-apres-cyberattaque?at_medium=display&at_campaign=149",
+          "titre": "Cyberattaque : Le site de l’Assemblée nationale inaccessible après un (nouveau) piratage",
+          "extrait": "Le site affichait mercredi matin une page noire et le message « Defaced by 0xRuby » ainsi qu’un dessin d’un personnage aux cheveux roses"
+        }
       ]
     },
     {
@@ -381,13 +412,77 @@ window.SCOOP_DAYS['2026-12-30'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/30/gaetan-bruel-president-du-cnc-le-modele-francais-du-cinema-n-a-jamais-ete-aussi-utile_6826562_3234.html", titre: 'Gaëtan Bruel, président du CNC : « Le modèle français du cinéma n’a jamais été aussi utile »', extrait: 'Les salles de cinéma françaises ont enregistré 190 millions d’entrées en 2026, leur meilleur résultat depuis 2020. Un motif de satisfaction pour le président du Centre national de la cinématographie et de l’image animé qui redoute néanmoins...' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/30/gaetan-bruel-president-du-cnc-le-modele-francais-du-cinema-n-a-jamais-ete-aussi-utile_6826562_3234.html",
+          "titre": "Gaëtan Bruel, président du CNC : « Le modèle français du cinéma n’a jamais été aussi utile »",
+          "extrait": "Les salles de cinéma françaises ont enregistré 190 millions d’entrées en 2026, leur meilleur résultat depuis 2020. Un motif de satisfaction pour le président du Centre national de la cinématographie et de l’image animé qui redoute néanmoins..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/culture/cinema/cinema-pres-de-190-millions-d-entrees-vendues-en-2026-en-france-meilleure-annee-depuis-2019_8349533.html", titre: 'Près de 190 millions d’entrées au cinéma vendues en 2026 en France, meilleure année depuis 2019', extrait: 'Dans le top 10 du box-office français figurent une majorité de films américains, mais aussi trois productions françaises.' },
+          "url": "https://www.franceinfo.fr/culture/cinema/cinema-pres-de-190-millions-d-entrees-vendues-en-2026-en-france-meilleure-annee-depuis-2019_8349533.html",
+          "titre": "Près de 190 millions d’entrées au cinéma vendues en 2026 en France, meilleure année depuis 2019",
+          "extrait": "Dans le top 10 du box-office français figurent une majorité de films américains, mais aussi trois productions françaises."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/arts-stars/cinema/4272689-20261230-porte-spiderman-marsupilami-cinema-connait-annee-record-france?at_medium=display&at_campaign=149", titre: 'Porté par « Spiderman » et « Marsupilami »… Le cinéma connaît une année record en France', extrait: 'En France, les salles de cinéma ont enregistré 190 millions d’entrées en 2026, leur meilleur résultat depuis 2020' }
+          "url": "https://www.20minutes.fr/arts-stars/cinema/4272689-20261230-porte-spiderman-marsupilami-cinema-connait-annee-record-france?at_medium=display&at_campaign=149",
+          "titre": "Porté par « Spiderman » et « Marsupilami »… Le cinéma connaît une année record en France",
+          "extrait": "En France, les salles de cinéma ont enregistré 190 millions d’entrées en 2026, leur meilleur résultat depuis 2020"
+        }
+      ]
+    },
+    {
+      "tag": "Médias",
+      "title": "Alain Jérôme, présentateur emblématique des « Dossiers de l'écran », est mort",
+      "sujet": "Disparition d'une figure du débat télévisé",
+      "text": "Le journaliste et présentateur **Alain Jérôme** est mort le 29 décembre à Paris, à l'âge de **90 ans**. Il était surtout connu pour avoir animé l'émission de débat « Les Dossiers de l'écran », qui a marqué la télévision française. Le Monde la situe de 1967 à 1995, Ouest-France de 1967 à 1991, et Libération évoque « vingt ans » d'antenne.",
+      "why": "Les trois rédactions ne donnent pas les mêmes dates de fin pour l'émission (1991 ou 1995) : face à un écart de ce genre, un journaliste vérifie auprès d'une source primaire avant de trancher.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/disparitions/article/2026/12/30/alain-jerome-presentateur-emblematique-des-dossiers-de-l-ecran-est-mort_6826583_3382.html", titre: 'Alain Jérôme, présentateur emblématique des « Dossiers de l’écran », est mort', extrait: 'Le journaliste, devenu une figure populaire du petit écran en animant l’émission de débat de 1967 à 1995, est mort le 29 décembre, à l’âge de 90 ans.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/economie/medias/alain-jerome-le-presentateur-emblematique-des-dossiers-de-lecran-est-mort-20261230_UAHTAO63JBAWVB7U3QFHBIZP7Q/", titre: 'Alain Jérôme, le présentateur emblématique des «Dossiers de l’écran», est mort', extrait: 'Le journaliste est mort le 29 décembre à 90 ans. Il était surtout connu pour avoir animé, pendant vingt ans, cette émission de débats devenue culte.' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/culture/people/le-journaliste-alain-jerome-presentateur-emblematique-de-lemission-les-dossiers-de-lecran-est-decede-e2d0ef84-043f-11f2-a857-f1736a6d7287", titre: 'Le journaliste Alain Jérôme, présentateur emblématique de l’émission « Les Dossiers de l’écran », est mort à l’âge de 90 ans', extrait: 'Journaliste, producteur et présentateur de télévision Alain Jérôme est décédé mardi 29 décembre, à Paris, à l’âge de 90 ans. De 1967 à 1991, il avait présenté une émission culte de la télévision, « Les dossiers de l’écran », diffusée sur la...' }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Maroc : l'archevêque de Rabat, accusé de violences sexuelles, démissionne",
+      "sujet": "Un cardinal quitte ses fonctions après des accusations de femmes",
+      "text": "Le cardinal espagnol **Cristóbal López Romero**, 74 ans, archevêque de Rabat depuis 2018, a démissionné. Il est mis en cause par plusieurs femmes pour des violences sexuelles et des comportements inappropriés (au moins cinq, selon Libération). Il nie les faits. Il s'était déjà mis en retrait après la publication de premiers témoignages en juillet. Selon Le Monde, il figurait parmi les successeurs possibles du pape François lors du conclave de mai 2025.",
+      "why": "Le cardinal nie les violences : les trois rédactions attribuent donc les faits à des « accusations » et non à des faits établis, une règle de prudence de base pour les affaires non jugées.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/30/l-archeveque-de-rabat-le-cardinal-cristobal-lopez-romero-demissionne-apres-des-accusations-de-violences-sexuelles_6826587_3224.html", titre: 'L’archevêque de Rabat, le cardinal Cristobal Lopez Romero, démissionne après des accusations de violences sexuelles', extrait: 'La démission du cardinal, qui nie les violences, suit sa mise en retrait après la publication de premiers témoignages en juillet. Lors du conclave de mai 2025, il figurait parmi les possibles successeurs au pape François, mais s’était retir...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/religions/vatican-larcheveque-de-rabat-demissionne-apres-des-accusations-de-violences-sexuelles-20261230_2HYTGPKJOZEODLR6ZNTNMD6FZM/", titre: 'Vatican : l’archevêque de Rabat démissionne après des accusations de violences sexuelles', extrait: 'Le cardinal espagnol Cristóbal López Romero, 74 ans, est accusé par au moins cinq femmes de violences sexuelles et de comportements inappropriés.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/maroc-l-archeveque-de-rabat-accuse-de-violences-sexuelles-demissionne-20261230"
+        }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Cyberattaques : Lecornu promet d'« accélérer » la sécurisation des systèmes de l'État",
+      "sujet": "Le Premier ministre réagit à la vague d'attaques informatiques",
+      "text": "Face à la « vague de cyberattaques » en France, le Premier ministre **Sébastien Lecornu** promet d'« accélérer » la sécurisation des systèmes informatiques de l'État. Selon franceinfo, il reconnaît que l'intelligence artificielle permet une « industrialisation des attaques ». Le Figaro précise que Matignon fixera dès janvier des priorités à chaque ministère, la sécurité devant passer avant le développement de nouvelles fonctionnalités. Libération rapporte qu'il faudra « accepter des interruptions temporaires » de services de l'État, qui seront désactivés s'ils sont touchés pour éviter la propagation des dysfonctionnements.",
+      "why": "Franceinfo, Le Figaro et Libération retiennent chacun un angle différent (l'IA, le calendrier, les coupures de services) : en recoupant, on obtient l'annonce complète.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-ampleur-et-une-intensite-sans-precedent-face-a-la-vague-de-cyberattaques-en-france-sebastien-lecornu-promet-d-accelerer-la-securisation-des-systemes-informatiques-existants-de-l-etat_8349866.html", titre: 'Face à la "vague de cyberattaques" en France, Sébastien Lecornu promet d\'"accélérer" la "sécurisation des systèmes informatiques existants de l\'Etat"', extrait: 'Le Premier ministre a reconnu mercredi que "l\'intelligence artificielle permet désormais une industrialisation des attaques qui met à rude épreuve nos capacités de cyberdéfense, comme celles de nos partenaires étrangers".' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-sebastien-lecornu-va-sommer-ses-ministres-d-accelerer-la-securisation-des-systemes-informatiques-de-l-etat-20261230", titre: 'Cyberattaques : Sébastien Lecornu va sommer ses ministres d’accélérer la «sécurisation des systèmes informatiques de l’État»', extrait: 'Matignon va fixer pour chaque ministère, dès janvier, des priorités pour sécuriser les outils des administrations, qui doivent désormais passer avant le développement de nouvelles fonctionnalités.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/economie/economie-numerique/cyberattaques-lecornu-previent-quil-va-falloir-accepter-des-interruptions-temporaires-de-services-de-letat-20261230_EMFJOWPNRJBW7FERBW25ARW2UE/", titre: 'Cyberattaques : Lecornu prévient qu’il va falloir «accepter des interruptions temporaires» de services de l’Etat', extrait: 'Face à la «vague de cyberattaques d’une ampleur sans précédent» subie par la France, le Premier ministre défend une stratégie consistant à désactiver les services numériques touchés afin d’éviter une propagation des dysfonctionnements.' }
       ]
     }
   ],
@@ -1053,6 +1148,134 @@ window.SCOOP_DAYS['2026-12-30'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "À quel âge Alain Jérôme est-il mort ?",
+          "c": [
+            "90 ans",
+            "80 ans",
+            "75 ans",
+            "95 ans"
+          ],
+          "a": 0,
+          "x": "Le Monde, Libération et Ouest-France indiquent 90 ans.",
+          "qv": [
+            "Quel âge avait Alain Jérôme à sa mort ?",
+            "Alain Jérôme est mort à quel âge, selon Le Monde ?",
+            "Quel âge donne Libération pour le décès d'Alain Jérôme ?",
+            "Quel âge avait le présentateur des « Dossiers de l'écran » à son décès ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Alain Jérôme était connu pour avoir animé « Les Dossiers de l'écran ».",
+          "a": true,
+          "x": "Les trois rédactions le présentent comme le visage de cette émission de débat.",
+          "vv": [
+            {
+              "q": "Alain Jérôme est mort le 29 décembre.",
+              "a": true,
+              "x": "Le Monde et Ouest-France donnent cette date."
+            },
+            {
+              "q": "Alain Jérôme animait un jeu télévisé.",
+              "a": false,
+              "x": "« Les Dossiers de l'écran » était une émission de débat."
+            },
+            {
+              "q": "Les médias donnent tous la même date de fin pour l'émission.",
+              "a": false,
+              "x": "Le Monde indique 1995, Ouest-France 1991."
+            },
+            {
+              "q": "Alain Jérôme est mort à Paris.",
+              "a": true,
+              "x": "Ouest-France précise Paris."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel est le prénom du cardinal, archevêque de Rabat, qui a démissionné (Cristóbal López Romero) ?",
+          "a": [
+            "Cristóbal",
+            "Cristobal"
+          ],
+          "x": "Il s'agit du cardinal espagnol Cristóbal López Romero.",
+          "qv": [
+            "Quel prénom porte l'archevêque de Rabat démissionnaire ?",
+            "Comment s'appelle, de son prénom, le cardinal López Romero ?",
+            "Quel est le prénom de l'archevêque de Rabat mis en cause ?",
+            "Donnez le prénom du cardinal qui a quitté son poste à Rabat."
+          ],
+          "hint": "prénom"
+        },
+        {
+          "t": "qcm",
+          "q": "Que va faire Matignon dès janvier face aux cyberattaques, selon Le Figaro ?",
+          "c": [
+            "Fixer des priorités de sécurisation à chaque ministère",
+            "Fermer tous les sites de l'État",
+            "Créer un nouveau ministère du numérique",
+            "Interdire l'intelligence artificielle"
+          ],
+          "a": 0,
+          "x": "Le Figaro précise que la sécurité passera avant le développement de nouvelles fonctionnalités.",
+          "qv": [
+            "Quelle mesure Matignon prévoit-il dès janvier pour les ministères ?",
+            "Que doit passer avant les nouvelles fonctionnalités, selon Matignon ?",
+            "Quelle consigne Sébastien Lecornu donne-t-il aux ministères pour janvier ?",
+            "Quel est le plan de Matignon à partir de janvier face aux cyberattaques ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Selon Libération, Sébastien Lecornu prévient qu'il faudra accepter des interruptions temporaires de services de l'État.",
+          "a": true,
+          "x": "Les services touchés seront désactivés pour éviter la propagation des dysfonctionnements.",
+          "vv": [
+            {
+              "q": "Sébastien Lecornu exclut toute interruption de service de l'État.",
+              "a": false,
+              "x": "Il prévient au contraire que des interruptions seront à accepter."
+            },
+            {
+              "q": "Selon franceinfo, l'intelligence artificielle permet une industrialisation des attaques.",
+              "a": true,
+              "x": "Le Premier ministre l'a reconnu mercredi."
+            },
+            {
+              "q": "Lecornu est le président de la République.",
+              "a": false,
+              "x": "Il est Premier ministre."
+            },
+            {
+              "q": "La vague de cyberattaques est qualifiée d'ampleur sans précédent.",
+              "a": true,
+              "x": "C'est la formule reprise par Libération et franceinfo."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe Premier ministre Sébastien Lecornu a promis mercredi d'accélérer la sécurisation des systèmes informatiques de l'État face à la vague de cyberattaques. Matignon fixera dès janvier des priorités à chaque ministère et les services touchés pourront être temporairement désactivés.\n\nÉcris un **titre** de 70 signes maximum.",
+          "max": 70,
+          "model": "Cyberattaques : Lecornu veut accélérer la protection de l'État",
+          "crit": [
+            "Moins de 70 signes",
+            "Lecornu et la cybersécurité de l'État identifiés",
+            "Un titre informatif et factuel",
+            "Aucun fait inventé"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [],
@@ -1062,6 +1285,14 @@ window.SCOOP_DAYS['2026-12-30'] = {
       "stories": [
         10,
         11
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        12,
+        13,
+        14
       ]
     }
   ]
