@@ -517,16 +517,28 @@ window.SCOOP_DAYS['2026-12-30'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/sante/article/2026/12/30/medicament-contre-le-cancer-du-pancreas-la-haute-autorite-de-sante-favorable-au-remboursement-par-l-assurance-maladie_6826605_1651302.html", titre: 'Médicament contre le cancer du pancréas : la Haute Autorité de santé favorable au remboursement par l’Assurance-maladie', extrait: 'Cet aval de la HAS va permettre à la molécule, le daraxonrasib, d’être disponible dès janvier et, si le gouvernement et l’Assurance-maladie en décident ainsi, d’être remboursée à 100 %.' },
+          "url": "https://www.lemonde.fr/sante/article/2026/12/30/medicament-contre-le-cancer-du-pancreas-la-haute-autorite-de-sante-favorable-au-remboursement-par-l-assurance-maladie_6826605_1651302.html",
+          "titre": "Médicament contre le cancer du pancréas : la Haute Autorité de santé favorable au remboursement par l’Assurance-maladie",
+          "extrait": "Cet aval de la HAS va permettre à la molécule, le daraxonrasib, d’être disponible dès janvier et, si le gouvernement et l’Assurance-maladie en décident ainsi, d’être remboursée à 100 %."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/sante/cancer/prix-disponibilite-esperance-de-vie-quatre-questions-sur-le-rasonque-ce-traitement-contre-le-cancer-du-pancreas-qui-vient-d-obtenir-le-feu-vert-de-la-haute-autorite-de-sante_8349677.html#xtor=RSS-3-[lestitres]", titre: 'Prix, disponibilité, espérance de vie... Quatre questions sur le Rasonque, ce traitement contre le cancer du pancréas qui vient d\'obtenir le feu vert de la Haute Autorité de santé', extrait: 'Après une forte mobilisation des patients et une pression de l\'exécutif, le laboratoire américain Revolution Medicines a lancé une procédure accélérée pour permettre l\'autorisation de ce médicament en France. Il devrait donc être disponible...' },
+          "url": "https://www.franceinfo.fr/sante/cancer/prix-disponibilite-esperance-de-vie-quatre-questions-sur-le-rasonque-ce-traitement-contre-le-cancer-du-pancreas-qui-vient-d-obtenir-le-feu-vert-de-la-haute-autorite-de-sante_8349677.html#xtor=RSS-3-[lestitres]",
+          "titre": "Prix, disponibilité, espérance de vie... Quatre questions sur le Rasonque, ce traitement contre le cancer du pancréas qui vient d'obtenir le feu vert de la Haute Autorité de santé",
+          "extrait": "Après une forte mobilisation des patients et une pression de l'exécutif, le laboratoire américain Revolution Medicines a lancé une procédure accélérée pour permettre l'autorisation de ce médicament en France. Il devrait donc être disponible..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://sante.lefigaro.fr/medecine/cancer-du-pancreas-la-haute-autorite-de-sante-doit-rendre-aujourd-hui-un-avis-tres-attendu-sur-le-rasonque-20261230", titre: 'Cancer du pancréas: la Haute autorité de Santé a rendu un avis favorable très attendu sur le Rasonque', extrait: 'Sous la pression des patients, le gouvernement a promis que ce médicament serait disponible en France «dès janvier», sans attendre qu’il ait accompli tout son chemin administratif.' },
+          "url": "https://sante.lefigaro.fr/medecine/cancer-du-pancreas-la-haute-autorite-de-sante-doit-rendre-aujourd-hui-un-avis-tres-attendu-sur-le-rasonque-20261230",
+          "titre": "Cancer du pancréas: la Haute autorité de Santé a rendu un avis favorable très attendu sur le Rasonque",
+          "extrait": "Sous la pression des patients, le gouvernement a promis que ce médicament serait disponible en France «dès janvier», sans attendre qu’il ait accompli tout son chemin administratif."
+        },
         {
           "name": "La Croix",
-          "url": "https://www.la-croix.com/sante/cancer-du-pancreas-la-haute-autorite-de-sante-donne-son-feu-vert-au-remboursement-du-rasonque-20261230", titre: 'Cancer du pancréas : la Haute Autorité de santé donne son feu vert au remboursement du Rasonque', extrait: 'La Haute Autorité de santé s’est prononcée, mercredi 30 décembre, en faveur du remboursement du Rasonque. Très attendu par les malades atteints d’un cancer du pancréas, ce traitement pourrait bénéficier d’une prise en charge accélérée dès j...' }
+          "url": "https://www.la-croix.com/sante/cancer-du-pancreas-la-haute-autorite-de-sante-donne-son-feu-vert-au-remboursement-du-rasonque-20261230",
+          "titre": "Cancer du pancréas : la Haute Autorité de santé donne son feu vert au remboursement du Rasonque",
+          "extrait": "La Haute Autorité de santé s’est prononcée, mercredi 30 décembre, en faveur du remboursement du Rasonque. Très attendu par les malades atteints d’un cancer du pancréas, ce traitement pourrait bénéficier d’une prise en charge accélérée dès j..."
+        }
       ]
     },
     {
@@ -537,13 +549,22 @@ window.SCOOP_DAYS['2026-12-30'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-cuba-la-crainte-de-nouvelles-frappes-am%C3%A9ricaines-assombrit-le-nouvel-an", titre: 'Cuba : la crainte de nouvelles frappes américaines assombrit le Nouvel An', extrait: 'Dans le quartier de La Havane où les États-Unis ont bombardé une installation militaire le 28 décembre, les habitants peinent à reprendre le cours de leur vie et à préparer les festivités du réveillon du Nouvel An, dans un climat d\'incertit...' },
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-cuba-la-crainte-de-nouvelles-frappes-am%C3%A9ricaines-assombrit-le-nouvel-an",
+          "titre": "Cuba : la crainte de nouvelles frappes américaines assombrit le Nouvel An",
+          "extrait": "Dans le quartier de La Havane où les États-Unis ont bombardé une installation militaire le 28 décembre, les habitants peinent à reprendre le cours de leur vie et à préparer les festivités du réveillon du Nouvel An, dans un climat d'incertit..."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-qu-est-ce-que-le-bouclier-des-ameriques-qui-s-est-reuni-en-soutien-autour-de-donald-trump-20261230", titre: 'Frappes américaines à Cuba: qu’est-ce que le «Bouclier des Amériques», qui s’est réuni en soutien autour de Donald Trump ?', extrait: 'DÉCRYPTAGE - Mardi soir, au lendemain des attaques contre La Havane, le président américain a signé une déclaration commune sur Cuba avec plusieurs chefs d’État des Caraïbes et latino-américains.' },
+          "url": "https://www.lefigaro.fr/international/frappes-americaines-a-cuba-qu-est-ce-que-le-bouclier-des-ameriques-qui-s-est-reuni-en-soutien-autour-de-donald-trump-20261230",
+          "titre": "Frappes américaines à Cuba: qu’est-ce que le «Bouclier des Amériques», qui s’est réuni en soutien autour de Donald Trump ?",
+          "extrait": "DÉCRYPTAGE - Mardi soir, au lendemain des attaques contre La Havane, le président américain a signé une déclaration commune sur Cuba avec plusieurs chefs d’État des Caraïbes et latino-américains."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/30/air-europa-annule-ses-vols-madrid-la-havane-jusquau-4-janvier-apres-des-frappes-americaine", titre: 'Air Europa annule ses vols Madrid-La Havane jusqu\'au 4 janvier après des frappes américaines à Cuba', extrait: 'La compagnie, seule compagnie aérienne espagnole opérant encore vers Cuba, a annulé ses vols entre Madrid et La Havane du 30 décembre au 4 janvier 2027, après une recommandation de l\'Agence de l\'Union européenne pour la sécurité aérienne (E...' },
+          "url": "https://fr.euronews.com/2026/12/30/air-europa-annule-ses-vols-madrid-la-havane-jusquau-4-janvier-apres-des-frappes-americaine",
+          "titre": "Air Europa annule ses vols Madrid-La Havane jusqu'au 4 janvier après des frappes américaines à Cuba",
+          "extrait": "La compagnie, seule compagnie aérienne espagnole opérant encore vers Cuba, a annulé ses vols entre Madrid et La Havane du 30 décembre au 4 janvier 2027, après une recommandation de l'Agence de l'Union européenne pour la sécurité aérienne (E..."
+        },
         {
           "name": "Le Parisien",
           "url": "https://www.leparisien.fr/international/cuba/frappes-americaines-a-la-havane-le-president-de-cuba-affirme-que-son-pays-nest-pas-dispose-a-sagenouiller-devant-lempire-30-12-2026-PPGVGZOURBGMXAIV2VBJAOXDEM.php"
@@ -558,16 +579,98 @@ window.SCOOP_DAYS['2026-12-30'] = {
       "sources": [
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/conjoncture/le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-apres-une-cyberattaque-20261230", titre: 'Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque', extrait: 'Suspendu pendant plusieurs jours, le service de paiement en ligne des amendes et des forfaits de post-stationnement est de nouveau accessible depuis ce mercredi 30 décembre à minuit.' },
+          "url": "https://www.lefigaro.fr/conjoncture/le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-apres-une-cyberattaque-20261230",
+          "titre": "Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque",
+          "extrait": "Suspendu pendant plusieurs jours, le service de paiement en ligne des amendes et des forfaits de post-stationnement est de nouveau accessible depuis ce mercredi 30 décembre à minuit."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/economie/apres-une-cyberattaque-le-service-de-paiement-des-amendes-en-ligne-de-nouveau-operationnel-20261230_YNZLCUKEWFFLLLMNSG3MFEKDFI/", titre: 'Après une cyberattaque, le service de paiement des amendes en ligne de nouveau opérationnel', extrait: 'Après la suspension du site la veille de Noël, les investigations concluent qu’aucune donnée personnelle des utilisateurs n’a fuité, assure le ministère de l’Intérieur ce mercredi. Un délai supplémentaire est accordé pour le paiement des am...' },
+          "url": "https://www.liberation.fr/economie/apres-une-cyberattaque-le-service-de-paiement-des-amendes-en-ligne-de-nouveau-operationnel-20261230_YNZLCUKEWFFLLLMNSG3MFEKDFI/",
+          "titre": "Après une cyberattaque, le service de paiement des amendes en ligne de nouveau opérationnel",
+          "extrait": "Après la suspension du site la veille de Noël, les investigations concluent qu’aucune donnée personnelle des utilisateurs n’a fuité, assure le ministère de l’Intérieur ce mercredi. Un délai supplémentaire est accordé pour le paiement des am..."
+        },
         {
           "name": "La Croix",
-          "url": "https://www.la-croix.com/economie/le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-apres-une-cyberattaque-20261230", titre: 'Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque', extrait: 'Victime d\'une cyberattaque le 24 décembre, le service de télépaiement des amendes Antai est de nouveau accessible, a annoncé mercredi 30 décembre le ministère de l’intérieur. Un délai de 12 jours est accordé aux usagers dont l\'échéance est ...' },
+          "url": "https://www.la-croix.com/economie/le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-apres-une-cyberattaque-20261230",
+          "titre": "Le service de paiement en ligne des amendes Antai a rouvert après une cyberattaque",
+          "extrait": "Victime d'une cyberattaque le 24 décembre, le service de télépaiement des amendes Antai est de nouveau accessible, a annoncé mercredi 30 décembre le ministère de l’intérieur. Un délai de 12 jours est accordé aux usagers dont l'échéance est ..."
+        },
         {
           "name": "BFMTV",
-          "url": "https://www.bfmtv.com/tech/actualites/cybersecurite/aucune-donnee-personnelle-des-usagers-n-a-ete-compromise-le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-ses-portes-apres-une-suspicion-de-cyberattaque_AD-202612300375.html", titre: '"Aucune donnée personnelle des usagers n\'a été compromise": le service de paiement en ligne des amendes Antai a rouvert ses portes après une suspicion de cyberattaque', extrait: 'Le ministère de l\'Intérieur a annoncé la réouverture du site de l\'Agence nationale de traitement automatisé des infractions, qui était suspendu depuis le 24 décembre après une suspicion de cyberattaque.' }
+          "url": "https://www.bfmtv.com/tech/actualites/cybersecurite/aucune-donnee-personnelle-des-usagers-n-a-ete-compromise-le-service-de-paiement-en-ligne-des-amendes-antai-a-rouvert-ses-portes-apres-une-suspicion-de-cyberattaque_AD-202612300375.html",
+          "titre": "\"Aucune donnée personnelle des usagers n'a été compromise\": le service de paiement en ligne des amendes Antai a rouvert ses portes après une suspicion de cyberattaque",
+          "extrait": "Le ministère de l'Intérieur a annoncé la réouverture du site de l'Agence nationale de traitement automatisé des infractions, qui était suspendu depuis le 24 décembre après une suspicion de cyberattaque."
+        }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Tempête Eric : vents jusqu’à 130 km/h, trains et traversées perturbés pour le Nouvel An",
+      "text": "Le Figaro : « Des vagues de huit mètres sont attendues à l’ouest de la Bretagne. Plusieurs îles seront privées de liaisons maritimes pour le réveillon. Sur le rail, les perturbations pourraient se prolonger jusqu’au samedi 2 janvier. » Libération : « Une dépression est attendue à partir du 1er janvier par Météo France, qui anticipe de fortes rafales de vent sur une large partie du territoire métropolitain, et de grandes quantités de neige en altitude. Le trafic des TER sera perturbé. » Information également rapportée par Le Monde, Ouest-France, 20 Minutes.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/voyages/conseils/plages-fermees-traversees-annulees-trains-a-l-arret-la-tempete-eric-contrarie-les-vacances-du-nouvel-an-20261230",
+          "titre": "Plages fermées, traversées annulées, trains à l’arrêt… La tempête Eric contrarie les vacances du Nouvel An",
+          "extrait": "Des vagues de huit mètres sont attendues à l’ouest de la Bretagne. Plusieurs îles seront privées de liaisons maritimes pour le réveillon. Sur le rail, les perturbations pourraient se prolonger jusqu’au samedi 2 janvier."
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/environnement/climat/tempete-eric-vent-pluie-et-neige-au-menu-du-reveillon-20261230_QC7BSFLAJ5HLVASDFJDBNIUFNA/",
+          "titre": "Tempête Eric : vent jusqu’à 130 km/h, pluies abondantes et neige dès 700 m d’altitude au menu du réveillon",
+          "extrait": "Une dépression est attendue à partir du 1er janvier par Météo France, qui anticipe de fortes rafales de vent sur une large partie du territoire métropolitain, et de grandes quantités de neige en altitude. Le trafic des TER sera perturbé."
+        },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/30/tempete-eric-une-fin-d-annee-et-un-nouvel-an-perturbes-en-france-des-trains-risquent-d-etre-supprimes-dans-plusieurs-regions_6826617_3244.html",
+          "titre": "La tempête Eric, avec des vents de 110 km/h, va perturber la fin de l’année 2026 dans une grande partie de la France",
+          "extrait": "Le vent pourrait atteindre 130 km/h localement entre la Bretagne et le Cotentin. De fortes précipitations sont également attendues, notamment en Nouvelle-Aquitaine, et des chutes de neige pourraient se produire à basse altitude dans le Nord..."
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-grosses-perturbations-a-prevoir-aucun-train-du-reseau-aleop-ne-devrait-circuler-le-jour-de-lan-dans-les-pays-de-la-loire-00e3515e-046f-11f2-a857-f1736a6d7287",
+          "titre": "Tempête Éric : grosses perturbations à prévoir, aucun train du réseau Aléop ne devrait circuler le jour de l’An dans les Pays de la Loire",
+          "extrait": "La tempête Eric, prévue ces vendredi 1er et samedi 2 janvier 2027, devrait engendrer des rafales atteignant jusqu’à 130 km/h. Le réseau SNCF, notamment dans les Pays de la Loire, devrait être perturbé."
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/societe/4272772-20261230-meteo-quoi-attendre-tempete-eric-prevue-vendredi-grande-partie-france",
+          "titre": "Météo : À quoi s’attendre avec la tempête Eric, prévue vendredi dans une grande partie de la France ?",
+          "extrait": "La tempête Eric arrive depuis l’Atlantique et devrait traverser de nombreuses régions de l’Ouest pour le premier jour de 2027"
+        }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Kering : le DG Luca de Meo s'excuse après la fuite d'une vidéo sur ses clients",
+      "text": "franceinfo : « Le DG de Kering, arrivé fin 2025 pour relancer les ventes du groupe en difficulté, a réagi quelques heures après la fuite d'une vidéo dans laquelle il tenait des propos qu'il a finalement jugés \"déplacés\" sur ses clients. » Le Monde : « Dans une vidéo d’une réunion interne publiée sur Instagram par un ancien responsable du groupe, le dirigeant italien compare des clients importants du groupe de luxe à des « vaches » à lait et les qualifie de « fous ». » Information également rapportée par Euronews, Le Figaro.",
+      "why": "",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/culture/mode/je-suis-alle-trop-loin-luca-de-meo-le-directeur-general-du-groupe-de-luxe-kering-presente-ses-excuses-dans-une-video_8350115.html",
+          "titre": "\"Je suis allé trop loin\" : Luca de Meo, directeur général du groupe de luxe Kering, s'excuse après avoir qualifié ses plus gros clients de \"fous\"",
+          "extrait": "Le DG de Kering, arrivé fin 2025 pour relancer les ventes du groupe en difficulté, a réagi quelques heures après la fuite d'une vidéo dans laquelle il tenait des propos qu'il a finalement jugés \"déplacés\" sur ses clients."
+        },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html",
+          "titre": "Luca de Meo, DG de Kering, filmé en traitant ses clients importants de « vaches » à lait, la famille Pinault lui renouvelle sa confiance",
+          "extrait": "Dans une vidéo d’une réunion interne publiée sur Instagram par un ancien responsable du groupe, le dirigeant italien compare des clients importants du groupe de luxe à des « vaches » à lait et les qualifie de « fous »."
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/30/gucci-la-directrice-bellettini-sexcuse-de-meo-qualifie-les-clients-de-vaches-a-traire",
+          "titre": "Gucci: la directrice Bellettini s'excuse, de Meo qualifie les clients de « vaches à traire »",
+          "extrait": "Du sac GG Marmont aux \"employés déprimés\", des vidéos internes récentes embarrassent Gucci et Kering. Bellettini évoque des \"phrases extraites\" tandis que les mots du pdg De Meo sur les clients les plus fortunés font polémique."
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/societes/chez-lvmh-nous-respectons-et-nous-aimons-nos-clients-assure-antoine-arnault-apres-les-propos-du-patron-de-kering-20261230",
+          "titre": "Chez LVMH, «nous respectons et nous aimons nos clients», assure Antoine Arnault après les propos du patron de Kering",
+          "extrait": "Interrogé mercredi lors de l’assemblée générale de LVMH, le fils de Bernard Arnault a assuré que le groupe traitait tous ses clients avec « respect » et « admiration », en réponse aux déclarations controversées du patron de Kering sur sa cl..."
+        }
       ]
     }
   ],
@@ -1472,6 +1575,91 @@ window.SCOOP_DAYS['2026-12-30'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Libération : « Tempête Eric : vent jusqu’à 130 km/h, pluies abondantes et neige dès 700 m d’altitude au menu du _____ »",
+          "a": [
+            "réveillon"
+          ],
+          "x": "Titre exact : « Tempête Eric : vent jusqu’à 130 km/h, pluies abondantes et neige dès 700 m d’altitude au menu du réveillon »"
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par franceinfo : « \"Je suis allé trop loin\" : Luca de Meo, directeur général du groupe de luxe _____, s'excuse après avoir qualifié ses plus gros clients de \"fous\" »",
+          "a": [
+            "Kering"
+          ],
+          "x": "Titre exact : « \"Je suis allé trop loin\" : Luca de Meo, directeur général du groupe de luxe Kering, s'excuse après avoir qualifié ses plus gros clients de \"fous\" »"
+        },
+        {
+          "t": "vf",
+          "q": "Libération a publié ce titre : « Tempête Eric : vent jusqu’à 130 km/h, pluies abondantes et neige dès 700 m d’altitude au menu du réveillon »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « La tempête Eric, avec des vents de 110 km/h, va perturber la fin de l’année 2026 dans une grande partie de la France » ?",
+          "c": [
+            "Le Monde",
+            "Radio-Canada",
+            "The Guardian",
+            "BBC News"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Monde."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « \"Je suis allé trop loin\" : Luca de Meo, directeur général du groupe de luxe Kering, s'excuse après avoir qualifié ses plus gros clients de \"fous\" » ?",
+          "c": [
+            "franceinfo",
+            "Radio-Canada",
+            "RFI",
+            "BBC News"
+          ],
+          "a": 0,
+          "x": "Titre publié par franceinfo."
+        },
+        {
+          "t": "match",
+          "q": "Associe chaque titre à la rédaction qui l'a publié",
+          "pairs": [
+            [
+              "La tempête Eric, avec des vents de 110 km/h, va perturber la fin de l’année 2026",
+              "Le Monde"
+            ],
+            [
+              "Tempête Eric : vent jusqu’à 130 km/h, pluies abondantes et neige dès 700 m",
+              "Libération"
+            ],
+            [
+              "Plages fermées, traversées annulées, trains à l’arrêt…",
+              "Le Figaro"
+            ]
+          ],
+          "x": "Chaque titre est cité tel qu'il a été publié."
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Tempête Eric : vents jusqu’à 130 km/h, trains et traversées perturbés pour le Nouvel An\n\nLe Figaro : « Des vagues de huit mètres sont attendues à l’ouest de la Bretagne. Plusieurs îles seront privées de liaisons maritimes pour le réveillon. Sur le rail, les perturbations pourraient se prolonger jusqu’au samedi 2 janvier. » Libération : « Une dépression est attendue à partir du 1er janvier par Météo France, qui anticipe de fortes rafales de vent sur une large partie du territoire métropolitain, et de grandes quantités de neige en altitude. Le trafic des TER sera perturbé. » Information également rapportée par Le Monde, Ouest-France, 20 Minutes.",
+          "model": "**Chapô publié par Libération :** Une dépression est attendue à partir du 1er janvier par Météo France, qui anticipe de fortes rafales de vent sur une large partie du territoire métropolitain, et de grandes quantités de neige en altitude. Le trafic des TER sera perturbé.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [],
@@ -1497,6 +1685,13 @@ window.SCOOP_DAYS['2026-12-30'] = {
         15,
         16,
         17
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        18,
+        19
       ]
     }
   ]
