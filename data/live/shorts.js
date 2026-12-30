@@ -1,28 +1,28 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-30T12:33:10.073Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-30T20:02:27.597Z' }, /*DATA*/{
  "date": "2026-12-30",
  "videos": [
   {
-   "id": "zz0k7O5-BzA",
-   "source": "France 24",
-   "title": "Trump, au côté d'alliés d'Amérique latine, promet de \"libérer\" Cuba",
-   "published": "2026-12-30T12:01:39+00:00",
+   "id": "dxYHAHjKTfo",
+   "source": "euronews",
+   "title": "Donald Trump salue des pourparlers \"extrêmement positifs\" avec Cuba",
+   "published": "2026-12-30T13:25:50+00:00",
    "story": 0,
    "curated": false
   },
   {
-   "id": "sKRkPu6kX6o",
-   "source": "franceinfo",
-   "title": "Réunion à l'ONU : le face à face tendu entre les États-Unis et Cuba",
-   "published": "2026-12-29T19:04:50+00:00",
+   "id": "XhCqptnm2AU",
+   "source": "RFI",
+   "title": "Cuba : d’où vient l’hostilité des États-Unis ?",
+   "published": "2026-12-30T17:00:04+00:00",
    "story": 1,
    "curated": false
   },
   {
-   "id": "U-lIbp-idj0",
-   "source": "TV5MONDE Info",
-   "title": "Frappes à Cuba : Donald Trump réunit ses alliés d'Amérique",
-   "published": "2026-12-30T10:46:52+00:00",
+   "id": "0M07BGME5KY",
+   "source": "TF1 INFO",
+   "title": "48 heures après les frappes à Cuba, notre équipe sur place",
+   "published": "2026-12-30T19:14:26+00:00",
    "story": 2,
    "curated": false
   },
@@ -43,282 +43,282 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-30T12:33:10.073Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "74wIopqDy0U",
+   "id": "G2_cRKSZ_t4",
+   "source": "France 24",
+   "title": "Cuba : la crainte de nouvelles frappes américaines assombrit le Nouvel An",
+   "published": "2026-12-30T14:32:26+00:00",
+   "story": 16,
+   "curated": false
+  },
+  {
+   "id": "Mw4TuG75ekA",
    "source": "franceinfo",
-   "title": "États-Unis : une voiture a traversé la devanture d'un magasin",
-   "published": "2026-12-30T12:06:56+00:00",
+   "title": "Au Japon, les cafés à animaux soulèvent l'inquiétude des autorités",
+   "published": "2026-12-30T20:00:47+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "aNg7QOqnV6A",
-   "source": "TV5MONDE Info",
-   "title": "Guerre : des Zimbabwéens capturés en Ukraine",
-   "published": "2026-12-30T11:56:50+00:00",
+   "id": "QluvWaWxl8A",
+   "source": "France 24",
+   "title": "Des jeunes de lycée pro au Panthéon",
+   "published": "2026-12-30T20:00:21+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "H8WQ6fwADLA",
-   "source": "franceinfo",
-   "title": "Enfermées 6 jours chez elles à cause d'une serrure défectueuse",
-   "published": "2026-12-30T11:55:52+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "7aWSDfxYWPE",
-   "source": "TF1 INFO",
-   "title": "Haute-Corse : bloqués en pleine montagne, une intervention périlleuse pour les secourir !",
-   "published": "2026-12-30T11:39:18+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "__WlJN08Q-o",
-   "source": "franceinfo",
-   "title": "Les derniers vœux d'Emmanuel Macron aux Français",
-   "published": "2026-12-30T11:31:01+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "fiNJZ93yE8g",
-   "source": "Brut",
-   "title": "Ce lot de saumon est considéré comme dangereux, le gouvernement appelle à le “rapporter en magasin”.",
-   "published": "2026-12-30T11:16:40+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "IzKJRWm0cyM",
-   "source": "Libération",
-   "title": "Les armes de Cuba sont-elles \"redoutables\" ?",
-   "published": "2026-12-30T11:11:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "5xF0yy-wi7o",
-   "source": "franceinfo",
-   "title": "Florian Louis, invité du 8.30 franceinfo",
-   "published": "2026-12-30T11:05:12+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "izJStttpZ88",
-   "source": "France Inter",
-   "title": "La grâce présidentielle, dernière option pour libérer Christophe Gleizes de la prison en Algérie ?",
-   "published": "2026-12-30T10:23:32+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "6Wn4YWXowaQ",
-   "source": "Le Parisien",
-   "title": "Il saute en parachute depuis la tour de Pise et s'enfuit",
-   "published": "2026-12-30T09:28:20+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "q8hIBuUS_Us",
-   "source": "TV5MONDE Info",
-   "title": "Libye : Khalifa Haftar passe la main à son fils",
-   "published": "2026-12-30T09:00:22+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "iH7Se3MTgyE",
-   "source": "franceinfo",
-   "title": "Le site de l'Assemblée nationale piraté",
-   "published": "2026-12-30T07:46:19+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "EhTRJoMKd7A",
-   "source": "Brut",
-   "title": "10 mèmes qui ont marqué 2026",
-   "published": "2026-12-30T07:01:48+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "3HbNRlPx2vk",
-   "source": "RFI",
-   "title": "Irak : Il y a 20 ans, l'exécution de Saddam Hussein",
-   "published": "2026-12-30T07:00:34+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "SAGXV6tUdWY",
-   "source": "TF1 INFO",
-   "title": "Face aux excès de vitesse, cette commune mise sur l'humour noir",
-   "published": "2026-12-30T06:00:31+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "7plPRRWqyOk",
-   "source": "TV5MONDE Info",
-   "title": "Cuba : 60 ans de blocus américain",
-   "published": "2026-12-30T06:00:18+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "OW7i76S9sL4",
-   "source": "France Culture",
-   "title": "Adoption en France : les limites d'un système",
-   "published": "2026-12-30T06:00:18+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "NYde6xUNhys",
-   "source": "franceinfo",
-   "title": "Des momies toxiques vendues sur Internet",
-   "published": "2026-12-30T05:01:38+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "mWTfTiMHLXg",
-   "source": "franceinfo",
-   "title": "La Russie intensifie les frappes sur l'Ukraine à l'approche de la trêve",
-   "published": "2026-12-29T22:30:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "kxLJ4H2hD7k",
-   "source": "Brut",
-   "title": "Les 20 comptes qui ont gagné le plus d'abonnés sur Instagram en 2026",
-   "published": "2026-12-29T22:01:26+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "yj3qyBsqZyc",
-   "source": "franceinfo",
-   "title": "Les images spectaculaire de l'éruption du volcan Kilauea à Hawaï",
-   "published": "2026-12-29T22:00:33+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "KjMoSM9HF2c",
-   "source": "franceinfo",
-   "title": "Un narc0trafiquant introuvable après avoir été mis sous bracelet",
-   "published": "2026-12-29T21:30:51+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Chh-0IIURL8",
-   "source": "TF1 INFO",
-   "title": "Un TGV bloqué depuis 24 heures, la grande galère des passagers",
-   "published": "2026-12-29T21:06:00+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "FsG1JQsORBw",
-   "source": "Brut",
-   "title": "Les concerts les plus marquants de 2026",
-   "published": "2026-12-29T21:01:44+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "FbngCEr3zgs",
-   "source": "France Inter",
-   "title": "Face aux cyberattaques et pannes informatiques, le retour du papier ?",
-   "published": "2026-12-29T21:00:11+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "hQWT9uH9yEE",
+   "id": "fseNmYJ6RXc",
    "source": "euronews",
-   "title": "Plus de 5 700 migrants morts en tentant de rejoindre l'Espagne en 2026, selon une ONG",
-   "published": "2026-12-29T20:53:37+00:00",
+   "title": "Migrants : une unité maritime française pour intercepter les embarcations en mer",
+   "published": "2026-12-30T19:11:22+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "MGgXmngmyB8",
-   "source": "franceinfo",
-   "title": "Missile russe abattu en Finlande : V. Poutine reconnaît les faits",
-   "published": "2026-12-29T20:30:33+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "mURgrw3r8iM",
-   "source": "TF1 INFO",
-   "title": "Mortiers d'artifice : les saisies se multiplient à l'approche du Nouvel An",
-   "published": "2026-12-29T20:12:52+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "UxVxC0VL5Tc",
-   "source": "France 24",
-   "title": "La “flemme” de l’école ?",
-   "published": "2026-12-29T20:00:24+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "cawxRzAv6Rc",
+   "id": "C9dGuTn5IjU",
    "source": "Brut",
-   "title": "Raphaël, 26 ans, est mort en tentant de sauver une femme emportée par une vague sur une plage.",
-   "published": "2026-12-29T19:31:29+00:00",
+   "title": "Il sera désormais interdit de stationner à moins de 5m d’un passage piéton.",
+   "published": "2026-12-30T19:01:56+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "RluA6T1J9t0",
+   "id": "AL8zK3-qB0g",
    "source": "franceinfo",
-   "title": "C'est Benjamin... au Royal Palace à Kirrwiller",
-   "published": "2026-12-29T19:31:28+00:00",
+   "title": "Un repas de fête 100% végétal",
+   "published": "2026-12-30T19:01:19+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "d9bOFko0huI",
+   "id": "3OMR1VtPbWA",
    "source": "France Inter",
-   "title": "Fabriquer un chocolat éthique sur la terre de ses ancêtres #chocolate #cacao #food",
-   "published": "2026-12-29T19:30:15+00:00",
+   "title": "Le président du PSG peut-il venir en aide au journaliste Christophe Gleizes, détenu en Algérie ?",
+   "published": "2026-12-30T19:00:17+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "NIRTZedQC9w",
+   "id": "Z6ylIEQ2svM",
    "source": "Le Parisien",
-   "title": "Le Pape Léon XIV a-t-il adopté un chien ?",
-   "published": "2026-12-29T18:30:10+00:00",
+   "title": "Le défi du « bouncing apple » force des écoles à rationner les fourchettes en plastique",
+   "published": "2026-12-30T18:15:26+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "_wsysdflEW0",
+   "id": "qnYmlml5EI4",
+   "source": "Brut",
+   "title": "Cet appartement Airbnb à Rouen a été saccagé après une soirée.",
+   "published": "2026-12-30T18:09:36+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "HlhFTfR_HeE",
+   "source": "franceinfo",
+   "title": "Netanyahou squatte-t-il le logement de fonction ?",
+   "published": "2026-12-30T18:00:46+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "XHWIS2qIOJg",
+   "source": "euronews",
+   "title": "Russie-Ukraine : 350 prisonniers de chaque camp échangés mercredi",
+   "published": "2026-12-30T17:59:10+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "fTrsRLrGnw4",
+   "source": "LCI",
+   "title": "Un mercenaire russe témoigne auprès de TF1 / LCI",
+   "published": "2026-12-30T17:57:09+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "_CNQXY5ydpo",
+   "source": "France Culture",
+   "title": "Comment envisager l’après-Poutine en Russie ?",
+   "published": "2026-12-30T17:30:18+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "X_OQwFpi1A8",
+   "source": "franceinfo",
+   "title": "Pendant six jours, Evelyne est restée prisonnière de son appartement",
+   "published": "2026-12-30T17:18:51+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "gQaDQILVEIg",
+   "source": "Le Parisien",
+   "title": "Chine : les images impressionnantes d'une grande roue en feu",
+   "published": "2026-12-30T17:15:17+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "0Qp_wmzjXvI",
    "source": "France 24",
-   "title": "Côte d'Ivoire : plus de 700 soldats déployés en Haïti pour la lutte anti-gang",
-   "published": "2026-12-29T18:15:45+00:00",
+   "title": "Ukraine : dernière phase du plus grand échange de prisonniers avec la Russie",
+   "published": "2026-12-30T17:02:07+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "UDE9KmCmeJc",
-   "source": "France Inter",
-   "title": "Qu'a dit Sébastien Laudenbach pour convaincre Camélia Jordana de jouer Carmen ?",
-   "published": "2026-12-29T18:15:09+00:00",
+   "id": "SWApW9pyEpw",
+   "source": "France 24",
+   "title": "Donald Trump veut interdire les transferts d’argent vers la Somalie",
+   "published": "2026-12-30T17:01:18+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "cjYv5DfaEWc",
+   "source": "AFP",
+   "title": "Objectif Antarctique : sur l'une des mers les plus dangereuses au monde",
+   "published": "2026-12-30T17:01:16+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "4HePb9H00U8",
+   "source": "Le Parisien",
+   "title": "Un immeuble soufflé par une explosion à Kiev",
+   "published": "2026-12-30T16:27:44+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "HyeBJeX3JBc",
+   "source": "TV5MONDE Info",
+   "title": "Brésil : panne de courant avant le Nouvel An",
+   "published": "2026-12-30T16:17:10+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "BNoiDZpybzc",
+   "source": "euronews",
+   "title": "Élections 2027 : sept scrutins qui pourraient rebattre les cartes en Europe",
+   "published": "2026-12-30T16:10:54+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "IxyR6zUPaFk",
+   "source": "France 24",
+   "title": "En RDC, de jeunes danseurs font vivre le Breakdance",
+   "published": "2026-12-30T16:09:34+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "XpRtDy8Ljxs",
+   "source": "franceinfo",
+   "title": "L'ancien maire de Saint-Étienne Gaël Perdriau remis en liberté",
+   "published": "2026-12-30T15:40:42+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ODcujNqqvxQ",
+   "source": "HugoDécrypte",
+   "title": "Les 10 films en tête du box-office en France en 2026",
+   "published": "2026-12-30T15:35:23+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "_wDz1ag4Ro8",
+   "source": "TF1 INFO",
+   "title": "Turquie : une campagne choc pour alerter les automobilistes",
+   "published": "2026-12-30T15:26:46+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "NrGsEiMN3HM",
+   "source": "franceinfo",
+   "title": "On sait désormais pourquoi la glace glisse",
+   "published": "2026-12-30T15:24:37+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "8RDC7ilEI3g",
+   "source": "Brut",
+   "title": "Vos photos et vidéos Memories Snapchat vont-elles disparaître dans quelques heures ?",
+   "published": "2026-12-30T15:06:51+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "K9-GpqPIyOE",
+   "source": "Le Parisien",
+   "title": "Piégés par de faux avis Google, ils font des heures de route pour... une flaque d’eau !",
+   "published": "2026-12-30T14:53:45+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Iy3A45rJQXw",
+   "source": "France 24",
+   "title": "États-Unis : de violentes tempêtes frappent la Californie de plein fouet",
+   "published": "2026-12-30T14:43:22+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "-FeWhR_fZ_0",
+   "source": "Libération",
+   "title": "Cocaïne, la traque - Partie 1",
+   "published": "2026-12-30T14:17:37+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "eaDdkT2XVPA",
+   "source": "Le Parisien",
+   "title": "Mort de Diogenes Vinicius, coéquipier de Neymar, dans un accident de bateau",
+   "published": "2026-12-30T14:12:54+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "3PQC-p5ENs8",
+   "source": "France 24",
+   "title": "Sénégal : Idrissa Seck veut bâtir une coalition d’opposition pour son retour en politique",
+   "published": "2026-12-30T14:12:15+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "uPbloFY1dfI",
+   "source": "franceinfo",
+   "title": "Guerre en Ukraine : les frappes m0rtelles se poursuivent",
+   "published": "2026-12-30T14:01:03+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "5ZCeM8QX9g8",
+   "source": "TF1 INFO",
+   "title": "Stationnement : ici, 3 amendes contestées sur 4 sont annulées !",
+   "published": "2026-12-30T13:30:10+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "btBJuWfjgow",
+   "source": "France 24",
+   "title": "Namibie : des enfants atteints de bec-de-lièvre opérés gratuitement",
+   "published": "2026-12-30T13:20:45+00:00",
    "story": null,
    "curated": false
   }
