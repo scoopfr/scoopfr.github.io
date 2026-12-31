@@ -83,6 +83,21 @@ window.SCOOP_DAYS['2026-12-31'] = {
           "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
           "titre": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
           "extrait": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/guerre-en-ukraine-moscou-et-kiev-liberent-chacun-350-prisonniers-pour-le-deuxieme-jour-consecutif-20261231",
+          "ajout": "21:00"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/monde/ukraine/4272949-20261231-guerre-ukraine-treve-globalement-respectee-ukrainiens-redoutent-frappes",
+          "ajout": "21:00"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/31/guerre-en-ukraine-echange-de-350-prisonniers-sur-fond-de-treve-fragile",
+          "ajout": "21:00"
         }
       ]
     },
@@ -151,6 +166,26 @@ window.SCOOP_DAYS['2026-12-31'] = {
           "url": "https://www.lemonde.fr/politique/article/2026/12/26/entre-emmanuel-macron-et-les-journalistes-l-histoire-d-une-grande-defiance_6825461_823448.html",
           "titre": "Entre Emmanuel Macron et les journalistes, l’histoire d’une grande défiance",
           "extrait": "« Macron, histoire d’une révolution manquée » (5/6). Durant dix ans, le chef de l’Etat a entretenu une relation ambivalente avec les journalistes, soit en leur refusant d’être les témoins de son action politique, soit en les choisissant pou..."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html",
+          "ajout": "21:00"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/france/20261231-pour-ses-derniers-v%C5%93ux-du-nouvel-an-macron-attendu-sur-les-grands-d%C3%A9fis-%C3%A0-venir",
+          "ajout": "21:00"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261231-direct-emmanuel-macron-adresse-ses-derniers-v%C5%93ux-aux-fran%C3%A7ais-en-tant-que-pr%C3%A9sident",
+          "ajout": "21:00"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/societe/4272842-20261231-direct-nouvel-an-derniers-voeux-macron-important-dispositif-securite-place",
+          "ajout": "21:00"
         }
       ]
     },
@@ -560,17 +595,26 @@ window.SCOOP_DAYS['2026-12-31'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/31/france-titres-la-plateforme-suspendue-apres-avoir-ete-visee-par-un-nouveau-piratage-le-ministere-de-l-interieur-enquete-sur-une-fuite-de-donnees_6826994_4408996.html", titre: 'France Titres : la plateforme suspendue après avoir été visée par un nouveau piratage, le ministère de l’intérieur enquête sur une fuite de données', extrait: 'Dans un échantillon mis en ligne par le pirate présumé, « Le Monde » a pu constater la présence de photographies de cartes d’identité, ainsi que des possibles données personnelles de demandeurs de permis de conduire, avec des adresses posta...' },
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/31/france-titres-la-plateforme-suspendue-apres-avoir-ete-visee-par-un-nouveau-piratage-le-ministere-de-l-interieur-enquete-sur-une-fuite-de-donnees_6826994_4408996.html",
+          "titre": "France Titres : la plateforme suspendue après avoir été visée par un nouveau piratage, le ministère de l’intérieur enquête sur une fuite de données",
+          "extrait": "Dans un échantillon mis en ligne par le pirate présumé, « Le Monde » a pu constater la présence de photographies de cartes d’identité, ainsi que des possibles données personnelles de demandeurs de permis de conduire, avec des adresses posta..."
+        },
         {
           "name": "AFP (via Le Figaro)",
           "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-le-site-france-titres-suspendu-a-la-suite-d-un-vol-de-donnees-20261231"
         },
         {
           "name": "La Croix",
-          "url": "https://www.la-croix.com/societe/cyberattaque-le-site-france-titres-suspendu-a-la-suite-d-un-vol-de-donnees-20261231", titre: 'Cyberattaque : le site France Titres suspendu à la suite d’un vol de données', extrait: 'Le ministère de l\'intérieur a annoncé jeudi 31 décembre la suspension temporaire du site France Titres, après la détection d\'une compromission de données personnelles sur le site de l’ANTS qui gère notamment les cartes d\'identité, passeport...' },
+          "url": "https://www.la-croix.com/societe/cyberattaque-le-site-france-titres-suspendu-a-la-suite-d-un-vol-de-donnees-20261231",
+          "titre": "Cyberattaque : le site France Titres suspendu à la suite d’un vol de données",
+          "extrait": "Le ministère de l'intérieur a annoncé jeudi 31 décembre la suspension temporaire du site France Titres, après la détection d'une compromission de données personnelles sur le site de l’ANTS qui gère notamment les cartes d'identité, passeport..."
+        },
         {
           "name": "BFMTV",
-          "url": "https://www.bfmtv.com/tech/cybersecurite/nous-avons-eu-une-intrusion-dans-le-systeme-de-france-titres-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-apres-une-suspicion-de-cyberattaque_AD-202612310225.html", titre: 'Le site France Titres suspendu "à titre conservatoire" après un incident de sécurité avec un vol de données', extrait: 'L\'ensemble des services de France Titres ne sont plus accessibles. Une mesure préventive prise par le ministère de l\'Intérieur après avoir eu connaissance d\'un incident de sécurité. Une enquête est en cours pour en déterminer l\'origine et l...' }
+          "url": "https://www.bfmtv.com/tech/cybersecurite/nous-avons-eu-une-intrusion-dans-le-systeme-de-france-titres-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-apres-une-suspicion-de-cyberattaque_AD-202612310225.html",
+          "titre": "Le site France Titres suspendu \"à titre conservatoire\" après un incident de sécurité avec un vol de données",
+          "extrait": "L'ensemble des services de France Titres ne sont plus accessibles. Une mesure préventive prise par le ministère de l'Intérieur après avoir eu connaissance d'un incident de sécurité. Une enquête est en cours pour en déterminer l'origine et l..."
+        }
       ]
     },
     {
@@ -581,17 +625,25 @@ window.SCOOP_DAYS['2026-12-31'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-enfant-tue-dans-des-frappes-de-drones-russes-a-kharkiv-pendant-la-treve_8351393.html#xtor=RSS-3-[lestitres]", titre: 'Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve', extrait: 'La Russie a accusé l\'Ukraine d\'avoir violé la trêve entrée en vigueur pour le Nouvel An, rapportant des centaines d\'attaques de drones et d\'artillerie.' },
-        {
-          "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261231-direct-la-russie-accuse-l-ukraine-d-avoir-viol%C3%A9-la-tr%C3%AAve-du-nouvel-an-avec-des-attaques-de-drones-et-d-artillerie", titre: 'DIRECT - En Ukraine, deux frappes de drones russes à Kharkiv pendant la trêve', extrait: 'La Russie a accusé, jeudi 31 décembre, l\'Ukraine d\'avoir violé la trêve entrée en vigueur entre leurs forces pour le Nouvel An, rapportant des centaines d\'attaques de drones et d\'artillerie. Des drones russes ont aussi frappé à deux reprise...' },
-        {
-          "name": "AFP (via Le Figaro)",
-          "url": "https://www.lefigaro.fr/international/ukraine-un-enfant-tue-a-kharkiv-dans-une-frappe-russe-en-pleine-treve-du-nouvel-an-selon-le-maire-20261231"
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-enfant-tue-dans-des-frappes-de-drones-russes-a-kharkiv-pendant-la-treve_8351393.html#xtor=RSS-3-[lestitres]",
+          "titre": "Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve",
+          "extrait": "La Russie a accusé l'Ukraine d'avoir violé la trêve entrée en vigueur pour le Nouvel An, rapportant des centaines d'attaques de drones et d'artillerie."
         },
         {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261231-direct-la-russie-accuse-l-ukraine-d-avoir-viol%C3%A9-la-tr%C3%AAve-du-nouvel-an-avec-des-attaques-de-drones-et-d-artillerie",
+          "titre": "DIRECT - En Ukraine, deux frappes de drones russes à Kharkiv pendant la trêve",
+          "extrait": "La Russie a accusé, jeudi 31 décembre, l'Ukraine d'avoir violé la trêve entrée en vigueur entre leurs forces pour le Nouvel An, rapportant des centaines d'attaques de drones et d'artillerie. Des drones russes ont aussi frappé à deux reprise..."
+        },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/international/ukraine-un-enfant-tue-a-kharkiv-dans-une-frappe-russe-en-pleine-treve-du-nouvel-an-selon-le-maire-20261231", titre: 'Ukraine : un enfant tué à Kharkiv dans une frappe russe en pleine trêve du Nouvel An, selon le maire', extrait: 'Un enfant a été tué et deux membres de sa famille blessés dans une frappe de drone russe à Kharkiv, ce jeudi 31 décembre, selon le maire de la ville ukrainienne, en pleine trêve du Nouvel An.' },
+        {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/europe/treve-du-nouvel-an-deja-bafouee-enfant-tue-a-kharkiv-echange-de-prisonniers-lactu-de-la-guerre-en-ukraine-ce-jeudi-31-decembre-20261231_2MTIRNM3AVGGJOZDP7JVTTURYM/", titre: 'Trêve du nouvel an déjà bafouée, enfant tué à Kharkiv, échange de prisonniers… L’actu de la guerre en Ukraine ce jeudi 31 décembre', extrait: 'L’essentiel des informations du jour sur la guerre entre la Russie et l’Ukraine.' }
+          "url": "https://www.liberation.fr/international/europe/treve-du-nouvel-an-deja-bafouee-enfant-tue-a-kharkiv-echange-de-prisonniers-lactu-de-la-guerre-en-ukraine-ce-jeudi-31-decembre-20261231_2MTIRNM3AVGGJOZDP7JVTTURYM/",
+          "titre": "Trêve du nouvel an déjà bafouée, enfant tué à Kharkiv, échange de prisonniers… L’actu de la guerre en Ukraine ce jeudi 31 décembre",
+          "extrait": "L’essentiel des informations du jour sur la guerre entre la Russie et l’Ukraine."
+        }
       ]
     },
     {
@@ -602,16 +654,38 @@ window.SCOOP_DAYS['2026-12-31'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html#xtor=RSS-3-[lestitres]", titre: 'Deux hommes interpellés après avoir crié "Allah Akbar" dans la cathédrale et une église de Strasbourg', extrait: 'Une équipe de déminage est sur place, après l\'interpellation de l\'individu jeudi. Ce dernier est connu des services de police.' },
+          "url": "https://www.franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html#xtor=RSS-3-[lestitres]",
+          "titre": "Deux hommes interpellés après avoir crié \"Allah Akbar\" dans la cathédrale et une église de Strasbourg",
+          "extrait": "Une équipe de déminage est sur place, après l'interpellation de l'individu jeudi. Ce dernier est connu des services de police."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/faits-divers/strasbourg-un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-plusieurs-rues-de-la-ville-evacuees-20261231", titre: 'Strasbourg : un homme interpellé après avoir crié «Allah akbar» dans la cathédrale, plusieurs rues de la ville évacuées', extrait: 'L’incident a entraîné l’évacuation de l’édifice religieux, un périmètre de sécurité a été installé pour permettre l’intervention des démineurs.' },
+          "url": "https://www.lefigaro.fr/faits-divers/strasbourg-un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-plusieurs-rues-de-la-ville-evacuees-20261231",
+          "titre": "Strasbourg : un homme interpellé après avoir crié «Allah akbar» dans la cathédrale, plusieurs rues de la ville évacuées",
+          "extrait": "L’incident a entraîné l’évacuation de l’édifice religieux, un périmètre de sécurité a été installé pour permettre l’intervention des démineurs."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/societe/a-strasbourg-la-cathedrale-evacuee-apres-quun-homme-a-crie-allah-akbar-le-suspect-interpelle-20261231_5BMVQSYOTRHUPAJEQY4HLJMWNE/", titre: 'A Strasbourg, la cathédrale évacuée après qu’un homme a crié «Allah akbar», le suspect interpellé', extrait: 'Notre-Dame a été évacuée vers 14 h 30 ce jeudi. Un individu a été arrêté et le périmètre est désormais bouclé. Plus tôt dans la journée, un autre homme avait été interpellé pour les mêmes faits dans une autre église de la ville.' },
+          "url": "https://www.liberation.fr/societe/a-strasbourg-la-cathedrale-evacuee-apres-quun-homme-a-crie-allah-akbar-le-suspect-interpelle-20261231_5BMVQSYOTRHUPAJEQY4HLJMWNE/",
+          "titre": "A Strasbourg, la cathédrale évacuée après qu’un homme a crié «Allah akbar», le suspect interpellé",
+          "extrait": "Notre-Dame a été évacuée vers 14 h 30 ce jeudi. Un individu a été arrêté et le périmètre est désormais bouclé. Plus tôt dans la journée, un autre homme avait été interpellé pour les mêmes faits dans une autre église de la ville."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/societe/4272947-20261231-strasbourg-homme-interpelle-apres-avoir-crie-allahou-akbar-cathedrale?at_medium=display&at_campaign=149", titre: 'Strasbourg : Un homme interpellé après avoir crié « Allahou akbar » dans la cathédrale', extrait: 'L’incident a entraîné l’évacuation de l’édifice religieux ainsi que de plusieurs artères de la vieille ville' }
+          "url": "https://www.20minutes.fr/societe/4272947-20261231-strasbourg-homme-interpelle-apres-avoir-crie-allahou-akbar-cathedrale?at_medium=display&at_campaign=149",
+          "titre": "Strasbourg : Un homme interpellé après avoir crié « Allahou akbar » dans la cathédrale",
+          "extrait": "L’incident a entraîné l’évacuation de l’édifice religieux ainsi que de plusieurs artères de la vieille ville"
+        },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/societe/article/2026/12/31/a-strasbourg-un-homme-interpelle-apres-avoir-crie-allahou-akbar-dans-la-cathedrale-aucun-objet-dangereux-decouvert_6827004_3224.html",
+          "ajout": "21:00"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/societe/faits-divers/un-homme-interpelle-a-strasbourg-apres-avoir-crie-allah-akbar-dans-la-cathedrale-4f8356cc-0525-11f2-9efb-48a3d252f214",
+          "ajout": "21:00"
+        }
       ]
     },
     {
