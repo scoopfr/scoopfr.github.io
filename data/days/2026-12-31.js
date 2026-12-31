@@ -265,6 +265,52 @@ window.SCOOP_DAYS['2026-12-31'] = {
           "name": "France 24",
           "url": "https://www.france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows", titre: 'CEO of Gucci owner Kering calls clients \'crazies\' to \'milk like cows\'', extrait: 'Kering CEO Luca de Meo apologised Wednesday for telling Gucci employees that big-spending luxury consumers were milked “like cows” as the luxury group scrambles to contain a controversy that sent its shares tumbling and threatens to derail ...' }
       ]
+    },
+    {
+      "tag": "Société",
+      "title": "Cyberattaque : le site des permis de conduire et celui des impôts suspendus par précaution",
+      "sujet": "Deux services publics en ligne fermés à titre préventif après une intrusion informatique",
+      "text": "Le ministre de l'Intérieur **Laurent Nuñez** a annoncé jeudi 31 décembre que le site de traitement des demandes de permis de conduire avait été **suspendu à titre préventif** mercredi soir, après une **intrusion** dans le système de **France Titres**, « sans qu'il y ait eu exfiltration de données ». Des vérifications sont en cours pour en déterminer l'origine et l'ampleur. De son côté, la Direction générale des Finances publiques a fermé le **site des impôts** à titre préventif **jusqu'au 4 janvier**, ce qui « répond à la doctrine de précaution demandée par le Premier ministre ».",
+      "why": "Une intrusion est un accès non autorisé à un système informatique ; l'exfiltration désigne le vol de données. Suspendre un service par précaution évite que l'attaque ne s'étende, au prix d'une gêne pour les usagers : le journaliste distingue ce qui est confirmé (la suspension, l'absence d'exfiltration selon le ministre) de ce qui reste à vérifier (l'origine de l'attaque).",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez_6826957_4408996.html", titre: 'Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Laurent Nuñez', extrait: '« Nous avons eu une intrusion dans le système de France Titres », plus précisément « le système qui gère les demandes de permis de conduire sans qu’il y ait eu exfiltration de données », a expliqué jeudi le ministre de l’intérieur.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/france/20261231-cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-pr%C3%A9ventivement-annonce-nu%C3%B1ez", titre: 'Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Nuñez', extrait: 'Le site de traitement des demandes de permis de conduire a été suspendu mercredi soir préventivement à la suite d\'une suspicion de cyberattaque, a annoncé jeudi Laurent Nuñez.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/actualite-france/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez-20261231"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/economie/economie-numerique/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-nunez-20261231_KFOHPSUN3FD2DJUTQVRUXDYWW4/", titre: 'Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Nuñez', extrait: 'Le ministre de l’Intérieur a annoncé ce jeudi 31 janvier que la suspension avait été décidée la veille au soir en raison d’une intrusion dans le système France Titres.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-radio-france-cyberattaques-le-site-des-impots-suspendu-a-titre-preventif-jusqu-au-4-janvier_8351087.html#xtor=RSS-3-[lestitres]", titre: 'Cyberattaques : le site des impôts suspendu à titre préventif jusqu\'au 4 janvier', extrait: 'Cette fermeture à titre préventif "répond à la doctrine de précaution demandée par le Premier ministre", précise jeudi la Direction générale des Finances publiques.' }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "La ministre déléguée à l'Apprentissage Sabrina Roubache démissionne du gouvernement",
+      "sujet": "Un départ surprise qui devance le remaniement annoncé",
+      "text": "**Sabrina Roubache**, ministre déléguée chargée de l'Apprentissage et proche d'**Emmanuel Macron**, a présenté sa démission. Dans sa lettre de départ, elle remercie le chef de l'État pour la « confiance » qu'il lui a accordée et annonce retourner « à la vie civile, à [son] métier de chef d'entreprise et à [sa] vie de maman ». Selon Libération, cette démission est effective à partir de ce jeudi 31 décembre ; Le Monde évoque un remaniement du gouvernement au cours des prochaines semaines.",
+      "why": "Un ministre ou un ministre délégué peut démissionner : la lettre de démission est remise au chef de l'État, qui nomme aux fonctions gouvernementales sur proposition du Premier ministre. Un remaniement change la composition du gouvernement sans élection : le journaliste rapporte ce qui est annoncé (« vers un remaniement ») sans en dater les décisions.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/30/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-a-presente-sa-demission_6826644_823448.html", titre: 'Sabrina Roubache, ministre déléguée chargée de l’apprentissage, a présenté sa démission ; vers un remaniement du gouvernement au cours des prochaines semaines', extrait: 'Elle remercie, dans sa lettre de départ, le chef de l’Etat pour la « confiance » qu’il lui a accordée et annonce retourner « à la vie civile, à [son] métier de chef d’entreprise et à [sa] vie de maman ».' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-20261230", titre: '«J’arrête la politique pour l’instant»: la ministre déléguée chargée de l’Apprentissage, Sabrina Roubache, quitte le gouvernement', extrait: 'Dans sa lettre de démission remise mercredi, elle remercie Emmanuel Macron pour la «confiance» qu’il lui a accordée depuis dix ans et annonce retourner «à la vie civile, à (son) métier de chef d’entreprise et à (sa) vie de maman».' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/demission-surprise-de-la-ministre-sabrina-roubache-proche-du-chef-de-letat-20261231_5JKESKPPKNFBZC5XDGRBXMCZRM/", titre: 'Démission surprise de Sabrina Roubache, ministre atypique qui devance le remaniement', extrait: 'La démission de cette Marseillaise fidèle d’Emmanuel Macron, qui n’était «pas très à l’aise» avec la gestion de la crise des lycéens, est «effective» à partir de ce jeudi 31 décembre.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/politique/4272828-20261231-proche-macron-sabrina-roubache-ministre-enseignement-professionnel-apprentissage-demissionne?at_medium=display&at_campaign=149", titre: 'Sabrina Roubache, ministre de l’Enseignement professionnel et proche de Macron, démissionne', extrait: 'Dix mois après son retour au gouvernement, Sabrina Roubache a démissionné ce mercredi. Cette proche d’Emmanuel Macron souhaite retrouver sa vie de cheffe d’entreprise et de mère de famille' }
+      ]
     }
   ],
   "memo": [
@@ -873,8 +919,112 @@ window.SCOOP_DAYS['2026-12-31'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Cyberattaque et démission",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Que s'est-il passé dans le système France Titres, selon Laurent Nuñez ?",
+          "c": [
+            "Une intrusion, sans exfiltration de données selon le ministre",
+            "Une panne électrique générale",
+            "Un vol de données confirmé",
+            "Un simple changement de logiciel"
+          ],
+          "a": 0,
+          "x": "Le ministre parle d'une intrusion « sans qu'il y ait eu exfiltration de données ».",
+          "qv": [
+            "Quel mot le ministre emploie-t-il pour décrire l'incident chez France Titres ?",
+            "Selon Laurent Nuñez, des données ont-elles été extraites du système ?",
+            "Quel système est visé par l'intrusion annoncée jeudi ?",
+            "Que précise le ministre de l'Intérieur sur les données ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Jusqu'à quand le site des impôts est-il fermé à titre préventif ?",
+          "c": [
+            "Jusqu'au 4 janvier",
+            "Jusqu'au 31 décembre",
+            "Jusqu'au 15 janvier",
+            "Pour une durée indéterminée"
+          ],
+          "a": 0,
+          "x": "La DGFiP annonce une suspension préventive jusqu'au 4 janvier.",
+          "qv": [
+            "Quelle administration a fermé son site à titre préventif ?",
+            "Quelle date marque la fin de la fermeture préventive du site des impôts ?",
+            "Quelle « doctrine » la DGFiP invoque-t-elle pour fermer son site ?",
+            "Qui a demandé une doctrine de précaution selon la DGFiP ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle fonction occupait Sabrina Roubache dans le gouvernement ?",
+          "c": [
+            "Ministre déléguée chargée de l'Apprentissage",
+            "Ministre de l'Intérieur",
+            "Porte-parole du gouvernement",
+            "Première ministre"
+          ],
+          "a": 0,
+          "x": "Elle était ministre déléguée chargée de l'Apprentissage.",
+          "qv": [
+            "Quel portefeuille Sabrina Roubache détenait-elle ?",
+            "Quel membre du gouvernement a présenté sa démission ?",
+            "De quel domaine la ministre démissionnaire était-elle chargée ?",
+            "À quel poste Sabrina Roubache a-t-elle renoncé ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Sabrina Roubache dit retourner à son métier de chef d'entreprise.",
+          "a": true,
+          "x": "Sa lettre évoque « son métier de chef d'entreprise ».",
+          "vv": [
+            {
+              "q": "Elle annonce rejoindre un autre ministère.",
+              "a": false,
+              "x": "Elle retourne à la vie civile."
+            },
+            {
+              "q": "Sa lettre remercie Emmanuel Macron pour sa confiance.",
+              "a": true,
+              "x": "Elle le remercie pour la « confiance » accordée."
+            },
+            {
+              "q": "Le Monde évoque un remaniement dans les prochaines semaines.",
+              "a": true,
+              "x": "Le titre du Monde parle d'un remaniement à venir."
+            },
+            {
+              "q": "Elle a démissionné pour se présenter à la présidentielle.",
+              "a": false,
+              "x": "Aucune rédaction ne donne cette raison."
+            }
+          ]
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nLe ministre de l'Intérieur Laurent Nuñez a annoncé jeudi que le site de traitement des demandes de permis de conduire avait été suspendu à titre préventif mercredi soir, après une intrusion dans le système de France Titres, sans exfiltration de données selon lui. Des vérifications sont en cours.\n\nÉcris un **chapô** de 200 signes maximum.",
+          "max": 200,
+          "model": "Le site des permis de conduire est suspendu par précaution après une intrusion dans le système de France Titres, annonce Laurent Nuñez, sans vol de données selon lui.",
+          "crit": [
+            "Moins de 200 signes",
+            "La suspension préventive et l'intrusion",
+            "Le ministre identifié",
+            "Aucun fait inventé"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [],
-  "updates": []
+  "updates": [
+    {"at": "11:00", "stories": [10, 11]}
+  ]
 };
