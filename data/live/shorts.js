@@ -1,13 +1,21 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-31T12:53:01.087Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-31T20:24:29.702Z' }, /*DATA*/{
  "date": "2026-12-31",
  "videos": [
   {
-   "id": "uawZbBeWkvg",
-   "source": "euronews",
-   "title": "Russie-Ukraine : une trêve négociée par Washington entre en vigueur pour le Nouvel An",
-   "published": "2026-12-31T10:45:58+00:00",
+   "id": "zj9BxCKiRWs",
+   "source": "France 24",
+   "title": "La trêve de Nouvel An en vigueur entre l'Ukraine et la Russie",
+   "published": "2026-12-31T13:32:27+00:00",
    "story": 0,
+   "curated": false
+  },
+  {
+   "id": "Uqx2PdNvaCk",
+   "source": "HugoDécrypte",
+   "title": "Emmanuel Macron revient sur les 10 dernières années pour ses vœux 2027",
+   "published": "2026-12-31T19:49:19+00:00",
+   "story": 2,
    "curated": false
   },
   {
@@ -27,298 +35,290 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-31T12:53:01.087Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "aaWUDJQdCVA",
-   "source": "franceinfo",
-   "title": "La tempête Eric perturbe le Nouvel An",
-   "published": "2026-12-31T07:02:05+00:00",
+   "id": "mjGaWAzFZ9g",
+   "source": "TF1 INFO",
+   "title": "Tempête Eric : un réveillon en alerte",
+   "published": "2026-12-31T19:08:51+00:00",
    "story": 6,
    "curated": false
   },
   {
-   "id": "toSQrkm5fts",
-   "source": "franceinfo",
-   "title": "La patron de Kering s'excuse après des propos polémiques",
-   "published": "2026-12-31T12:00:50+00:00",
+   "id": "r1JoeK9ih5Q",
+   "source": "euronews",
+   "title": "Incendie de Crans-Montana : survivants et proches des victimes se recueillent un an après le drame",
+   "published": "2026-12-31T13:21:58+00:00",
+   "story": 7,
+   "curated": false
+  },
+  {
+   "id": "FbtDLVKP-r4",
+   "source": "Le Monde",
+   "title": "Polémique chez Kering après une vidéo où Luca de Meo traite ses clients de « vaches » à lait",
+   "published": "2026-12-31T16:42:29+00:00",
    "story": 9,
    "curated": false
   },
   {
-   "id": "6BcUe5Wjicg",
+   "id": "O93Bj7cR2fc",
+   "source": "TF1 INFO",
+   "title": "Turquie : au moins 23 morts et 25 blessés dans un accident d'autocar de tourisme",
+   "published": "2026-12-31T15:06:51+00:00",
+   "story": 14,
+   "curated": false
+  },
+  {
+   "id": "0TIfD7dP2Q0",
+   "source": "Le Monde",
+   "title": "En Ukraine, un drone russe tue un adolescent durant la trêve",
+   "published": "2026-12-31T18:26:42+00:00",
+   "story": 16,
+   "curated": false
+  },
+  {
+   "id": "i27KHMUAPVA",
+   "source": "Le Parisien",
+   "title": "Panique à Strasbourg après un cri « Allah akbar » dans la cathédrale",
+   "published": "2026-12-31T17:47:07+00:00",
+   "story": 17,
+   "curated": false
+  },
+  {
+   "id": "X8vCA9Nlo5k",
+   "source": "euronews",
+   "title": "Cachemire indien : au moins 65 morts dans une avalanche, selon les autorités",
+   "published": "2026-12-31T16:52:23+00:00",
+   "story": 18,
+   "curated": false
+  },
+  {
+   "id": "1_s-HFzj1Kg",
+   "source": "TF1 INFO",
+   "title": "Pyrénées-Atlantiques : un carambolage fait une trentaine de blessés dont deux dans un état grave",
+   "published": "2026-12-31T20:15:31+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "VwzA9Adw9gM",
+   "source": "France Inter",
+   "title": "Retrait de la Finul au sud-Liban : et après ?",
+   "published": "2026-12-31T20:00:14+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "pJczynaJgDU",
+   "source": "France 24",
+   "title": "Le vote, pour quoi faire ? Parole aux jeunes",
+   "published": "2026-12-31T20:00:12+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "inKK7ZFajw0",
+   "source": "France Inter",
+   "title": "Quels sont les atouts des fêtes costumées ? #newyear #fête",
+   "published": "2026-12-31T19:30:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "M6mZtwASo2Q",
+   "source": "Le Parisien",
+   "title": "Nouvel An : ces pays sont déjà passés en 2027",
+   "published": "2026-12-31T19:02:34+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "-IVQluWmQKA",
+   "source": "franceinfo",
+   "title": "L'échange de prisonniers de guerre",
+   "published": "2026-12-31T19:01:03+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "dm9IiQmUhJU",
    "source": "TV5MONDE Info",
-   "title": "Cuba : témoignages exclusifs d'habitants",
-   "published": "2026-12-31T12:35:37+00:00",
+   "title": "Gabon : des étrangers bientôt expulsés",
+   "published": "2026-12-31T19:00:06+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "MCTmjVUGC9M",
-   "source": "HugoDécrypte",
-   "title": "Une “bombe météorologique” se dirige vers la France",
-   "published": "2026-12-31T12:27:53+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "HmqO7XwmP4w",
+   "id": "oSPYNpct6D8",
    "source": "France 24",
-   "title": "Niger : les Mahamid sommés de quitter le pays avant le 31 décembre",
-   "published": "2026-12-31T12:09:59+00:00",
+   "title": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR",
+   "published": "2026-12-31T18:47:58+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "-6EDZPXT-OU",
-   "source": "France Inter",
-   "title": "Pourquoi financer la recherche fondamentale est-il fondamental ?",
-   "published": "2026-12-31T12:00:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "i5AH3OZBibE",
-   "source": "franceinfo",
-   "title": "Ian Brossat, invité du 8.30 franceinfo",
-   "published": "2026-12-31T11:01:50+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "6S6jXyt2SxU",
-   "source": "France Inter",
-   "title": "Rima Abdul Malak : \"Le silence nous empêchait de dormir\"",
-   "published": "2026-12-31T11:00:28+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "KPNFSEetwoE",
+   "id": "U53gY4Bwqxw",
    "source": "TF1 INFO",
-   "title": "Cette commune fête le réveillon 24 heures en avance !",
-   "published": "2026-12-31T10:51:11+00:00",
+   "title": "Sébastien Lecornu embarque sur une pirogue en Guyane",
+   "published": "2026-12-31T18:08:10+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "nh1cApjIAXI",
-   "source": "France 24",
-   "title": "Turquie : un autocar de tourisme chute dans un ravin, 23 morts",
-   "published": "2026-12-31T10:24:21+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "CdZU_wQgwrU",
-   "source": "Brut",
-   "title": "Voici ce qui va coûter plus cher en 2027.",
-   "published": "2026-12-31T10:06:47+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "gixpQaFQJFM",
+   "id": "cmPMLwT6p_E",
    "source": "franceinfo",
-   "title": "Nouvel An 2027 : 93 000 policiers et gendarmes mobilisés",
-   "published": "2026-12-31T10:03:27+00:00",
+   "title": "La photo étonnante de Kim Jong-un",
+   "published": "2026-12-31T18:01:03+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "6-wG3VMAYcc",
+   "id": "2jigaNC9Xpg",
    "source": "France Inter",
-   "title": "[Rediffusion] David Castello-Lopes et les personnes célèbres",
-   "published": "2026-12-31T09:00:05+00:00",
+   "title": "[Rediffusion] \"Achetez du dissolvant et respectez les femmes !\" #nails #humor",
+   "published": "2026-12-31T17:30:29+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "XaTD-tzWASk",
+   "id": "GU7UVLgnFLY",
+   "source": "TF1 INFO",
+   "title": "Des nuages multicolores dans le ciel de Scandinavie",
+   "published": "2026-12-31T17:30:11+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "D4Y2vdAgfQM",
    "source": "franceinfo",
-   "title": "Des nuages nacrés aux couleurs irisées dans le ciel d'Oslo",
-   "published": "2026-12-31T08:07:52+00:00",
+   "title": "Un \"Dry Festival\" pour les boissons sans alcool",
+   "published": "2026-12-31T17:01:15+00:00",
    "story": null,
    "curated": false
   },
   {
-   "id": "FyIfjBwy30Y",
+   "id": "DK1GO7ENg34",
+   "source": "France Inter",
+   "title": "Marie-Pierre Planchon : les images générées par IA \"abîment l'imagination\"",
+   "published": "2026-12-31T17:00:37+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "yeBAzmIT_Is",
+   "source": "TF1 INFO",
+   "title": "Amis depuis 40 ans, ils se rencontrent pour la première fois !",
+   "published": "2026-12-31T16:45:40+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "ObUGKxDUDhc",
+   "source": "France Inter",
+   "title": "[Édito] Que peut-il encore se passer à 101 jours de l'élection présidentielle ?",
+   "published": "2026-12-31T16:45:10+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "SIqtRTUk1lY",
+   "source": "France 24",
+   "title": "2027 ! Les premières festivités en Australie et Nouvelle-Zélande",
+   "published": "2026-12-31T16:39:04+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "mhax4mO6qHo",
+   "source": "France 24",
+   "title": "Sénégal : une jeune pâtissière met en valeur les produits locaux",
+   "published": "2026-12-31T16:20:48+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "L5YRDZZYAOo",
+   "source": "TF1 INFO",
+   "title": "Faut-il interdire les courses de lévriers ?",
+   "published": "2026-12-31T16:00:47+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Q2FDHUUDdo8",
+   "source": "Le Parisien",
+   "title": "Gaz, santé, transports : ce qui change au 1er janvier 2027",
+   "published": "2026-12-31T15:34:12+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "gWnp_lcgpaw",
+   "source": "franceinfo",
+   "title": "Nadir Hifi, l'autre star du basket français",
+   "published": "2026-12-31T15:30:12+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "UCWMI9wo5wk",
+   "source": "TF1 INFO",
+   "title": "Un an après la tragédie, Crans-Montana se recueille",
+   "published": "2026-12-31T15:08:11+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "PFT9Zh0M-KY",
+   "source": "franceinfo",
+   "title": "Derniers vœux d'E. Macron : déjà des départs",
+   "published": "2026-12-31T14:30:56+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "CzB_Ehvl-78",
+   "source": "Brut",
+   "title": "Est-ce qu’on a le droit de tirer des feux d’artifice le soir du Nouvel An ?",
+   "published": "2026-12-31T14:11:49+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "0a-4MKbLJLc",
+   "source": "TV5MONDE Info",
+   "title": "Soudan : risque d'extension du conflit ?",
+   "published": "2026-12-31T14:11:21+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "LPdcCtIdPbw",
+   "source": "AFP",
+   "title": "Punch, Merlin, \"Trump\" : ces animaux ont fait l'actualité en 2026",
+   "published": "2026-12-31T14:00:52+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "QEoDnqIINdk",
+   "source": "RFI",
+   "title": "Haïti : pourquoi la Côte d’Ivoire envoie-t-elle ses militaires contre les gangs ? #cotedivoire",
+   "published": "2026-12-31T14:00:24+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "LHIPGedZUQY",
+   "source": "franceinfo",
+   "title": "Crans-Montana : l'émotion un après",
+   "published": "2026-12-31T13:37:56+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "RSQaztPM5Ws",
    "source": "Libération",
-   "title": "Thomas Legrand imagine les \"Avoeux\" du président de la république.",
-   "published": "2026-12-31T07:30:19+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "W3_ECkrnzro",
-   "source": "France Culture",
-   "title": "Israël-Palestine : comment sortir des cycles de vengeance ?",
-   "published": "2026-12-31T06:00:25+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "nygpXIUtBAo",
-   "source": "Brut",
-   "title": "Ils nous ont quittés en 2026.",
-   "published": "2026-12-31T05:01:48+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "_NSisbtgfHM",
-   "source": "franceinfo",
-   "title": "Peine de mort au Japon",
-   "published": "2026-12-31T05:01:24+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "9XK9HJAgEqQ",
-   "source": "TF1 INFO",
-   "title": "Ils nous ont quittés en 2026...",
-   "published": "2026-12-31T05:00:26+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "S5S-LP1zKDg",
-   "source": "TF1 INFO",
-   "title": "Un appartement saccagé en une nuit par des locataires à Rouen",
-   "published": "2026-12-30T21:39:56+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "yhNWDYg7NMQ",
-   "source": "Brut",
-   "title": "On a fait passer un test de culture G à Émilien, le champion des 12 Coups de midi",
-   "published": "2026-12-30T21:31:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Cv66Kjsxz6A",
-   "source": "France Inter",
-   "title": "La lumière rouge, piste prometteuse contre le déclin cognitif ?",
-   "published": "2026-12-30T21:00:14+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "YkaU2vUoN8Q",
-   "source": "TF1 INFO",
-   "title": "Vendée : sauvetage d'urgence en cours pour un cargo",
-   "published": "2026-12-30T20:15:38+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Mw4TuG75ekA",
-   "source": "franceinfo",
-   "title": "Au Japon, les cafés à animaux soulèvent l'inquiétude des autorités",
-   "published": "2026-12-30T20:00:47+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "QluvWaWxl8A",
-   "source": "France 24",
-   "title": "Des jeunes de lycée pro au Panthéon",
-   "published": "2026-12-30T20:00:21+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "fseNmYJ6RXc",
-   "source": "euronews",
-   "title": "Migrants : une unité maritime française pour intercepter les embarcations en mer",
-   "published": "2026-12-30T19:11:22+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "C9dGuTn5IjU",
-   "source": "Brut",
-   "title": "Il sera désormais interdit de stationner à moins de 5m d’un passage piéton.",
-   "published": "2026-12-30T19:01:56+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "AL8zK3-qB0g",
-   "source": "franceinfo",
-   "title": "Un repas de fête 100% végétal",
-   "published": "2026-12-30T19:01:19+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "3OMR1VtPbWA",
-   "source": "France Inter",
-   "title": "Le président du PSG peut-il venir en aide au journaliste Christophe Gleizes, détenu en Algérie ?",
-   "published": "2026-12-30T19:00:17+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Z6ylIEQ2svM",
-   "source": "Le Parisien",
-   "title": "Le défi du « bouncing apple » force des écoles à rationner les fourchettes en plastique",
-   "published": "2026-12-30T18:15:26+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "HlhFTfR_HeE",
-   "source": "franceinfo",
-   "title": "Netanyahou squatte-t-il le logement de fonction ?",
-   "published": "2026-12-30T18:00:46+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "XHWIS2qIOJg",
-   "source": "euronews",
-   "title": "Russie-Ukraine : 350 prisonniers de chaque camp échangés mercredi",
-   "published": "2026-12-30T17:59:10+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "fTrsRLrGnw4",
-   "source": "LCI",
-   "title": "Un mercenaire russe témoigne auprès de TF1 / LCI",
-   "published": "2026-12-30T17:57:09+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "_CNQXY5ydpo",
-   "source": "France Culture",
-   "title": "Comment envisager l’après-Poutine en Russie ?",
-   "published": "2026-12-30T17:30:18+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "X_OQwFpi1A8",
-   "source": "franceinfo",
-   "title": "Pendant six jours, Evelyne est restée prisonnière de son appartement",
-   "published": "2026-12-30T17:18:51+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "gQaDQILVEIg",
-   "source": "Le Parisien",
-   "title": "Chine : les images impressionnantes d'une grande roue en feu",
-   "published": "2026-12-30T17:15:17+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "0Qp_wmzjXvI",
-   "source": "France 24",
-   "title": "Ukraine : dernière phase du plus grand échange de prisonniers avec la Russie",
-   "published": "2026-12-30T17:02:07+00:00",
+   "title": "Fast fashion : les influenceurs bientôt sanctionnés",
+   "published": "2026-12-31T13:33:05+00:00",
    "story": null,
    "curated": false
   }
