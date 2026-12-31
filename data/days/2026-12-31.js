@@ -613,6 +613,66 @@ window.SCOOP_DAYS['2026-12-31'] = {
           "name": "20 Minutes",
           "url": "https://www.20minutes.fr/societe/4272947-20261231-strasbourg-homme-interpelle-apres-avoir-crie-allahou-akbar-cathedrale?at_medium=display&at_campaign=149", titre: 'Strasbourg : Un homme interpellé après avoir crié « Allahou akbar » dans la cathédrale', extrait: 'L’incident a entraîné l’évacuation de l’édifice religieux ainsi que de plusieurs artères de la vieille ville' }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Inde : au moins 65 morts dans une avalanche au Cachemire",
+      "sujet": "Une avalanche en pleine tempête hivernale dans l'Himalaya indien",
+      "text": "Une avalanche a frappé la **vallée de Gurez**, dans la partie indienne du **Cachemire**. Selon le ministre indien des Sciences cité par Le Monde, elle a fait **au moins 65 morts** ; France 24 reprend ce bilan des autorités. Le village aurait été touché dimanche, mais une coupure des communications a retardé l'information. Plus tôt jeudi, RFI et Radio-Canada faisaient état d'un bilan de 28 morts et de 60 disparus : le bilan s'est donc alourdi. La région himalayenne subit une intense tempête hivernale, qui avait déjà causé 30 morts.",
+      "why": "Un bilan provisoire évolue souvent dans les premières heures d'une catastrophe : les journalistes datent et attribuent chaque chiffre (« selon les autorités », « selon le ministre »).",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/31/avalanche-dans-le-cachemire-au-moins-65-personnes-sont-mortes-selon-le-ministre-des-sciences-indien_6826978_3244.html",
+          "titre": "Avalanche dans le Cachemire : au moins 65 personnes sont mortes, selon le ministre des sciences indien",
+          "extrait": "L’avalanche aurait frappé un village dimanche, mais une coupure des communications a retardé la transmission aux autorités indiennes. Cette région himalayenne est en proie à une intense tempête hivernale, qui avait déjà causé 30 morts."
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-inde-au-moins-65-morts-dans-une-avalanche-dans-le-cachemire",
+          "titre": "Inde : au moins 65 morts dans une avalanche dans le Cachemire",
+          "extrait": "Au moins 65 personnes ont péri dans une avalanche dans la vallée de Gurez, dans la partie indienne du Cachemire, ont déclaré les autorités indiennes jeudi."
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/asie-pacifique/20261231-inde-une-avalanche-dans-la-r%C3%A9gion-du-cachemire-fait-de-nombreux-morts-des-dizaines-de-personnes-port%C3%A9es-disparues",
+          "titre": "Inde: une avalanche dans la région du Cachemire fait de nombreux morts, des dizaines de personnes portées disparues",
+          "extrait": "Au moins 28 personnes sont mortes et 60 autres sont portées disparues après une puissante avalanche survenue dans le village de Gurez, au Cachemire sous administration indienne."
+        },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2310564/cachemire-inde-avalanche-tempete",
+          "titre": "Au moins 28 personnes auraient péri dans une avalanche au Cachemire indien",
+          "extrait": "Certaines régions ont été ensevelies sous près de 4 mètres de neige."
+        }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "La Turquie se sépare de ses batteries antiaériennes russes S-400",
+      "sujet": "Un pas vers l'achat d'avions de chasse américains F-35",
+      "text": "Le ministère turc de la Défense a annoncé mercredi 30 décembre que le système de défense aérienne russe **S-400** a quitté le territoire turc, après plusieurs semaines de tractations (RFI). Pour Le Monde, la Turquie met fin à **dix ans de tensions avec les États-Unis** : elle espère ainsi acquérir des avions de chasse américains **F-35**, dont elle avait été privée. Le New York Times précise qu'Ankara convoitait de longue date cet appareil, qui lui était interdit tant que les armes russes étaient sur son sol.",
+      "why": "Les S-400 avaient instillé le doute sur la fiabilité de la Turquie comme alliée au sein de l'OTAN : acheter du matériel militaire russe, c'est aussi un choix diplomatique.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/31/apres-dix-ans-de-tensions-avec-les-etats-unis-la-turquie-se-separe-de-ses-missiles-russes-s-400_6826984_3210.html",
+          "titre": "Après dix ans de tensions avec les Etats-Unis, la Turquie se sépare de ses batteries antiaériennes russes S-400",
+          "extrait": "Ce dossier empoisonné avait instillé le doute sur la fiabilité d’Ankara comme allié de l’OTAN. En renonçant à ce système sol-air, la Turquie espère acquérir des avions de chasse américains F-35."
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20261230-la-turquie-se-s%C3%A9pare-de-ses-syst%C3%A8mes-antia%C3%A9riens-russes-s-400-et-fait-un-pas-vers-l-obtention-d-avions-f-35",
+          "titre": "La Turquie se sépare de ses systèmes antiaériens russes S-400 et fait un pas vers l'obtention d'avions F-35",
+          "extrait": "Après plusieurs semaines de tractations, le ministère turc de la Défense a annoncé, mercredi 30 décembre 2026, que le système de défense aérienne russe S-400 a quitté le territoire turc."
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
+          "titre": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
+          "extrait": "The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil."
+        }
+      ]
     }
   ],
   "memo": [
@@ -1532,6 +1592,79 @@ window.SCOOP_DAYS['2026-12-31'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Selon le ministre indien des Sciences cité par Le Monde, combien de personnes sont mortes dans l'avalanche du Cachemire ?",
+          "c": [
+            "Au moins 28",
+            "Au moins 65",
+            "Au moins 30",
+            "Au moins 100"
+          ],
+          "a": 1,
+          "x": "Le Monde et France 24 : au moins 65 morts. Le chiffre de 28 morts était un bilan antérieur (RFI, Radio-Canada)."
+        },
+        {
+          "t": "vf",
+          "q": "L'avalanche a frappé la vallée de Gurez, dans la partie indienne du Cachemire.",
+          "a": true,
+          "x": "C'est ce que rapporte France 24."
+        },
+        {
+          "t": "input",
+          "q": "Dans quelle vallée du Cachemire indien l'avalanche a-t-elle eu lieu ? (un mot)",
+          "a": [
+            "Gurez"
+          ],
+          "x": "France 24 : « la vallée de Gurez »."
+        },
+        {
+          "t": "qcm",
+          "q": "De quel système antiaérien la Turquie s’est-elle séparée, selon son ministère de la Défense ?",
+          "c": [
+            "Le S-400 russe",
+            "Le Patriot américain",
+            "Le SAMP/T français",
+            "L'Iron Dome"
+          ],
+          "a": 0,
+          "x": "RFI : le système de défense aérienne russe S-400 a quitté le territoire turc."
+        },
+        {
+          "t": "vf",
+          "q": "La Turquie espère, en renonçant aux S-400, acquérir des avions de chasse américains F-35.",
+          "a": true,
+          "x": "C'est ce qu'écrivent Le Monde, RFI et le New York Times."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre du Monde : « Après dix ans de tensions avec les Etats-Unis, la Turquie se sépare de ses batteries antiaériennes russes _____ »",
+          "a": [
+            "S-400",
+            "S400"
+          ],
+          "x": "Titre exact du Monde : « … batteries antiaériennes russes S-400 »."
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Inde : au moins 65 morts dans une avalanche au Cachemire\n\nLe Monde : « L’avalanche aurait frappé un village dimanche, mais une coupure des communications a retardé la transmission aux autorités indiennes. Cette région himalayenne est en proie à une intense tempête hivernale, qui avait déjà causé 30 morts. »\n\nFrance 24 : « Au moins 65 personnes ont péri dans une avalanche dans la vallée de Gurez, dans la partie indienne du Cachemire, ont déclaré les autorités indiennes jeudi. »\n\nÉcris un chapô de 300 signes maximum à partir de ces citations uniquement.",
+          "model": "**Chapô :** Au moins 65 personnes sont mortes dans une avalanche dans la vallée de Gurez, dans le Cachemire indien, ont indiqué jeudi les autorités. Le village aurait été touché dimanche, mais une coupure des communications a retardé l'alerte.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [],
@@ -1557,6 +1690,13 @@ window.SCOOP_DAYS['2026-12-31'] = {
         15,
         16,
         17
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        18,
+        19
       ]
     }
   ]
