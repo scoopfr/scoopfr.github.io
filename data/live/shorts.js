@@ -1,5 +1,5 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-30T20:02:27.597Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2026-12-31T01:29:53.410Z' }, /*DATA*/{
  "date": "2026-12-30",
  "videos": [
   {
@@ -48,6 +48,38 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-30T20:02:27.597Z' }, /*DAT
    "title": "Cuba : la crainte de nouvelles frappes américaines assombrit le Nouvel An",
    "published": "2026-12-30T14:32:26+00:00",
    "story": 16,
+   "curated": false
+  },
+  {
+   "id": "S5S-LP1zKDg",
+   "source": "TF1 INFO",
+   "title": "Un appartement saccagé en une nuit par des locataires à Rouen",
+   "published": "2026-12-30T21:39:56+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "yhNWDYg7NMQ",
+   "source": "Brut",
+   "title": "On a fait passer un test de culture G à Émilien, le champion des 12 Coups de midi",
+   "published": "2026-12-30T21:31:37+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Cv66Kjsxz6A",
+   "source": "France Inter",
+   "title": "La lumière rouge, piste prometteuse contre le déclin cognitif ?",
+   "published": "2026-12-30T21:00:14+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "YkaU2vUoN8Q",
+   "source": "TF1 INFO",
+   "title": "Vendée : sauvetage d'urgence en cours pour un cargo",
+   "published": "2026-12-30T20:15:38+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -103,14 +135,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-30T20:02:27.597Z' }, /*DAT
    "source": "Le Parisien",
    "title": "Le défi du « bouncing apple » force des écoles à rationner les fourchettes en plastique",
    "published": "2026-12-30T18:15:26+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "qnYmlml5EI4",
-   "source": "Brut",
-   "title": "Cet appartement Airbnb à Rouen a été saccagé après une soirée.",
-   "published": "2026-12-30T18:09:36+00:00",
    "story": null,
    "curated": false
   },
@@ -295,30 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-30T20:02:27.597Z' }, /*DAT
    "source": "France 24",
    "title": "Sénégal : Idrissa Seck veut bâtir une coalition d’opposition pour son retour en politique",
    "published": "2026-12-30T14:12:15+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "uPbloFY1dfI",
-   "source": "franceinfo",
-   "title": "Guerre en Ukraine : les frappes m0rtelles se poursuivent",
-   "published": "2026-12-30T14:01:03+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "5ZCeM8QX9g8",
-   "source": "TF1 INFO",
-   "title": "Stationnement : ici, 3 amendes contestées sur 4 sont annulées !",
-   "published": "2026-12-30T13:30:10+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "btBJuWfjgow",
-   "source": "France 24",
-   "title": "Namibie : des enfants atteints de bec-de-lièvre opérés gratuitement",
-   "published": "2026-12-30T13:20:45+00:00",
    "story": null,
    "curated": false
   }
