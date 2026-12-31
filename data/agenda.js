@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2026-12-30T09:05:00+01:00",
-  "from": "2026-12-30",
-  "to": "2027-01-06",
+  "updated": "2026-12-31T08:43:00+01:00",
+  "from": "2026-12-31",
+  "to": "2027-01-07",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -125,6 +125,25 @@ window.SCOOP_AGENDA = {
           }
         ],
         "heure": "17:00"
+      },
+      {
+        "id": "bdx-2027-01-07-edgar-moreau",
+        "date": "2027-01-07",
+        "heure": "20:00",
+        "titre": "Concert de l'Orchestre national Bordeaux Aquitaine avec le violoncelliste Edgar Moreau (Berlioz, Dutilleux, Franck)",
+        "lieu": "Auditorium de Bordeaux, 8-13 cours Georges-Clemenceau",
+        "type": "culture",
+        "note": "Direction Joseph Swensen selon JDS ; de 10 à 50 €. Rencontre avec Edgar Moreau la veille, mercredi 6 janvier à 17 h, au Grand-Théâtre (Les Amis de l'ONBA), selon Unidivers et JDS.",
+        "sources": [
+          {
+            "name": "Unidivers",
+            "url": "https://unidivers.fr/event/edgar-moreau-auditorium-de-bordeaux-bordeaux-2027-01-07t2000000100/"
+          },
+          {
+            "name": "JDS Bordeaux",
+            "url": "https://www.jds.fr/bordeaux/concerts/musique-classique/edgar-moreau-en-concert-avec-l-orchestre-national-bordeaux-aquitaine-a-l-auditorium-de-bordeaux-1672113_A"
+          }
+        ]
       }
     ],
     "Paris": [
@@ -290,35 +309,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "par-2026-12-30-ordinary-hero",
-        "date": "2026-12-30",
-        "titre": "Projection gratuite de « Ordinary Hero » (VOSTFR)",
-        "lieu": "Centre culturel de Chine à Paris",
-        "type": "culture",
-        "note": "Réservation obligatoire ; horaire non précisé dans la source.",
-        "sources": [
-          {
-            "name": "Sortir à Paris (30 décembre)",
-            "url": "https://www.sortiraparis.com/en/news/in-paris/guides/360009-what-to-do-in-paris-on-wednesday-december-30-2026-outings-and-events-of-the-day"
-          }
-        ]
-      },
-      {
-        "id": "par-2026-12-30-choeurs-saint-sulpice",
-        "date": "2026-12-30",
-        "heure": "15:00",
-        "titre": "Concert gratuit de chœurs américains (chants de Noël, musique sacrée, spirituals)",
-        "lieu": "Église Saint-Sulpice (6e), entrée libre",
-        "type": "culture",
-        "note": "Près de 50 chanteurs. Article signalé comme sponsorisé par Sortir à Paris.",
-        "sources": [
-          {
-            "name": "Sortir à Paris (30 décembre)",
-            "url": "https://www.sortiraparis.com/en/news/in-paris/guides/360009-what-to-do-in-paris-on-wednesday-december-30-2026-outings-and-events-of-the-day"
-          }
-        ]
-      },
-      {
         "id": "par-2026-12-31-champs-elysees",
         "date": "2026-12-31",
         "heure": "23:50",
@@ -381,33 +371,6 @@ window.SCOOP_AGENDA = {
       }
     ],
     "Lille": [
-      {
-        "id": "lil-2026-marche-noel",
-        "date": "2026-11-18",
-        "fin": "2026-12-30",
-        "titre": "Marché de Noël",
-        "lieu": "Place Rihour (jusqu'au 30 décembre, entrée libre)",
-        "type": "culture",
-        "note": "Lundi-jeudi et dimanche 11 h - 20 h 30, vendredi-samedi 11 h - 22 h ; fermeture à 18 h le 24 décembre, fermé le 25. Selon JDS : le 26 décembre 11 h - 22 h, le 27 décembre 11 h - 20 h 30.",
-        "sources": [
-          {
-            "name": "JDS Lille (24 décembre)",
-            "url": "https://www.jds.fr/lille/agenda/9-idees-sorties-pour-ce-week-end-de-noel-a-lille-du-25-au-27-decembre-2026-1908253_A"
-          },
-          {
-            "name": "Lille Addict (21-27 décembre)",
-            "url": "https://lilleaddict.fr/actus-lille/que-faire-a-lille-et-aux-alentours-du-21-au-27-decembre-2026.html"
-          },
-          {
-            "name": "Festival en France",
-            "url": "https://www.festivalenfrance.com/festival/marche-de-noel-de-lille"
-          },
-          {
-            "name": "JDS Lille",
-            "url": "https://www.jds.fr/lille/manifestations/marche-de-noel/marche-de-noel-de-lille-180131_A"
-          }
-        ]
-      },
       {
         "id": "lil-2026-jazz-room-marvin-gaye",
         "date": "2026-12-04",
@@ -664,7 +627,7 @@ window.SCOOP_AGENDA = {
         "titre": "Grève perlée CGT sur le réseau TCL (métros, funiculaires) : coupures quotidiennes par créneaux",
         "lieu": "Réseau TCL (métro exploité par RATP Dev Lyon)",
         "type": "greve",
-        "note": "Depuis le 14 décembre, « grève perlée reconductible » de la CGT avec interruptions quotidiennes sur les métros et funiculaires. Selon DéplacementsPros (21 décembre), un préavis couvrant janvier 2027 a déjà été déposé et la perturbation durera « au moins » jusqu'à fin janvier ; préavis CGT jusqu'au 31 décembre selon Stéphane Larue. Revendication : 200 euros brut de plus par mois (la CGT refuse l'accord NAO à 0,9 %) ; prochaines NAO en février 2027. Créneaux des 28 au 31 décembre non publiés dans nos sources : ils sont annoncés la veille sur tcl.fr. Métro C hors service pour panne technique, sans lien avec la grève (reprise pas attendue avant fin mars selon DéplacementsPros). Selon DéplacementsPros (21 décembre), un préavis couvre janvier : vigilance « jusqu'au moins fin janvier 2027 ». Revendication : 200 € bruts par mois (la CGT refuse l'accord NAO à 0,9 %). Ligne C hors service pour panne technique, pas avant fin mars.",
+        "note": "Depuis le 14 décembre, « grève perlée reconductible » de la CGT avec interruptions quotidiennes sur les métros et funiculaires. Selon DéplacementsPros (21 décembre), un préavis couvrant janvier 2027 a déjà été déposé et la perturbation durera « au moins » jusqu'à fin janvier. Revendication : 200 € bruts de plus par mois (la CGT refuse l'accord NAO à 0,9 %) ; prochaines NAO en février 2027. Le 31 décembre, selon Lyon Mag : interruptions sur les métros A et B, surtout en soirée, circulation normale à partir de 22 h. Les créneaux des jours suivants sont annoncés la veille sur tcl.fr. Métro C hors service pour panne technique, sans lien avec la grève (reprise pas attendue avant fin mars selon DéplacementsPros).",
         "sources": [
           {
             "name": "DéplacementsPros",
@@ -701,6 +664,10 @@ window.SCOOP_AGENDA = {
           {
             "name": "DéplacementsPros",
             "url": "https://www.deplacementspros.com/transport/greve-tcl-a-lyon-le-metro-perturbe-jusqu-a-fin-janvier"
+          },
+          {
+            "name": "Lyon Mag (grève TCL)",
+            "url": "https://www.lyonmag.com/tags/10440/greve-tcl"
           }
         ]
       },
@@ -895,48 +862,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "mrs-2026-12-30-hockey-spartiates-nice",
-        "date": "2026-12-30",
-        "titre": "Hockey sur glace : Spartiates de Marseille - Nice",
-        "lieu": "Marseille 10e (adresse non précisée dans la source)",
-        "type": "sport",
-        "note": "Horaire non précisé ; l'agenda de l'office de tourisme couvre la période du 19 décembre 2026 au 4 janvier 2027.",
-        "sources": [
-          {
-            "name": "Office de tourisme de Marseille (vacances de Noël)",
-            "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/idees-de-sorties-pour-les-vacances-de-noel-a-marseille/"
-          }
-        ]
-      },
-      {
-        "id": "mrs-2026-12-30-borely",
-        "date": "2026-12-30",
-        "titre": "Visite en famille « Les routes de l'exotisme »",
-        "lieu": "Musée Borély (8e)",
-        "type": "culture",
-        "note": "Horaire non précisé dans la source.",
-        "sources": [
-          {
-            "name": "Marseille Tourisme",
-            "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/idees-de-sorties-pour-les-vacances-de-noel-a-marseille/"
-          }
-        ]
-      },
-      {
-        "id": "mrs-2026-12-30-cantini",
-        "date": "2026-12-30",
-        "titre": "Balade contée « Se souvenir des contours »",
-        "lieu": "Musée Cantini (6e)",
-        "type": "culture",
-        "note": "Horaire non précisé dans la source.",
-        "sources": [
-          {
-            "name": "Marseille Tourisme",
-            "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/idees-de-sorties-pour-les-vacances-de-noel-a-marseille/"
-          }
-        ]
-      },
-      {
         "id": "mrs-2026-12-31-friche-belle-de-mai",
         "date": "2026-12-31",
         "titre": "Réveillon à la Friche la Belle de Mai : 8 heures de musique non-stop",
@@ -1109,21 +1034,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "tls-2026-12-29-jeux-aquatiques",
-        "date": "2026-12-29",
-        "fin": "2026-12-30",
-        "heure": "10:00",
-        "titre": "Jeux aquatiques gonflables dans les piscines municipales",
-        "lieu": "Piscine Alban-Minville (29 et 30 décembre, 10 h - 16 h 30) et piscine Alex-Jany (29 décembre, 14 h - 16 h)",
-        "type": "autre",
-        "sources": [
-          {
-            "name": "Toulouse Métropole",
-            "url": "https://metropole.toulouse.fr/actualites/le-plein-de-sorties-pour-les-vacances-de-noel"
-          }
-        ]
-      },
-      {
         "id": "tls-2026-12-30-banquise-emotions",
         "date": "2026-12-30",
         "fin": "2027-01-03",
@@ -1252,6 +1162,21 @@ window.SCOOP_AGENDA = {
           {
             "name": "Toulouse Métropole (actualités)",
             "url": "https://metropole.toulouse.fr/actualites/voeux-le-maire-la-rencontre-des-habitants"
+          }
+        ]
+      },
+      {
+        "id": "tls-2027-01-07-therapie-macron",
+        "date": "2027-01-07",
+        "heure": "20:00",
+        "titre": "Théâtre : « La Thérapie d'Emmanuel Macron »",
+        "lieu": "Théâtre Sorano, 35 allées Jules-Guesde",
+        "type": "culture",
+        "note": "De 9 à 25 € selon Unidivers. La fiche donne aussi d'autres dates jusqu'au 8 ou au 9 janvier : dates suivantes à confirmer.",
+        "sources": [
+          {
+            "name": "Unidivers",
+            "url": "https://unidivers.fr/event/la-therapie-demmanuel-macron-toulouse-haute-garonne-2027-01-07/"
           }
         ]
       }
