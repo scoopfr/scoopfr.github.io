@@ -1,4 +1,4 @@
-/* Scoop — édition du 2026-12-31 */
+/* Scoop — édition du 2026-12-31 (mise à jour de secours sans IA) */
 window.SCOOP_DAYS = window.SCOOP_DAYS || {};
 window.SCOOP_DAYS['2026-12-31'] = {
   "date": "2026-12-31",
@@ -50,22 +50,40 @@ window.SCOOP_DAYS['2026-12-31'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-d-une-duree-de-quarante-huit-heures-est-entree-en-vigueur-mercredi-soir_6825724_3210.html", titre: 'EN DIRECT, guerre en Ukraine : la trêve du Nouvel An, d’une durée de quarante-huit heures, est entrée en vigueur mercredi soir', extrait: 'Il s’agit du deuxième des trois cessez-le-feu négociés sous l’égide des Etats-Unis pour les fêtes de fin d’année. Il couvre « l’entièreté du territoire ukrainien et les eaux de la mer Noire », selon l’état-major ukrainien.' },
+          "url": "https://www.lemonde.fr/international/live/2026/12/31/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-d-une-duree-de-quarante-huit-heures-est-entree-en-vigueur-mercredi-soir_6825724_3210.html",
+          "titre": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An, d’une durée de quarante-huit heures, est entrée en vigueur mercredi soir",
+          "extrait": "Il s’agit du deuxième des trois cessez-le-feu négociés sous l’égide des Etats-Unis pour les fêtes de fin d’année. Il couvre « l’entièreté du territoire ukrainien et les eaux de la mer Noire », selon l’état-major ukrainien."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-debut-de-la-treve-du-nouvel-an-entre-moscou-et-kiev_8350544.html#xtor=RSS-3-[lestitres]", titre: 'Guerre en Ukraine : la trêve du Nouvel an entre Moscou et Kiev est entrée en vigueur', extrait: 'La journée avant la trêve a été marquée par de nombreuses frappes. L\'Ukraine comme la Russie ont par ailleurs annoncé leur intention de répliquer en cas de violation par la partie adverse.' },
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-debut-de-la-treve-du-nouvel-an-entre-moscou-et-kiev_8350544.html#xtor=RSS-3-[lestitres]",
+          "titre": "Guerre en Ukraine : la trêve du Nouvel an entre Moscou et Kiev est entrée en vigueur",
+          "extrait": "La journée avant la trêve a été marquée par de nombreuses frappes. L'Ukraine comme la Russie ont par ailleurs annoncé leur intention de répliquer en cas de violation par la partie adverse."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261231-ukraine-en-direct-cessez-le-feu-nouvel-an-debut-la-russie-dit-le-respecter-zelensky-poutine-treve", titre: 'Ukraine en direct : le cessez-le-feu du Nouvel an a débuté, la Russie dit le respecter', extrait: 'La trêve de 48 heures entre la Russie et l\'Ukraine a débuté mercredi à 21 h 01 (GMT). Le ministère russe de la Défense a dit, tôt jeudi, que ce deuxième cessez-le-feu était respecté par ses forces. Dans un message publié à minuit sur Telegr...' },
+          "url": "https://www.france24.com/fr/europe/20261231-ukraine-en-direct-cessez-le-feu-nouvel-an-debut-la-russie-dit-le-respecter-zelensky-poutine-treve",
+          "titre": "Ukraine en direct : le cessez-le-feu du Nouvel an a débuté, la Russie dit le respecter",
+          "extrait": "La trêve de 48 heures entre la Russie et l'Ukraine a débuté mercredi à 21 h 01 (GMT). Le ministère russe de la Défense a dit, tôt jeudi, que ce deuxième cessez-le-feu était respecté par ses forces. Dans un message publié à minuit sur Telegr..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes", titre: 'Ukraine: après une nouvelle journée de frappes, début de la trêve du Nouvel An entre Kiev et Moscou', extrait: 'La trêve du Nouvel An est entrée en vigueur ce mercredi 30 décembre 2026, à 23h01 en Ukraine (21h01 TU). La journée a été marquée par d\'intenses échanges de frappes entre les deux pays. Juste avant l\'entrée en vigueur de la trêve, les autor...' },
+          "url": "https://www.rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes",
+          "titre": "Ukraine: après une nouvelle journée de frappes, début de la trêve du Nouvel An entre Kiev et Moscou",
+          "extrait": "La trêve du Nouvel An est entrée en vigueur ce mercredi 30 décembre 2026, à 23h01 en Ukraine (21h01 TU). La journée a été marquée par d'intenses échanges de frappes entre les deux pays. Juste avant l'entrée en vigueur de la trêve, les autor..."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2310501/ukraine-russie-echange-prisonniers-treve-nouvel-an", titre: 'Début de la trêve entre l’Ukraine et la Russie après des frappes meurtrières', extrait: 'Plus tôt dans la journée, la Russie et l’Ukraine ont chacune échangé 350 prisonniers.' },
+          "url": "https://ici.radio-canada.ca/article/info/2310501/ukraine-russie-echange-prisonniers-treve-nouvel-an",
+          "titre": "Début de la trêve entre l’Ukraine et la Russie après des frappes meurtrières",
+          "extrait": "Plus tôt dans la journée, la Russie et l’Ukraine ont chacune échangé 350 prisonniers."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss", titre: 'Second 48-hour ceasefire between Ukraine and Russia takes effect', extrait: 'The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.' }
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "titre": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "extrait": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+        }
       ]
     },
     {
@@ -77,13 +95,22 @@ window.SCOOP_DAYS['2026-12-31'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/economie/budget/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-et-de-la-secu-pour-2027-mais-censure-la-taxe-sur-les-rendez-vous-medicaux-non-honores_8350412.html#xtor=RSS-3-[lestitres]", titre: 'Le Conseil constitutionnel valide l\'essentiel du budget de l\'Etat et de la Sécu pour 2027, mais censure la taxe sur les rendez-vous médicaux non honorés', extrait: 'La "taxe lapin" prévoyait de faire payer les Français pour les rendez-vous médicaux injustement manqués, mais cette disposition a été censurée.' },
+          "url": "https://www.franceinfo.fr/economie/budget/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-et-de-la-secu-pour-2027-mais-censure-la-taxe-sur-les-rendez-vous-medicaux-non-honores_8350412.html#xtor=RSS-3-[lestitres]",
+          "titre": "Le Conseil constitutionnel valide l'essentiel du budget de l'Etat et de la Sécu pour 2027, mais censure la taxe sur les rendez-vous médicaux non honorés",
+          "extrait": "La \"taxe lapin\" prévoyait de faire payer les Français pour les rendez-vous médicaux injustement manqués, mais cette disposition a été censurée."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261230-france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027", titre: 'France: le Conseil constitutionnel valide l\'essentiel du budget de l\'État pour 2027', extrait: 'Le Conseil constitutionnel a validé mercredi 30 décembre 2026 la majeure partie du budget de l\'État pour 2027. Il a en revanche intégralement censuré la « taxe lapin », pénalité financière pour les patients qui n\'honorent pas leurs rendez-v...' },
+          "url": "https://www.rfi.fr/fr/france/20261230-france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027",
+          "titre": "France: le Conseil constitutionnel valide l'essentiel du budget de l'État pour 2027",
+          "extrait": "Le Conseil constitutionnel a validé mercredi 30 décembre 2026 la majeure partie du budget de l'État pour 2027. Il a en revanche intégralement censuré la « taxe lapin », pénalité financière pour les patients qui n'honorent pas leurs rendez-v..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/politique/4272818-20261230-conseil-constitutionnel-valide-budget-etat-secu-taxe-lapin-censuree?at_medium=display&at_campaign=149", titre: 'Le Conseil constitutionnel valide le budget de l’État et de la Sécu, la « taxe Lapin » censurée', extrait: 'Le Conseil constitutionnel a validé ce mercredi l’essentiel des budgets de l’État et de la Sécurité sociale pour 2027 mais a censuré la « taxe lapin »' },
+          "url": "https://www.20minutes.fr/politique/4272818-20261230-conseil-constitutionnel-valide-budget-etat-secu-taxe-lapin-censuree?at_medium=display&at_campaign=149",
+          "titre": "Le Conseil constitutionnel valide le budget de l’État et de la Sécu, la « taxe Lapin » censurée",
+          "extrait": "Le Conseil constitutionnel a validé ce mercredi l’essentiel des budgets de l’État et de la Sécurité sociale pour 2027 mais a censuré la « taxe lapin »"
+        },
         {
           "name": "France 24",
           "url": "https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel?utm_slink=f24.my%2FCMvP"
@@ -99,20 +126,32 @@ window.SCOOP_DAYS['2026-12-31'] = {
       "sources": [
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/politique/emmanuel-macron-une-decennie-de-voeux-televises-au-rythme-d-une-presidence-chaotique-20261230", titre: 'Emmanuel Macron, une décennie de vœux télévisés au rythme d’une présidence chaotique', extrait: 'RÉCIT - Le chef de l’État prononce ce jeudi la dixième et dernière allocution du Nouvel An de sa présidence. Un rituel dans lequel il s’est fondu sans chercher à le renouveler, et qui lui a servi à justifier d’année en année son action alor...' },
+          "url": "https://www.lefigaro.fr/politique/emmanuel-macron-une-decennie-de-voeux-televises-au-rythme-d-une-presidence-chaotique-20261230",
+          "titre": "Emmanuel Macron, une décennie de vœux télévisés au rythme d’une présidence chaotique",
+          "extrait": "RÉCIT - Le chef de l’État prononce ce jeudi la dixième et dernière allocution du Nouvel An de sa présidence. Un rituel dans lequel il s’est fondu sans chercher à le renouveler, et qui lui a servi à justifier d’année en année son action alor..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/politique/elections/voeux-2027-les-dernieres-volontes-demmanuel-macron-20261231_MUE3SYZU4RFWTJWAW5H4QPVKQ4/", titre: 'Vœux 2027 : les dernières volontés d’Emmanuel Macron', extrait: 'Ce jeudi soir, le Président va «assumer le caractère particulier» de sa dernière allocution de la Saint-Sylvestre et y défendre le bilan de sa décennie au pouvoir. Un exercice difficile à l’issue d’un quinquennat au goût d’échec.' },
+          "url": "https://www.liberation.fr/politique/elections/voeux-2027-les-dernieres-volontes-demmanuel-macron-20261231_MUE3SYZU4RFWTJWAW5H4QPVKQ4/",
+          "titre": "Vœux 2027 : les dernières volontés d’Emmanuel Macron",
+          "extrait": "Ce jeudi soir, le Président va «assumer le caractère particulier» de sa dernière allocution de la Saint-Sylvestre et y défendre le bilan de sa décennie au pouvoir. Un exercice difficile à l’issue d’un quinquennat au goût d’échec."
+        },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/elections/presidentielle/vux-du-31-decembre-demmanuel-macron-comment-ses-predecesseurs-francois-mitterrand-et-francois-hollande-ont-ils-dit-au-revoir-a671ef78-03d8-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Vœux du 31 décembre d’Emmanuel Macron : comment ses prédécesseurs, François Mitterrand et François Hollande, ont-ils dit « au revoir » ?', extrait: 'Ce jeudi 31 décembre, sur les coups de 20 h, Emmanuel Macron prononcera ses dixièmes et derniers vœux de son double quinquennat. Ne pouvant se représenter en 2027, comment compte-t-il saluer les Français ? Un simple « au revoir » ou un test...' },
+          "url": "https://www.ouest-france.fr/elections/presidentielle/vux-du-31-decembre-demmanuel-macron-comment-ses-predecesseurs-francois-mitterrand-et-francois-hollande-ont-ils-dit-au-revoir-a671ef78-03d8-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Vœux du 31 décembre d’Emmanuel Macron : comment ses prédécesseurs, François Mitterrand et François Hollande, ont-ils dit « au revoir » ?",
+          "extrait": "Ce jeudi 31 décembre, sur les coups de 20 h, Emmanuel Macron prononcera ses dixièmes et derniers vœux de son double quinquennat. Ne pouvant se représenter en 2027, comment compte-t-il saluer les Français ? Un simple « au revoir » ou un test..."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/france/colere-sociale-defiance-envers-la-politique-ce-pays-eclate-qu-emmanuel-macron-laisse-derriere-lui"
         },
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/26/entre-emmanuel-macron-et-les-journalistes-l-histoire-d-une-grande-defiance_6825461_823448.html", titre: 'Entre Emmanuel Macron et les journalistes, l’histoire d’une grande défiance', extrait: '« Macron, histoire d’une révolution manquée » (5/6). Durant dix ans, le chef de l’Etat a entretenu une relation ambivalente avec les journalistes, soit en leur refusant d’être les témoins de son action politique, soit en les choisissant pou...' }
+          "url": "https://www.lemonde.fr/politique/article/2026/12/26/entre-emmanuel-macron-et-les-journalistes-l-histoire-d-une-grande-defiance_6825461_823448.html",
+          "titre": "Entre Emmanuel Macron et les journalistes, l’histoire d’une grande défiance",
+          "extrait": "« Macron, histoire d’une révolution manquée » (5/6). Durant dix ans, le chef de l’Etat a entretenu une relation ambivalente avec les journalistes, soit en leur refusant d’être les témoins de son action politique, soit en les choisissant pou..."
+        }
       ]
     },
     {
@@ -124,22 +163,40 @@ window.SCOOP_DAYS['2026-12-31'] = {
       "sources": [
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-direct-frappes-%C3%A9tats-uniennes-%C3%A0-cuba-washington-affirme-%C3%AAtre-en-pourparlers-avec-la-havane", titre: 'Frappes à Cuba: l\'île ne se rendra ni ne s\'agenouillera «face à l\'empire», affirme le président Diaz-Canel', extrait: 'Deux jours après les frappes américaines sur le port de La Havane, le président cubain Miguel Diaz-Canel a affirmé mercredi 30 décembre que Cuba ne s\'agenouillerait pas « devant l\'empire », réitérant que les drones cubains n\'avaient jamais ...' },
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-direct-frappes-%C3%A9tats-uniennes-%C3%A0-cuba-washington-affirme-%C3%AAtre-en-pourparlers-avec-la-havane",
+          "titre": "Frappes à Cuba: l'île ne se rendra ni ne s'agenouillera «face à l'empire», affirme le président Diaz-Canel",
+          "extrait": "Deux jours après les frappes américaines sur le port de La Havane, le président cubain Miguel Diaz-Canel a affirmé mercredi 30 décembre que Cuba ne s'agenouillerait pas « devant l'empire », réitérant que les drones cubains n'avaient jamais ..."
+        },
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/31/a-cuba-des-opposants-interpelles-tandis-que-miguel-diaz-canel-appelle-a-resister-a-washington_6826947_3210.html", titre: 'A Cuba, des opposants interpellés tandis que Miguel Diaz-Canel appelle à résister à Washington', extrait: 'Depuis les bombardements américains sur La Havane, lundi 28 décembre, l’arrestation de plusieurs figures de la dissidence fait craindre aux organisations de défense des droits humains un durcissement de la répression à la faveur des tension...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/31/a-cuba-des-opposants-interpelles-tandis-que-miguel-diaz-canel-appelle-a-resister-a-washington_6826947_3210.html",
+          "titre": "A Cuba, des opposants interpellés tandis que Miguel Diaz-Canel appelle à résister à Washington",
+          "extrait": "Depuis les bombardements américains sur La Havane, lundi 28 décembre, l’arrestation de plusieurs figures de la dissidence fait craindre aux organisations de défense des droits humains un durcissement de la répression à la faveur des tension..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss", titre: 'Cuba \'will not kneel before the empire\', President Díaz-Canel says', extrait: 'The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.' },
+          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+          "titre": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+          "extrait": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2310403/pourparlers-cuba-frappes", titre: 'Cuba ne va pas « s’agenouiller devant l’empire », martèle son président', extrait: 'Les États-Unis ont des « discussions extrêmement bonnes » avec Cuba, selon Trump.' },
+          "url": "https://ici.radio-canada.ca/article/info/2310403/pourparlers-cuba-frappes",
+          "titre": "Cuba ne va pas « s’agenouiller devant l’empire », martèle son président",
+          "extrait": "Les États-Unis ont des « discussions extrêmement bonnes » avec Cuba, selon Trump."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/31/diaz-canel-apres-la-frappe-americaine-cuba-ne-sinclinera-jamais-devant-lempire", titre: 'Díaz-Canel après la frappe américaine : "Cuba ne s\'inclinera jamais devant l\'empire"', extrait: 'Trois jours après le bombardement américain du chantier naval de La Havane, le président cubain Miguel Díaz-Canel affirme que Cuba ne s\'inclinera pas "devant l\'empire", tandis que Donald Trump évoque des discussions "extrêmement bonnes" ent...' },
+          "url": "https://fr.euronews.com/2026/12/31/diaz-canel-apres-la-frappe-americaine-cuba-ne-sinclinera-jamais-devant-lempire",
+          "titre": "Díaz-Canel après la frappe américaine : \"Cuba ne s'inclinera jamais devant l'empire\"",
+          "extrait": "Trois jours après le bombardement américain du chantier naval de La Havane, le président cubain Miguel Díaz-Canel affirme que Cuba ne s'inclinera pas \"devant l'empire\", tandis que Donald Trump évoque des discussions \"extrêmement bonnes\" ent..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/monde/etats-unis/4272613-20261230-frappes-cuba-pretexte-grotesque-trump-doute-menti-faire-guerre-premier?at_medium=display&at_campaign=149", titre: 'Frappes sur Cuba : « Un prétexte grotesque »… Trump a sans doute menti pour faire la guerre, et il n’est pas le premier', extrait: 'Donald Trump a justifié ses frappes à Cuba en affirmant notamment que le pays détenait et fabriquait des armes « incroyablement sophistiquées ». Une information qui laisse sceptique les observateurs' }
+          "url": "https://www.20minutes.fr/monde/etats-unis/4272613-20261230-frappes-cuba-pretexte-grotesque-trump-doute-menti-faire-guerre-premier?at_medium=display&at_campaign=149",
+          "titre": "Frappes sur Cuba : « Un prétexte grotesque »… Trump a sans doute menti pour faire la guerre, et il n’est pas le premier",
+          "extrait": "Donald Trump a justifié ses frappes à Cuba en affirmant notamment que le pays détenait et fabriquait des armes « incroyablement sophistiquées ». Une information qui laisse sceptique les observateurs"
+        }
       ]
     },
     {
@@ -151,16 +208,28 @@ window.SCOOP_DAYS['2026-12-31'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/moyen-orient/20261231-donald-trump-envisage-nouvelle-salve-frappes-sur-iran-selon-plusieurs-medias-axios-reunion", titre: 'Donald Trump envisage une nouvelle salve de frappes sur l\'Iran, selon plusieurs médias', extrait: 'Le président américain n\'exclut pas une nouvelle série de frappes contre l\'Iran. Le sujet aurait été évoqué lors d\'une réunion entre Donald Trump et ses plus proches conseillers, mercredi, dont le vice-président JD Vance et le chef de la di...' },
+          "url": "https://www.france24.com/fr/moyen-orient/20261231-donald-trump-envisage-nouvelle-salve-frappes-sur-iran-selon-plusieurs-medias-axios-reunion",
+          "titre": "Donald Trump envisage une nouvelle salve de frappes sur l'Iran, selon plusieurs médias",
+          "extrait": "Le président américain n'exclut pas une nouvelle série de frappes contre l'Iran. Le sujet aurait été évoqué lors d'une réunion entre Donald Trump et ses plus proches conseillers, mercredi, dont le vice-président JD Vance et le chef de la di..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/monde/etats-unis/4272843-20261231-guerre-moyen-orient-trump-envisage-nouvelle-salve-frappes-contre-iran?at_medium=display&at_campaign=149", titre: 'Guerre au Moyen-Orient : Trump envisage une nouvelle salve de frappes contre l’Iran', extrait: 'Donald Trump envisage de nouvelles frappes contre l’Iran, rapporte la presse américaine ce mercredi, alors que les tensions persistent dans le détroit d’Ormuz' },
+          "url": "https://www.20minutes.fr/monde/etats-unis/4272843-20261231-guerre-moyen-orient-trump-envisage-nouvelle-salve-frappes-contre-iran?at_medium=display&at_campaign=149",
+          "titre": "Guerre au Moyen-Orient : Trump envisage une nouvelle salve de frappes contre l’Iran",
+          "extrait": "Donald Trump envisage de nouvelles frappes contre l’Iran, rapporte la presse américaine ce mercredi, alors que les tensions persistent dans le détroit d’Ormuz"
+        },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-donald-trump-pret-a-reprendre-les-frappes-sur-teheran-les-houthistes-visent-riyad-les-dernieres-infos-9fcdf1d6-0413-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Guerre au Moyen-Orient : Donald Trump prêt à reprendre les frappes sur Téhéran, les Houthistes visent Riyad… Les dernières infos', extrait: 'Donald Trump envisage une nouvelle salve de frappes sur l’Iran alors que la situation semblait s’être stabilisée ces dernières semaines et avait permis aux cours du pétrole d’être revus à la baisse. Les rebelles houthistes du Yémen ont lanc...' },
+          "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-donald-trump-pret-a-reprendre-les-frappes-sur-teheran-les-houthistes-visent-riyad-les-dernieres-infos-9fcdf1d6-0413-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Guerre au Moyen-Orient : Donald Trump prêt à reprendre les frappes sur Téhéran, les Houthistes visent Riyad… Les dernières infos",
+          "extrait": "Donald Trump envisage une nouvelle salve de frappes sur l’Iran alors que la situation semblait s’être stabilisée ces dernières semaines et avait permis aux cours du pétrole d’être revus à la baisse. Les rebelles houthistes du Yémen ont lanc..."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2310557/trump-envisage-nouvelle-attaque-iran-new-york-times-axios", titre: 'Trump envisage une nouvelle attaque contre l’Iran, selon des médias américains', extrait: 'Téhéran bloque toujours le détroit d’Ormuz, alors que les exerce un blocus contre les ports iraniens.' }
+          "url": "https://ici.radio-canada.ca/article/info/2310557/trump-envisage-nouvelle-attaque-iran-new-york-times-axios",
+          "titre": "Trump envisage une nouvelle attaque contre l’Iran, selon des médias américains",
+          "extrait": "Téhéran bloque toujours le détroit d’Ormuz, alors que les exerce un blocus contre les ports iraniens."
+        }
       ]
     },
     {
@@ -172,13 +241,22 @@ window.SCOOP_DAYS['2026-12-31'] = {
       "sources": [
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere", titre: 'Soudan : une attaque de drones vise Gedaref, un caméraman d\'Al Jazeera tué', extrait: 'Un hôtel de Gedaref, dans l\'est du Soudan près de la frontière éthiopienne, a été touché par des frappes de drones, jeudi. La chaîne Al Jazeera rapporte qu\'un de ses caméramans, Al-Tayeb Hassan, a été tué dans l\'attaque.' },
+          "url": "https://www.france24.com/fr/afrique/20261231-soudan-cameraman-al-jazeera-tue-dans-attaque-de-drones-gedaref-ethiopie-guerre-frontiere",
+          "titre": "Soudan : une attaque de drones vise Gedaref, un caméraman d'Al Jazeera tué",
+          "extrait": "Un hôtel de Gedaref, dans l'est du Soudan près de la frontière éthiopienne, a été touché par des frappes de drones, jeudi. La chaîne Al Jazeera rapporte qu'un de ses caméramans, Al-Tayeb Hassan, a été tué dans l'attaque."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/afrique/20261231-est-du-soudan-attaque-de-drones-sur-gedaref-un-cam%C3%A9raman-d-al-jazeera-tu%C3%A9", titre: 'Est du Soudan: attaque de drones sur Gedaref, un caméraman d\'Al Jazeera tué', extrait: 'Un caméraman de la chaîne qatarie Al Jazeera a été tué au Soudan, jeudi 31 décembre 2026, dans une attaque de drones sur la ville de Gedaref, dans le sud-est du pays, où Khartoum dénonce des attaques menées par les paramilitaires des Forces...' },
+          "url": "https://www.rfi.fr/fr/afrique/20261231-est-du-soudan-attaque-de-drones-sur-gedaref-un-cam%C3%A9raman-d-al-jazeera-tu%C3%A9",
+          "titre": "Est du Soudan: attaque de drones sur Gedaref, un caméraman d'Al Jazeera tué",
+          "extrait": "Un caméraman de la chaîne qatarie Al Jazeera a été tué au Soudan, jeudi 31 décembre 2026, dans une attaque de drones sur la ville de Gedaref, dans le sud-est du pays, où Khartoum dénonce des attaques menées par les paramilitaires des Forces..."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss", titre: 'Al Jazeera cameraman killed in drone strike on hotel in Sudan', extrait: 'Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.' },
+          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+          "titre": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+          "extrait": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/une-attaque-de-drones-cible-gedaref-au-soudan-un-cameraman-tue"
@@ -204,19 +282,34 @@ window.SCOOP_DAYS['2026-12-31'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-et-inondations_6826948_3244.html", titre: 'Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie et inondations', extrait: 'Les premières rafales sont attendues vendredi « au lever du jour, sur l’ouest du pays » tandis que des pluies importantes devraient s’abattre sur le sud-ouest de la France vers la mi-journée, selon Météo-France.' },
+          "url": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-et-inondations_6826948_3244.html",
+          "titre": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie et inondations",
+          "extrait": "Les premières rafales sont attendues vendredi « au lever du jour, sur l’ouest du pays » tandis que des pluies importantes devraient s’abattre sur le sud-ouest de la France vers la mi-journée, selon Météo-France."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-tempete-eric-est-a-prendre-au-serieux-previent-predict-services-la-filiale-risques-de-meteo-france_8350514.html#xtor=RSS-3-[lestitres]", titre: 'La tempête Eric est "à prendre au sérieux", prévient Predict Services, la filiale "risques" de Météo-France', extrait: 'Alix Roumagnac, président de Predict Services, explique mercredi sur franceinfo que des rafales allant jusqu\'à 130 km/h sont attendues, avec l\'arrivée de la tempête Eric.' },
+          "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-tempete-eric-est-a-prendre-au-serieux-previent-predict-services-la-filiale-risques-de-meteo-france_8350514.html#xtor=RSS-3-[lestitres]",
+          "titre": "La tempête Eric est \"à prendre au sérieux\", prévient Predict Services, la filiale \"risques\" de Météo-France",
+          "extrait": "Alix Roumagnac, président de Predict Services, explique mercredi sur franceinfo que des rafales allant jusqu'à 130 km/h sont attendues, avec l'arrivée de la tempête Eric."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/voyages/conseils/plages-fermees-traversees-annulees-trains-a-l-arret-la-tempete-eric-contrarie-les-vacances-du-nouvel-an-20261230", titre: 'Plages fermées, traversées annulées, trains à l’arrêt… La tempête Eric contrarie les vacances du Nouvel An', extrait: 'Des vagues de huit mètres sont attendues à l’ouest de la Bretagne. Plusieurs îles seront privées de liaisons maritimes pour le réveillon. Sur le rail, les perturbations pourraient se prolonger jusqu’au samedi 2 janvier.' },
+          "url": "https://www.lefigaro.fr/voyages/conseils/plages-fermees-traversees-annulees-trains-a-l-arret-la-tempete-eric-contrarie-les-vacances-du-nouvel-an-20261230",
+          "titre": "Plages fermées, traversées annulées, trains à l’arrêt… La tempête Eric contrarie les vacances du Nouvel An",
+          "extrait": "Des vagues de huit mètres sont attendues à l’ouest de la Bretagne. Plusieurs îles seront privées de liaisons maritimes pour le réveillon. Sur le rail, les perturbations pourraient se prolonger jusqu’au samedi 2 janvier."
+        },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-aucun-ter-ne-circulera-en-pays-de-la-loire-vendredi-1er-janvier-des-rafales-de-vent-atteignant-les-120-km-h-annoncees-006c3032-044d-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Tempête Éric : « À partir de vendredi 1er janvier matin, la circulation des trains sera interrompue » en Pays de la Loire', extrait: 'En raison de l’arrivée de la tempête Éric vendredi 1er janvier 2027, « la circulation des train sera interrompue » dans la région Pays de la Loire. La reprise devrait se faire progressivement à compter du samedi 2 janvier. Des rafales de ve...' },
+          "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-aucun-ter-ne-circulera-en-pays-de-la-loire-vendredi-1er-janvier-des-rafales-de-vent-atteignant-les-120-km-h-annoncees-006c3032-044d-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Tempête Éric : « À partir de vendredi 1er janvier matin, la circulation des trains sera interrompue » en Pays de la Loire",
+          "extrait": "En raison de l’arrivée de la tempête Éric vendredi 1er janvier 2027, « la circulation des train sera interrompue » dans la région Pays de la Loire. La reprise devrait se faire progressivement à compter du samedi 2 janvier. Des rafales de ve..."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/societe/4272772-20261230-meteo-quoi-attendre-tempete-eric-prevue-vendredi-grande-partie-france?at_medium=display&at_campaign=149", titre: 'Météo : À quoi s’attendre avec la tempête Eric, prévue vendredi dans une grande partie de la France ?', extrait: 'La tempête Eric arrive depuis l’Atlantique et devrait traverser de nombreuses régions de l’Ouest pour le premier jour de 2027' }
+          "url": "https://www.20minutes.fr/societe/4272772-20261230-meteo-quoi-attendre-tempete-eric-prevue-vendredi-grande-partie-france?at_medium=display&at_campaign=149",
+          "titre": "Météo : À quoi s’attendre avec la tempête Eric, prévue vendredi dans une grande partie de la France ?",
+          "extrait": "La tempête Eric arrive depuis l’Atlantique et devrait traverser de nombreuses régions de l’Ouest pour le premier jour de 2027"
+        }
       ]
     },
     {
@@ -228,16 +321,28 @@ window.SCOOP_DAYS['2026-12-31'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/31/un-an-apres-le-tragique-incendie-de-crans-montana-la-station-suisse-tente-de-reparer-son-image-nous-n-oublions-rien-mais-nous-ne-pouvons-pas-arreter-de-vivre_6826782_3210.html", titre: 'Un an après le tragique incendie de Crans-Montana, la station suisse tente de réparer son image : « Nous n’oublions rien, mais nous ne pouvons pas arrêter de vivre »', extrait: 'La commune du Valais, meurtrie par l’incendie qui a fait 41 morts et plus d’une centaine de blessés au bar Le Constellation, affronte une chute de son activité hôtelière. Les acteurs locaux cherchent le ton juste pour reconstruire la confia...' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/31/un-an-apres-le-tragique-incendie-de-crans-montana-la-station-suisse-tente-de-reparer-son-image-nous-n-oublions-rien-mais-nous-ne-pouvons-pas-arreter-de-vivre_6826782_3210.html",
+          "titre": "Un an après le tragique incendie de Crans-Montana, la station suisse tente de réparer son image : « Nous n’oublions rien, mais nous ne pouvons pas arrêter de vivre »",
+          "extrait": "La commune du Valais, meurtrie par l’incendie qui a fait 41 morts et plus d’une centaine de blessés au bar Le Constellation, affronte une chute de son activité hôtelière. Les acteurs locaux cherchent le ton juste pour reconstruire la confia..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261230-en-suisse-un-an-apr%C3%A8s-le-drame-de-crans-montana-des-contr%C3%B4les-s%C3%A9curit%C3%A9-incendie-renforc%C3%A9s", titre: 'En Suisse, un an après le drame de Crans-Montana, des contrôles sécurité incendie renforcés', extrait: 'Le réveillon est autant attendu que redouté à Crans-Montana, en Suisse. Un an après l\'incendie du bar Le Constellation, impossible de ne pas penser aux 41 jeunes qui sont morts et aux 115 autres qui ont été blessés, très grièvement pour cer...' },
+          "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261230-en-suisse-un-an-apr%C3%A8s-le-drame-de-crans-montana-des-contr%C3%B4les-s%C3%A9curit%C3%A9-incendie-renforc%C3%A9s",
+          "titre": "En Suisse, un an après le drame de Crans-Montana, des contrôles sécurité incendie renforcés",
+          "extrait": "Le réveillon est autant attendu que redouté à Crans-Montana, en Suisse. Un an après l'incendie du bar Le Constellation, impossible de ne pas penser aux 41 jeunes qui sont morts et aux 115 autres qui ont été blessés, très grièvement pour cer..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/societe/un-an-apres-lincendie-de-crans-montana-melanie-van-de-velde-grande-brulee-raconte-sa-nouvelle-vie-javais-peur-deffrayer-ma-fille-avec-mes-cicatrices-20261231_MY5X4CV5HVDENC6QAXQWN7YC2Y/", titre: 'Mélanie Van de Velde, grande brûlée, raconte sa vie après l’incendie de Crans-Montana : «J’avais peur d’effrayer ma fille avec mes cicatrices»', extrait: 'La Française de 33 ans, qui habite toujours dans la station suisse, vit au rythme des rendez-vous médicaux, le visage enfoui en permanence dans un masque compressif. Epaulée par sa famille, elle poursuit son «marathon» de soins.' },
+          "url": "https://www.liberation.fr/societe/un-an-apres-lincendie-de-crans-montana-melanie-van-de-velde-grande-brulee-raconte-sa-nouvelle-vie-javais-peur-deffrayer-ma-fille-avec-mes-cicatrices-20261231_MY5X4CV5HVDENC6QAXQWN7YC2Y/",
+          "titre": "Mélanie Van de Velde, grande brûlée, raconte sa vie après l’incendie de Crans-Montana : «J’avais peur d’effrayer ma fille avec mes cicatrices»",
+          "extrait": "La Française de 33 ans, qui habite toujours dans la station suisse, vit au rythme des rendez-vous médicaux, le visage enfoui en permanence dans un masque compressif. Epaulée par sa famille, elle poursuit son «marathon» de soins."
+        },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/faits-divers/incendie/incendie-du-nouvel-an-a-crans-montana-mousse-insonorisante-bougies-issue-de-secours-tout-ce-que-lenquete-a-revele-au-fil-de-lannee-0212c16a-fd29-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Incendie du Nouvel an à Crans-Montana : mousse insonorisante, bougies, issue de secours… Tout ce que l’enquête a révélé au fil de l’année', extrait: 'Il y a un an, le Constellation, bar très prisé de la station suisse de Crans-Montana, était ravagé le soir de la Saint-Sylvestre. Quarante-et-une personnes ont péri dans ce drame et 115 autres ont été blessées. Des investigations d’ampleur ...' }
+          "url": "https://www.ouest-france.fr/faits-divers/incendie/incendie-du-nouvel-an-a-crans-montana-mousse-insonorisante-bougies-issue-de-secours-tout-ce-que-lenquete-a-revele-au-fil-de-lannee-0212c16a-fd29-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Incendie du Nouvel an à Crans-Montana : mousse insonorisante, bougies, issue de secours… Tout ce que l’enquête a révélé au fil de l’année",
+          "extrait": "Il y a un an, le Constellation, bar très prisé de la station suisse de Crans-Montana, était ravagé le soir de la Saint-Sylvestre. Quarante-et-une personnes ont péri dans ce drame et 115 autres ont été blessées. Des investigations d’ampleur ..."
+        }
       ]
     },
     {
@@ -249,10 +354,16 @@ window.SCOOP_DAYS['2026-12-31'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/economie/emploi/chomage/la-loi-anti-fraude-concernant-les-allocations-chomage-entre-en-vigueur_8350577.html#xtor=RSS-3-[lestitres]", titre: 'La loi anti-fraude concernant les allocations chômage entre en vigueur', extrait: 'La loi adoptée en juin interdit le cumul de revenus issus d\'activités illicites avec des allocations de chômage. Le montant des prestations peut être réduit à hauteur des revenus illicites perçus.' },
+          "url": "https://www.franceinfo.fr/economie/emploi/chomage/la-loi-anti-fraude-concernant-les-allocations-chomage-entre-en-vigueur_8350577.html#xtor=RSS-3-[lestitres]",
+          "titre": "La loi anti-fraude concernant les allocations chômage entre en vigueur",
+          "extrait": "La loi adoptée en juin interdit le cumul de revenus issus d'activités illicites avec des allocations de chômage. Le montant des prestations peut être réduit à hauteur des revenus illicites perçus."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/economie/social/suspension-des-allocations-chomage-aux-fraudeurs-un-risque-de-mise-sous-pression-des-personnes-en-recherche-demploi-20261230_3DULTRARWBA2NABXDQV3LP4VXQ/", titre: 'Suspension des allocations chômage aux fraudeurs : un risque de «mise sous pression des personnes en recherche d’emploi»', extrait: 'Depuis ce mercredi 30 décembre, les demandeurs d’emploi peuvent voir leurs allocations chômage être interrompues en cas «d’indices sérieux» de fraude ou d’infraction. Une mesure critiquée, même si France Travail assure que la majorité des c...' }
+          "url": "https://www.liberation.fr/economie/social/suspension-des-allocations-chomage-aux-fraudeurs-un-risque-de-mise-sous-pression-des-personnes-en-recherche-demploi-20261230_3DULTRARWBA2NABXDQV3LP4VXQ/",
+          "titre": "Suspension des allocations chômage aux fraudeurs : un risque de «mise sous pression des personnes en recherche d’emploi»",
+          "extrait": "Depuis ce mercredi 30 décembre, les demandeurs d’emploi peuvent voir leurs allocations chômage être interrompues en cas «d’indices sérieux» de fraude ou d’infraction. Une mesure critiquée, même si France Travail assure que la majorité des c..."
+        }
       ]
     },
     {
@@ -264,16 +375,28 @@ window.SCOOP_DAYS['2026-12-31'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html", titre: 'Luca de Meo, DG de Kering, filmé en traitant ses clients importants de « vaches » à lait, la famille Pinault lui renouvelle sa confiance', extrait: 'Dans une vidéo d’une réunion interne publiée sur Instagram par un ancien responsable du groupe, le dirigeant italien compare des clients importants du groupe de luxe à des « vaches » à lait et les qualifie de « fous ».' },
+          "url": "https://www.lemonde.fr/economie/article/2026/12/30/luca-de-meo-dit-que-kering-trait-comme-des-vaches-certains-de-ses-clients-la-famille-pinault-lui-renouvelle-sa-confiance_6826601_3234.html",
+          "titre": "Luca de Meo, DG de Kering, filmé en traitant ses clients importants de « vaches » à lait, la famille Pinault lui renouvelle sa confiance",
+          "extrait": "Dans une vidéo d’une réunion interne publiée sur Instagram par un ancien responsable du groupe, le dirigeant italien compare des clients importants du groupe de luxe à des « vaches » à lait et les qualifie de « fous »."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2310469/kering-gucci-vaches-lait", titre: 'Les clients ultrariches de Gucci sont des « vaches à lait », lance un dirigeant', extrait: 'Le PDG du groupe de luxe Kering a présenté ses excuses après avoir traité ses clients de « fous ».' },
+          "url": "https://ici.radio-canada.ca/article/info/2310469/kering-gucci-vaches-lait",
+          "titre": "Les clients ultrariches de Gucci sont des « vaches à lait », lance un dirigeant",
+          "extrait": "Le PDG du groupe de luxe Kering a présenté ses excuses après avoir traité ses clients de « fous »."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss", titre: 'Boss of Gucci owner apologises after saying they \'milk\' big spenders like cows', extrait: 'Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".' },
+          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+          "titre": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+          "extrait": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows", titre: 'CEO of Gucci owner Kering calls clients \'crazies\' to \'milk like cows\'', extrait: 'Kering CEO Luca de Meo apologised Wednesday for telling Gucci employees that big-spending luxury consumers were milked “like cows” as the luxury group scrambles to contain a controversy that sent its shares tumbling and threatens to derail ...' }
+          "url": "https://www.france24.com/en/business/20261230-kering-shares-hit-after-gucci-owner-s-ceo-calls-clients-crazies-to-milk-like-cows",
+          "titre": "CEO of Gucci owner Kering calls clients 'crazies' to 'milk like cows'",
+          "extrait": "Kering CEO Luca de Meo apologised Wednesday for telling Gucci employees that big-spending luxury consumers were milked “like cows” as the luxury group scrambles to contain a controversy that sent its shares tumbling and threatens to derail ..."
+        }
       ]
     },
     {
@@ -285,20 +408,32 @@ window.SCOOP_DAYS['2026-12-31'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez_6826957_4408996.html", titre: 'Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Laurent Nuñez', extrait: '« Nous avons eu une intrusion dans le système de France Titres », plus précisément « le système qui gère les demandes de permis de conduire sans qu’il y ait eu exfiltration de données », a expliqué jeudi le ministre de l’intérieur.' },
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez_6826957_4408996.html",
+          "titre": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Laurent Nuñez",
+          "extrait": "« Nous avons eu une intrusion dans le système de France Titres », plus précisément « le système qui gère les demandes de permis de conduire sans qu’il y ait eu exfiltration de données », a expliqué jeudi le ministre de l’intérieur."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/france/20261231-cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-pr%C3%A9ventivement-annonce-nu%C3%B1ez", titre: 'Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Nuñez', extrait: 'Le site de traitement des demandes de permis de conduire a été suspendu mercredi soir préventivement à la suite d\'une suspicion de cyberattaque, a annoncé jeudi Laurent Nuñez.' },
+          "url": "https://www.france24.com/fr/france/20261231-cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-pr%C3%A9ventivement-annonce-nu%C3%B1ez",
+          "titre": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Nuñez",
+          "extrait": "Le site de traitement des demandes de permis de conduire a été suspendu mercredi soir préventivement à la suite d'une suspicion de cyberattaque, a annoncé jeudi Laurent Nuñez."
+        },
         {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/actualite-france/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez-20261231"
         },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/economie/economie-numerique/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-nunez-20261231_KFOHPSUN3FD2DJUTQVRUXDYWW4/", titre: 'Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Nuñez', extrait: 'Le ministre de l’Intérieur a annoncé ce jeudi 31 janvier que la suspension avait été décidée la veille au soir en raison d’une intrusion dans le système France Titres.' },
+          "url": "https://www.liberation.fr/economie/economie-numerique/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-nunez-20261231_KFOHPSUN3FD2DJUTQVRUXDYWW4/",
+          "titre": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Nuñez",
+          "extrait": "Le ministre de l’Intérieur a annoncé ce jeudi 31 janvier que la suspension avait été décidée la veille au soir en raison d’une intrusion dans le système France Titres."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-radio-france-cyberattaques-le-site-des-impots-suspendu-a-titre-preventif-jusqu-au-4-janvier_8351087.html#xtor=RSS-3-[lestitres]", titre: 'Cyberattaques : le site des impôts suspendu à titre préventif jusqu\'au 4 janvier', extrait: 'Cette fermeture à titre préventif "répond à la doctrine de précaution demandée par le Premier ministre", précise jeudi la Direction générale des Finances publiques.' }
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-radio-france-cyberattaques-le-site-des-impots-suspendu-a-titre-preventif-jusqu-au-4-janvier_8351087.html#xtor=RSS-3-[lestitres]",
+          "titre": "Cyberattaques : le site des impôts suspendu à titre préventif jusqu'au 4 janvier",
+          "extrait": "Cette fermeture à titre préventif \"répond à la doctrine de précaution demandée par le Premier ministre\", précise jeudi la Direction générale des Finances publiques."
+        }
       ]
     },
     {
@@ -310,19 +445,30 @@ window.SCOOP_DAYS['2026-12-31'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/30/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-a-presente-sa-demission_6826644_823448.html", titre: 'Sabrina Roubache, ministre déléguée chargée de l’apprentissage, a présenté sa démission ; vers un remaniement du gouvernement au cours des prochaines semaines', extrait: 'Elle remercie, dans sa lettre de départ, le chef de l’Etat pour la « confiance » qu’il lui a accordée et annonce retourner « à la vie civile, à [son] métier de chef d’entreprise et à [sa] vie de maman ».' },
+          "url": "https://www.lemonde.fr/politique/article/2026/12/30/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-a-presente-sa-demission_6826644_823448.html",
+          "titre": "Sabrina Roubache, ministre déléguée chargée de l’apprentissage, a présenté sa démission ; vers un remaniement du gouvernement au cours des prochaines semaines",
+          "extrait": "Elle remercie, dans sa lettre de départ, le chef de l’Etat pour la « confiance » qu’il lui a accordée et annonce retourner « à la vie civile, à [son] métier de chef d’entreprise et à [sa] vie de maman »."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-20261230", titre: '«J’arrête la politique pour l’instant»: la ministre déléguée chargée de l’Apprentissage, Sabrina Roubache, quitte le gouvernement', extrait: 'Dans sa lettre de démission remise mercredi, elle remercie Emmanuel Macron pour la «confiance» qu’il lui a accordée depuis dix ans et annonce retourner «à la vie civile, à (son) métier de chef d’entreprise et à (sa) vie de maman».' },
+          "url": "https://www.lefigaro.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-20261230",
+          "titre": "«J’arrête la politique pour l’instant»: la ministre déléguée chargée de l’Apprentissage, Sabrina Roubache, quitte le gouvernement",
+          "extrait": "Dans sa lettre de démission remise mercredi, elle remercie Emmanuel Macron pour la «confiance» qu’il lui a accordée depuis dix ans et annonce retourner «à la vie civile, à (son) métier de chef d’entreprise et à (sa) vie de maman»."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/politique/demission-surprise-de-la-ministre-sabrina-roubache-proche-du-chef-de-letat-20261231_5JKESKPPKNFBZC5XDGRBXMCZRM/", titre: 'Démission surprise de Sabrina Roubache, ministre atypique qui devance le remaniement', extrait: 'La démission de cette Marseillaise fidèle d’Emmanuel Macron, qui n’était «pas très à l’aise» avec la gestion de la crise des lycéens, est «effective» à partir de ce jeudi 31 décembre.' },
+          "url": "https://www.liberation.fr/politique/demission-surprise-de-la-ministre-sabrina-roubache-proche-du-chef-de-letat-20261231_5JKESKPPKNFBZC5XDGRBXMCZRM/",
+          "titre": "Démission surprise de Sabrina Roubache, ministre atypique qui devance le remaniement",
+          "extrait": "La démission de cette Marseillaise fidèle d’Emmanuel Macron, qui n’était «pas très à l’aise» avec la gestion de la crise des lycéens, est «effective» à partir de ce jeudi 31 décembre."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/politique/4272828-20261231-proche-macron-sabrina-roubache-ministre-enseignement-professionnel-apprentissage-demissionne?at_medium=display&at_campaign=149", titre: 'Sabrina Roubache, ministre de l’Enseignement professionnel et proche de Macron, démissionne', extrait: 'Dix mois après son retour au gouvernement, Sabrina Roubache a démissionné ce mercredi. Cette proche d’Emmanuel Macron souhaite retrouver sa vie de cheffe d’entreprise et de mère de famille' }
+          "url": "https://www.20minutes.fr/politique/4272828-20261231-proche-macron-sabrina-roubache-ministre-enseignement-professionnel-apprentissage-demissionne?at_medium=display&at_campaign=149",
+          "titre": "Sabrina Roubache, ministre de l’Enseignement professionnel et proche de Macron, démissionne",
+          "extrait": "Dix mois après son retour au gouvernement, Sabrina Roubache a démissionné ce mercredi. Cette proche d’Emmanuel Macron souhaite retrouver sa vie de cheffe d’entreprise et de mère de famille"
+        }
       ]
-    }
-,
+    },
     {
       "tag": "Économie",
       "title": "Trump signe une loi interdisant la vente de voitures chinoises aux États-Unis",
@@ -336,10 +482,16 @@ window.SCOOP_DAYS['2026-12-31'] = {
         },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o", titre: 'Trump signs legislation to ban Chinese cars from US market', extrait: 'The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.' },
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+          "titre": "Trump signs legislation to ban Chinese cars from US market",
+          "extrait": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+        },
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill", titre: 'Trump signs bill banning Chinese car sales in US until at least 2042', extrait: 'Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Business live – latest updates Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect t...' }
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+          "titre": "Trump signs bill banning Chinese car sales in US until at least 2042",
+          "extrait": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Business live – latest updates Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect t..."
+        }
       ]
     },
     {
@@ -351,14 +503,20 @@ window.SCOOP_DAYS['2026-12-31'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/31/au-maroc-la-demission-de-l-archeveque-de-rabat-assombrit-l-image-de-l-eglise-catholique_6826971_3212.html", titre: 'Au Maroc, la démission de l’archevêque de Rabat assombrit l’image de l’Eglise catholique', extrait: 'Accusé d’agressions sexuelles par cinq femmes, le cardinal espagnol Cristobal Lopez Romero a présenté sa démission au Vatican, qui l’a acceptée, a fait savoir le Saint-Siège mercredi 30 décembre. C’est la première fois qu’un archevêque du r...' },
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/31/au-maroc-la-demission-de-l-archeveque-de-rabat-assombrit-l-image-de-l-eglise-catholique_6826971_3212.html",
+          "titre": "Au Maroc, la démission de l’archevêque de Rabat assombrit l’image de l’Eglise catholique",
+          "extrait": "Accusé d’agressions sexuelles par cinq femmes, le cardinal espagnol Cristobal Lopez Romero a présenté sa démission au Vatican, qui l’a acceptée, a fait savoir le Saint-Siège mercredi 30 décembre. C’est la première fois qu’un archevêque du r..."
+        },
         {
           "name": "Le Figaro",
           "url": "https://www.lefigaro.fr/international/maroc-accuse-de-violences-sexuelles-l-archeveque-de-rabat-demande-pardon-au-lendemain-de-sa-demission-20261231"
         },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/societe/religions/vatican-larcheveque-de-rabat-demissionne-apres-des-accusations-de-violences-sexuelles-20261230_2HYTGPKJOZEODLR6ZNTNMD6FZM/", titre: 'Vatican : visé par des accusations de violences sexuelles, l’archevêque de Rabat demande «pardon» après avoir démissionné', extrait: 'Le cardinal espagnol Cristóbal López Romero, 74 ans, est accusé par au moins cinq femmes de violences sexuelles et de comportements inappropriés. Il a présenté ses excuses dans une lettre adressée au diocèse marocain, au lendemain de sa dém...' }
+          "url": "https://www.liberation.fr/societe/religions/vatican-larcheveque-de-rabat-demissionne-apres-des-accusations-de-violences-sexuelles-20261230_2HYTGPKJOZEODLR6ZNTNMD6FZM/",
+          "titre": "Vatican : visé par des accusations de violences sexuelles, l’archevêque de Rabat demande «pardon» après avoir démissionné",
+          "extrait": "Le cardinal espagnol Cristóbal López Romero, 74 ans, est accusé par au moins cinq femmes de violences sexuelles et de comportements inappropriés. Il a présenté ses excuses dans une lettre adressée au diocèse marocain, au lendemain de sa dém..."
+        }
       ]
     },
     {
@@ -370,16 +528,90 @@ window.SCOOP_DAYS['2026-12-31'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2026/12/31/en-turquie-la-chute-d-un-autocar-de-tourisme-dans-un-ravin-fait-23-morts-et-25-blesses_6826954_3210.html", titre: 'En Turquie, la chute d’un autocar de tourisme dans un ravin fait 23 morts et 25 blessés', extrait: 'L’autocar, qui se rendait en Géorgie, tôt jeudi, pour célébrer le Nouvel An, a dérapé sur une route verglacée, quittant la chaussée.' },
+          "url": "https://www.lemonde.fr/international/article/2026/12/31/en-turquie-la-chute-d-un-autocar-de-tourisme-dans-un-ravin-fait-23-morts-et-25-blesses_6826954_3210.html",
+          "titre": "En Turquie, la chute d’un autocar de tourisme dans un ravin fait 23 morts et 25 blessés",
+          "extrait": "L’autocar, qui se rendait en Géorgie, tôt jeudi, pour célébrer le Nouvel An, a dérapé sur une route verglacée, quittant la chaussée."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-turquie-un-autocar-de-tourisme-chute-dans-un-ravin-23-morts", titre: 'Turquie : un autocar de tourisme chute dans un ravin, 23 morts', extrait: 'Un autocar transportant des touristes de l\'est de la Turquie vers la Géorgie a dérapé sur une route verglacée et quitté la chaussée, faisant 23 morts et 25 blessés, ont annoncé les autorités.' },
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-turquie-un-autocar-de-tourisme-chute-dans-un-ravin-23-morts",
+          "titre": "Turquie : un autocar de tourisme chute dans un ravin, 23 morts",
+          "extrait": "Un autocar transportant des touristes de l'est de la Turquie vers la Géorgie a dérapé sur une route verglacée et quitté la chaussée, faisant 23 morts et 25 blessés, ont annoncé les autorités."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/turquie-en-route-pour-le-nouvel-an-un-autocar-de-tourisme-chute-dans-un-ravin-et-fait-23-morts-20261231_LVGBNPL6W5EGLFCDXRVIZQYXLA/", titre: 'Turquie : en route pour passer le nouvel an en Géorgie, un autocar de tourisme chute dans un ravin et fait 23 morts', extrait: 'L’accident est survenu tôt ce jeudi 31 décembre sur la route Erzurum-Tortum. Le véhicule transportait 48 personnes et a dérapé sur une route verglacée. Le président turc a promis une enquête approfondie.' },
+          "url": "https://www.liberation.fr/international/turquie-en-route-pour-le-nouvel-an-un-autocar-de-tourisme-chute-dans-un-ravin-et-fait-23-morts-20261231_LVGBNPL6W5EGLFCDXRVIZQYXLA/",
+          "titre": "Turquie : en route pour passer le nouvel an en Géorgie, un autocar de tourisme chute dans un ravin et fait 23 morts",
+          "extrait": "L’accident est survenu tôt ce jeudi 31 décembre sur la route Erzurum-Tortum. Le véhicule transportait 48 personnes et a dérapé sur une route verglacée. Le président turc a promis une enquête approfondie."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/31/turquie-au-moins-23-morts-dans-laccident-dun-autocar-en-route-vers-tbilissi", titre: 'Turquie : au moins 23 morts dans l\'accident d\'un autocar en route vers Tbilissi', extrait: 'Près de 250 secouristes, policiers et équipes médicales ont été mobilisés. Vingt victimes ont été déclarées mortes sur place et trois autres ont succombé à leurs blessures à l\'hôpital.' }
+          "url": "https://fr.euronews.com/2026/12/31/turquie-au-moins-23-morts-dans-laccident-dun-autocar-en-route-vers-tbilissi",
+          "titre": "Turquie : au moins 23 morts dans l'accident d'un autocar en route vers Tbilissi",
+          "extrait": "Près de 250 secouristes, policiers et équipes médicales ont été mobilisés. Vingt victimes ont été déclarées mortes sur place et trois autres ont succombé à leurs blessures à l'hôpital."
+        }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "France Titres : la plateforme suspendue après avoir été visée par un nouveau piratage, le ministère de l’intérieur enquête sur une fuite de données",
+      "text": "Le Monde : « Dans un échantillon mis en ligne par le pirate présumé, « Le Monde » a pu constater la présence de photographies de cartes d’identité, ainsi que des possibles données personnelles de demandeurs de permis de conduire, avec des adresses posta […] » AFP (via Le Figaro) : « Le site France Titres (ANTS) a été temporairement suspendu jeudi. Cette décision intervient après la détection d’une compromission de données personnelles, le temps de sécuriser les services en ligne. » Information également rapportée par La Croix, BFMTV.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/31/france-titres-la-plateforme-suspendue-apres-avoir-ete-visee-par-un-nouveau-piratage-le-ministere-de-l-interieur-enquete-sur-une-fuite-de-donnees_6826994_4408996.html", titre: 'France Titres : la plateforme suspendue après avoir été visée par un nouveau piratage, le ministère de l’intérieur enquête sur une fuite de données', extrait: 'Dans un échantillon mis en ligne par le pirate présumé, « Le Monde » a pu constater la présence de photographies de cartes d’identité, ainsi que des possibles données personnelles de demandeurs de permis de conduire, avec des adresses posta...' },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaque-le-site-france-titres-suspendu-a-la-suite-d-un-vol-de-donnees-20261231"
+        },
+        {
+          "name": "La Croix",
+          "url": "https://www.la-croix.com/societe/cyberattaque-le-site-france-titres-suspendu-a-la-suite-d-un-vol-de-donnees-20261231", titre: 'Cyberattaque : le site France Titres suspendu à la suite d’un vol de données', extrait: 'Le ministère de l\'intérieur a annoncé jeudi 31 décembre la suspension temporaire du site France Titres, après la détection d\'une compromission de données personnelles sur le site de l’ANTS qui gère notamment les cartes d\'identité, passeport...' },
+        {
+          "name": "BFMTV",
+          "url": "https://www.bfmtv.com/tech/cybersecurite/nous-avons-eu-une-intrusion-dans-le-systeme-de-france-titres-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-apres-une-suspicion-de-cyberattaque_AD-202612310225.html", titre: 'Le site France Titres suspendu "à titre conservatoire" après un incident de sécurité avec un vol de données', extrait: 'L\'ensemble des services de France Titres ne sont plus accessibles. Une mesure préventive prise par le ministère de l\'Intérieur après avoir eu connaissance d\'un incident de sécurité. Une enquête est en cours pour en déterminer l\'origine et l...' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve",
+      "text": "franceinfo : « La Russie a accusé l'Ukraine d'avoir violé la trêve entrée en vigueur pour le Nouvel An, rapportant des centaines d'attaques de drones et d'artillerie. » RFI : « La Russie a accusé, jeudi 31 décembre, l'Ukraine d'avoir violé la trêve entrée en vigueur entre leurs forces pour le Nouvel An, rapportant des centaines d'attaques de drones et d'artillerie. » Information également rapportée par AFP (via Le Figaro), Libération.",
+      "why": "",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-enfant-tue-dans-des-frappes-de-drones-russes-a-kharkiv-pendant-la-treve_8351393.html#xtor=RSS-3-[lestitres]", titre: 'Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve', extrait: 'La Russie a accusé l\'Ukraine d\'avoir violé la trêve entrée en vigueur pour le Nouvel An, rapportant des centaines d\'attaques de drones et d\'artillerie.' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261231-direct-la-russie-accuse-l-ukraine-d-avoir-viol%C3%A9-la-tr%C3%AAve-du-nouvel-an-avec-des-attaques-de-drones-et-d-artillerie", titre: 'DIRECT - En Ukraine, deux frappes de drones russes à Kharkiv pendant la trêve', extrait: 'La Russie a accusé, jeudi 31 décembre, l\'Ukraine d\'avoir violé la trêve entrée en vigueur entre leurs forces pour le Nouvel An, rapportant des centaines d\'attaques de drones et d\'artillerie. Des drones russes ont aussi frappé à deux reprise...' },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/international/ukraine-un-enfant-tue-a-kharkiv-dans-une-frappe-russe-en-pleine-treve-du-nouvel-an-selon-le-maire-20261231"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/europe/treve-du-nouvel-an-deja-bafouee-enfant-tue-a-kharkiv-echange-de-prisonniers-lactu-de-la-guerre-en-ukraine-ce-jeudi-31-decembre-20261231_2MTIRNM3AVGGJOZDP7JVTTURYM/", titre: 'Trêve du nouvel an déjà bafouée, enfant tué à Kharkiv, échange de prisonniers… L’actu de la guerre en Ukraine ce jeudi 31 décembre', extrait: 'L’essentiel des informations du jour sur la guerre entre la Russie et l’Ukraine.' }
+      ]
+    },
+    {
+      "tag": "Société",
+      "title": "Deux hommes interpellés après avoir crié \"Allah Akbar\" dans la cathédrale et une église de Strasbourg",
+      "text": "franceinfo : « Une équipe de déminage est sur place, après l'interpellation de l'individu jeudi. Ce dernier est connu des services de police. » Le Figaro : « L’incident a entraîné l’évacuation de l’édifice religieux, un périmètre de sécurité a été installé pour permettre l’intervention des démineurs. » Information également rapportée par Libération, 20 Minutes.",
+      "why": "",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/france/grand-est/bas-rhin/strasbourg/un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-de-strasbourg_8351510.html#xtor=RSS-3-[lestitres]", titre: 'Deux hommes interpellés après avoir crié "Allah Akbar" dans la cathédrale et une église de Strasbourg', extrait: 'Une équipe de déminage est sur place, après l\'interpellation de l\'individu jeudi. Ce dernier est connu des services de police.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/faits-divers/strasbourg-un-homme-interpelle-apres-avoir-crie-allah-akbar-dans-la-cathedrale-plusieurs-rues-de-la-ville-evacuees-20261231", titre: 'Strasbourg : un homme interpellé après avoir crié «Allah akbar» dans la cathédrale, plusieurs rues de la ville évacuées', extrait: 'L’incident a entraîné l’évacuation de l’édifice religieux, un périmètre de sécurité a été installé pour permettre l’intervention des démineurs.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/a-strasbourg-la-cathedrale-evacuee-apres-quun-homme-a-crie-allah-akbar-le-suspect-interpelle-20261231_5BMVQSYOTRHUPAJEQY4HLJMWNE/", titre: 'A Strasbourg, la cathédrale évacuée après qu’un homme a crié «Allah akbar», le suspect interpellé', extrait: 'Notre-Dame a été évacuée vers 14 h 30 ce jeudi. Un individu a été arrêté et le périmètre est désormais bouclé. Plus tôt dans la journée, un autre homme avait été interpellé pour les mêmes faits dans une autre église de la ville.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/societe/4272947-20261231-strasbourg-homme-interpelle-apres-avoir-crie-allahou-akbar-cathedrale?at_medium=display&at_campaign=149", titre: 'Strasbourg : Un homme interpellé après avoir crié « Allahou akbar » dans la cathédrale', extrait: 'L’incident a entraîné l’évacuation de l’édifice religieux ainsi que de plusieurs artères de la vieille ville' }
       ]
     }
   ],
@@ -1091,8 +1323,7 @@ window.SCOOP_DAYS['2026-12-31'] = {
           ]
         }
       ]
-    }
-,
+    },
     {
       "title": "⚡ Flash de 14 h",
       "icon": "⚡",
@@ -1211,11 +1442,122 @@ window.SCOOP_DAYS['2026-12-31'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 16 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "vf",
+          "q": "franceinfo a publié ce titre : « Guerre en Allah : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve »",
+          "a": false,
+          "x": "Le titre exact est : « Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve » ?",
+          "c": [
+            "franceinfo",
+            "Ouest-France",
+            "Radio-Canada",
+            "BFMTV"
+          ],
+          "a": 0,
+          "x": "Titre publié par franceinfo."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Deux hommes interpellés après avoir crié \"Allah Akbar\" dans la cathédrale et une église de Strasbourg » ?",
+          "c": [
+            "franceinfo",
+            "Le Temps",
+            "Ouest-France",
+            "AFP (via Le Figaro)"
+          ],
+          "a": 0,
+          "x": "Titre publié par franceinfo."
+        },
+        {
+          "t": "vf",
+          "q": "Le Monde a publié ce titre : « France Titres : la plateforme suspendue après avoir été visée par un nouveau piratage, le ministère de l’intérieur enquête sur une fuite de données »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par franceinfo : « Guerre en _____ : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve »",
+          "a": [
+            "Ukraine"
+          ],
+          "x": "Titre exact : « Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « France Titres : la plateforme suspendue après avoir été visée par un nouveau piratage, le ministère de l’intérieur enquête sur une fuite » ?",
+          "c": [
+            "Le Monde",
+            "Libération",
+            "Le Temps",
+            "France 24"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Monde."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par Le Monde : « France _____ : la plateforme suspendue après avoir été visée par un nouveau piratage, le ministère de l’intérieur enquête sur une fuite de données »",
+          "a": [
+            "Titres"
+          ],
+          "x": "Titre exact : « France Titres : la plateforme suspendue après avoir été visée par un nouveau piratage, le ministère de l’intérieur enquête sur une fuite de données »"
+        },
+        {
+          "t": "vf",
+          "q": "franceinfo a publié ce titre : « Deux hommes interpellés après avoir crié \"Allah Akbar\" dans la cathédrale et une église de Strasbourg »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : France Titres : la plateforme suspendue après avoir été visée par un nouveau piratage, le ministère de l’intérieur enquête sur une fuite de données\n\nLe Monde : « Dans un échantillon mis en ligne par le pirate présumé, « Le Monde » a pu constater la présence de photographies de cartes d’identité, ainsi que des possibles données personnelles de demandeurs de permis de conduire, avec des adresses posta […] » AFP (via Le Figaro) : « Le site France Titres (ANTS) a été temporairement suspendu jeudi. Cette décision intervient après la détection d’une compromission de données personnelles, le temps de sécuriser les services en ligne. » Information également rapportée par La Croix, BFMTV.",
+          "model": "**Chapô publié par Le Monde :** Dans un échantillon mis en ligne par le pirate présumé, « Le Monde",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "shorts": [],
   "updates": [
-    {"at": "11:00", "stories": [10, 11]},
-    {"at": "14:00", "stories": [12, 13, 14]}
+    {
+      "at": "11:00",
+      "stories": [
+        10,
+        11
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "at": "16:00",
+      "stories": [
+        15,
+        16,
+        17
+      ]
+    }
   ]
 };
