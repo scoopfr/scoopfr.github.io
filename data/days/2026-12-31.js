@@ -182,6 +182,16 @@ window.SCOOP_DAYS['2026-12-31'] = {
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/monde/une-attaque-de-drones-cible-gedaref-au-soudan-un-cameraman-tue"
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/derniers-v-ux-d-emmanuel-macron-un-discours-a-l-heure-du-bilan-pour-le-president-de-la-republique_8351150.html",
+          "ajout": "14:00"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20261231-france-emmanuel-macron-%C3%A0-l-heure-de-ses-derniers-v%C5%93ux-en-tant-que-pr%C3%A9sident-de-la-r%C3%A9publique",
+          "ajout": "14:00"
         }
       ]
     },
@@ -310,6 +320,66 @@ window.SCOOP_DAYS['2026-12-31'] = {
         {
           "name": "20 Minutes",
           "url": "https://www.20minutes.fr/politique/4272828-20261231-proche-macron-sabrina-roubache-ministre-enseignement-professionnel-apprentissage-demissionne?at_medium=display&at_campaign=149", titre: 'Sabrina Roubache, ministre de l’Enseignement professionnel et proche de Macron, démissionne', extrait: 'Dix mois après son retour au gouvernement, Sabrina Roubache a démissionné ce mercredi. Cette proche d’Emmanuel Macron souhaite retrouver sa vie de cheffe d’entreprise et de mère de famille' }
+      ]
+    }
+,
+    {
+      "tag": "Économie",
+      "title": "Trump signe une loi interdisant la vente de voitures chinoises aux États-Unis",
+      "sujet": "Un texte protectionniste qui fragilise la trêve commerciale avec Pékin",
+      "text": "Le président américain **Donald Trump** a signé une loi qui interdit la vente de **voitures chinoises** aux États-Unis, jusqu'à **2042 au moins** selon The Guardian. Le texte répond à des inquiétudes de **sécurité nationale** et d'emploi, affirment les élus et les constructeurs cités par la presse. Selon Le Temps, il intervient deux semaines après la prolongation d'une **trêve commerciale** entre les deux premières puissances économiques, et provoque la colère de **Pékin**.",
+      "why": "Une loi est un texte voté par le Parlement puis promulgué par le chef de l'État. Interdire un produit étranger relève du protectionnisme, souvent justifié par la sécurité nationale ; le journaliste rapporte les arguments de chaque camp sans prendre parti.",
+      "sources": [
+        {
+          "name": "Le Temps",
+          "url": "https://www.letemps.ch/economie/donald-trump-signe-une-loi-interdisant-la-vente-de-voitures-chinoises-aux-etats-unis-colere-de-pekin"
+        },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o", titre: 'Trump signs legislation to ban Chinese cars from US market', extrait: 'The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.' },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill", titre: 'Trump signs bill banning Chinese car sales in US until at least 2042', extrait: 'Lawmakers and automotive firms had sounded ​alarm over national security and job concerns Business live – latest updates Donald Trump has banned the sale of Chinese cars in the US until at least 2042, a step framed as an effort to protect t...' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Maroc : l'archevêque de Rabat démissionne après des accusations de violences sexuelles",
+      "sujet": "Le cardinal Cristóbal López Romero demande pardon dans une lettre à son diocèse",
+      "text": "Le Vatican a accepté la **démission** du cardinal espagnol **Cristóbal López Romero**, archevêque de Rabat, annoncée mercredi 30 décembre. Âgé de **74 ans**, il est accusé par **au moins cinq femmes** de violences sexuelles et de comportements inappropriés. Jeudi 31 décembre, il a demandé **pardon** dans une lettre adressée à son diocèse, selon Le Figaro et Libération.",
+      "why": "Une accusation n'est pas une condamnation : le journaliste écrit « accusé de » et attribue les faits aux plaignantes ou à la source. Ici, la démission acceptée et la lettre d'excuses sont des faits établis, pas les accusations elles-mêmes.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/31/au-maroc-la-demission-de-l-archeveque-de-rabat-assombrit-l-image-de-l-eglise-catholique_6826971_3212.html", titre: 'Au Maroc, la démission de l’archevêque de Rabat assombrit l’image de l’Eglise catholique', extrait: 'Accusé d’agressions sexuelles par cinq femmes, le cardinal espagnol Cristobal Lopez Romero a présenté sa démission au Vatican, qui l’a acceptée, a fait savoir le Saint-Siège mercredi 30 décembre. C’est la première fois qu’un archevêque du r...' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/maroc-accuse-de-violences-sexuelles-l-archeveque-de-rabat-demande-pardon-au-lendemain-de-sa-demission-20261231"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/societe/religions/vatican-larcheveque-de-rabat-demissionne-apres-des-accusations-de-violences-sexuelles-20261230_2HYTGPKJOZEODLR6ZNTNMD6FZM/", titre: 'Vatican : visé par des accusations de violences sexuelles, l’archevêque de Rabat demande «pardon» après avoir démissionné', extrait: 'Le cardinal espagnol Cristóbal López Romero, 74 ans, est accusé par au moins cinq femmes de violences sexuelles et de comportements inappropriés. Il a présenté ses excuses dans une lettre adressée au diocèse marocain, au lendemain de sa dém...' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Turquie : la chute d'un autocar dans un ravin fait 23 morts",
+      "sujet": "Un car de touristes en route vers la Géorgie dérape sur une route verglacée",
+      "text": "Un **autocar de tourisme** qui transportait **48 personnes** vers la Géorgie pour le Nouvel An a dérapé sur une **route verglacée** jeudi 31 décembre et chuté dans un ravin, sur la route **Erzurum-Tortum**, dans l'est de la Turquie. Le bilan est de **23 morts** et **25 blessés**. Le président turc a promis une enquête approfondie, selon Libération.",
+      "why": "Un bilan est provisoire tant que les autorités ne l'ont pas confirmé : le journaliste cite l'origine du chiffre (« ont annoncé les autorités ») et précise qu'il peut évoluer, comme ici où trois blessés sont décédés à l'hôpital après les premières victimes.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2026/12/31/en-turquie-la-chute-d-un-autocar-de-tourisme-dans-un-ravin-fait-23-morts-et-25-blesses_6826954_3210.html", titre: 'En Turquie, la chute d’un autocar de tourisme dans un ravin fait 23 morts et 25 blessés', extrait: 'L’autocar, qui se rendait en Géorgie, tôt jeudi, pour célébrer le Nouvel An, a dérapé sur une route verglacée, quittant la chaussée.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-turquie-un-autocar-de-tourisme-chute-dans-un-ravin-23-morts", titre: 'Turquie : un autocar de tourisme chute dans un ravin, 23 morts', extrait: 'Un autocar transportant des touristes de l\'est de la Turquie vers la Géorgie a dérapé sur une route verglacée et quitté la chaussée, faisant 23 morts et 25 blessés, ont annoncé les autorités.' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/turquie-en-route-pour-le-nouvel-an-un-autocar-de-tourisme-chute-dans-un-ravin-et-fait-23-morts-20261231_LVGBNPL6W5EGLFCDXRVIZQYXLA/", titre: 'Turquie : en route pour passer le nouvel an en Géorgie, un autocar de tourisme chute dans un ravin et fait 23 morts', extrait: 'L’accident est survenu tôt ce jeudi 31 décembre sur la route Erzurum-Tortum. Le véhicule transportait 48 personnes et a dérapé sur une route verglacée. Le président turc a promis une enquête approfondie.' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2026/12/31/turquie-au-moins-23-morts-dans-laccident-dun-autocar-en-route-vers-tbilissi", titre: 'Turquie : au moins 23 morts dans l\'accident d\'un autocar en route vers Tbilissi', extrait: 'Près de 250 secouristes, policiers et équipes médicales ont été mobilisés. Vingt victimes ont été déclarées mortes sur place et trois autres ont succombé à leurs blessures à l\'hôpital.' }
       ]
     }
   ],
@@ -1022,9 +1092,130 @@ window.SCOOP_DAYS['2026-12-31'] = {
         }
       ]
     }
+,
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Voitures chinoises, Rabat, Turquie",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Jusqu'à quand la vente de voitures chinoises est-elle interdite aux États-Unis, selon The Guardian ?",
+          "c": [
+            "Jusqu'en 2042 au moins",
+            "Jusqu'en 2030",
+            "Pendant un an",
+            "Sans limite de date"
+          ],
+          "a": 0,
+          "x": "The Guardian parle d'une interdiction « until at least 2042 ».",
+          "qv": [
+            "Quelle échéance minimale The Guardian donne-t-il pour l'interdiction ?",
+            "Jusqu'à quelle année court l'interdiction des voitures chinoises ?",
+            "Quelle durée minimale la loi signée par Trump prévoit-elle ?",
+            "Quelle année The Guardian cite-t-il pour la fin de l'interdiction ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle réaction Pékin a-t-il eue à la signature de la loi ?",
+          "c": [
+            "La colère",
+            "L'approbation",
+            "Le silence total",
+            "Une loi équivalente"
+          ],
+          "a": 0,
+          "x": "Le Temps titre sur la « colère de Pékin ».",
+          "qv": [
+            "Que titre Le Temps à propos de Pékin ?",
+            "Comment la Chine réagit-elle à la loi ?",
+            "Quel sentiment Le Temps attribue-t-il à Pékin ?",
+            "Quelle est la réaction chinoise rapportée par Le Temps ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel poste occupe Cristóbal López Romero ?",
+          "c": [
+            "Archevêque de Rabat",
+            "Évêque de Madrid",
+            "Nonce apostolique à Paris",
+            "Secrétaire d'État du Vatican"
+          ],
+          "a": 0,
+          "x": "Le cardinal espagnol est archevêque de Rabat.",
+          "qv": [
+            "De quel diocèse le cardinal López Romero est-il l'archevêque ?",
+            "Quelle fonction a quittée le cardinal espagnol ?",
+            "À la tête de quel diocèse marocain était-il ?",
+            "Quel titre portait l'homme démissionnaire du Maroc ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Le cardinal est accusé par au moins cinq femmes.",
+          "a": true,
+          "x": "Le Figaro et Libération parlent d'« au moins cinq femmes ».",
+          "vv": [
+            {
+              "q": "Il a démissionné avant toute accusation.",
+              "a": false,
+              "x": "La démission fait suite aux accusations."
+            },
+            {
+              "q": "Il a demandé pardon dans une lettre à son diocèse.",
+              "a": true,
+              "x": "Lettre adressée au diocèse jeudi 31 décembre."
+            },
+            {
+              "q": "Le Vatican a refusé sa démission.",
+              "a": false,
+              "x": "Le Saint-Siège l'a acceptée."
+            },
+            {
+              "q": "Il est âgé de 74 ans.",
+              "a": true,
+              "x": "Libération cite son âge : 74 ans."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Combien de morts fait la chute de l'autocar en Turquie ?",
+          "a": [
+            "23",
+            "vingt-trois",
+            "23 morts"
+          ],
+          "hint": "Un nombre",
+          "x": "Les autorités annoncent 23 morts et 25 blessés.",
+          "qv": [
+            "Quel est le nombre de morts dans l'accident d'autocar en Turquie ?",
+            "Combien de victimes décédées les autorités turques annoncent-elles ?",
+            "Quel bilan humain mortel Le Monde donne-t-il pour l'autocar ?",
+            "Combien de personnes ont péri dans le ravin turc ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "✍️ Chapô",
+          "src": "Dépêche :\n\nUn autocar de tourisme transportant 48 personnes vers la Géorgie a dérapé sur une route verglacée jeudi 31 décembre et chuté dans un ravin, dans l'est de la Turquie. Le bilan est de 23 morts et 25 blessés, selon les autorités.\n\nÉcris un **chapô** de 200 signes maximum.",
+          "max": 200,
+          "model": "Un autocar de touristes en route vers la Géorgie chute dans un ravin en Turquie après avoir dérapé sur le verglas : 23 morts et 25 blessés, selon les autorités.",
+          "crit": [
+            "Moins de 200 signes",
+            "Le bilan chiffré",
+            "Le lieu et la cause",
+            "Aucun fait inventé"
+          ]
+        }
+      ]
+    }
   ],
   "shorts": [],
   "updates": [
-    {"at": "11:00", "stories": [10, 11]}
+    {"at": "11:00", "stories": [10, 11]},
+    {"at": "14:00", "stories": [12, 13, 14]}
   ]
 };
