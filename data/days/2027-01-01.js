@@ -566,6 +566,54 @@ window.SCOOP_DAYS['2027-01-01'] = {
           "name": "LCP",
           "url": "https://lcp.fr/actualites/le-vote-est-un-acte-de-resistance-pour-ses-derniers-voeux-emmanuel-macron-defend-son", titre: '"Le vote est un acte de résistance": pour ses derniers vœux, Emmanuel Macron défend son bilan et appelle à l\'unité face à 2027', extrait: 'Par Ivan Valerio , le Jeudi 31 décembre 2026 à 20:34 Emmanuel Macron a adressé ce jeudi ses derniers vœux aux Français après deux mandats comme président de la République. Après avoir dressé le bilan de ses dix années à l\'Elysée, reconnaiss...' }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Cuba reconnaît fabriquer des drones « défensifs » sur les sites bombardés par les États-Unis",
+      "sujet": "Des révélations cubaines après les frappes américaines sur La Havane",
+      "text": "Le directeur de l'entreprise militaire industrielle **Granma**, le capitaine **Lazaro Hernandez Gomez**, a reconnu vendredi, lors d'une visite ouverte à la presse à La Havane, que des **drones « défensifs »** étaient fabriqués dans les installations bombardées par les États-Unis : « entre **20 et 30 drones aériens** » et « autour de **50** » drones navals. Il a confirmé l'**authenticité des photos** diffusées par le gouvernement américain, tout en assurant : « Nous ne travaillons pas avec un armement offensif. »",
+      "why": "Après la frappe américaine du 28 décembre, chaque camp cherche à imposer sa version : Washington présente ces sites comme une menace, La Havane les décrit comme purement défensifs. Un drone est un aéronef ou un engin naval sans pilote à bord, piloté à distance.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-indique-que-plusieurs-dizaines-de-drones-defensifs-etaient-fabriques-dans-les-installations-bombardees-par-les-etats-unis-a-la-havane_6827328_3210.html",
+          "titre": "Cuba indique que plusieurs dizaines de drones « défensifs » étaient fabriqués dans les installations bombardées par les Etats-Unis à La Havane",
+          "extrait": "« Il y avait entre 20 et 30 drones aériens, sur lesquels nous étions en train de travailler. Et pour les drones navals, autour de 50 », a affirmé le capitaine Lazaro Hernandez Gomez, directeur de l’entreprise militaire industrielle Granma."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-installations-bombardees-par-les-etats-unis_8352701.html#xtor=RSS-3-[lestitres]",
+          "titre": "Cuba reconnaît la fabrication de drones \"défensifs\" sur les installations bombardées par les Etats-Unis",
+          "extrait": "\"Nous ne travaillons pas avec un armement offensif\", a assuré le directeur de l'entreprise militaire industrielle Granma, située dans le quartier Casablanca de La Havane, vendredi, lors d'une visite ouverte à la presse."
+        },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-sites-bombardes-par-les-etats-unis-20270101",
+          "titre": "Cuba reconnaît la fabrication de drones «défensifs» sur les sites bombardés par les États-Unis",
+          "extrait": "Le directeur du complexe militaro-industriel Granma a confirmé l’authenticité des photos de drones diffusées par le gouvernement américain, tout en affirmant qu’ils étaient purement défensifs."
+        }
+      ]
+    },
+    {
+      "tag": "Économie",
+      "title": "Automobile : l'électrique gagne du terrain en France en 2026, Tesla et les marques chinoises en profitent",
+      "sujet": "Bilan annuel du marché automobile français",
+      "text": "Le marché automobile français a **rebondi en 2026**, porté par l'envolée des ventes de **voitures électriques**. Selon franceinfo, les modèles électriques ont représenté **35 %** des ventes globales ; Le Monde parle de « près d'un modèle vendu sur deux » et souligne que **Tesla** et les **marques chinoises** ont profité de cette bascule. Le succès de l'électrique est en partie dû à la **flambée des prix de l'essence** après la guerre au Moyen-Orient. Les constructeurs chinois vont accélérer leurs implantations d'usines en Europe en 2027, face aux **quotas d'importation** sur leurs voitures hybrides.",
+      "why": "Les deux médias n'emploient pas le même périmètre pour la part de l'électrique (35 % des ventes globales d'un côté, près d'un modèle sur deux de l'autre) : un bon réflexe de journaliste est de citer la source de chaque chiffre. Un quota d'importation limite la quantité de produits étrangers autorisés sur un marché.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
+          "titre": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
+          "extrait": "Les voitures électriques représentent désormais près d’un modèle vendu sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en Europe en 2027, face aux quotas d’importation sur leurs voitures hybrides."
+        },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/economie/le-marche-automobile-francais-a-rebondi-en-2026-porte-par-l-envolee-des-ventes-de-voitures-electrique_8352542.html#xtor=RSS-3-[lestitres]",
+          "titre": "Le marché automobile français a rebondi en 2026, porté par l'envolée des ventes de voitures électriques",
+          "extrait": "Les modèles électriques ont représenté 35% des ventes globales du marché de l'automobile en France. Leur succès est en partie dû à la flambée des prix de l'essence suite à la guerre au Moyen Orient."
+        }
+      ]
     }
   ],
   "lessons": [
@@ -1312,6 +1360,83 @@ window.SCOOP_DAYS['2027-01-01'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "vf",
+          "q": "franceinfo a publié ce titre : « Cuba reconnaît la fabrication de drones \"défensifs\" sur les installations bombardées par les Etats-Unis »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par franceinfo : « Cuba reconnaît la fabrication de drones \"défensifs\" sur les installations bombardées par les _____ »",
+          "a": [
+            "Etats-Unis",
+            "États-Unis"
+          ],
+          "x": "Titre exact : « Cuba reconnaît la fabrication de drones \"défensifs\" sur les installations bombardées par les Etats-Unis »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Le marché automobile français a rebondi en 2026, porté par l'envolée des ventes de voitures électriques » ?",
+          "c": [
+            "franceinfo",
+            "Mediapart",
+            "Al Jazeera",
+            "Radio-Canada"
+          ],
+          "a": 0,
+          "x": "Titre publié par franceinfo."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle part des ventes globales les modèles électriques ont-ils représentée en France en 2026, selon franceinfo ?",
+          "c": [
+            "35 %",
+            "10 %",
+            "60 %",
+            "85 %"
+          ],
+          "a": 0,
+          "x": "franceinfo : « Les modèles électriques ont représenté 35% des ventes globales du marché de l'automobile en France. »"
+        },
+        {
+          "t": "qcm",
+          "q": "Selon le directeur de l'entreprise Granma, combien de drones navals étaient en cours de fabrication, « autour de » ?",
+          "c": [
+            "50",
+            "5",
+            "500",
+            "2"
+          ],
+          "a": 0,
+          "x": "Le Monde : « Pour les drones navals, autour de 50 »."
+        },
+        {
+          "t": "vf",
+          "q": "Selon franceinfo, le succès de l'électrique en France en 2026 est en partie dû à la flambée des prix de l'essence.",
+          "a": true,
+          "x": "franceinfo : « Leur succès est en partie dû à la flambée des prix de l'essence suite à la guerre au Moyen Orient. »"
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Cuba reconnaît la fabrication de drones \"défensifs\" sur les installations bombardées par les Etats-Unis\n\nfranceinfo : « \"Nous ne travaillons pas avec un armement offensif\", a assuré le directeur de l'entreprise militaire industrielle Granma, située dans le quartier Casablanca de La Havane, vendredi, lors d'une visite ouverte à la presse. » Le Monde : « Il y avait entre 20 et 30 drones aériens, sur lesquels nous étions en train de travailler. Et pour les drones navals, autour de 50 », a affirmé le capitaine Lazaro Hernandez Gomez. Le Figaro : le directeur a confirmé l'authenticité des photos de drones diffusées par le gouvernement américain.",
+          "model": "**Chapô publié par franceinfo :** \"Nous ne travaillons pas avec un armement offensif\", a assuré le directeur de l'entreprise militaire industrielle Granma, située dans le quartier Casablanca de La Havane, vendredi, lors d'une visite ouverte à la presse.",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
+      ]
     }
   ],
   "memo": [
@@ -1343,6 +1468,13 @@ window.SCOOP_DAYS['2027-01-01'] = {
         15,
         16,
         17
+      ]
+    },
+    {
+      "at": "18:00",
+      "stories": [
+        18,
+        19
       ]
     }
   ],
