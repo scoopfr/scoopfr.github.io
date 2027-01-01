@@ -1,4 +1,4 @@
-/* Scoop — édition du 2027-01-01 */
+/* Scoop — édition du 2027-01-01 (mise à jour de secours sans IA) */
 window.SCOOP_DAYS = window.SCOOP_DAYS || {};
 window.SCOOP_DAYS['2027-01-01'] = {
   "date": "2027-01-01",
@@ -59,19 +59,34 @@ window.SCOOP_DAYS['2027-01-01'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html", titre: 'A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »', extrait: 'Le chef de l’Etat a prononcé jeudi soir ses derniers vœux depuis l’Elysée. Il s’est attaché à défendre longuement son action politique, tout en admettant n’avoir « pas tout réussi ». Et a promis fidélité à la France et aux Français.' },
+          "url": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html",
+          "titre": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
+          "extrait": "Le chef de l’Etat a prononcé jeudi soir ses derniers vœux depuis l’Elysée. Il s’est attaché à défendre longuement son action politique, tout en admettant n’avoir « pas tout réussi ». Et a promis fidélité à la France et aux Français."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html#xtor=RSS-3-[lestitres]", titre: 'Bilan, appel à l\'unité, soutien à l\'Ukraine... Ce qu\'il faut retenir des derniers vœux du Nouvel An d\'Emmanuel Macron', extrait: 'Lors de ses traditionnels vœux du Nouvel An, Emmanuel Macron a admis n\'avoir "pas tout réussi" en dix ans à l\'Elysée. Avant de quitter le pouvoir, il a lancé un appel à l\'unité, à la paix et à "l\'esprit de résistance".' },
+          "url": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html#xtor=RSS-3-[lestitres]",
+          "titre": "Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron",
+          "extrait": "Lors de ses traditionnels vœux du Nouvel An, Emmanuel Macron a admis n'avoir \"pas tout réussi\" en dix ans à l'Elysée. Avant de quitter le pouvoir, il a lancé un appel à l'unité, à la paix et à \"l'esprit de résistance\"."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261231-direct-emmanuel-macron-adresse-ses-derniers-v%C5%93ux-aux-fran%C3%A7ais-en-tant-que-pr%C3%A9sident", titre: '«Nous n’avons pas tout réussi»: pour ses derniers vœux aux Français, Emmanuel Macron dresse le bilan de sa présidence', extrait: 'Le président de la République Emmanuel Macron a adressé ce jeudi 31 décembre, à 20h, ses derniers vœux aux Français en tant que chef de l\'État. Pendant une dizaine de minutes il a évoqué l\'avenir de la France, tout en revenant sur ses dix a...' },
+          "url": "https://www.rfi.fr/fr/france/20261231-direct-emmanuel-macron-adresse-ses-derniers-v%C5%93ux-aux-fran%C3%A7ais-en-tant-que-pr%C3%A9sident",
+          "titre": "«Nous n’avons pas tout réussi»: pour ses derniers vœux aux Français, Emmanuel Macron dresse le bilan de sa présidence",
+          "extrait": "Le président de la République Emmanuel Macron a adressé ce jeudi 31 décembre, à 20h, ses derniers vœux aux Français en tant que chef de l'État. Pendant une dizaine de minutes il a évoqué l'avenir de la France, tout en revenant sur ses dix a..."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/31/le-temps-passera-lhistoire-jugera-emmanuel-macron-a-presente-ses-derniers-voeux", titre: '« Le temps passera, l’histoire jugera » : Emmanuel Macron a présenté ses derniers vœux', extrait: 'À quelques mois de la fin de son deuxième mandat, Emmanuel Macron a dressé le bilan de ses dix ans à la tête du pays et formulé trois vœux pour la France : un vœu d’ « unité », un vœu de « paix » et un vœu de « résistance ».' },
+          "url": "https://fr.euronews.com/2026/12/31/le-temps-passera-lhistoire-jugera-emmanuel-macron-a-presente-ses-derniers-voeux",
+          "titre": "« Le temps passera, l’histoire jugera » : Emmanuel Macron a présenté ses derniers vœux",
+          "extrait": "À quelques mois de la fin de son deuxième mandat, Emmanuel Macron a dressé le bilan de ses dix ans à la tête du pays et formulé trois vœux pour la France : un vœu d’ « unité », un vœu de « paix » et un vœu de « résistance »."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/politique/deni-de-realite-trop-comedien-tonalite-digne-les-reactions-politiques-aux-derniers-voeux-d-emmanuel-macron-20261231", titre: '«Déni de réalité», «trop comédien», «tonalité digne» : les réactions politiques aux derniers vœux d’Emmanuel Macron', extrait: 'Pour sa dernière allocution du Nouvel An, le chef de l’État a dressé un bilan de ses dix années passées au pouvoir. Pas de quoi attendrir ses opposants qui ont fait feu de tout bois.' }
+          "url": "https://www.lefigaro.fr/politique/deni-de-realite-trop-comedien-tonalite-digne-les-reactions-politiques-aux-derniers-voeux-d-emmanuel-macron-20261231",
+          "titre": "«Déni de réalité», «trop comédien», «tonalité digne» : les réactions politiques aux derniers vœux d’Emmanuel Macron",
+          "extrait": "Pour sa dernière allocution du Nouvel An, le chef de l’État a dressé un bilan de ses dix années passées au pouvoir. Pas de quoi attendrir ses opposants qui ont fait feu de tout bois."
+        }
       ]
     },
     {
@@ -83,19 +98,34 @@ window.SCOOP_DAYS['2027-01-01'] = {
       "sources": [
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-enfant-tue-dans-des-frappes-de-drones-russes-a-kharkiv-pendant-la-treve_8351393.html#xtor=RSS-3-[lestitres]", titre: 'Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve', extrait: 'La Russie a accusé l\'Ukraine d\'avoir violé la trêve entrée en vigueur pour le Nouvel An, rapportant des centaines d\'attaques de drones et d\'artillerie.' },
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-un-enfant-tue-dans-des-frappes-de-drones-russes-a-kharkiv-pendant-la-treve_8351393.html#xtor=RSS-3-[lestitres]",
+          "titre": "Guerre en Ukraine : un enfant tué dans des frappes de drones russes à Kharkiv pendant la trêve",
+          "extrait": "La Russie a accusé l'Ukraine d'avoir violé la trêve entrée en vigueur pour le Nouvel An, rapportant des centaines d'attaques de drones et d'artillerie."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/europe/20261231-direct-la-russie-accuse-l-ukraine-d-avoir-viol%C3%A9-la-tr%C3%AAve-du-nouvel-an-avec-des-attaques-de-drones-et-d-artillerie", titre: 'Guerre en Ukraine: fragile trêve du Nouvel An, Kiev annonce la mort de trois civils', extrait: 'La trêve du Nouvel An entre l\'Ukraine et la Russie a permis une accalmie relative, selon les deux camps. Jeudi 31 décembre, l\'état-major ukrainien a affirmé que trois civils avaient été tués et onze autres blessés lors de violations de la t...' },
+          "url": "https://www.rfi.fr/fr/europe/20261231-direct-la-russie-accuse-l-ukraine-d-avoir-viol%C3%A9-la-tr%C3%AAve-du-nouvel-an-avec-des-attaques-de-drones-et-d-artillerie",
+          "titre": "Guerre en Ukraine: fragile trêve du Nouvel An, Kiev annonce la mort de trois civils",
+          "extrait": "La trêve du Nouvel An entre l'Ukraine et la Russie a permis une accalmie relative, selon les deux camps. Jeudi 31 décembre, l'état-major ukrainien a affirmé que trois civils avaient été tués et onze autres blessés lors de violations de la t..."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie", titre: 'Nouvel échange de 350 prisonniers de guerre entre l\'Ukraine et la Russie', extrait: 'Un nouvel échange de 350 prisonniers de guerre de chaque camp a eu lieu entre l\'Ukraine et la Russie jeudi, la dernière étape d\'un échange de grande ampleur portant sur 3 404 personnes au total et annoncé en novembre.' },
+          "url": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
+          "titre": "Nouvel échange de 350 prisonniers de guerre entre l'Ukraine et la Russie",
+          "extrait": "Un nouvel échange de 350 prisonniers de guerre de chaque camp a eu lieu entre l'Ukraine et la Russie jeudi, la dernière étape d'un échange de grande ampleur portant sur 3 404 personnes au total et annoncé en novembre."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2026/12/31/guerre-en-ukraine-echange-de-350-prisonniers-sur-fond-de-treve-fragile", titre: 'Guerre en Ukraine : échange de 350 prisonniers sur fond de trêve fragile', extrait: 'L\'échange de prisonniers de guerre a été l\'un des rares domaines de coopération entre les pays depuis l\'invasion à grande échelle de l\'Ukraine par la Russie en 2022.' },
+          "url": "https://fr.euronews.com/2026/12/31/guerre-en-ukraine-echange-de-350-prisonniers-sur-fond-de-treve-fragile",
+          "titre": "Guerre en Ukraine : échange de 350 prisonniers sur fond de trêve fragile",
+          "extrait": "L'échange de prisonniers de guerre a été l'un des rares domaines de coopération entre les pays depuis l'invasion à grande échelle de l'Ukraine par la Russie en 2022."
+        },
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/videos/video/2026/12/31/video-guerre-en-ukraine-en-pleine-treve-un-adolescent-tue-par-un-drone-russe-a-kharkiv_6827012_1669088.html", titre: 'VIDÉO | Guerre en Ukraine : en pleine trêve, un adolescent tué par un drone russe à Kharkiv', extrait: 'La Russie a accusé l’Ukraine de ne pas avoir respecté cette trêve en menant plusieurs centaines d’attaques d’artillerie et de drones. Une dernière trêve doit avoir lieu du 6 au 8 janvier, pour la célébration de Noël orthodoxe.' }
+          "url": "https://www.lemonde.fr/videos/video/2026/12/31/video-guerre-en-ukraine-en-pleine-treve-un-adolescent-tue-par-un-drone-russe-a-kharkiv_6827012_1669088.html",
+          "titre": "VIDÉO | Guerre en Ukraine : en pleine trêve, un adolescent tué par un drone russe à Kharkiv",
+          "extrait": "La Russie a accusé l’Ukraine de ne pas avoir respecté cette trêve en menant plusieurs centaines d’attaques d’artillerie et de drones. Une dernière trêve doit avoir lieu du 6 au 8 janvier, pour la célébration de Noël orthodoxe."
+        }
       ]
     },
     {
@@ -107,10 +137,16 @@ window.SCOOP_DAYS['2027-01-01'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-l-interdiction-d-importer-du-gaz-naturel-liquefie-russe-est-entree-en-vigueur-dans-l-union-europeenne_6825724_3210.html", titre: 'EN DIRECT, guerre en Ukraine : l’interdiction d’importer du gaz naturel liquéfié russe est entrée en vigueur dans l’Union européenne', extrait: 'Derrière les Etats-Unis, dont l’Union européenne est de plus en plus dépendante, la Russie restait, en 2026, le deuxième fournisseur de gaz naturel liquéfié, jusqu’à jeudi soir.' },
+          "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-l-interdiction-d-importer-du-gaz-naturel-liquefie-russe-est-entree-en-vigueur-dans-l-union-europeenne_6825724_3210.html",
+          "titre": "EN DIRECT, guerre en Ukraine : l’interdiction d’importer du gaz naturel liquéfié russe est entrée en vigueur dans l’Union européenne",
+          "extrait": "Derrière les Etats-Unis, dont l’Union européenne est de plus en plus dépendante, la Russie restait, en 2026, le deuxième fournisseur de gaz naturel liquéfié, jusqu’à jeudi soir."
+        },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/economie/energie/gaz-naturel/leurope-va-cesser-dimporter-du-gaz-liquefie-russe-mais-ou-en-sont-ses-stocks-55a2b7d4-0505-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'L’Europe va cesser d’importer du gaz liquéfié russe : mais où en sont ses stocks ?', extrait: 'L’Union européenne cesse officiellement ce 1er janvier d’importer par bateau du gaz naturel (GNL) en provenance de Russie. L’importation par gazoduc prendra, elle, fin à l’automne. Des mesures qui interviennent alors que les stocks européen...' }
+          "url": "https://www.ouest-france.fr/economie/energie/gaz-naturel/leurope-va-cesser-dimporter-du-gaz-liquefie-russe-mais-ou-en-sont-ses-stocks-55a2b7d4-0505-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "L’Europe va cesser d’importer du gaz liquéfié russe : mais où en sont ses stocks ?",
+          "extrait": "L’Union européenne cesse officiellement ce 1er janvier d’importer par bateau du gaz naturel (GNL) en provenance de Russie. L’importation par gazoduc prendra, elle, fin à l’automne. Des mesures qui interviennent alors que les stocks européen..."
+        }
       ]
     },
     {
@@ -122,19 +158,34 @@ window.SCOOP_DAYS['2027-01-01'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-vents-forts-pluies-et-inondations-attendus-le-jour-de-l-an-sur-une-grande-partie-de-la-france_6827242_3244.html", titre: 'Tempête Eric : vents forts, pluies et inondations attendus le jour de l’An sur une grande partie de la France', extrait: 'Météo-France a placé vendredi 52 départements en vigilance orange vent et sept en vigilance orange pluie-inondation, des Landes à la Somme, de la Bretagne à l’Alsace. Cinq départements des Alpes ont été placés en vigilance orange neige-verg...' },
+          "url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-vents-forts-pluies-et-inondations-attendus-le-jour-de-l-an-sur-une-grande-partie-de-la-france_6827242_3244.html",
+          "titre": "Tempête Eric : vents forts, pluies et inondations attendus le jour de l’An sur une grande partie de la France",
+          "extrait": "Météo-France a placé vendredi 52 départements en vigilance orange vent et sept en vigilance orange pluie-inondation, des Landes à la Somme, de la Bretagne à l’Alsace. Cinq départements des Alpes ont été placés en vigilance orange neige-verg..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/vents-violents-transports-perturbes-deplacements-deconseilles-a-quoi-faut-il-s-attendre-au-passage-de-la-tempete-eric-le-1er-janvier_8351105.html#xtor=RSS-3-[lestitres]", titre: 'Vents violents, transports perturbés, déplacements déconseillés... A quoi faut-il s\'attendre au passage de la tempête Eric le 1er janvier ?', extrait: 'Six départements seront en vigilance orange en raison des fortes pluies attendues, cinq pour neige et verglas et cinquante-deux à cause du vent. Les rafales pourront atteindre 130 km/h entre la Bretagne et le Cotentin.' },
+          "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/vents-violents-transports-perturbes-deplacements-deconseilles-a-quoi-faut-il-s-attendre-au-passage-de-la-tempete-eric-le-1er-janvier_8351105.html#xtor=RSS-3-[lestitres]",
+          "titre": "Vents violents, transports perturbés, déplacements déconseillés... A quoi faut-il s'attendre au passage de la tempête Eric le 1er janvier ?",
+          "extrait": "Six départements seront en vigilance orange en raison des fortes pluies attendues, cinq pour neige et verglas et cinquante-deux à cause du vent. Les rafales pourront atteindre 130 km/h entre la Bretagne et le Cotentin."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/france/20270101-la-temp%C3%AAte-%C3%A9ric-d%C3%A9ferle-sur-la-france-appels-%C3%A0-la-vigilance-pour-le-jour-de-l-an", titre: 'La tempête Éric déferle sur la France, appels à la vigilance pour le jour de l\'An', extrait: 'Alors que la tempête Éric doit traverser la France vendredi, les autorités appellent à la prudence en ce premier jour de 2027. Des rafales de vent jusqu\'à 130 km/h sont attendues avec des cumuls de pluie entre 70 et 100 mm par endroits.' },
+          "url": "https://www.france24.com/fr/france/20270101-la-temp%C3%AAte-%C3%A9ric-d%C3%A9ferle-sur-la-france-appels-%C3%A0-la-vigilance-pour-le-jour-de-l-an",
+          "titre": "La tempête Éric déferle sur la France, appels à la vigilance pour le jour de l'An",
+          "extrait": "Alors que la tempête Éric doit traverser la France vendredi, les autorités appellent à la prudence en ce premier jour de 2027. Des rafales de vent jusqu'à 130 km/h sont attendues avec des cumuls de pluie entre 70 et 100 mm par endroits."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/meteo/tempete-eric-une-grande-partie-du-pays-en-vigilance-orange-vendredi-toute-l-ile-de-france-concernee-20261231", titre: 'Tempête Eric : 67 départements désormais en vigilance orange pour la journée de vendredi, toute l’Île-de-France concernée', extrait: 'Le pays entre dans une séquence de fortes intempéries avec le passage de la tempête Eric vendredi 1er janvier, de 6 heures du matin au Nord-Ouest à la mi-journée en Île-de-France et en cours d’après-midi dans l’Est. Soixante-trois départeme...' },
+          "url": "https://www.lefigaro.fr/meteo/tempete-eric-une-grande-partie-du-pays-en-vigilance-orange-vendredi-toute-l-ile-de-france-concernee-20261231",
+          "titre": "Tempête Eric : 67 départements désormais en vigilance orange pour la journée de vendredi, toute l’Île-de-France concernée",
+          "extrait": "Le pays entre dans une séquence de fortes intempéries avec le passage de la tempête Eric vendredi 1er janvier, de 6 heures du matin au Nord-Ouest à la mi-journée en Île-de-France et en cours d’après-midi dans l’Est. Soixante-trois départeme..."
+        },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-63-departements-en-vigilance-orange-et-appel-a-la-vigilance-pour-le-jour-de-lan-fd41947c-057a-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Tempête Eric : 64 départements en vigilance orange et appel à la prudence pour le Jour de l’an', extrait: 'La tempête Eric va toucher les deux tiers du pays au cours de cette première journée de l’année avec parfois des rafales de vent à 130 km/h et d’importants cumuls de pluie. 64 départements ont été placés en vigilance orange pour les heures ...' }
+          "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-63-departements-en-vigilance-orange-et-appel-a-la-vigilance-pour-le-jour-de-lan-fd41947c-057a-11f2-9efb-48a3d252f214?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Tempête Eric : 64 départements en vigilance orange et appel à la prudence pour le Jour de l’an",
+          "extrait": "La tempête Eric va toucher les deux tiers du pays au cours de cette première journée de l’année avec parfois des rafales de vent à 130 km/h et d’importants cumuls de pluie. 64 départements ont été placés en vigilance orange pour les heures ..."
+        }
       ]
     },
     {
@@ -146,19 +197,34 @@ window.SCOOP_DAYS['2027-01-01'] = {
       "sources": [
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law", titre: 'Trump seeks use of 1950s anti-communist law to target supporters of Cuban government', extrait: 'Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government...' },
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+          "titre": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+          "extrait": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for the Cuban government..."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss", titre: 'Trump triggers Cold War-era anti-communist law to target ties to Cuba', extrait: 'Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.' },
+          "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+          "titre": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+          "extrait": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act."
+        },
         {
           "name": "Le Figaro",
-          "url": "https://www.lefigaro.fr/international/apres-sa-frappe-a-cuba-donald-trump-exhume-une-loi-anticommuniste-de-la-guerre-froide-20270101", titre: 'Après sa frappe à Cuba, Donald Trump exhume une loi anticommuniste de la Guerre froide', extrait: 'Cette initiative intervient alors que la gauche du Parti démocrate a vivement condamné l’intervention militaire américaine.' },
+          "url": "https://www.lefigaro.fr/international/apres-sa-frappe-a-cuba-donald-trump-exhume-une-loi-anticommuniste-de-la-guerre-froide-20270101",
+          "titre": "Après sa frappe à Cuba, Donald Trump exhume une loi anticommuniste de la Guerre froide",
+          "extrait": "Cette initiative intervient alors que la gauche du Parti démocrate a vivement condamné l’intervention militaire américaine."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/monde/etats-unis/4273001-20270101-attaque-contre-cuba-pense-vont-partir-trump-parie-exil-castro?at_medium=display&at_campaign=149", titre: 'Attaque contre Cuba : « Je pense qu’ils vont partir »… Trump parie sur l’exil des Castro', extrait: 'Après l’attaque américaine sur La Havane, le président des États-Unis mise sur un départ de la famille Castro encore très influente à Cuba' },
+          "url": "https://www.20minutes.fr/monde/etats-unis/4273001-20270101-attaque-contre-cuba-pense-vont-partir-trump-parie-exil-castro?at_medium=display&at_campaign=149",
+          "titre": "Attaque contre Cuba : « Je pense qu’ils vont partir »… Trump parie sur l’exil des Castro",
+          "extrait": "Après l’attaque américaine sur La Havane, le président des États-Unis mise sur un départ de la famille Castro encore très influente à Cuba"
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-le-pr%C3%A9sident-miguel-d%C3%ACaz-canel-convaincu-qu-un-dialogue-respectueux-est-possible-avec-washington", titre: 'Cuba: le président Miguel Dìaz-Canel convaincu qu\'un «dialogue respectueux» est possible avec Washington', extrait: 'Ce jeudi 31 décembre 2026, quelques jours après les frappes américianes sur La Havane, le président cubain Miguel Díaz-Canel s\'est dit « convaincu » qu\'un « dialogue respectueux » avec Washington était possible. Dans une publication sur son...' }
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-le-pr%C3%A9sident-miguel-d%C3%ACaz-canel-convaincu-qu-un-dialogue-respectueux-est-possible-avec-washington",
+          "titre": "Cuba: le président Miguel Dìaz-Canel convaincu qu'un «dialogue respectueux» est possible avec Washington",
+          "extrait": "Ce jeudi 31 décembre 2026, quelques jours après les frappes américianes sur La Havane, le président cubain Miguel Díaz-Canel s'est dit « convaincu » qu'un « dialogue respectueux » avec Washington était possible. Dans une publication sur son..."
+        }
       ]
     },
     {
@@ -170,16 +236,28 @@ window.SCOOP_DAYS['2027-01-01'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html", titre: 'Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi', extrait: 'En réaction à ces intrusions répétées, qui peuvent mener à des vols de données personnelles, l’exécutif a décidé d’interrompre certains services numériques, « le temps de corriger les failles et d’empêcher la propagation de l’attaque ».' },
+          "url": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html",
+          "titre": "Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi",
+          "extrait": "En réaction à ces intrusions répétées, qui peuvent mener à des vols de données personnelles, l’exécutif a décidé d’interrompre certains services numériques, « le temps de corriger les failles et d’empêcher la propagation de l’attaque »."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics", titre: 'France: un «même acteur malveillant» soupçonné derrière les cyberattaques contre les sites des services publics', extrait: 'Le parquet de Paris a indiqué jeudi 31 décembre 2026 soupçonner un « même acteur malveillant » derrière les récentes cyberattaques ayant visé des sites de l\'État, dont l\'Assemblée nationale, le cadastre ou le service des permis de conduire.' },
+          "url": "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics",
+          "titre": "France: un «même acteur malveillant» soupçonné derrière les cyberattaques contre les sites des services publics",
+          "extrait": "Le parquet de Paris a indiqué jeudi 31 décembre 2026 soupçonner un « même acteur malveillant » derrière les récentes cyberattaques ayant visé des sites de l'État, dont l'Assemblée nationale, le cadastre ou le service des permis de conduire."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html#xtor=RSS-3-[lestitres]", titre: 'Après différentes cyberattaques, tous les sites ouverts au public du ministère de l\'Intérieur" fermés durant trois jours "pour effectuer les vérifications nécessaires"', extrait: 'Laurent Nuñez indique jeudi qu\'une "compromission de données a été caractérisée en fin de matinée", suite à la cyberattaque qui a touché le site France Titres. Les autres sites concernés vont être fermés durant les trois prochains jours.' },
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html#xtor=RSS-3-[lestitres]",
+          "titre": "Après différentes cyberattaques, tous les sites ouverts au public du ministère de l'Intérieur\" fermés durant trois jours \"pour effectuer les vérifications nécessaires\"",
+          "extrait": "Laurent Nuñez indique jeudi qu'une \"compromission de données a été caractérisée en fin de matinée\", suite à la cyberattaque qui a touché le site France Titres. Les autres sites concernés vont être fermés durant les trois prochains jours."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/economie/economie-numerique/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-nunez-20261231_KFOHPSUN3FD2DJUTQVRUXDYWW4/", titre: 'Cyberattaques : après plusieurs fuites, les sites du ministère de l’Intérieur normalement ouverts au public seront fermés pendant trois jours', extrait: 'Un pirate informatique, qui revendique sa quatrième attaque contre des institutions françaises en une semaine, affirme avoir dérobé 70 000 scans de cartes d’identité et de passeports ce jeudi. Des vérifications sont en cours, selon Laurent ...' }
+          "url": "https://www.liberation.fr/economie/economie-numerique/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-nunez-20261231_KFOHPSUN3FD2DJUTQVRUXDYWW4/",
+          "titre": "Cyberattaques : après plusieurs fuites, les sites du ministère de l’Intérieur normalement ouverts au public seront fermés pendant trois jours",
+          "extrait": "Un pirate informatique, qui revendique sa quatrième attaque contre des institutions françaises en une semaine, affirme avoir dérobé 70 000 scans de cartes d’identité et de passeports ce jeudi. Des vérifications sont en cours, selon Laurent ..."
+        }
       ]
     },
     {
@@ -191,10 +269,16 @@ window.SCOOP_DAYS['2027-01-01'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html", titre: 'Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »', extrait: 'Un autre décret présidentiel met en place un taux réduit à 10 % pour les constructeurs qui entameraient des démarches pour augmenter ou créer des capacités de production aux Etats-Unis, avant la fin de l’année 2027.' },
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
+          "titre": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
+          "extrait": "Un autre décret présidentiel met en place un taux réduit à 10 % pour les constructeurs qui entameraient des démarches pour augmenter ou créer des capacités de production aux Etats-Unis, avant la fin de l’année 2027."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2310593/menace-tarifs-auto-acier-meuble-trump", titre: 'Automobiles canadiennes : les droits de douane américains passeront de 25 % à 35 %', extrait: 'Donald Trump avait menacé de doubler les droits de douane sur le secteur automobile et l’acier canadien.' },
+          "url": "https://ici.radio-canada.ca/article/info/2310593/menace-tarifs-auto-acier-meuble-trump",
+          "titre": "Automobiles canadiennes : les droits de douane américains passeront de 25 % à 35 %",
+          "extrait": "Donald Trump avait menacé de doubler les droits de douane sur le secteur automobile et l’acier canadien."
+        },
         {
           "name": "Courrier international",
           "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-nouvel-an-droits-de-douane-cachemire-les-informations-de-la-nuit_299149"
@@ -210,17 +294,26 @@ window.SCOOP_DAYS['2027-01-01'] = {
       "sources": [
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/faits-divers/incendie/incendie-du-nouvel-an-a-crans-montana-greffes-traumatismes-reconstruction-que-sont-devenues-les-personnes-blessees-au-constellation-b2d2dd52-fe08-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Incendie du Nouvel an à Crans-Montana : greffes, traumatismes, reconstruction… Que sont devenues les personnes blessées au Constellation ?', extrait: 'L’incendie du bar le Constellation, à Crans-Montana en Suisse, a coûté la vie à 41 personnes le soir du Nouvel an 2026. Cent quinze autres ont été blessées. Après des greffes de peau et des opérations pour certaines, elles réapprennent à vi...' },
+          "url": "https://www.ouest-france.fr/faits-divers/incendie/incendie-du-nouvel-an-a-crans-montana-greffes-traumatismes-reconstruction-que-sont-devenues-les-personnes-blessees-au-constellation-b2d2dd52-fe08-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "titre": "Incendie du Nouvel an à Crans-Montana : greffes, traumatismes, reconstruction… Que sont devenues les personnes blessées au Constellation ?",
+          "extrait": "L’incendie du bar le Constellation, à Crans-Montana en Suisse, a coûté la vie à 41 personnes le soir du Nouvel an 2026. Cent quinze autres ont été blessées. Après des greffes de peau et des opérations pour certaines, elles réapprennent à vi..."
+        },
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/suisse-un-an-apres-crans-montana-les-cicatrices-a-vif-des-survivants-de-l-incendie_298752", titre: 'Un an après Crans-Montana, les cicatrices à vif des survivants de l’incendie', extrait: 'Déclenché par des bougies incandescentes, l’incendie fulgurant du bar Le Constellation, dans la station de ski valaisane de Crans-Montana, a fait 41 morts et 115 blessés graves le 1er janvier 2026. Un an après la tragédie, la presse suisse ...' },
+          "url": "https://www.courrierinternational.com/article/suisse-un-an-apres-crans-montana-les-cicatrices-a-vif-des-survivants-de-l-incendie_298752",
+          "titre": "Un an après Crans-Montana, les cicatrices à vif des survivants de l’incendie",
+          "extrait": "Déclenché par des bougies incandescentes, l’incendie fulgurant du bar Le Constellation, dans la station de ski valaisane de Crans-Montana, a fait 41 morts et 115 blessés graves le 1er janvier 2026. Un an après la tragédie, la presse suisse ..."
+        },
         {
           "name": "Le Temps",
           "url": "https://www.letemps.ch/suisse/valais/a-crans-montana-un-silence-de-plomb-a-enrobe-le-constellation-pour-recueillir-la-douleur-du-souvenir"
         },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/monde/4271629-20261222-incendie-crans-montana-enquete-presque-an-apres-drame?at_medium=display&at_campaign=149", titre: 'Incendie de Crans-Montana : Où en est l’enquête presque un an après le drame ?', extrait: 'Près d’un an après l’incendie d’un bar à Crans-Montana qui a coûté la vie à 41 personnes, le parquet fait le point sur l’avancée des investigations' }
+          "url": "https://www.20minutes.fr/monde/4271629-20261222-incendie-crans-montana-enquete-presque-an-apres-drame?at_medium=display&at_campaign=149",
+          "titre": "Incendie de Crans-Montana : Où en est l’enquête presque un an après le drame ?",
+          "extrait": "Près d’un an après l’incendie d’un bar à Crans-Montana qui a coûté la vie à 41 personnes, le parquet fait le point sur l’avancée des investigations"
+        }
       ]
     },
     {
@@ -232,10 +325,16 @@ window.SCOOP_DAYS['2027-01-01'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html", titre: 'Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »', extrait: 'En cas de difficultés financières, les contribuables ayant perçu une indemnité de licenciement ou de rupture conventionnelle pourront étaler le paiement du surplus d’impôt qui leur sera appliqué rétroactivement dans le cadre du budget 2027,...' },
+          "url": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
+          "titre": "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »",
+          "extrait": "En cas de difficultés financières, les contribuables ayant perçu une indemnité de licenciement ou de rupture conventionnelle pourront étaler le paiement du surplus d’impôt qui leur sera appliqué rétroactivement dans le cadre du budget 2027,..."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/economie/budget/le-premier-ministre-demande-a-l-administration-fiscale-de-la-bienveillance-pour-les-contribuables-concernes-par-la-taxation-retroactive-des-indemnites-de-licenciement_8351564.html#xtor=RSS-3-[lestitres]", titre: 'Matignon demande à l\'administration fiscale de la "bienveillance", pour les contribuables concernés par la taxation rétroactive des indemnités de licenciement', extrait: 'Cette taxation, qui s\'appliquera en 2027, concerne environ 40 000 personnes sur plus de 800 000 qui perçoivent une indemnité de rupture.' }
+          "url": "https://www.franceinfo.fr/economie/budget/le-premier-ministre-demande-a-l-administration-fiscale-de-la-bienveillance-pour-les-contribuables-concernes-par-la-taxation-retroactive-des-indemnites-de-licenciement_8351564.html#xtor=RSS-3-[lestitres]",
+          "titre": "Matignon demande à l'administration fiscale de la \"bienveillance\", pour les contribuables concernés par la taxation rétroactive des indemnités de licenciement",
+          "extrait": "Cette taxation, qui s'appliquera en 2027, concerne environ 40 000 personnes sur plus de 800 000 qui perçoivent une indemnité de rupture."
+        }
       ]
     },
     {
@@ -247,13 +346,22 @@ window.SCOOP_DAYS['2027-01-01'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html", titre: 'Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...', extrait: 'La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.' },
+          "url": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
+          "titre": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
+          "extrait": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés."
+        },
         {
           "name": "20 Minutes",
-          "url": "https://www.20minutes.fr/societe/4272602-20261231-chaudieres-loyers-soins-timbres-change-1er-janvier-2027?at_medium=display&at_campaign=149", titre: 'Chaudières, loyers, soins, timbres… Ce qui change au 1er janvier 2027', extrait: 'Nouvelle année, nouvelle règle et surtout nouveaux tarifs. On fait le point sur ce qui change au 1er janvier 2027, entre extension de la période de solde et des soins moins remboursés' },
+          "url": "https://www.20minutes.fr/societe/4272602-20261231-chaudieres-loyers-soins-timbres-change-1er-janvier-2027?at_medium=display&at_campaign=149",
+          "titre": "Chaudières, loyers, soins, timbres… Ce qui change au 1er janvier 2027",
+          "extrait": "Nouvelle année, nouvelle règle et surtout nouveaux tarifs. On fait le point sur ce qui change au 1er janvier 2027, entre extension de la période de solde et des soins moins remboursés"
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles", titre: 'Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027', extrait: 'Impôts, retraite, coût de l’épicerie et frais de garde : découvrez comment 2027 influera sur vos finances.' }
+          "url": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles",
+          "titre": "Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027",
+          "extrait": "Impôts, retraite, coût de l’épicerie et frais de garde : découvrez comment 2027 influera sur vos finances."
+        }
       ]
     },
     {
@@ -265,16 +373,28 @@ window.SCOOP_DAYS['2027-01-01'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_6827288_3210.html", titre: 'Cuba peut « surmonter tous les obstacles », affirme Raul Castro dans sa première déclaration depuis l’attaque américaine', extrait: 'Raul Castro, qui a quitté la présidence en 2018, reste influent dans une île que sa famille a dirigée pendant près de six décennies.' },
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_6827288_3210.html",
+          "titre": "Cuba peut « surmonter tous les obstacles », affirme Raul Castro dans sa première déclaration depuis l’attaque américaine",
+          "extrait": "Raul Castro, qui a quitté la présidence en 2018, reste influent dans une île que sa famille a dirigée pendant près de six décennies."
+        },
         {
           "name": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_8352269.html#xtor=RSS-3-[lestitres]", titre: 'Cuba peut "surmonter tous les obstacles", affirme Raúl Castro dans sa première déclaration depuis l\'attaque américaine', extrait: 'Dans un message publié par les médias d\'Etat jeudi, l\'homme de 95 ans s\'est dit "convaincu que, unis par le devoir et les principes, nous avancerons et surmonterons tous les obstacles".' },
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_8352269.html#xtor=RSS-3-[lestitres]",
+          "titre": "Cuba peut \"surmonter tous les obstacles\", affirme Raúl Castro dans sa première déclaration depuis l'attaque américaine",
+          "extrait": "Dans un message publié par les médias d'Etat jeudi, l'homme de 95 ans s'est dit \"convaincu que, unis par le devoir et les principes, nous avancerons et surmonterons tous les obstacles\"."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/am%C3%A9riques/20270101-cuba-surmontera-tous-les-obstacles-raul-castro-sort-de-son-silence-apr%C3%A8s-l-attaque-am%C3%A9ricaine", titre: 'Cuba "surmontera tous les obstacles" : Raul Castro sort de son silence après l\'attaque américaine', extrait: 'Dans un message de Nouvel An, l\'ex-dirigeant cubain Raul Castro a affirmé que l\'île communiste pouvait "surmonter tous les obstacles" alors que la pression américaine s\'est accentuée après une attaque menée lundi sur le port de La Havane.' },
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20270101-cuba-surmontera-tous-les-obstacles-raul-castro-sort-de-son-silence-apr%C3%A8s-l-attaque-am%C3%A9ricaine",
+          "titre": "Cuba \"surmontera tous les obstacles\" : Raul Castro sort de son silence après l'attaque américaine",
+          "extrait": "Dans un message de Nouvel An, l'ex-dirigeant cubain Raul Castro a affirmé que l'île communiste pouvait \"surmonter tous les obstacles\" alors que la pression américaine s'est accentuée après une attaque menée lundi sur le port de La Havane."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2027/01/01/raul-castro-assure-que-cuba-vaincra-tous-les-obstacles", titre: 'Raúl Castro assure que Cuba vaincra « tous les obstacles »', extrait: 'Castro, qui a quitté la présidence en 2018, reste influent sur l\'île que sa famille a dirigée pendant près de six décennies après la révolution de 1959, dont l\'anniversaire est célébré chaque jour de l\'An.' }
+          "url": "https://fr.euronews.com/2027/01/01/raul-castro-assure-que-cuba-vaincra-tous-les-obstacles",
+          "titre": "Raúl Castro assure que Cuba vaincra « tous les obstacles »",
+          "extrait": "Castro, qui a quitté la présidence en 2018, reste influent sur l'île que sa famille a dirigée pendant près de six décennies après la révolution de 1959, dont l'anniversaire est célébré chaque jour de l'An."
+        }
       ]
     },
     {
@@ -286,16 +406,28 @@ window.SCOOP_DAYS['2027-01-01'] = {
       "sources": [
         {
           "name": "Courrier international",
-          "url": "https://www.courrierinternational.com/article/geopolitique-l-iran-se-dit-pret-a-une-reprise-de-la-guerre-alors-que-trump-envisagerait-de-nouvelles-frappes_299148", titre: 'L’Iran se dit “prêt” à une reprise de la guerre, alors que Trump envisagerait de nouvelles frappes', extrait: 'Des médias américains ont fait état d’une réunion sur le sujet, mercredi, entre le président des États-Unis et ses plus proches conseillers dans sa résidence de Mar-a-Lago, sans toutefois prendre de décision. Jeudi, Donald Trump a affirmé q...' },
+          "url": "https://www.courrierinternational.com/article/geopolitique-l-iran-se-dit-pret-a-une-reprise-de-la-guerre-alors-que-trump-envisagerait-de-nouvelles-frappes_299148",
+          "titre": "L’Iran se dit “prêt” à une reprise de la guerre, alors que Trump envisagerait de nouvelles frappes",
+          "extrait": "Des médias américains ont fait état d’une réunion sur le sujet, mercredi, entre le président des États-Unis et ses plus proches conseillers dans sa résidence de Mar-a-Lago, sans toutefois prendre de décision. Jeudi, Donald Trump a affirmé q..."
+        },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2310744/attaque-contre-iran-trump-dit-rien-imminent", titre: 'Attaque contre l’Iran : Trump dit qu’il n’y a « rien d’imminent »', extrait: 'Des rumeurs de frappes contre l’Iran ont été démenties dans la soirée.' },
+          "url": "https://ici.radio-canada.ca/article/info/2310744/attaque-contre-iran-trump-dit-rien-imminent",
+          "titre": "Attaque contre l’Iran : Trump dit qu’il n’y a « rien d’imminent »",
+          "extrait": "Des rumeurs de frappes contre l’Iran ont été démenties dans la soirée."
+        },
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss", titre: 'Iran warns it is \'locked and loaded\', as Trump reportedly weighs major US strikes', extrait: 'Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.' },
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "titre": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "extrait": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
+        },
         {
           "name": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html", titre: 'Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes', extrait: 'The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.' }
+          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+          "titre": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+          "extrait": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action."
+        }
       ]
     },
     {
@@ -307,13 +439,22 @@ window.SCOOP_DAYS['2027-01-01'] = {
       "sources": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss", titre: 'More than 40 dead and dozens missing in Kashmir avalanche that buried village', extrait: 'The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.' },
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+          "titre": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+          "extrait": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day."
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss", titre: '‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche', extrait: 'As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas.' },
+          "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
+          "titre": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
+          "extrait": "As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas."
+        },
         {
           "name": "France 24 English",
-          "url": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village", titre: 'Avalache in Indian Kashmir buries Himalaya village', extrait: 'Rescue teams in the Himalayas are searching for survivors and recovering bodies after an avalanche buried a remote village in Indian-administered Kashmir. Officials say at least 65 people have died, with dozens more still missing. The avala...' }
+          "url": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village",
+          "titre": "Avalache in Indian Kashmir buries Himalaya village",
+          "extrait": "Rescue teams in the Himalayas are searching for survivors and recovering bodies after an avalanche buried a remote village in Indian-administered Kashmir. Officials say at least 65 people have died, with dozens more still missing. The avala..."
+        }
       ]
     },
     {
@@ -325,10 +466,16 @@ window.SCOOP_DAYS['2027-01-01'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2027/01/01/au-royaume-uni-une-loi-interdisant-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-entre-en-vigueur_6827306_3210.html", titre: 'Au Royaume-Uni, une loi interdisant à vie la vente de cigarettes aux personnes nées à partir de 2009 entre en vigueur', extrait: 'Même après avoir fêté leurs 18 ans, ces jeunes adultes n’auront jamais le droit de s’en procurer légalement. Les autorités souhaitent en faire la première génération sans tabac.' },
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/au-royaume-uni-une-loi-interdisant-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-entre-en-vigueur_6827306_3210.html",
+          "titre": "Au Royaume-Uni, une loi interdisant à vie la vente de cigarettes aux personnes nées à partir de 2009 entre en vigueur",
+          "extrait": "Même après avoir fêté leurs 18 ans, ces jeunes adultes n’auront jamais le droit de s’en procurer légalement. Les autorités souhaitent en faire la première génération sans tabac."
+        },
         {
           "name": "Euronews",
-          "url": "https://fr.euronews.com/2027/01/01/le-royaume-uni-interdit-la-vente-de-cigarettes-aux-personnes-nees-apres-le-1er-janvier-200", titre: 'Le Royaume-Uni interdit la vente de cigarettes aux personnes nées après le 1er janvier 2009', extrait: 'En 2025, le Royaume-Uni comptait environ 4,9 millions de fumeurs adultes, soit près de 10 % de la population, selon l\'Office for National Statistics (ONS).' }
+          "url": "https://fr.euronews.com/2027/01/01/le-royaume-uni-interdit-la-vente-de-cigarettes-aux-personnes-nees-apres-le-1er-janvier-200",
+          "titre": "Le Royaume-Uni interdit la vente de cigarettes aux personnes nées après le 1er janvier 2009",
+          "extrait": "En 2025, le Royaume-Uni comptait environ 4,9 millions de fumeurs adultes, soit près de 10 % de la population, selon l'Office for National Statistics (ONS)."
+        }
       ]
     },
     {
@@ -340,16 +487,84 @@ window.SCOOP_DAYS['2027-01-01'] = {
       "sources": [
         {
           "name": "Le Monde",
-          "url": "https://www.lemonde.fr/international/article/2027/01/01/a-gaza-13-morts-dont-deux-enfants-de-4-et-15-ans-a-la-suite-de-bombardements-et-de-tirs-israeliens_6827287_3210.html", titre: 'A Gaza, 15 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens', extrait: 'L’armée israélienne dit avoir mené « deux frappes contre des terroristes », sans donner plus de détails.' },
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/a-gaza-13-morts-dont-deux-enfants-de-4-et-15-ans-a-la-suite-de-bombardements-et-de-tirs-israeliens_6827287_3210.html",
+          "titre": "A Gaza, 15 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens",
+          "extrait": "L’armée israélienne dit avoir mené « deux frappes contre des terroristes », sans donner plus de détails."
+        },
         {
           "name": "France 24",
-          "url": "https://www.france24.com/fr/moyen-orient/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-isra%C3%A9liennes", titre: 'Gaza : 15 morts dont deux enfants dans des frappes israéliennes', extrait: 'Quinze personnes, dont deux enfants, ont été tuées vendredi dans des frappes et des tirs israéliens dans la bande de Gaza, ont annoncé les secours du territoire palestinien ravagé par la guerre entre Israël et le mouvement islamiste palesti...' },
+          "url": "https://www.france24.com/fr/moyen-orient/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-isra%C3%A9liennes",
+          "titre": "Gaza : 15 morts dont deux enfants dans des frappes israéliennes",
+          "extrait": "Quinze personnes, dont deux enfants, ont été tuées vendredi dans des frappes et des tirs israéliens dans la bande de Gaza, ont annoncé les secours du territoire palestinien ravagé par la guerre entre Israël et le mouvement islamiste palesti..."
+        },
         {
           "name": "RFI",
-          "url": "https://www.rfi.fr/fr/moyen-orient/20270101-palestine-au-moins-treize-morts-dans-des-frappes-isra%C3%A9liennes-%C3%A0-gaza", titre: 'Palestine: au moins treize morts dans des frappes israéliennes à Gaza', extrait: 'Treize personnes, dont deux enfants, ont été tuées vendredi 1er janvier dans des frappes et des tirs israéliens dans la bande de Gaza, ont annoncé les secours du territoire palestinien ravagé par la guerre entre Israël et le mouvement islam...' },
+          "url": "https://www.rfi.fr/fr/moyen-orient/20270101-palestine-au-moins-treize-morts-dans-des-frappes-isra%C3%A9liennes-%C3%A0-gaza",
+          "titre": "Palestine: au moins treize morts dans des frappes israéliennes à Gaza",
+          "extrait": "Treize personnes, dont deux enfants, ont été tuées vendredi 1er janvier dans des frappes et des tirs israéliens dans la bande de Gaza, ont annoncé les secours du territoire palestinien ravagé par la guerre entre Israël et le mouvement islam..."
+        },
         {
           "name": "Libération",
-          "url": "https://www.liberation.fr/international/moyen-orient/gaza-13-morts-dont-deux-enfants-dans-des-frappes-israeliennes-20270101_KRAQQJMUXVFRPPNBBT5SZXA6IM/", titre: 'Gaza : quinze morts dont deux enfants dans des frappes israéliennes', extrait: 'Plus de 1 800 Gazaouis ont été tués depuis la trêve entre Israël et le Hamas conclue en octobre 2025.' }
+          "url": "https://www.liberation.fr/international/moyen-orient/gaza-13-morts-dont-deux-enfants-dans-des-frappes-israeliennes-20270101_KRAQQJMUXVFRPPNBBT5SZXA6IM/",
+          "titre": "Gaza : quinze morts dont deux enfants dans des frappes israéliennes",
+          "extrait": "Plus de 1 800 Gazaouis ont été tués depuis la trêve entre Israël et le Hamas conclue en octobre 2025."
+        }
+      ]
+    },
+    {
+      "tag": "Climat",
+      "title": "Tempête Eric : 400 000 foyers sont privés d'électricité, principalement dans la moitié nord de la France, annonce Enedis",
+      "text": "franceinfo : « La Gironde et les Landes seront en vigilance rouge vendredi soir et 57 départements sont concernés par une vigilance orange pour un risque de \"vent\", de \"pluie-inondation\", de \"neige-verglas\" ou d'\"avalanches\", alors que la tempête Eric bal […] » France 24 : « La France compte 52.000 foyers \"privés d'électricité en raison du passage de la tempête Éric qui traverse le pays avec des vents violents\", essentiellement dans le Nord-Ouest du pays, a annoncé vendredi Enedis. » Information également rapportée par AFP (via Le Figaro), Ouest-France.",
+      "why": "",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html#xtor=RSS-3-[lestitres]", titre: 'Tempête Eric : 400 000 foyers sont privés d\'électricité, principalement dans la moitié nord de la France, annonce Enedis', extrait: 'La Gironde et les Landes seront en vigilance rouge vendredi soir et 57 départements sont concernés par une vigilance orange pour un risque de "vent", de "pluie-inondation", de "neige-verglas" ou d\'"avalanches", alors que la tempête Eric bal...' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-temp%C3%AAte-%C3%A9ric-52-000-foyers-sont-priv%C3%A9s-d-%C3%A9lectricit%C3%A9-selon-enedis", titre: 'Tempête Éric : 52.000 foyers sont privés d\'électricité, selon Enedis', extrait: 'La France compte 52.000 foyers "privés d\'électricité en raison du passage de la tempête Éric qui traverse le pays avec des vents violents", essentiellement dans le Nord-Ouest du pays, a annoncé vendredi Enedis.' },
+        {
+          "name": "AFP (via Le Figaro)",
+          "url": "https://www.lefigaro.fr/societes/tempete-eric-52-000-foyers-prives-d-electricite-en-france-selon-enedis-20270101"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-plusieurs-milliers-de-foyers-prives-delectricite-des-chutes-darbres-et-une-vigilance-orange-prolongee-le-point-en-sarthe-4f6a4c46-05ec-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Tempête Éric. 26 000 foyers privés d’électricité, des chutes d’arbres et une vigilance orange prolongée : le point en Sarthe', extrait: 'La tempête Éric et ses vents violents ont provoqué des chutes d’arbres, en Sarthe, ce vendredi 1er janvier 2027 depuis la mi-journée. La vigilance orange a d’ailleurs été prolongée de quelques heures par Météo France.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Les images de l’hommage aux victimes de l’incendie de Crans-Montana",
+      "text": "Le Monde : « Un an après l’incendie qui a fait 41 morts et 115 blessés, une cérémonie d’hommage était organisée à Grône, commune voisine de Crans-Montana. » 20 Minutes : « Une cérémonie officielle d’hommage aux 41 morts et 115 blessés s’est tenu à Grône, commune voisine de la station de ski suisse. » Information également rapportée par RTBF.",
+      "why": "",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/videos/video/2027/01/01/les-images-de-l-hommage-aux-victimes-de-l-incendie-de-crans-montana_6827312_1669088.html", titre: 'Les images de l’hommage aux victimes de l’incendie de Crans-Montana', extrait: 'Un an après l’incendie qui a fait 41 morts et 115 blessés, une cérémonie d’hommage était organisée à Grône, commune voisine de Crans-Montana.' },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/societe/4273015-20270101-incendie-crans-montana-droit-justice-assure-president-suisse-proches-victimes?at_medium=display&at_campaign=149", titre: 'Incendie de Crans-Montana : « Vous avez droit à la justice », assure le président suisse aux proches des victimes', extrait: 'Une cérémonie officielle d’hommage aux 41 morts et 115 blessés s’est tenu à Grône, commune voisine de la station de ski suisse.' },
+        {
+          "name": "RTBF",
+          "url": "https://www.rtbf.be/article/hommage-a-crans-montana-un-an-apres-l-incendie-vous-avez-droit-a-la-justice-assure-le-president-suisse-aux-proches-des-victimes-11836359"
+        }
+      ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Derniers vœux présidentiels : quand Emmanuel Macron s’inspire de ses prédécesseurs",
+      "text": "La Croix : « Emmanuel Macron a prononcé, jeudi 31 décembre 2026, ses derniers vœux aux Français depuis l’Élysée. » Mediapart : « Révolte profonde de la jeunesse, perte de boussole diplomatique, fiasco économique et montée de l’extrême droite: les ultimes vœux du président de la République ont dénié le vrai bilan de son double mandat. » Information également rapportée par LCP.",
+      "why": "",
+      "sources": [
+        {
+          "name": "La Croix",
+          "url": "https://www.la-croix.com/politique/derniers-voux-presidentiels-quand-emmanuel-macron-s-inspire-de-ses-predecesseurs-20270101", titre: 'Derniers vœux présidentiels : quand Emmanuel Macron s’inspire de ses prédécesseurs', extrait: 'Emmanuel Macron a prononcé, jeudi 31 décembre 2026, ses derniers vœux aux Français depuis l’Élysée. Le président de la République sortant s’est inspiré du même exercice, incontournable et attendu, chez François Hollande, Jacques Chirac ou e...' },
+        {
+          "name": "Mediapart",
+          "url": "https://www.mediapart.fr/journal/politique/311226/les-derniers-voeux-d-emmanuel-macron-l-illusion-d-un-bilan", titre: 'Les derniers vœux d’Emmanuel Macron: l’illusion d’un bilan', extrait: 'Révolte profonde de la jeunesse, perte de boussole diplomatique, fiasco économique et montée de l’extrême droite: les ultimes vœux du président de la République ont dénié le vrai bilan de son double mandat.' },
+        {
+          "name": "LCP",
+          "url": "https://lcp.fr/actualites/le-vote-est-un-acte-de-resistance-pour-ses-derniers-voeux-emmanuel-macron-defend-son", titre: '"Le vote est un acte de résistance": pour ses derniers vœux, Emmanuel Macron défend son bilan et appelle à l\'unité face à 2027', extrait: 'Par Ivan Valerio , le Jeudi 31 décembre 2026 à 20:34 Emmanuel Macron a adressé ce jeudi ses derniers vœux aux Français après deux mandats comme président de la République. Après avoir dressé le bilan de ses dix années à l\'Elysée, reconnaiss...' }
       ]
     }
   ],
@@ -908,12 +1123,194 @@ window.SCOOP_DAYS['2027-01-01'] = {
       "icon": "⚡",
       "desc": "Mise à jour",
       "exercises": [
-        {"t":"qcm","q":"Qui ne pourra jamais acheter légalement de cigarettes au Royaume-Uni avec la nouvelle loi ?","c":["Les personnes nées à partir de 2009","Les personnes de moins de 16 ans","Les personnes de plus de 60 ans"],"a":0,"x":"La loi interdit à vie la vente de cigarettes aux personnes nées à partir de 2009, même après leurs 18 ans.","qv":["Quelle génération est concernée par la loi antitabac britannique ?","À partir de quelle année de naissance la vente de cigarettes est-elle interdite ?"]},
-        {"t":"vf","q":"La loi britannique interdit la vente de cigarettes seulement jusqu'aux 18 ans des personnes concernées.","a":false,"x":"L'interdiction est à vie : même après 18 ans, ces personnes n'auront jamais le droit d'en acheter légalement.","vv":[{"q":"Au Royaume-Uni, les personnes nées à partir de 2009 pourront acheter des cigarettes à 18 ans.","a":false,"x":"L'interdiction est à vie."}]},
-        {"t":"input","q":"Environ combien de millions de fumeurs adultes le Royaume-Uni comptait-il en 2025 selon l'ONS ?","a":["4,9","4.9","4,9 millions"],"x":"Selon l'Office for National Statistics, environ 4,9 millions, soit près de 10 % de la population.","qv":["Quel nombre de fumeurs adultes (en millions) l'ONS citait-il pour 2025 ?","Combien de millions de fumeurs britanniques en 2025, selon l'ONS ?"],"hint":"Un nombre avec une virgule"},
-        {"t":"qcm","q":"Combien de morts, dont deux enfants, ont été annoncées à Gaza vendredi 1er janvier dans les frappes et tirs israéliens ?","c":["Quinze","Deux","Cent"],"a":0,"x":"Les secours ont annoncé quinze morts, dont deux enfants de 4 et 15 ans (un premier bilan faisait état de treize).","qv":["Quel bilan les secours de Gaza ont-ils donné ce vendredi ?","Combien de personnes ont été tuées le 1er janvier à Gaza selon les secours ?"]},
-        {"t":"qcm","q":"Que dit l'armée israélienne de ces frappes à Gaza ?","c":["Qu'elle a mené « deux frappes contre des terroristes », sans plus de détails","Qu'elle n'a mené aucune opération","Qu'elle a arrêté les frappes depuis un mois"],"a":0,"x":"Selon Le Monde, l'armée dit avoir mené « deux frappes contre des terroristes », sans donner plus de détails.","qv":["Quelle explication l'armée israélienne donne-t-elle ?","Quels détails l'armée donne-t-elle sur ces frappes ?"]},
-        {"t":"write","q":"🏷️ Titre","src":"Dépêche :\n\nLe Monde : « Même après avoir fêté leurs 18 ans, ces jeunes adultes n’auront jamais le droit de s’en procurer légalement. Les autorités souhaitent en faire la première génération sans tabac. »\n\nEuronews : « Le Royaume-Uni interdit la vente de cigarettes aux personnes nées après le 1er janvier 2009. »\n\nÉcris un **titre** de 70 signes maximum à partir de ces citations uniquement.","model":"Royaume-Uni : le tabac interdit à vie aux nés après 2009","crit":["Il résume le fait principal","Moins de 70 signes","Il est neutre","Il ne recopie pas une citation"]}
+        {
+          "t": "qcm",
+          "q": "Qui ne pourra jamais acheter légalement de cigarettes au Royaume-Uni avec la nouvelle loi ?",
+          "c": [
+            "Les personnes nées à partir de 2009",
+            "Les personnes de moins de 16 ans",
+            "Les personnes de plus de 60 ans"
+          ],
+          "a": 0,
+          "x": "La loi interdit à vie la vente de cigarettes aux personnes nées à partir de 2009, même après leurs 18 ans.",
+          "qv": [
+            "Quelle génération est concernée par la loi antitabac britannique ?",
+            "À partir de quelle année de naissance la vente de cigarettes est-elle interdite ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "La loi britannique interdit la vente de cigarettes seulement jusqu'aux 18 ans des personnes concernées.",
+          "a": false,
+          "x": "L'interdiction est à vie : même après 18 ans, ces personnes n'auront jamais le droit d'en acheter légalement.",
+          "vv": [
+            {
+              "q": "Au Royaume-Uni, les personnes nées à partir de 2009 pourront acheter des cigarettes à 18 ans.",
+              "a": false,
+              "x": "L'interdiction est à vie."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Environ combien de millions de fumeurs adultes le Royaume-Uni comptait-il en 2025 selon l'ONS ?",
+          "a": [
+            "4,9",
+            "4.9",
+            "4,9 millions"
+          ],
+          "x": "Selon l'Office for National Statistics, environ 4,9 millions, soit près de 10 % de la population.",
+          "qv": [
+            "Quel nombre de fumeurs adultes (en millions) l'ONS citait-il pour 2025 ?",
+            "Combien de millions de fumeurs britanniques en 2025, selon l'ONS ?"
+          ],
+          "hint": "Un nombre avec une virgule"
+        },
+        {
+          "t": "qcm",
+          "q": "Combien de morts, dont deux enfants, ont été annoncées à Gaza vendredi 1er janvier dans les frappes et tirs israéliens ?",
+          "c": [
+            "Quinze",
+            "Deux",
+            "Cent"
+          ],
+          "a": 0,
+          "x": "Les secours ont annoncé quinze morts, dont deux enfants de 4 et 15 ans (un premier bilan faisait état de treize).",
+          "qv": [
+            "Quel bilan les secours de Gaza ont-ils donné ce vendredi ?",
+            "Combien de personnes ont été tuées le 1er janvier à Gaza selon les secours ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Que dit l'armée israélienne de ces frappes à Gaza ?",
+          "c": [
+            "Qu'elle a mené « deux frappes contre des terroristes », sans plus de détails",
+            "Qu'elle n'a mené aucune opération",
+            "Qu'elle a arrêté les frappes depuis un mois"
+          ],
+          "a": 0,
+          "x": "Selon Le Monde, l'armée dit avoir mené « deux frappes contre des terroristes », sans donner plus de détails.",
+          "qv": [
+            "Quelle explication l'armée israélienne donne-t-elle ?",
+            "Quels détails l'armée donne-t-elle sur ces frappes ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe Monde : « Même après avoir fêté leurs 18 ans, ces jeunes adultes n’auront jamais le droit de s’en procurer légalement. Les autorités souhaitent en faire la première génération sans tabac. »\n\nEuronews : « Le Royaume-Uni interdit la vente de cigarettes aux personnes nées après le 1er janvier 2009. »\n\nÉcris un **titre** de 70 signes maximum à partir de ces citations uniquement.",
+          "model": "Royaume-Uni : le tabac interdit à vie aux nés après 2009",
+          "crit": [
+            "Il résume le fait principal",
+            "Moins de 70 signes",
+            "Il est neutre",
+            "Il ne recopie pas une citation"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "⚡ Flash de 17 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "vf",
+          "q": "franceinfo a publié ce titre : « Tempête Eric : 400 000 foyers sont privés d'électricité, principalement dans la moitié nord de la France, annonce Enedis »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par La Croix : « Derniers vœux présidentiels : quand Emmanuel _____ s’inspire de ses prédécesseurs »",
+          "a": [
+            "Macron"
+          ],
+          "x": "Titre exact : « Derniers vœux présidentiels : quand Emmanuel Macron s’inspire de ses prédécesseurs »"
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Derniers vœux présidentiels : quand Emmanuel Macron s’inspire de ses prédécesseurs » ?",
+          "c": [
+            "La Croix",
+            "Radio-Canada",
+            "Al Jazeera",
+            "France 24"
+          ],
+          "a": 0,
+          "x": "Titre publié par La Croix."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Les images de l’hommage aux victimes de l’incendie de Crans-Montana » ?",
+          "c": [
+            "Le Monde",
+            "Mediapart",
+            "Courrier international",
+            "Radio-Canada"
+          ],
+          "a": 0,
+          "x": "Titre publié par Le Monde."
+        },
+        {
+          "t": "qcm",
+          "q": "Quelle rédaction a publié ce titre : « Tempête Eric : 400 000 foyers sont privés d'électricité, principalement dans la moitié nord de la France, annonce Enedis » ?",
+          "c": [
+            "franceinfo",
+            "Al Jazeera",
+            "The New York Times",
+            "Radio-Canada"
+          ],
+          "a": 0,
+          "x": "Titre publié par franceinfo."
+        },
+        {
+          "t": "vf",
+          "q": "La Croix a publié ce titre : « Derniers vœux présidentiels : quand Emmanuel Macron s’inspire de ses prédécesseurs »",
+          "a": true,
+          "x": "C'est le titre exact."
+        },
+        {
+          "t": "input",
+          "q": "Complète le titre publié par franceinfo : « Tempête _____ : 400 000 foyers sont privés d'électricité, principalement dans la moitié nord de la France, annonce Enedis »",
+          "a": [
+            "Eric"
+          ],
+          "x": "Titre exact : « Tempête Eric : 400 000 foyers sont privés d'électricité, principalement dans la moitié nord de la France, annonce Enedis »"
+        },
+        {
+          "t": "match",
+          "q": "Associe chaque titre à la rédaction qui l'a publié",
+          "pairs": [
+            [
+              "Tempête Eric : 400 000 foyers sont privés d'électricité, principalement",
+              "franceinfo"
+            ],
+            [
+              "Les images de l’hommage aux victimes de l’incendie de Crans-Montana",
+              "Le Monde"
+            ],
+            [
+              "Derniers vœux présidentiels : quand Emmanuel Macron s’inspire",
+              "La Croix"
+            ]
+          ],
+          "x": "Chaque titre est cité tel qu'il a été publié."
+        },
+        {
+          "t": "write",
+          "max": 300,
+          "q": "✍️ Écris un chapô de 300 signes maximum pour cette info (l'essentiel : qui, quoi, où, quand)",
+          "src": "Titre : Tempête Eric : 400 000 foyers sont privés d'électricité, principalement dans la moitié nord de la France, annonce Enedis\n\nfranceinfo : « La Gironde et les Landes seront en vigilance rouge vendredi soir et 57 départements sont concernés par une vigilance orange pour un risque de \"vent\", de \"pluie-inondation\", de \"neige-verglas\" ou d'\"avalanches\", alors que la tempête Eric bal […] » France 24 : « La France compte 52.000 foyers \"privés d'électricité en raison du passage de la tempête Éric qui traverse le pays avec des vents violents\", essentiellement dans le Nord-Ouest du pays, a annoncé vendredi Enedis. » Information également rapportée par AFP (via Le Figaro), Ouest-France.",
+          "model": "**Chapô publié par franceinfo :** La Gironde et les Landes seront en vigilance rouge vendredi soir et 57 départements sont concernés par une vigilance orange pour un risque de \"vent\", de \"pluie-inondation\", de \"neige-verglas\" ou d'\"avalanches\", alors que la tempête Eric bal […]",
+          "crit": [
+            "Il donne l'essentiel (qui, quoi, où, quand)",
+            "Il fait moins de 300 signes",
+            "Il ne recopie pas le titre",
+            "Tout ce qui est écrit figure dans les citations"
+          ]
+        }
       ]
     }
   ],
@@ -924,6 +1321,30 @@ window.SCOOP_DAYS['2027-01-01'] = {
     "L'UE n'importe plus de **GNL russe** par bateau ; le gaz par gazoduc s'arrêtera à l'**automne**.",
     "Droits de douane américains sur les voitures canadiennes : de **25 % à 35 %**."
   ],
-  "updates": [{ "at": "11:00", "stories": [10, 11, 12] }, { "at": "14:00", "stories": [13, 14] }],
+  "updates": [
+    {
+      "at": "11:00",
+      "stories": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "at": "14:00",
+      "stories": [
+        13,
+        14
+      ]
+    },
+    {
+      "at": "17:00",
+      "stories": [
+        15,
+        16,
+        17
+      ]
+    }
+  ],
   "shorts": []
 };
