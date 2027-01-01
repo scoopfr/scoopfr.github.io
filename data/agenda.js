@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2026-12-31T08:43:00+01:00",
-  "from": "2026-12-31",
-  "to": "2027-01-07",
+  "updated": "2027-01-01T09:05:00+01:00",
+  "from": "2027-01-01",
+  "to": "2027-01-08",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -247,40 +247,9 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "par-2026-12-27-greve-opera",
-        "date": "2026-12-27",
-        "fin": "2026-12-31",
-        "titre": "Grève à l'Opéra de Paris (Sud Spectacle) : préavis jusqu'au 31 décembre",
-        "lieu": "Opéra national de Paris (Palais Garnier et Opéra Bastille)",
-        "type": "greve",
-        "note": "L'Opéra prévient que « les spectacles sont susceptibles d'être impactés » jusqu'au 31 décembre. 11 représentations annulées depuis le 27 novembre selon Stéphane Larue (21 décembre). Les représentations de « Turandot » étaient prévues jusqu'au 27 décembre selon The Violin Channel. Les sources ne disent pas si le préavis est prolongé après le 31 décembre. Selon Sortir à Paris (mise à jour du 22 décembre), « Rituels » (Bastille) et « Pulsations » (Garnier) restent programmés les 28, 29, 30 et 31 décembre puis le 2 janvier, « prévus mais non garantis » ; pertes estimées à 3,6 millions d'euros par la direction, qui chiffre les grévistes à 2 à 5 % du personnel.",
-        "sources": [
-          {
-            "name": "Opéra national de Paris",
-            "url": "https://www.operadeparis.fr/info/message-aux-spectateurs-de-turandot"
-          },
-          {
-            "name": "Stéphane Larue",
-            "url": "https://stephanelarue.com/opera-de-paris-la-greve-touche-une-neuvieme-journee-11-spectacles-annules/"
-          },
-          {
-            "name": "Sortir à Paris",
-            "url": "https://www.sortiraparis.com/en/news/in-paris/guides/360011-things-to-do-in-paris-on-thursday-december-31-2026-outings-and-events-of-the-day"
-          },
-          {
-            "name": "The Violin Channel",
-            "url": "https://theviolinchannel.com/opera-de-paris-cancels-turandot-after-further-strike-action/"
-          },
-          {
-            "name": "Sortir à Paris (grève à l'Opéra, 22 décembre)",
-            "url": "https://www.sortiraparis.com/de/nachricht/in-paris/articles/362105-streik-an-der-pariser-oper-reihenweise-absagen-im-palais-garnier-und-in-der-opera-bastille"
-          }
-        ]
-      },
-      {
         "id": "par-2026-odyssee-lumineuse",
         "date": "2026-12-28",
-        "fin": "2027-01-04",
+        "fin": "2027-01-24",
         "titre": "« L'Odyssée lumineuse », parcours illuminé",
         "lieu": "Parc floral de Paris (bois de Vincennes, 12e)",
         "type": "culture",
@@ -289,6 +258,10 @@ window.SCOOP_AGENDA = {
           {
             "name": "Sortir à Paris",
             "url": "https://www.sortiraparis.com/en/news/in-paris/guides/361690-what-to-do-in-paris-on-friday-january-1-2027-events-and-outings-on-the-day"
+          },
+          {
+            "name": "Sortir à Paris (8 janvier 2027)",
+            "url": "https://www.sortiraparis.com/en/news/in-paris/guides/361705-what-to-do-in-paris-on-friday-january-8-2027-the-day-s-outings-and-events"
           }
         ]
       },
@@ -305,25 +278,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Sortir à Paris (janvier 2027)",
             "url": "https://www.sortiraparis.com/en/news/in-paris/guides/196205-what-to-do-in-paris-and-ile-de-france-in-january-2027-your-guide-to-events"
-          }
-        ]
-      },
-      {
-        "id": "par-2026-12-31-champs-elysees",
-        "date": "2026-12-31",
-        "heure": "23:50",
-        "titre": "Nouvel An sur les Champs-Élysées : vidéo-mapping sur l'Arc de Triomphe et feu d'artifice « Paris infini »",
-        "lieu": "Avenue des Champs-Élysées et place de l'Étoile (8e), accès dès 19 h, gratuit",
-        "type": "culture",
-        "note": "Premier réveillon du maire Emmanuel Grégoire. Vers 23 h 50, spectacle en cinq actes projeté sur l'Arc de Triomphe (voix de Marina Viotti), puis compte à rebours et feu d'artifice. Avenue fermée à la circulation ; certaines stations de métro fermées (liste non vérifiée ici). Diffusion en direct sur France 2.",
-        "sources": [
-          {
-            "name": "Time Out Paris (10 décembre)",
-            "url": "https://www.timeout.fr/paris/actualites/dix-minutes-de-feu-dartifice-et-un-arc-de-triomphe-metamorphose-voila-ce-qui-vous-attend-sur-les-champs-elysees-le-31-decembre-121026"
-          },
-          {
-            "name": "Sortir à Paris (mis à jour le 21 décembre)",
-            "url": "https://www.sortiraparis.com/en/news/christmas-and-holidays/articles/68304-new-year-s-eve-2027-on-the-champs-elysees-fireworks-and-projection-mapping-at-the-arc-de-triomphe"
           }
         ]
       },
@@ -366,6 +320,71 @@ window.SCOOP_AGENDA = {
           {
             "name": "The Local",
             "url": "https://www.thelocal.fr/20261222/what-changes-in-france-in-2027"
+          }
+        ]
+      },
+      {
+        "id": "par-2027-01-07-district-13",
+        "date": "2027-01-07",
+        "fin": "2027-01-10",
+        "titre": "District 13 Art Fair 2027 (foire d'art urbain)",
+        "lieu": "Hôtel Drouot (9e)",
+        "type": "culture",
+        "note": "Sortir à Paris donne deux dates de début : du jeudi 7 au dimanche 10 janvier (article sponsorisé) ou du 8 au 10 janvier (autre article). Horaires non précisés.",
+        "sources": [
+          {
+            "name": "Sortir à Paris (8 janvier 2027)",
+            "url": "https://www.sortiraparis.com/en/news/in-paris/guides/361705-what-to-do-in-paris-on-friday-january-8-2027-the-day-s-outings-and-events"
+          },
+          {
+            "name": "Sortir à Paris (expositions de janvier 2027)",
+            "url": "https://www.sortiraparis.com/arts-culture/exposition/guides/322421-expositions-de-janvier-2027-les-nouveautes-du-mois-pour-bien-commencer-l-annee-a-paris"
+          }
+        ]
+      },
+      {
+        "id": "par-2027-01-08-bains-japonais",
+        "date": "2027-01-08",
+        "fin": "2027-04-04",
+        "titre": "Exposition « Les Bains japonais » de la photographe Françoise Huguier",
+        "lieu": "Quai de la Photo (Paris), entrée gratuite",
+        "type": "culture",
+        "sources": [
+          {
+            "name": "Sortir à Paris (8 janvier 2027)",
+            "url": "https://www.sortiraparis.com/en/news/in-paris/guides/361705-what-to-do-in-paris-on-friday-january-8-2027-the-day-s-outings-and-events"
+          },
+          {
+            "name": "Sortir à Paris (expositions de janvier 2027)",
+            "url": "https://www.sortiraparis.com/arts-culture/exposition/guides/322421-expositions-de-janvier-2027-les-nouveautes-du-mois-pour-bien-commencer-l-annee-a-paris"
+          }
+        ]
+      },
+      {
+        "id": "par-2027-01-08-hexagone-mma",
+        "date": "2027-01-08",
+        "titre": "Gala de MMA « Hexagone MMA 50 »",
+        "lieu": "Zénith Paris – La Villette (19e)",
+        "type": "sport",
+        "note": "Heure non précisée dans la source ; billets à partir de 39 €.",
+        "sources": [
+          {
+            "name": "Sortir à Paris (8 janvier 2027)",
+            "url": "https://www.sortiraparis.com/en/news/in-paris/guides/361705-what-to-do-in-paris-on-friday-january-8-2027-the-day-s-outings-and-events"
+          }
+        ]
+      },
+      {
+        "id": "par-2027-01-08-hadzihalilovic",
+        "date": "2027-01-08",
+        "titre": "Rencontre avec la cinéaste Lucile Hadžihalilović (rétrospective), animée par Sarah Yaacoub",
+        "lieu": "Forum des images (Forum des Halles, 1er)",
+        "type": "conference",
+        "note": "Heure non précisée dans la source.",
+        "sources": [
+          {
+            "name": "Sortir à Paris (8 janvier 2027)",
+            "url": "https://www.sortiraparis.com/en/news/in-paris/guides/361705-what-to-do-in-paris-on-friday-january-8-2027-the-day-s-outings-and-events"
           }
         ]
       }
@@ -502,20 +521,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "lil-2026-12-31-pere-noel-ordure",
-        "date": "2026-12-31",
-        "titre": "« Le père Noël est une ordure » au Théâtre Sébastopol",
-        "lieu": "Théâtre Sébastopol, Lille",
-        "type": "culture",
-        "note": "Horaire et prix non précisés dans la source.",
-        "sources": [
-          {
-            "name": "Info-Lux",
-            "url": "https://www.info-lux.com/que-faire-a-lille-ce-mois-ci-agenda-evenements/pays/france/haut-de-france/nord/lille/"
-          }
-        ]
-      },
-      {
         "id": "lil-2026-12-31-metro-nuit",
         "date": "2026-12-31",
         "fin": "2027-01-01",
@@ -527,21 +532,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Info-Lux (Nouvel An à Lille)",
             "url": "https://www.info-lux.com/que-faire-nouvel-an-lille/pays/france/haut-de-france/nord/lille/"
-          }
-        ]
-      },
-      {
-        "id": "lil-2026-12-31-saint-so",
-        "date": "2026-12-31",
-        "heure": "21:00",
-        "titre": "Soirée gratuite du Nouvel An (house et techno) à la gare Saint-Sauveur",
-        "lieu": "Bistrot de St So, 17 boulevard Jean-Baptiste-Lebas",
-        "type": "culture",
-        "note": "Entrée gratuite, organisée par La Bonne Fête et System-D. Aucun feu d'artifice annoncé à Lille selon la source.",
-        "sources": [
-          {
-            "name": "Évous (Nouvel An 2027 en France)",
-            "url": "https://www.evous.fr/Guides-France/nouvel-an-en-France-les-meilleurs-reveillons-villes-par-villes/"
           }
         ]
       },
@@ -575,24 +565,24 @@ window.SCOOP_AGENDA = {
             "url": "https://www.info-lux.com/que-faire-nouvel-an-lille/pays/france/haut-de-france/nord/lille/"
           }
         ]
+      },
+      {
+        "id": "lil-2027-01-08-star-trek-commandfest",
+        "date": "2027-01-08",
+        "fin": "2027-01-10",
+        "titre": "« Magic Spotlight : Star Trek » et CommandFest Lille",
+        "lieu": "Lille Grand Palais (Paris Hall)",
+        "type": "culture",
+        "note": "Horaires non indiqués par Lille Grand Palais.",
+        "sources": [
+          {
+            "name": "Lille Grand Palais (agenda)",
+            "url": "https://www.lillegrandpalais.com/en/event/casse-noisette-12/"
+          }
+        ]
       }
     ],
     "Lyon": [
-      {
-        "id": "lyo-2026-12-09-greve-metropole",
-        "date": "2026-12-09",
-        "fin": "2026-12-31",
-        "titre": "Préavis de grève à la Métropole de Lyon",
-        "lieu": "Services de la Métropole (services touchés à confirmer)",
-        "type": "greve",
-        "note": "Préavis UFICT-CGT courant jusqu'au 31 décembre.",
-        "sources": [
-          {
-            "name": "Lyon Évous",
-            "url": "https://lyon.evous.fr/citoyen/manifestations-a-lyon-greves-et-rassemblements/"
-          }
-        ]
-      },
       {
         "id": "lyo-2026-12-09-rue-grenette",
         "date": "2026-12-09",
@@ -687,21 +677,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "lyo-2026-12-22-coup-fatal",
-        "date": "2026-12-22",
-        "fin": "2026-12-31",
-        "titre": "« Coup Fatal », show-concert",
-        "lieu": "Théâtre des Célestins",
-        "type": "culture",
-        "note": "Horaires non précisés dans la source.",
-        "sources": [
-          {
-            "name": "Ville de Lyon (carte Lyon Culture)",
-            "url": "https://www.lyon.fr/actualite/culture/une-fin-dannee-festive-avec-la-carte-lyon-culture"
-          }
-        ]
-      },
-      {
         "id": "lyo-2026-biennale-art-contemporain",
         "date": "2026-12-26",
         "fin": "2027-01-03",
@@ -747,36 +722,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Ville de Lyon",
             "url": "https://www.lyon.fr/actualite/culture/les-vacances-de-noel-cote-culture"
-          }
-        ]
-      },
-      {
-        "id": "lyo-2026-12-29-antichambre",
-        "date": "2026-12-29",
-        "fin": "2026-12-31",
-        "titre": "« Antichambre » (Stereoptik), dès 8 ans",
-        "lieu": "Théâtre des Célestins",
-        "type": "culture",
-        "note": "Horaires non précisés dans la source.",
-        "sources": [
-          {
-            "name": "Ville de Lyon",
-            "url": "https://www.lyon.fr/actualite/culture/les-vacances-de-noel-cote-culture"
-          }
-        ]
-      },
-      {
-        "id": "lyo-2026-12-30-soierie-vivante",
-        "date": "2026-12-30",
-        "fin": "2026-12-31",
-        "titre": "Séances de tissage de Noël (dès 7 ans)",
-        "lieu": "Soierie Vivante, Lyon (Croix-Rousse)",
-        "type": "culture",
-        "note": "Horaires non précisés dans la source.",
-        "sources": [
-          {
-            "name": "ONlyon Tourisme",
-            "url": "https://www.visiterlyon.com/sortir/l-agenda/bon-plan/que-faire-pendant-les-vacances-de-noel-a-lyon"
           }
         ]
       },
@@ -862,107 +807,6 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "mrs-2026-12-31-friche-belle-de-mai",
-        "date": "2026-12-31",
-        "titre": "Réveillon à la Friche la Belle de Mai : 8 heures de musique non-stop",
-        "lieu": "Friche la Belle de Mai, 41 rue Jobin (3e)",
-        "type": "culture",
-        "note": "« New Year XXL Act II », entrée 31,99 € selon Le Bonbon ; horaire non indiqué. Aucun feu d'artifice annoncé à Marseille pour le réveillon selon Médiaterranée (27 décembre).",
-        "sources": [
-          {
-            "name": "Marseille Tourisme (mis à jour le 22 décembre)",
-            "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/ou-feter-le-jour-de-lan/"
-          },
-          {
-            "name": "Fréquence Sud",
-            "url": "https://www.frequence-sud.fr/art-107567-drones_et_feu_d_artifice_sur_le_vieux-port__rendez-vous_le_dimanche_20_decembre_a_19h_a_marseille_marseille"
-          },
-          {
-            "name": "Le Bonbon Marseille",
-            "url": "https://lebonbon.fr/marseille/news/nouvel-an-2027-a-marseille-8-meilleures-soirees-31-decembre/"
-          },
-          {
-            "name": "Médiaterranée",
-            "url": "https://www.mediaterranee.com/2772026-ou-voir-un-feu-dartifice-pres-de-marseille-le-soir-du-31-decembre.html"
-          }
-        ]
-      },
-      {
-        "id": "mrs-2026-12-31-perichole",
-        "date": "2026-12-31",
-        "heure": "20:00",
-        "titre": "« La Périchole » (Offenbach) pour le réveillon",
-        "lieu": "Opéra de Marseille, 2 rue Molière (1er)",
-        "type": "culture",
-        "note": "Prix non indiqué dans la source.",
-        "sources": [
-          {
-            "name": "Marseille Tourisme (où fêter le Nouvel An, mis à jour le 22 décembre)",
-            "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/ou-feter-le-jour-de-lan/"
-          }
-        ]
-      },
-      {
-        "id": "mrs-2026-12-31-palais-bourse",
-        "date": "2026-12-31",
-        "heure": "20:00",
-        "titre": "Réveillon : soirée disco au Palais de la Bourse",
-        "lieu": "Palais de la Bourse (1er)",
-        "type": "culture",
-        "note": "Avec le Cabaret-Théâtre L'étoile bleue ; prix non indiqué dans la source.",
-        "sources": [
-          {
-            "name": "Stéphane Larue (réveillon à Marseille, 18 décembre)",
-            "url": "https://stephanelarue.com/reveillon-du-nouvel-an-2026-a-marseille-les-soirees-et-sorties-du-31-decembre/"
-          }
-        ]
-      },
-      {
-        "id": "mrs-2026-12-31-station-des-amis",
-        "date": "2026-12-31",
-        "heure": "20:00",
-        "titre": "Réveillon avec DJ et food trucks à La Station des Amis",
-        "lieu": "La Station des Amis, Pointe-Rouge (8e)",
-        "type": "culture",
-        "note": "De 20 h à 6 h selon Le Bonbon (30 à 35 €).",
-        "sources": [
-          {
-            "name": "Le Bonbon Marseille",
-            "url": "https://lebonbon.fr/marseille/news/nouvel-an-2027-a-marseille-8-meilleures-soirees-31-decembre/"
-          }
-        ]
-      },
-      {
-        "id": "mrs-2026-12-31-frequence-rnb",
-        "date": "2026-12-31",
-        "heure": "22:00",
-        "titre": "« R&B 31 Party » pour le réveillon",
-        "lieu": "Fréquence, 31-33 rue d'Endoume (7e)",
-        "type": "culture",
-        "note": "De 22 h à 2 h, entrée 15 €.",
-        "sources": [
-          {
-            "name": "Le Bonbon Marseille",
-            "url": "https://lebonbon.fr/marseille/news/nouvel-an-2027-a-marseille-8-meilleures-soirees-31-decembre/"
-          }
-        ]
-      },
-      {
-        "id": "mrs-2026-12-31-chapiteau",
-        "date": "2026-12-31",
-        "heure": "22:00",
-        "titre": "Réveillon « Fête vos jeux » au Chapiteau",
-        "lieu": "Le Chapiteau (3e)",
-        "type": "culture",
-        "note": "De 22 h à 7 h, à partir de 26 € selon Le Bonbon.",
-        "sources": [
-          {
-            "name": "Le Bonbon Marseille",
-            "url": "https://lebonbon.fr/marseille/news/nouvel-an-2027-a-marseille-8-meilleures-soirees-31-decembre/"
-          }
-        ]
-      },
-      {
         "id": "mrs-2027-01-04-imperial-heritage-ballet",
         "date": "2027-01-04",
         "heure": "20:00",
@@ -992,21 +836,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Toulouse Métropole (animations de Noël)",
             "url": "https://metropole.toulouse.fr/actualites/les-animations-de-noel-toulouse"
-          }
-        ]
-      },
-      {
-        "id": "tls-2026-serge-pey",
-        "date": "2026-12-23",
-        "fin": "2026-12-31",
-        "titre": "Exposition « Serge Pey : la parole des bâtons »",
-        "lieu": "Bibliothèque d'étude et du patrimoine",
-        "type": "culture",
-        "note": "En cours, jusqu'au 31 décembre ; date d'ouverture non reprise ici.",
-        "sources": [
-          {
-            "name": "Toulouse Tourisme (agenda)",
-            "url": "https://www.toulouse-tourisme.com/sortir-a-toulouse/"
           }
         ]
       },
@@ -1060,20 +889,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Évous (Nouvel An 2027 en France)",
             "url": "https://www.evous.fr/Guides-France/nouvel-an-en-France-les-meilleurs-reveillons-villes-par-villes/"
-          }
-        ]
-      },
-      {
-        "id": "tls-2026-12-31-bikini",
-        "date": "2026-12-31",
-        "titre": "Réveillon du Nouvel An au Bikini (concert)",
-        "lieu": "Le Bikini, Ramonville-Saint-Agne",
-        "type": "culture",
-        "note": "Horaire et prix non précisés dans la source.",
-        "sources": [
-          {
-            "name": "Toulouse Tourisme",
-            "url": "https://www.toulouse-tourisme.com/agenda/reveillon-du-nouvel-an-au-bikini/"
           }
         ]
       },
@@ -1162,6 +977,21 @@ window.SCOOP_AGENDA = {
           {
             "name": "Toulouse Métropole (actualités)",
             "url": "https://metropole.toulouse.fr/actualites/voeux-le-maire-la-rencontre-des-habitants"
+          }
+        ]
+      },
+      {
+        "id": "tls-2027-01-07-festival-spirale",
+        "date": "2027-01-07",
+        "fin": "2027-01-30",
+        "titre": "Festival Spirale #4 (concerts : 5 lieux, 7 dates, 25 artistes)",
+        "lieu": "Plusieurs lieux de Toulouse (Metronum, Théâtre des Mazades, Espace Boris-Vian, centres commerciaux Saint-Simon et Ernest-Renan)",
+        "type": "culture",
+        "note": "Du 7 au 30 janvier selon Toulouse Tourisme, qui ne détaille ni les dates de chaque concert ni les horaires.",
+        "sources": [
+          {
+            "name": "Toulouse Tourisme",
+            "url": "https://www.toulouse-tourisme.com/en/agenda/festival-spirale-4/"
           }
         ]
       },
