@@ -1,12 +1,12 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2027-01-01T13:24:45.398Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2027-01-01T21:09:49.893Z' }, /*DATA*/{
  "date": "2027-01-01",
  "videos": [
   {
-   "id": "bSMVuIg3JyM",
-   "source": "TF1 INFO",
-   "title": "Les derniers vœux du Nouvel An d'Emmanuel Macron",
-   "published": "2027-01-01T06:58:58+00:00",
+   "id": "dwDsmIBihH0",
+   "source": "franceinfo",
+   "title": "Les derniers vœux d’Emmanuel Macron font réagir la classe politique",
+   "published": "2027-01-01T20:01:01+00:00",
    "story": 0,
    "curated": false
   },
@@ -19,35 +19,19 @@ window.SCOOP_LIVE = Object.assign({ updated: '2027-01-01T13:24:45.398Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "K65NFBi8p8A",
-   "source": "euronews",
-   "title": "Tempête Éric : 52 000 foyers privés d'électricité, une soixantaine de départements en vigilance...",
-   "published": "2027-01-01T12:45:50+00:00",
+   "id": "2V5nM0hRNkY",
+   "source": "franceinfo",
+   "title": "Tempête Éric : les Landes et la Gironde en vigilance rouge",
+   "published": "2027-01-01T16:02:14+00:00",
    "story": 3,
    "curated": false
   },
   {
-   "id": "dxYHAHjKTfo",
+   "id": "G9HqyetPs4w",
    "source": "euronews",
-   "title": "Donald Trump salue des pourparlers \"extrêmement positifs\" avec Cuba",
-   "published": "2026-12-30T13:25:50+00:00",
-   "story": 4,
-   "curated": false
-  },
-  {
-   "id": "UCWMI9wo5wk",
-   "source": "TF1 INFO",
-   "title": "Un an après la tragédie, Crans-Montana se recueille",
-   "published": "2026-12-31T15:08:11+00:00",
+   "title": "Un an après le drame de Crans-Montana, la Suisse promet justice aux victimes",
+   "published": "2027-01-01T17:42:53+00:00",
    "story": 7,
-   "curated": false
-  },
-  {
-   "id": "XhCqptnm2AU",
-   "source": "RFI",
-   "title": "Cuba : d’où vient l’hostilité des États-Unis ?",
-   "published": "2026-12-30T17:00:04+00:00",
-   "story": 10,
    "curated": false
   },
   {
@@ -56,6 +40,198 @@ window.SCOOP_LIVE = Object.assign({ updated: '2027-01-01T13:24:45.398Z' }, /*DAT
    "title": "Cachemire indien : au moins 65 morts dans une avalanche, selon les autorités",
    "published": "2026-12-31T16:52:23+00:00",
    "story": 12,
+   "curated": false
+  },
+  {
+   "id": "QQZuCsdUyac",
+   "source": "euronews",
+   "title": "Tempête Éric : 550 000 foyers privés d’électricité, les intempéries se poursuivent en France",
+   "published": "2027-01-01T18:10:31+00:00",
+   "story": 15,
+   "curated": false
+  },
+  {
+   "id": "DrEXVR4GXPk",
+   "source": "Le Monde",
+   "title": "L'hommage aux victimes de Crans-Montana un an après l'incendie",
+   "published": "2027-01-01T14:11:13+00:00",
+   "story": 16,
+   "curated": false
+  },
+  {
+   "id": "y0BQBJ0t8Rc",
+   "source": "France Inter",
+   "title": "[Rediffusion] Mosimann sur le fait de plaire à tout le monde",
+   "published": "2027-01-01T21:00:15+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "t74uCEgcQRw",
+   "source": "TF1 INFO",
+   "title": "Inondations : l'eau monte en Dordogne",
+   "published": "2027-01-01T20:36:17+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "4jVXv3j_zSM",
+   "source": "France Inter",
+   "title": "Qui est Nathan Fielder, à l’image face à Elizabeth Holmes dans “You can see everything” ?",
+   "published": "2027-01-01T20:00:32+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "JRImqgYqXws",
+   "source": "TF1 INFO",
+   "title": "Neige : des automobilistes bloqués sur la route",
+   "published": "2027-01-01T19:30:45+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "OVzRaJnuG7c",
+   "source": "franceinfo",
+   "title": "Pourquoi un vin \"sans alcool\" peut quand même contenir de l’alcool ?",
+   "published": "2027-01-01T19:01:00+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "0t8HPfJAUtM",
+   "source": "TF1 INFO",
+   "title": "Quand les robots en connaissent un rayon",
+   "published": "2027-01-01T19:00:05+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Gy6w-NPZsEw",
+   "source": "AFP",
+   "title": "Objectif Antarctique : un pilote des glaces face à l'immensité du \"pack\"",
+   "published": "2027-01-01T18:15:57+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "-5i9XvrKTdU",
+   "source": "TF1 INFO",
+   "title": "Le grand saut... dans le Tibre glacé !",
+   "published": "2027-01-01T18:12:32+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "JuQBK6EXsIg",
+   "source": "France 24",
+   "title": "Sénégal : Diomaye Faye évoque le prêt du FMI dans son message à la Nation",
+   "published": "2027-01-01T17:58:06+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "-yf0454NSS0",
+   "source": "France 24",
+   "title": "Retro 2026 : nos correspondants racontent leur événement marquant de l'année",
+   "published": "2027-01-01T17:45:47+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "MREo2-Eu0GM",
+   "source": "France Inter",
+   "title": "La fête est un lieu de connexion et de rencontres #music",
+   "published": "2027-01-01T17:30:22+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "8UY_nmmanwg",
+   "source": "TF1 INFO",
+   "title": "Il saute en parachute du haut de la tour de Pise !",
+   "published": "2027-01-01T17:15:27+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "5rMWw6xidgE",
+   "source": "franceinfo",
+   "title": "Cyberattaque sur le site internet de la ville de Bourges",
+   "published": "2027-01-01T17:01:03+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "BqECv85pv2Y",
+   "source": "France 24",
+   "title": "Gaza/Ukraine : qui la France aide-t-elle le plus ?",
+   "published": "2027-01-01T16:00:13+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "zfRaPgEvjZk",
+   "source": "TV5MONDE Info",
+   "title": "Musique : Laura Cahen chante en live son titre \"Un lieu\"",
+   "published": "2027-01-01T16:00:00+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "I3dzEr3k2Z4",
+   "source": "TF1 INFO",
+   "title": "Crans-Montana : un an après le drame, les familles des victimes se recueillent",
+   "published": "2027-01-01T15:45:51+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "BiYUIOqOGyw",
+   "source": "franceinfo",
+   "title": "Gaza : des frappes israéliennes font au moins 15 m0rts",
+   "published": "2027-01-01T15:30:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "3TZwdDlsiEw",
+   "source": "franceinfo",
+   "title": "Fin des fêtes, les conseils de Julien Ménielle",
+   "published": "2027-01-01T15:00:07+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "errwVkUK_tM",
+   "source": "euronews",
+   "title": "À Istanbul, Mitsotakis affiche le soutien de la Grèce au Patriarcat et à la communauté grecque",
+   "published": "2027-01-01T14:46:20+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "j5niJilRBdY",
+   "source": "Libération",
+   "title": "Cocaïne, la traque - Partie 3",
+   "published": "2027-01-01T14:30:06+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "cBGSE5Qxkhg",
+   "source": "France Culture",
+   "title": "Écoutez le poème “In memoriam” de Louise-Victorine Ackermann",
+   "published": "2027-01-01T14:00:09+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "WcApnERYgBk",
+   "source": "France 24",
+   "title": "Nigéria : Lagos accueille 2027 entre festivités et enjeux électoraux",
+   "published": "2027-01-01T13:54:45+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -143,182 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2027-01-01T13:24:45.398Z' }, /*DAT
    "source": "Brut",
    "title": "Comment David Fincher perçoit l'IA",
    "published": "2027-01-01T09:00:59+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "iR5Zx48vnrw",
-   "source": "France Inter",
-   "title": "[Rediffusion] Bonne année 2027... dans la bienveillance !",
-   "published": "2027-01-01T09:00:12+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "AktFz_V8uEA",
-   "source": "France Inter",
-   "title": "François-Régis Gaudry prépare les lemon crinkles #cooking #newyear",
-   "published": "2027-01-01T06:00:30+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "rX4NHY4gLmk",
-   "source": "TV5MONDE Info",
-   "title": "RD Congo : le retour de \"Kin la belle ?\"",
-   "published": "2027-01-01T06:00:28+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "6qeBEgG7hzE",
-   "source": "France Culture",
-   "title": "D'ici 2050, où fera-t-il bon vivre en France ?",
-   "published": "2027-01-01T06:00:07+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "TSqhqycGvtQ",
-   "source": "franceinfo",
-   "title": "Chez Airbus, il ne fait pas bon parler de climat",
-   "published": "2027-01-01T05:01:22+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "dkZS2PpS9xg",
-   "source": "Brut",
-   "title": "En 1985, voici comment on se remettait d’une gueule de bois",
-   "published": "2027-01-01T05:00:38+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "3uUucmcb7Nw",
-   "source": "TF1 INFO",
-   "title": "1ᵉʳ janvier 2002 : le jour où les Français ont découvert l'euro !",
-   "published": "2027-01-01T05:00:15+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Qx7OR7Hz2Ps",
-   "source": "Le Parisien",
-   "title": "Nouvel An : le décompte sur les Champs-Elysées",
-   "published": "2026-12-31T23:50:56+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "SEEE7fujToc",
-   "source": "franceinfo",
-   "title": "Le feu d'artifice du Nouvel An à Paris rend hommage à DJ Mehdi",
-   "published": "2026-12-31T23:23:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "S_Trp-21NKQ",
-   "source": "TF1 INFO",
-   "title": "Trains supprimés : à quoi s'attendre ce 1er janvier",
-   "published": "2026-12-31T22:00:23+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "iTPxHHbNqhA",
-   "source": "franceinfo",
-   "title": "Russie : boire un café, un geste politique ?",
-   "published": "2026-12-31T21:00:58+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "cWOkx3u9eLQ",
-   "source": "euronews",
-   "title": "Hong Kong célèbre 2027 avec le plus grand feu d'artifice de son histoire",
-   "published": "2026-12-31T20:38:29+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "1_s-HFzj1Kg",
-   "source": "TF1 INFO",
-   "title": "Pyrénées-Atlantiques : un carambolage fait une trentaine de blessés dont deux dans un état grave",
-   "published": "2026-12-31T20:15:31+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "VwzA9Adw9gM",
-   "source": "France Inter",
-   "title": "Retrait de la Finul au sud-Liban : et après ?",
-   "published": "2026-12-31T20:00:14+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "pJczynaJgDU",
-   "source": "France 24",
-   "title": "Le vote, pour quoi faire ? Parole aux jeunes",
-   "published": "2026-12-31T20:00:12+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "inKK7ZFajw0",
-   "source": "France Inter",
-   "title": "Quels sont les atouts des fêtes costumées ? #newyear #fête",
-   "published": "2026-12-31T19:30:28+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "M6mZtwASo2Q",
-   "source": "Le Parisien",
-   "title": "Nouvel An : ces pays sont déjà passés en 2027",
-   "published": "2026-12-31T19:02:34+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "-IVQluWmQKA",
-   "source": "franceinfo",
-   "title": "L'échange de prisonniers de guerre",
-   "published": "2026-12-31T19:01:03+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "dm9IiQmUhJU",
-   "source": "TV5MONDE Info",
-   "title": "Gabon : des étrangers bientôt expulsés",
-   "published": "2026-12-31T19:00:06+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "oSPYNpct6D8",
-   "source": "France 24",
-   "title": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR",
-   "published": "2026-12-31T18:47:58+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "U53gY4Bwqxw",
-   "source": "TF1 INFO",
-   "title": "Sébastien Lecornu embarque sur une pirogue en Guyane",
-   "published": "2026-12-31T18:08:10+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "cmPMLwT6p_E",
-   "source": "franceinfo",
-   "title": "La photo étonnante de Kim Jong-un",
-   "published": "2026-12-31T18:01:03+00:00",
    "story": null,
    "curated": false
   }
