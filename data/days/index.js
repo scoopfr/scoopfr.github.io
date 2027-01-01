@@ -1,6 +1,6 @@
 /* Scoop — index des éditions (le plus récent en premier). Mis à jour automatiquement. */
 window.SCOOP_DAYS_INDEX = [
-  {"date": "2027-01-01", "title": "Derniers vœux de Macron, tempête Éric, trêve fragile en Ukraine, Trump ravive une loi anticommuniste", "lessons": 4},
+  {"date": "2027-01-01", "title": "Derniers vœux de Macron, tempête Éric, trêve fragile en Ukraine, Trump ravive une loi anticommuniste", "lessons": 5},
   {"date": "2026-12-31", "title": "Budget 2027 validé, derniers vœux de Macron, trêve en Ukraine, tempête Éric", "lessons": 7},
   {"date": "2026-12-30", "title": "Cuba : pourparlers contestés, ONU, démocrates ; Kiev frappée avant la trêve", "lessons": 7},
   {"date": "2026-12-29", "title": "Cuba : l'ONU se réunit, démocrates et manifestants contre Trump ; Gaza 75 000 morts", "lessons": 8},

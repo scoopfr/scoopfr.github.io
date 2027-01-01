@@ -315,6 +315,42 @@ window.SCOOP_DAYS['2027-01-01'] = {
           "name": "France 24 English",
           "url": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village", titre: 'Avalache in Indian Kashmir buries Himalaya village', extrait: 'Rescue teams in the Himalayas are searching for survivors and recovering bodies after an avalanche buried a remote village in Indian-administered Kashmir. Officials say at least 65 people have died, with dozens more still missing. The avala...' }
       ]
+    },
+    {
+      "tag": "Société",
+      "title": "Royaume-Uni : la vente de cigarettes interdite à vie aux personnes nées à partir de 2009",
+      "sujet": "Une loi vise à créer la première génération sans tabac",
+      "text": "Une loi britannique interdisant à vie la vente de cigarettes aux personnes nées à partir de **2009** entre en vigueur le **1er janvier 2027**. Même après leurs 18 ans, ces jeunes adultes n'auront **jamais le droit** d'en acheter légalement. Les autorités veulent en faire la **première génération sans tabac**. En 2025, le Royaume-Uni comptait environ **4,9 millions de fumeurs** adultes, soit près de 10 % de la population, selon l'Office for National Statistics.",
+      "why": "Ici, l'âge légal n'est pas relevé d'un cran : c'est l'année de naissance qui décide, de sorte que l'interdiction s'étend d'année en année à toute une génération.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/au-royaume-uni-une-loi-interdisant-a-vie-la-vente-de-cigarettes-aux-personnes-nees-a-partir-de-2009-entre-en-vigueur_6827306_3210.html", titre: 'Au Royaume-Uni, une loi interdisant à vie la vente de cigarettes aux personnes nées à partir de 2009 entre en vigueur', extrait: 'Même après avoir fêté leurs 18 ans, ces jeunes adultes n’auront jamais le droit de s’en procurer légalement. Les autorités souhaitent en faire la première génération sans tabac.' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2027/01/01/le-royaume-uni-interdit-la-vente-de-cigarettes-aux-personnes-nees-apres-le-1er-janvier-200", titre: 'Le Royaume-Uni interdit la vente de cigarettes aux personnes nées après le 1er janvier 2009', extrait: 'En 2025, le Royaume-Uni comptait environ 4,9 millions de fumeurs adultes, soit près de 10 % de la population, selon l\'Office for National Statistics (ONS).' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Gaza : quinze morts, dont deux enfants, dans des frappes et tirs israéliens",
+      "sujet": "Des frappes frappent le territoire malgré la trêve d'octobre 2025",
+      "text": "Quinze personnes, dont **deux enfants** de 4 et 15 ans, ont été tuées **vendredi 1er janvier** dans des frappes et des tirs israéliens dans la **bande de Gaza**, selon les secours du territoire. L'armée israélienne dit avoir mené « deux frappes contre des terroristes », sans plus de détails. Selon Libération, plus de **1 800 Gazaouis** ont été tués depuis la trêve conclue entre Israël et le Hamas en **octobre 2025**.",
+      "why": "Le bilan a été donné d'abord à treize morts, puis à quinze : c'est un chiffre provisoire des secours locaux, que l'armée israélienne ne détaille pas.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/a-gaza-13-morts-dont-deux-enfants-de-4-et-15-ans-a-la-suite-de-bombardements-et-de-tirs-israeliens_6827287_3210.html", titre: 'A Gaza, 15 morts, dont deux enfants de 4 et 15 ans, à la suite de bombardements et de tirs israéliens', extrait: 'L’armée israélienne dit avoir mené « deux frappes contre des terroristes », sans donner plus de détails.' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/moyen-orient/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-isra%C3%A9liennes", titre: 'Gaza : 15 morts dont deux enfants dans des frappes israéliennes', extrait: 'Quinze personnes, dont deux enfants, ont été tuées vendredi dans des frappes et des tirs israéliens dans la bande de Gaza, ont annoncé les secours du territoire palestinien ravagé par la guerre entre Israël et le mouvement islamiste palesti...' },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/moyen-orient/20270101-palestine-au-moins-treize-morts-dans-des-frappes-isra%C3%A9liennes-%C3%A0-gaza", titre: 'Palestine: au moins treize morts dans des frappes israéliennes à Gaza', extrait: 'Treize personnes, dont deux enfants, ont été tuées vendredi 1er janvier dans des frappes et des tirs israéliens dans la bande de Gaza, ont annoncé les secours du territoire palestinien ravagé par la guerre entre Israël et le mouvement islam...' },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/moyen-orient/gaza-13-morts-dont-deux-enfants-dans-des-frappes-israeliennes-20270101_KRAQQJMUXVFRPPNBBT5SZXA6IM/", titre: 'Gaza : quinze morts dont deux enfants dans des frappes israéliennes', extrait: 'Plus de 1 800 Gazaouis ont été tués depuis la trêve entre Israël et le Hamas conclue en octobre 2025.' }
+      ]
     }
   ],
   "lessons": [
@@ -866,6 +902,19 @@ window.SCOOP_DAYS['2027-01-01'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {"t":"qcm","q":"Qui ne pourra jamais acheter légalement de cigarettes au Royaume-Uni avec la nouvelle loi ?","c":["Les personnes nées à partir de 2009","Les personnes de moins de 16 ans","Les personnes de plus de 60 ans"],"a":0,"x":"La loi interdit à vie la vente de cigarettes aux personnes nées à partir de 2009, même après leurs 18 ans.","qv":["Quelle génération est concernée par la loi antitabac britannique ?","À partir de quelle année de naissance la vente de cigarettes est-elle interdite ?"]},
+        {"t":"vf","q":"La loi britannique interdit la vente de cigarettes seulement jusqu'aux 18 ans des personnes concernées.","a":false,"x":"L'interdiction est à vie : même après 18 ans, ces personnes n'auront jamais le droit d'en acheter légalement.","vv":[{"q":"Au Royaume-Uni, les personnes nées à partir de 2009 pourront acheter des cigarettes à 18 ans.","a":false,"x":"L'interdiction est à vie."}]},
+        {"t":"input","q":"Environ combien de millions de fumeurs adultes le Royaume-Uni comptait-il en 2025 selon l'ONS ?","a":["4,9","4.9","4,9 millions"],"x":"Selon l'Office for National Statistics, environ 4,9 millions, soit près de 10 % de la population.","qv":["Quel nombre de fumeurs adultes (en millions) l'ONS citait-il pour 2025 ?","Combien de millions de fumeurs britanniques en 2025, selon l'ONS ?"],"hint":"Un nombre avec une virgule"},
+        {"t":"qcm","q":"Combien de morts, dont deux enfants, ont été annoncées à Gaza vendredi 1er janvier dans les frappes et tirs israéliens ?","c":["Quinze","Deux","Cent"],"a":0,"x":"Les secours ont annoncé quinze morts, dont deux enfants de 4 et 15 ans (un premier bilan faisait état de treize).","qv":["Quel bilan les secours de Gaza ont-ils donné ce vendredi ?","Combien de personnes ont été tuées le 1er janvier à Gaza selon les secours ?"]},
+        {"t":"qcm","q":"Que dit l'armée israélienne de ces frappes à Gaza ?","c":["Qu'elle a mené « deux frappes contre des terroristes », sans plus de détails","Qu'elle n'a mené aucune opération","Qu'elle a arrêté les frappes depuis un mois"],"a":0,"x":"Selon Le Monde, l'armée dit avoir mené « deux frappes contre des terroristes », sans donner plus de détails.","qv":["Quelle explication l'armée israélienne donne-t-elle ?","Quels détails l'armée donne-t-elle sur ces frappes ?"]},
+        {"t":"write","q":"🏷️ Titre","src":"Dépêche :\n\nLe Monde : « Même après avoir fêté leurs 18 ans, ces jeunes adultes n’auront jamais le droit de s’en procurer légalement. Les autorités souhaitent en faire la première génération sans tabac. »\n\nEuronews : « Le Royaume-Uni interdit la vente de cigarettes aux personnes nées après le 1er janvier 2009. »\n\nÉcris un **titre** de 70 signes maximum à partir de ces citations uniquement.","model":"Royaume-Uni : le tabac interdit à vie aux nés après 2009","crit":["Il résume le fait principal","Moins de 70 signes","Il est neutre","Il ne recopie pas une citation"]}
+      ]
     }
   ],
   "memo": [
@@ -875,6 +924,6 @@ window.SCOOP_DAYS['2027-01-01'] = {
     "L'UE n'importe plus de **GNL russe** par bateau ; le gaz par gazoduc s'arrêtera à l'**automne**.",
     "Droits de douane américains sur les voitures canadiennes : de **25 % à 35 %**."
   ],
-  "updates": [{ "at": "11:00", "stories": [10, 11, 12] }],
+  "updates": [{ "at": "11:00", "stories": [10, 11, 12] }, { "at": "14:00", "stories": [13, 14] }],
   "shorts": []
 };
