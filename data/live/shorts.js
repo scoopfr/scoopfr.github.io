@@ -1,5 +1,5 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2026-12-31T20:24:29.702Z' }, /*DATA*/{
+window.SCOOP_LIVE = Object.assign({ updated: '2027-01-01T01:47:52.726Z' }, /*DATA*/{
  "date": "2026-12-31",
  "videos": [
   {
@@ -11,10 +11,10 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-31T20:24:29.702Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "Uqx2PdNvaCk",
-   "source": "HugoDécrypte",
-   "title": "Emmanuel Macron revient sur les 10 dernières années pour ses vœux 2027",
-   "published": "2026-12-31T19:49:19+00:00",
+   "id": "WLBq7_aUuVI",
+   "source": "Le Monde",
+   "title": "Vœux d’Emmanuel Macron : les principaux extraits de son allocution",
+   "published": "2026-12-31T20:52:24+00:00",
    "story": 2,
    "curated": false
   },
@@ -35,10 +35,10 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-31T20:24:29.702Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "mjGaWAzFZ9g",
+   "id": "mWdn-5P_H-E",
    "source": "TF1 INFO",
-   "title": "Tempête Eric : un réveillon en alerte",
-   "published": "2026-12-31T19:08:51+00:00",
+   "title": "Tempête Eric : de nombreux dégâts causés par le vent dans un village",
+   "published": "2026-12-31T21:20:38+00:00",
    "story": 6,
    "curated": false
   },
@@ -88,6 +88,46 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-31T20:24:29.702Z' }, /*DAT
    "title": "Cachemire indien : au moins 65 morts dans une avalanche, selon les autorités",
    "published": "2026-12-31T16:52:23+00:00",
    "story": 18,
+   "curated": false
+  },
+  {
+   "id": "Qx7OR7Hz2Ps",
+   "source": "Le Parisien",
+   "title": "Nouvel An : le décompte sur les Champs-Elysées",
+   "published": "2026-12-31T23:50:56+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "SEEE7fujToc",
+   "source": "franceinfo",
+   "title": "Le feu d'artifice du Nouvel An à Paris rend hommage à DJ Mehdi",
+   "published": "2026-12-31T23:23:37+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "S_Trp-21NKQ",
+   "source": "TF1 INFO",
+   "title": "Trains supprimés : à quoi s'attendre ce 1er janvier",
+   "published": "2026-12-31T22:00:23+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "iTPxHHbNqhA",
+   "source": "franceinfo",
+   "title": "Russie : boire un café, un geste politique ?",
+   "published": "2026-12-31T21:00:58+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "cWOkx3u9eLQ",
+   "source": "euronews",
+   "title": "Hong Kong célèbre 2027 avec le plus grand feu d'artifice de son histoire",
+   "published": "2026-12-31T20:38:29+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -275,50 +315,10 @@ window.SCOOP_LIVE = Object.assign({ updated: '2026-12-31T20:24:29.702Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "CzB_Ehvl-78",
-   "source": "Brut",
-   "title": "Est-ce qu’on a le droit de tirer des feux d’artifice le soir du Nouvel An ?",
-   "published": "2026-12-31T14:11:49+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
    "id": "0a-4MKbLJLc",
    "source": "TV5MONDE Info",
    "title": "Soudan : risque d'extension du conflit ?",
    "published": "2026-12-31T14:11:21+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "LPdcCtIdPbw",
-   "source": "AFP",
-   "title": "Punch, Merlin, \"Trump\" : ces animaux ont fait l'actualité en 2026",
-   "published": "2026-12-31T14:00:52+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "QEoDnqIINdk",
-   "source": "RFI",
-   "title": "Haïti : pourquoi la Côte d’Ivoire envoie-t-elle ses militaires contre les gangs ? #cotedivoire",
-   "published": "2026-12-31T14:00:24+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "LHIPGedZUQY",
-   "source": "franceinfo",
-   "title": "Crans-Montana : l'émotion un après",
-   "published": "2026-12-31T13:37:56+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "RSQaztPM5Ws",
-   "source": "Libération",
-   "title": "Fast fashion : les influenceurs bientôt sanctionnés",
-   "published": "2026-12-31T13:33:05+00:00",
    "story": null,
    "curated": false
   }
