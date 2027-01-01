@@ -529,7 +529,17 @@ window.SCOOP_DAYS['2027-01-01'] = {
         },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-plusieurs-milliers-de-foyers-prives-delectricite-des-chutes-darbres-et-une-vigilance-orange-prolongee-le-point-en-sarthe-4f6a4c46-05ec-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Tempête Éric. 26 000 foyers privés d’électricité, des chutes d’arbres et une vigilance orange prolongée : le point en Sarthe', extrait: 'La tempête Éric et ses vents violents ont provoqué des chutes d’arbres, en Sarthe, ce vendredi 1er janvier 2027 depuis la mi-journée. La vigilance orange a d’ailleurs été prolongée de quelques heures par Météo France.' }
+          "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-plusieurs-milliers-de-foyers-prives-delectricite-des-chutes-darbres-et-une-vigilance-orange-prolongee-le-point-en-sarthe-4f6a4c46-05ec-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Tempête Éric. 26 000 foyers privés d’électricité, des chutes d’arbres et une vigilance orange prolongée : le point en Sarthe', extrait: 'La tempête Éric et ses vents violents ont provoqué des chutes d’arbres, en Sarthe, ce vendredi 1er janvier 2027 depuis la mi-journée. La vigilance orange a d’ailleurs été prolongée de quelques heures par Météo France.' },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-gironde-et-les-landes-sont-passes-en-vigilance-rouge-pluie-inondation-des-craintes-autour-des-deplacements-des-vacanciers-en-montagne_6827295_3244.html",
+          "ajout": "21:00"
+        },
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/france/20270101-routes-coup%C3%A9es-trains-annul%C3%A9s-pannes-de-courant-la-temp%C3%AAte-%C3%A9ric-perturbe-le-d%C3%A9but-d-ann%C3%A9e-en-france",
+          "ajout": "21:00"
+        }
       ]
     },
     {
@@ -591,6 +601,16 @@ window.SCOOP_DAYS['2027-01-01'] = {
           "url": "https://www.lefigaro.fr/international/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-sites-bombardes-par-les-etats-unis-20270101",
           "titre": "Cuba reconnaît la fabrication de drones «défensifs» sur les sites bombardés par les États-Unis",
           "extrait": "Le directeur du complexe militaro-industriel Granma a confirmé l’authenticité des photos de drones diffusées par le gouvernement américain, tout en affirmant qu’ils étaient purement défensifs."
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/amerique/bombardements-des-etats-unis-sur-la-havane-cuba-reconnait-la-fabrication-de-drones-defensifs-dans-les-installations-touchees-20270101_5VHIQOAAFBCSHKIAYV2MO5LO3U/",
+          "ajout": "21:00"
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/monde/4273025-20270101-attaque-contre-cuba-ile-reconnait-fabrication-drones-defensifs-installations-bombardees?at_medium=display&at_campaign=149",
+          "ajout": "21:00"
         }
       ]
     },
