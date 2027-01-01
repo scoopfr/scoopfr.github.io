@@ -1,69 +1,13 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2027-01-01T01:47:52.726Z' }, /*DATA*/{
- "date": "2026-12-31",
+window.SCOOP_LIVE = Object.assign({ updated: '2027-01-01T13:24:45.398Z' }, /*DATA*/{
+ "date": "2027-01-01",
  "videos": [
   {
-   "id": "zj9BxCKiRWs",
-   "source": "France 24",
-   "title": "La trêve de Nouvel An en vigueur entre l'Ukraine et la Russie",
-   "published": "2026-12-31T13:32:27+00:00",
+   "id": "bSMVuIg3JyM",
+   "source": "TF1 INFO",
+   "title": "Les derniers vœux du Nouvel An d'Emmanuel Macron",
+   "published": "2027-01-01T06:58:58+00:00",
    "story": 0,
-   "curated": false
-  },
-  {
-   "id": "WLBq7_aUuVI",
-   "source": "Le Monde",
-   "title": "Vœux d’Emmanuel Macron : les principaux extraits de son allocution",
-   "published": "2026-12-31T20:52:24+00:00",
-   "story": 2,
-   "curated": false
-  },
-  {
-   "id": "0M07BGME5KY",
-   "source": "TF1 INFO",
-   "title": "48 heures après les frappes à Cuba, notre équipe sur place",
-   "published": "2026-12-30T19:14:26+00:00",
-   "story": 3,
-   "curated": false
-  },
-  {
-   "id": "SWApW9pyEpw",
-   "source": "France 24",
-   "title": "Donald Trump veut interdire les transferts d’argent vers la Somalie",
-   "published": "2026-12-30T17:01:18+00:00",
-   "story": 4,
-   "curated": false
-  },
-  {
-   "id": "mWdn-5P_H-E",
-   "source": "TF1 INFO",
-   "title": "Tempête Eric : de nombreux dégâts causés par le vent dans un village",
-   "published": "2026-12-31T21:20:38+00:00",
-   "story": 6,
-   "curated": false
-  },
-  {
-   "id": "r1JoeK9ih5Q",
-   "source": "euronews",
-   "title": "Incendie de Crans-Montana : survivants et proches des victimes se recueillent un an après le drame",
-   "published": "2026-12-31T13:21:58+00:00",
-   "story": 7,
-   "curated": false
-  },
-  {
-   "id": "FbtDLVKP-r4",
-   "source": "Le Monde",
-   "title": "Polémique chez Kering après une vidéo où Luca de Meo traite ses clients de « vaches » à lait",
-   "published": "2026-12-31T16:42:29+00:00",
-   "story": 9,
-   "curated": false
-  },
-  {
-   "id": "O93Bj7cR2fc",
-   "source": "TF1 INFO",
-   "title": "Turquie : au moins 23 morts et 25 blessés dans un accident d'autocar de tourisme",
-   "published": "2026-12-31T15:06:51+00:00",
-   "story": 14,
    "curated": false
   },
   {
@@ -71,15 +15,39 @@ window.SCOOP_LIVE = Object.assign({ updated: '2027-01-01T01:47:52.726Z' }, /*DAT
    "source": "Le Monde",
    "title": "En Ukraine, un drone russe tue un adolescent durant la trêve",
    "published": "2026-12-31T18:26:42+00:00",
-   "story": 16,
+   "story": 1,
    "curated": false
   },
   {
-   "id": "i27KHMUAPVA",
-   "source": "Le Parisien",
-   "title": "Panique à Strasbourg après un cri « Allah akbar » dans la cathédrale",
-   "published": "2026-12-31T17:47:07+00:00",
-   "story": 17,
+   "id": "K65NFBi8p8A",
+   "source": "euronews",
+   "title": "Tempête Éric : 52 000 foyers privés d'électricité, une soixantaine de départements en vigilance...",
+   "published": "2027-01-01T12:45:50+00:00",
+   "story": 3,
+   "curated": false
+  },
+  {
+   "id": "dxYHAHjKTfo",
+   "source": "euronews",
+   "title": "Donald Trump salue des pourparlers \"extrêmement positifs\" avec Cuba",
+   "published": "2026-12-30T13:25:50+00:00",
+   "story": 4,
+   "curated": false
+  },
+  {
+   "id": "UCWMI9wo5wk",
+   "source": "TF1 INFO",
+   "title": "Un an après la tragédie, Crans-Montana se recueille",
+   "published": "2026-12-31T15:08:11+00:00",
+   "story": 7,
+   "curated": false
+  },
+  {
+   "id": "XhCqptnm2AU",
+   "source": "RFI",
+   "title": "Cuba : d’où vient l’hostilité des États-Unis ?",
+   "published": "2026-12-30T17:00:04+00:00",
+   "story": 10,
    "curated": false
   },
   {
@@ -87,7 +55,151 @@ window.SCOOP_LIVE = Object.assign({ updated: '2027-01-01T01:47:52.726Z' }, /*DAT
    "source": "euronews",
    "title": "Cachemire indien : au moins 65 morts dans une avalanche, selon les autorités",
    "published": "2026-12-31T16:52:23+00:00",
-   "story": 18,
+   "story": 12,
+   "curated": false
+  },
+  {
+   "id": "a-DSo9LvQCo",
+   "source": "franceinfo",
+   "title": "Crans-Montana : le témoignage poignant de Charlotte, 17 ans",
+   "published": "2027-01-01T13:01:07+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "casgDFicxf4",
+   "source": "TV5MONDE Info",
+   "title": "Paraguay : des milliers de personnes évacuées à cause d'El Niño",
+   "published": "2027-01-01T12:28:39+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "xH1-1uhet_w",
+   "source": "Libération",
+   "title": "Libé des solutions : les inventeurs du stérilet masculin",
+   "published": "2027-01-01T12:00:29+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "rO9NohHzJ6o",
+   "source": "franceinfo",
+   "title": "Dubaï, Rio, Londres : les images des célébrations du Nouvel-An",
+   "published": "2027-01-01T11:00:59+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "FApWPRbzExY",
+   "source": "TF1 INFO",
+   "title": "À Montataire, dans l'Oise, plusieurs blessés après l'explosion d'un feu de joie",
+   "published": "2027-01-01T10:50:35+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "tmbIV3N9_Ns",
+   "source": "euronews",
+   "title": "L'Europe accueille 2027 et forme l'espoir de paix sur le continent",
+   "published": "2027-01-01T10:40:21+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "1yIr0z-v_G0",
+   "source": "franceinfo",
+   "title": "Une nuit chargée d’émotion à Crans-Montana",
+   "published": "2027-01-01T10:23:29+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "V9-He2lPrsw",
+   "source": "TV5MONDE Info",
+   "title": "Liban : la fin de la mission de la FINUL",
+   "published": "2027-01-01T10:11:58+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "fOj8FwlYgP0",
+   "source": "France 24",
+   "title": "Congo Brazza : vers un apaisement du climat politique ?",
+   "published": "2027-01-01T10:06:17+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "w7Pf5szmddo",
+   "source": "RFI",
+   "title": "Les grands événements sportifs de 2027",
+   "published": "2027-01-01T09:30:27+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "lH4JTHxMrl4",
+   "source": "Brut",
+   "title": "Comment David Fincher perçoit l'IA",
+   "published": "2027-01-01T09:00:59+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "iR5Zx48vnrw",
+   "source": "France Inter",
+   "title": "[Rediffusion] Bonne année 2027... dans la bienveillance !",
+   "published": "2027-01-01T09:00:12+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "AktFz_V8uEA",
+   "source": "France Inter",
+   "title": "François-Régis Gaudry prépare les lemon crinkles #cooking #newyear",
+   "published": "2027-01-01T06:00:30+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "rX4NHY4gLmk",
+   "source": "TV5MONDE Info",
+   "title": "RD Congo : le retour de \"Kin la belle ?\"",
+   "published": "2027-01-01T06:00:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "6qeBEgG7hzE",
+   "source": "France Culture",
+   "title": "D'ici 2050, où fera-t-il bon vivre en France ?",
+   "published": "2027-01-01T06:00:07+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "TSqhqycGvtQ",
+   "source": "franceinfo",
+   "title": "Chez Airbus, il ne fait pas bon parler de climat",
+   "published": "2027-01-01T05:01:22+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "dkZS2PpS9xg",
+   "source": "Brut",
+   "title": "En 1985, voici comment on se remettait d’une gueule de bois",
+   "published": "2027-01-01T05:00:38+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "3uUucmcb7Nw",
+   "source": "TF1 INFO",
+   "title": "1ᵉʳ janvier 2002 : le jour où les Français ont découvert l'euro !",
+   "published": "2027-01-01T05:00:15+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -207,118 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2027-01-01T01:47:52.726Z' }, /*DAT
    "source": "franceinfo",
    "title": "La photo étonnante de Kim Jong-un",
    "published": "2026-12-31T18:01:03+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "2jigaNC9Xpg",
-   "source": "France Inter",
-   "title": "[Rediffusion] \"Achetez du dissolvant et respectez les femmes !\" #nails #humor",
-   "published": "2026-12-31T17:30:29+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "GU7UVLgnFLY",
-   "source": "TF1 INFO",
-   "title": "Des nuages multicolores dans le ciel de Scandinavie",
-   "published": "2026-12-31T17:30:11+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "D4Y2vdAgfQM",
-   "source": "franceinfo",
-   "title": "Un \"Dry Festival\" pour les boissons sans alcool",
-   "published": "2026-12-31T17:01:15+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "DK1GO7ENg34",
-   "source": "France Inter",
-   "title": "Marie-Pierre Planchon : les images générées par IA \"abîment l'imagination\"",
-   "published": "2026-12-31T17:00:37+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "yeBAzmIT_Is",
-   "source": "TF1 INFO",
-   "title": "Amis depuis 40 ans, ils se rencontrent pour la première fois !",
-   "published": "2026-12-31T16:45:40+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "ObUGKxDUDhc",
-   "source": "France Inter",
-   "title": "[Édito] Que peut-il encore se passer à 101 jours de l'élection présidentielle ?",
-   "published": "2026-12-31T16:45:10+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "SIqtRTUk1lY",
-   "source": "France 24",
-   "title": "2027 ! Les premières festivités en Australie et Nouvelle-Zélande",
-   "published": "2026-12-31T16:39:04+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "mhax4mO6qHo",
-   "source": "France 24",
-   "title": "Sénégal : une jeune pâtissière met en valeur les produits locaux",
-   "published": "2026-12-31T16:20:48+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "L5YRDZZYAOo",
-   "source": "TF1 INFO",
-   "title": "Faut-il interdire les courses de lévriers ?",
-   "published": "2026-12-31T16:00:47+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "Q2FDHUUDdo8",
-   "source": "Le Parisien",
-   "title": "Gaz, santé, transports : ce qui change au 1er janvier 2027",
-   "published": "2026-12-31T15:34:12+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "gWnp_lcgpaw",
-   "source": "franceinfo",
-   "title": "Nadir Hifi, l'autre star du basket français",
-   "published": "2026-12-31T15:30:12+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "UCWMI9wo5wk",
-   "source": "TF1 INFO",
-   "title": "Un an après la tragédie, Crans-Montana se recueille",
-   "published": "2026-12-31T15:08:11+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "PFT9Zh0M-KY",
-   "source": "franceinfo",
-   "title": "Derniers vœux d'E. Macron : déjà des départs",
-   "published": "2026-12-31T14:30:56+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "0a-4MKbLJLc",
-   "source": "TV5MONDE Info",
-   "title": "Soudan : risque d'extension du conflit ?",
-   "published": "2026-12-31T14:11:21+00:00",
    "story": null,
    "curated": false
   }
