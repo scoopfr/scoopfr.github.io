@@ -255,6 +255,66 @@ window.SCOOP_DAYS['2027-01-01'] = {
           "name": "Radio-Canada",
           "url": "https://ici.radio-canada.ca/article/info/2307462/portefeuille-changements-2027-finances-personnelles", titre: 'Les bonnes et moins bonnes nouvelles pour votre portefeuille en 2027', extrait: 'Impôts, retraite, coût de l’épicerie et frais de garde : découvrez comment 2027 influera sur vos finances.' }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Cuba : Raúl Castro affirme que l'île peut « surmonter tous les obstacles »",
+      "sujet": "Première déclaration de l'ancien dirigeant depuis l'attaque américaine",
+      "text": "**Raúl Castro**, 95 ans, ancien président cubain, a publié un message de Nouvel An, relayé par les médias d'État, dans lequel il affirme que l'île peut « **surmonter tous les obstacles** ». C'est sa **première déclaration** depuis l'attaque américaine menée lundi 28 décembre sur le port de La Havane. Il a quitté la présidence en 2018 mais reste **influent** sur une île que sa famille a dirigée pendant près de six décennies. Donald Trump a dit s'attendre à ce que la famille Castro soit obligée de partir.",
+      "why": "Raúl Castro a succédé à son frère Fidel à la tête de Cuba ; le 1er janvier est aussi l'anniversaire de la révolution de 1959, célébré chaque année sur l'île. Son message arrive dans un contexte de pression américaine accrue.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_6827288_3210.html", titre: 'Cuba peut « surmonter tous les obstacles », affirme Raul Castro dans sa première déclaration depuis l’attaque américaine', extrait: 'Raul Castro, qui a quitté la présidence en 2018, reste influent dans une île que sa famille a dirigée pendant près de six décennies.' },
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/cuba-peut-surmonter-tous-les-obstacles-affirme-raul-castro-dans-sa-premiere-declaration-depuis-l-attaque-americaine_8352269.html#xtor=RSS-3-[lestitres]", titre: 'Cuba peut "surmonter tous les obstacles", affirme Raúl Castro dans sa première déclaration depuis l\'attaque américaine', extrait: 'Dans un message publié par les médias d\'Etat jeudi, l\'homme de 95 ans s\'est dit "convaincu que, unis par le devoir et les principes, nous avancerons et surmonterons tous les obstacles".' },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/am%C3%A9riques/20270101-cuba-surmontera-tous-les-obstacles-raul-castro-sort-de-son-silence-apr%C3%A8s-l-attaque-am%C3%A9ricaine", titre: 'Cuba "surmontera tous les obstacles" : Raul Castro sort de son silence après l\'attaque américaine', extrait: 'Dans un message de Nouvel An, l\'ex-dirigeant cubain Raul Castro a affirmé que l\'île communiste pouvait "surmonter tous les obstacles" alors que la pression américaine s\'est accentuée après une attaque menée lundi sur le port de La Havane.' },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2027/01/01/raul-castro-assure-que-cuba-vaincra-tous-les-obstacles", titre: 'Raúl Castro assure que Cuba vaincra « tous les obstacles »', extrait: 'Castro, qui a quitté la présidence en 2018, reste influent sur l\'île que sa famille a dirigée pendant près de six décennies après la révolution de 1959, dont l\'anniversaire est célébré chaque jour de l\'An.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Iran : Téhéran se dit « prêt » à la guerre, Trump dit qu'il n'y a « rien d'imminent »",
+      "sujet": "Des rumeurs de nouvelles frappes américaines font grimper le pétrole",
+      "text": "Des médias américains ont rapporté qu'une réunion sur de **nouvelles frappes** contre l'Iran s'était tenue mercredi à Mar-a-Lago entre **Donald Trump** et ses plus proches conseillers, **sans décision** prise. Le ministre iranien des Affaires étrangères, **Abbas Araghchi**, a répondu que l'Iran était « prêt pour la guerre » (« *locked and loaded* »). Le **prix du pétrole** a bondi de plus de 6 % sur ces informations. Donald Trump a ensuite affirmé qu'il n'y avait « **rien d'imminent** », et les rumeurs de frappes ont été démenties dans la soirée.",
+      "why": "Un démenti (« rien d'imminent ») n'exclut pas une action future : il faut distinguer ce qui est décidé, ce qui est discuté et ce qui relève de la rumeur. Le pétrole réagit vite aux tensions au Moyen-Orient, région clé pour son approvisionnement.",
+      "sources": [
+        {
+          "name": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/geopolitique-l-iran-se-dit-pret-a-une-reprise-de-la-guerre-alors-que-trump-envisagerait-de-nouvelles-frappes_299148", titre: 'L’Iran se dit “prêt” à une reprise de la guerre, alors que Trump envisagerait de nouvelles frappes', extrait: 'Des médias américains ont fait état d’une réunion sur le sujet, mercredi, entre le président des États-Unis et ses plus proches conseillers dans sa résidence de Mar-a-Lago, sans toutefois prendre de décision. Jeudi, Donald Trump a affirmé q...' },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2310744/attaque-contre-iran-trump-dit-rien-imminent", titre: 'Attaque contre l’Iran : Trump dit qu’il n’y a « rien d’imminent »', extrait: 'Des rumeurs de frappes contre l’Iran ont été démenties dans la soirée.' },
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss", titre: 'Iran warns it is \'locked and loaded\', as Trump reportedly weighs major US strikes', extrait: 'Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.' },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html", titre: 'Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes', extrait: 'The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Cachemire indien : une avalanche ensevelit un village de la vallée de Gurez",
+      "sujet": "Un bilan humain très lourd qui s'aggrave, des habitants dénoncent une réaction tardive",
+      "text": "Une **avalanche** a enseveli un village isolé de la **vallée de Gurez**, dans la partie du Cachemire administrée par l'Inde. Les secours, entrés dans leur deuxième jour, cherchent des survivants et retirent des corps. Le bilan est en hausse : la BBC faisait état de **plus de 40 morts** et de dizaines de disparus, tandis que France 24 cite, selon les autorités, **au moins 65 morts**. Selon Al Jazeera, des habitants accusent le gouvernement d'avoir tardé à réagir et d'abandonner les zones reculées.",
+      "why": "Les bilans diffèrent d'une rédaction à l'autre parce qu'ils sont mis à jour au fil des opérations de secours : on cite la source et l'heure, et on parle de « bilan provisoire ». Le Cachemire est une région himalayenne disputée entre l'Inde et le Pakistan.",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss", titre: 'More than 40 dead and dozens missing in Kashmir avalanche that buried village', extrait: 'The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.' },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss", titre: '‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche', extrait: 'As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas.' },
+        {
+          "name": "France 24 English",
+          "url": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village", titre: 'Avalache in Indian Kashmir buries Himalaya village', extrait: 'Rescue teams in the Himalayas are searching for survivors and recovering bodies after an avalanche buried a remote village in Indian-administered Kashmir. Officials say at least 65 people have died, with dozens more still missing. The avala...' }
+      ]
     }
   ],
   "lessons": [
@@ -712,6 +772,100 @@ window.SCOOP_DAYS['2027-01-01'] = {
           ]
         }
       ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Qu'a affirmé Raúl Castro dans sa première déclaration depuis l'attaque américaine ?",
+          "c": [
+            "Que Cuba peut « surmonter tous les obstacles »",
+            "Que Cuba va négocier avec Washington",
+            "Qu'il reprend la présidence"
+          ],
+          "a": 0,
+          "x": "Dans son message de Nouvel An, il a dit que l'île pouvait « surmonter tous les obstacles ».",
+          "qv": [
+            "Quelle phrase de Raúl Castro a été rapportée par les médias ?",
+            "Que dit l'ancien dirigeant cubain après l'attaque de La Havane ?",
+            "Quel message Raúl Castro adresse-t-il aux Cubains pour le Nouvel An ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Raúl Castro est toujours président de Cuba.",
+          "a": false,
+          "x": "Il a quitté la présidence en 2018, mais reste influent.",
+          "vv": [
+            {
+              "q": "Raúl Castro a quitté la présidence cubaine en 2018.",
+              "a": true,
+              "x": "Il reste cependant influent sur l'île."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Que répond Donald Trump aux informations sur de nouvelles frappes contre l'Iran ?",
+          "c": [
+            "Qu'il n'y a « rien d'imminent »",
+            "Que les frappes commencent vendredi",
+            "Qu'il renonce définitivement à toute action"
+          ],
+          "a": 0,
+          "x": "Trump a affirmé qu'il n'y avait « rien d'imminent » ; les rumeurs de frappes ont été démenties dans la soirée.",
+          "qv": [
+            "Quel démenti Trump a-t-il apporté sur l'Iran ?",
+            "Que dit le président américain des frappes évoquées par les médias ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "De combien de pour cent le prix du pétrole a-t-il bondi après les informations sur d'éventuelles frappes contre l'Iran (plus de…) ?",
+          "a": [
+            "6",
+            "6 %",
+            "6%"
+          ],
+          "x": "Selon la BBC, le pétrole a bondi de plus de 6 %.",
+          "qv": [
+            "Quel saut (plus de ...%) du pétrole la BBC a-t-elle relevé ?",
+            "Le pétrole a grimpé de plus de combien de pour cent ?"
+          ],
+          "hint": "Un nombre"
+        },
+        {
+          "t": "qcm",
+          "q": "Pourquoi les bilans de l'avalanche au Cachemire diffèrent-ils d'une rédaction à l'autre ?",
+          "c": [
+            "Ils sont mis à jour au fil des opérations de secours",
+            "Les rédactions inventent leurs chiffres",
+            "L'avalanche a eu lieu deux fois"
+          ],
+          "a": 0,
+          "x": "La BBC parlait de plus de 40 morts, France 24 d'au moins 65 : le bilan s'alourdit avec les recherches.",
+          "qv": [
+            "Pourquoi faut-il citer la source et l'heure d'un bilan provisoire ?",
+            "Comment expliquer 40 morts chez l'un et 65 chez l'autre ?"
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nCourrier international : « Des médias américains ont fait état d’une réunion sur le sujet, mercredi, entre le président des États-Unis et ses plus proches conseillers dans sa résidence de Mar-a-Lago, sans toutefois prendre de décision. »\n\nRadio-Canada : « Des rumeurs de frappes contre l’Iran ont été démenties dans la soirée. »\n\nÉcris un **titre** de 70 signes maximum à partir de ces citations uniquement.",
+          "max": 70,
+          "model": "Iran : des frappes évoquées, Trump dément tout projet imminent",
+          "crit": [
+            "Il résume le fait principal",
+            "Moins de 70 signes",
+            "Il est neutre et ne présente pas la rumeur comme un fait",
+            "Il ne recopie pas une citation"
+          ]
+        }
+      ]
     }
   ],
   "memo": [
@@ -721,5 +875,6 @@ window.SCOOP_DAYS['2027-01-01'] = {
     "L'UE n'importe plus de **GNL russe** par bateau ; le gaz par gazoduc s'arrêtera à l'**automne**.",
     "Droits de douane américains sur les voitures canadiennes : de **25 % à 35 %**."
   ],
+  "updates": [{ "at": "11:00", "stories": [10, 11, 12] }],
   "shorts": []
 };
