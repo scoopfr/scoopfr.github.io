@@ -9,9 +9,9 @@
    type : manifestation | greve | institution | conference | culture | sport | solidarite | autre
    ========================================================= */
 window.SCOOP_AGENDA = {
-  "updated": "2027-01-01T09:05:00+01:00",
-  "from": "2027-01-01",
-  "to": "2027-01-08",
+  "updated": "2027-01-02T09:05:00+01:00",
+  "from": "2027-01-02",
+  "to": "2027-01-09",
   "villes": [
     "Paris",
     "Bordeaux",
@@ -96,32 +96,21 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
-        "id": "bdx-2026-12-31-improvidence",
-        "date": "2026-12-31",
-        "fin": "2027-01-01",
-        "titre": "« Le Réveillon de l'Improvidence », spectacle d'improvisation",
-        "lieu": "Théâtre Improvidence, Bordeaux",
-        "type": "culture",
-        "note": "Heure et prix non indiqués dans la source.",
-        "sources": [
-          {
-            "name": "Ville de Bordeaux (programme de Noël)",
-            "url": "https://www.bordeaux.fr/agenda/bordeaux-fete-noel-cest-tout-un-programme"
-          }
-        ]
-      },
-      {
         "id": "bdx-2027-01-01-shen-yun",
         "date": "2027-01-01",
         "fin": "2027-01-06",
         "titre": "Spectacle Shen Yun",
         "lieu": "Arkéa Arena, Floirac",
         "type": "culture",
-        "note": "Sept séances selon JDS : 1er janvier à 17 h, 2 janvier à 14 h et 19 h, puis 14 h du 3 au 6 janvier. De 69 à 165 € selon les catégories.",
+        "note": "Séances restantes à 14 h les 2, 3, 4, 5 et 6 janvier, plus 19 h le 2 janvier (Infoconcert et JDS). À partir de 69 € (Infoconcert), jusqu'à 165 € selon JDS.",
         "sources": [
           {
             "name": "JDS Bordeaux (24 décembre)",
             "url": "https://www.jds.fr/bordeaux/agenda/10-idees-sympa-pour-ce-week-end-de-noel-a-bordeaux-du-25-au-27-decembre-2026-1908258_A"
+          },
+          {
+            "name": "Infoconcert (Arkéa Arena)",
+            "url": "https://www.infoconcert.com/salle/arkea-arena-bordeaux-53144/concerts"
           }
         ],
         "heure": "17:00"
@@ -142,6 +131,21 @@ window.SCOOP_AGENDA = {
           {
             "name": "JDS Bordeaux",
             "url": "https://www.jds.fr/bordeaux/concerts/musique-classique/edgar-moreau-en-concert-avec-l-orchestre-national-bordeaux-aquitaine-a-l-auditorium-de-bordeaux-1672113_A"
+          }
+        ]
+      },
+      {
+        "id": "bdx-2027-01-09-voix-nouvelles",
+        "date": "2027-01-09",
+        "heure": "20:00",
+        "titre": "Finale régionale du concours Voix Nouvelles (jeunes chanteurs lyriques, organisé par Génération Opéra)",
+        "lieu": "Grand-Théâtre, place de la Comédie",
+        "type": "culture",
+        "note": "20 h - 21 h 30 ; prix non indiqué dans la source.",
+        "sources": [
+          {
+            "name": "Unidivers",
+            "url": "https://unidivers.fr/event/concours-voix-nouvelles-grand-theatre-bordeaux-2027-01-09t2000000100/"
           }
         ]
       }
@@ -165,12 +169,16 @@ window.SCOOP_AGENDA = {
       {
         "id": "par-2026-12-19-rer-b-antony-orsay",
         "date": "2026-12-19",
-        "fin": "2027-01-04",
+        "fin": "2027-01-09",
         "titre": "RER B interrompu entre Antony et Le Guichet (Orsay) après un incendie à Massy-Palaiseau",
         "lieu": "RER B, entre Antony et Le Guichet (bus de remplacement avec changement à Massy-Palaiseau)",
         "type": "autre",
-        "note": "Incendie le 19 décembre dans un local technique de la gare de Massy-Palaiseau. Selon la RATP (mise à jour du 26 décembre, 20 h), la circulation « ne pourra pas reprendre en début de semaine prochaine », aucune date de reprise n'est annoncée et un nouveau point sera fait en début de semaine ; la reprise se fera d'abord avec une offre réduite, la remise en état complète prendra « plusieurs semaines ». Stéphane Larue (mise à jour du 25 décembre) évoquait une reprise « au plus tôt » le lundi 28 décembre, d'après France 3 : information dépassée par l'annonce de la RATP. Bus de remplacement entre La Croix-de-Berny et Le Guichet avec changement à Massy-Palaiseau (toutes les 5 à 6 minutes en heure de pointe, 10 à 15 minutes en heure creuse) ; Orlyval sans surcoût depuis Antony pour les passes Navigo. La date de fin indiquée ici n'est que celle de la fenêtre de l'agenda.",
+        "note": "Incendie le 19 décembre dans un local technique de la gare de Massy-Palaiseau. Selon Sortir à Paris (mise à jour du 31 décembre), la RATP ne peut pas s'engager sur une date de réouverture : reprise par étapes, retour à la normale « sur plusieurs semaines ». Bus de remplacement La Croix-de-Berny - Le Guichet avec changement à Massy-Palaiseau. Date de fin ici = fin de la fenêtre, pas une date de reprise annoncée.",
         "sources": [
+          {
+            "name": "Sortir à Paris (31 décembre)",
+            "url": "https://www.sortiraparis.com/en/news/in-paris/articles/361976-rer-b-cut-south-of-paris-what-ratp-says-about-reopening"
+          },
           {
             "name": "Bonjour RATP",
             "url": "https://www.bonjour-ratp.fr/actualites/articles/incident-rerb-dec2026/"
@@ -310,16 +318,36 @@ window.SCOOP_AGENDA = {
         ]
       },
       {
+        "id": "par-2027-01-04-rer-b-travaux-nord",
+        "date": "2027-01-04",
+        "fin": "2027-03-12",
+        "heure": "22:45",
+        "titre": "RER B : travaux de soirée au nord (Châtelet - Mitry-Claye - Aéroport CDG)",
+        "lieu": "RER B nord, du lundi au vendredi à partir de 22 h 45",
+        "type": "autre",
+        "note": "Du 4 janvier au 12 mars selon Sortir à Paris ; détail des substitutions non repris ici.",
+        "sources": [
+          {
+            "name": "Sortir à Paris (31 décembre)",
+            "url": "https://www.sortiraparis.com/en/news/in-paris/articles/361976-rer-b-cut-south-of-paris-what-ratp-says-about-reopening"
+          }
+        ]
+      },
+      {
         "id": "par-2027-01-06-soldes",
         "date": "2027-01-06",
         "titre": "Début des soldes d'hiver (jusqu'au 2 février)",
         "lieu": "Commerces de Paris et de presque toute la France",
         "type": "autre",
-        "note": "Du mercredi 6 janvier au mardi 2 février selon The Local ; dès le 4 janvier dans quatre départements frontaliers de l'Est.",
+        "note": "Du mercredi 6 janvier au mardi 2 février selon The Local ; dès le 4 janvier dans quatre départements frontaliers de l'Est. Sortir à Paris indique une fin le 9 février : écart à vérifier.",
         "sources": [
           {
             "name": "The Local",
             "url": "https://www.thelocal.fr/20261222/what-changes-in-france-in-2027"
+          },
+          {
+            "name": "Sortir à Paris (soldes d'hiver 2027)",
+            "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/shopping-fashion/articles/47582-winter-sales-2027-when-do-the-sales-start-in-paris-and-the-ile-de-france-region"
           }
         ]
       },
@@ -339,6 +367,35 @@ window.SCOOP_AGENDA = {
           {
             "name": "Sortir à Paris (expositions de janvier 2027)",
             "url": "https://www.sortiraparis.com/arts-culture/exposition/guides/322421-expositions-de-janvier-2027-les-nouveautes-du-mois-pour-bien-commencer-l-annee-a-paris"
+          }
+        ]
+      },
+      {
+        "id": "par-2027-01-07-elegie-lilas",
+        "date": "2027-01-07",
+        "titre": "Avant-première et débat : « Élégie pour Les Lilas », avec le réalisateur Alain Kassanda",
+        "lieu": "Forum des images (Forum des Halles, 1er)",
+        "type": "conference",
+        "note": "Discussion après la projection ; heure non précisée dans la source.",
+        "sources": [
+          {
+            "name": "Sortir à Paris",
+            "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/362194-elegy-for-the-lilacs-at-the-forum-des-images-preview-screening-and-discussion"
+          }
+        ]
+      },
+      {
+        "id": "par-2027-01-07-portrait-orchestre",
+        "date": "2027-01-07",
+        "fin": "2027-01-09",
+        "titre": "« Portrait d'orchestre » : Aurélien Bory et l'Orchestre de Paris (Beethoven, sans chef)",
+        "lieu": "Philharmonie de Paris (19e)",
+        "type": "culture",
+        "note": "Horaires non précisés dans la source.",
+        "sources": [
+          {
+            "name": "Sortir à Paris",
+            "url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/358569-portrait-of-an-orchestra-in-paris-43-musicians-filmed-live"
           }
         ]
       },
@@ -387,6 +444,35 @@ window.SCOOP_AGENDA = {
             "url": "https://www.sortiraparis.com/en/news/in-paris/guides/361705-what-to-do-in-paris-on-friday-january-8-2027-the-day-s-outings-and-events"
           }
         ]
+      },
+      {
+        "id": "par-2027-01-09-challenge-vincennes",
+        "date": "2027-01-09",
+        "fin": "2027-01-10",
+        "titre": "Escrime : 46e Challenge de Vincennes (entrée gratuite)",
+        "lieu": "Centre sportif Isabelle-Autissier, Vincennes (94)",
+        "type": "sport",
+        "note": "Horaires non précisés dans la source.",
+        "sources": [
+          {
+            "name": "Sortir à Paris",
+            "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/sport-wellness/articles/362320-two-days-of-fencing-to-enjoy-for-free-at-the-46th-vincennes-challenge-94"
+          }
+        ]
+      },
+      {
+        "id": "par-2027-01-09-lacis-rousse",
+        "date": "2027-01-09",
+        "fin": "2027-02-21",
+        "titre": "Exposition « Lacis » de Georges Rousse (gratuite)",
+        "lieu": "Le Bon Marché (7e)",
+        "type": "culture",
+        "sources": [
+          {
+            "name": "Sortir à Paris",
+            "url": "https://www.sortiraparis.com/en/what-to-visit-in-paris/exhibit-museum/articles/356467-lacis-georges-rousse-shakes-up-perspectives-at-le-bon-marche-with-a-free-immersive-exhibition"
+          }
+        ]
       }
     ],
     "Lille": [
@@ -432,7 +518,7 @@ window.SCOOP_AGENDA = {
         "titre": "Exposition « Éclats du rire ! » (lille3000) : 154 œuvres de 103 artistes",
         "lieu": "Tripostal, 22 avenue Willy-Brandt (11 h - 18 h)",
         "type": "culture",
-        "note": "Exposition en cours, jusqu'au 8 janvier selon les deux pages d'Info-Lux (3 janvier selon la fiche suivie jusqu'ici : à vérifier). Info-Lux (article Nouvel An, d'après lille3000) donne le 3 janvier, mercredi-dimanche 11 h - 18 h, ouvert les 31 décembre et 1er janvier.",
+        "note": "Exposition en cours, jusqu'au 8 janvier selon Info-Lux (page hiver 2026-2027 relue le 2 janvier).",
         "sources": [
           {
             "name": "Lille Addict (21-27 décembre)",
@@ -517,21 +603,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Info-Lux",
             "url": "https://www.info-lux.com/que-faire-a-lille-hiver-2026-2027-sorties-expos-concerts/pays/france/haut-de-france/nord/lille/"
-          }
-        ]
-      },
-      {
-        "id": "lil-2026-12-31-metro-nuit",
-        "date": "2026-12-31",
-        "fin": "2027-01-01",
-        "titre": "Nuit du réveillon : métro Ilévia toute la nuit",
-        "lieu": "Réseau Ilévia (métro, tramways R et T)",
-        "type": "autre",
-        "note": "Selon Info-Lux (d'après Ilévia) : métro et tramways toute la nuit du 31 décembre au 1er janvier, bus de nuit N1 hors service.",
-        "sources": [
-          {
-            "name": "Info-Lux (Nouvel An à Lille)",
-            "url": "https://www.info-lux.com/que-faire-nouvel-an-lille/pays/france/haut-de-france/nord/lille/"
           }
         ]
       },
@@ -652,10 +723,6 @@ window.SCOOP_AGENDA = {
             "url": "https://stephanelarue.com/greve-tcl-ratp-dev-renvoie-les-hausses-de-salaire-a-fevrier-metros-coupes-samedi/"
           },
           {
-            "name": "DéplacementsPros",
-            "url": "https://www.deplacementspros.com/transport/greve-tcl-a-lyon-le-metro-perturbe-jusqu-a-fin-janvier"
-          },
-          {
             "name": "Lyon Mag (grève TCL)",
             "url": "https://www.lyonmag.com/tags/10440/greve-tcl"
           }
@@ -739,6 +806,21 @@ window.SCOOP_AGENDA = {
             "url": "https://www.lyon.fr/evenement/animation/fetez-la-nouvelle-annee-lhotel-de-ville"
           }
         ]
+      },
+      {
+        "id": "lyo-2027-01-09-harry-potter-cine-concert",
+        "date": "2027-01-09",
+        "heure": "20:00",
+        "titre": "Ciné-concert « Harry Potter et le Prince de sang-mêlé »",
+        "lieu": "Halle Tony Garnier, 20 place des Docteurs-Charles-et-Christophe-Mérieux (7e)",
+        "type": "culture",
+        "note": "Plein tarif de 25 à 89 €.",
+        "sources": [
+          {
+            "name": "Only Lyon Tourisme",
+            "url": "https://www.visiterlyon.com/sortir/l-agenda/musique-concerts/harry-potter-et-le-prince-de-sang-mele-en-cine-concert"
+          }
+        ]
       }
     ],
     "Marseille": [
@@ -810,7 +892,7 @@ window.SCOOP_AGENDA = {
         "id": "mrs-2027-01-04-imperial-heritage-ballet",
         "date": "2027-01-04",
         "heure": "20:00",
-        "titre": "Imperial Heritage Ballet",
+        "titre": "« Le Lac des cygnes » par l'Imperial Heritage Ballet",
         "lieu": "Le Cepac Silo, 35 quai du Lazaret (2e)",
         "type": "culture",
         "note": "De 33 à 58 € selon l'office de tourisme ; programme non détaillé.",
@@ -818,6 +900,55 @@ window.SCOOP_AGENDA = {
           {
             "name": "Marseille Tourisme",
             "url": "https://www.marseille-tourisme.com/de/erleben-sie-marseille/veranstaltungskalender-fuer-marseille/imperial-heritage-ballet-marseille-2eme-de-6476499/"
+          },
+          {
+            "name": "JDS (Le Cepac Silo)",
+            "url": "https://www.jds.fr/marseille/spectacles/danse/le-lac-des-cygnes-imperial-heritage-ballet-1555209_A"
+          }
+        ]
+      },
+      {
+        "id": "mrs-2027-01-08-verino",
+        "date": "2027-01-08",
+        "heure": "20:00",
+        "titre": "Humour : Vérino, « Rodéo »",
+        "lieu": "Le Cepac Silo, 35 quai du Lazaret (2e)",
+        "type": "culture",
+        "note": "Prix non indiqué dans la source.",
+        "sources": [
+          {
+            "name": "JDS",
+            "url": "https://www.jds.fr/marseille/spectacles/humour/verino-rodeo-tournee-1611711_A"
+          }
+        ]
+      },
+      {
+        "id": "mrs-2027-01-08-monte-cristo-annule",
+        "date": "2027-01-08",
+        "heure": "20:00",
+        "titre": "« Monte Cristo, le spectacle musical » : représentation annoncée annulée",
+        "lieu": "Le Dôme, 48 avenue de Saint-Just (4e)",
+        "type": "culture",
+        "note": "Affiché « Annulé » par Infoconcert ; raison non précisée.",
+        "sources": [
+          {
+            "name": "Infoconcert",
+            "url": "https://www.infoconcert.com/concerts/concert-monte-cristo-le-spectacle-musical-marseille-1864485"
+          }
+        ]
+      },
+      {
+        "id": "mrs-2027-01-09-mariza",
+        "date": "2027-01-09",
+        "heure": "20:00",
+        "titre": "Concert de Mariza (fado)",
+        "lieu": "Le Cepac Silo, 35 quai du Lazaret (2e)",
+        "type": "culture",
+        "note": "Prix non indiqué dans la source.",
+        "sources": [
+          {
+            "name": "JDS",
+            "url": "https://www.jds.fr/marseille/concerts/pop-folk/mariza-1513233_A"
           }
         ]
       }
@@ -874,21 +1005,6 @@ window.SCOOP_AGENDA = {
           {
             "name": "Toulouse Métropole (vacances de Noël)",
             "url": "https://metropole.toulouse.fr/actualites/le-plein-de-sorties-pour-les-vacances-de-noel"
-          }
-        ]
-      },
-      {
-        "id": "tls-2026-12-31-tisseo-nuit",
-        "date": "2026-12-31",
-        "fin": "2027-01-01",
-        "titre": "Nuit du réveillon : métros A et B toute la nuit",
-        "lieu": "Réseau Tisséo",
-        "type": "autre",
-        "note": "Selon Évous : métros A et B toute la nuit, tram T1 jusque vers 2 h, Linéo et bus jusque vers 1 h.",
-        "sources": [
-          {
-            "name": "Évous (Nouvel An 2027 en France)",
-            "url": "https://www.evous.fr/Guides-France/nouvel-an-en-France-les-meilleurs-reveillons-villes-par-villes/"
           }
         ]
       },
@@ -1007,6 +1123,21 @@ window.SCOOP_AGENDA = {
           {
             "name": "Unidivers",
             "url": "https://unidivers.fr/event/la-therapie-demmanuel-macron-toulouse-haute-garonne-2027-01-07/"
+          }
+        ]
+      },
+      {
+        "id": "tls-2027-01-08-voeux-lafourguette",
+        "date": "2027-01-08",
+        "heure": "18:30",
+        "titre": "Vœux 2027 du maire Jean-Luc Moudenc aux habitants des quartiers Sud",
+        "lieu": "Salle des fêtes de Lafourguette, 28 rue de Gironis",
+        "type": "institution",
+        "note": "18 h 30 - 20 h 30, entrée gratuite. Prochaine rencontre le 11 janvier au gymnase de Lardenne.",
+        "sources": [
+          {
+            "name": "Mairie de Toulouse",
+            "url": "https://metropole.toulouse.fr/agenda/voeux-2027-le-maire-votre-rencontre-0"
           }
         ]
       }
