@@ -1,13 +1,21 @@
 /* Scoop — vidéos du fil, mises à jour automatiquement (scripts/update-live.mjs). Ne pas modifier à la main. */
-window.SCOOP_LIVE = Object.assign({ updated: '2027-01-01T21:09:49.893Z' }, /*DATA*/{
- "date": "2027-01-01",
+window.SCOOP_LIVE = Object.assign({ updated: '2027-01-02T11:57:12.328Z' }, /*DATA*/{
+ "date": "2027-01-02",
  "videos": [
   {
-   "id": "dwDsmIBihH0",
-   "source": "franceinfo",
-   "title": "Les derniers vœux d’Emmanuel Macron font réagir la classe politique",
-   "published": "2027-01-01T20:01:01+00:00",
+   "id": "IfhlmGYpwsY",
+   "source": "Le Parisien",
+   "title": "Guerre en Iran : une nuit de bombardements au Moyen-Orient",
+   "published": "2027-01-02T11:46:59+00:00",
    "story": 0,
+   "curated": false
+  },
+  {
+   "id": "yUZvQUEPtik",
+   "source": "France Inter",
+   "title": "Frappes sur l'Iran : ce que visent vraiment Washington et Tel-Aviv",
+   "published": "2027-01-02T11:00:09+00:00",
+   "story": 1,
    "curated": false
   },
   {
@@ -15,47 +23,119 @@ window.SCOOP_LIVE = Object.assign({ updated: '2027-01-01T21:09:49.893Z' }, /*DAT
    "source": "Le Monde",
    "title": "En Ukraine, un drone russe tue un adolescent durant la trêve",
    "published": "2026-12-31T18:26:42+00:00",
-   "story": 1,
-   "curated": false
-  },
-  {
-   "id": "2V5nM0hRNkY",
-   "source": "franceinfo",
-   "title": "Tempête Éric : les Landes et la Gironde en vigilance rouge",
-   "published": "2027-01-01T16:02:14+00:00",
-   "story": 3,
-   "curated": false
-  },
-  {
-   "id": "G9HqyetPs4w",
-   "source": "euronews",
-   "title": "Un an après le drame de Crans-Montana, la Suisse promet justice aux victimes",
-   "published": "2027-01-01T17:42:53+00:00",
-   "story": 7,
-   "curated": false
+   "story": 2,
+   "curated": true
   },
   {
    "id": "X8vCA9Nlo5k",
    "source": "euronews",
    "title": "Cachemire indien : au moins 65 morts dans une avalanche, selon les autorités",
    "published": "2026-12-31T16:52:23+00:00",
-   "story": 12,
+   "story": 4,
    "curated": false
   },
   {
-   "id": "QQZuCsdUyac",
-   "source": "euronews",
-   "title": "Tempête Éric : 550 000 foyers privés d’électricité, les intempéries se poursuivent en France",
-   "published": "2027-01-01T18:10:31+00:00",
-   "story": 15,
-   "curated": false
+   "id": "sJOw29dLQoI",
+   "source": "Le Monde",
+   "title": "Tempête Eric : les images de son passage sur les côtes bretonnes",
+   "published": "2027-01-01T15:50:31+00:00",
+   "story": 6,
+   "curated": true
   },
   {
    "id": "DrEXVR4GXPk",
    "source": "Le Monde",
    "title": "L'hommage aux victimes de Crans-Montana un an après l'incendie",
    "published": "2027-01-01T14:11:13+00:00",
-   "story": 16,
+   "story": 8,
+   "curated": true
+  },
+  {
+   "id": "Nq7I4elMG1c",
+   "source": "Le Parisien",
+   "title": "New York : un camion explose à Manhattan, 8 personnes blessées",
+   "published": "2027-01-02T10:35:08+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "0nRUgbBoml0",
+   "source": "TF1 INFO",
+   "title": "Les images de la vague de bombardements contre l’Iran dévoilées par l’armée américaine",
+   "published": "2027-01-02T10:26:23+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "vjTK-E9z8RU",
+   "source": "Mediapart",
+   "title": "Bardella piégé par ses propres partages sur X",
+   "published": "2027-01-02T09:55:52+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "AtSQmOO4s6U",
+   "source": "franceinfo",
+   "title": "Comment l’IA bouleverse les prévisions météo",
+   "published": "2027-01-02T09:01:50+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "7BX__PU5Td8",
+   "source": "Le Monde",
+   "title": "Comment l’Europe fortifie ses frontières face à la Russie",
+   "published": "2027-01-02T09:00:42+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "kNaDmNdTTjU",
+   "source": "Le Parisien",
+   "title": "Les États-Unis larguent la GBU-43, « mère de toutes les bombes » sur une île iranienne",
+   "published": "2027-01-02T08:38:29+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "nrBj0_uKpew",
+   "source": "TF1 INFO",
+   "title": "Soirée du Nouvel An : 150 fêtards saccagent sa maison",
+   "published": "2027-01-02T06:00:31+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "wVr7-rmjUkw",
+   "source": "France Culture",
+   "title": "Sommes nous encore capables de lire ?",
+   "published": "2027-01-02T06:00:28+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "tCCBp3pteUk",
+   "source": "TV5MONDE Info",
+   "title": "Blocus américain : Cuba mise sur le soleil",
+   "published": "2027-01-02T06:00:06+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "2IYc7aw9gqc",
+   "source": "franceinfo",
+   "title": "Le nautile fabrique des perles",
+   "published": "2027-01-02T05:01:12+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "Xxb-qgrKyVo",
+   "source": "TF1 INFO",
+   "title": "1ᵉʳ janvier 2002 : quand le Premier ministre Lionel Jospin faisait ses premiers achats en euros !",
+   "published": "2027-01-02T05:00:38+00:00",
+   "story": null,
    "curated": false
   },
   {
@@ -71,6 +151,14 @@ window.SCOOP_LIVE = Object.assign({ updated: '2027-01-01T21:09:49.893Z' }, /*DAT
    "source": "TF1 INFO",
    "title": "Inondations : l'eau monte en Dordogne",
    "published": "2027-01-01T20:36:17+00:00",
+   "story": null,
+   "curated": false
+  },
+  {
+   "id": "dwDsmIBihH0",
+   "source": "franceinfo",
+   "title": "Les derniers vœux d’Emmanuel Macron font réagir la classe politique",
+   "published": "2027-01-01T20:01:01+00:00",
    "story": null,
    "curated": false
   },
@@ -179,14 +267,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2027-01-01T21:09:49.893Z' }, /*DAT
    "curated": false
   },
   {
-   "id": "I3dzEr3k2Z4",
-   "source": "TF1 INFO",
-   "title": "Crans-Montana : un an après le drame, les familles des victimes se recueillent",
-   "published": "2027-01-01T15:45:51+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
    "id": "BiYUIOqOGyw",
    "source": "franceinfo",
    "title": "Gaza : des frappes israéliennes font au moins 15 m0rts",
@@ -239,86 +319,6 @@ window.SCOOP_LIVE = Object.assign({ updated: '2027-01-01T21:09:49.893Z' }, /*DAT
    "source": "franceinfo",
    "title": "Crans-Montana : le témoignage poignant de Charlotte, 17 ans",
    "published": "2027-01-01T13:01:07+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "casgDFicxf4",
-   "source": "TV5MONDE Info",
-   "title": "Paraguay : des milliers de personnes évacuées à cause d'El Niño",
-   "published": "2027-01-01T12:28:39+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "xH1-1uhet_w",
-   "source": "Libération",
-   "title": "Libé des solutions : les inventeurs du stérilet masculin",
-   "published": "2027-01-01T12:00:29+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "rO9NohHzJ6o",
-   "source": "franceinfo",
-   "title": "Dubaï, Rio, Londres : les images des célébrations du Nouvel-An",
-   "published": "2027-01-01T11:00:59+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "FApWPRbzExY",
-   "source": "TF1 INFO",
-   "title": "À Montataire, dans l'Oise, plusieurs blessés après l'explosion d'un feu de joie",
-   "published": "2027-01-01T10:50:35+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "tmbIV3N9_Ns",
-   "source": "euronews",
-   "title": "L'Europe accueille 2027 et forme l'espoir de paix sur le continent",
-   "published": "2027-01-01T10:40:21+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "1yIr0z-v_G0",
-   "source": "franceinfo",
-   "title": "Une nuit chargée d’émotion à Crans-Montana",
-   "published": "2027-01-01T10:23:29+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "V9-He2lPrsw",
-   "source": "TV5MONDE Info",
-   "title": "Liban : la fin de la mission de la FINUL",
-   "published": "2027-01-01T10:11:58+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "fOj8FwlYgP0",
-   "source": "France 24",
-   "title": "Congo Brazza : vers un apaisement du climat politique ?",
-   "published": "2027-01-01T10:06:17+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "w7Pf5szmddo",
-   "source": "RFI",
-   "title": "Les grands événements sportifs de 2027",
-   "published": "2027-01-01T09:30:27+00:00",
-   "story": null,
-   "curated": false
-  },
-  {
-   "id": "lH4JTHxMrl4",
-   "source": "Brut",
-   "title": "Comment David Fincher perçoit l'IA",
-   "published": "2027-01-01T09:00:59+00:00",
    "story": null,
    "curated": false
   }
