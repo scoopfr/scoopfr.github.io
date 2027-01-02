@@ -39,7 +39,9 @@ window.SCOOP_DAYS['2027-01-02'] = {
           "url": "https://www.liberation.fr/international/moyen-orient/les-etats-unis-et-israel-ont-a-nouveau-frappe-liran-dans-la-nuit-de-vendredi-a-samedi-20270102_JDKQYVSJYFAG3PU4LX7BPZWMSE/", titre: 'Les États-Unis et Israël ont à nouveau frappé l’Iran dans la nuit de vendredi à samedi', extrait: 'Donald Trump a confirmé que son pays avait ciblé Téhéran, qualifiant l’attaque de «rarement vue dans l’ère militaire moderne», et menaçant d’«anéantir» le secteur énergétique iranien en cas de riposte.' },
         {
           "name": "Radio-Canada",
-          "url": "https://ici.radio-canada.ca/article/info/2310840/iran-frappes-israel-etats-unis-explosions", titre: 'Les États-Unis et Israël lancent de nouveaux bombardements massifs contre l’Iran', extrait: 'Ces frappes interviennent à la veille de la prise de contrôle du Congrès américain par les démocrates.' }
+          "url": "https://ici.radio-canada.ca/article/info/2310840/iran-frappes-israel-etats-unis-explosions", titre: 'Les États-Unis et Israël lancent de nouveaux bombardements massifs contre l’Iran', extrait: 'Ces frappes interviennent à la veille de la prise de contrôle du Congrès américain par les démocrates.' },
+        {"name": "franceinfo", "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/le-guide-supreme-iranien-mojtaba-khamenei-vise-par-les-frappes-americaines-et-israeliennes-son-sort-demeure-inconnu_8353343.html", "ajout": "11:00"},
+        {"name": "Euronews", "url": "https://fr.euronews.com/2027/01/02/iran-les-etats-unis-et-israel-relancent-la-guerre-et-visent-le-guide-supreme", "ajout": "11:00"}
       ]
     },
     {
@@ -146,7 +148,9 @@ window.SCOOP_DAYS['2027-01-02'] = {
           "url": "https://www.rfi.fr/fr/france/20270101-routes-coup%C3%A9es-trains-annul%C3%A9s-pannes-de-courant-la-temp%C3%AAte-%C3%A9ric-perturbe-le-d%C3%A9but-d-ann%C3%A9e-en-france", titre: 'Routes coupées, trains annulés, pannes de courant: la tempête Éric perturbe le début d\'année en France', extrait: 'La tempête Éric, qui balaie la France depuis vendredi 1er janvier, a fait cinq blessés, dont deux graves, et privé d\'électricité quelque 550 000 foyers vendredi soir. Douze départements restent en vigilance orange ce samedi matin, tandis qu...' },
         {
           "name": "Ouest-France",
-          "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-cinq-blesses-des-foyers-prives-delectricite-les-landes-et-la-gironde-en-vigilance-rouge-e9bceec4-066a-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecon", titre: 'Tempête Éric : cinq blessés, des foyers privés d’électricité, les Landes et la Gironde en vigilance rouge', extrait: 'La tempête Éric a fait cinq blessés en France, dont deux graves, vendredi 1er janvier 2027. Ce samedi matin, les Landes et la Gironde restent en vigilance rouge pluie-inondation, et onze départements en orange.' }
+          "url": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-cinq-blesses-des-foyers-prives-delectricite-les-landes-et-la-gironde-en-vigilance-rouge-e9bceec4-066a-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecon", titre: 'Tempête Éric : cinq blessés, des foyers privés d’électricité, les Landes et la Gironde en vigilance rouge', extrait: 'La tempête Éric a fait cinq blessés en France, dont deux graves, vendredi 1er janvier 2027. Ce samedi matin, les Landes et la Gironde restent en vigilance rouge pluie-inondation, et onze départements en orange.' },
+        {"name": "20 Minutes", "url": "https://www.20minutes.fr/societe/4273068-20270102-tempete-eric-cinq-blesses-dont-deux-graves-350-000-foyers-encore-prives-electricite-matin", "ajout": "11:00"},
+        {"name": "Libération", "url": "https://www.liberation.fr/environnement/climat/tempete-eric-13-departements-toujours-en-vigilance-orange-ce-samedi-des-routes-coupees-et-des-evacues-en-gironde-20270102_X5ERW2OODZAZ3PNLLCYYQQQVFQ/", "ajout": "11:00"}
       ]
     },
     {
@@ -203,6 +207,32 @@ window.SCOOP_DAYS['2027-01-02'] = {
           "name": "20 Minutes",
           "url": "https://www.20minutes.fr/societe/4273034-20270101-veuve-michel-delpech-proteste-apres-elysee-utilise-classique-chanteur?at_medium=display&at_campaign=149", titre: 'La veuve de Michel Delpech proteste après que l’Elysée a utilisé un classique du chanteur', extrait: 'La veuve de Michel Delpech a dénoncé, jeudi, l’utilisation de la chanson « Le Chasseur » sans son accord dans une vidéo d’Emmanuel Macron retraçant l’année 2026. L’Elysée a justifié son choix ce vendredi' }
       ]
+    },
+    {
+      "tag": "Culture",
+      "title": "Mort de Louie Pérez, cofondateur de Los Lobos et du tube « La Bamba »",
+      "sujet": "Disparition d'un musicien américain d'origine mexicaine",
+      "text": "Le musicien américain **Louie Pérez**, cofondateur du groupe **Los Lobos**, est mort à 73 ans : il est décédé jeudi, selon *Le Temps*. Compositeur et batteur du groupe de Los Angeles, il avait exploré avec Los Lobos l'identité mexicaine-américaine à travers un mélange de rock, blues et musiques latines. Le groupe a atteint la célébrité mondiale à la fin des années 1980, notamment grâce à « **La Bamba** », reprise entraînante d'une chanson traditionnelle mexicaine.",
+      "why": "Les nécrologies sont un genre journalistique à part entière : elles retracent une carrière et situent l'artiste dans son époque. Les rédactions les préparent souvent à l'avance.",
+      "sources": [
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/culture/article/2027/01/01/louie-perez-cofondateur-du-groupe-los-lobos-et-auteur-du-tube-la-bamba-est-mort_6827342_3246.html",
+          "titre": "Louie Pérez, cofondateur du groupe Los Lobos et auteur du tube « La Bamba », est mort",
+          "extrait": "Los Lobos a atteint la célébrité mondiale à la fin des années 1980, notamment grâce à ce morceau, reprise entraînante d’une chanson traditionnelle mexicaine qui a fait danser plusieurs générations."
+        },
+        {
+          "name": "Le Temps (Suisse)",
+          "url": "https://www.letemps.ch/culture/musiques/louie-perez-cofondateur-de-los-lobos-et-batteur-du-tube-la-bamba-est-mort-a-73-ans",
+          "titre": "Louie Pérez, cofondateur de Los Lobos et batteur du tube «La Bamba», est mort à 73 ans",
+          "extrait": "Le musicien américain, compositeur et batteur du groupe de Los Angeles, est décédé jeudi. Avec Los Lobos, il a exploré l’identité mexicaine-américaine à travers un mélange de rock, blues et musiques latines."
+        },
+        {
+          "name": "Courrier international",
+          "url": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-xi-jinping-ukraine-gaza-louie-perez-les-informations-de-la-nuit_299280",
+          "titre": "Xi Jinping, Ukraine, Gaza, Louie Pérez : les informations de la nuit"
+        }
+      ]
     }
   ],
   "shorts": [
@@ -235,6 +265,7 @@ window.SCOOP_DAYS['2027-01-02'] = {
     "Tempête **Éric** : jusqu'à **550 000 foyers** sans électricité, Landes et Gironde en vigilance rouge.",
     "Crans-Montana : **41 morts** et **115 blessés** dans l'incendie du Constellation, un an après."
   ],
+  "updates": [{ "at": "11:00", "stories": [10] }],
   "lessons": [
     {
       "title": "Le quiz de la une",
@@ -733,6 +764,121 @@ window.SCOOP_DAYS['2027-01-02'] = {
             "L'heure ou la durée est précisée",
             "Une seule phrase, 200 signes maximum",
             "Ton factuel"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "⚡ Flash de 11 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel musicien, cofondateur de Los Lobos, est mort à 73 ans ?",
+          "c": [
+            "Louie Pérez",
+            "Michel Delpech",
+            "Jonny Greenwood",
+            "Mojtaba Khamenei"
+          ],
+          "a": 0,
+          "x": "Louie Pérez, compositeur et batteur du groupe, est décédé jeudi.",
+          "qv": [
+            "Quel cofondateur de Los Lobos vient de disparaître ?",
+            "Qui est le batteur de Los Lobos mort à 73 ans ?",
+            "Quel musicien américain est décédé jeudi, selon Le Temps ?",
+            "Quel artiste associé au groupe de « La Bamba » est mort ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Louie Pérez est mort à 73 ans.",
+          "a": true,
+          "x": "Son âge est donné par Le Temps.",
+          "vv": [
+            {
+              "q": "Louie Pérez est mort à 93 ans.",
+              "a": false,
+              "x": "Il avait 73 ans."
+            },
+            {
+              "q": "Louie Pérez était le batteur du groupe Los Lobos.",
+              "a": true,
+              "x": "Le Temps le présente comme compositeur et batteur du groupe."
+            },
+            {
+              "q": "Los Lobos est un groupe de Los Angeles.",
+              "a": true,
+              "x": "Le Temps parle d'un groupe de Los Angeles."
+            },
+            {
+              "q": "Louie Pérez est mort un an avant la fin de 2026.",
+              "a": false,
+              "x": "Il est décédé jeudi, selon Le Temps."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel morceau a fait connaître Los Lobos dans le monde à la fin des années 1980 ?",
+          "c": [
+            "« La Bamba »",
+            "« Le Chasseur »",
+            "« Hotel California »",
+            "« Bohemian Rhapsody »"
+          ],
+          "a": 0,
+          "x": "C'est une reprise d'une chanson traditionnelle mexicaine.",
+          "qv": [
+            "Quel tube de Los Lobos a fait danser plusieurs générations ?",
+            "Quelle chanson traditionnelle mexicaine le groupe a-t-il reprise ?",
+            "Grâce à quel morceau Los Lobos est-il devenu célèbre ?",
+            "Quel titre est associé à Louie Pérez ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quels genres musicaux Los Lobos mêle-t-il, selon Le Temps ?",
+          "c": [
+            "Rock, blues et musiques latines",
+            "Opéra et jazz manouche",
+            "Techno et reggae",
+            "Rap et musique baroque"
+          ],
+          "a": 0,
+          "x": "Le groupe a exploré l'identité mexicaine-américaine à travers ce mélange.",
+          "qv": [
+            "Quel mélange musical caractérise Los Lobos ?",
+            "Quelle identité le groupe explore-t-il dans sa musique ?",
+            "Quels styles se retrouvent dans l'œuvre de Los Lobos ?",
+            "Comment Le Temps décrit-il la musique du groupe ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel est le nom du groupe cofondé par Louie Pérez ?",
+          "a": [
+            "Los Lobos",
+            "los lobos"
+          ],
+          "x": "Le groupe est basé à Los Angeles.",
+          "qv": [
+            "Comment s'appelle le groupe de Los Angeles dont Louie Pérez était cofondateur ?",
+            "Donne le nom du groupe de « La Bamba »."
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLe Monde : « Louie Pérez, cofondateur du groupe Los Lobos et auteur du tube « La Bamba », est mort. »\n\nLe Temps : « Le musicien américain, compositeur et batteur du groupe de Los Angeles, est décédé jeudi, à 73 ans. »\n\nRédige un **titre** de 80 signes maximum.",
+          "max": 80,
+          "model": "Mort de Louie Pérez, cofondateur de Los Lobos, à 73 ans",
+          "crit": [
+            "Il résume le fait principal (la mort)",
+            "80 signes maximum",
+            "Le nom du musicien ou du groupe est cité",
+            "Il est factuel"
           ]
         }
       ]
