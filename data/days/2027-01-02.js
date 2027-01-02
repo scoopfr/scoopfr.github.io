@@ -233,6 +233,66 @@ window.SCOOP_DAYS['2027-01-02'] = {
           "titre": "Xi Jinping, Ukraine, Gaza, Louie Pérez : les informations de la nuit"
         }
       ]
+    },
+    {
+      "tag": "Monde",
+      "title": "« Mère de toutes les bombes » : les États-Unis larguent une GBU-43 sur une île iranienne",
+      "sujet": "L'arme conventionnelle la plus puissante de l'arsenal américain employée pour la deuxième fois",
+      "text": "L'armée américaine a confirmé samedi avoir largué la **GBU-43/B**, surnommée « **mère de toutes les bombes** », sur une île iranienne du **détroit d'Ormuz** qu'elle dit utilisée par les Gardiens de la révolution. Pesant près de **dix tonnes**, c'est la plus puissante bombe non nucléaire de l'arsenal américain, capable de provoquer des destructions majeures dans un rayon d'environ **150 mètres**. Elle n'avait été utilisée qu'**une seule fois**, en **2017**. Selon une chercheuse du centre Stimson citée par l'agence AP, Washington en posséderait près de **dix**.",
+      "why": "Le journaliste distingue une arme **conventionnelle** d'une arme nucléaire : « la plus puissante bombe non nucléaire » n'est pas une bombe atomique. Les articles explicatifs (« qu'est-ce que… ? ») aident le public à comprendre le vocabulaire militaire d'une actualité brûlante.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/qu-est-ce-que-la-mere-de-toutes-les-bombes-utilisee-par-les-etats-unis-contre-l-iran_8353433.html",
+          "titre": "Qu'est-ce que la \"mère de toutes les bombes\", utilisée par les Etats-Unis contre l'Iran ?",
+          "extrait": "La GBU-43, la plus puissante bombe non nucléaire de l'arsenal américain, crée une explosion comparable à 11 tonnes de TNT pour dégager des zones en surface. Elle n'avait été utilisée qu'une fois, en 2017, avant les nouvelles frappes israélo..."
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/moyen-orient/20270102-gbu-43-mere-toutes-bombes-utilisee-trump-frapper-iran",
+          "titre": "GBU-43/B : qu'est-ce que la \"mère de toutes les bombes\" utilisée en Iran ?",
+          "extrait": "Pesant près de dix tonnes et capable de provoquer des destructions majeures dans un rayon d'environ 150 mètres, la GBU-43/B est la plus grosse bombe non nucléaire de l'arsenal américain. Larguée samedi contre une île iranienne, développée a..."
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/international/moyen-orient/lourde-de-10-tonnes-et-mere-de-toutes-les-bombes-quest-ce-que-la-moab-utilisee-par-les-etats-unis-contre-liran-ce-samedi-20270102_XKUCYXTZR5GMFEQFDT3QPJWAPM/",
+          "titre": "Lourde de 10 tonnes et «mère de toutes les bombes» : qu’est-ce que la Moab utilisée par les Etats-Unis contre l’Iran ce samedi ?",
+          "extrait": "Pour la deuxième fois de son histoire, le pays a utilisé ce 2 janvier cet engin qui est la plus puissante bombe non nucléaire de l’arsenal américain."
+        },
+        {
+          "name": "Euronews",
+          "url": "https://fr.euronews.com/2027/01/02/les-etats-unis-larguent-la-mere-de-toutes-les-bombes-sur-une-ile-iranienne-au-detroit-dorm",
+          "titre": "Les États-Unis larguent la « mère de toutes les bombes » sur une île iranienne au détroit d'Ormuz",
+          "extrait": "Kelly Greico, chercheuse spécialisée dans les affaires militaires et les drones au centre de recherche Stimson, a estimé, auprès de l'agence Associated Press, que Washington possède près de 10 bombes de ce type."
+        }
+      ]
+    },
+    {
+      "tag": "Climat",
+      "title": "Californie : tempête, inondations et glissements de terrain pour le Nouvel An",
+      "sujet": "Une puissante tempête frappe le sud de l'État américain",
+      "text": "La Californie a débuté **2027** sous des pluies torrentielles : une puissante tempête, accompagnée de **tornades**, a provoqué des **inondations** et des **glissements de terrain**, notamment dans le sud de l'État et autour de **Los Angeles**. Selon *Radio-Canada*, il est tombé jusqu'à **5 centimètres de pluie par heure** par endroits. *20 Minutes* indique que la tempête est alimentée par **El Niño**.",
+      "why": "Un phénomène climatique comme **El Niño** (réchauffement périodique de l'océan Pacifique) peut modifier les précipitations de régions entières. Le journaliste reste prudent : il attribue l'explication à sa source plutôt que de l'affirmer seul.",
+      "sources": [
+        {
+          "name": "RFI",
+          "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270102-%C3%A9tats-unis-la-californie-frapp%C3%A9e-par-une-temp%C3%AAte-et-des-inondations",
+          "titre": "États-Unis: la Californie frappée par une tempête et des inondations",
+          "extrait": "La nouvelle année a débuté sous des pluies torrentielles en Californie. Une puissante tempête, accompagnée de tornades, a provoqué des inondations et des glissements de terrain, notamment dans le sud de cet État de la côte ouest américaine...."
+        },
+        {
+          "name": "20 Minutes",
+          "url": "https://www.20minutes.fr/planete/diaporama-4273073-images-habitations-detruites-voitures-inondees-californie-passe-nouvel-an-pleine-tempete",
+          "titre": "En images : Habitations détruites, voitures inondées… La Californie passe le Nouvel An en pleine tempête",
+          "extrait": "La Californie commence l’année sous des pluies torrentielles, provoquées par une puissante tempête alimentée par El Niño qui engendre inondations, glissements de terrain et tornades autour de Los Angeles"
+        },
+        {
+          "name": "Radio-Canada",
+          "url": "https://ici.radio-canada.ca/article/info/2310838/pluies-inondations-glissements-terrain-californie",
+          "titre": "Pluies, inondations et glissements de terrain : la météo sème le chaos en Californie",
+          "extrait": "Le sud de la Californie a débuté 2027 avec jusqu'à 5 centimètres de pluie par heure dans certains endroits."
+        }
+      ]
     }
   ],
   "shorts": [
@@ -265,7 +325,7 @@ window.SCOOP_DAYS['2027-01-02'] = {
     "Tempête **Éric** : jusqu'à **550 000 foyers** sans électricité, Landes et Gironde en vigilance rouge.",
     "Crans-Montana : **41 morts** et **115 blessés** dans l'incendie du Constellation, un an après."
   ],
-  "updates": [{ "at": "11:00", "stories": [10] }],
+  "updates": [{ "at": "11:00", "stories": [10] }, { "at": "14:00", "stories": [11, 12] }],
   "lessons": [
     {
       "title": "Le quiz de la une",
@@ -878,6 +938,122 @@ window.SCOOP_DAYS['2027-01-02'] = {
             "Il résume le fait principal (la mort)",
             "80 signes maximum",
             "Le nom du musicien ou du groupe est cité",
+            "Il est factuel"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "⚡ Flash de 14 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Quel surnom porte la bombe GBU-43 larguée sur une île iranienne ?",
+          "c": [
+            "« Mère de toutes les bombes »",
+            "« Reine des tempêtes »",
+            "« Père de la paix »",
+            "« Dernier recours »"
+          ],
+          "a": 0,
+          "x": "La GBU-43/B est surnommée « mère de toutes les bombes ».",
+          "qv": [
+            "Comment surnomme-t-on la GBU-43 ?",
+            "Quel surnom désigne la plus puissante bombe non nucléaire américaine ?",
+            "Sous quel nom la GBU-43 est-elle connue ?",
+            "Quelle expression désigne la bombe employée contre une île iranienne ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "La GBU-43 est la plus puissante bombe non nucléaire de l'arsenal américain.",
+          "a": true,
+          "x": "franceinfo et France 24 la présentent ainsi.",
+          "vv": [
+            {
+              "q": "La GBU-43 est une bombe nucléaire.",
+              "a": false,
+              "x": "C'est la plus puissante bombe non nucléaire."
+            },
+            {
+              "q": "La GBU-43 pèse près de dix tonnes.",
+              "a": true,
+              "x": "France 24 et Libération parlent d'environ dix tonnes."
+            },
+            {
+              "q": "La GBU-43 avait déjà été utilisée une fois, en 2017.",
+              "a": true,
+              "x": "franceinfo : elle n'avait été utilisée qu'une fois, en 2017."
+            },
+            {
+              "q": "La bombe a été larguée sur l'île de Corse.",
+              "a": false,
+              "x": "Elle a été larguée sur une île iranienne."
+            }
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Dans quel détroit se trouve l'île iranienne visée par la GBU-43, selon Euronews ?",
+          "c": [
+            "Le détroit d'Ormuz",
+            "Le détroit de Gibraltar",
+            "Le détroit du Bosphore",
+            "Le détroit de Malacca"
+          ],
+          "a": 0,
+          "x": "Euronews parle d'une île iranienne au détroit d'Ormuz.",
+          "qv": [
+            "Quel détroit est cité par Euronews à propos de l'île visée ?",
+            "Près de quel détroit la « mère de toutes les bombes » a-t-elle été larguée ?",
+            "Où se situe l'île iranienne touchée, selon Euronews ?",
+            "Quel détroit apparaît dans le titre d'Euronews sur la GBU-43 ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Quel phénomène alimente la tempête en Californie, selon 20 Minutes ?",
+          "c": [
+            "El Niño",
+            "Le Gulf Stream",
+            "Le mistral",
+            "La mousson"
+          ],
+          "a": 0,
+          "x": "20 Minutes parle d'une puissante tempête alimentée par El Niño.",
+          "qv": [
+            "Selon 20 Minutes, qu'est-ce qui alimente la tempête californienne ?",
+            "Quel phénomène est cité pour expliquer les pluies en Californie ?",
+            "Quelle cause 20 Minutes avance-t-elle pour la tempête du Nouvel An ?",
+            "Quel nom porte le phénomène associé à la tempête autour de Los Angeles ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Combien de centimètres de pluie par heure sont tombés par endroits dans le sud de la Californie, selon Radio-Canada ?",
+          "a": [
+            "5",
+            "5 cm",
+            "cinq"
+          ],
+          "x": "Jusqu'à 5 centimètres de pluie par heure.",
+          "qv": [
+            "Quel maximum de pluie par heure Radio-Canada cite-t-elle pour la Californie (en cm) ?",
+            "Donne le nombre de centimètres de pluie par heure relevé dans certains endroits du sud californien."
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nfranceinfo : « La GBU-43, la plus puissante bombe non nucléaire de l'arsenal américain [...] n'avait été utilisée qu'une fois, en 2017. »\n\nEuronews : « Les États-Unis larguent la « mère de toutes les bombes » sur une île iranienne au détroit d'Ormuz. »\n\nRédige un **titre** de 80 signes maximum.",
+          "max": 80,
+          "model": "Les États-Unis larguent la « mère de toutes les bombes » sur l'Iran",
+          "crit": [
+            "Il résume le fait principal (la bombe larguée)",
+            "80 signes maximum",
+            "L'Iran ou l'île visée est cité",
             "Il est factuel"
           ]
         }
