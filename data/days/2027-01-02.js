@@ -293,6 +293,43 @@ window.SCOOP_DAYS['2027-01-02'] = {
           "extrait": "Le sud de la Californie a débuté 2027 avec jusqu'à 5 centimètres de pluie par heure dans certains endroits."
         }
       ]
+    },
+    {
+      "tag": "Politique",
+      "title": "Présidentielle 2027 : le trésorier de Retailleau rejoint Lisnard",
+      "sujet": "Un ralliement dans la course à droite",
+      "text": "**Daniel Fasquelle**, maire du Touquet-Paris-Plage et vice-président des Républicains, a annoncé samedi **2 janvier** quitter la campagne de **Bruno Retailleau**, dont il était le trésorier, pour rejoindre celle de **David Lisnard**. Selon *Le Figaro*, Lisnard est « en dynamique dans les sondages » ; *Libération* écrit que Retailleau est « à la peine ». Son successeur est déjà connu : **Philippe Mouiller**, 57 ans, a été nommé nouveau trésorier.",
+      "why": "Le journaliste attribue chaque jugement à sa source : « en dynamique » (*Le Figaro*) et « à la peine » (*Libération*) sont des appréciations, pas des faits. Le **trésorier** d'une campagne gère ses finances : son départ est un signal politique autant qu'un changement d'organisation.",
+      "sources": [
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-bruno-retailleau-nomme-philippe-mouiller-nouveau-tresorier-de-sa-campagne-20270102"
+        },
+        {
+          "name": "Libération",
+          "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-le-tresorier-de-retailleau-se-fait-la-malle-chez-lisnard-20270102_4NXIYEC6INBDVGBI22IAW3T7BM/", titre: 'Présidentielle 2027 : le trésorier de Retailleau se fait la malle chez Lisnard', extrait: 'Le maire du Touquet-Paris-Plage, Daniel Fasquelle, a annoncé sur X ce samedi 2 janvier lâcher un Bruno Retailleau à la peine dans les sondages pour rejoindre David Lisnard.' },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-le-vice-president-des-republicains-et-tresorier-de-bruno-retailleau-annonce-son-ralliement-a-david-lisnard-4525ef80-06cb-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu", titre: 'Présidentielle 2027 : le vice-président des Républicains et trésorier de Bruno Retailleau annonce son ralliement à David Lisnard', extrait: 'Daniel Fasquelle, actuel vice-président des Républicains, a annoncé quitter la campagne de Bruno Retailleau pour rejoindre celle de David Lisnard. Son successeur a déjà été annoncé.' }
+      ]
+    },
+    {
+      "tag": "Monde",
+      "title": "Iran : Macron envoie une frégate de défense aérienne à Chypre",
+      "sujet": "La France réagit aux nouvelles frappes américano-israéliennes",
+      "text": "**Emmanuel Macron** a annoncé samedi l'envoi d'une **frégate de défense aérienne** pour « la protection de Chypre et de l'Europe » face au risque de frappes iraniennes. Selon *Le Figaro*, il a appelé les **États-Unis** et **Israël** à « cesser au plus vite » les frappes en Iran, et **Téhéran** à « ne pas étendre davantage la guerre » et à « entrer en négociation ». *franceinfo* indique que les bombardements de samedi matin ont fait au moins **161 morts** et **765 blessés** en Iran.",
+      "why": "Les guillemets signalent que les mots sont ceux de Macron et non ceux du journal. Le bilan chiffré est attribué à la source qui le donne (*franceinfo*) : en situation de guerre, les chiffres évoluent vite et se citent avec leur origine.",
+      "sources": [
+        {
+          "name": "franceinfo",
+          "url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]", titre: 'Guerre au Moyen-Orient : Emmanuel Macron annonce l\'envoi d\'une "frégate de défense aérienne" pour "la protection de Chypre et de l\'Europe" face au risque de frappes iraniennes', extrait: 'Les bombardements menés conjointement par les Etats-Unis et Israël samedi matin ont fait au moins 161 morts et 765 blessés en Iran. En Irak, des frappes ont également fait 42 morts et 165 blessés.' },
+        {
+          "name": "Le Figaro",
+          "url": "https://www.lefigaro.fr/international/en-direct-guerre-en-iran-de-nouvelles-frappes-americano-israeliennes-auraient-ete-lancees-20270101", titre: 'EN DIRECT - Guerre au Moyen-Orient : Emmanuel Macron envoie une «frégate de défense aérienne» pour «la protection de Chypre et de l’Europe»', extrait: 'Emmanuel Macron a appelé samedi les États-Unis et Israël à «cesser au plus vite» les frappes en Iran, tout en exhortant Téhéran à «ne pas étendre davantage la guerre» et «entrer en négociation». Le chef de l’État tiendra dimanche «un consei...' },
+        {
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-teheran-recense-pres-de-100-morts-apres-les-bombardements-americains-et-israeliens-incertitude-autour-du-sort-du-guide-supreme-iranien-mojtaba-khamenei_6827344_3210.html", titre: 'EN DIRECT, Iran : Donald Trump souhaite poursuivre les bombardements jusqu’à la « destruction de la machine de guerre iranienne » ; Téhéran poursuit sa riposte dans la région', extrait: 'Au moins 161 personnes ont été tuées et plusieurs centaines blessées dans les frappes américano-israéliennes lancées contre l’Iran, a annoncé samedi un responsable médical iranien. Emmanuel Macron a annoncé l’envoi d’une « frégate de défens...' }
+      ]
     }
   ],
   "shorts": [
@@ -325,7 +362,7 @@ window.SCOOP_DAYS['2027-01-02'] = {
     "Tempête **Éric** : jusqu'à **550 000 foyers** sans électricité, Landes et Gironde en vigilance rouge.",
     "Crans-Montana : **41 morts** et **115 blessés** dans l'incendie du Constellation, un an après."
   ],
-  "updates": [{ "at": "11:00", "stories": [10] }, { "at": "14:00", "stories": [11, 12] }],
+  "updates": [{ "at": "11:00", "stories": [10] }, { "at": "14:00", "stories": [11, 12] }, { "at": "18:00", "stories": [13, 14] }],
   "lessons": [
     {
       "title": "Le quiz de la une",
@@ -1054,6 +1091,110 @@ window.SCOOP_DAYS['2027-01-02'] = {
             "Il résume le fait principal (la bombe larguée)",
             "80 signes maximum",
             "L'Iran ou l'île visée est cité",
+            "Il est factuel"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "⚡ Flash de 18 h",
+      "icon": "⚡",
+      "desc": "Mise à jour",
+      "exercises": [
+        {
+          "t": "qcm",
+          "q": "Qui a annoncé quitter la campagne de Bruno Retailleau le 2 janvier ?",
+          "c": [
+            "Daniel Fasquelle",
+            "Philippe Mouiller",
+            "David Lisnard",
+            "Gadi Eisenkot"
+          ],
+          "a": 0,
+          "x": "Daniel Fasquelle, trésorier de Retailleau, rejoint Lisnard (Libération, Ouest-France).",
+          "qv": [
+            "Quel trésorier a quitté Retailleau ?",
+            "Qui rallie David Lisnard samedi ?",
+            "Quel vice-président des Républicains change de campagne ?",
+            "Quel nom apparaît dans l'annonce du ralliement à Lisnard ?"
+          ]
+        },
+        {
+          "t": "vf",
+          "q": "Philippe Mouiller est le nouveau trésorier de la campagne de Bruno Retailleau.",
+          "a": true,
+          "x": "Le Figaro : Retailleau nomme Philippe Mouiller nouveau trésorier.",
+          "vv": [
+            {
+              "q": "Philippe Mouiller a rejoint la campagne de David Lisnard.",
+              "a": false,
+              "x": "Il remplace Fasquelle auprès de Retailleau."
+            },
+            {
+              "q": "Philippe Mouiller a 57 ans.",
+              "a": true,
+              "x": "Le Figaro précise son âge : 57 ans."
+            },
+            {
+              "q": "Daniel Fasquelle est maire du Touquet-Paris-Plage.",
+              "a": true,
+              "x": "Libération le présente ainsi."
+            }
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Quel est l'âge de Philippe Mouiller, nouveau trésorier de Retailleau, selon Le Figaro ?",
+          "a": [
+            "57",
+            "57 ans"
+          ],
+          "x": "Le Figaro : Philippe Mouiller, 57 ans.",
+          "qv": [
+            "Donne l'âge du nouveau trésorier de la campagne de Retailleau.",
+            "Quel âge a Philippe Mouiller selon Le Figaro ?"
+          ]
+        },
+        {
+          "t": "qcm",
+          "q": "Que va envoyer Emmanuel Macron pour « la protection de Chypre et de l'Europe » ?",
+          "c": [
+            "Une frégate de défense aérienne",
+            "Un porte-avions",
+            "Un bataillon de chars",
+            "Une mission de médiateurs"
+          ],
+          "a": 0,
+          "x": "franceinfo et Le Figaro : une « frégate de défense aérienne ».",
+          "qv": [
+            "Quel navire Macron annonce-t-il ?",
+            "Quel type de bâtiment est envoyé vers Chypre ?",
+            "Que la France envoie-t-elle face au risque de frappes iraniennes ?",
+            "Quel moyen militaire Macron cite-t-il pour protéger Chypre ?"
+          ]
+        },
+        {
+          "t": "input",
+          "q": "Combien de morts au moins les bombardements de samedi matin ont-ils fait en Iran, selon franceinfo ?",
+          "a": [
+            "161"
+          ],
+          "x": "franceinfo : au moins 161 morts et 765 blessés en Iran.",
+          "qv": [
+            "Quel bilan minimal de morts franceinfo donne-t-il pour l'Iran ?",
+            "Donne le nombre de morts annoncé par franceinfo en Iran."
+          ]
+        },
+        {
+          "t": "write",
+          "q": "🏷️ Titre",
+          "src": "Dépêche :\n\nLibération : « Le maire du Touquet-Paris-Plage, Daniel Fasquelle, a annoncé sur X ce samedi 2 janvier lâcher un Bruno Retailleau à la peine dans les sondages pour rejoindre David Lisnard. »\n\nLe Figaro : « Bruno Retailleau nomme Philippe Mouiller nouveau trésorier de sa campagne. »\n\nRédige un **titre** de 80 signes maximum.",
+          "max": 80,
+          "model": "Présidentielle : le trésorier de Retailleau rejoint Lisnard",
+          "crit": [
+            "Il résume le fait principal (le ralliement)",
+            "80 signes maximum",
+            "Retailleau et Lisnard sont cités",
             "Il est factuel"
           ]
         }
